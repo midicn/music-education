@@ -18,13 +18,14 @@ links:
   - "[[concept:harmonic-minor]]"
   - "[[concept:leading-tone-chord]]"
 instances:
-  - giantmidi-006222 | 音阶与终止练习：谱面简洁，可用于确认"哪些音需要临时记号" | Scale and cadence exercises are clean enough for checking which notes need accidentals
-  - atepp-000318 | a 小调奏鸣曲：小调的导音常需升高（临时记号），是"变音为功能服务"的实例 | A sonata in A minor — the leading tone is usually raised, an instance of accidentals serving function
-  - cyberhymnal-000695 | 管风琴圣咏：传统写法里临时记号克制，可作"少用变音"的对照 | An organ hymn — accidentals are restrained in traditional writing, a control for "few accidentals"
+  - giantmidi-006222 | 读谱对照素材；临时记号须从谱面核对，MIDI只记录结果音高 | Score-study material; inspect notation for accidentals, as MIDI records resulting pitch rather than spelling
+  - atepp-000318 | 读谱对照素材；临时记号须从谱面核对，MIDI只记录结果音高 | Score-study material; inspect notation for accidentals, as MIDI records resulting pitch rather than spelling
+  - cyberhymnal-000695 | 读谱对照素材；临时记号须从谱面核对，MIDI只记录结果音高 | Score-study material; inspect notation for accidentals, as MIDI records resulting pitch rather than spelling
 sources:
+  - https://musescore.org/en/print/book/export/html/278625
   - 变音记号共五种（升 / 降 / 还原 / 重升 / 重降），作用于本小节内同高度的音，为记谱法通则
   - 等音写作（重升 / 重降的使用）与和声意义的关联，为通行乐理与记谱规范表述
-updated: 2026-09-25
+updated: 2026-11-03
 ---
 
 ::: zh
@@ -46,12 +47,12 @@ updated: 2026-09-25
 
 ## 一条范围规则
 
-> 变音记号只在本小节内、同一高度上有效。
+> 通常作用于本小节内同一谱表位置；小节线后回到调号规定的状态。跨小节延音线连接的续音保留原音高，但不把该临时记号自动传给后续重新发音的音符。
 
 | 情形 | 规则 |
 |---|---|
 | 同一小节内**同音高的音**再次出现 | **不必重标**（auto 生效） |
-| 跨到**下一小节** | **必须重标**（否则自动还原） |
+| 跨到**下一小节** | 回到调号规定的状态；跨小节延音线的续音保留原音高 |
 | 同一小节内**不同八度**的同音名 | **需要另标**（严格记谱规范） |
 
 最后一行是容易被忽略的细节：变音记号的作用是"那个高度的音"，不是"那个音名在任何八度"。
@@ -86,7 +87,7 @@ updated: 2026-09-25
 ```svg
 <svg viewBox="0 0 640 206" xmlns="http://www.w3.org/2000/svg">
   <g font-family="system-ui,sans-serif" font-size="12" fill="#A9A49B">
-    <text x="24" y="22">五种记号、一条范围规则：本小节内同高度的音自动生效，跨小节必须重标</text>
+    <text x="24" y="22">五种记号、一条范围规则：本小节内同高度的音自动生效，跨小节重置，延音线除外</text>
   </g>
 
   <g transform="translate(52,56)">
@@ -103,7 +104,7 @@ updated: 2026-09-25
 
     <g transform="translate(0,74)">
       <g font-family="system-ui,sans-serif" font-size="11" fill="#C0504A">
-        <text x="0" y="0">跨到下一小节（必须重标）</text>
+        <text x="0" y="0">下一小节：回到调号（延音线除外）</text>
       </g>
       <g transform="translate(0,10)">
         <rect x="0" y="0" width="110" height="40" rx="3" fill="none" stroke="#343439" stroke-width="1.2"/>
@@ -111,7 +112,7 @@ updated: 2026-09-25
         <g font-family="Georgia,serif" font-size="12" text-anchor="middle">
           <text x="55" y="26" fill="#E8C547">F♯</text><text x="175" y="26" fill="#C0504A">F♮</text>
         </g>
-        <text x="175" y="56" font-family="system-ui,sans-serif" font-size="10" fill="#C0504A" text-anchor="middle">不重标就自动还原</text>
+        <text x="175" y="56" font-family="system-ui,sans-serif" font-size="10" fill="#C0504A" text-anchor="middle">无延音线时回到调号</text>
       </g>
     </g>
 
@@ -136,7 +137,7 @@ updated: 2026-09-25
 
 ## 容易混淆的两处
 
-- 「临时记号会一直有效」 → 只在本小节内有效；跨小节必须重标。
+- 「临时记号会一直有效」 → 只在本小节内有效；跨小节重置，延音线除外。
 - 「重升号罕见，可以写成高一级的音」 → 写法携带和声意义。F𝄪 与 G 同高，但在 G♯ 小调里 F𝄪 是导音，写成 G 就丢了信息。
 - 「变音记号就是"改变音高"」 → 它常为和声功能服务（升导音、半音经过），不只是"改个音"。
 - 「同一小节内不同八度的同音名也自动生效」 → 严格规范要求另标：记号作用于"那个高度"。
@@ -161,12 +162,12 @@ below.
 
 ## One scope rule
 
-> An accidental applies only within its bar, to that pitch.
+> An accidental normally affects the same staff position within its bar. After the barline, return to the key signature. A tied continuation keeps its pitch, but the tie does not automatically extend that accidental to later rearticulated notes.
 
 | Case | Rule |
 |---|---|
 | the **same pitch** later in the same bar | **no need to repeat** the sign |
-| crossing into the **next bar** | **the sign must be repeated** (otherwise it reverts) |
+| crossing into the **next bar** | returns to the key signature; a tied continuation keeps its pitch |
 | the **same note name in another octave**, same bar | **a separate sign is required** (strict practice) |
 
 That last row is easily missed: an accidental governs that specific pitch, not "that note name in any
@@ -201,7 +202,7 @@ F𝄪, the reader knows at once that it resolves upward to G♯; written as G, t
 ```svg
 <svg viewBox="0 0 640 206" xmlns="http://www.w3.org/2000/svg">
   <g font-family="system-ui,sans-serif" font-size="12" fill="#A9A49B">
-    <text x="24" y="22">Five signs, one scope rule: within the bar the pitch carries over; across a bar line it must be rewritten</text>
+    <text x="24" y="22">Same-bar carry; next bar returns to the key signature unless tied</text>
   </g>
 
   <g transform="translate(52,56)">
@@ -218,7 +219,7 @@ F𝄪, the reader knows at once that it resolves upward to G♯; written as G, t
 
     <g transform="translate(0,74)">
       <g font-family="system-ui,sans-serif" font-size="11" fill="#C0504A">
-        <text x="0" y="0">across the bar line — it must be written again</text>
+        <text x="0" y="0">next bar: back to the key signature unless tied</text>
       </g>
       <g transform="translate(0,10)">
         <rect x="0" y="0" width="110" height="40" rx="3" fill="none" stroke="#343439" stroke-width="1.2"/>
@@ -251,7 +252,7 @@ usually produces. An accidental, heard, is a semitone shift.
 
 ## Two common mix-ups
 
-- "An accidental lasts." Only within its bar; across a bar line it must be rewritten.
+- "An accidental lasts." Only within its bar; across a bar line it resets, except on a tied continuation.
 - "Double sharps are rare, so write the next note up." Spelling carries harmonic meaning. F𝄪 and G sound
   alike, but in G♯ minor F𝄪 is the leading tone — writing G throws that away.
 - "An accidental just changes a pitch." It often serves harmonic function (raising a leading tone,
