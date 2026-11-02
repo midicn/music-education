@@ -4,9 +4,11 @@ site: theo
 cat: T3
 title: 爱奥尼亚调式
 title_en: Aeolian Mode
-summary: 与自然小调同构——六个调式里的"小调那一格"
-summary_en: Structurally identical to natural minor — the minor slot among the six modes
+summary: 自然小调的调式名称，与大调及其他调式按主音和音级区别
+summary_en: The modal name for natural minor, distinguished by tonic and scale-degree pattern
 level: standard
+example_mode: constructed
+example_basis: C自然小调音名为C-D-E♭-F-G-A♭-B♭，与C多里亚在第六级不同。
 tags: [乐理, 调式, 教会调式]
 tags_en: [theory, mode, church modes]
 alias: [Aeolian, 爱奥尼亚, 爱奥利亚]
@@ -16,14 +18,12 @@ links:
   - "[[concept:dorian]]"
   - "[[concept:mixolydian]]"
   - "[[concept:scale]]"
-instances:
-  - giantmidi-001413 | 曲名直接标出 Aeolian，可听"不带任何改动的小调底色" | The title names Aeolian outright — minor colour with no adjustment at all
-  - atepp-000318 | a 小调奏鸣曲：以 a 为主音的调号与 C 大调共用，正是爱奥尼亚的结构 | A sonata in A minor — the signature of A shares C major's, exactly the Aeolian structure
-  - giantmidi-006222 | 音阶练习里的小调片段，可把这条调式单独走一遍 | The minor fragments in scale exercises let you play the mode on its own
+instances: []
 sources:
+  - "https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/"
   - 爱奥尼亚调式 = 自然小调（大调音阶自第 6 级起的排列），属乐理通则
   - 中世纪理论将调式归为八种（含正格与变格），后简化为六种，为通行乐史记载
-updated: 2026-09-23
+updated: 2026-11-02
 ---
 
 ::: zh
@@ -42,7 +42,7 @@ updated: 2026-09-23
 同一个结构，两种说法各有各的用法：说到"转调到属调"时用调性语言，
 说到"这条旋律停在第六级上"时用调式语言。
 
-## 它在六个调式里的位置
+## 与其他调式比较
 
 | 调式 | 相对自然小调 |
 |---|---|
@@ -97,10 +97,8 @@ updated: 2026-09-23
 
 ## 常见误解
 
-- 「爱奥尼亚和自然小调是不同的音阶」 → 结构完全相同，区别只在称呼的语境（调式语言 vs 调性语言）。
-- 「六个调式各有专属名字，所以是六条音阶」 → 它们共用同一批音，只是主音不同。以 C 为主音时六条都从白键起。
-- 「爱奥尼亚比小调"早"」 → 调式命名体系成型于中世纪理论，"小调"是后来调性实践的产物，两者是分析视角的差别，不是先后关系。
-- 「叫爱奥尼亚就没有调性功能了」 → 功能照样存在；换名字不改变和声怎么运作，只改变你从哪个角度描述它。
+- 「同主音调式都只用白键」 → 白键调式以不同的音为主音。同以 C 为主音时，自然小调用 E♭、A♭、B♭，多里亚用 E♭、B♭；两者的第 6 级不同。
+- 「名称换成 Aeolian 就没有主音」 → 名称不取消主音；应从旋律落点、低音与和声判断中心。
 :::
 
 ::: en
@@ -119,7 +117,7 @@ So the value of this entry lies not in a new structure but in **two names for on
 One structure, two ways of speaking, each useful in its place: reach for tonal language when talking about
 modulating to the dominant, and modal language when pointing out that a melody keeps resting on the sixth degree.
 
-## Where it sits among the six
+## Comparison with other modes
 
 | Mode | Relative to natural minor |
 |---|---|
@@ -174,8 +172,5 @@ and Phrygian: raise the sixth, or lower the second, and the colour changes.
 
 ## Common misconceptions
 
-- **"Aeolian and natural minor are different scales."** The structure is identical; only the context of the name differs.
-- **"Six modes must mean six different scales."** They share one set of notes and differ only in tonic. With C as tonic all six start on white keys.
-- "Aeolian is older than minor." The modal naming system was formalised in medieval theory, "minor" arose from later tonal practice — two analytical viewpoints, not a sequence in time.
-- "Calling it Aeolian removes tonal function." Function still operates; a name changes how you describe it, not how harmony behaves.
+- "All modes on C use white keys." The white-key modes have different tonics. Parallel modes share C as tonic and therefore need different altered notes: C Aeolian uses E♭, A♭ and B♭; C Dorian uses E♭ and B♭.
 :::

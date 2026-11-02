@@ -1,74 +1,361 @@
 {
   "hero": {
-    "kicker": {"zh": "乐理与和声", "en": "Theory and Harmony"},
-    "title": {"zh": "把听到的东西，说出名字", "en": "Put a name to what you hear"},
-    "lead": {"zh": "从音、音程、和弦到曲式，每条都先给可听的例子，再给规则。可以按“我听不出什么”进入，也可以按传统课程顺序走。", "en": "From pitch and intervals to chords and form, every entry starts with something audible, then gives the rule. Enter by what you cannot hear, or follow the traditional course order."}
+    "kicker": {
+      "zh": "乐理与和声",
+      "en": "Theory and Harmony"
+    },
+    "title": {
+      "zh": "音高、节奏与和声",
+      "en": "Pitch, rhythm and harmony"
+    },
+    "lead": {
+      "zh": "查音名、音程、音阶、和弦与曲式，结合谱面与构造音例练习。",
+      "en": "Study pitches, intervals, scales, chords and form with notation and constructed examples."
+    }
   },
-  "needs_title": {"zh": "你现在听不出什么", "en": "What can you not hear yet"},
-  "needs_sub": {"zh": "先承认听不出的部分，再找到对应的练习；乐理不是背名词。", "en": "Name the gap first, then find the drill. Theory is not a vocabulary test."},
+  "needs_title": {
+    "zh": "你现在听不出什么",
+    "en": "What can you not hear yet"
+  },
+  "needs_sub": {
+    "zh": "先承认听不出的部分，再找到对应的练习；乐理不是背名词。",
+    "en": "Name the gap first, then find the drill. Theory is not a vocabulary test."
+  },
   "needs": [
     {
       "icon": "程",
-      "t": {"zh": "听不出音程", "en": "I cannot hear intervals"},
-      "d": {"zh": "先分大小、再分度数；用熟悉的旋律当锚点，比背数字有效。", "en": "Width first, then number. Anchor intervals to familiar melodies instead of memorising numbers."},
-      "links": [{"id": "interval"}, {"id": "interval-ear-training"}, {"id": "interval-hearing"}]
+      "t": {
+        "zh": "听不出音程",
+        "en": "I cannot hear intervals"
+      },
+      "d": {
+        "zh": "先分大小、再分度数；用熟悉的旋律当锚点，比背数字有效。",
+        "en": "Width first, then number. Anchor intervals to familiar melodies instead of memorising numbers."
+      },
+      "links": [
+        {
+          "id": "interval"
+        },
+        {
+          "id": "interval-ear-training"
+        },
+        {
+          "id": "interval-hearing"
+        }
+      ]
     },
     {
       "icon": "和",
-      "t": {"zh": "分不清和弦与转位", "en": "Chords and inversions blur"},
-      "d": {"zh": "听低音、听性质、听功能；转位改变的是重量，不是和弦本身。", "en": "Hear the bass, the quality and the function; inversion changes weight, not the chord."},
-      "links": [{"id": "chord-inversion"}, {"id": "seventh-chord"}, {"id": "chord-hearing"}]
+      "t": {
+        "zh": "分不清和弦与转位",
+        "en": "Chords and inversions blur"
+      },
+      "d": {
+        "zh": "听低音、听性质、听功能；转位改变的是重量，不是和弦本身。",
+        "en": "Hear the bass, the quality and the function; inversion changes weight, not the chord."
+      },
+      "links": [
+        {
+          "id": "chord-inversion"
+        },
+        {
+          "id": "seventh-chord"
+        },
+        {
+          "id": "chord-hearing"
+        }
+      ]
     },
     {
       "icon": "进",
-      "t": {"zh": "想学和声进行", "en": "I want to study progression"},
-      "d": {"zh": "从终止式与功能关系入手，再看半音化怎么把调性拉松。", "en": "Start with cadences and function, then see how chromaticism loosens the key."},
-      "links": [{"id": "figured-bass"}, {"id": "voice-leading"}, {"id": "chromatic-harmony"}]
+      "t": {
+        "zh": "想学和声进行",
+        "en": "I want to study progression"
+      },
+      "d": {
+        "zh": "从终止式与功能关系入手，再看半音化怎么把调性拉松。",
+        "en": "Start with cadences and function, then see how chromaticism loosens the key."
+      },
+      "links": [
+        {
+          "id": "figured-bass"
+        },
+        {
+          "id": "voice-leading"
+        },
+        {
+          "id": "chromatic-harmony"
+        }
+      ]
     },
     {
       "icon": "旋",
-      "t": {"zh": "想写旋律", "en": "I want to write melodies"},
-      "d": {"zh": "动机、呼吸与高潮位置，比“好听”更能操作。", "en": "Motif, breath and the placement of the climax are more workable than 'catchy'."},
-      "links": [{"id": "melody"}, {"id": "motive"}, {"id": "climax"}, {"id": "breath-phrasing"}]
+      "t": {
+        "zh": "想写旋律",
+        "en": "I want to write melodies"
+      },
+      "d": {
+        "zh": "动机、呼吸与高潮位置，比“好听”更能操作。",
+        "en": "Motif, breath and the placement of the climax are more workable than 'catchy'."
+      },
+      "links": [
+        {
+          "id": "melody"
+        },
+        {
+          "id": "motive"
+        },
+        {
+          "id": "climax"
+        },
+        {
+          "id": "breath-phrasing"
+        }
+      ]
     },
     {
       "icon": "节",
-      "t": {"zh": "节奏不稳", "en": "My rhythm is unstable"},
-      "d": {"zh": "先跟节拍器，再练切分与复节奏；身体先稳，手上才稳。", "en": "Metronome first, then syncopation and polyrhythm; the body steadies before the hands."},
-      "links": [{"id": "metronome"}, {"id": "rhythm"}, {"id": "polyrhythm"}, {"id": "rhythm-training"}]
+      "t": {
+        "zh": "节奏不稳",
+        "en": "My rhythm is unstable"
+      },
+      "d": {
+        "zh": "先跟节拍器，再练切分与复节奏；身体先稳，手上才稳。",
+        "en": "Metronome first, then syncopation and polyrhythm; the body steadies before the hands."
+      },
+      "links": [
+        {
+          "id": "metronome"
+        },
+        {
+          "id": "rhythm"
+        },
+        {
+          "id": "polyrhythm"
+        },
+        {
+          "id": "rhythm-training"
+        }
+      ]
     },
     {
       "icon": "谱",
-      "t": {"zh": "想读懂谱", "en": "I want to read notation"},
-      "d": {"zh": "调号、拍号与记号各有各的读法，先读对再读快。", "en": "Key signature, metre and symbols each read differently: accuracy before speed."},
-      "links": [{"id": "modern-notation"}, {"id": "key-signature"}, {"id": "jianpu"}, {"id": "gongchepu"}]
+      "t": {
+        "zh": "想读懂谱",
+        "en": "I want to read notation"
+      },
+      "d": {
+        "zh": "调号、拍号与记号各有各的读法，先读对再读快。",
+        "en": "Key signature, metre and symbols each read differently: accuracy before speed."
+      },
+      "links": [
+        {
+          "id": "modern-notation"
+        },
+        {
+          "id": "key-signature"
+        },
+        {
+          "id": "jianpu"
+        },
+        {
+          "id": "gongchepu"
+        }
+      ]
     }
   ],
-  "ladder_title": {"zh": "从声音到作品", "en": "From sound to a piece"},
-  "ladder_sub": {"zh": "六级台阶，每级都能停下来做听辨。", "en": "Six steps, each with a listening check you can stop at."},
+  "ladder_title": {
+    "zh": "从声音到作品",
+    "en": "From sound to a piece"
+  },
+  "ladder_sub": {
+    "zh": "六级台阶，每级都能停下来做听辨。",
+    "en": "Six steps, each with a listening check you can stop at."
+  },
   "ladder": [
-    {"n": "01", "t": {"zh": "音与音高", "en": "Sound and pitch"}, "d": {"zh": "先知道一个音由什么决定。", "en": "Start with what makes a pitch."}, "href": "sound"},
-    {"n": "02", "t": {"zh": "音程", "en": "Intervals"}, "d": {"zh": "两个音之间的距离，是旋律与和声的共同单位。", "en": "The distance between two notes is the shared unit of melody and harmony."}, "href": "interval"},
-    {"n": "03", "t": {"zh": "音阶与调式", "en": "Scales and modes"}, "d": {"zh": "同一个骨架，换主音就换色彩。", "en": "Same skeleton, different tonic, different colour."}, "href": "minor-scale"},
-    {"n": "04", "t": {"zh": "和弦与进行", "en": "Chords and progression"}, "d": {"zh": "从三和弦到功能和声，听“往哪走”。", "en": "From triads to functional harmony, hear where it wants to go."}, "href": "chord-inversion"},
-    {"n": "05", "t": {"zh": "对位与曲式", "en": "Counterpoint and form"}, "d": {"zh": "多条线怎么并存，一首曲怎么收束。", "en": "How lines coexist, and how a piece closes."}, "href": "counterpoint"},
-    {"n": "06", "t": {"zh": "听辨与演奏", "en": "Ear and performance"}, "d": {"zh": "把知识变成能当场反应的能力。", "en": "Turn knowledge into something you can react with in real time."}, "href": "ear-training"}
+    {
+      "n": "01",
+      "t": {
+        "zh": "音与音高",
+        "en": "Sound and pitch"
+      },
+      "d": {
+        "zh": "先知道一个音由什么决定。",
+        "en": "Start with what makes a pitch."
+      },
+      "href": "sound"
+    },
+    {
+      "n": "02",
+      "t": {
+        "zh": "音程",
+        "en": "Intervals"
+      },
+      "d": {
+        "zh": "两个音之间的距离，是旋律与和声的共同单位。",
+        "en": "The distance between two notes is the shared unit of melody and harmony."
+      },
+      "href": "interval"
+    },
+    {
+      "n": "03",
+      "t": {
+        "zh": "音阶与调式",
+        "en": "Scales and modes"
+      },
+      "d": {
+        "zh": "同一个骨架，换主音就换色彩。",
+        "en": "Same skeleton, different tonic, different colour."
+      },
+      "href": "minor-scale"
+    },
+    {
+      "n": "04",
+      "t": {
+        "zh": "和弦与进行",
+        "en": "Chords and progression"
+      },
+      "d": {
+        "zh": "从三和弦到功能和声，听“往哪走”。",
+        "en": "From triads to functional harmony, hear where it wants to go."
+      },
+      "href": "chord-inversion"
+    },
+    {
+      "n": "05",
+      "t": {
+        "zh": "对位与曲式",
+        "en": "Counterpoint and form"
+      },
+      "d": {
+        "zh": "多条线怎么并存，一首曲怎么收束。",
+        "en": "How lines coexist, and how a piece closes."
+      },
+      "href": "counterpoint"
+    },
+    {
+      "n": "06",
+      "t": {
+        "zh": "听辨与演奏",
+        "en": "Ear and performance"
+      },
+      "d": {
+        "zh": "把知识变成能当场反应的能力。",
+        "en": "Turn knowledge into something you can react with in real time."
+      },
+      "href": "ear-training"
+    }
   ],
-  "picks_title": {"zh": "六条打底的条目", "en": "Six foundation entries"},
-  "picks_sub": {"zh": "读完能覆盖大多数乐理问题的入口。", "en": "Enough to cover the entry point of most theory questions."},
+  "picks_title": {
+    "zh": "六条打底的条目",
+    "en": "Six foundation entries"
+  },
+  "picks_sub": {
+    "zh": "读完能覆盖大多数乐理问题的入口。",
+    "en": "Enough to cover the entry point of most theory questions."
+  },
   "picks": [
-    {"id": "sound", "why": {"zh": "先把音高、音色与响度分开。", "en": "Separate pitch, timbre and loudness first."}},
-    {"id": "interval", "why": {"zh": "所有旋律与和声都从距离开始。", "en": "All melody and harmony begin with distance."}},
-    {"id": "chord-inversion", "why": {"zh": "转位解释了很多“同一个和弦为什么听起来不同”。", "en": "Inversion explains why one chord can sound like several."}},
-    {"id": "voice-leading", "why": {"zh": "和弦之间怎么走，比单个和弦更重要。", "en": "How chords move matters more than the chord itself."}},
-    {"id": "fugue", "why": {"zh": "对位、动机与结构在一个例子里会合。", "en": "Counterpoint, motif and form meet in one example."}},
-    {"id": "ear-training", "why": {"zh": "练耳不是天赋测试，是方法问题。", "en": "Ear training is a method problem, not a talent test."}}
+    {
+      "id": "sound",
+      "why": {
+        "zh": "先把音高、音色与响度分开。",
+        "en": "Separate pitch, timbre and loudness first."
+      }
+    },
+    {
+      "id": "interval",
+      "why": {
+        "zh": "所有旋律与和声都从距离开始。",
+        "en": "All melody and harmony begin with distance."
+      }
+    },
+    {
+      "id": "chord-inversion",
+      "why": {
+        "zh": "转位解释了很多“同一个和弦为什么听起来不同”。",
+        "en": "Inversion explains why one chord can sound like several."
+      }
+    },
+    {
+      "id": "voice-leading",
+      "why": {
+        "zh": "和弦之间怎么走，比单个和弦更重要。",
+        "en": "How chords move matters more than the chord itself."
+      }
+    },
+    {
+      "id": "fugue",
+      "why": {
+        "zh": "对位、动机与结构在一个例子里会合。",
+        "en": "Counterpoint, motif and form meet in one example."
+      }
+    },
+    {
+      "id": "ear-training",
+      "why": {
+        "zh": "练耳不是天赋测试，是方法问题。",
+        "en": "Ear training is a method problem, not a talent test."
+      }
+    }
   ],
-  "trails_title": {"zh": "三条课程线", "en": "Three course lines"},
-  "trails_sub": {"zh": "按顺序读，不容易在半路失去坐标。", "en": "Read in order so you do not lose your coordinates halfway."},
+  "trails_title": {
+    "zh": "三条课程线",
+    "en": "Three course lines"
+  },
+  "trails_sub": {
+    "zh": "按顺序读，不容易在半路失去坐标。",
+    "en": "Read in order so you do not lose your coordinates halfway."
+  },
   "trails": [
-    {"t": {"zh": "从音到曲式", "en": "From pitch to form"}, "d": {"zh": "一条完整的乐理主干。", "en": "The full spine of theory."}, "stops": ["pitch", "interval", "minor-scale", "chord-inversion", "voice-leading", "concerto-form"]},
-    {"t": {"zh": "练耳路线", "en": "Ear-training route"}, "d": {"zh": "从方法到音程、和弦、调性。", "en": "From method to intervals, chords and key."}, "stops": ["ear-training", "interval-hearing", "chord-hearing", "scale-hearing"]},
-    {"t": {"zh": "对位入门", "en": "Counterpoint primer"}, "d": {"zh": "从单线模仿到赋格。", "en": "From imitation to fugue."}, "stops": ["counterpoint", "canon", "fourth-species", "fugue"]}
+    {
+      "t": {
+        "zh": "从音到曲式",
+        "en": "From pitch to form"
+      },
+      "d": {
+        "zh": "一条完整的乐理主干。",
+        "en": "The full spine of theory."
+      },
+      "stops": [
+        "pitch",
+        "interval",
+        "minor-scale",
+        "chord-inversion",
+        "voice-leading",
+        "concerto-form"
+      ]
+    },
+    {
+      "t": {
+        "zh": "练耳路线",
+        "en": "Ear-training route"
+      },
+      "d": {
+        "zh": "从方法到音程、和弦、调性。",
+        "en": "From method to intervals, chords and key."
+      },
+      "stops": [
+        "ear-training",
+        "interval-hearing",
+        "chord-hearing",
+        "scale-hearing"
+      ]
+    },
+    {
+      "t": {
+        "zh": "对位入门",
+        "en": "Counterpoint primer"
+      },
+      "d": {
+        "zh": "从单线模仿到赋格。",
+        "en": "From imitation to fugue."
+      },
+      "stops": [
+        "counterpoint",
+        "canon",
+        "fourth-species",
+        "fugue"
+      ]
+    }
   ]
 }

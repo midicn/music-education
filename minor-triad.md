@@ -4,9 +4,11 @@ site: theo
 cat: T4
 title: 小三和弦
 title_en: Minor Triad
-summary: 小三度加大三度——把大三和弦的三音压低半个音
-summary_en: A minor third under a major third — a major triad with its third dropped a semitone
+summary: 原位密集排列为小三度加大三度，可作为小调主和弦
+summary_en: A minor third beneath a major third in close root position, also used as a minor-key tonic
 level: standard
+example_mode: constructed
+example_basis: C小三和弦以C-E♭-G构成，与C大三和弦相比仅三音低半音。
 tags: [乐理, 和弦, 和声]
 tags_en: [theory, chord, harmony]
 alias: [小三和弦, minor triad]
@@ -17,13 +19,13 @@ links:
   - "[[concept:minor-scale]]"
   - "[[concept:harmonic-function]]"
 instances:
-  - giantmidi-006222 | 琶音练习里的小三和弦琶音，可与大三和弦琶音直接前后对照 | Minor-triad arpeggios in scale exercises, directly comparable with the major-triad ones
-  - mutopia-000049 | 《绿袖子》以小音程与级进铺陈，其和声底色正是小三和弦 | Greensleeves moves in small intervals and steps, and its harmonic base is the minor triad
-  - atepp-000318 | a 小调奏鸣曲：小调作品的主和弦就是小三和弦，全曲的中心由此确定 | A sonata in A minor — its tonic is a minor triad, and the whole piece is centred on it
+  - atepp-000318 | 斯卡拉蒂a小调奏鸣曲K.175，可结合本页小三和弦构造，区分作品调性与单个和弦性质 | Scarlatti’s A-minor sonata K.175, to distinguish a work’s key from individual chord qualities using this page’s minor-triad construction
 sources:
+  - "https://musictheory.pugetsound.edu/mt21c/DiatonicChordsInMinor.html"
+  - "https://hybrid-pedagogy.github.io/openmusictheory/triads.html"
   - 小三和弦 = 小三度 + 大三度，根音到五音仍为纯五度，属和声学通则
   - 小三和弦与大三和弦共用同一骨架、仅三音高度不同，为通行和声学表述
-updated: 2026-09-24
+updated: 2026-11-02
 ---
 
 ::: zh
@@ -31,9 +33,7 @@ updated: 2026-09-24
 
 > C–E♭–G：C 到 E♭ 是小三度（3 个半音），E♭ 到 G 是大三度（4 个半音）
 
-与大三和弦相比，**根音与五音完全一样**（还是纯五度），**只有三音低了半个音**。
-但它听起来完全不同：稳定感下降，色彩转暗，并且**多了一层"想回到大调"的暗示** ——
-因为三音升高半音就回到大三和弦，这个"一步之遥"是它张力的来源。
+三音的变化改变和弦色彩，但不表示小三和弦必须转成大三和弦。A–C–E 在 a 小调可作稳定的主和弦；在 C 大调中，同一组音则是 vi 级。
 
 ## 它在哪里出现
 
@@ -94,7 +94,7 @@ updated: 2026-09-24
 
 ## 常见误解
 
-- 「小三和弦是"悲伤"的和弦」 → 它提供的是较暗的色彩与较弱的稳定感，情绪由速度、节奏、和声共同决定。
+- 「小三和弦是"悲伤"的和弦」 → 它的性质由小三度和纯五度构成；情绪与稳定程度还取决于速度、节奏、调性位置及演奏。
 - 「大调里没有小三和弦」 → 有三个（ii、iii、vi），与大三和弦数量相同。
 - 「小三和弦和大三和弦的五音不同」 → 五音一样，两者都是纯五度。差别只在三音。
 - 「小调的主和弦是减三和弦」 → 自然小调的主和弦是小三和弦；减三和弦出现在小调的第 2 级。
@@ -105,10 +105,7 @@ A minor triad is the mirror image of a [[concept:major-triad|major triad]]: **a 
 
 > C–E♭–G: C to E♭ is a minor third (3 semitones), E♭ to G is a major third (4)
 
-Compared with a major triad, **the root and fifth are identical** (still a perfect fifth) and **only the third is
-a semitone lower**. Yet it sounds completely different: less stable, darker, and carrying **an implication of
-returning to major** — raise the third a semitone and you are back. That one-step-away quality is where its
-tension lives.
+Compared with a major triad on the same root, the fifth stays perfect and the third is a semitone lower. This changes chord quality, not a requirement to return to major. A–C–E can be a stable tonic in A minor; the same notes are vi in C major.
 
 ## Where it appears
 
@@ -170,7 +167,7 @@ major version.
 
 ## Common misconceptions
 
-- "A minor triad is a sad chord." It supplies a darker colour and less stability; mood also depends on tempo, rhythm and harmony.
+- "A minor triad is a sad chord." Its quality comes from the minor third and perfect fifth; mood and stability also depend on tempo, rhythm, tonal position and performance.
 - "Major keys contain no minor triads." They contain three (ii, iii, vi) — the same number as major triads.
 - "Minor and major triads have different fifths." The fifth is identical; both are perfect. Only the third differs.
 - "A minor key's tonic is a diminished triad." In natural minor the tonic is a minor triad; the diminished triad sits on degree 2.

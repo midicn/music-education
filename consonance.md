@@ -4,8 +4,8 @@ site: theo
 cat: T2
 title: 协和与不协和
 title_en: Consonance and Dissonance
-summary: 协和分层次，不协和是推动力——这套分层撑起了整个和声学
-summary_en: Consonance comes in degrees, and dissonance is what drives music forward — harmony rests on this ladder
+summary: 音程与和弦的融合、粗糙和稳定感，既受声音结构影响，也受织体与风格影响
+summary_en: The fusion, roughness and stability of intervals and chords depend on sound structure, texture and musical style
 level: core
 tags: [乐理, 音程, 和声]
 tags_en: [theory, interval, harmony]
@@ -23,27 +23,28 @@ instances:
   - cyberhymnal-000695 | 管风琴圣咏：传统写法里不协和音按规矩解决到协和音，是"张力—解决"最清楚的样子 | An organ hymn — in traditional writing dissonances resolve by rule, the clearest picture of tension and release
   - giantmidi-004040 | 李斯特改编的《骷髅之舞》：增四度密集出现，整曲靠不协和维持不安定的势头 | Liszt's transcription of Danse macabre — tritones crowd the texture and dissonance keeps the whole piece restless
 sources:
+  - "https://pubmed.ncbi.nlm.nih.gov/20493704/"
+  - "https://viva.pressbooks.pub/openmusictheory/chapter/species-counterpoint/"
   - 协和分层次（完全协和 / 不完全协和 / 不协和）及与泛音重合度的对应关系，属音乐声学与和声学通则
   - 协和判断随时代与语境变化（如三度从不协和转为协和），为音乐史通行记载
-updated: 2026-09-23
+updated: 2026-11-02
 ---
 
 ::: zh
 听觉上，音程分成协和与不协和两类。但真正有用的说法不是"两类"，而是**一条分层的楼梯**：
 
-| 层次 | 音程 | 听感 | 在和声里的角色 |
-|---|---|---|---|
-| 完全协和 | 纯一、纯八、纯五、纯四 | 融合、空、无张力 | 骨架：用来确立调性 |
-| 不完全协和 | 大/小三度、大/小六度 | 有色彩，但稳定 | 血肉：决定明暗 |
-| 不协和 | 大/小二度、大/小七度、增四减五 | 需要解决、有推动力 | 动力：让音乐往前走 |
+| 常见分类 | 音程 | 使用时要看什么 |
+|---|---|---|
+| 完全协和 | 纯一、纯八、纯五 | 传统对位中的稳定组合 |
+| 不完全协和 | 大小三度、大小六度 | 可构成稳定和弦，仍有不同声部进行要求 |
+| 不协和 | 二度、七度、增减音程 | 常产生张力，也能作为持续色彩 |
+| 纯四度 | 地位取决于织体 | 对低音通常按不协和处理；两个上声部之间可协和 |
 
-注意最上一层的"完全协和"基本都属于 [[concept:perfect-interval|纯音程]]——
-这不是巧合，因为协和度由**泛音重合量**决定：比例越简单，重合越多，听起来越"空"。
-详见 [[concept:harmonic-series|泛音列]]。
+简单频率比与谐波结构有助于解释某些融合感，粗糙感还受相邻频率、音区和音色影响，经验与风格也参与判断。不能把协和度只算成“泛音重合数量”。例如 C4–F4 与低音 C3 加在上方的 G3–C4，虽都含纯四度，在传统织体中的地位并不相同。
 
 ## 不协和不是"难听"
 
-不协和是音乐的动力来源。没有它，音乐只能原地站立：
+不协和可以建立期待，但音乐的推进也来自节奏、旋律、织体和力度变化。连续使用协和音程仍然可以形成完整而有方向的音乐。
 
 - **张力—解决**：不协和音出现 → 期待积累 → 解决到协和音 → 释放。这一套是 [[concept:cadence|终止式]] 与整座调性体系的运作方式。
 - **推动转调**：把不协和音重新解释成新调里的音，调性就转移了，见 [[concept:modulation|转调]]。
@@ -67,7 +68,7 @@ updated: 2026-09-23
     <g>
       <rect x="0" y="120" width="150" height="52" rx="3" fill="#5B7FA8" opacity=".85"/>
       <text x="14" y="142" font-family="system-ui,sans-serif" font-size="12" fill="#F2EEE6">完全协和</text>
-      <text x="14" y="160" font-family="system-ui,sans-serif" font-size="11" fill="#0B0B0C">纯一/八/五/四 · 无张力</text>
+      <text x="14" y="160" font-family="system-ui,sans-serif" font-size="11" fill="#0B0B0C">纯一/八/五 · 纯四度看织体</text>
 
       <rect x="164" y="86" width="150" height="86" rx="3" fill="#E8C547" opacity=".85"/>
       <text x="178" y="108" font-family="system-ui,sans-serif" font-size="12" fill="#1A1508">不完全协和</text>
@@ -82,8 +83,8 @@ updated: 2026-09-23
       <text x="342" y="132" font-family="system-ui,sans-serif" font-size="11" fill="#2A1408">也可以当色彩用</text>
     </g>
     <g font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">
-      <text x="0" y="196">← 泛音重合越多，越能自己站住</text>
-      <text x="486" y="20" text-anchor="end">泛音重合越少，越需要解决 →</text>
+      <text x="0" y="196">← 简单比例可促进融合</text>
+      <text x="486" y="20" text-anchor="end">是否解决还取决于低音与风格 →</text>
     </g>
   </g>
 </svg>
@@ -100,29 +101,28 @@ updated: 2026-09-23
 
 ## 常见误解
 
-- 「协和就是好听，不协和就是难听」 → 这是功能分类，不是审美评价。不协和是推动力，缺了它音乐无法前进。
-- 「协和与不协和是固定不变的规则」 → 分界线随时代移动。三度从"不协和"变成了最基本的和声材料。
-- 「不协和音必须立刻解决」 → 传统写法里通常如此，但印象派与爵士里，不协和可以长时间停留甚至作为终点。
-- 「协和度只由音程决定」 → 也受音区、力度、配器影响。低音区的完全协和反而容易糊成一团。
+- 协和不等于好听，不协和也不等于难听：这是声音关系与风格用法的描述。
+- 纯四度虽然属于纯音程，对低音却常按不协和处理；“纯”不保证在所有和弦中都稳定。
+- 不协和未必马上解决，处理方式要看节拍位置、低音、声部进行与作品风格。
+- 比较听感时尽量固定音色、力度与音区，避免把配器差异误当成音程本身的差异。
 :::
 
 ::: en
 To the ear, intervals fall into consonant and dissonant. The useful picture, though, is not two boxes but
 **a ladder of degrees**:
 
-| Tier | Intervals | Sound | Role in harmony |
-|---|---|---|---|
-| perfect consonance | unison, octave, fifth, fourth | fused, hollow, no tension | skeleton: it establishes the key |
-| imperfect consonance | major/minor thirds and sixths | coloured but stable | flesh: it decides brightness and shade |
-| dissonance | major/minor seconds and sevenths, tritone | wants to resolve, drives forward | engine: it makes music move |
+| Common category | Intervals | Context to consider |
+|---|---|---|
+| Perfect consonance | perfect unison, octave and fifth | stable combinations in traditional counterpoint |
+| Imperfect consonance | major/minor thirds and sixths | can form stable chords, with voice-leading requirements |
+| Dissonance | seconds, sevenths, augmented and diminished intervals | can create tension or persist as colour |
+| Perfect fourth | depends on texture | usually dissonant against the bass; can be consonant between upper parts |
 
-Notice that the top tier consists almost entirely of [[concept:perfect-interval|perfect intervals]] — no
-coincidence, because consonance follows **how much the harmonic series overlaps**: simpler ratios overlap more,
-and sound emptier. See [[concept:harmonic-series|harmonic series]].
+Simple ratios and harmonic structure help explain some fusion; roughness also depends on nearby frequencies, register and timbre, and experience and style influence judgments. Consonance is not just a count of shared partials. C4–F4 and the upper G3–C4 above a C3 bass both contain a perfect fourth, but their roles in a traditional texture differ.
 
 ## Dissonance is not "ugly"
 
-Dissonance is where musical motion comes from. Without it, music could only stand still:
+Dissonance can establish expectation, but rhythm, melody, texture and dynamics also create motion. Music made from successive consonant intervals can still be complete and directional.
 
 - **Tension and release**: a dissonance appears, expectation builds, it resolves to a consonance, the tension
   discharges. This is how [[concept:cadence|cadences]] and the whole tonal system work.
@@ -149,7 +149,7 @@ positions in different contexts, so treat this ladder as a tendency, not as a st
     <g>
       <rect x="0" y="120" width="150" height="52" rx="3" fill="#5B7FA8" opacity=".85"/>
       <text x="14" y="142" font-family="system-ui,sans-serif" font-size="12" fill="#F2EEE6">perfect consonance</text>
-      <text x="14" y="160" font-family="system-ui,sans-serif" font-size="11" fill="#0B0B0C">unison/octave/fifth/fourth</text>
+      <text x="14" y="160" font-family="system-ui,sans-serif" font-size="11" fill="#0B0B0C">unison/octave/fifth; fourth varies</text>
 
       <rect x="164" y="86" width="150" height="86" rx="3" fill="#E8C547" opacity=".85"/>
       <text x="178" y="108" font-family="system-ui,sans-serif" font-size="12" fill="#1A1508">imperfect consonance</text>
@@ -164,8 +164,8 @@ positions in different contexts, so treat this ladder as a tendency, not as a st
       <text x="342" y="132" font-family="system-ui,sans-serif" font-size="11" fill="#2A1408">also usable as colour</text>
     </g>
     <g font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">
-      <text x="0" y="196">← more shared partials, stands on its own</text>
-      <text x="486" y="20" text-anchor="end">fewer shared partials, needs resolving →</text>
+      <text x="0" y="196">← simple ratios can aid fusion</text>
+      <text x="486" y="20" text-anchor="end">resolution also depends on bass and style →</text>
     </g>
   </g>
 </svg>
@@ -182,8 +182,8 @@ is not loudness; it is whether you expect something to happen next.
 
 ## Common misconceptions
 
-- "Consonant means pleasant, dissonant means unpleasant." This is a functional classification, not an aesthetic verdict. Dissonance is the engine; without it music cannot move.
-- "The boundary is a fixed rule." It moves with history. The third travelled from dissonance to the most basic harmonic material.
-- "A dissonance must resolve at once." Usually true in traditional writing, but in Impressionism and jazz a dissonance can linger or even serve as an endpoint.
-- "Consonance depends only on the interval." Register, dynamics and orchestration all matter — a perfect consonance in the low register can easily turn to mud.
+- Consonance is not a synonym for beauty, nor dissonance for ugliness: these describe sound relationships and stylistic use.
+- A perfect fourth is a perfect interval but is often treated as dissonant against the bass; “perfect” does not guarantee stability in every chord.
+- Resolution depends on metre, bass, voice leading and style, rather than always occurring immediately.
+- Keep timbre, dynamic and register comparable when listening, so orchestration differences are not mistaken for interval differences.
 :::

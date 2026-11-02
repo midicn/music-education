@@ -4,9 +4,11 @@ site: theo
 cat: T3
 title: 和声小调
 title_en: Harmonic Minor Scale
-summary: 自然小调升第七级——只为把导音找回来，代价是增二度
-summary_en: Natural minor with a raised seventh — restoring the leading tone at the price of an augmented second
+summary: 自然小调升高第七级，第六至第七级之间形成增二度
+summary_en: Natural minor with a raised seventh, creating an augmented second between degrees six and seven
 level: standard
+example_mode: constructed
+example_basis: C-D-E♭-F-G-A♭-B-C中，第六至第七级为A♭-B增二度。
 tags: [乐理, 音阶, 小调]
 tags_en: [theory, scale, minor]
 alias: [和声小调, harmonic minor]
@@ -17,19 +19,16 @@ links:
   - "[[concept:augmented-diminished]]"
   - "[[concept:cadence]]"
   - "[[concept:triad]]"
-instances:
-  - giantmidi-006222 | 音阶练习可按需弹出和声小调，是把第 6–7 级之间那个增二度听清楚的最直接方式 | Scale exercises play the harmonic minor directly — the clearest way to hear the augmented second between steps 6 and 7
-  - atepp-000318 | a 小调奏鸣曲：属和弦里出现的升七级音正是和声小调升上去的那一个 | A sonata in A minor — the raised seventh appearing in dominant harmony is exactly the note harmonic minor raises
-  - atepp-001114 | g 小调叙事曲：小调作品里属—主关系之所以能成立，靠的就是这一处升高 | A ballade in G minor — the dominant-to-tonic relation in minor keys depends on that one raised degree
+instances: []
 sources:
+  - "https://musictheory.pugetsound.edu/mt21c/DiatonicChordsInMinor.html"
   - 和声小调 = 自然小调升第 7 级；升 7 级用于属功能，属乐理通则
   - 由此产生的第 6–7 级增二度是小调写作的常见技术问题，为通行和声学表述
-updated: 2026-09-23
+updated: 2026-11-02
 ---
 
 ::: zh
-和声小调是一次**功能性的修补**：自然小调的属和弦是小三和弦，没有导音，
-"属 → 主"的引力太弱，和声因此立不住。补法很简单 —— **把第 7 级升上去**。
+和声小调在自然小调的基础上升高第 7 级，使第 5 级三和弦从小三变成大三，并产生导音。它常用于需要较明确属—主收束的小调片段；自然小调本身也能组织完整的音乐。
 
 > 自然小调（C）：C D E♭ F G A♭ **B♭**
 > 和声小调（C）：C D E♭ F G A♭ **B**  ← 只动这一个音
@@ -108,9 +107,7 @@ updated: 2026-09-23
 :::
 
 ::: en
-Harmonic minor is a **functional repair**. In natural minor the dominant chord is a minor triad with no leading
-tone, so its pull to the tonic is weak and the harmony cannot stand. The fix is simple —
-**raise the seventh degree**.
+Harmonic minor raises degree 7 of natural minor, turning its degree-5 triad from minor to major and supplying a leading tone. It is common in minor-key passages requiring a clear dominant–tonic cadence; natural minor can also support complete musical structures.
 
 > natural minor (C): C D E♭ F G A♭ **B♭**
 > harmonic minor (C): C D E♭ F G A♭ **B**  ← one note moves

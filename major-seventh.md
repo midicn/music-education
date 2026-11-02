@@ -4,9 +4,11 @@ site: theo
 cat: T4
 title: 大七和弦
 title_en: Major Seventh
-summary: 大三和弦加大七度——七音只比主音低半个音，所以最尖锐
-summary_en: A major triad plus a major seventh — the seventh sits a semitone below the octave, which makes it the sharpest
+summary: 大三和弦加大七度，大调第一、四级与自然小调第三、六级可自然形成
+summary_en: A major triad plus a major seventh, diatonic on I and IV in major and III and VI in natural minor
 level: standard
+example_mode: constructed
+example_basis: C大七和弦以C-E-G-B构成，根音到七音为十一个半音。
 tags: [乐理, 和弦, 和声]
 tags_en: [theory, chord, harmony]
 alias: [大七和弦, major seventh, maj7]
@@ -16,14 +18,13 @@ links:
   - "[[concept:dominant-seventh]]"
   - "[[concept:minor-seventh]]"
   - "[[concept:half-diminished-seventh]]"
-instances:
-  - atepp-000195 | 德彪西《月光》：大七度与九度被当作持续的色彩而非待解决的紧张，可听它在另一套语汇里的用法 | Debussy's Clair de lune — major sevenths and ninths used as sustained colour rather than tension, the chord in another vocabulary
-  - giantmidi-006222 | 琶音练习可弹出大七和弦琶音，用于听七音紧贴八度的位置 | Scale exercises can sound a major-seventh arpeggio, making the seventh's closeness to the octave audible
-  - cyberhymnal-000695 | 管风琴圣咏作对照：传统和声里大七和弦罕见，与上面的用法形成鲜明差异 | An organ hymn as a control — the major seventh is rare in traditional harmony, contrasting sharply with the above
+instances: []
 sources:
+  - "https://musictheory.pugetsound.edu/mt21c/DiatonicChordsInMinor.html"
+  - "https://hybrid-pedagogy.github.io/openmusictheory/triads.html"
   - 大七和弦 = 大三和弦 + 大七度；根音到七音为 11 个半音，属和声学通则
   - 大七和弦在 20 世纪和声与爵士中成为稳定的色彩和弦，为通行表述
-updated: 2026-09-24
+updated: 2026-11-02
 ---
 
 ::: zh
@@ -47,8 +48,7 @@ updated: 2026-09-24
 
 ## 它出现的位置
 
-大调音阶上叠三度，**第 1 级与第 4 级是自然的大七和弦**（Imaj7 / IVmaj7）。
-小调里不自然出现，需要升第 3 级或升第 6 级。
+大调第 1、4 级自然产生大七和弦（Imaj7、IVmaj7）；自然小调的第 3、6 级也会产生。以 A 自然小调为例，IIImaj7 为 C–E–G–B，VImaj7 为 F–A–C–E，都不需要变化音。
 
 在传统和声里它很少作为目标使用；到了 20 世纪，它变成了稳定的色彩和弦 ——
 爵士与城市流行音乐里，大七和弦常常是句子的终点，而不需要解决。
@@ -104,7 +104,7 @@ updated: 2026-09-24
 
 - 「大七和属七只差一个音，差不多」 → 七音差半个音，紧张度完全不同：小七度柔和、大七度尖锐。
 - 「大七和弦必须解决」 → 传统和声里通常如此；爵士与流行里它是稳定的终点。
-- 「大七和弦只在大调里有」 → 大调第 1、4 级自然产生；小调里需要变化音。
+- 「大七和弦只在大调里有」 → 大调第 1、4 级，以及自然小调第 3、6 级均自然产生。
 - 「带"大"字所以比属七更"强"」 → "大七"指的是七度的大小（大七度），与和弦的强弱或功能无关。
 :::
 
@@ -129,8 +129,7 @@ semitone short. That almost-there suspension is the specific edge of a major sev
 
 ## Where it appears
 
-Stacking thirds on a major scale produces natural major seventh chords on **degrees 1 and 4** (Imaj7, IVmaj7).
-Minor keys do not produce it without chromatic alteration.
+Major seventh chords arise on degrees 1 and 4 in major, and on degrees 3 and 6 in natural minor. In A natural minor, IIImaj7 is C–E–G–B and VImaj7 is F–A–C–E; neither needs an accidental.
 
 In traditional harmony it is rarely a destination. In the twentieth century it became a **stable colour chord**:
 in jazz and city pop a major seventh is often the end of a phrase, needing no resolution. A textbook case of
@@ -186,6 +185,6 @@ Hear the almost-arriving-and-stopping quality, then compare it with the dominant
 
 - "Major and dominant sevenths differ by one note, so they are alike." The seventh differs by a semitone and the tension is completely different — soft for the minor seventh, sharp for the major.
 - "A major seventh must resolve." Usually true traditionally; in jazz and pop it is a stable endpoint.
-- "Major sevenths only exist in major keys." They arise naturally on degrees 1 and 4 of a major scale; minor keys need accidentals.
+- "Major sevenths only exist in major keys." They arise naturally on degrees 1 and 4 in major and degrees 3 and 6 in natural minor.
 - "The word major makes it 'stronger' than a dominant seventh." "Major seventh" names the size of the seventh, not the chord's strength or function.
 :::

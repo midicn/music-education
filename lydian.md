@@ -4,8 +4,8 @@ site: theo
 cat: T3
 title: 利底亚调式
 title_en: Lydian Mode
-summary: 大调升第四级——最"悬浮"的一个调式，主音上方是个增四度
-summary_en: Major with a raised fourth — the most suspended of the modes, with a tritone sitting above the tonic
+summary: 同主音大调升高第四级，主音与第四级构成增四度
+summary_en: Parallel major with a raised fourth, an augmented fourth above the tonic
 level: standard
 tags: [乐理, 调式, 教会调式]
 tags_en: [theory, mode, church modes]
@@ -21,21 +21,21 @@ instances:
   - giantmidi-008074 | 另一首标题点明利底亚的前奏曲，可与上一条对照不同的织体 | Another prelude whose title names Lydian — a different texture for comparison
   - thesession-007687 | 曲名含 Lydian 的传统曲调，用于对照民间语境下的同一调式 | A traditional tune whose title carries Lydian — the same mode in a folk setting
 sources:
+  - "https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/"
   - 利底亚调式 = 大调音阶升第 4 级；亦等于大调音阶自第 4 级起的排列，属乐理通则
   - 主音上方为增四度、因而缺乏下属方向的稳定支撑，为通行理论表述
-updated: 2026-09-23
+updated: 2026-11-02
 ---
 
 ::: zh
-利底亚是六个调式里**唯一比大调更亮**的一个，也是唯一"悬浮"的一个：**大调，把第 4 级升上去**。
+利底亚调式可用同主音大调作参照：把第 4 级升高半音，其余音不变。升四级常形成明亮或悬浮的色彩，具体听感仍取决于旋律、和声与配器。
 
 > C 大调：C D E **F** G A B
 > 利底亚（C）：C D E **F♯** G A B
 
 升起的第 4 级带来两个后果：
 
-1. 主音到第 4 级变成增四度（C–F♯，六个半音）。这是所有音阶里唯一以三全音作为特征音的
-   形态 —— 难怪它听起来不安定（见 [[concept:augmented-diminished|增音程与减音程]]）。
+1. 主音到第 4 级变成增四度（C–F♯，六个半音）。这个音程是利底亚与同主音大调的显著差别（见 [[concept:augmented-diminished|增音程与减音程]]）。
 2. 失去了下属方向的支撑。大调里第 4 级是下属音，是主音的"下方支点"；升上去之后这支点消失了。
 
 ## 结构
@@ -49,8 +49,7 @@ updated: 2026-09-23
 |---|---|---|---|---|---|---|---|
 | 相对大调 | 同 | 同 | 同 | **升** | 同 | 同 | 同 |
 
-特征音是第 4 级（增四度）。与 [[concept:mixolydian|混合利底亚]] 只差一处：第 4 级是升的还是不动的？
-升的是利底亚，不动而第 7 级降的是混合利底亚。
+以 C 为主音：利底亚用 F♯、B，混合利底亚用 F、B♭，两者相差第 4、7 两级。利底亚只比同主音大调升高第 4 级，不是只比混合利底亚升高一级。
 
 ## 图示：升起的第四级
 
@@ -102,16 +101,14 @@ updated: 2026-09-23
 :::
 
 ::: en
-Lydian is the only one of the six modes that is **brighter than major**, and the only one that hovers:
-**major with a raised fourth.**
+Lydian has the notes of parallel major with degree 4 raised a semitone. This raised fourth often contributes a bright or suspended colour, but melody, harmony and scoring affect the result.
 
 > C major: C D E **F** G A B
 > Lydian (C): C D E **F♯** G A B
 
 The raised fourth has two consequences:
 
-1. The tonic to the fourth becomes a tritone (C–F♯, six semitones). It is the only scale whose
-   characteristic note is that interval — no wonder it sounds unsettled (see
+1. The tonic to the fourth becomes a tritone (C–F♯, six semitones). This interval distinguishes Lydian from parallel major (see
    [[concept:augmented-diminished|augmented and diminished]]).
 2. The subdominant support disappears. In major, the fourth degree is the lower prop under the tonic; raise
    it and the prop is gone.
@@ -127,9 +124,7 @@ The raised fourth has two consequences:
 |---|---|---|---|---|---|---|---|
 | vs. major | = | = | = | **raised** | = | = | = |
 
-The characteristic note is the fourth (a tritone above the tonic). Its only difference from
-[[concept:mixolydian|Mixolydian]] is one thing: is the fourth raised, or untouched? Raised means Lydian;
-untouched with a lowered seventh means Mixolydian.
+With C as tonic, Lydian uses F♯ and B, while Mixolydian uses F and B♭: degrees 4 and 7 both differ. The one-note comparison is with parallel major, whose fourth is raised to obtain Lydian.
 
 ## Diagram: the raised fourth
 

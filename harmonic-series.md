@@ -4,8 +4,8 @@ site: theo
 cat: T1
 title: 泛音列
 title_en: Harmonic Series
-summary: 一个音不是一个频率，而是一串整数倍频率的叠加
-summary_en: A single tone is not one frequency but a stack of integer multiples of one
+summary: 基频整数倍构成理想谐波列，可用来比较音程比例与音色中的分音
+summary_en: Integer multiples of a fundamental form an ideal harmonic series used to compare interval ratios and spectral partials
 level: core
 tags: [乐理, 声学, 基础]
 tags_en: [theory, acoustics, basics]
@@ -23,19 +23,19 @@ instances:
   - mutopia-000049 | 《绿袖子》加固定低音与变奏：变奏段把和弦音逐个拆出来弹，而和弦音正是同一条泛音列的第 4、5、6 分音 | Greensleeves to a Ground with Division — the divisions pick chord tones apart one by one, and those tones are partials 4, 5 and 6 of one series
   - giantmidi-006222 | 音阶与琶音练习：琶音依次弹出和弦音，而和弦音本身来自同一条泛音列的第 4、5、6 分音 | Scale and arpeggio exercises — an arpeggio spells out chord tones, and those tones are partials 4, 5 and 6 of one series
 sources:
+  - "https://www.phys.unsw.edu.au/jw/inharmonic-resonances.html"
+  - "https://phys.unsw.edu.au/jw/harmonics.html"
   - 泛音列的整数倍频率关系、前几个分音的音高、及 4:5:6 与大三和弦的对应，属音乐声学与和声学通则
   - 第七分音与十二平均律无完全对应，为已知事实
-updated: 2026-09-23
+updated: 2026-11-02
 ---
 
 ::: zh
-很少有一条规律能同时解释这么多事。泛音列就是那条规律：它同时说清了八度为什么最协和、
-五度为什么次之、大三和弦为什么是"最稳的"和弦，以及同一音高由不同乐器发出为什么听起来不同。
+泛音列通常指基频整数倍构成的谐波列。它能说明八度、纯五度与纯律大三和弦的频率比例，也有助于分析音色；但不能单凭它给所有和弦的稳定程度排序。
 
 ## 一个音里藏着什么
 
-弹下一个音，耳朵以为听到的是"一个音"。实际发声的是一整组频率：
-一个最低的**基音**，加上一堆频率是基音整数倍的**分音**。
+理想谐波音可分解为基频 f₀、2f₀、3f₀ 等分音。分音是频谱成分的总称，只有位于整数倍的分音才叫谐波；钟、鼓和真实钢琴弦的某些分音会偏离整数倍。纯正弦波则只有一个频率，不能说所有声音都必有完整的一列。
 
 | 分音序号 | 频率 | 相对 C3 的音高 | 音名 |
 |---|---|---|---|
@@ -48,10 +48,9 @@ updated: 2026-09-23
 | 7 | 7× | 两个八度 + 小七度附近 | B♭5 |
 | 8 | 8× | 三个八度 | C6 |
 
-这组音是**算出来的**，不是选出来的。只要基音定了，上面的分音一个不多一个不少。
+表中列的是理想频率位置；真实声音中各分音的强弱与是否明显可闻并不相同。分音序号包含基音：第 1 分音是基音，第 2 分音也是第 1 泛音。
 
-> 第七分音与十二平均律的任何键都不完全重合。习惯上把它记成 B♭，但它比平均律里的 B♭ 低。
-> 这个"低一点"正是泛音列与平均律之间张力的第一个显形处。
+> 以八度为基准，第 3 分音比十二平均律的 G 高约 1.96 音分，第 5 分音比 E 低约 13.69 音分，第 7 分音比 B♭ 低约 31.17 音分。差异并不是到第七分音才出现。
 
 ## 图示：分音的比例与音高
 
@@ -98,19 +97,16 @@ updated: 2026-09-23
 **一、八度为什么最协和。** 第 2、4、8 分音全是同名音。两个相差八度的音，重合的分音最多，
 所以听起来像"同一个音"。详见 [[concept:octave|八度]]。
 
-二、纯五度为什么排第二。 3:2 是最早出现非八度重合的比例（第 3 分音与第 2 分音）。
-四度 4:3 紧随其后。频率比越简单，听感越"空"，这就是 [[concept:perfect-interval|纯音程]] 之所以"纯"的来历。
+二、纯五度的比例。第 3 与第 2 分音是 3:2，纯四度为 4:3。这些是纯律的简单比值；“纯音程”是乐理中的音程类别名称，不等于所有实际演奏都采用这些精确频率。
 
-三、大三和弦为什么最稳。 第 4、5、6 分音正好是一个大三度叠小三度的结构，也就是 C–E–G。
-它不是"被规定成大和弦"，而是它本来就在泛音列里。这一层是 [[concept:triad|三和弦]] 与整个和声学的起点。
+三、纯律大三和弦。第 4、5、6 分音形成 4:5:6，以 C 为根音可近似记作 C–E–G；其中大三度为 5:4，小三度为 6:5。平均律的 C–E–G 接近这个结构，却不与其频率完全相同；和弦在音乐中是否稳定还取决于调性与低音。
 
 四、音色从哪来。 分音各自有强有弱。基音强、高次分音弱，声音就"圆"；高次分音突出，声音就"亮"或"尖"。
 各次分音在开头一瞬间如何变化，决定了乐器听起来的"起音"。这就是 [[concept:timbre|音色]] 的物理底层。
 
 ## 听一听：把泛音列逐个点出来
 
-下面这串音不是一个音阶，而是同一条泛音列的不同分音（用十二平均律近似演奏）。
-第 5 个音开始已经不完全对应真分音，听个结构即可。
+试听把 C3、C4、G4、C5、E5、G5、B♭5、C6 依次播放，用十二平均律音高近似前八个分音。八度能精确对齐；第 3、5、6、7 分音等已有偏差，其中第 7 分音的差异较明显。
 
 ```audiolab
 {"type":"scale","notes":["C3","C4","G4","C5","E5","G5","A#5","C6"],"label":"C3 的前 8 个分音","label_en":"First 8 partials of C3","hint":"点「上行」听这一串跳着走的音；点「一起响」则接近一个明亮音色的瞬间","hint_en":"Try Up for the leapfrogging series; All together is close to one bright timbre","gap":0.34,"dur":0.32}
@@ -118,40 +114,33 @@ updated: 2026-09-23
 
 ## 常见误解
 
-- 「泛音是很高的、听不见的音」 → 它一直在响，而且很大一部分在可听范围内。听不见的是超过听觉上限的那部分。
-- 「音色取决于基音」 → 基音只决定音高。音色几乎完全由分音的强弱分布决定。
-- 「泛音列是乐理规定出来的」 → 它是振动的物理结果，先有它，后有乐理。乐理只是把它总结成了规则。
-- 「第七分音就是 B♭」 → 记成 B♭ 是记谱上的妥协，它的实际频率比 B♭ 低。这也是键盘调律需要在两端做微调的原因之一。
-- 「钢琴每个音都严格按平均律发声」 → 实际调律会在高低音区做拉伸，因为要把泛音之间的一致性也算进去。
+- 泛音不等于听不见：可听范围内的分音常融合成一个音色，也可通过演奏或滤波突出。
+- 音色不只由分音静态强弱决定，还与起音、衰减、噪声和时间变化有关。
+- 钢琴调律的拉伸主要要考虑弦刚度造成的非谐性，不是为了修正第七分音与 B♭ 的差异。
+- 理想谐波列是一个模型；真实声音可以缺少某些强分音，也可以含有非整数倍分音。
 :::
 
 ::: en
-Few single regularities explain as much at once. The harmonic series does: it accounts for why the octave
-is the most consonant interval, why the fifth comes next, why the major triad is the most stable chord, and
-why one pitch sounds different on different instruments.
+The harmonic series consists of integer multiples of a fundamental. It explains the frequency ratios of octaves, pure fifths and just major triads and helps analyse timbre. It does not by itself rank the stability of every chord.
 
 ## What is hidden inside one tone
 
-Strike a note and the ear believes it hears "one note". What actually sounds is a whole set of frequencies:
-a lowest **fundamental**, plus a stack of **partials** at whole-number multiples of it.
+An ideal harmonic tone contains components at f₀, 2f₀, 3f₀ and so on. Partial is the general term for a spectral component; a harmonic is a partial at an integer multiple of the fundamental. Bells, drums and real piano strings can have inharmonic partials. A pure sine wave has only one frequency, so not every sound contains a complete series.
 
-| Partial | Frequency | Pitch relative to C4 | Note name |
+| Partial | Frequency | Pitch relative to C3 | Approximate note name |
 |---|---|---|---|
-| 1 | 1x | the fundamental | C4 |
-| 2 | 2x | one octave up | C5 |
-| 3 | 3x | octave + perfect fifth | G5 |
-| 4 | 4x | two octaves up | C6 |
-| 5 | 5x | two octaves + major third | E6 |
-| 6 | 6x | two octaves + perfect fifth | G6 |
-| 7 | 7x | near two octaves + minor seventh | B♭6 |
-| 8 | 8x | three octaves up | C7 |
+| 1 | 1x | fundamental | C3 |
+| 2 | 2x | octave | C4 |
+| 3 | 3x | octave + pure fifth | G4 |
+| 4 | 4x | two octaves | C5 |
+| 5 | 5x | two octaves + just major third | E5 |
+| 6 | 6x | two octaves + pure fifth | G5 |
+| 7 | 7x | near two octaves + minor seventh | B♭5 |
+| 8 | 8x | three octaves | C6 |
 
-These pitches are **calculated**, not chosen. Once the fundamental is fixed, the partials above it are exactly
-what they are — no more, no fewer.
+The table gives ideal frequency positions, not equal prominence in every real sound. Partials differ in strength and audibility. Partial numbering includes the fundamental: partial 1 is the fundamental and partial 2 is the first overtone.
 
-> Partial 7 does not coincide with any key of twelve-tone equal temperament. Convention writes it as B♭, but it
-> sits lower than the tempered B♭. That small discrepancy is the first visible tension between the series and
-> the keyboard.
+> With the octave aligned, partial 3 is about 1.96 cents above equal-tempered G, partial 5 about 13.69 cents below E, and partial 7 about 31.17 cents below B♭. The discrepancy does not begin only at partial 7.
 
 ## Diagram: the ratios and pitches of the partials
 
@@ -198,13 +187,9 @@ what they are — no more, no fewer.
 **One: why the octave is the most consonant.** Partials 2, 4 and 8 all carry the same note name. Two tones an
 octave apart share the most partials, so they sound like "one note". See [[concept:octave|octave]].
 
-Two: why the fifth comes second. The ratio 3:2 is the first non-octave overlap to appear (partial 3 against
-partial 2), with the fourth at 4:3 close behind. The simpler the ratio, the emptier the sound — which is where
-[[concept:perfect-interval|perfect intervals]] get their name.
+Two: the fifth’s ratio. Partials 3 and 2 form 3:2, and a pure fourth is 4:3. These are simple just ratios. “Perfect interval” is a music-theoretical category, not a guarantee that every performance uses those exact frequencies.
 
-Three: why the major triad is the most stable. Partials 4, 5 and 6 already form a major third stacked under
-a minor third: C, E, G. The major triad was not decreed by rule; it was in the series all along. This is
-where [[concept:triad|triads]] and all of harmony begin.
+Three: the just major triad. Partials 4, 5 and 6 form 4:5:6, approximately notated C–E–G for a C root. The major third is 5:4 and the minor third 6:5. Equal-tempered C–E–G approximates rather than exactly reproduces these frequencies; tonal context and bass still determine harmonic stability.
 
 Four: where timbre comes from. Partials differ in strength. A strong fundamental with weak upper partials
 sounds round; prominent upper partials sound bright or piercing. How the partials behave in the first
@@ -212,8 +197,7 @@ instant decides the instrument's attack. That is the physical floor under [[conc
 
 ## Listen: picking out the partials
 
-The row below is not a scale but different partials of one series, approximated by equal temperament.
-From the fifth tone on the match is no longer exact — listen for the shape.
+The demonstration plays C3, C4, G4, C5, E5, G5, B♭5 and C6 as equal-tempered approximations to the first eight partials. Octaves align exactly; partials 3, 5, 6 and 7 already differ, with partial 7 showing a particularly noticeable discrepancy.
 
 ```audiolab
 {"type":"scale","notes":["C3","C4","G4","C5","E5","G5","A#5","C6"],"label":"C3 的前 8 个分音","label_en":"First 8 partials of C3","hint":"点「上行」听这一串跳着走的音；点「一起响」则接近一个明亮音色的瞬间","hint_en":"Try Up for the leapfrogging series; All together is close to one bright timbre","gap":0.34,"dur":0.32}
@@ -221,9 +205,8 @@ From the fifth tone on the match is no longer exact — listen for the shape.
 
 ## Common misconceptions
 
-- "Overtones are high, inaudible tones." They sound all the time, and a large part of them lies inside the audible range. Only the portion above the hearing limit is inaudible.
-- "Timbre depends on the fundamental." The fundamental sets the pitch. Timbre is almost entirely determined by how strong each partial is.
-- "The harmonic series was invented by music theory." It is a physical consequence of vibration. It came first; theory merely wrote it down.
-- "Partial 7 is just B♭." Writing it as B♭ is a notational compromise; its actual frequency is lower. This is one reason keyboard tuning is stretched at both ends.
-- "Every piano note sounds strictly in equal temperament." Real tuning stretches the extremes, because agreement between partials has to be factored in too.
+- Overtones are not inherently inaudible: audible partials often fuse into one timbre and can be highlighted by technique or filtering.
+- Timbre depends on attack, decay, noise and changes over time as well as the static strengths of partials.
+- Piano stretch tuning principally accounts for string-stiffness inharmonicity, not for the difference between partial 7 and B♭.
+- An ideal harmonic series is a model; real sounds can have weak or missing harmonics and non-integer partials.
 :::

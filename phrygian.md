@@ -4,8 +4,8 @@ site: theo
 cat: T3
 title: 弗里吉亚调式
 title_en: Phrygian Mode
-summary: 自然小调降第二级——主音上方就是一个半音，听感最"异域"
-summary_en: Natural minor with a lowered second — a semitone sits right above the tonic, the most "exotic" colour of the modes
+summary: 自然小调降低第二级，主音与上方第二级相隔半音
+summary_en: Natural minor with a lowered second, placing a semitone directly above the tonic
 level: standard
 tags: [乐理, 调式, 教会调式]
 tags_en: [theory, mode, church modes]
@@ -21,9 +21,10 @@ instances:
   - thesession-013800 | 曲名点明弗里吉亚的传统曲调，可对照民间语境里的同一调式 | A traditional tune whose title names Phrygian — the same mode in a folk context
   - thesession-021209 | 另一首曲名点明弗里吉亚的曲调，用于与上两首横向对照 | A further tune named for Phrygian, for comparing the three side by side
 sources:
+  - "https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/"
   - 弗里吉亚调式 = 自然小调降第 2 级；亦等于大调音阶自第 3 级起的排列，属乐理通则
   - 弗里吉亚在西班牙、巴尔干与弗拉门戈音乐中常见，为民族音乐学通行表述
-updated: 2026-09-23
+updated: 2026-11-02
 ---
 
 ::: zh
@@ -47,8 +48,7 @@ updated: 2026-09-23
 |---|---|---|---|---|---|---|---|
 | 相对大调 | 同 | 降 | 降 | 同 | 同 | 降 | 降 |
 
-特征音是**第 2 级**（小二度）。它与 [[concept:dorian|多里亚]] 的唯一区别就在这一处：
-第 2 级是小的还是大的？小的是弗里吉亚。
+与同主音的多里亚相比，弗里吉亚有两处不同：第 2 级和第 6 级都低半音。C 多里亚是 C D E♭ F G A B♭；C 弗里吉亚是 C D♭ E♭ F G A♭ B♭。只比较第 2 级时，应以自然小调作参照。
 
 ## 图示：主音上方的半音
 
@@ -123,8 +123,7 @@ and flamenco music lean on it heavily, which is why it is often called the Spani
 |---|---|---|---|---|---|---|---|
 | vs. major | = | lowered | lowered | = | = | lowered | lowered |
 
-The characteristic note is the **second**. Its only difference from [[concept:dorian|Dorian]] is right there:
-is the second minor or major? Minor means Phrygian.
+Compared with parallel Dorian, Phrygian lowers both degrees 2 and 6. C Dorian is C D E♭ F G A B♭; C Phrygian is C D♭ E♭ F G A♭ B♭. The one-note comparison at degree 2 is with natural minor, not Dorian.
 
 ## Diagram: a semitone above the tonic
 

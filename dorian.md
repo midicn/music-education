@@ -4,8 +4,8 @@ site: theo
 cat: T3
 title: 多里亚调式
 title_en: Dorian Mode
-summary: 自然小调升第六级——小调的底色，却比小调明亮一点
-summary_en: Natural minor with a raised sixth — a minor colour, one shade brighter
+summary: 同主音自然小调升高第六级，其余音级不变
+summary_en: Parallel natural minor with its sixth raised and the other degrees unchanged
 level: standard
 tags: [乐理, 调式, 教会调式]
 tags_en: [theory, mode, church modes]
@@ -21,9 +21,10 @@ instances:
   - norbeck-001428 | 曲名含 Dorian，可作为民间曲调里同一调式的对照材料 | The title carries "Dorian" — useful material for comparing the same mode in a folk setting
   - thesession-010338 | 同样是曲名点明多里亚的传统曲调，与上面两首可作三种语境下的对照 | Another traditional tune whose title names Dorian, a third context alongside the two above
 sources:
+  - "https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/"
   - 多里亚调式 = 自然小调升第 6 级；亦等于大调音阶自第 2 级起的排列，属乐理通则
   - 多里亚为教会调式之一，中世纪理论与民间音乐中均常见，为通行表述
-updated: 2026-09-23
+updated: 2026-11-02
 ---
 
 ::: zh
@@ -42,8 +43,7 @@ updated: 2026-09-23
 | 自然小调 | 第 6 级升半音 | 多里亚 |
 | 大调音阶 | 从第 2 级起排列 | 同样是多里亚 |
 
-后一条很重要：**在大调音阶里从第 2 级起弹到下一个第 2 级，就是多里亚**。
-六个教会调式全部可以用这个方式得到（见 [[concept:scale|音阶]] 的"挑选与排列"）。
+把 C 大调的音从 D 排到下一个 D，可列出 D 多里亚的音。但要让旋律听成 D 多里亚，还需用乐句落点、低音或持续音建立 D 的主音地位；仅从 D 开始弹，并不会自动改变调式。现代常用的自然调式有七种，历史教会调式的分类另有语境。
 
 | 级数 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---|---|---|---|---|---|---|
@@ -104,7 +104,7 @@ updated: 2026-09-23
 ## 常见误解
 
 - 「多里亚就是小调」 → 差在第 6 级。多里亚的第 6 级是大六度，自然小调是小六度。
-- 「六个教会调式是六条不同的音阶」 → 它们都能从同一条大调音阶的不同级上起，只是主音换人。
+- 「调式只是从另一个音开始弹」 → 排列可以说明音阶结构，音乐仍要建立新的主音。
 - 「调式是古代的东西，现代不用」 → 民谣、摇滚、爵士里大量使用多里亚，因为它既暗又不压抑。
 - 「多里亚有一个固定的调号」 → 调号按主音决定（C 多里亚用 B♭ 大调的调号），不是每条音阶配一套专属符号。
 :::
@@ -125,9 +125,7 @@ That is why Dorian sounds neither sad nor cheerful, but open and level-headed.
 | natural minor | raise the 6th | Dorian |
 | major scale | start on the 2nd degree | also Dorian |
 
-That second line matters: **play a major scale from its 2nd degree to the next 2nd and you have Dorian.**
-All six church modes can be produced the same way (see the selection-and-ordering section of
-[[concept:scale|scale]]).
+Arranging the notes of C major from D to the next D gives the notes of D Dorian. Hearing D as tonic also depends on phrase endings, bass or a drone; beginning a scale on D alone does not establish the mode. Modern diatonic theory commonly uses seven modes; historical church-mode classifications have a different context.
 
 | Degree | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---|---|---|---|---|---|---|
@@ -188,7 +186,7 @@ Hear Dorian (sixth degree A), then natural minor (A♭). One note apart, the dif
 ## Common misconceptions
 
 - "Dorian is just minor." The sixth degree differs: major in Dorian, minor in natural minor.
-- "The six church modes are six different scales." They all come from one major scale started on different degrees; only the tonic changes.
+- "A mode is just a scale started on another note." Rotation explains its note pattern, but the music must establish the new tonic.
 - "Modes are ancient history." Folk, rock and jazz use Dorian heavily, precisely because it is dark without being heavy.
 - "Each mode has its own key signature." The signature follows the tonic (C Dorian uses B♭ major's signature). Modes do not get private symbols.
 :::

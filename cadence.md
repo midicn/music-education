@@ -4,8 +4,8 @@ site: theo
 cat: T5
 title: 终止式
 title_en: Cadence
-summary: 和声的标点符号——正格、变格、半终止、阻碍，四种收束方式
-summary_en: The punctuation of harmony — authentic, plagal, half and deceptive, four ways to close
+summary: 在乐句边界判断和声收束，区分正格、变格、半终止与阻碍终止
+summary_en: Harmonic closure at phrase boundaries, including authentic, plagal, half and deceptive cadences
 level: core
 tags: [乐理, 和声, 曲式]
 tags_en: [theory, harmony, form]
@@ -18,13 +18,15 @@ links:
   - "[[concept:melody]]"
   - "[[concept:sonata-form]]"
 instances:
-  - cyberhymnal-000695 | 管风琴圣咏：每一句都以终止式收尾，是"和声标点"最规范的样本 | An organ hymn — every phrase closes with a cadence, the most regular sample of harmonic punctuation
+  - cyberhymnal-000695 | 管风琴圣咏可用来比较句末收束；先判断具体和弦及旋律落点，不把每次停顿都当作同一种终止 | Use the organ hymn to compare phrase endings, identifying chords and melodic goals rather than assigning the same cadence to every pause
   - mutopia-000522 | 《欢乐颂》主题：前半句停在属和弦上（半终止），后半句才真正收束，句读由此分明 | The Ode to Joy theme pauses on the dominant halfway and only closes at the end, which is what marks the phrasing
   - atepp-000318 | a 小调奏鸣曲：乐章内部的句读几乎全靠终止式划分，可听它如何组织段落 | A sonata in A minor — the internal phrasing is almost entirely delimited by cadences
 sources:
+  - "https://hybrid-pedagogy.github.io/openmusictheory/triads.html"
+  - "https://musictheory.pugetsound.edu/mt21c/DiatonicChordsInMinor.html"
   - 四种终止式（正格 / 变格 / 半 / 阻碍）的构成与收束强度差异，属和声学通则
   - 终止式在曲式分析中用于划分乐句与乐段，为通行表述
-updated: 2026-09-24
+updated: 2026-11-02
 ---
 
 ::: zh
@@ -45,9 +47,7 @@ updated: 2026-09-24
 
 ## 正格终止为什么最强
 
-因为它是 [[concept:dominant-seventh|属七和弦]] 内部那个三全音的解决：
-**导音上行半个音、七音下行半个音**，两条线同时收进主和弦（见 [[concept:harmonic-function|和声功能]]）。
-其他三种终止都没有这种"双向夹紧"的动作。
+正格终止的核心是属和弦接主和弦，不要求属和弦一定带七音。C 大调中 G–B–D 接 C–E–G 已能形成 V–I；若用 G7，B 通常上行到 C，七音 F 通常下行到 E。c 小调中 F 可下行全音到 E♭。完全正格终止还要求两和弦为原位、旋律以主音结束；节奏和乐句位置也会影响收束感。
 
 ## 变格终止的听觉特点
 
@@ -62,7 +62,7 @@ V → vi 的效果是推迟：明明要落地，却转到了关系小调上。
 
 ## 终止式与曲式
 
-终止式的强度直接决定了段落级别：
+终止式有助于判断段落边界，但不能按强弱直接决定结构级别。还要结合旋律、节奏、织体与调性变化：
 
 | 终止强度 | 通常划分出的单位 |
 |---|---|
@@ -131,7 +131,7 @@ V → vi 的效果是推迟：明明要落地，却转到了关系小调上。
 
 ## 常见误解
 
-- 「终止式就是"结束"」 → 半终止完全不结束，反而制造期待。它是"标点"，不只是"句号"。
+- 「终止式就是"结束"」 → 半终止可结束一个乐句，同时保留继续进行的期待。它是"标点"，不只是"句号"。
 - 「变格终止是正格的弱化版」 → 更像另一种语气：庄严、松弛、有余韵，而不是"力度不够"。
 - 「阻碍终止是写错了」 → 它是有意的推迟手段，是扩大乐句的常用技术。
 - 「终止式只用于古典音乐」 → 流行音乐的"回到主和弦"与半终止（停在 V）同样可以用这套语言描述。
@@ -155,9 +155,7 @@ plagal); landing on the dominant suspends (half); landing elsewhere surprises (d
 
 ## Why the authentic cadence is strongest
 
-Because it resolves the tritone inside the [[concept:dominant-seventh|dominant seventh]]: **the leading tone
-rises a semitone and the seventh falls a semitone**, both lines closing into the tonic at once (see
-[[concept:harmonic-function|harmonic function]]). None of the other three has that two-way clamp.
+An authentic cadence moves from dominant to tonic; the dominant need not be a seventh chord. G–B–D to C–E–G already supplies V–I in C major. With G7, B normally rises to C and F descends to E; in C minor, F can descend a whole tone to E♭. A perfect authentic cadence additionally uses root-position chords and ends with the tonic in the melody; rhythm and phrase placement also affect closure.
 
 ## The sound of the plagal cadence
 
@@ -173,7 +171,7 @@ enlarging structure in [[concept:melody|melodic]] writing.
 
 ## Cadences and form
 
-The **strength** of a cadence fixes the level of the division it marks:
+Cadences help locate boundaries, but their strength does not by itself determine structural level. Melody, rhythm, texture and changes of key also matter:
 
 | Cadence strength | Unit it usually divides |
 |---|---|
@@ -242,7 +240,7 @@ In order: authentic (V→I, firmest), plagal (IV→I, softer), half (I→V, hang
 
 ## Common misconceptions
 
-- "A cadence means an ending." A half cadence does not end anything; it creates expectation. A cadence is punctuation, not only a full stop.
+- "A cadence means an ending." A half cadence can end a phrase while leaving an expectation of continuation. A cadence is punctuation, not only a full stop.
 - "The plagal cadence is a weaker authentic." It is more like a different tone of voice — solemn, relaxed, with afterglow — rather than insufficient force.
 - "A deceptive cadence is a mistake." It is a deliberate postponement device, commonly used to extend phrases.
 - "Cadences belong to classical music." A pop song returning to the tonic, or resting on V, can be described in exactly the same language.

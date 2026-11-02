@@ -4,9 +4,11 @@ site: theo
 cat: T4
 title: 大三和弦
 title_en: Major Triad
-summary: 大三度加小三度——调性里最稳的那个和弦
-summary_en: A major third under a minor third — the most stable chord in tonality
+summary: 原位密集排列为大三度加小三度，性质不因转位而改变
+summary_en: A major third beneath a minor third in close root position, retaining its quality when inverted
 level: standard
+example_mode: constructed
+example_basis: C大三和弦以C-E-G构成，根音上方为大三度和纯五度。
 tags: [乐理, 和弦, 和声]
 tags_en: [theory, chord, harmony]
 alias: [大三和弦, major triad]
@@ -17,13 +19,13 @@ links:
   - "[[concept:major-scale]]"
   - "[[concept:harmonic-function]]"
 instances:
-  - giantmidi-006222 | 琶音练习里的大三和弦琶音：三个音依次弹出，能听出它为什么"站得住" | Major-triad arpeggios in scale exercises — the three notes in turn, showing why the chord stands so firmly
-  - cyberhymnal-000695 | 管风琴圣咏：柱式排列的大三和弦是传统和声最常用的落脚点 | An organ hymn — block-voiced major triads, the commonest resting point in traditional harmony
-  - pdmx-000607 | 《小星星变奏曲》：主三和弦为大三和弦，全曲的稳定感来自它 | The Ah vous variations — the tonic triad is major, and the sense of stability comes from it
+  - pdmx-000607 | 莫扎特《Ah vous dirai-je maman》主题与变奏的MIDI，可比较同一主题在不同变奏中的和弦色彩 | MIDI of Mozart’s Ah vous dirai-je maman theme and variations, for comparing changes of chord colour across variants of one theme
 sources:
+  - "https://musictheory.pugetsound.edu/mt21c/DiatonicChordsInMinor.html"
+  - "https://hybrid-pedagogy.github.io/openmusictheory/triads.html"
   - 大三和弦 = 大三度 + 小三度，根音到五音为纯五度，属和声学通则
   - 大三和弦在主—属功能关系中的核心地位，为通行和声学表述
-updated: 2026-09-23
+updated: 2026-11-02
 ---
 
 ::: zh
@@ -39,7 +41,7 @@ updated: 2026-09-23
 | **含大三度** | 根音到三音是大三度，泛音列里第 4、5、6 分音正好就是这个结构（见 [[concept:harmonic-series|泛音列]]） |
 | **不含半音冲突** | 三个音之间是大三度与小三度，没有小二度或增四度那种强张力 |
 
-第三条最直观：把大三和弦的三个音排开，**找不到需要立刻解决的音**。这就是"稳"的技术含义。
+原位密集排列中没有半音并置，不等于没有和声倾向。和弦在调内的功能、低音与前后连接，仍会影响稳定程度。
 
 ## 它在哪里出现
 
@@ -47,7 +49,7 @@ updated: 2026-09-23
 这三级就是调性的骨架（主—下属—属），也是几乎所有古典作品的和声主干
 （见 [[concept:harmonic-function|和声功能]]）。
 
-自然小调里大三和弦较少但并非没有：III、VI、VII 级都是大三和弦 ——
+自然小调同样有三个大三和弦：III、VI、VII 级都是大三和弦 ——
 这也是小调作品里"忽然亮一下"的常见来源。
 
 ## 与[[concept:minor-triad|小三和弦]]的唯一差别
@@ -56,7 +58,7 @@ updated: 2026-09-23
 
 > 大三：C–E–G　　小三：C–E♭–G
 
-一个音，稳定感与明暗完全反转。这也说明：和弦的"性格"主要由三音决定，五音是骨架。
+三音降低半音改变和弦的性质；是否稳定还要看调性位置。C–E–G 在 C 大调中可作主和弦，在 F 大调中却可作属和弦，指向 F–A–C。
 
 ## 图示：一个音之差
 
@@ -115,8 +117,7 @@ It sounds stable for three verifiable reasons:
 | **It contains a major third** | Root to third is major, and partials 4, 5 and 6 of the harmonic series are exactly this shape (see [[concept:harmonic-series|harmonic series]]) |
 | **It contains no semitone clash** | The internal intervals are a major and a minor third — no minor second or tritone pulling for resolution |
 
-The third is the most tangible: spread the three notes out and **there is nothing that demands immediate
-resolution**. That is what "stable" means technically.
+A close-position root-position triad contains no adjacent semitone, but this does not remove harmonic direction. Its tonal function, bass and surrounding chords still affect stability.
 
 ## Where it appears
 
@@ -124,7 +125,7 @@ resolution**. That is what "stable" means technically.
 (tonic, subdominant, dominant) and the harmonic backbone of nearly all classical music
 (see [[concept:harmonic-function|harmonic function]]).
 
-Natural minor has fewer, but not none: degrees III, VI and VII are major triads — which is a common source of
+Natural minor also has three major triads: degrees III, VI and VII are major triads — which is a common source of
 those sudden brightenings in minor-key music.
 
 ## The one difference from a [[concept:minor-triad|minor triad]]
@@ -133,8 +134,7 @@ Lower the **third** by a semitone and you have a minor triad:
 
 > major: C–**E**–G　　 minor: C–E♭–G
 
-One note, and stability and brightness both invert. It also shows that **a chord's character rests mainly on its
-third**, while the fifth supplies the frame.
+Lowering the third changes chord quality; stability also depends on tonal position. C–E–G can be tonic in C major, but dominant in F major, leading to F–A–C.
 
 ## Diagram: one note apart
 

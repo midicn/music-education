@@ -4,9 +4,11 @@ site: theo
 cat: T4
 title: 半减七和弦
 title_en: Half-Diminished Seventh
-summary: 减三和弦加小七度——"减了一半"，因此比减七温和
-summary_en: A diminished triad plus a minor seventh — half diminished, and therefore milder than a full diminished seventh
+summary: 减三和弦加小七度，与减七和弦的七音相差半音
+summary_en: A diminished triad plus a minor seventh, one semitone above the seventh of a fully diminished chord
 level: standard
+example_mode: constructed
+example_basis: C半减七和弦以C-E♭-G♭-B♭构成，保留减五度与小七度。
 tags: [乐理, 和弦, 和声]
 tags_en: [theory, chord, harmony]
 alias: [半减七和弦, half diminished, 导七和弦, m7b5]
@@ -17,14 +19,12 @@ links:
   - "[[concept:diminished-triad]]"
   - "[[concept:minor-seventh]]"
   - "[[concept:scale-harmony]]"
-instances:
-  - giantmidi-006222 | 琶音练习可弹出半减七琶音，与减七对照可听出七音高半音带来的缓和 | Scale exercises can sound a half-diminished arpeggio; against a diminished seventh the calming semitone is clear
-  - atepp-000318 | a 小调奏鸣曲：小调第 2 级上的半减七和弦作下属功能，解决方向明确 | A sonata in A minor — the half-diminished seventh on degree 2 acts as a subdominant with a clear resolution
-  - mutopia-000280 | 巴赫二部创意曲第一首：半减七和弦出现在推进处，随即被平滑解决 | Bach's first two-part invention — half-diminished sevenths appear as the music drives forward and resolve smoothly
+instances: []
 sources:
+  - "https://hybrid-pedagogy.github.io/openmusictheory/triads.html"
   - 半减七和弦 = 减三和弦 + 小七度（三个音为小三度、小三度、大三度），属和声学通则
   - 大调 vii 级与小调 ii 级上自然产生半减七和弦，为通行和声学表述
-updated: 2026-09-24
+updated: 2026-11-02
 ---
 
 ::: zh
@@ -40,7 +40,7 @@ updated: 2026-09-24
 | **半减七** | 减三 | 小七度 | **1 个**（根音与五音） |
 | **减七** | 减三 | 减七度 | **2 个** |
 
-**一个三全音和两个三全音的差别，就是它比减七和弦"温和"的全部原因。**
+七音相差半音会改变和弦结构。比较时应保持相同根音、配器和音区；不能只按三全音个数判断哪个和弦更紧张，实际作用还取决于调性位置和声部进行。
 
 ## 它出没的位置
 
@@ -61,8 +61,7 @@ updated: 2026-09-24
 | 半减七 | C–E♭–G♭–**B♭** |
 | 减七 | C–E♭–G♭–**B𝄫** |
 
-听感差别不小：减七和弦"悬在空中"，半减七和弦则明显指向某个方向。
-这也说明一件重要的事：和弦的不稳定程度由内部三全音的数量决定。
+以 a 小调的 iiø7–V7–i 为例，B–D–F–A 接 E–G♯–B–D，再到 A–C–E。可追踪 F–E、A–G♯ 这样的级进，判断半减七和弦怎样为属和弦作准备。
 
 ## 图示：减一半与全减
 
@@ -106,7 +105,7 @@ updated: 2026-09-24
 - 「半减七就是减七」 → 七音差半个音，三全音数量差一个（1 个 vs 2 个），听感差别明显。
 - 「半减七和弦很罕见」 → 它在大调第 7 级、小调第 2 级上自然出现，是调内和弦之一。
 - 「m7♭5 和 ø7 是两种和弦」 → 同一和弦的两种写法：前者是流行写法，后者是爵士记法。
-- 「含减五度就一定极不稳定」 → 它比减七温和得多。不稳定程度与三全音的数量直接相关。
+- 「含减五度就一定极不稳定」 → 它比减七温和得多。应结合调性位置、配器和声部进行判断，不能仅数三全音。
 :::
 
 ::: en
@@ -123,7 +122,7 @@ ordinary minor seventh. The [[concept:diminished-seventh|diminished seventh]] is
 | **half-diminished** | diminished | minor seventh | **1** (root and fifth) |
 | **diminished seventh** | diminished | diminished seventh | **2** |
 
-**One tritone versus two is the entire reason it sounds milder.**
+The semitone difference in the seventh changes the chord structure. Compare the chords with the same root, scoring and register. Tritone count alone does not determine tension; tonal position and voice leading also matter.
 
 ## Where it lives
 
@@ -144,9 +143,7 @@ The two differ in one note — and it is the seventh, not the fifth:
 | half-diminished | C–E♭–G♭–**B♭** |
 | diminished seventh | C–E♭–G♭–**B𝄫** |
 
-The difference is audible: the diminished seventh hangs in the air, while the half-diminished one clearly
-points somewhere. It also makes a broader point: **how unstable a chord is depends on how many tritones it
-contains.**
+In the A-minor progression iiø7–V7–i, B–D–F–A moves to E–G♯–B–D and then A–C–E. Follow steps such as F–E and A–G♯ to hear how the half-diminished chord prepares the dominant.
 
 ## Diagram: half diminished versus fully diminished
 
@@ -190,5 +187,5 @@ Hear how it sounds dark yet directional, then compare it with the diminished sev
 - "Half-diminished is just the diminished seventh." The seventh differs by a semitone and so does the tritone count (one versus two); the heard difference is clear.
 - "Half-diminished chords are rare." They occur naturally on degree 7 in major and degree 2 in minor — they are diatonic chords.
 - "m7♭5 and ø7 are two different chords." Two spellings of one chord: the first is pop notation, the second jazz notation.
-- "Any chord with a diminished fifth is extremely unstable." It is far milder than the diminished seventh. Instability tracks the number of tritones.
+- "Any chord with a diminished fifth is extremely unstable." It is far milder than the diminished seventh. Tonal position, scoring and voice leading matter; counting tritones alone is insufficient.
 :::

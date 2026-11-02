@@ -4,9 +4,11 @@ site: theo
 cat: T3
 title: 八声音阶
 title_en: Octatonic Scale
-summary: 全音与半音交替——八个音，两个减七和弦叠起来
-summary_en: Whole and half steps alternating — eight notes, two diminished sevenths stacked
+summary: 全音与半音交替，每八度八音，可分为两个减七和弦音级集合
+summary_en: Eight alternating whole and half steps per octave, divisible into two diminished-seventh pitch-class sets
 level: standard
+example_mode: constructed
+example_basis: C-D-E♭-F-F♯-G♯-A-B构成八音，全音与半音交替后回到C。
 tags: [乐理, 音阶, 人工音阶]
 tags_en: [theory, scale, artificial]
 alias: [八声音阶, 减音阶, diminished scale]
@@ -16,14 +18,12 @@ links:
   - "[[concept:whole-tone]]"
   - "[[concept:chromatic]]"
   - "[[concept:triad]]"
-instances:
-  - giantmidi-006222 | 音阶练习可按需弹出八声音阶，用于听"全半交替"的基本形态 | Scale exercises play the octatonic directly — hear the alternating whole and half steps
-  - atepp-000082 | 斯克里亚宾晚期奏鸣曲：同期的和声语汇大量使用减七类结构，可与之对照 | A late Scriabin sonata — its harmonic vocabulary leans heavily on diminished-seventh structures, useful as a comparison
-  - pdmx-000607 | 大调主题可作对照：从它起交替取全音与半音，就能推出一条八声音阶 | A major-key theme as a control — take alternating whole and half steps from it and an octatonic emerges
+instances: []
 sources:
+  - "https://hybrid-pedagogy.github.io/openmusictheory/triads.html"
   - 八声音阶 = 全音与半音交替排列、每八度八个音，属乐理通则
   - 该音阶由两条减七和弦叠合而成、常见于俄罗斯乐派与爵士，为通行理论表述
-updated: 2026-09-23
+updated: 2026-11-02
 ---
 
 ::: zh
@@ -42,10 +42,7 @@ updated: 2026-09-23
 | 第 1、3、5、7 音（C E♭ F♯ A） | 减七和弦 |
 | 第 2、4、6、8 音（D F G♯ B） | 另一条减七和弦 |
 
-所以八声音阶也叫减音阶。它就是把两条减七和弦合起来，按高低排好。
-这也解释了它的两个特性。
-一是对称：每隔三个半音，结构就重复一次。
-二是没有主音：与 [[concept:whole-tone|全音音阶]]、[[concept:chromatic|半音阶]]一样，等距结构给不出中心。
+二是音阶的对称性：同一个音级集合可从几个音解释，不能仅靠排列确定中心。实际作品仍可用低音、时值、反复与和声建立中心。
 
 ## 只有三条
 
@@ -116,12 +113,7 @@ Take **every other note** of the octatonic and you get two **diminished seventh 
 | notes 1, 3, 5, 7 (C E♭ F♯ A) | a diminished seventh chord |
 | notes 2, 4, 6, 8 (D F G♯ B) | the other diminished seventh chord |
 
-So the octatonic is also called the diminished scale.
-It is two diminished sevenths combined and sorted by pitch.
-That explains two of its properties.
-It is symmetrical: the structure repeats every three semitones.
-And it has no tonic: like the [[concept:whole-tone|whole-tone]] and [[concept:chromatic|chromatic]] scales, an
-equidistant structure offers no centre.
+Its symmetry also permits several interpretations of the same pitch-class collection. The notes alone do not establish a unique centre, but a composition can create one through bass, duration, repetition and harmony.
 
 ## Only three of them
 

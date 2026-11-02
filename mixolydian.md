@@ -4,9 +4,11 @@ site: theo
 cat: T3
 title: 混合利底亚调式
 title_en: Mixolydian Mode
-summary: 大调降第七级——有大调的亮，却少了那股必须回家的力
-summary_en: Major with a lowered seventh — major brightness, but without that compulsion to go home
+summary: 同主音大调降低第七级，保留大三度与纯五度
+summary_en: Parallel major with a lowered seventh, retaining its major third and perfect fifth
 level: standard
+example_mode: constructed
+example_basis: C混合利底亚音名为C-D-E-F-G-A-B♭，与C大调仅第七级相差半音。
 tags: [乐理, 调式, 教会调式]
 tags_en: [theory, mode, church modes]
 alias: [Mixolydian, 混合利底亚, 蓝调大调]
@@ -17,14 +19,12 @@ links:
   - "[[concept:aeolian]]"
   - "[[concept:blues-scale]]"
   - "[[concept:scale]]"
-instances:
-  - giantmidi-008642 | 曲名直接标出 mixolydian，可用于听"大调底色 + 降七级"的整体效果 | The title names mixolydian outright — good for hearing major colour with a lowered seventh
-  - pdmx-000607 | 同一套主题的大调版本，可与此处对照：把第 7 级降下去就得到混合利底亚 | The major-key version of a theme, useful as a control — lower its seventh and you have Mixolydian
-  - giantmidi-006222 | 音阶练习可按需弹出该调式，用于把结构听一遍 | Scale exercises can be used to play the mode itself and hear the structure
+instances: []
 sources:
+  - "https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/"
   - 混合利底亚调式 = 大调音阶降第 7 级；亦等于大调音阶自第 5 级起的排列，属乐理通则
   - 混合利底亚在民间音乐、摇滚与蓝调中广泛使用，为通行表述
-updated: 2026-09-23
+updated: 2026-11-02
 ---
 
 ::: zh
@@ -48,8 +48,7 @@ updated: 2026-09-23
 |---|---|---|---|---|---|---|---|
 | 相对大调 | 同 | 同 | 同 | 同 | 同 | 同 | **降** |
 
-特征音是第 7 级（小七度）。它与 [[concept:lydian|利底亚]] 的区分见上一条；
-与 [[concept:aeolian|爱奥尼亚]] 的区分则看第 3 级：第 3 级是大的 → 混合利底亚；小的 → 爱奥尼亚。
+混合利底亚相对同主音大调降低第 7 级。与同主音自然小调相比，它的第 3、6 级都高半音：C 混合利底亚为 C D E F G A B♭，C 自然小调为 C D E♭ F G A♭ B♭。
 
 ## 为什么它在民间与摇滚里这么常见
 
@@ -131,9 +130,7 @@ is gone: the major brightness stays, the urge to close does not.
 |---|---|---|---|---|---|---|---|
 | vs. major | = | = | = | = | = | = | **lowered** |
 
-The characteristic note is the seventh (a minor seventh). Its difference from [[concept:lydian|Lydian]] was
-covered above; from [[concept:aeolian|Aeolian]] the deciding question is the third: **major third means
-Mixolydian, minor third means Aeolian.**
+Mixolydian lowers degree 7 of parallel major. Compared with parallel natural minor, both degrees 3 and 6 are a semitone higher: C Mixolydian is C D E F G A B♭, whereas C natural minor is C D E♭ F G A♭ B♭.
 
 ## Why folk and rock use it so much
 
