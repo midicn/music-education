@@ -1,0 +1,354 @@
+{
+  "needs": [
+    {
+      "icon": "听",
+      "href": "path-listen/",
+      "zh": {
+        "t": "我想听懂音乐",
+        "d": "从旋律、节奏与结构开始听赏。"
+      },
+      "en": {
+        "t": "I want to understand what I hear",
+        "d": "Follow melody, rhythm and form."
+      }
+    },
+    {
+      "icon": "器",
+      "href": "path-instrument/",
+      "zh": {
+        "t": "我想学一件乐器",
+        "d": "了解乐器、基本发声与练习方法。"
+      },
+      "en": {
+        "t": "I want to learn an instrument",
+        "d": "Explore instruments, tone production and practice."
+      }
+    },
+    {
+      "icon": "写",
+      "href": "path-write/",
+      "zh": {
+        "t": "我想写一首歌",
+        "d": "学习旋律、和声、歌词与歌曲结构。"
+      },
+      "en": {
+        "t": "I want to write a song",
+        "d": "Study melody, harmony, lyrics and song form."
+      }
+    },
+    {
+      "icon": "影",
+      "href": "path-score/",
+      "zh": {
+        "t": "我想给视频或游戏配乐",
+        "d": "查找画面同步、交互配乐与交付方法。"
+      },
+      "en": {
+        "t": "I want to score film or games",
+        "d": "Find scoring, synchronisation and delivery methods."
+      }
+    },
+    {
+      "icon": "智",
+      "href": "path-ai/",
+      "zh": {
+        "t": "我想用 AI 做音乐",
+        "d": "核对工具能力、生成流程与使用条件。"
+      },
+      "en": {
+        "t": "I want to make music with AI",
+        "d": "Check tools, generation workflows and terms."
+      }
+    },
+    {
+      "icon": "声",
+      "href": "path-finish/",
+      "zh": {
+        "t": "我想修复、混音或交付",
+        "d": "查录音修复、混音、母带与文件交付。"
+      },
+      "en": {
+        "t": "I want to fix, mix or deliver",
+        "d": "Find repair, mixing, mastering and delivery topics."
+      }
+    }
+  ],
+  "levels": [
+    {
+      "n": "01",
+      "href": "level-zero/",
+      "zh": {
+        "t": "零基础",
+        "d": "从声音、节拍与基本记号开始。"
+      },
+      "en": {
+        "t": "Starting from zero",
+        "d": "Begin with sound, pulse and basic notation."
+      }
+    },
+    {
+      "n": "02",
+      "href": "level-instrument/",
+      "zh": {
+        "t": "会一点乐器",
+        "d": "结合已有曲目学习技巧与乐理。"
+      },
+      "en": {
+        "t": "I play a little",
+        "d": "Connect existing repertoire with technique and theory."
+      }
+    },
+    {
+      "n": "03",
+      "href": "level-writer/",
+      "zh": {
+        "t": "能写歌或编曲",
+        "d": "查找编曲、混音与制作衔接方法。"
+      },
+      "en": {
+        "t": "I write or arrange",
+        "d": "Explore arranging, mixing and production workflows."
+      }
+    },
+    {
+      "n": "04",
+      "href": "level-pro/",
+      "zh": {
+        "t": "职业或半职业",
+        "d": "按项目查工具、版本管理与交付要求。"
+      },
+      "en": {
+        "t": "Professional or semi-pro",
+        "d": "Find tools, version management and delivery requirements."
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "href": "scene-wedding-video/",
+      "zh": "婚礼视频配乐",
+      "en": "Wedding video score"
+    },
+    {
+      "href": "scene-podcast-intro/",
+      "zh": "播客片头",
+      "en": "Podcast intro"
+    },
+    {
+      "href": "scene-game-demo/",
+      "zh": "游戏 Demo 音频",
+      "en": "Game demo audio"
+    },
+    {
+      "href": "scene-cover-song/",
+      "zh": "翻唱一首歌",
+      "en": "Cover a song"
+    },
+    {
+      "href": "scene-old-tape/",
+      "zh": "修复老磁带",
+      "en": "Restore an old tape"
+    },
+    {
+      "href": "scene-ai-demo/",
+      "zh": "用 AI 出 Demo",
+      "en": "Demo with AI"
+    },
+    {
+      "href": "scene-short-video/",
+      "zh": "短视频背景乐",
+      "en": "Music for short video"
+    },
+    {
+      "href": "scene-school-project/",
+      "zh": "学校音乐作业",
+      "en": "School music project"
+    },
+    {
+      "href": "scene-first-instrument/",
+      "zh": "给孩子选第一件乐器",
+      "en": "A first instrument for a child"
+    },
+    {
+      "href": "scene-band-rehearsal/",
+      "zh": "乐队排练与分轨",
+      "en": "Band rehearsal and stems"
+    },
+    {
+      "href": "scene-sample-flip/",
+      "zh": "采样再创作",
+      "en": "Sample flip"
+    },
+    {
+      "href": "scene-client-delivery/",
+      "zh": "给客户交付成品",
+      "en": "Deliver to a client"
+    }
+  ],
+  "quiz": "diagnose/",
+  "library": {
+    "title": "曲库：能听、能下、能核对",
+    "sub": "试听、分类检索与打包下载共用曲目目录，逐曲保留来源与许可记录。",
+    "note": "使用前核对具体来源、许可及用途；C1/C2/C3 是整理档位，不是整档授权。",
+    "items": [
+      {
+        "href": "https://lib.midicn.com/",
+        "n": "13.3 万",
+        "t": "MIDI 音乐库",
+        "d": "在线试听、搜索与下载，逐曲标注来源与许可",
+        "zh": {
+          "t": "MIDI 音乐库",
+          "d": "在线试听、搜索与下载，逐曲标注来源与许可"
+        },
+        "en": {
+          "t": "MIDI library",
+          "d": "Listen, search and download, with source and licence per track"
+        },
+        "n_en": "133k"
+      },
+      {
+        "href": "https://midi.midicn.com/",
+        "n": "6 维",
+        "t": "MIDI分类下载",
+        "d": "按作曲家、民歌省份、流派、时期、乐器、来源进入",
+        "zh": {
+          "t": "MIDI分类下载",
+          "d": "按作曲家、民歌省份、流派、时期、乐器、来源进入"
+        },
+        "en": {
+          "t": "MIDI Category Downloads",
+          "d": "Composer, province, genre, period, instrument, source"
+        },
+        "n_en": "6 dimensions"
+      },
+      {
+        "href": "https://zip.midicn.com/",
+        "n": "按需",
+        "t": "打包下载",
+        "d": "按用途与维度分卷，一次取走一批曲目",
+        "zh": {
+          "t": "打包下载",
+          "d": "按用途与维度分卷，一次取走一批曲目"
+        },
+        "en": {
+          "t": "Dataset packs",
+          "d": "Bundles by use case and dimension"
+        },
+        "n_en": "On demand"
+      },
+      {
+        "href": "https://sf.midicn.com/",
+        "n": "2,492",
+        "t": "音色库",
+        "d": "查阅 SoundFont 的作者、来源与具体许可",
+        "zh": {
+          "t": "音色库",
+          "d": "查阅 SoundFont 的作者、来源与具体许可"
+        },
+        "en": {
+          "t": "SoundFonts",
+          "d": "Check SoundFont authors, sources and specific licences"
+        },
+        "n_en": "2,492"
+      }
+    ],
+    "en": {
+      "title": "The library: listen, download and verify",
+      "sub": "Playback, category browsing and downloads share one catalogue, with source and licence records per track.",
+      "note": "Check the specific source, licence and intended use. C1/C2/C3 are catalogue tiers, not blanket permissions."
+    }
+  },
+  "trails": [
+    {
+      "zh": {
+        "t": "从一首赋格到一台管风琴",
+        "d": "巴洛克的复调怎么走、谁在弹、声音从哪来。"
+      },
+      "en": {
+        "t": "From a fugue to an organ",
+        "d": "How baroque counterpoint moves, who plays it, where the sound comes from."
+      },
+      "stops": [
+        {
+          "href": "https://hist.midicn.com/baroque/",
+          "zh": "巴洛克时期",
+          "en": "Baroque"
+        },
+        {
+          "href": "https://theo.midicn.com/fugue/",
+          "zh": "赋格",
+          "en": "Fugue"
+        },
+        {
+          "href": "https://inst.midicn.com/organ/",
+          "zh": "管风琴",
+          "en": "Organ"
+        },
+        {
+          "href": "https://gloss.midicn.com/counterpoint/",
+          "zh": "对位",
+          "en": "Counterpoint"
+        }
+      ]
+    },
+    {
+      "zh": {
+        "t": "一首歌为什么好听",
+        "d": "从动机、曲式到配器，拆开听一遍。"
+      },
+      "en": {
+        "t": "Why a song works",
+        "d": "Motive, form and orchestration, taken apart by ear."
+      },
+      "stops": [
+        {
+          "href": "https://theo.midicn.com/motive/",
+          "zh": "动机",
+          "en": "Motive"
+        },
+        {
+          "href": "https://hist.midicn.com/sonata-form-1750/",
+          "zh": "奏鸣曲式",
+          "en": "Sonata form"
+        },
+        {
+          "href": "https://prod.midicn.com/orchestration-introduction/",
+          "zh": "配器入门",
+          "en": "Orchestration"
+        }
+      ]
+    },
+    {
+      "zh": {
+        "t": "用 AI 交一首能用的歌",
+        "d": "从选模型到合同，走完一条能交付的流程。"
+      },
+      "en": {
+        "t": "Deliver a song made with AI",
+        "d": "From model choice to contract, a workflow you can hand over."
+      },
+      "stops": [
+        {
+          "href": "https://ai.midicn.com/model-suno/",
+          "zh": "Suno",
+          "en": "Suno"
+        },
+        {
+          "href": "https://ai.midicn.com/choose-for-song-demo/",
+          "zh": "做歌 Demo 选型",
+          "en": "Choosing for demos"
+        },
+        {
+          "href": "https://prod.midicn.com/sample-rate-conversion/",
+          "zh": "采样率转换",
+          "en": "Sample-rate conversion"
+        },
+        {
+          "href": "https://ai.midicn.com/contract-checklist/",
+          "zh": "AI 合同清单",
+          "en": "Contract checklist"
+        }
+      ]
+    }
+  ]
+}
