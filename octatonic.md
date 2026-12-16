@@ -18,12 +18,15 @@ links:
   - "[[concept:whole-tone]]"
   - "[[concept:chromatic]]"
   - "[[concept:triad]]"
-instances: []
+instances:
+  - aria-042953 | 里姆斯基-科萨科夫《天方夜谭》：八声音阶是这部作品常用的色彩语言，听半音与全音交替的音型 | Rimsky-Korsakov Scheherazade — the octatonic scale is part of its colour palette; listen for alternating semitone and whole-tone figures
+  - giantmidi-006222 | 音阶与琶音练习集：对照全音—半音交替的八音列，核对每八度恰好八个音 | Scale and arpeggio study set — check the alternating whole/half-step collection and its eight notes per octave
+  - atepp-005425 | 拉威尔《夜之幽灵·斯卡博》：听快速重复音与半音、全音交替的对称音型，感受八声音阶式的闪烁与不安 | Ravel Gaspard de la nuit — Scarbo, hear rapid repeated notes and symmetrical whole/half-step figures, sensing the flickering unease of octatonic writing
 sources:
   - "https://hybrid-pedagogy.github.io/openmusictheory/triads.html"
   - 八声音阶 = 全音与半音交替排列、每八度八个音，属乐理通则
   - 该音阶由两条减七和弦叠合而成、常见于俄罗斯乐派与爵士，为通行理论表述
-updated: 2026-11-02
+updated: 2026-12-16
 ---
 
 ::: zh

@@ -19,12 +19,15 @@ links:
   - "[[concept:aeolian]]"
   - "[[concept:blues-scale]]"
   - "[[concept:scale]]"
-instances: []
+instances:
+  - giantmidi-008642 | 标题即“E 混合利底亚前奏曲”：听降低的第 7 级如何削弱导音倾向，再对照 E 大调 | Titled "Prelude in E mixolydian" — hear how the lowered seventh weakens leading-tone pull, then compare with E major
+  - giantmidi-006222 | 音阶练习素材：在谱面核对混合利底亚音阶与大调仅差第 7 级半音 | Scale study material — verify that Mixolydian differs from major only by a semitone on degree 7
+  - mutopia-001727 | 《奇异恩典》：听旋律中自然第 7 级（降低的导音）如何让乐句收束更舒展、少一些向主音的紧迫牵引 | Amazing Grace — hear the natural seventh (lowered leading tone) giving phrases an open, less urgent close toward the tonic
 sources:
   - "https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/"
   - 混合利底亚调式 = 大调音阶降第 7 级；亦等于大调音阶自第 5 级起的排列，属乐理通则
   - 混合利底亚在民间音乐、摇滚与蓝调中广泛使用，为通行表述
-updated: 2026-11-02
+updated: 2026-12-16
 ---
 
 ::: zh

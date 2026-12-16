@@ -24,6 +24,7 @@ instances:
 sources:
   - 和声功能把级数归纳为主（T）· 下属（S）· 属（D）三组，属和声学通则
   - 功能进行的常见序列（T–S–D–T 与 T–D–T 等）与替代关系为通行表述
+  - Kostka, Tonal Harmony — 声部进行与和声功能相关章节
 updated: 2026-09-24
 ---
 

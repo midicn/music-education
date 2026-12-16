@@ -20,13 +20,16 @@ links:
   - "[[concept:harmonic-minor]]"
   - "[[concept:scale-harmony]]"
   - "[[concept:half-diminished-seventh]]"
-instances: []
+instances:
+  - giantmidi-006222 | 琶音与终止式练习素材：在谱面定位减三和弦的两个叠置小三度，再对照 MIDI 结果音高 | Arpeggio and cadence study material — locate the two stacked minor thirds in the score and compare with the sounding pitches
+  - aria-002678 | 巴赫 d 小调托卡塔与赋格：听减三和弦在短促经过句中的紧张感，再回看谱面确认音程 | Bach Toccata and Fugue in D minor — hear the tension of a diminished triad in rapid passing figures, then confirm the intervals in the score
+  - aria-114537 | 巴赫 c 小调帕萨卡利亚：在变奏的低音与内声部里寻找减三和弦式的紧张音响，对照主和弦的稳定收束 | Bach Passacaglia in C minor — locate diminished-triad tension in the variations' bass and inner voices, then compare it with the stable tonic close
 sources:
   - "https://musictheory.pugetsound.edu/mt21c/DiatonicChordsInMinor.html"
   - "https://hybrid-pedagogy.github.io/openmusictheory/triads.html"
   - 减三和弦 = 小三度 + 小三度，根音到五音为减五度，属和声学通则
   - 大调音阶上仅第 7 级为减三和弦、小调第 2 级与第 7 级常为减三和弦，为通行和声学表述
-updated: 2026-11-02
+updated: 2026-12-16
 ---
 
 ::: zh

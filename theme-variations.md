@@ -24,6 +24,7 @@ instances:
 sources:
   - 变奏曲式的定义（主题轮廓不变、表面不断更换）与常见变奏手段，属曲式分析通则
   - 固定低音变奏（basso ostinato）与性格变奏的区别，为通行表述
+  - Kostka, Tonal Harmony — 曲式相关章节
 updated: 2026-09-25
 ---
 

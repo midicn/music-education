@@ -24,6 +24,7 @@ instances:
 sources:
   - 持续低音指某一声部（通常在低音）持续不变、上方和声继续变化的织体手法，属和声学与配器通则
   - 术语 pedal point / organ point 源自管风琴踏板，属音乐史通行记载
+  - Kostka, Tonal Harmony — 声部进行与和声功能相关章节
 updated: 2026-09-24
 ---
 

@@ -18,13 +18,16 @@ links:
   - "[[concept:dominant-seventh]]"
   - "[[concept:minor-seventh]]"
   - "[[concept:half-diminished-seventh]]"
-instances: []
+instances:
+  - atepp-000195 | 德彪西《月光》：印象派和声常见大七和弦色彩，用作明亮但不稳定的听辨对照 | Debussy Clair de lune — major-seventh colour is common in Impressionist harmony; use it as a bright yet unsettled listening contrast
+  - giantmidi-006222 | 琶音练习素材：在谱面核对大三和弦上方叠大七度，根音到七音相距 11 个半音 | Arpeggio study material — check the major triad plus major seventh, 11 semitones from root to seventh
+  - lakh-006594 | 格什温《蓝色狂想曲》：在爵士语汇的和弦色彩里辨认大七度带来的明亮又悬置的音响 | Gershwin Rhapsody in Blue — identify the bright yet suspended sound of the major seventh within its jazz-flavoured harmony
 sources:
   - "https://musictheory.pugetsound.edu/mt21c/DiatonicChordsInMinor.html"
   - "https://hybrid-pedagogy.github.io/openmusictheory/triads.html"
   - 大七和弦 = 大三和弦 + 大七度；根音到七音为 11 个半音，属和声学通则
   - 大七和弦在 20 世纪和声与爵士中成为稳定的色彩和弦，为通行表述
-updated: 2026-11-02
+updated: 2026-12-16
 ---
 
 ::: zh

@@ -19,12 +19,15 @@ links:
   - "[[concept:augmented-diminished]]"
   - "[[concept:cadence]]"
   - "[[concept:triad]]"
-instances: []
+instances:
+  - giantmidi-006222 | 音阶与终止式练习集：对照和声小调音阶中升高的第 7 级，并听它在属和弦里的导音倾向 | Scale and cadence study set — inspect the raised seventh in the harmonic-minor scale and hear its leading-tone pull in the dominant chord
+  - aria-002678 | 巴赫 d 小调托卡塔与赋格：听小调段落里升 7 级构成的属功能与主和弦收束 | Bach Toccata and Fugue in D minor — hear the raised seventh shaping dominant function and cadences in minor
+  - aria-005352 | 巴赫 e 小调前奏曲与赋格：在主题进入处追踪升高第 7 级（D♯）向主音 E 的收紧与解决 | Bach Prelude and Fugue in E minor — trace the raised seventh (D♯) tightening and resolving to the tonic E as the subject enters
 sources:
   - "https://musictheory.pugetsound.edu/mt21c/DiatonicChordsInMinor.html"
   - 和声小调 = 自然小调升第 7 级；升 7 级用于属功能，属乐理通则
   - 由此产生的第 6–7 级增二度是小调写作的常见技术问题，为通行和声学表述
-updated: 2026-11-02
+updated: 2026-12-16
 ---
 
 ::: zh

@@ -19,12 +19,15 @@ links:
   - "[[concept:diminished-triad]]"
   - "[[concept:minor-seventh]]"
   - "[[concept:scale-harmony]]"
-instances: []
+instances:
+  - pdmx-000799 | 瓦格纳《特里斯坦与伊索尔德》：从著名的“特里斯坦和弦”入手，听半减七和弦色彩如何延迟解决 | Wagner Tristan und Isolde — start from the famous Tristan chord and hear how its half-diminished colour postpones resolution
+  - giantmidi-006222 | 琶音练习素材：在谱面核对减三和弦加小七度的四音叠置，根音到七音相距 10 个半音 | Arpeggio study material — check the diminished triad plus minor seventh and its 10-semitone span from root to seventh
+  - essen-003104 | 瓦格纳《爱之死》（《特里斯坦与伊索尔德》）：听半减七和弦的悬置色彩如何被延宕、转位并最终化解 | Wagner Liebestod (Tristan und Isolde) — hear how suspended half-diminished colours are prolonged, inverted and finally resolved
 sources:
   - "https://hybrid-pedagogy.github.io/openmusictheory/triads.html"
   - 半减七和弦 = 减三和弦 + 小七度（三个音为小三度、小三度、大三度），属和声学通则
   - 大调 vii 级与小调 ii 级上自然产生半减七和弦，为通行和声学表述
-updated: 2026-11-02
+updated: 2026-12-16
 ---
 
 ::: zh

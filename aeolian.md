@@ -18,12 +18,15 @@ links:
   - "[[concept:dorian]]"
   - "[[concept:mixolydian]]"
   - "[[concept:scale]]"
-instances: []
+instances:
+  - giantmidi-001413 | 标题即“爱奥尼亚圆舞曲”：用作自然小调听辨起点，再与同主音大调对照第 3、6、7 级 | Titled "Aeolian Waltz" — a listening starting point for natural minor; compare degrees 3, 6 and 7 with the parallel major
+  - giantmidi-006222 | 音阶与琶音练习集：读谱对照自然小调音阶，核对第 6、7 级的两个降音 | Scales and arpeggio study set — inspect the natural-minor scale notation and check the lowered degrees 6 and 7
+  - aria-002975 | 肖邦 a 小调圆舞曲：听旋律在自然小调音列上展开，再留意伴奏里是否出现升高第 7 级的导音 | Chopin Waltz in A minor — follow the melody on the natural-minor collection, then notice whether the accompaniment raises degree 7 as a leading tone
 sources:
   - "https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/"
   - 爱奥尼亚调式 = 自然小调（大调音阶自第 6 级起的排列），属乐理通则
   - 中世纪理论将调式归为八种（含正格与变格），后简化为六种，为通行乐史记载
-updated: 2026-11-02
+updated: 2026-12-16
 ---
 
 ::: zh
