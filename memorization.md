@@ -86,7 +86,7 @@ updated: 2026-09-25
 ## 图示：多重备份与最脆弱的一层
 
 ```svg
-<svg viewBox="0 0 640 208" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="-40 0 690 208" xmlns="http://www.w3.org/2000/svg">
   <g font-family="system-ui,sans-serif" font-size="12" fill="#A9A49B">
     <text x="24" y="22">四种记忆并存才可靠；只靠肌肉记忆，紧张时最先失效</text>
   </g>
@@ -110,7 +110,7 @@ updated: 2026-09-25
 
     <g transform="translate(0,44)">
       <g stroke="#C0504A" stroke-width="1.4" stroke-dasharray="3 2">
-        <line x1="-190" y1="0" x2="570" y2="0"/>
+        <line x1="0" y1="0" x2="570" y2="0"/>
       </g>
       <text x="0" y="16" font-family="system-ui,sans-serif" font-size="10.5" fill="#C0504A">
         ↑ 紧张时最先失效的正是"肌肉记忆"这一层 —— 所以它不能是唯一的一层
@@ -208,7 +208,7 @@ it.**
 ## Diagram: multiple backups and the weakest layer
 
 ```svg
-<svg viewBox="0 0 640 208" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="-40 0 690 208" xmlns="http://www.w3.org/2000/svg">
   <g font-family="system-ui,sans-serif" font-size="12" fill="#A9A49B">
     <text x="24" y="22">All four kinds must coexist; muscle memory alone fails first under pressure</text>
   </g>
@@ -232,7 +232,7 @@ it.**
 
     <g transform="translate(0,44)">
       <g stroke="#C0504A" stroke-width="1.4" stroke-dasharray="3 2">
-        <line x1="-190" y1="0" x2="570" y2="0"/>
+        <line x1="0" y1="0" x2="570" y2="0"/>
       </g>
       <text x="0" y="16" font-family="system-ui,sans-serif" font-size="10.5" fill="#C0504A">
         the layer that fails first is muscle memory — so it cannot be the only one

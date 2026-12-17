@@ -103,7 +103,7 @@ updated: 2026-09-25
 ## 图示：板眼与现代术语的对应
 
 ```svg
-<svg viewBox="0 0 640 206" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="-66 0 706 206" xmlns="http://www.w3.org/2000/svg">
   <g font-family="system-ui,sans-serif" font-size="12" fill="#A9A49B">
     <text x="24" y="22">板 = 强拍 · 眼 = 弱拍 —— 这套概念已经融进现代汉语</text>
   </g>
@@ -245,7 +245,7 @@ a matter of what each practice needs.**
 ## Diagram: ban and yan against modern terms
 
 ```svg
-<svg viewBox="0 0 640 206" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="-66 0 706 206" xmlns="http://www.w3.org/2000/svg">
   <g font-family="system-ui,sans-serif" font-size="12" fill="#A9A49B">
     <text x="24" y="22">Ban is the strong beat, yan the weak — a concept that has entered ordinary Chinese</text>
   </g>

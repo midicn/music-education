@@ -95,7 +95,7 @@ updated: 2026-09-25
     <text x="24" y="22">音高 · 时值 · 连断 · 力度是四个独立维度，各由不同记号管</text>
   </g>
 
-  <g transform="translate(52,58)">
+  <g transform="translate(84,58)">
     <g font-family="system-ui,sans-serif" font-size="10.5" fill="#6E6A64">
       <text x="-20" y="0" text-anchor="end">音高</text>
       <text x="-20" y="34" text-anchor="end">时值</text>
@@ -111,9 +111,9 @@ updated: 2026-09-25
     </g>
 
     <g stroke="#343439" stroke-width="1" stroke-dasharray="3 3">
-      <line x1="-190" y1="16" x2="300" y2="16"/>
-      <line x1="-190" y1="50" x2="300" y2="50"/>
-      <line x1="-190" y1="84" x2="300" y2="84"/>
+      <line x1="-20" y1="16" x2="300" y2="16"/>
+      <line x1="-20" y1="50" x2="300" y2="50"/>
+      <line x1="-20" y1="84" x2="300" y2="84"/>
     </g>
 
     <text x="0" y="134" font-family="system-ui,sans-serif" font-size="11" fill="#E8C547">
@@ -217,7 +217,7 @@ imply staccato**; the convention of the time must be consulted (see
     <text x="24" y="22">Pitch, duration, connection and loudness are four independent dimensions with their own signs</text>
   </g>
 
-  <g transform="translate(52,58)">
+  <g transform="translate(84,58)">
     <g font-family="system-ui,sans-serif" font-size="10.5" fill="#6E6A64">
       <text x="-20" y="0" text-anchor="end">pitch</text>
       <text x="-20" y="34" text-anchor="end">duration</text>
@@ -233,9 +233,9 @@ imply staccato**; the convention of the time must be consulted (see
     </g>
 
     <g stroke="#343439" stroke-width="1" stroke-dasharray="3 3">
-      <line x1="-190" y1="16" x2="300" y2="16"/>
-      <line x1="-190" y1="50" x2="300" y2="50"/>
-      <line x1="-190" y1="84" x2="300" y2="84"/>
+      <line x1="-20" y1="16" x2="300" y2="16"/>
+      <line x1="-20" y1="50" x2="300" y2="50"/>
+      <line x1="-20" y1="84" x2="300" y2="84"/>
     </g>
 
     <text x="0" y="134" font-family="system-ui,sans-serif" font-size="11" fill="#E8C547">

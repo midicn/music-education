@@ -78,7 +78,7 @@ updated: 2026-09-25
 ## 图示：重音的来源换了
 
 ```svg
-<svg viewBox="0 0 640 204" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="-66 0 706 204" xmlns="http://www.w3.org/2000/svg">
   <g font-family="system-ui,sans-serif" font-size="12" fill="#A9A49B">
     <text x="24" y="22">有拍号时重音来自网格；没有拍号时，重音改由歌词、语气或和声提供</text>
   </g>
@@ -193,7 +193,7 @@ writing tempo and expression markings as precisely as possible.
 ## Diagram: the source of accent changes
 
 ```svg
-<svg viewBox="0 0 640 204" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="-66 0 706 204" xmlns="http://www.w3.org/2000/svg">
   <g font-family="system-ui,sans-serif" font-size="12" fill="#A9A49B">
     <text x="24" y="22">With a signature the accent comes from the grid; without one it comes from words, inflection or harmony</text>
   </g>

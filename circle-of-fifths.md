@@ -68,12 +68,12 @@ updated: 2026-09-24
 ## 图示：功能就在邻居之间
 
 ```svg
-<svg viewBox="0 0 640 218" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 680 218" xmlns="http://www.w3.org/2000/svg">
   <g font-family="system-ui,sans-serif" font-size="12" fill="#A9A49B">
     <text x="24" y="22">从 C 出发：左边一步是下属，右边一步是属 —— 功能关系就是邻居关系</text>
   </g>
 
-  <g transform="translate(48,58)">
+  <g transform="translate(115,58)">
     <g>
       <circle cx="80" cy="50" r="30" fill="none" stroke="#5B7FA8" stroke-width="1.8"/>
       <text x="80" y="55" font-family="Georgia,serif" font-size="14" fill="#5B7FA8" text-anchor="middle">C</text>
@@ -166,12 +166,12 @@ does not do this.
 ## Diagram: function lives among neighbours
 
 ```svg
-<svg viewBox="0 0 640 218" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 680 218" xmlns="http://www.w3.org/2000/svg">
   <g font-family="system-ui,sans-serif" font-size="12" fill="#A9A49B">
     <text x="24" y="22">From C: one step left is the subdominant, one step right the dominant — function as neighbourhood</text>
   </g>
 
-  <g transform="translate(48,58)">
+  <g transform="translate(115,58)">
     <g>
       <circle cx="80" cy="50" r="30" fill="none" stroke="#5B7FA8" stroke-width="1.8"/>
       <text x="80" y="55" font-family="Georgia,serif" font-size="14" fill="#5B7FA8" text-anchor="middle">C</text>

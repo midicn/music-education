@@ -77,7 +77,7 @@ updated: 2026-09-25
 ## 图示：去掉音高，还认得出吗
 
 ```svg
-<svg viewBox="0 0 640 204" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="-70 0 710 204" xmlns="http://www.w3.org/2000/svg">
   <g font-family="system-ui,sans-serif" font-size="12" fill="#A9A49B">
     <text x="24" y="22">把音高换掉、只留时值：还能认出来的，才是真正的"节奏型"</text>
   </g>
@@ -192,7 +192,7 @@ The mechanism explains why two opposite-sounding practices are really one:
 ## Diagram: remove the pitches — is it still recognisable?
 
 ```svg
-<svg viewBox="0 0 640 204" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="-70 0 710 204" xmlns="http://www.w3.org/2000/svg">
   <g font-family="system-ui,sans-serif" font-size="12" fill="#A9A49B">
     <text x="24" y="22">Replace the pitches and keep only the durations: what survives is a true rhythmic pattern</text>
   </g>
