@@ -26,7 +26,8 @@ sources:
   - 奏鸣曲式的三部分（呈示 / 展开 / 再现）与"呈示部调性分裂、再现部调性统一"的核心机制，属曲式分析通则
   - 该曲式在古典时期的中心地位与其"戏剧性"的关联，为音乐史通行表述
   - Kostka, Tonal Harmony — 曲式相关章节
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sonata%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

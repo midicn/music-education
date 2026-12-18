@@ -23,7 +23,8 @@ instances:
 sources:
   - 声音由振动产生、人耳可听频率范围、乐音与噪音的区分，属声学与音乐声学通则
   - 音的四项属性（音高 / 音长 / 力度 / 音色）为通行表述，行文为原创
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=What%20Is%20a%20Musical%20Sound · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

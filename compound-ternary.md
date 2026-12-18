@@ -25,7 +25,8 @@ sources:
   - 复三部曲式的定义（每段本身为独立曲式）与常见体裁（圆舞曲 / 谐谑曲 / 进行曲），属曲式分析通则
   - "三声中部"（trio）之名来自巴洛克时期由三件乐器演奏的段落，为音乐史通行记载
   - Kostka, Tonal Harmony — 曲式相关章节
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Compound%20Ternary%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

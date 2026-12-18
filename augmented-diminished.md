@@ -24,7 +24,8 @@ instances:
 sources:
   - 增/减音程的定义（在纯音程或大/小音程基础上再宽/窄一个半音），属乐理通则
   - 增四度与减五度音数相同（6 半音）、历史上有"音乐中的魔鬼"之称，为通行乐史记载
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Augmented%20and%20Diminished%20Intervals · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -24,7 +24,8 @@ instances:
 sources:
   - 速度术语的意大利语体系（largo / adagio / andante / moderato / allegro / presto）及其大致速度区间，属乐理通则
   - 节拍器数字标记由梅尔策尔于 19 世纪初推广；术语的实际速度随时代变化，为音乐史与历史演奏法通行研究结论
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tempo%20Terms%20and%20Markings · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

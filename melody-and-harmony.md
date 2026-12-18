@@ -25,7 +25,8 @@ sources:
   - 《和声学教程》，人民音乐出版社，和弦音与和弦外音章节
   - 勋伯格《和声学》，人民音乐出版社，关于旋律与和声关系的论述
   - Hindemith, The Craft of Musical Composition, 关于旋律与和声结合的章节
-updated: 2026-12-01
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Relation%20Between%20Melody%20and%20Harmony · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

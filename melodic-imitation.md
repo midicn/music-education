@@ -25,7 +25,8 @@ sources:
   - 《视唱练耳教程》第一册，人民音乐出版社，模唱与听唱练习章节
   - 李重光《音乐理论基础》，人民音乐出版社，旋律与音程部分
   - Gordon, E., Audiation and Music Learning, 关于听后模唱与内在听觉的论述
-updated: 2026-12-01
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Melodic%20Imitation%20and%20Singing%20Back%20What%20You%20Hear · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

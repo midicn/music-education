@@ -24,7 +24,8 @@ instances:
 sources:
   - 演奏放松的实质为去除多余张力、保留必要的支撑与用力，为通行乐器教学表述
   - 憋气与肩颈紧张为常见紧张信号；呼吸通畅可反映放松状态，为通行演奏教学要点
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Posture%20and%20Relaxation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

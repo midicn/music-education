@@ -25,7 +25,8 @@ instances:
 sources:
   - 减七和弦 = 三个减三度叠置（共四个音、根音到七音为减七度），属和声学通则
   - 因结构等距对称而只有三种不同形态、且含两个三全音，为通行和声学表述
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Diminished%20Seventh · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

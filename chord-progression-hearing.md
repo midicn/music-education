@@ -25,7 +25,8 @@ sources:
   - 《和声学教程》，人民音乐出版社，和弦连接与声部进行章节
   - 《视唱练耳教程》第二册，人民音乐出版社，和弦连接听辨章节
   - 勋伯格《和声学》，人民音乐出版社，关于和弦连接与根音进行的论述
-updated: 2026-12-01
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hearing%20Chord%20Progressions%20and%20Tracking%20the%20Changes · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

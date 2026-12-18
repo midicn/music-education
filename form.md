@@ -25,7 +25,8 @@ sources:
   - 曲式的基本组织手段（重复 / 对比 / 变奏 / 回归）与字母标记法，属曲式分析通则
   - 曲式划分以终止式与段落对比为依据，为通行表述
   - Kostka, Tonal Harmony — 曲式相关章节
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Musical%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -148,6 +149,8 @@ B 提供新东西，A 的回归提供结束感，这一条心理机制解释了�
 - 「分析不出曲式的作品就是没有曲式」 → "自由曲式"也是一种曲式。没有明显重复与回归的作品，同样有组织方式。
 - 「曲式与体裁是一回事」 → 一个是结构，一个是用途与场合（见 [[concept:genre-vs-form|体裁与曲式辨异]]）。
 
+
+> 所属路径：[全站学习路径中心 · 8 条跨站路线](https://midicn.com/learning-paths/)
 :::
 
 ::: en
@@ -272,4 +275,6 @@ departure from the tonic and return is ABA at its smallest scale.
   still organised.
 - "Form and genre are the same." One is structure, the other use and occasion (see
   [[concept:genre-vs-form|genre versus form]]).
+
+> Part of: [Cross-site Learning Paths](https://midicn.com/en/learning-paths/)
 :::

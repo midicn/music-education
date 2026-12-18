@@ -24,7 +24,8 @@ instances:
 sources:
   - 工尺谱以汉字记写音高（上 / 尺 / 工 等），具体音高由"调门"决定；以板眼记号标记节拍强弱，属中国传统音乐记谱法通行表述
   - 工尺谱传统书写为竖排、自右向左；时值记录相对宽松，依赖口传心授，为通行音乐史表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Gongche%20Notation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

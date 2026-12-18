@@ -25,7 +25,8 @@ instances:
 sources:
   - 和弦为三个或以上音同时发声、按三度叠置构成，属和声学通则
   - 三度叠置以外的音群（如四度叠置、音块）属近现代用法，为通行和声学表述
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

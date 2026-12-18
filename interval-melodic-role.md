@@ -24,7 +24,8 @@ instances:
 sources:
   - 级进与跳进的划分、跳进后反向级进填充的写作惯例，属旋律写作通行表述
   - 各实例的旋律走向依通行乐谱（均为公有领域作品的结构性描述）
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Intervals%20in%20Melody · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

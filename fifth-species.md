@@ -25,7 +25,8 @@ sources:
   - 第五类对位（华丽对位）自由混合前四类的时值形态，属对位学通则
   - 五类对位由简到繁的训练阶梯中，第五类最接近真实作品写作，为通行对位教学表述
   - Kostka, Tonal Harmony — 对位与和声节奏相关章节
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Fifth%20Species · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

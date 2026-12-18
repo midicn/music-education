@@ -23,7 +23,8 @@ instances:
 sources:
   - 半音阶由十二个半音按序排列构成，属乐理通则
   - 半音化的历史发展（从装饰到和声手段）为音乐史通行记载
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chromatic%20Scale · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

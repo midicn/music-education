@@ -24,7 +24,8 @@ instances:
 sources:
   - 20 世纪以来出现的比例记谱、图形记谱、微分音与文字说明等记法，为通行当代音乐记谱表述
   - 传统记谱法以音高与时值为核心前提；当作品不以二者为核心时需另立记法，为通行表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Contemporary%20Notation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

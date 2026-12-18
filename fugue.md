@@ -26,7 +26,8 @@ sources:
   - 赋格由主题、答题、对题、间插段、密接和应等部件构成，属对位学通则
   - 答题通常在属调（五度）上进入；赋格是写法与织体，不是固定曲式，为通行乐理表述
   - Kostka, Tonal Harmony — 对位与和声节奏相关章节
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Fugue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -24,7 +24,8 @@ instances:
 sources:
   - 连音（tuplet）指在正常时值内改放不同数量的音；三连音为最常用形式，属乐理通则
   - 单拍子/复拍子中"三音"无需连音记号（因拍的单位本身即为三等分），为通行记谱规范
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tuplet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

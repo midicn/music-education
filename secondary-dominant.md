@@ -25,7 +25,8 @@ sources:
   - 副属和弦 = 某级的属和弦（V/x 或 V7/x），其升高的音不属于原调音阶，属和声学通则
   - 副属和弦造成的短暂中心称为离调，与转调以时长与是否建立新中心区分，为通行表述
   - Kostka, Tonal Harmony — 声部进行与和声功能相关章节
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Secondary%20Dominant · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

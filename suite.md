@@ -25,7 +25,8 @@ sources:
   - 巴洛克舞曲组曲的固定序列（阿勒曼德 / 库朗特 / 萨拉班德 / 吉格）与前置前奏曲的惯例，为音乐史与曲式学通行记载
   - 组曲与奏鸣曲的区别（各乐章独立 vs 整体统一），为通行表述
   - Kostka, Tonal Harmony — 曲式相关章节
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Suite · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

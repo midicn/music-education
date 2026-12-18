@@ -24,7 +24,8 @@ instances:
 sources:
   - 半音为最小音高单位、十二平均律下八度 = 12 半音，属乐理通则
   - 各音程的半音数表（一至八度）为通行表述，行文为原创
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Semitone%20and%20Whole%20Tone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

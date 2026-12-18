@@ -24,7 +24,8 @@ instances:
 sources:
   - 休止符的时值体系与音符一一对应；全休止符兼作整小节休止，为记谱法通则
   - 休止作为句读、期待与织体手段的功能，为通行演奏与作曲教学表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Rests · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

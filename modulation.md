@@ -25,7 +25,8 @@ sources:
   - 转调指调性中心的转移；近关系调为相差一个升降号的调，属和声学通则
   - 共同和弦、副属和弦、等音重解是常用转调手段，为通行和声学表述
   - Kostka, Tonal Harmony — 声部进行与和声功能相关章节
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Modulation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -24,7 +24,8 @@ instances:
 sources:
   - 节奏训练的通行顺序（先建立内在律动、再处理复杂）与常用方法（念词、走步、慢练、分声部）为通行音乐教学表述
   - 节拍器在训练中作为校准工具而非演奏标准，为通行演奏教学表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Rhythm%20Training · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

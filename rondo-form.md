@@ -24,7 +24,8 @@ sources:
   - 回旋曲式的定义（ABACA，A 反复回归、插部各不相同）与古典时期的完整形态，属曲式分析通则
   - 回旋曲式常用作古典奏鸣曲、交响曲的末乐章，为通行表述
   - Kostka, Tonal Harmony — 曲式相关章节
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Rondo%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

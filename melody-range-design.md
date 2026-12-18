@@ -25,7 +25,8 @@ sources:
   - 勋伯格《作曲基本原理》，人民音乐出版社，关于旋律音域与高潮位置的章节
   - 李重光《音乐理论基础》，人民音乐出版社，音域与音区部分
   - Hindemith, The Craft of Musical Composition, 关于音区与线条张力的论述
-updated: 2026-12-01
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Designing%20the%20Range%20of%20a%20Melody · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

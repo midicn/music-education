@@ -28,7 +28,8 @@ instances:
 sources:
   - 音程的度数与音数定义属乐理通则，各版教科书表述一致
   - 《欢乐颂》《致爱丽丝》主题音高走向依通行乐谱（公有领域）
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Interval · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

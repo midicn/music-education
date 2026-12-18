@@ -25,7 +25,8 @@ sources:
   - 外音处理惯例（级进解决、短时值、弱拍优先、与和声节奏配合）为和声学与对位学通则
   - 强拍外音须明确解决、且以倚音与延留音为主要类型，为通行表述
   - Kostka, Tonal Harmony — 声部进行与和声功能相关章节
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Treating%20Non-Chord%20Tones · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

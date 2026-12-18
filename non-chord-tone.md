@@ -24,7 +24,8 @@ instances:
 sources:
   - 和弦外音指不属于当前和声的旋律音，常见类型（经过音、辅助音、倚音、延留音、先现音、 Escape tone）为通行和声学表述
   - 外音须按惯例解决、且通常出现在弱拍或短时值上，属对位与和声写作通则
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Non-Chord%20Tone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

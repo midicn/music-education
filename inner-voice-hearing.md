@@ -25,7 +25,8 @@ sources:
   - 《和声学教程》，人民音乐出版社，四部和声与声部进行章节
   - 贾斯汀《对位法》，人民音乐出版社，声部独立与中间声部部分
   - 勋伯格《和声学》，人民音乐出版社，关于声部进行与内声部的论述
-updated: 2026-12-01
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hearing%20Inner%20Voices%20Hidden%20Between%20the%20Outer%20Lines · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -24,7 +24,8 @@ instances:
 sources:
   - 人工音阶指不源自传统调式体系、按特定音程设计构成的音阶，属乐理通则
   - 全音音阶、八声音阶、蓝调音阶常被归入人工音阶一类，为通行分类表述
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Artificial%20Scale · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

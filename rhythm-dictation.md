@@ -25,7 +25,8 @@ sources:
   - 《视唱练耳教程》第二册，人民音乐出版社，节奏听写与节奏模仿章节
   - 李重光《音乐理论基础》，人民音乐出版社，节拍、节奏与音符时值部分
   - Hindemith, The Craft of Musical Composition, 关于节拍与节奏组织的章节
-updated: 2026-12-01
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Rhythm%20Dictation%20from%20Steady%20Pulse%20to%20Complexity · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

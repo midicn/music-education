@@ -24,7 +24,8 @@ instances:
 sources:
   - 分手练习的作用为降低同时处理的信息量；合手本身是独立任务，须单独练习与降速，为通行乐器教学表述
   - 分声部练习（复调作品按声部练习）的必要性源自各声部的独立性，为通行表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hands%20Separate · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -24,7 +24,8 @@ instances:
 sources:
   - 节拍器（尤指梅尔策尔节拍器）于 19 世纪初推广，BPM 指每分钟拍数，为音乐史与乐理通行记载
   - rubato 为有意的速度弹性处理，与节拍器等速练习相对，为通行演奏实践表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Metronome%20and%20BPM · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

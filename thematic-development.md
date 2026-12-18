@@ -24,7 +24,8 @@ instances:
 sources:
   - 主题发展的常见手段（移位、变形、片段化、节奏改造、和声重配）及其与变奏曲式的区别，属曲式分析通则
   - 发展中"主题仍可辨识"为通行判断标准
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Thematic%20Development · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

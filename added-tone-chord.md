@@ -24,7 +24,8 @@ instances:
 sources:
   - 加音和弦 = 在完整三和弦上加入非三度叠置的音（如 add9 = 三和弦 + 九度），属和声学通则
   - 加音写法与"叠三度"的延伸和弦（九和弦）在构造上不同，为通行和声学表述
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Added-Tone%20Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

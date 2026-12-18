@@ -25,7 +25,8 @@ sources:
   - 模仿指一条旋律线在其他声部依次重现，属对位学通则
   - 严格模仿与自由模仿、紧接模仿（stretto）的分类为通行对位教学表述
   - Kostka, Tonal Harmony — 对位与和声节奏相关章节
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Imitation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

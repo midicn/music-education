@@ -24,7 +24,8 @@ instances:
 sources:
   - 自由节拍指无固定等分拍与重音周期的节奏组织方式；西方见于圣咏、宣叙调与弹性速度，属乐理通则
   - 「散板」为中国戏曲与器乐中的自由节拍形式，有板式而无等分律动，为通行戏曲音乐表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Free%20Metre%20and%20Sanban · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

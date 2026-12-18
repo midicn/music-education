@@ -25,7 +25,8 @@ instances:
 sources:
   - 大调音阶的音程结构（全全半全全全半）与调号推导规则，属乐理通则
   - 大调音阶共 15 个调号写法（含等音调）为通行表述
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Major%20Scale · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

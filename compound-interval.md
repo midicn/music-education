@@ -23,7 +23,8 @@ instances:
 sources:
   - 单音程（八度以内）与复音程（超出八度）的划分，属乐理通则
   - 复音程"减 7 得单音程"的换算方法为通行表述，行文为原创
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Simple%20and%20Compound%20Intervals · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

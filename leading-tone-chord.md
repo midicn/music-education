@@ -26,7 +26,8 @@ sources:
   - 导七和弦建立在音阶第 7 级；大调为半减七、小调（升 7 级）为减七，属和声学通则
   - 导七与属七同属属功能，区别在低音位置（导音而非属音），为通行和声学表述
   - Kostka, Tonal Harmony — 声部进行与和声功能相关章节
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Leading-Tone%20Seventh · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -24,7 +24,8 @@ instances:
 sources:
   - 慢练的目的是形成正确的动作定型；速度应降到"完全不出错"为止，为通行乐器教学表述
   - 慢练须保持与实际演奏一致的动作形态（避免因放慢而改变用力与动作幅度），为通行演奏教学要点
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Slow%20Practice · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

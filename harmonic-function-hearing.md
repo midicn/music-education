@@ -25,7 +25,8 @@ sources:
   - 《和声学教程》，人民音乐出版社，功能组与主属关系章节
   - 勋伯格《和声学》，人民音乐出版社，关于调性与功能感的论述
   - Rameau, Traité d'harmonie, 关于和弦功能与低音的章节
-updated: 2026-12-01
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hearing%20Harmonic%20Function%20and%20Where%20It%20Wants%20to%20Go · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

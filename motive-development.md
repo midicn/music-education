@@ -25,7 +25,8 @@ sources:
   - 勋伯格《作曲基本原理》，人民音乐出版社，关于动机与展开的章节
   - 吴祖强《曲式与作品分析》，人民音乐出版社，主题发展与变奏部分
   - Hindemith, The Craft of Musical Composition, 关于动机转化的论述
-updated: 2026-12-01
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Techniques%20for%20Developing%20a%20Motive · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

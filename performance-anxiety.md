@@ -24,7 +24,8 @@ instances:
 sources:
   - 演奏紧张的生理与认知机制（肌肉僵硬、注意力内收、工作记忆占用）为通行表演心理学研究结论
   - 应对策略（表演式练习 / 注意力外移 / 多重记忆备份 / 呼吸）为通行演奏教学表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Performance%20Anxiety · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

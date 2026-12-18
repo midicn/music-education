@@ -24,7 +24,8 @@ instances:
 sources:
   - 节奏听辨的三层（拍 / 节奏型 / 速度）与"先找拍再抓型"的训练顺序，为通行视唱练耳教学表述
   - 无明确拍点的音乐（自由节拍 / 散板）中不宜强行判定拍值，为通行表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hearing%20Rhythm · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

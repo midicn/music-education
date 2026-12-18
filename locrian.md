@@ -23,7 +23,8 @@ instances:
 sources:
   - 洛克里亚调式 = 自然小调降第 2 级与第 5 级；亦等于大调音阶自第 7 级起的排列，属乐理通则
   - 主音上方为减五度、缺乏稳定的五度支撑，故极少独立成曲，为通行理论表述
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Locrian%20Mode · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

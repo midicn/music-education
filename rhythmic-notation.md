@@ -24,7 +24,8 @@ instances:
 sources:
   - 时值记号以比例关系（全 / 二 / 四 / 八 = 2 / 1 / 1/2 / 1/4）表示长短；绝对时长由速度决定，属记谱法通则
   - 附点、连线、休止符与谱号体系为通行记谱规范
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Notating%20Rhythm · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

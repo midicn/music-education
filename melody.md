@@ -24,7 +24,8 @@ instances:
 sources:
   - 旋律的四个可分析维度（音程关系 / 节奏 / 轮廓 / 句读）为旋律分析通行框架
   - 旋律的音高轮廓与节奏轮廓可相互独立变化，为通行旋律学表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Making%20of%20a%20Melody · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

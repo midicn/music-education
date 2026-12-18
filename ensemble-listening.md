@@ -24,7 +24,8 @@ instances:
 sources:
   - 合奏中倾听他人优先于自我监听；节奏对齐与和声定位依赖对他声部的听觉，为通行室内乐与乐队教学表述
   - 不演奏时仍需数拍（休止期间保持内在拍）为通行合奏训练要点
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ensemble%20Listening · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

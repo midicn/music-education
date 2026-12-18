@@ -24,7 +24,8 @@ instances:
 sources:
   - 常见装饰音记号（倚音 / 颤音 / 波音 / 回音）及其奏法随时代与地区变化，为历史演奏法通行研究结论
   - 装饰音的功能（强调 / 增加流动 / 为演奏者留出空间）为通行乐理与演奏教学表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ornaments · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

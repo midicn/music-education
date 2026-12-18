@@ -25,7 +25,8 @@ instances:
 sources:
   - 在音阶各音上叠三度即得调内三和弦（大调为 大三/小三/小三/大三/大三/小三/减三），属和声学通则
   - 调式各音上叠三度所得和弦序列不同，为调式和声学的通行表述
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Scales%20as%20Harmony · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -25,7 +25,8 @@ sources:
  - 二段体（AB）的定义、巴洛克舞曲中"每段各重复一次"的记谱习惯，属曲式分析通则
  - 带再现的二段体与奏鸣曲式在调性设计上的传承关系，为通行音乐史与曲式学表述
   - Kostka, Tonal Harmony — 曲式相关章节
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Binary%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

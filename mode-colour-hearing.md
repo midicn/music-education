@@ -25,7 +25,8 @@ sources:
   - 李重光《音乐理论基础》，人民音乐出版社，调式与调性章节
   - 勋伯格《作曲基本原理》，人民音乐出版社，关于调式色彩的论述
   - Hindemith, The Craft of Musical Composition, 关于音阶与调式特征的章节
-updated: 2026-12-01
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hearing%20Modal%20Colour%20and%20Where%20the%20Semitones%20Fall · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

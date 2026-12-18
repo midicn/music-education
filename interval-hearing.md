@@ -24,7 +24,8 @@ instances:
 sources:
   - 调内音程听辨与孤立音程听辨的区别（前者以主音为参照、后者脱离脉络），为通行视唱练耳教学表述
   - 同一音程在不同调内位置承担不同功能，为通行和声学与练耳教学结论
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hearing%20Intervals%20in%20Context · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

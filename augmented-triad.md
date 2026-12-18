@@ -24,7 +24,8 @@ instances:
 sources:
   - 增三和弦 = 大三度 + 大三度，根音到五音为增五度，属和声学通则
   - 增三和弦因结构对称而只有四个不同形态（互为等音），为通行和声学表述
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Augmented%20Triad · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

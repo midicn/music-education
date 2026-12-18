@@ -24,7 +24,8 @@ instances:
 sources:
   - 听辨训练的顺序（单音→音程→和弦→调性）与锚点曲法，属通行视唱练耳教学体系
   - 音数比较法与本条给出的练习设计为原创整理
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Interval%20Ear%20Training · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

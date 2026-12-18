@@ -25,7 +25,8 @@ sources:
   - 赋格的段落逻辑（呈示段 / 中间段 / 结束段）与各段常见手法，属曲式分析通则
   - 与奏鸣曲式的对照（赋格不依赖调性对比而依赖素材层叠），为通行表述
   - Kostka, Tonal Harmony — 曲式相关章节
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Fugue%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

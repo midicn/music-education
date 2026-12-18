@@ -24,7 +24,8 @@ sources:
   - 平行五度与平行八度在和声写作中被避免，原因在于声部独立性的丧失，属对位与和声学通则
   - 隐伏五八度（同向到达）同样受限、平行三六度则允许，为通行和声写作表述
   - Kostka, Tonal Harmony — 声部进行与和声功能相关章节
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Parallel%20Fifths%20and%20Octaves · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

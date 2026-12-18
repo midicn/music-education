@@ -23,7 +23,8 @@ instances:
 sources:
   - 音色的三个物理构成（分音构成、起音包络、共鸣体特性）属音乐声学通行表述
   - 波形（正弦 / 方波 / 锯齿波）与分音构成的关系属信号与声学常识
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Timbre · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

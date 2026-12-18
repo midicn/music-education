@@ -25,7 +25,8 @@ sources:
   - 《视唱练耳教程》第二册，人民音乐出版社，二声部与多声部听辨章节
   - 贾斯汀《对位法》，人民音乐出版社，二声部写作与声部独立部分
   - Hindemith, The Craft of Musical Composition, 关于两声部纵向结合的章节
-updated: 2026-12-01
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hearing%20Two%20Parts%20and%20Switching%20Between%20Lines · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

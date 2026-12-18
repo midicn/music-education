@@ -25,7 +25,8 @@ sources:
   - 自由曲式指不套用既有曲式模式的作品；幻想曲 / 狂想曲 / 交响诗为其常见体裁，属曲式学通行表述
   - 自由曲式仍须具备内在组织逻辑（情绪弧线 / 素材关联等），为通行分析框架
   - Kostka, Tonal Harmony — 曲式相关章节
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Free%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

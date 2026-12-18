@@ -24,7 +24,8 @@ instances:
 sources:
   - 旋律听辨的通行训练顺序（轮廓 → 落音 → 音程 → 记谱）为视唱练耳教学通则
   - 听觉记忆以音高"关系"为主而非绝对频率，为音乐心理学通行研究结论
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hearing%20Melody · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

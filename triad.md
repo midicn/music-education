@@ -26,7 +26,8 @@ instances:
 sources:
   - 三和弦由根音、三音、五音构成；四种性质由两个三度的宽窄组合决定，属和声学通则
   - 四种三和弦的出现频率与稳定性差异，为通行和声学表述
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Triad · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

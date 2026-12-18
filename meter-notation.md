@@ -24,7 +24,8 @@ instances:
 sources:
   - 拍号写在谱号与调号之后、第一小节之前；中途更换写在新小节开头，为记谱法通则
   - C 与 ¢ 记号的历史来源（中世纪记谱符号）及其与现代 4/4、2/2 的对应，为音乐史与记谱法通行记载
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Writing%20Time%20Signatures · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

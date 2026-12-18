@@ -24,7 +24,8 @@ instances:
 sources:
   - 六和弦 = 三和弦 + 六度（根音到六度为大六度或小六度），属和声学通则
   - 六和弦与七和弦的第一转位在音高上重合但功能不同，为通行和声学表述
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sixth%20Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

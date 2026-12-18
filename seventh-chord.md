@@ -28,7 +28,8 @@ instances:
 sources:
   - 七和弦 = 在三和弦上再叠一个三度（共四个音、三个三度），属和声学通则
   - 七和弦因含七度而必须解决，其具体解决方向由和弦性质与调性位置决定，为通行和声学表述
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Seventh%20Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

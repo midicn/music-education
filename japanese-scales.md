@@ -23,7 +23,8 @@ instances:
 sources:
   - 都节音阶（insk/insen）与琉球音阶的五音构成与半音位置，属日本传统音乐理论的通行表述
   - 日本音阶与雅乐、俗乐诸种调式的区别属专门领域，这里只讲最常被引用的两条五声形态
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Japanese%20Scales · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

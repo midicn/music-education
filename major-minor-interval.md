@@ -25,7 +25,8 @@ instances:
 sources:
   - 大/小音程定义为"同度数下音数相差一个半音"，属乐理通则
   - 大小音程只出现在二、三、六、七度，一、四、五、八度为纯音程，为通行表述
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Major%20and%20Minor%20Intervals · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -24,7 +24,8 @@ instances:
 sources:
   - 演奏时的听觉反馈以"预期"为主，与录音回放存在系统性偏差，为通行演奏教学与音乐心理学表述
   - 录音自查的常见维度（节奏 / 力度 / 分句 / 音色）与"冷处理后回听"的方法，为通行表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Recording%20and%20Self-Assessment · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

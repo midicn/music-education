@@ -25,7 +25,8 @@ sources:
   - 《视唱练耳教程》第一册，人民音乐出版社，旋律听写与单声部听记章节
   - 李重光《音乐理论基础》，人民音乐出版社，音程与旋律部分
   - 上海音乐学院视唱练耳教研室《视唱练耳分级教程》，中级册听写部分
-updated: 2026-12-01
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Melodic%20Dictation%20from%20Contour%20to%20Pitch · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

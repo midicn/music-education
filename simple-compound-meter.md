@@ -24,7 +24,8 @@ instances:
 sources:
   - 单拍子（每拍二等分）/ 复拍子（每拍三等分，分子为 3 的倍数）/ 混合拍子（不规则组合）的分类，属乐理通则
   - 5/4 与 7/8 的重音分组（2+3 或 3+2）决定听感，为通行表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Simple%2C%20Compound%20and%20Irregular%20Metre · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

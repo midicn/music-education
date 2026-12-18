@@ -25,7 +25,8 @@ sources:
   - 一段体指全曲由一个乐思构成、不作段落级对比与回归的结构形态，属曲式分析通则
   - 一段体与"乐段"分属不同层级（乐段是旋律层结构，一段体是整曲曲式），为通行表述
   - Kostka, Tonal Harmony — 曲式相关章节
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=One-Part%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -23,7 +23,8 @@ instances:
 sources:
   - 常见舞曲节奏型的特征（圆舞曲 3/4 的"低音-和弦-和弦"、进行曲的方正步伐、探戈的附点切分）为通行乐理与音乐史表述
   - 舞曲节奏型的形态受舞蹈步法约束，为民族音乐学与舞蹈音乐研究通行表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Dance%20Rhythms · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

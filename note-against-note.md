@@ -25,7 +25,8 @@ sources:
   - 单音对位指两声部以一音对一音的时值关系结合，属对位学通则
   - 单音对位作为对位训练的第一阶段（第一类对位）的基础形态，为通行对位教学表述
   - Kostka, Tonal Harmony — 对位与和声节奏相关章节
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Note%20Against%20Note · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

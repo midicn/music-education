@@ -25,7 +25,8 @@ sources:
   - 第三类对位（四音对一音）规则：每组第一音须协和、组内可用不协和音且须级进处理，为通行对位教学体系
   - 一组之内不协和音的处理方式（经过、邻音、以及跳进的例外）为对位学通则
   - Kostka, Tonal Harmony — 对位与和声节奏相关章节
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Third%20Species · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

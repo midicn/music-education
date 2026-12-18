@@ -24,7 +24,8 @@ instances:
 sources:
   - 音程度数按音级名（含首尾）计数的定义，属乐理通则，各版教科书表述一致
   - 行文为原创，未采用参考源句式
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Interval%20Number · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

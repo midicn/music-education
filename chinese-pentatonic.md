@@ -24,7 +24,8 @@ instances:
 sources:
   - 中国五声调式的五个音级名（宫商角徵羽）与其音程结构，属中国传统乐学通则
   - 各民歌旋律依《中国民间歌曲集成》所收曲目做的结构性描述；本站不转录现代整理谱
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chinese%20Pentatonic%20Modes · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

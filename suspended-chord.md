@@ -24,7 +24,8 @@ instances:
 sources:
   - 挂留和弦 = 将三和弦的三音替换为二度或四度（sus2 / sus4），属和声学通则
   - 挂留音（suspension）源自对位法中的延留音，挂留和弦是它的和声化结果，为通行表述
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Suspended%20Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

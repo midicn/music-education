@@ -25,7 +25,8 @@ sources:
   - 勋伯格《作曲基本原理》，人民音乐出版社，关于节奏与旋律性格的章节
   - 李重光《音乐理论基础》，人民音乐出版社，节奏与音符时值部分
   - Hindemith, The Craft of Musical Composition, 关于节奏密度与乐句结构的论述
-updated: 2026-12-01
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Rhythmic%20Density%20in%20Melody · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

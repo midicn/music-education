@@ -24,7 +24,8 @@ instances:
 sources:
   - 转位口诀（度数相加为九、大↔小、增↔减、纯仍为纯），为通行乐理表述
   - 旋律转位与和声转位两个义项的区分，属乐理与对位写作常识
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Interval%20Inversion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

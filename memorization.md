@@ -24,7 +24,8 @@ instances:
 sources:
   - 背谱的常见记忆类型（肌肉 / 听觉 / 视觉 / 分析）及其可靠性差异，为通行演奏教学表述
   - 肌肉记忆在紧张状态下最先失效，为通行表演心理学结论
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Memorisation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -24,7 +24,8 @@ instances:
 sources:
   - 历史演奏法研究乐器构造、记谱惯例、速度与装饰传统、编制规模与音高标准等，为通行音乐学表述
   - 乐谱记录的是"当时演奏者需要的信息"，其余依赖惯例；历史知情演奏与现代演绎并存，为通行表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Historical%20Performance · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

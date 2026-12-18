@@ -25,7 +25,8 @@ sources:
   - 固定旋律指预先给定、作为写作骨架的旋律；中世纪以来用于定旋律弥撒与对位训练，为音乐史与对位学通行记载
   - 固定旋律在各声部间的位置可移动（低音 / 上方 / 内声部），为通行表述
   - Kostka, Tonal Harmony — 对位与和声节奏相关章节
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Cantus%20Firmus · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

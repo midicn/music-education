@@ -25,7 +25,8 @@ instances:
 sources:
   - 五声音阶可由大调音阶去掉第 4、7 级得到，为通行乐理表述
   - 五声音阶广泛存在于世界多处民间音乐中，属民族音乐学常识
-updated: 2026-09-23
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pentatonic%20Scale · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

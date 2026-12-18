@@ -24,7 +24,8 @@ instances:
 sources:
   - 视奏训练的核心原则为保持连续性（不停顿），优于逐个音的正确性，为通行乐器教学表述
   - 视奏的预备流程（先看调号 / 拍号 / 难点与结构）与"必要时简化"的策略，为通行表述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sight-Reading · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

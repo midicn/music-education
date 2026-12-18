@@ -25,7 +25,8 @@ sources:
   - 体裁由用途、场合与编制决定，曲式由结构安排决定，两者为独立维度，属曲式与体裁理论通则
   - "奏鸣曲 / 奏鸣曲式""赋格 / 赋格曲式"等名称的历史沿革，为音乐史通行表述
   - Kostka, Tonal Harmony — 曲式相关章节
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Genre%20versus%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

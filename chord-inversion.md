@@ -24,7 +24,8 @@ instances:
 sources:
   - 转位 = 把和弦中除根音外的音放在最低声部；三和弦有两个转位、七和弦有三个，属和声学通则
   - 低音位置标记法在数字低音（通奏低音）体系中的写法（6 / 6-4 / 7 / 6-5 / 4-3 / 4-2），为通行乐理表述
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chord%20Inversion%20and%20Figured%20Bass · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -25,7 +25,8 @@ sources:
   - 对位指两个或以上独立旋律线同时结合，属对位学与复调音乐通则
   - 五类对位作为由简到繁的训练阶梯（一音对一音 → 华丽对位），为通行对位教学体系
   - Kostka, Tonal Harmony — 对位与和声节奏相关章节
-updated: 2026-09-24
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Counterpoint · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
