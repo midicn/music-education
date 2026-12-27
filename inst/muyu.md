@@ -27,12 +27,13 @@ instances:
   - chinafolk-001264 | 《敲起竹板笑呵呵》 —— 竹板：民间用来打拍子的木质器物 —— 与寺院的木鱼是**同一个角色的两种身世**（**C3 · 仅限学习研究**）
 sources:
   - 形制依通行乐器资料：**整块硬木挖空**，正面开一道长缝（缝口形如鱼口），配一根木槌敲击；大小不一
-  - 「木鱼属**体鸣**乐器（敲击）」依 Hornbostel–Sachs 分类 —— **振动体是木体本身**，与前一条的[[instrument:tanggu|堂鼓]]（**膜鸣**，皮在振动）正好相对
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「木鱼属**体鸣**乐器（敲击）」依 Hornbostel–Sachs 分类 —— **振动体是木体本身**，与前一条的[[instrument:tanggu|堂鼓]]（**膜鸣**，皮在振动）正好相对
   - 「木鱼无固定音高」依通行乐器资料 —— 音高感随木鱼大小与敲击位置变化，但不构成确定的音级
   - 「木鱼原为佛教寺院的法器，诵经时用以打节拍；后进入民族管弦乐队与戏曲乐队作为节奏乐器」依通行资料
   - 「名字来自其形制 —— 早期木鱼多雕成鱼形」依通行资料
   - 「木鱼属于八音中的**木**」依通行资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Muyu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -222,6 +223,16 @@ updated: 2026-09-26
   西洋木鱼是实心木条 —— 所以木鱼的声音更"空"、更有共鸣感。
 - "八音里的'木'只是材料分类。" 它确实只说材料 ——
    但材料在这里就是全部：木鱼的声音完全来自那块木头，没有一样东西是"附加"上去的。
+
+## 练习与入门
+
+木鱼是「单槌敲击、敲点不敲线、诵经节拍器」的打击乐器，入门核心是「节奏准确 + 音头清楚」。
+
+1. **单槌敲击。** 绝大多数情况下一件乐器、一根槌、一个动作。初学先练正确的持槌与敲击姿势。
+2. **敲「点」而不敲「线」。** 它不做滚奏也不做渐强渐弱，任务就是给出清楚的时间点。初学先练清楚的时间点（音头明确、节拍稳）。
+3. **诵经的节拍器。** 寺院诵经时用木鱼统一节奏，一群人念同一段经靠这个不断重复的「笃」。初学先练稳定重复的节奏（速度均匀、不抢不拖）。
+4. **常见误区**：① 追求滚奏或渐强——木鱼不做这些，它的任务是时间点；② 忽视节奏稳定——木鱼是节拍器，节奏不稳就失职；③ 敲击部位不对——要敲规定部位，音头才清楚。
+5. **自测标准**：持槌敲击姿势正确；时间点清楚（音头明确）；稳定重复节奏（速度均匀）。达到这三条，就可以承担木鱼节拍任务了。
 
 ## 下一步
 
@@ -419,6 +430,24 @@ instruments.**)*
   long slit, the woodblock is a solid bar** — which is why the muyu sounds hollower and more resonant.
 - "Wood in the bayin is only a material label." It is only a material label — **but here the material is
   everything: a muyu's sound comes entirely from that block, with nothing added.**
+
+## Practice and getting started
+
+The muyu is a percussion instrument of "single-mallet striking, striking points not lines, and serving as the
+chanting metronome"; the beginner's core is "accurate rhythm and a clear attack".
+
+1. **Single-mallet striking.** Usually one instrument, one mallet, one action. Drill the correct mallet-
+   holding and striking posture first.
+2. **Strike "points", not "lines".** It does no rolls and no crescendo or diminuendo; its task is to give
+   clear points in time. Drill clear points in time (a definite attack, a steady beat) first.
+3. **The chanting metronome.** In temples the muyu unifies the rhythm of chanting, a group reciting a passage
+   relying on this repeated "tok". Drill steady repeated rhythm (even speed, neither rushed nor dragging)
+   first.
+4. **Common pitfalls**: (1) chasing rolls or dynamics — the muyu does none of these; its task is points in
+   time; (2) ignoring rhythmic stability — it is the metronome, and an unsteady rhythm fails its duty; (3)
+   striking the wrong part — hit the designated spot for a clear attack.
+5. **Self-check**: a correct mallet-holding and striking posture; clear points in time (a definite attack); a
+   steady repeated rhythm (even speed). Meet these three and you can take muyu rhythm tasks.
 
 ## Next
 

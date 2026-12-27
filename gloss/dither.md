@@ -17,7 +17,7 @@ links:
   - "[[glossary:sample-rate]]"
 sources:
   - 抖动与噪声整形，参 Bob Katz, Mastering Audio 与通行母带教材
-  - https://prod.fabfilter.com/help/pro-l/using/dithering
+  - https://www.fabfilter.com/help/pro-l/using/dithering
 updated: 2026-11-03
 ---
 

@@ -22,7 +22,8 @@ instances:
 sources:
   - 黎锦晖《毛毛雨》— 1927年首版与演唱方式核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Shanghai%20Shidaiqu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s q s q s q s q s q s q s q s q","bpm":120,"label":"时代曲的狐步舞步（示意）","label_en":"The foxtrot step behind shidaiqu, schematic","hint":"切分的舞步感来自爵士与舞厅乐队；时代曲的唱法还要靠麦克风。","hint_en":"The syncopated step comes from jazz and ballroom bands. Shidaiqu singing also depends on the microphone."}
 ```
+
+## 延伸核对
+
+《上海时代曲》延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:trumpet]]、[[instrument:tenor-saxophone]]。条目附带的 3 条曲库参照（thesession-018468、giantmidi-010486、chinafolk-008925）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Shidaiqu is often taken for folk song. It is urban popular music with composers,
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "s q s q s q s q s q s q s q s q", "bpm": 120, "label": "The foxtrot step behind shidaiqu, schematic", "label_en": "The foxtrot step behind shidaiqu, schematic", "hint": "The syncopated step comes from jazz and ballroom bands. Shidaiqu singing also depends on the microphone.", "hint_en": "The syncopated step comes from jazz and ballroom bands. Shidaiqu singing also depends on the microphone."}
 ```
+
+## Verification notes
+
+For Shanghai Shidaiqu, further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:trumpet]], [[instrument:tenor-saxophone]]. The 3 catalogue references (thesession-018468, giantmidi-010486, chinafolk-008925) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

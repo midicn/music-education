@@ -28,9 +28,10 @@ sources:
   - 结构依通行制琴资料：管身展开约 5.5 米，是全族最长；管径最大，**圆锥比例大**，喇叭口宽大且朝上；深杯号嘴；四至六个活塞
   - 「大号在管弦乐里按 C 调实音记谱；英式铜管乐队里按降 B 调移调记谱」依通行配器与铜管乐队惯例
   - 「音域约 D1–F4」依通行配器资料
-  - 「低音区泛音间距极大，必须靠更多活塞补齐中间的音」依管乐器声学
+  - https://www.acs.psu.edu/drussell/Demos.html · 「低音区泛音间距极大，必须靠更多活塞补齐中间的音」依管乐器声学
   - 「大号在 1835 年取得专利，取代了此前承担低音的奥菲克莱德号」依乐器史
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tuba · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -211,6 +212,16 @@ updated: 2026-09-26
   三个活塞的管长组合在低音区填不满十二个半音。
 - "大号在乐队里只是加厚。" 它同时决定和声的重心位置 ——
   加与不加、或者换成苏萨号，整个音响的稳定性会变。
+
+## 练习与入门
+
+大号是「气量要求极高、吐音要厚」的低音铜管，入门核心是「气息支撑 + 厚吐音 + 持握耐力」。
+
+1. **持握方式先定。** 大号有抱持式（号身抱在身前、喇叭口朝上）与扛肩式（放肩上、用于行进）两类。大型大号重量可观，持握方式直接影响耐力，初学先选抱持式练稳。
+2. **气量要求极高。** 大号管最长管径最粗，维持低音需要非常大的稳定气流。先练腹式呼吸建立气息支撑，再练长音。
+3. **吐音要「厚」。** 低音区的音头如果不控制会变成模糊一团，所以大号吐音比小号更讲究「重量感」。先练慢速单吐，找到厚实的音头。
+4. **常见误区**：① 用小号的气量吹大号——大号要的气量大得多，气不足音就虚；② 吐音求快不求厚——低音吐音要重量感，快而薄反而糊；③ 忽视持握耐力——大号重，要用背带或支架分担。
+5. **自测标准**：气息支撑够、低音长音稳；厚吐音音头清楚；持握方式稳定不累。达到这三条，就可以练简单大号曲与低音线条了。
 
 ## 下一步
 
@@ -405,6 +416,24 @@ another.**
   apart** — three valves' worth of lengths cannot fill every semitone down there.
 - "In a band the tuba is just thickness." It also places the centre of gravity of the harmony —
   whether it plays, or is replaced by a sousaphone, changes the stability of the whole sound.
+
+## Practice and getting started
+
+The tuba is a low brass instrument with "an enormous air demand and thick tonguing"; the beginner's core is
+"breath support, thick tonguing and holding endurance".
+
+1. **Set the holding style first.** The tuba has two styles: held in front (bell up) and shouldered (for
+   marching bands). Large tubas are heavy, and the holding style directly affects endurance; a beginner should
+   settle the held style first.
+2. **The air demand is enormous.** The tuba has the longest, widest-bore tubing, and holding the low register
+   needs a very large, steady airflow. Drill belly breathing for support first, then long tones.
+3. **Tongue "thickly".** An uncontrolled low-register attack becomes a blur, so tuba tonguing demands more
+   "weight" than the trumpet's. Drill slow single tonguing first to find a thick attack.
+4. **Common pitfalls**: (1) using trumpet-sized air — the tuba needs far more, and thin air makes the tone
+   airy; (2) rushing tonguing for speed over thickness — low tonguing wants weight, and fast-but-thin is
+   muddy; (3) ignoring holding endurance — the tuba is heavy, so share the load with a strap or stand.
+5. **Self-check**: enough breath support with steady low long tones; a clear, thick tongued attack; a stable,
+   un-tiring hold. Meet these three and you can play simple tuba pieces and low lines.
 
 ## Next
 

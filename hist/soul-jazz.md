@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Soul jazz（Oxford University Press），用于核对厂牌与人物
   - Peter Guralnick, Sweet Soul Music（Harper & Row, 1986），用于核对福音与节奏布鲁斯背景
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Soul%20Jazz · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ Jimmy Smith 定义管风琴三重奏，Horace Silver 把福音与布鲁斯写进
 ```audiolab
 {"type":"instrument","gm":"Tenor Sax","synth":"reed","phrase":["Bb3","D4","F4","G4","Bb4","A4","G4","F4","D4","Bb3","G3","Bb3"],"label":"灵魂爵士的福音式乐句","label_en":"A gospel-tinged soul jazz phrase","hint":"听布鲁斯音与装饰音，句子像在教堂里一呼一应","hint_en":"Hear the blues notes and ornaments, the phrase answering like a church call"}
 ```
+
+## 延伸核对
+
+《灵魂爵士》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:seventh-chord]]展开；音色参照可对照[[instrument:hammond-organ]]、[[instrument:tenor-saxophone]]。条目附带的 4 条曲库参照（groove-000013、groove-000002、cyberhymnal-002828、aria-015990）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Soul jazz is not smooth jazz: the former keeps a rough tone and live feel, while
 ```audiolab
 {"type":"instrument","gm":"Tenor Sax","synth":"reed","phrase":["Bb3","D4","F4","G4","Bb4","A4","G4","F4","D4","Bb3","G3","Bb3"],"label":"A gospel-tinged soul jazz phrase","hint":"Hear the blues notes and ornaments, the phrase answering like a church call"}
 ```
+
+## Verification notes
+
+For Soul Jazz, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:seventh-chord]]; timbre references include [[instrument:hammond-organ]], [[instrument:tenor-saxophone]]. The 4 catalogue references (groove-000013, groove-000002, cyberhymnal-002828, aria-015990) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

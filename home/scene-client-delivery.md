@@ -13,7 +13,8 @@ alias: [客户交付, 成品交付, client delivery]
 order: 12
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
-updated: 2026-10-31
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Delivering%20to%20a%20Client · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -42,7 +43,16 @@ updated: 2026-10-31
 - 清单逐项对得上：格式、采样率、位深、时长、版本数，无"我以为你会给"的缺口。
 - 响度符合约定（如 −14 LUFS，真峰值 ≤ −1 dBTP），版本间一致。
 - 修改轮次与反馈时间戳有记录，交付后 48 小时内客户能确认收到并打开。
-:::
+
+## 衔接系统课程
+
+要把「给客户交付成品」这件事真正做成，建议顺着下面的课程把“交付的目标是客户不用回来问你，而不是文件足够全”背后的基础补齐；每课都有讲解、图示、练习与验收。
+
+- [第 29 课 · DAW 入门](../course/course-l29-daw/)
+- [第 30 课 · 混音概念](../course/course-l30-mixing/)
+- [第 32 课 · 毕业项目](../course/course-l32-capstone/)
+
+
 
 ::: en
 Delivery is not sending an audio file. **The client wants something usable immediately**, and answers they can find without calling you.
@@ -70,4 +80,13 @@ A package: master, stems, a version matrix (main, instrumental, short cut, bed),
 - Every checklist item matches: format, sample rate, bit depth, duration, version count, with no assumed gaps.
 - Loudness meets the agreement (e.g. −14 LUFS, true peak ≤ −1 dBTP) and stays consistent across versions.
 - Revision rounds and feedback timestamps are logged, and the client confirms receipt within 48 hours.
-:::
+
+## Where this connects in the course
+
+To build the foundations behind “Delivering to a Client”, work through the matching lessons below in order; each includes explanations, diagrams, practice and acceptance checks — focus: Delivery succeeds when the client does not have to ask again, not when the folder is complete
+
+- [Lesson 29 · DAW Introduction](../course/course-l29-daw/)
+- [Lesson 30 · Mixing Concepts](../course/course-l30-mixing/)
+- [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
+
+

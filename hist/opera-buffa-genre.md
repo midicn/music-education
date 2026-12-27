@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Opera buffa.
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2 (Oxford University Press, 2005).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Opera%20Buffa · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["C4","C4","C4","D4","C4","C4","E4","D4"],"label":"喜歌剧的绕口令","label_en":"A buffo patter phrase","hint":"听同音反复越唱越快，句尾用齐奏收住","hint_en":"Hear the repeated notes speed up, then stop on a crisp tutti"}
 ```
+
+## 延伸核对
+
+《喜歌剧》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:opera-buffa]]、[[glossary:opera-seria]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（pdmx-000924、pdmx-002851、pdmx-001382、pdmx-000595）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Comic opera is not shapeless farce, since its ensembles and act finales are tigh
 ```audiolab
 {"type": "instrument", "gm": "Voice Oohs", "synth": "vocal", "phrase": ["C4", "C4", "C4", "D4", "C4", "C4", "E4", "D4"], "label": "A buffo patter phrase", "label_en": "A buffo patter phrase", "hint": "听同音反复越唱越快，句尾用齐奏收住", "hint_en": "Hear the repeated notes speed up, then stop on a crisp tutti"}
 ```
+
+## Verification notes
+
+For Opera Buffa, its time coordinate is [[period:classical]]; further reading centres on [[glossary:opera-buffa]], [[glossary:opera-seria]]; timbre references include [[instrument:voice]]. The 4 catalogue references (pdmx-000924, pdmx-002851, pdmx-001382, pdmx-000595) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -43,8 +43,9 @@ sources:
   - 音乐与文化身份的关系为民族音乐学、社会学中的常见研究主题；通识性介绍，不引具体研究数字
 
   - 涉及的曲目均标注来源与许可档位，可在线试听
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Cultural%20Identity%20%E2%80%94%20Why%20%22Our%20Songs%22%20Matter · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 
-updated: 2026-09-29
+updated: 2026-12-18
 
 ---
 

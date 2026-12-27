@@ -21,11 +21,21 @@ instances:
 sources:
   - Grove Music Online, entry Tonic Sol-fa.
   - Bernarr Rainbow, The Land Without Music (Boydell Press).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tonic%20Sol-fa%20and%20Mass%20Sight-Singing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 五线谱要求先认线和间，再算音程。柯温换了一条路，用 do re mi 直接标出音级，只要知道主音在哪里，谁都能开口唱。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 十九世纪四十至五十年代，伦敦与诺里奇。 |
+| 发生了什么 | 这套体系用 do re mi fa sol la ti 七个音节代表音级，do 的位置随调移动，唱名本身就是音级，不必先读谱号。 |
+| 改变了什么 | 识谱的门槛降了下来，工人、儿童与女性合唱团不必先受多年器乐训练。 |
+| 听这个转折 | 先听《Amazing Grace》的新不列颠曲调，旋律以级进为主，用首调唱名唱一遍就能感到主音的位置。 |
 
 ## 时间与地点
 
@@ -51,10 +61,22 @@ updated: 2026-10-30
 
 这条转折属于[[period:romantic]]，术语见[[glossary:scale-degree]]与[[glossary:tonality]]。
 
+## 延伸核对
+
+《主音唱名法与大众识谱》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:scale-degree]]、[[glossary:tonality]]展开。条目附带的 3 条曲库参照（pdmx-001303、mutopia-001066、pdmx-002555）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 Staff notation asks you to name lines and spaces before you can measure an interval. Curwen took another road, marking scale degrees directly with do re mi, so anyone who knows where the tonic lies can begin to sing.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Britain in the 1840s and 1850s, in London and Norwich. |
+| What happened | The system used seven syllables, do re mi fa sol la ti, for scale degrees, with do moving to the tonic of whatever key was in use. |
+| What changed | The threshold for reading music fell. |
+| Listen for the turn | Begin with the New Britain tune of Amazing Grace, mostly stepwise, so that singing it in sol-fa immediately shows where the tonic sits. |
 
 ## Time and place
 
@@ -79,5 +101,10 @@ Begin with the New Britain tune of Amazing Grace, mostly stepwise, so that singi
 ## Related entries
 
 This turn belongs to [[period:romantic]]; see [[glossary:scale-degree]] and [[glossary:tonality]].
+
+## Verification notes
+
+For Tonic Sol-fa and Mass Sight-Singing, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:scale-degree]], [[glossary:tonality]]. The 3 catalogue references (pdmx-001303, mutopia-001066, pdmx-002555) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

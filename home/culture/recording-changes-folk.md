@@ -22,7 +22,8 @@ instances:
 sources:
   - 据曲库内同一曲名多来源记录并存的实际情况作通识性说明；不针对具体录音史事件作断言
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-29
+  - "https://en.wikipedia.org/wiki/Special:Search?search=How%20Recording%20Changed%20Folk%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

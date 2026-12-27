@@ -22,7 +22,8 @@ instances:
 sources:
   - 普朗克生平、六人团与作品 FP 编号，参 The New Grove Dictionary of Music and Musicians, "Poulenc, Francis"
   - 二十世纪法国新古典主义与宗教音乐背景，参通行普朗克研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Francis%20Poulenc · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","B4","A4","G4","E4","C4"],"label":"普朗克：笑意里的一点酸","label_en":"Poulenc: a little acid inside the smile","hint":"借钢琴近似：听旋律明明是大调，和声却忽然拐进一个不属于它的音。真正的作品里，这种错位还会被节奏的弹性放大。","hint_en":"A piano stands in: the tune is clearly major, yet the harmony suddenly turns to a note that does not belong. In the real pieces, rhythmic flexibility makes that dislocation larger."}
 ```
+
+## 延伸核对
+
+《普朗克》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:nocturne]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-003890、giantmidi-003889、giantmidi-003887、giantmidi-003878）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ Poulenc made French music light and human again after the war, and his songs and
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","B4","A4","G4","E4","C4"],"label":"Poulenc: a little acid inside the smile","label_en":"Poulenc: a little acid inside the smile","hint":"A piano stands in: the tune is clearly major, yet the harmony suddenly turns to a note that does not belong. In the real pieces, rhythmic flexibility makes that dislocation larger.","hint_en":"A piano stands in: the tune is clearly major, yet the harmony suddenly turns to a note that does not belong. In the real pieces, rhythmic flexibility makes that dislocation larger."}
 ```
+
+## Verification notes
+
+For Francis Poulenc, its time coordinate is [[period:modern]]; further reading centres on [[glossary:nocturne]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-003890, giantmidi-003889, giantmidi-003887, giantmidi-003878) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

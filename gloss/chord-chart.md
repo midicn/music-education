@@ -16,7 +16,8 @@ links:
   - "[[glossary:key]]"
 sources:
   - 和弦谱的符号惯例与段落记法，参 The New Grove Dictionary of Music and Musicians, "Chord"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chord%20Chart · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

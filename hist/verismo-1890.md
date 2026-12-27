@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Verismo 条目，用于核对《乡村骑士》1890 年与《丑角》1892 年的首演
   - Richard Taruskin, The Oxford History of Western Music, vol. 4 (Oxford, 2005), for verismo and its literary sources
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Verismo%20Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:romantic]]，舞台写法见 [[glossary:opera]]，乐队色彩见 [[glossary:timbre]]。
+
+## 延伸核对
+
+《真实主义歌剧》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]、[[glossary:timbre]]展开。条目附带的 3 条曲库参照（pdmx-000603、pdmx-001711、giantmidi-005049）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ In the Cavalleria intermezzo hear how the strings place religious calm and priva
 ## Read next
 
 This turn belongs to [[period:romantic]]; the stage manner is discussed under [[glossary:opera]], and the orchestral colour under [[glossary:timbre]].
+
+## Verification notes
+
+For Verismo Opera, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]], [[glossary:timbre]]. The 3 catalogue references (pdmx-000603, pdmx-001711, giantmidi-005049) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

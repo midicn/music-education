@@ -21,7 +21,8 @@ instances:
 sources:
   - 邻接权家族的通识介绍，以中国著作权法「与著作权有关的权利」体系为背景，不构成法律意见
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Neighbouring%20Rights%20%E2%80%94%20Performers%20and%20Producers · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

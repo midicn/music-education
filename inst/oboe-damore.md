@@ -29,7 +29,8 @@ sources:
   - 「柔音管在现代乐谱中按实音记谱，不按双簧管指法移调」依通行配器惯例（历史上亦有按双簧管记谱的写法）
   - 「18 世纪上半叶在德国广泛使用，巴赫为它写过相当数量的独奏与助奏声部；19 世纪几乎停用，20 世纪复兴」依乐器史
   - ⚠️ 库内没有标题可确认为柔音管的曲目 —— 本条给出的是**同族双簧管曲目**作音区与音色对照，音色由试听件负责
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Oboe%20d%27amore · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -218,6 +219,16 @@ updated: 2026-09-26
 - "它只是双簧管挪低一点。" 管长只多 8 厘米，喇叭口却换了形状。它的音色不是"低一点的双簧管"，而是族内一条独立坐标上的点。
 - "曲目太少，所以不重要。" 它的分量几乎完全来自巴洛克。巴赫留下的那些声部，足以让它在任何一次古乐演奏中出场。
 - "通用音色表里有它。" General MIDI 里没有柔音管，只能借双簧管近似。上面的试听件就是这么做的。
+
+## 练习与入门
+
+柔音管（oboe daamore/cambon）是「双簧管同源、哨片略大、弯管持握」的巴洛克双簧乐器，入门核心是「弯管持握 + 宽键距适应 + 圆润连奏」。
+
+1. **弯管与肩带持握。** 柔音管管身比双簧管长、有弯管（crook），多数演奏者使用颈带。初学先调好弯管角度与颈带长度。
+2. **键距更宽。** 管身更长，手指伸展距离随之增大，快速乐句需要重新适应。初学先练手型适应宽键距，再练基本音阶。
+3. **圆润连奏。** 柔音管曲目多要求圆润的连奏、较少的重音。初学先练连奏音阶与弱奏长音，适应它的抒情性格。
+4. **常见误区**：① 用双簧管的持握弹柔音管——它要弯管与颈带；② 忽视键距适应——键距宽，要先练手型；③ 用双簧管的重音习惯——柔音管要圆润连奏、少重音。
+5. **自测标准**：弯管持握稳定；宽键距手型适应、基本音阶干净；连奏音阶圆润。达到这三条，就可以练巴洛克柔音管曲与抒情线条了。
 
 ## 下一步
 
@@ -412,6 +423,23 @@ else can hold.
 - "A small repertoire means it hardly matters." Its weight comes almost entirely from the Baroque —
   the parts Bach left are enough to put it in any period performance.
 - "General MIDI has one." It does not; an oboe sample is the only stand-in (as in the sample above).
+
+## Practice and getting started
+
+The oboe daamore (cambon) is a Baroque double-reed instrument "of oboe origin, with a slightly larger reed and
+a curved crook"; the beginner's core is "crook holding, adapting to wide key spacing and rounded legato".
+
+1. **Crook and strap holding.** The oboe daamore's body is longer than the oboe's with a curved crook, and most
+   players use a neck strap. Set the crook angle and strap length first.
+2. **Wider key spacing.** The longer body means greater finger stretch, and fast passages need readaptation.
+   Adapt the hand shape to the wide spacing first, then basic scales.
+3. **Rounded legato.** Its repertoire mostly asks for rounded legato and fewer accents. Drill legato scales and
+   soft long tones first to adapt to its lyrical character.
+4. **Common pitfalls**: (1) holding it like an oboe — it needs a crook and strap; (2) ignoring the wide
+   spacing — adapt the hand shape first; (3) using oboe accent habits — the oboe daamore wants rounded legato
+   and few accents.
+5. **Self-check**: a stable crook hold; a hand adapted to wide spacing with clean basic scales; rounded legato
+   scales. Meet these three and you can play Baroque oboe daamore pieces and lyrical lines.
 
 ## Next
 

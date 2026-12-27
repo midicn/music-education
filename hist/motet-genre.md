@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Motet".
   - Richard Taruskin, The Oxford History of Western Music, vol. 1.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Motet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["C4","E4","G4","C5","G4","E4","C4","D4","E4","F4","E4","D4","C4"],"label":"模仿进入的动机","label_en":"A motive passed between voices","hint":"听同一动机在高声部重复，像四个声音依次接话","hint_en":"Hear the same motive return in the upper voice, as if four voices took turns"}
 ```
+
+## 延伸核对
+
+《经文歌》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:motet]]、[[glossary:counterpoint]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（pdmx-002071、pdmx-002778、pdmx-002883、pdmx-001151）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ A motet is not a Mass; it usually sets a single text. It is not always Latin or 
 ```audiolab
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["C4", "E4", "G4", "C5", "G4", "E4", "C4", "D4", "E4", "F4", "E4", "D4", "C4"], "label": "A motive passed between voices", "label_en": "A motive passed between voices", "hint": "听同一动机在高声部重复，像四个声音依次接话", "hint_en": "Hear the same motive return in the upper voice, as if four voices took turns"}
 ```
+
+## Verification notes
+
+For Motet, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:motet]], [[glossary:counterpoint]]; timbre references include [[instrument:voice]]. The 4 catalogue references (pdmx-002071, pdmx-002778, pdmx-002883, pdmx-001151) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

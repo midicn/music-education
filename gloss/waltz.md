@@ -17,7 +17,8 @@ links:
   - "[[glossary:polonaise]]"
 sources:
   - 圆舞曲的起源、三拍子与维也纳传统，参 The New Grove Dictionary of Music and Musicians, "Waltz"
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Waltz · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

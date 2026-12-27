@@ -23,7 +23,8 @@ instances:
 sources:
   - 泰勒曼生平、汉堡职位与 TWV 编号，参 The New Grove Dictionary of Music and Musicians, "Telemann, Georg Philipp"
   - 德国晚期巴洛克器乐与出版文化的背景，参通行泰勒曼研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Georg%20Philipp%20Telemann · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Recorder","synth":"blown","phrase":["D5","E5","F#5","G5","F#5","E5","D5","A4"],"label":"泰勒曼的竖笛：像人声一样换气","label_en":"Telemann's recorder: breathing like a voice","hint":"借竖笛近似：听乐句在哪里吸气，装饰音怎样落在拍点上。真正的奏鸣曲还要听数字低音怎样推着旋律往前走。","hint_en":"A recorder stands in: hear where the phrase breathes and how ornaments land on the beat. The real sonatas also let the continuo push the melody forward."}
 ```
+
+## 延伸核对
+
+《泰勒曼》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:suite]]展开；音色参照可对照[[instrument:recorder]]、[[instrument:flute]]。条目附带的 4 条曲库参照（pdmx-002820、giantmidi-004818、giantmidi-004819、giantmidi-004820）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Telemann was more famous than Bach in his lifetime, and his mixed style anticipa
 ```audiolab
 {"type":"instrument","gm":"Recorder","synth":"blown","phrase":["D5","E5","F#5","G5","F#5","E5","D5","A4"],"label":"Telemann's recorder: breathing like a voice","label_en":"Telemann's recorder: breathing like a voice","hint":"A recorder stands in: hear where the phrase breathes and how ornaments land on the beat. The real sonatas also let the continuo push the melody forward.","hint_en":"A recorder stands in: hear where the phrase breathes and how ornaments land on the beat. The real sonatas also let the continuo push the melody forward."}
 ```
+
+## Verification notes
+
+For Georg Philipp Telemann, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:suite]]; timbre references include [[instrument:recorder]], [[instrument:flute]]. The 4 catalogue references (pdmx-002820, giantmidi-004818, giantmidi-004819, giantmidi-004820) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

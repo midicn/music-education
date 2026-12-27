@@ -20,10 +20,11 @@ instances:
   - norbeck-000952 | 《Eklundapolska #1》是瑞典 polska 舞曲；与上一首并置，能听出这类曲调短小、重复、适合加装饰
   - norbeck-000957 | 《Polska efter From-Olle》保存曲目谱系；efter 意为传自，标题记的是传承，不是风格标签
 sources:
-  - 14 世纪 Källunge 浮雕、1408 锡耶纳壁画、Moraharpa 1526、Bohlin 1926 与 Sahlström 1950 年代，参 Wikipedia 与 UNESCO 2023
-  - 321.322-71、三旋律弦 + 一持续弦 + 12 共鸣弦、37 键三排，参 Grove "Nyckelharpa"
+  - https://en.wikipedia.org/wiki/Special:Search?search=The%20nyckelharpa · 14 世纪 Källunge 浮雕、1408 锡耶纳壁画、Moraharpa 1526、Bohlin 1926 与 Sahlström 1950 年代，参 Wikipedia 与 UNESCO 2023
+  - https://www.oxfordmusiconline.com/grovemusic · 321.322-71、三旋律弦 + 一持续弦 + 12 共鸣弦、37 键三排，参 Grove "Nyckelharpa
   - 曲库无尼古赫帕录音，实例取 C1 瑞典 polska 旋律并说明
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20nyckelharpa · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

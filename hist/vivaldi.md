@@ -23,7 +23,8 @@ instances:
 sources:
   - 维瓦尔第生平、皮耶塔慈善院与协奏曲创作，参 The New Grove Dictionary of Music and Musicians 的 Vivaldi 条目
   - 《四季》的标题与听点参通行录音说明与协奏曲分析，实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Vivaldi · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["E5","B4","G4","E4","B4","G4","E5","B4"],"label":"维瓦尔第：独奏与乐队的回声","label_en":"Vivaldi: solo and orchestra in echo","hint":"借小提琴近似：听短句先由独奏说出，再被低八度接住。真实的协奏曲里，回归段由整个弦乐队奏出，音量与色彩会突然变宽。","hint_en":"A violin stands in: hear the short phrase stated solo, then caught an octave lower. In the real concerto the ritornello arrives in full strings, suddenly wider in volume and colour."}
 ```
+
+## 延伸核对
+
+《维瓦尔第》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:concerto]]、[[glossary:program-music]]展开；音色参照可对照[[instrument:violin]]。条目附带的 4 条曲库参照（pdmx-000922、pdmx-001042、pdmx-000374、pdmx-000601）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ He fixed the three-movement fast–slow–fast shape of the solo concerto and it
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["E5","B4","G4","E4","B4","G4","E5","B4"],"label":"Vivaldi: solo and orchestra in echo","label_en":"Vivaldi: solo and orchestra in echo","hint":"A violin stands in: hear the short phrase stated solo, then caught an octave lower. In the real concerto the ritornello arrives in full strings, suddenly wider in volume and colour.","hint_en":"A violin stands in: hear the short phrase stated solo, then caught an octave lower. In the real concerto the ritornello arrives in full strings, suddenly wider in volume and colour."}
 ```
+
+## Verification notes
+
+For Vivaldi, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:concerto]], [[glossary:program-music]]; timbre references include [[instrument:violin]]. The 4 catalogue references (pdmx-000922, pdmx-001042, pdmx-000374, pdmx-000601) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

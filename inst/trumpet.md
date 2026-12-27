@@ -32,9 +32,10 @@ sources:
   - 结构依通行制琴资料：全长约 1.48 米（含盘绕），黄铜管身在通向喇叭口前以圆柱为主，三个活塞阀，杯形号嘴
   - 「降 B 调小号是移调乐器，记谱比实音高大二度」依通行配器资料
   - 「音域记谱 F♯3–C6（实音 E3–B♭5）」依通行配器资料
-  - 「铜管靠嘴唇振动（唇鸣）发声，音高由管长与泛音列共同决定；活塞延长管长以补齐泛音列之间的音」依管乐器声学
+  - https://www.acs.psu.edu/drussell/Demos.html · 「铜管靠嘴唇振动（唇鸣）发声，音高由管长与泛音列共同决定；活塞延长管长以补齐泛音列之间的音」依管乐器声学
   - 『库内标题含 cornet 的曲目多指文艺复兴的 cornetto（科尔内管），与本族的活塞短号不是同一件乐器』依乐器史
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Trumpet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -242,6 +243,16 @@ updated: 2026-11-02
   文艺复兴的木制（或骨制）管，靠指孔取音，不是活塞铜管。
   曲目单里看到 "cornet" 要先判断是哪一个 —— 名字相同不等于乐器相同。
 
+## 练习与入门
+
+小号是铜管里入门最快的乐器之一（音域集中、指法简单），但「出声容易、出声好难」——嘴唇振动（embouchure）和气息是全部核心。
+
+1. **号嘴含法与口型。** 号嘴贴唇、嘴角微收如微笑状、上下唇振动部分均匀包裹号嘴内缘。初学对着镜子练，别鼓腮也别绷紧——口型是「自然闭合+气息通过」，不是用力抿。
+2. **气息与嘴唇振动配合。** 小号的声音来自嘴唇在号嘴上的振动，气息推动振动。先练中音区（C4-G4）长音，找到「放松嘴唇+稳定气息」的平衡，再练音阶。
+3. **吐音（tonguing）。** 用舌头在号嘴处轻触「Ta」或「Du」阻断气流，得到清晰音头。初学先练单吐（每个音一个 Ta），再练双吐（Ta-Ka）。
+4. **常见误区**：① 用嘴唇用力抿或牙齿紧咬控制音高——音高靠气息速度与口型松紧，抿嘴只会累且音不准；② 一上来就吹高音区——高音靠口型收紧与气息加速，急吹只会破音；③ 忽视号嘴练习——号嘴长音（只吹号嘴不接管）是铜管的基本功，能帮你单独练嘴唇振动。
+5. **自测标准**：中音区长音气息稳定、音色不抖；单吐音头干净；能在号嘴长音上坚持 8 拍不破。达到这三条，就可以练简单旋律与入门独奏曲了。
+
 ## 下一步
 
 小号族的"两个兄弟"是下一步最自然的对照：
@@ -251,6 +262,8 @@ updated: 2026-11-02
 想换一个层次看铜管，就去看 [[instrument:trombone|长号]]：
 它不用活塞，而是用滑管连续改变管长 —— 铜管三层次里"管长改变方式"的另一极。
 
+
+> 所属路径：[全站学习路径中心 · 8 条跨站路线](https://midicn.com/learning-paths/)
 :::
 
 ::: en
@@ -463,6 +476,28 @@ Trumpet, cornet and flugelhorn in the same key can share basic fingerings. Bore 
   instrument: a Renaissance wooden (or bone) pipe with finger holes**, not a valved brass.
   Seeing "cornet" on a programme, check which one — the same name is not the same instrument.
 
+## Practice and getting started
+
+The trumpet is one of the fastest brass instruments to start (concentrated range, simple valves), but "easy
+to sound, hard to sound well" — the lip vibration (embouchure) and the breath are the whole core.
+
+1. **Mouthpiece and embouchure.** Rest the mouthpiece on the lips, draw the corners in slightly as in a smile,
+   and let the vibrating part of both lips wrap the mouthpiece rim evenly. Practise in a mirror at first; do
+   not puff the cheeks or tighten — the embouchure is "natural closure plus passing air", not a hard pursing.
+2. **Breath and lip vibration together.** The trumpet's sound comes from the lips vibrating on the mouthpiece,
+   driven by breath. Drill long tones in the middle register (C4–G4) first, finding the balance of "relaxed
+   lips plus steady air", then scales.
+3. **Tonguing.** Touch the tongue lightly at the mouthpiece with a "Ta" or "Du" to stop the air and get a
+   clean attack. Drill single tonguing first (one Ta per note), then double tonguing (Ta-Ka).
+4. **Common pitfalls**: (1) pressing the lips hard or clenching the teeth to control pitch — pitch comes from
+   air speed and embouchure tension, and pursing only tires you and misses the note; (2) jumping to the high
+   register at once — the high register needs a tighter embouchure and faster air, and rushing only cracks the
+   note; (3) skipping mouthpiece practice — long tones on the mouthpiece alone are brass fundamentals and
+   train the lip vibration in isolation.
+5. **Self-check**: steady breath on middle-register long tones with an unshaky tone; clean single-tongued
+   attacks; holding a mouthpiece long tone for 8 beats without breaking. Meet these three and you can play
+   simple melodies and beginner solos.
+
 ## Next
 
 The trumpet's two brothers are the natural next comparison: the [[instrument:cornet|cornet]] (more conical)
@@ -471,4 +506,6 @@ at its clearest.
 
 For a different layer of brass, go to the [[instrument:trombone|trombone]]: no valves at all, but a **slide
 that changes the tube length continuously** — the other pole of the "how length changes" layer.
+
+> Part of: [Cross-site Learning Paths](https://midicn.com/en/learning-paths/)
 :::

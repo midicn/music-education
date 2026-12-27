@@ -20,7 +20,8 @@ instances:
 sources:
   - 音乐权利结构的通识性介绍，以中国著作权法与通行的国际制度为背景，不构成法律意见
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=How%20Many%20Rights%20Live%20in%20One%20Song · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

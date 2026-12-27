@@ -23,7 +23,8 @@ instances:
 sources:
   - 方法性建议，综合通用爵士听赏导览整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Want%20to%20Get%20into%20Jazz%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -54,7 +55,17 @@ updated: 2026-11-02
 蓝调的音调处理、和声与句法是爵士的重要资源，但不是每首爵士作品都使用十二小节蓝调。拉格泰姆、摇摆、比波普等也不能简单排成人人必须依次完成的课程。
 
 从自己愿意反复听的一首开始，再读 [[genre:jazz|爵士]]、[[genre:bebop|比波普]]、[[concept:improvisation|即兴]]与 [[concept:syncopation|切分音]]，核对具体作品中的用法。
-:::
+
+## 继续系统学习
+
+围绕「想听懂爵士乐，从哪开始」这个起步问题，下面按由浅入深列出课程；若想把“先学会一个动作——摇摆；再听主题与独奏的对话”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 7 课 · 音程深化：和弦](../../course/course-l07-chords/)
+- [第 9 课 · 和声进行](../../course/course-l09-harmony/)
+- [第 18 课 · 二十世纪至今](../../course/course-l18-modern/)
+- [第 20 课 · 听赏方法](../../course/course-l20-listening/)
+
+
 
 ::: en
 Begin with a recording that has a recognisable theme and a manageable ensemble. Follow melody, bass and drums separately, then listen to the group again. One part at a time is easier to describe than every chord at once.
@@ -84,4 +95,14 @@ Note one feature per listening pass: the soloist, a recurring bass movement, or 
 Blues inflection, harmony and phrasing are important jazz resources, but not every jazz piece uses a twelve-bar blues. Ragtime, swing and bebop are not a compulsory sequence of lessons for every listener.
 
 Start with a piece you want to hear repeatedly, then consult [[genre:jazz|Jazz]], [[genre:bebop|Bebop]], [[concept:improvisation|Improvisation]] and [[concept:syncopation|Syncopation]] in relation to that actual performance.
-:::
+
+## Continue with the course
+
+For the starting question “Want to Get into Jazz?”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Learn one gesture first — swing — then follow the talk between theme and solo
+
+- [Lesson 7 · Intervals Deeper: Chords](../../course/course-l07-chords/)
+- [Lesson 9 · Harmonic Progression](../../course/course-l09-harmony/)
+- [Lesson 18 · Twentieth Century to Now](../../course/course-l18-modern/)
+- [Lesson 20 · Listening Methods](../../course/course-l20-listening/)
+
+

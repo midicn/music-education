@@ -31,11 +31,12 @@ sources:
  - **PPG Wave 系列（1981–87）：hybrid 的胜利** —— 「**Wave 系列是前身的进化：数字声音引擎 + 模拟 VCA 与 24dB/oct VCF**」；三版：「**Wave 2（1981）8 振荡器 8-bit → Wave 2.2（1982）16 振荡器双调制轮 → Wave 2.3（1984）12-bit（经 Waveterm）· 8 部多音色**」；「**控制面板皆以独特的超群蓝 RAL 5002 着色**」；「**Wave 系列还加了内建音序器——能实时录制滤波与波表变化**」
  - **PPG Wave System：对抗 Fairlight 的拼装** —— 「**PPG Wave 可通过定制总线同时连接多个外设：『智能』键盘控制器（PRK）· 8 音扩展单元（EVU）· 以及叫 Waveterm A/B 的波计算机——用于采样、音频操作、编辑、音序与创建用户自定义波表**」；「**这套组合被称为 PPG Wave System，以采样与音序意在与更贵的 Fairlight CMI 竞争**」→ **对照 samplers 条：**「** Fairlight 是一台贵机器，PPG 是一套可拼装的中产方案——同一时代的两条民主化路线**」
  - **用户谱系（一张长名单）** —— 「**a-ha · Alphaville · David Bowie · Depeche Mode · Gary Numan · Propaganda · Jean Michel Jarre · Art of Noise · Rush · Tangerine Dream · Tears for Fears · Thomas Dolby · Ultravox · Stevie Wonder · Trevor Horn · Steven Halpern · Kitaro**……」—— ** synth-pop 与 Berlin School 的半壁江山都在名单上**
- - **矢量合成（vector synthesis）：隔壁的方法** —— 「**矢量合成由 Sequential 在 1980 年代以 Prophet VS 引入——把不同音色分配到正方形四角，用摇杆直观地混合它们——结果的声音可以用坐标平面上的单个点表示——故名矢量合成**」； **两种方法的区别**：「**矢量合成基于坐标平面位置计算四声源的音量平衡；波表合成在单个波形周期内计算不同波形的振幅比**」； **人才迁移线**：「**后来 Sequential 被 Yamaha 收购，开发团队转投 Korg——于是有了 Yamaha SY22 与 Korg Wavestation 两台矢量合成器**」（**对照 Prophet-5 的公司史：人走了，方法跟着走**）
+ - https://www.yamaha.com/en/musical_instrument_guide/ · **矢量合成（vector synthesis）：隔壁的方法** —— 「**矢量合成由 Sequential 在 1980 年代以 Prophet VS 引入——把不同音色分配到正方形四角，用摇杆直观地混合它们——结果的声音可以用坐标平面上的单个点表示——故名矢量合成**」； **两种方法的区别**：「**矢量合成基于坐标平面位置计算四声源的音量平衡；波表合成在单个波形周期内计算不同波形的振幅比**」； **人才迁移线**：「**后来 Sequential 被 Yamaha 收购，开发团队转投 Korg——于是有了 Yamaha SY22 与 Korg Wavestation 两台矢量合成器**」（**对照 Prophet-5 的公司史：人走了，方法跟着走**）
  - **PPG 关闭与 Waldorf 的续命** —— 「**PPG 1987 年关闭，但波表原理通过后代延续——包括 1990 年代的 Waldorf Microwave 家族与大量现代软件合成器（部分与 Palm 本人合作开发）**」；「**Waldorf Wave——更大更先进的旗舰——今天被视为有史以来最受追捧的合成器之一**」；「**没有 PPG 与 Waldorf，现代波表合成可能不存在**」
  - **现代：Serum 与免费 Vital** —— 「**Xfer Serum 可能是世界上最流行的波表合成器——漂亮的界面 · 拖放工作流 · 大型调制系统**」；「**Ableton Wavetable 内置于 Live Suite · Native Instruments Massive · 免费的 Vital**」；「**几乎所有现代流派——EDM · Dubstep · Cinematic · Synthwave——你听到演化的数字质感处，多半有波表合成**」
- - 「波表合成器属**电鸣**（Electrophone · 波表扫描 + 模拟滤波的 hybrid）」依 Hornbostel–Sachs 分类
-updated: 2026-10-04
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「波表合成器属**电鸣**（Electrophone · 波表扫描 + 模拟滤波的 hybrid）」依 Hornbostel–Sachs 分类
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Wavetable%20synthesis · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -21,7 +21,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Organum".
   - Richard Hoppin, Medieval Music (Norton, 1978).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Organum · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["D4","E4","F4","G4","A4","G4","F4","E4","D4","C4","D4"],"label":"持续声部上方的花腔","label_en":"Florid voice above a tenor","hint":"单声部示例只给出上方声部，想象低音把每个音拉长四拍","hint_en":"This single line stands for the upper voice; imagine the tenor holding each note four beats"}
 ```
+
+## 延伸核对
+
+《奥尔加农》时间坐标落在[[period:medieval]]；延伸对照围绕[[glossary:counterpoint]]展开；音色参照可对照[[instrument:voice]]。条目附带的 3 条曲库参照（pdmx-001598、pdmx-000064、lakh-001773）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -78,4 +83,10 @@ Organum is not unison singing, nor Bach-style functional harmony. It does not us
 ```audiolab
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["D4", "E4", "F4", "G4", "A4", "G4", "F4", "E4", "D4", "C4", "D4"], "label": "Florid voice above a tenor", "label_en": "Florid voice above a tenor", "hint": "单声部示例只给出上方声部，想象低音把每个音拉长四拍", "hint_en": "This single line stands for the upper voice; imagine the tenor holding each note four beats"}
 ```
+
+## Verification notes
+
+For Organum, its time coordinate is [[period:medieval]]; further reading centres on [[glossary:counterpoint]]; timbre references include [[instrument:voice]]. The 3 catalogue references (pdmx-001598, pdmx-000064, lakh-001773) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Matthäuspassion".
   - Christoph Wolff, Johann Sebastian Bach, The Learned Musician (W. W. Norton).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Saint%20Matthew%20Passion%20Premiere · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,9 @@ updated: 2026-10-28
 
 这条转折属于 [[period:baroque]]；体裁见 [[glossary:cantata]] 与 [[glossary:aria]]，乐器见 [[instrument:organ]]。
 
+## 延伸核对
+
+《《马太受难曲》首演》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:cantata]]、[[glossary:aria]]展开；音色参照可对照[[instrument:organ]]。条目附带的 3 条曲库参照（pdmx-002474、pdmx-000247、pdmx-001408）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,5 +80,10 @@ Begin with No. 39, Erbarme dich, where solo violin and alto stretch a single ple
 ## Read next
 
 This turn belongs to [[period:baroque]]; see [[glossary:cantata]] and [[glossary:aria]], and [[instrument:organ]].
+
+## Verification notes
+
+For The Saint Matthew Passion Premiere, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:cantata]], [[glossary:aria]]; timbre references include [[instrument:organ]]. The 3 catalogue references (pdmx-002474, pdmx-000247, pdmx-001408) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

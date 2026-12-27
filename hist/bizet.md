@@ -23,7 +23,8 @@ instances:
 sources:
   - 比才生平、罗马大奖与《卡门》1875 年首演，参 The New Grove Dictionary of Music and Musicians, "Bizet, Georges"
   - 法国十九世纪歌剧与喜歌剧院的制度背景，参通行比才研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Georges%20Bizet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D4","F4","A4","G4","F4","E4","D4","C4"],"label":"比才：哈巴涅拉的节奏底色","label_en":"Bizet: the habanera underneath","hint":"借弦乐近似：听低音反复一个带附点的音型，旋律浮在上面。真正的哈巴涅拉里，这个音型由拨弦与低音提琴一起完成。","hint_en":"A string ensemble stands in: hear the bass repeat a dotted figure while the tune floats above. In the real habanera that figure is played by pizzicato strings and double bass together."}
 ```
+
+## 延伸核对
+
+《比才》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]、[[glossary:aria]]、[[glossary:overture]]展开。条目附带的 4 条曲库参照（pdmx-000368、pdmx-001644、giantmidi-004998、giantmidi-004994）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ Carmen brought realist characters onto the opera stage and became one of the mos
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D4","F4","A4","G4","F4","E4","D4","C4"],"label":"Bizet: the habanera underneath","label_en":"Bizet: the habanera underneath","hint":"A string ensemble stands in: hear the bass repeat a dotted figure while the tune floats above. In the real habanera that figure is played by pizzicato strings and double bass together.","hint_en":"A string ensemble stands in: hear the bass repeat a dotted figure while the tune floats above. In the real habanera that figure is played by pizzicato strings and double bass together."}
 ```
+
+## Verification notes
+
+For Georges Bizet, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]], [[glossary:aria]], [[glossary:overture]]. The 4 catalogue references (pdmx-000368, pdmx-001644, giantmidi-004998, giantmidi-004994) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Opera buffa 与 Internationale 条目，用于核对喜歌剧与工人歌曲的阶层主题
   - 威廉·韦伯，《Music and the Middle Class》一书对19世纪音乐会生活的研究，用于核对听众结构的变化
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Class · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-11-02
 ## 接着读
 
 阶层冲突常在 [[glossary:opera-buffa]] 里被喜剧化，[[period:classical]] 的公共音乐会改变听众，[[glossary:opera]] 则把社会等级做成角色。
+
+## 延伸核对
+
+《阶级与音乐》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:opera-buffa]]、[[glossary:opera]]展开。条目附带的 3 条曲库参照（pdmx-000924、pdmx-000595、pdmx-001594）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Read the plot and words before comparing roles of different social rank. Listen 
 ## Read next
 
 Class conflict is made comic in [[glossary:opera-buffa]]; the public concerts of [[period:classical]] changed the audience, and [[glossary:opera]] turned social rank into a role.
+
+## Verification notes
+
+For Music and Class, its time coordinate is [[period:classical]]; further reading centres on [[glossary:opera-buffa]], [[glossary:opera]]. The 3 catalogue references (pdmx-000924, pdmx-000595, pdmx-001594) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

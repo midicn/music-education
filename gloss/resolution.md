@@ -16,7 +16,8 @@ links:
   - "[[glossary:cadence]]"
 sources:
   - 解决的定义、与终止的区别及延迟与规避写法，参 The New Grove Dictionary of Music and Musicians, "Resolution"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Resolution · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

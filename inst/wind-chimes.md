@@ -26,10 +26,11 @@ instances:
   - pdmx-001882 | Carol of the Bells —— 标题指向"铃声"的曲目，可作音色联想与时代语汇的参照
 sources:
   - 结构依通行乐器资料：**一排长度递变的金属管或竹管**（常见 20–40 根）悬挂在横梁或圆环上；分**手触发**（用刮板或手拨）与**风触发**（天然风）两类
-  - 「风铃属**体鸣**的无音高乐器（个别形制有相对音高但不构成音阶）」依 Hornbostel–Sachs 分类
-  - 「管越短音越高，因此一排管可做出向上或向下的滑扫效果」依乐器声学
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「风铃属**体鸣**的无音高乐器（个别形制有相对音高但不构成音阶）」依 Hornbostel–Sachs 分类
+  - https://www.acs.psu.edu/drussell/Demos.html · 「管越短音越高，因此一排管可做出向上或向下的滑扫效果」依乐器声学
   - 「风触发时其节奏不由任何人控制 —— 这是打击乐里少见的"非演奏者决定"的乐器」依通行认知
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Wind%20Chimes · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

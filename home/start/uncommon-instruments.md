@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用器乐学习经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Are%20Uncommon%20Instruments%20Worth%20It%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -63,7 +64,16 @@ updated: 2026-09-28
 - 中国最「不冷门」却最被低估的名器：[[instrument:guqin|古琴]]。
 - 两件流行的「新冷门」：[[instrument:hulusi|葫芦丝]] 与 [[instrument:handpan|手碟]]。
 - 学任何乐器都逃不开的方法论：[[concept:practice-method|练习方法]]。
-:::
+
+## 继续系统学习
+
+围绕「冷门乐器值得学吗」这个起步问题，下面按由浅入深列出课程；若想把“稀缺是资产——但要先过「老师、曲目、场合」三关”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 22 课 · 弦乐](../../course/course-l22-strings/)
+- [第 25 课 · 打击乐](../../course/course-l25-percussion/)
+- [第 26 课 · 民族乐器](../../course/course-l26-folk/)
+
+
 
 ::: en
 The phrase "uncommon instrument" is half fact, half viewpoint — **uncommon in your city, perhaps mainstream in its homeland**; a small scene today, all over the place fifty years ago.
@@ -103,4 +113,13 @@ Uncommon instruments are often extreme spokespeople for a musical language — t
 - China's most underrated famous instrument: the [[instrument:guqin|guqin]].
 - Two popular "new uncommon" instruments: the [[instrument:hulusi|hulusi]] and the [[instrument:handpan|handpan]].
 - The method that applies to every instrument: [[concept:practice-method|How to Practise]].
-:::
+
+## Continue with the course
+
+For the starting question “Are Uncommon Instruments Worth It?”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Scarcity is an asset — after three checks: teacher, repertoire, occasions
+
+- [Lesson 22 · Strings](../../course/course-l22-strings/)
+- [Lesson 25 · Percussion](../../course/course-l25-percussion/)
+- [Lesson 26 · Folk Instruments](../../course/course-l26-folk/)
+
+

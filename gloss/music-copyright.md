@@ -17,7 +17,8 @@ links:
   - "[[glossary:sync-license]]"
 sources:
   - 音乐版权中「作品（composition）」与「录音（master）」的二分，参 The New Grove Dictionary of Music and Musicians, "Copyright" 与通行音乐产业教材；通识说明，不构成法律意见
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Copyright · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -29,6 +30,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** A composition and a recording carry separate rights — do not merge them.
+
+**Common confusion:** Holding copyright is not the same as holding a licence: copyright defines ownership and protection, while a licence determines whether others may copy, adapt, perform or sell.
+
 **Copyright** is the set of exclusive rights the law gives creators: to copy, distribute, perform publicly and adapt. In music the easiest thing to confuse is **two layers of rights**: the **composition** (words and music) and the **master** (the recording) are separately owned and may belong to different people. Covering a song needs a composition licence; using an existing recording also needs a master licence.
 
 Copyright is not a "fingerprint of melody": it protects specific expression, not ideas such as scales or chord progressions. The term varies by country, usually a number of years after the author's death. The usual mistake is to think buying a record buys the copyright — it buys a licence to listen. This is general information, not legal advice.

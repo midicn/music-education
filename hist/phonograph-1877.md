@@ -24,7 +24,7 @@ sources:
   - Richard Taruskin, The Oxford History of Western Music (Oxford University Press).
   - https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording.htm
   - https://www.loc.gov/static/managed-content/uploads/sites/6/2017/02/recorded_sound_timeline-2013.pdf
-updated: 2026-11-03
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +53,10 @@ updated: 2026-11-03
 ## 接着读
 
 这条转折属于[[period:romantic]]，连接[[glossary:record-label]]、[[glossary:mechanical-license]]与[[glossary:music-copyright]]。
+
+## 延伸核对
+
+《留声机1877》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:record-label]]、[[glossary:mechanical-license]]、[[glossary:music-copyright]]展开。条目附带的 3 条曲库参照（pdmx-001697、m21-000481、m21-000482）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +85,10 @@ The library has no historical discs, only MIDI realisations of these pieces. Beg
 ## Read next
 
 This turn belongs to [[period:romantic]] and connects [[glossary:record-label]], [[glossary:mechanical-license]] and [[glossary:music-copyright]].
+
+## Verification notes
+
+For The Phonograph, 1877, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:record-label]], [[glossary:mechanical-license]], [[glossary:music-copyright]]. The 3 catalogue references (pdmx-001697, m21-000481, m21-000482) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

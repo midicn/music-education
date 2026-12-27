@@ -17,7 +17,8 @@ links:
   - "[[glossary:licensing]]"
 sources:
   - 公有领域的定义与录音的邻接权差异，参通行版权教材与 The New Grove Dictionary of Music and Musicians, "Copyright"；不构成法律意见
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Public%20Domain · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

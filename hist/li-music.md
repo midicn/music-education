@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 黎族民歌与乐器条目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Li%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Woodblock","synth":"perc","phrase":["C4","C4","G4","C4","D4","C4","G4","C4"],"label":"Dingdong bamboo pulse, woodblock approximation","label_en":"Dingdong bamboo pulse, woodblock approximation","hint":"Hear the short bamboo strokes and the rests, then imagine how the high Li voice lands on the pulse. The woodblock only gives a wooden timbre.","hint_en":"Hear the short bamboo strokes and the rests, then imagine how the high Li voice lands on the pulse. The woodblock only gives a wooden timbre."}
 ```
+
+## 延伸核对
+
+《黎族音乐》音色参照可对照[[instrument:xiangjiagu]]、[[instrument:gong]]。条目附带的 4 条曲库参照（chinafolk-002099、chinafolk-002113、chinafolk-002102、essen-008814）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Li music is often reduced to bamboo-pole dance, or all Hainan music is assumed t
 ```audiolab
 {"type":"instrument","gm":"Woodblock","synth":"perc","phrase":["C4","C4","G4","C4","D4","C4","G4","C4"],"label":"Dingdong bamboo pulse, woodblock approximation","label_en":"Dingdong bamboo pulse, woodblock approximation","hint":"Hear the short bamboo strokes and the rests, then imagine how the high Li voice lands on the pulse. The woodblock only gives a wooden timbre.","hint_en":"Hear the short bamboo strokes and the rests, then imagine how the high Li voice lands on the pulse. The woodblock only gives a wooden timbre."}
 ```
+
+## Verification notes
+
+For Li Music, timbre references include [[instrument:xiangjiagu]], [[instrument:gong]]. The 4 catalogue references (chinafolk-002099, chinafolk-002113, chinafolk-002102, essen-008814) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

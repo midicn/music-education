@@ -22,7 +22,8 @@ instances:
 sources:
   - 索莱尔生平、埃斯科里亚尔修道院职位与 R 编号，参 The New Grove Dictionary of Music and Musicians, "Soler, Antonio"
   - 与斯卡拉蒂的师承及西班牙键盘奏鸣曲背景，参通行索莱尔研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Antonio%20Soler · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["A4","A4","C5","A4","E5","C5","A4","E4"],"label":"索莱尔：模仿小号的重复音","label_en":"Soler: repeated notes imitating a trumpet","hint":"借羽管键琴近似：听同一个音被反复敲击，靠节奏与和声变化制造号角感。真正的奏鸣曲还会在高低声部之间交换位置。","hint_en":"A harpsichord stands in: hear one note struck again and again, gaining trumpet-like force from rhythm and harmony. The real sonatas also swap the hands across the keyboard."}
 ```
+
+## 延伸核对
+
+《索莱尔》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:sonata]]展开；音色参照可对照[[instrument:harpsichord]]。条目附带的 4 条曲库参照（giantmidi-000970、giantmidi-000971、giantmidi-000972、giantmidi-000973）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ Soler rooted Scarlatti's keyboard language in Spain and made the monastery a pla
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["A4","A4","C5","A4","E5","C5","A4","E4"],"label":"Soler: repeated notes imitating a trumpet","label_en":"Soler: repeated notes imitating a trumpet","hint":"A harpsichord stands in: hear one note struck again and again, gaining trumpet-like force from rhythm and harmony. The real sonatas also swap the hands across the keyboard.","hint_en":"A harpsichord stands in: hear one note struck again and again, gaining trumpet-like force from rhythm and harmony. The real sonatas also swap the hands across the keyboard."}
 ```
+
+## Verification notes
+
+For Antonio Soler, its time coordinate is [[period:classical]]; further reading centres on [[glossary:sonata]]; timbre references include [[instrument:harpsichord]]. The 4 catalogue references (giantmidi-000970, giantmidi-000971, giantmidi-000972, giantmidi-000973) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

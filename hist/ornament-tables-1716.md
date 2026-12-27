@@ -22,11 +22,21 @@ instances:
 sources:
   - Grove Music Online, entry Ornaments.
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Couperin.
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tables%20of%20Ornaments · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 一个颤音到底颤几下，落在拍上还是拍前，十七世纪的演奏者各说各话。库普兰把常用装饰画成符号，附上解释，装饰音第一次有了可以照抄的说明书。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1716年，巴黎。 |
+| 发生了什么 | 表里列出颤音、波音、倚音、滑音与琶音，每种配一个符号、一段解释和一条谱例。 |
+| 改变了什么 | 装饰从师傅带徒弟的手艺，变成可以印在纸上、跨城市传授的知识。 |
+| 听这个转折 | 先听库普兰《大键琴曲集》里的曲子，符号表出自同一人之手，听到的装饰就是表的执行。 |
 
 ## 时间与地点
 
@@ -52,10 +62,22 @@ updated: 2026-10-30
 
 这条转折属于[[period:baroque]]，术语见[[glossary:ornaments]]与[[glossary:appoggiatura]]，乐器见[[instrument:harpsichord]]。
 
+## 延伸核对
+
+《装饰音符号表》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:ornaments]]、[[glossary:appoggiatura]]展开；音色参照可对照[[instrument:harpsichord]]。条目附带的 3 条曲库参照（pdmx-001181、pdmx-000053、atepp-001868）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 How many notes a trill should hold, and whether it starts on the beat or before it, was a matter of local opinion in the seventeenth century. Couperin drew the common ornaments as signs, added explanations, and gave ornament a printed instruction sheet.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Paris, 1716. |
+| What happened | The table listed the trill, the mordent, the appoggiatura, the slide and the arpeggio, each with a sign, a description and a musical example. |
+| What changed | Ornament moved from a craft passed between master and pupil to knowledge that could be printed and taught in another city. |
+| Listen for the turn | Begin with a piece from Couperin's harpsichord books, since the table came from the same hand and what you hear is the table being executed. |
 
 ## Time and place
 
@@ -80,5 +102,10 @@ Begin with a piece from Couperin's harpsichord books, since the table came from 
 ## Related entries
 
 This turn belongs to [[period:baroque]]; see [[glossary:ornaments]], [[glossary:appoggiatura]] and [[instrument:harpsichord]].
+
+## Verification notes
+
+For Tables of Ornaments, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:ornaments]], [[glossary:appoggiatura]]; timbre references include [[instrument:harpsichord]]. The 3 catalogue references (pdmx-001181, pdmx-000053, atepp-001868) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

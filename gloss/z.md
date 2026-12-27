@@ -15,7 +15,8 @@ links:
   - "[[glossary:opus]]"
 sources:
   - 珀塞尔 Z 号的编排与版本号，参 The New Grove Dictionary of Music and Musicians, "Purcell, Henry"；目录本体参 Franklin B. Zimmerman, Henry Purcell, 1659–1695 — An Analytical Catalogue of His Music（1963）
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Z.%20Purcell%20Works%20Catalogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

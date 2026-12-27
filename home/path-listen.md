@@ -11,7 +11,10 @@ tags: [路径, 听辨]
 tags_en: [path, listening]
 alias: [听懂音乐, 怎么听懂, 听辨入门, listening path]
 order: 1
-updated: 2026-10-30
+sources:
+  - 本页为路径导航，链接目标为已发布条目（2026-12-01 核对）
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Understanding%20What%20You%20Hear · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -43,6 +46,18 @@ updated: 2026-10-30
 1. 先背术语再去听。顺序反了：术语是用来命名你已经听见的东西。
 2. 只听推荐的「名曲」，不听自己熟的歌。熟的歌才有对照。
 3. 把「听懂」当成能报出曲式名称。真正的标志是能预判下一句往哪走。
+
+## 学完能做什么
+
+- 听完一首作品，能指出它的曲式骨架、体裁用途，以及所处时期的一两个声音特征。
+- 用具体现象解释「为什么好听」，并预判下一句大致往哪走。
+- 留下按周记录的听辨笔记，形成可回看的听觉对照库。
+
+## 预计课时与课程入口
+
+大约 4 周，每周 2–3 小时。走[课程总目录](../course/course-index/)第 14–21 课（音乐史与听赏），每读完一阶段就回到[听辨枢纽](../hubs/hub-listen-better/)挑一首作品做笔记。
+
+> 所属路径：[全站学习路径中心 · 8 条跨站路线](https://midicn.com/learning-paths/)
 :::
 
 ::: en
@@ -74,4 +89,16 @@ Notation software, DAWs and mixing (save them for [fix, mix and deliver](../path
 1. Memorising terms before listening. That order is backwards: terms name what you already hear.
 2. Only playing the recommended canon, never your own familiar songs. Familiar songs give you a control group.
 3. Treating "understanding" as naming the form. The real sign is predicting where the next phrase goes.
+
+## What you can do afterwards
+
+- Hear a piece and point out its formal skeleton, the purpose of its genre and one or two period sound traits.
+- Explain why something works with concrete events, and predict roughly where the next phrase will go.
+- Keep weekly listening notes that build a personal reference library for comparison.
+
+## Estimated time and course entry
+
+About 4 weeks at 2–3 hours a week. Work through lessons 14–21 in the [course catalogue](../course/course-index/) (history and listening), returning to the [listening hub](../hubs/hub-listen-better/) after each stage to take notes on one work.
+
+> Part of: [Cross-site Learning Paths](https://midicn.com/en/learning-paths/)
 :::

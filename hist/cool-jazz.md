@@ -22,7 +22,8 @@ instances:
 sources:
   - Ted Gioia, West Coast Jazz（Oxford University Press, 1992），用于核对西岸场景与录音年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Cool jazz，用于交叉核对九重奏与人物
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Cool%20Jazz · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Muted Trumpet","synth":"brass","phrase":["Bb3","D4","F4","G4","F4","D4","Bb3","A3"],"label":"冷爵士的弱奏线条","label_en":"A restrained cool-jazz line","hint":"听弱音器收窄音色，句子短、尾音不抖，留出空白","hint_en":"Hear the mute narrow the tone, short phrases without vibrato, and space between them"}
 ```
+
+## 延伸核对
+
+《冷爵士》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:timbre]]展开；音色参照可对照[[instrument:tenor-saxophone]]、[[instrument:piano]]。条目附带的 3 条曲库参照（groove-000281、aria-054877、lakh-007311）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Cool jazz is not the same as West Coast jazz, since New York's nonet and the Tri
 ```audiolab
 {"type":"instrument","gm":"Muted Trumpet","synth":"brass","phrase":["Bb3","D4","F4","G4","F4","D4","Bb3","A3"],"label":"A restrained cool-jazz line","hint":"Hear the mute narrow the tone, short phrases without vibrato, and space between them"}
 ```
+
+## Verification notes
+
+For Cool Jazz, its time coordinate is [[period:modern]]; further reading centres on [[glossary:timbre]]; timbre references include [[instrument:tenor-saxophone]], [[instrument:piano]]. The 3 catalogue references (groove-000281, aria-054877, lakh-007311) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -22,7 +22,8 @@ instances:
 sources:
   - 汪毓和《中国近现代音乐史》（人民音乐出版社）— 年代与史实核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=When%20Chinese%20Music%20Met%20the%20West · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 相关
 
 这条线落在[[period:modern]]，键盘与弦乐见[[instrument:piano]]与[[instrument:violin]]，二胡的改造见[[instrument:erhu]]。
+
+## 延伸核对
+
+《近代中西碰撞》时间坐标落在[[period:modern]]；音色参照可对照[[instrument:piano]]、[[instrument:violin]]。条目附带的 3 条曲库参照（giantmidi-002858、essen-000160、pdmx-000302）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Hear first the American song behind Farewell, its four phrases and its harmony. 
 ## Related
 
 The period is [[period:modern]]; the piano and violin appear in [[instrument:piano]] and [[instrument:violin]], and Liu's instrument in [[instrument:erhu]].
+
+## Verification notes
+
+For When Chinese Music Met the West, its time coordinate is [[period:modern]]; timbre references include [[instrument:piano]], [[instrument:violin]]. The 3 catalogue references (giantmidi-002858, essen-000160, pdmx-000302) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

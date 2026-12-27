@@ -23,7 +23,8 @@ instances:
 sources:
   - Lloyd Bradley, Bass Culture — When Reggae Was King（Viking, 2000），用于核对牙买加音响系统与雷鬼年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Reggae，用于交叉核对风格特征与谱系
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Reggae · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"h q e e","bpm":78,"cycles":4,"label":"one-drop 留下的空白","label_en":"The space left by a one-drop","hint":"先找三拍上的军鼓，再听其余拍点怎样留空","hint_en":"Find the snare on three, then hear how the other beats stay empty"}
 ```
+
+## 延伸核对
+
+《雷鬼》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:ska]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 4 条曲库参照（groove-000209、groove-000208、groove-000663、pdmx-001385）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Reggae is not merely laid-back, since its offbeats push firmly. Nor is it only M
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"h q e e","bpm":78,"cycles":4,"label":"The space left by a one-drop","hint":"Find the snare on three, then hear how the other beats stay empty"}
 ```
+
+## Verification notes
+
+For Reggae, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:ska]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 4 catalogue references (groove-000209, groove-000208, groove-000663, pdmx-001385) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

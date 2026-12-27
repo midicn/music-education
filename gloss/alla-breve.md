@@ -16,7 +16,8 @@ links:
   - "[[glossary:meter]]"
 sources:
   - alla breve 的历史用法与拍号含义，参 The New Grove Dictionary of Music and Musicians, "Alla breve"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Alla%20Breve · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

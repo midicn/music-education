@@ -16,7 +16,8 @@ links:
   - "[[glossary:counterpoint]]"
 sources:
   - 定义与分类参 The New Grove Dictionary of Music and Musicians, "Non-chord note"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Non-chord%20Tone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

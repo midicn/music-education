@@ -24,7 +24,8 @@ instances:
 sources:
   - 索尔生平、伦敦与巴黎活动及作品目录，参 The New Grove Dictionary of Music and Musicians, "Sor, Fernando"
   - 古典吉他的记谱、指法与十九世纪教程，参通行索尔研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Fernando%20Sor · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E4","B4","G4","D5","C5","A4","F4","E4","G4","B4"],"label":"索尔：吉他上的两条线","label_en":"Sor: two lines on one guitar","hint":"借古典吉他近似：听低音与高音像两个人对话，谁都不该被吞掉。真正的练习曲里还有内声部。","hint_en":"A nylon-string guitar stands in: hear bass and treble like two speakers, neither swallowed. The real studies add an inner voice as well."}
 ```
+
+## 延伸核对
+
+《索尔》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:counterpoint]]展开；音色参照可对照[[instrument:classical-guitar]]。条目附带的 5 条曲库参照（giantmidi-003749、giantmidi-003750、giantmidi-003760、giantmidi-003765、giantmidi-003767）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ Sor's studies and method became core texts of the classical guitar, and later gu
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Guitar (nylon)", "synth": "plucked", "phrase": ["E4", "B4", "G4", "D5", "C5", "A4", "F4", "E4", "G4", "B4"], "label": "Sor: two lines on one guitar", "label_en": "Sor: two lines on one guitar", "hint": "借古典吉他近似：听低音与高音像两个人对话，谁都不该被吞掉。真正的练习曲里还有内声部。", "hint_en": "A nylon-string guitar stands in: hear bass and treble like two speakers, neither swallowed. The real studies add an inner voice as well."}
 ```
+
+## Verification notes
+
+For Fernando Sor, its time coordinate is [[period:classical]]; further reading centres on [[glossary:counterpoint]]; timbre references include [[instrument:classical-guitar]]. The 5 catalogue references (giantmidi-003749, giantmidi-003750, giantmidi-003760, giantmidi-003765, giantmidi-003767) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

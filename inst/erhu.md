@@ -27,13 +27,14 @@ instances:
   - chinafolk-001018 | 《牧牛歌》 —— 二胡曲目里牧歌与草原题材极多（如《赛马》《草原新牧民》），民歌里的牧歌正是这类题材的源头（**C3 · 仅限学习研究**）
 sources:
   - 形制依通行乐器资料：**琴筒（一端蒙蟒皮）· 琴杆 · 两根弦 · 千斤 · 琴码 · 竹弓**（张马尾，**夹于两弦之间**拉奏）；**无指板 · 无品**
-  - 「二胡属**弦鸣**乐器」依 Hornbostel–Sachs 分类 —— 振动体是**弦**；蟒皮是**共鸣体**，不是发声体
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「二胡属**弦鸣**乐器」依 Hornbostel–Sachs 分类 —— 振动体是**弦**；蟒皮是**共鸣体**，不是发声体
   - 「普遍采用五度定弦，通常内弦定 d1、外弦定 a1」依通行资料 —— 即 D4 · A4
   - 「改革前音域只有九度；把位增至五个后，有效音域扩展到三个八度左右，分低 · 中 · 高 · 最高四个音区」依刘天华改革记述
   - 「琴筒由圆形改为六角形；千斤至琴码的距离基本固定在 46–48 厘米；内弦定 D、外弦定 A」依刘天华改革记述
   - 「华彦钧（阿炳，1893—1950）与刘天华（1895—1932）对二胡演奏艺术作出创造性贡献」依乐器史
   - 「二胡属于八音中的**丝**（传统用丝弦，今用钢丝弦）」依通行资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Erhu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -234,6 +235,16 @@ updated: 2026-09-26
    "独奏乐器"这个身份是 1920 年代才建立的。
 - "八音说它是丝，所以不能用钢丝弦。" 与[[instrument:guqin|古琴]]同一个道理：
    八音描述的是它诞生时的材料，归属随传统沿用。
+
+## 练习与入门
+
+二胡是「无指板、两弦、弓在弦里」的拉弦乐器，入门核心是「运弓平稳 + 左手音准与把位」，揉弦与滑音是韵味关键。
+
+1. **持琴与持弓。** 琴筒置于左腿、琴杆垂直，左手持琴杆按弦（自然弯曲、不用力夹）；右手持弓，弓毛在内外弦之间。初学先练空弦运弓（弓速均匀、音不抖），弓毛张力要适中。
+2. **内外弦是两种音色。** 内弦厚、外弦亮，同一旋律在两条弦上拉味道不同。初学先练内弦长音（音准靠耳朵与把位记忆），再练外弦。
+3. **左手按弦与换把。** 无指板 → 音高连续，换把时把位之间有缝、靠滑音过渡。初学先练第一把位音阶（D 调内弦），建立把位感，再学换把。
+4. **常见误区**：① 左手用力夹琴杆——会让手僵硬、换把困难；② 运弓只用手臂不转手腕——二胡弓短，手腕与手指配合才灵活；③ 一上来就练揉弦——揉弦要在音准稳、手型放松后才加，急练只会毁音准。
+5. **自测标准**：内外弦空弦长音干净不抖；第一把位 D 调音阶音准可靠；运弓平稳、换弦不明显。达到这三条，就可以练简单二胡曲（如《良宵》前半）了。
 
 ## 下一步
 
@@ -445,6 +456,30 @@ and repertoire.**
   narrative song**; its solo identity dates from the 1920s.
 - "The bayin says silk, so steel strings are wrong." The same point as with the [[instrument:guqin|guqin]]: **the
   bayin describes the material of its own time**, and the name is inherited.
+
+## Practice and getting started
+
+The erhu is a bowed string instrument with "no fingerboard, two strings and the bow inside them"; the
+beginner's core is "steady bowing plus left-hand intonation and positions", with vibrato and slides as the
+key to flavour.
+
+1. **Holding and bowing.** Rest the resonator on the left thigh with the neck vertical; the left hand holds
+   the neck and stops the strings (naturally curved, not clamped), the right hand holds the bow with the hair
+   between the inner and outer strings. Drill open-string bowing first (even speed, no wobble), with moderate
+   bow-hair tension.
+2. **Inner and outer strings are two colours.** The inner is thick, the outer bright; the same melody tastes
+   different on each. Drill inner-string long tones first (intonation by ear and position memory), then the
+   outer string.
+3. **Left-hand stopping and shifts.** With no fingerboard the pitch is continuous, and shifts leave gaps
+   bridged by slides. Drill the first-position scale (D on the inner string) first to build a sense of
+   position, then learn shifts.
+4. **Common pitfalls**: (1) clamping the neck with the left hand — it stiffens the hand and hinders shifts;
+   (2) bowing with the arm only and not the wrist and fingers — the erhu bow is short, and the wrist and
+   fingers keep it agile; (3) jumping to vibrato at once — vibrato waits until intonation is steady and the
+   hand is relaxed; rushing it only ruins intonation.
+5. **Self-check**: clean, unshaky long tones on both open strings; a reliable first-position D scale; steady
+   bowing with inconspicuous string crossings. Meet these three and you can play simple erhu pieces (the first
+   half of *A Happy Moment*).
 
 ## Next
 

@@ -35,7 +35,8 @@ sources:
   - 「萨克斯各族成员的记谱音域相同，因而指法通用」依通行配器惯例
   - 「萨克斯由 Adolphe Sax 在 1840 年代发明，1846 年取得专利」依乐器史
   - ⚠️ 库内标题可确认为中音萨克斯的曲目有限，其中一条在 study 区（C3）—— 因中音萨克斯的古典独奏文献本就稀少，而该条能呈现它在抒情旋律里的典型音色，故按 R8 选用并写明理由
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Alto%20Saxophone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -220,6 +221,16 @@ updated: 2026-11-02
   单簧管是圆柱管（超吹得十二度、音区分裂）。驱动一样，管形不一样。
 - "它只是爵士乐器。" 它 1846 年就为军乐队与管弦乐而设计，古典曲目（比才、拉威尔、
   普罗科菲耶夫等）里都能见到。
+
+## 练习与入门
+
+萨克斯是入门门槛相对低的木管（哨片是工业成品），但「容易出声」不等于「容易出声好」——口型（embouchure）和气息是两道核心关。
+
+1. **口型与含嘴。** 上下齿轻抬吹嘴、下唇垫在吹嘴下方、嘴角微收含住吹嘴片振动部分。口型太松音发虚、太紧音发硬——初学对着镜子练含嘴位置，别靠牙咬。
+2. **气息是根本。** 萨克斯的音高与音色主要由气息支撑，口型只是控制阀。先练长音（每个音 sustained 8-16 拍），气息平稳、音头干净，再练音阶。
+3. **从低音区开始。** 先把低音区（左手拇指与右手无名指按孔）吹稳，再逐步上行。高音区靠口型收紧与气息加速，急不得。
+4. **常见误区**：① 用牙咬吹嘴控制音高——音高靠口型松紧与气息，咬嘴只会伤唇且音不准；② 一上来就练超吹或滑音——招牌技法要在中音区稳定后才碰；③ 忽视哨片——哨片太硬或太软都会让口型事倍功半，初选中硬哨片起步。
+5. **自测标准**：中音区（D4-F5）长音气息平稳、音头干净；基本音阶能吹匀；含嘴位置稳定不靠牙。达到这三条，就可以练简单旋律与入门独奏曲了。
 
 ## 下一步
 
@@ -423,6 +434,28 @@ The first lets it hold the middle of a band; the second lets it sing.
   registers). Same drive, different tube.
 - "It is only a jazz instrument." It was designed in 1846 for military and orchestral use; classical
   scores by Bizet, Ravel and Prokofiev all use it.
+
+## Practice and getting started
+
+The saxophone is one of the more approachable woodwinds (the reed is a factory product), but "easy to make a
+sound" does not mean "easy to make a good sound" — the embouchure and the breath are two core gates.
+
+1. **Embouchure and mouthpiece.** Lift the upper teeth slightly off the mouthpiece, tuck the lower lip under
+   it, and draw the corners in a little to seal around the vibrating part of the reed. Too loose and the tone
+   is airy, too tight and it is hard — practise the mouthpiece position in a mirror at first, and never bite
+   with the teeth.
+2. **The breath is the foundation.** Pitch and tone on the sax are mainly supported by breath; the embouchure
+   is only the control valve. Drill long tones first (sustain each note 8–16 beats) with a steady breath and
+   a clean attack, then scales.
+3. **Start in the low register.** Steady the low notes first (left thumb and right ring finger), then move up
+   gradually. The high register depends on a tighter embouchure and faster air, and cannot be rushed.
+4. **Common pitfalls**: (1) using the teeth on the mouthpiece to control pitch — pitch comes from embouchure
+   tension and breath, and biting only hurts the lips and misses the note; (2) jumping to altissimo or slides
+   at once — the signature tricks come after the middle register is steady; (3) ignoring the reed — too hard
+   or too soft and the embouchure works at half value; start on a medium reed.
+5. **Self-check**: long tones across the middle register (D4–F5) with steady breath and clean attack; basic
+   scales played evenly; a stable mouthpiece position that does not rely on the teeth. Meet these three and
+   you can play simple melodies and beginner solos.
 
 ## Next
 

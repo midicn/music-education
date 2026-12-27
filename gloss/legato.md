@@ -17,7 +17,8 @@ links:
   - "[[glossary:glissando]]"
 sources:
   - 连奏的演奏含义与连音线用法，参 The New Grove Dictionary of Music and Musicians, "Articulation" 与通行乐理教材
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Legato · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

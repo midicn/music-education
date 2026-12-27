@@ -22,11 +22,21 @@ instances:
 sources:
   - Grove Music Online 的 Sistine Chapel 条目，用于核对教皇合唱队的编制与礼拜职责
   - Richard Sherr, Papal Music and Musicians in Late Medieval and Renaissance Rome（Oxford University Press），用于核对抄本与歌手的雇佣关系
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Court%20Chapel · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 文艺复兴的罗马，教皇的歌手在固定时刻唱固定曲目，复调音乐因此变成一座机构的财产。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1470 年代至十七世纪，罗马。 |
+| 发生了什么 | 合唱队是领薪的机构，成员有等级、任期与缺席罚则，每天唱日课，圣周唱哀歌与求主怜悯。 |
+| 改变了什么 | 音乐成为机构的私产，风格由场所与仪式决定，无伴奏、声部均衡、歌词清楚。 |
+| 听这个转折 | 先听阿莱格里的《求主怜悯》，素歌段落与多声部段落交替，高音那个著名装饰是口传留下的痕迹。 |
 
 ## 时间与地点
 
@@ -51,10 +61,23 @@ updated: 2026-10-30
 ## 相关条目
 
 这条转折属于 [[period:renaissance]]，体裁见 [[glossary:motet]] 与 [[glossary:mass]]，礼拜堂在特伦托会议之后的调整另见专条。
+
+## 延伸核对
+
+《宫廷礼拜堂》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:motet]]、[[glossary:mass]]展开。条目附带的 3 条曲库参照（mutopia-000037、pdmx-002071、m21-000599）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 In Renaissance Rome the papal singers sang fixed music at fixed hours, and polyphony became the property of an institution.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Rome, from the 1470s into the seventeenth century. |
+| What happened | The choir was a salaried body with ranks, terms and fines for absence. |
+| What changed | Music became an institution's private property, its style fixed by room and ritual, unaccompanied, evenly balanced, with clear words. |
+| Listen for the turn | Begin with Allegri's Miserere, where chant verses alternate with polyphonic ones and the famous high ornament survives as a trace of oral practice. |
 
 ## Time and place
 
@@ -79,4 +102,10 @@ Begin with Allegri's Miserere, where chant verses alternate with polyphonic ones
 ## Related entries
 
 The turn belongs to [[period:renaissance]], with genres at [[glossary:motet]] and [[glossary:mass]]; the chapel's later adjustment under Trent is treated separately.
+
+## Verification notes
+
+For The Court Chapel, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:motet]], [[glossary:mass]]. The 3 catalogue references (mutopia-000037, pdmx-002071, m21-000599) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

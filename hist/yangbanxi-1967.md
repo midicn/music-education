@@ -18,7 +18,8 @@ instances:
   - essen-000189 | 《给北京捎封信》，同一时期北京题材民歌，句尾上扬的颂歌腔
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）.
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Model%20Operas%20of%201967 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Brass Section","synth":"brass","phrase":["G4","G4","A4","B4","D5","B4","A4","G4","E4","G4","A4","C5"],"label":"颂歌式的铜管句","label_en":"A hymn-like brass phrase","hint":"听四平八稳的强拍与上扬的句尾，再想它怎样把集体语气写得不容置疑","hint_en":"Hear the square accents and rising phrase ends, then how certainty is built into the sound"}
 ```
+
+## 延伸核对
+
+《样板戏1967》的延伸阅读可从页首所列来源出发。条目附带的 3 条曲库参照（essen-000865、essen-000125、essen-000189）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ This turn connects 京剧的形成, 民族管弦乐队 and 音乐与政治.
 ```audiolab
 {"type": "instrument", "gm": "Brass Section", "synth": "brass", "phrase": ["G4", "G4", "A4", "B4", "D5", "B4", "A4", "G4", "E4", "G4", "A4", "C5"], "label": "A hymn-like brass phrase", "label_en": "A hymn-like brass phrase", "hint": "听四平八稳的强拍与上扬的句尾，再想它怎样把集体语气写得不容置疑", "hint_en": "Hear the square accents and rising phrase ends, then how certainty is built into the sound"}
 ```
+
+## Verification notes
+
+For The Model Operas of 1967, follow the sources listed at the top. The 3 catalogue references (essen-000865, essen-000125, essen-000189) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

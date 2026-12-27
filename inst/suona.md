@@ -27,7 +27,7 @@ instances:
   - chinafolk-000589 | 《哭嫁歌》 —— 哭嫁：同一场合的另一面 —— 红白喜事都由它担纲（**C3 · 仅限学习研究**）
 sources:
   - 形制依通行乐器资料：由**哨（苇制双簧）· 气牌 · 侵子（铜制芯子）· 杆（木制圆锥管身，开八个音孔，前七后一）· 碗（铜制喇叭口）**五部分构成；有大小不同规格（小唢呐又称海笛）
-  - 「唢呐属**气鸣**乐器（双簧驱动，圆锥管）」依 Hornbostel–Sachs 分类 —— 与[[instrument:shawm|肖姆管]] · [[instrument:oboe|双簧管]]同族
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「唢呐属**气鸣**乐器（双簧驱动，圆锥管）」依 Hornbostel–Sachs 分类 —— 与[[instrument:shawm|肖姆管]] · [[instrument:oboe|双簧管]]同族
   - 「唢呐并非我国本土原生乐器，其雏形『苏尔奈』诞生于公元 3 世纪左右的波斯 · 阿拉伯地区；至迟于金元时期传入中国；其名出自阿拉伯语 surna 的音译」依通行资料
   - 「明代戚继光《纪效新书》载『凡掌号笛，即是吹唢呐』，用作军乐；明王圻《三才图会》（1607）记其制如喇叭」依文献
   - 「明代王磐《朝天子·咏喇叭》：『喇叭，唢呐，曲儿小腔儿大』」—— 明代文学里对它的音量与社会作用的直接描写
@@ -36,7 +36,8 @@ sources:
   - 「《百鸟朝凤》流传于山东 · 安徽 · 河南 · 河北一带，充分发挥了唢呐模仿鸟鸣的能力」依通行资料
   - 「2006 年唢呐艺术被列入第一批国家级非物质文化遗产名录」依通行资料
   - 「唢呐按材料属**木**（木制管身）；但它是**后来传入**的乐器，不在周代八音的原生体系之内」—— 本页说明
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Suona · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -237,6 +238,16 @@ updated: 2026-09-26
    发声体是那两片苇制哨片。这也解释了为什么它和[[instrument:oboe|双簧管]]同族。
 - "唢呐是一路土生土长的民间乐器。" 它先当军乐（明代戚继光用它传令），
    后进民间，再进宫廷（清代《回部乐》）—— 路径与"民间乐器"的直觉正好相反。
+
+## 练习与入门
+
+唢呐是「费气数一数二」的乐器，哨片软、气量 demand 大，入门核心是「气息支撑 + 循环换气」两道关。
+
+1. **哨片与口型。** 唢呐哨片比双簧管大、软，含嘴要深、嘴角收紧。初学先练基本口型：嘴唇包裹哨片、靠气息振动发声，别用牙咬。
+2. **气息是根本。** 唢呐费气极大，一口气往往只够一两个音。先练中音区长音（气足音稳），建立足够的气息支撑，再练乐句。
+3. **循环换气是招牌。** 唢呐的标志性技法是循环换气——吸气时用腮部把气挤出去，使长音不断。这是进阶技术，要在基本气息稳了后才练，初学别急。
+4. **常见误区**：① 用蛮气吹——唢呐靠气息支撑不是靠猛吹，猛吹只会破音且累；② 一上来就练咔腔或花舌——特殊技法要在基本发音与气息稳后才碰；③ 忽视哨片软硬——哨片太软音虚、太硬吹不动，要选中片起步。
+5. **自测标准**：基本口型稳定、中音区长音气足音稳；能吹完整简单乐句不断气；哨片阻力适中不费力。达到这三条，就可以练简单唢呐曲牌了。
 
 ## 下一步
 
@@ -456,6 +467,28 @@ heritage (2006). In a thousand years, "theirs" became "ours".**
 - "It grew up purely as a folk instrument." It served as military music first (Qi Jiguang used it for
   signals), then entered folk life, and later the court (the Qing Hui Division) — the opposite of the
   intuitive path.
+
+## Practice and getting started
+
+The suona is among the most "air-hungry" instruments: a soft reed and a huge air demand, with the beginner's
+core at two gates — "breath support plus circular breathing".
+
+1. **Reed and embouchure.** The suona reed is larger and softer than an oboe's; take the mouthpiece deep and
+   draw the corners in. Drill the basic embouchure first: lips wrap the reed and sound it by airflow, never
+   biting with the teeth.
+2. **The breath is the foundation.** The suona consumes enormous air; one breath often covers only one or two
+   notes. Drill middle-register long tones first (full air, steady tone) to build enough breath support, then
+   phrases.
+3. **Circular breathing is the signature.** The suona's trademark is circular breathing — pushing air out with
+   the cheeks while inhaling so a long tone never breaks. This is advanced and waits until basic breath is
+   steady; do not rush it at the start.
+4. **Common pitfalls**: (1) blowing with brute force — the suona relies on breath support, not hard blowing,
+   and forcing only cracks the tone and tires you; (2) jumping to ka qiang or flutter tongue at once — special
+   techniques wait until basic tone and breath are steady; (3) ignoring reed hardness — too soft and the tone
+   is airy, too hard and it won't sound, so start on a medium reed.
+5. **Self-check**: a stable basic embouchure with full-air, steady middle-register long tones; a complete
+   simple phrase without breaking breath; reed resistance moderate and not tiring. Meet these three and you
+   can play simple suona tune titles.
 
 ## Next
 

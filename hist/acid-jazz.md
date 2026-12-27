@@ -22,7 +22,8 @@ instances:
 sources:
   - Lloyd Bradley, Sounds Like London, 100 Years of Black Music in the Capital（Serpent's Tail, 2013），用于核对伦敦俱乐部场景
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Acid jazz，用于交叉核对术语与厂牌
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Acid%20Jazz · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e s s e s s e s s e s s","bpm":110,"cycles":4,"label":"舞池里的放克十六分","label_en":"Funk sixteenths for the dance floor","hint":"数四拍，听每拍后半的十六分怎样连成一条","hint_en":"Count four and hear the sixteenths link up after each beat"}
 ```
+
+## 延伸核对
+
+《酸爵士》时间坐标落在[[period:contemporary]]；音色参照可对照[[instrument:hammond-organ]]、[[instrument:double-bass]]。条目附带的 3 条曲库参照（groove-000013、groove-001052、groove-000011）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Acid jazz is not acid house with a saxophone, since its rhythm comes from funk r
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "e s s e s s e s s e s s", "bpm": 110, "cycles": 4, "label": "Funk sixteenths for the dance floor", "label_en": "Funk sixteenths for the dance floor", "hint": "数四拍，听每拍后半的十六分怎样连成一条", "hint_en": "Count four and hear the sixteenths link up after each beat"}
 ```
+
+## Verification notes
+
+For Acid Jazz, its time coordinate is [[period:contemporary]]; timbre references include [[instrument:hammond-organ]], [[instrument:double-bass]]. The 3 catalogue references (groove-000013, groove-001052, groove-000011) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

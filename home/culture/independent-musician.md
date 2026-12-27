@@ -21,7 +21,8 @@ instances:
 sources:
   - 独立音乐人生存方式的通识性描述，不涉及具体平台或合同数据
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=How%20Independent%20Musicians%20Make%20a%20Living · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用练琴工具使用经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Choosing%20a%20Practice%20App · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -65,7 +66,16 @@ updated: 2026-09-28
 - 节拍器为什么重要、怎么设：[[concept:metronome|节拍器与 BPM]]。
 - 耳朵训练的日常安排：[[concept:ear-training|练耳的意义与方法]]。
 - 弦乐对调音器的依赖最高：从 [[instrument:violin|小提琴]] 看起。
-:::
+
+## 继续系统学习
+
+围绕「练习类应用怎么挑」这个起步问题，下面按由浅入深列出课程；若想把“三个标准：能离线、有反馈、界面克制”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 3 课 · 节奏与拍子](../../course/course-l03-rhythm/)
+- [第 13 课 · 和声听辨练习](../../course/course-l13-earing/)
+- [第 27 课 · 音色听辨练习](../../course/course-l27-timbre/)
+
+
 
 ::: en
 Practice tools — metronome, tuner, ear-training, play-along — raise practice efficiency sharply. Chosen badly, they waste it just as sharply: **more features, more pop-ups, less focus.**
@@ -107,4 +117,13 @@ Around eighty is a comfortable starting point for much practice material. Let ev
 - Why the metronome matters and how to set it: [[concept:metronome|Metronome and BPM]].
 - A daily plan for the ear: [[concept:ear-training|Ear Training]].
 - Strings lean hardest on the tuner: start from the [[instrument:violin|violin]].
-:::
+
+## Continue with the course
+
+For the starting question “Choosing a Practice App”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Three standards — works offline, gives feedback, stays out of the way
+
+- [Lesson 3 · Rhythm and Metre](../../course/course-l03-rhythm/)
+- [Lesson 13 · Harmonic Ear Training](../../course/course-l13-earing/)
+- [Lesson 27 · Timbre Ear Training](../../course/course-l27-timbre/)
+
+

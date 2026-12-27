@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Suite".
   - Richard Taruskin, The Oxford History of Western Music, vol. 2.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Suite · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["G3","D4","B4","D4","G3","D4","B4","D4","A3","E4","C5","E4","A3","E4","C5","E4"],"label":"组曲开场的琶音","label_en":"Arpeggios that open a suite","hint":"听低音先铺底，高声部按和弦逐音展开","hint_en":"Hear the bass settle first, then the chord spread note by note"}
 ```
+
+## 延伸核对
+
+《组曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:suite]]展开；音色参照可对照[[instrument:cello]]、[[instrument:harpsichord]]。条目附带的 4 条曲库参照（musicnet-000020、atepp-002243、pdmx-001013、pdmx-000746）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ A suite is not a random anthology, since its movements share a key and a dance o
 ```audiolab
 {"type": "instrument", "gm": "Cello", "synth": "bowed", "phrase": ["G3", "D4", "B4", "D4", "G3", "D4", "B4", "D4", "A3", "E4", "C5", "E4", "A3", "E4", "C5", "E4"], "label": "Arpeggios that open a suite", "label_en": "Arpeggios that open a suite", "hint": "听低音先铺底，高声部按和弦逐音展开", "hint_en": "Hear the bass settle first, then the chord spread note by note"}
 ```
+
+## Verification notes
+
+For Suite, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:suite]]; timbre references include [[instrument:cello]], [[instrument:harpsichord]]. The 4 catalogue references (musicnet-000020, atepp-002243, pdmx-001013, pdmx-000746) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

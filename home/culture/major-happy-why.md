@@ -21,7 +21,8 @@ instances:
 sources:
   - 「大调／小调与情绪」的对应是多因素、偏文化性的，学界对「先天/习得」的配比仍有讨论；如实呈现几种解释而非定论
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Why%20Does%20Major%20Sound%20%22Happy%22%3F%20Explanations%20and%20Debates · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Tonality".
   - Thomas Christensen, Rameau and Musical Thought in the Enlightenment (Cambridge University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Establishment%20of%20Tonality · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,9 @@ updated: 2026-10-28
 
 这条转折从 [[period:renaissance]] 延伸到 [[period:baroque]]；概念见 [[glossary:tonality]] 与 [[glossary:key]]。
 
+## 延伸核对
+
+《调性体系的确立》时间坐标落在[[period:renaissance]]、[[period:baroque]]；延伸对照围绕[[glossary:tonality]]、[[glossary:key]]展开。条目附带的 3 条曲库参照（pdmx-001285、pdmx-000582、atepp-001935）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,5 +80,10 @@ Begin with Monteverdi's Lamento d'Arianna, where a falling bass turns grief into
 ## Read next
 
 This turn runs from [[period:renaissance]] into [[period:baroque]]; see [[glossary:tonality]] and [[glossary:key]].
+
+## Verification notes
+
+For The Establishment of Tonality, its time coordinate is [[period:renaissance]], [[period:baroque]]; further reading centres on [[glossary:tonality]], [[glossary:key]]. The 3 catalogue references (pdmx-001285, pdmx-000582, atepp-001935) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

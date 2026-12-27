@@ -1,0 +1,14 @@
+<svg viewBox="0 0 760 280" width="100%" role="img" aria-label="读谱练习流程">
+<text x="60" y="36" font-size="16" font-weight="800" fill="#374151">读谱四步：看调号 → 数拍子 → 读音高 → 唱出来</text>
+<g font-size="14" font-weight="700">
+<rect x="60" y="60" width="150" height="50" rx="12" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="3"/><text x="135" y="90" text-anchor="middle">① 看调号</text>
+<rect x="240" y="60" width="150" height="50" rx="12" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="3"/><text x="315" y="90" text-anchor="middle">② 数拍子</text>
+<rect x="420" y="60" width="150" height="50" rx="12" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="3"/><text x="495" y="90" text-anchor="middle">③ 读音高</text>
+<rect x="600" y="60" width="130" height="50" rx="12" fill="#FFF3D6" stroke="#FFD166" stroke-width="3"/><text x="665" y="90" text-anchor="middle">④ 唱出来</text>
+</g>
+<text x="60" y="150" font-size="14" fill="#6B7280">① 调号定升降，谱号定基准 → 知道每个线/间是什么音</text>
+<text x="60" y="178" font-size="14" fill="#6B7280">② 拍号定每小节几拍、强弱循环 → 知道节奏骨架</text>
+<text x="60" y="206" font-size="14" fill="#6B7280">③ 线间推音高、时值定长短 → 知道每个音多长多高</text>
+<text x="60" y="234" font-size="14" fill="#6B7280">④ 唱名或哼出来 → 验证读对了没有</text>
+<text x="60" y="266" font-size="13" fill="#6B7280">验收标准：给一段 8 小节旋律，独立读出来并唱对</text>
+</svg>

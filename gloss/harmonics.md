@@ -17,7 +17,8 @@ links:
   - "[[concept:timbre]]"
 sources:
   - 弦乐与管乐泛音的物理与记谱，参 The New Grove Dictionary of Music and Musicians, "Harmonics"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Harmonics · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

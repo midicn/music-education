@@ -22,7 +22,8 @@ instances:
 sources:
   - 黄霑《粤语流行曲的发展与兴衰》，用于核对粤语歌的产业与创作背景
   - 中国台湾流行音乐相关研究综述与 Grove Music Online 的 Cantopop、Mandopop 条目，用于交叉核对年代
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hong%20Kong%20and%20Taiwan%20Pop · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 常见误解
 
 港台不是一种风格，国语与粤语的市场、语言和制作都不同。粤语流行也不是 1970 年代凭空出现，此前有粤语电影歌曲；1980 年代改编日本歌常见，但原创乐队与词人同时存在。校园民歌也很快进入商业体系。
+
+## 延伸核对
+
+《港台流行音乐脉络》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:mode]]展开；音色参照可对照[[instrument:popular-voice]]。条目附带的 4 条曲库参照（wikifonia-000009、essen-000192、essen-000253、groove-000006）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Separate language first, then production. In Cantonese, hear whether words and m
 ## Common misunderstandings
 
 Hong Kong and Taiwan are not one style: language, market and production differ. Cantonese pop did not appear from nothing in the 1970s; film songs came earlier. Japanese covers were common in the 1980s, but original bands and lyricists worked alongside them.
+
+## Verification notes
+
+For Hong Kong and Taiwan Pop, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:mode]]; timbre references include [[instrument:popular-voice]]. The 4 catalogue references (wikifonia-000009, essen-000192, essen-000253, groove-000006) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

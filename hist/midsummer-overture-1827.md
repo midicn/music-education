@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Mendelssohn, Felix".
   - R. Larry Todd, Mendelssohn, A Life in Music (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20Midsummer%20Night%27s%20Dream%20Overture · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,9 @@ updated: 2026-10-28
 
 这条转折属于 [[period:romantic]]；体裁见 [[glossary:overture]] 与 [[glossary:incidental-music]]，乐器见 [[instrument:flute]]。
 
+## 延伸核对
+
+《《仲夏夜之梦》序曲首演》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:overture]]、[[glossary:incidental-music]]展开；音色参照可对照[[instrument:flute]]。条目附带的 3 条曲库参照（pdmx-002234、pdmx-000092、pdmx-001201）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +80,10 @@ Begin with the four wind chords and hold their breath in mind. Then follow the v
 ## Read next
 
 This turn belongs to [[period:romantic]]; see [[glossary:overture]] and [[glossary:incidental-music]], and [[instrument:flute]].
+
+## Verification notes
+
+For A Midsummer Night's Dream Overture, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:overture]], [[glossary:incidental-music]]; timbre references include [[instrument:flute]]. The 3 catalogue references (pdmx-002234, pdmx-000092, pdmx-001201) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

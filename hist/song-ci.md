@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Song%20Ci%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 常见误解
 
 常见误解是宋词旋律都传下来了，或词牌只讲字数。事实上带谱的词乐极少，词牌首先是音乐单位；同一词牌在不同时代、不同歌者口中会有不同唱法。
+
+## 延伸核对
+
+《宋代词乐》延伸对照围绕[[glossary:qupai]]、[[glossary:suzipu]]、[[glossary:gongdiao]]展开；音色参照可对照[[instrument:dizi]]。条目附带的 3 条曲库参照（essen-009678、essen-000286、chinafolk-010475）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Begin with Yangguan Sandie, a qin song that shows how a poem is repeated in song
 ## Common misunderstandings
 
 A common mistake is to assume all Song ci melodies survived, or that a cipai is only a syllable count. Very little ci music was notated; the cipai is first a musical unit, and one tune can be sung differently by era and singer.
+
+## Verification notes
+
+For Song Ci Music, further reading centres on [[glossary:qupai]], [[glossary:suzipu]], [[glossary:gongdiao]]; timbre references include [[instrument:dizi]]. The 3 catalogue references (essen-009678, essen-000286, chinafolk-010475) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

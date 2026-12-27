@@ -23,7 +23,8 @@ instances:
 sources:
   - 赖夏特生平、柏林家庭环境与汉堡歌唱学校，参 The New Grove Dictionary of Music and Musicians 的 Reichardt, Louise 条目
   - 柏林歌曲传统与早期浪漫派诗歌的谱曲史，参通行德国艺术歌曲研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Louise%20Reichardt · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["G4","A4","B4","A4","G4","F#4","G4","D4"],"label":"赖夏特：一句诗换一口气","label_en":"Reichardt: one line of poetry, one breath","hint":"借合成人声唱一句拱形旋律，听它在句尾下落而不是停在小节线上。真正的歌曲里钢琴会用音型把这条线托住。","hint_en":"A synth voice sings one arched phrase and falls at the comma rather than the barline. In the real songs the piano holds that line with a figure."}
 ```
+
+## 延伸核对
+
+《路易丝·赖夏特》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:lied]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（openscore-000199、openscore-000202、openscore-000203、openscore-000200）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Her songs were reprinted in nineteenth-century songbooks and, with her father's,
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["G4","A4","B4","A4","G4","F#4","G4","D4"],"label":"Reichardt: one line of poetry, one breath","label_en":"Reichardt: one line of poetry, one breath","hint":"A synth voice sings one arched phrase and falls at the comma rather than the barline. In the real songs the piano holds that line with a figure.","hint_en":"A synth voice sings one arched phrase and falls at the comma rather than the barline. In the real songs the piano holds that line with a figure."}
 ```
+
+## Verification notes
+
+For Louise Reichardt, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:lied]]; timbre references include [[instrument:voice]]. The 4 catalogue references (openscore-000199, openscore-000202, openscore-000203, openscore-000200) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

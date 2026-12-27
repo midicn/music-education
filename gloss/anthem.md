@@ -16,7 +16,8 @@ links:
   - "[[glossary:cantata]]"
 sources:
   - 英国圣公会赞美歌的全唱与交替形式、代表作曲家，参 The New Grove Dictionary of Music and Musicians, "Anthem"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Anthem · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

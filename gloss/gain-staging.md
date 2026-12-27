@@ -17,7 +17,8 @@ links:
   - "[[glossary:eq]]"
 sources:
   - 增益结构与标称电平，参 Huber & Runstein, Modern Recording Techniques 与 Bob Katz, Mastering Audio 的通行论述
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Gain%20Staging · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

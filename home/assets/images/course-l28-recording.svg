@@ -1,0 +1,28 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="录音信号链：声源 → 麦克风 → 接口 → DAW">
+<text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#374151">录音信号链：声音的旅程</text>
+<rect x="30" y="60" width="150" height="60" rx="12" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="2"/>
+<text x="105" y="84" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">声源</text>
+<text x="105" y="104" text-anchor="middle" font-size="11" fill="#4B5563">空气振动</text>
+<path d="M180 90 L210 90" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="210" y="60" width="150" height="60" rx="12" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="2"/>
+<text x="285" y="84" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">麦克风</text>
+<text x="285" y="104" text-anchor="middle" font-size="11" fill="#4B5563">声 → 电信号</text>
+<path d="M360 90 L390 90" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="390" y="60" width="150" height="60" rx="12" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="465" y="84" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">接口</text>
+<text x="465" y="104" text-anchor="middle" font-size="11" fill="#4B5563">前放 · 电 → 数字</text>
+<path d="M540 90 L570 90" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="570" y="60" width="150" height="60" rx="12" fill="#FFF3D6" stroke="#FFD166" stroke-width="2"/>
+<text x="645" y="84" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">DAW</text>
+<text x="645" y="104" text-anchor="middle" font-size="11" fill="#4B5563">采样率 · 位深</text>
+<text x="60" y="156" font-size="14" font-weight="700" fill="#374151">两个关键</text>
+<rect x="60" y="168" width="300" height="52" rx="12" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="2"/>
+<text x="210" y="190" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2937">电平：不爆不低</text>
+<text x="210" y="210" text-anchor="middle" font-size="11" fill="#4B5563">峰值 -12~-6 dBFS · 数字爆音不可逆</text>
+<rect x="400" y="168" width="300" height="52" rx="12" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="2"/>
+<text x="550" y="190" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2937">房间声：比麦克风重要</text>
+<text x="550" y="210" text-anchor="middle" font-size="11" fill="#4B5563">先处理房间（吸音/低音陷阱）> 换麦 > 后期修</text>
+<text x="60" y="252" font-size="13" font-weight="700" fill="#374151">录完听三点：电平（爆没爆）· 房间声（空/糊/干）· 噪声（底噪/交流声）</text>
+<text x="60" y="278" font-size="12" fill="#6B7280">误区：贵麦克风解决一切 · 推爆"响"（响度靠母带）· 忽略监听</text>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="#9CA3AF"/></marker></defs>
+</svg>

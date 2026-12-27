@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tang%20Jiaofang%20and%20Court%20Musicians · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["D4","E4","F#4","A4","B4","A4","F#4","E4","D4"],"label":"教坊曲的骨架（筝近似）","label_en":"Jiaofang tune frame, koto approximation","hint":"听长句的展开与句尾收束，再想歌、舞、器乐怎样共用一条曲调","hint_en":"Hear the long phrases unfold and close, then how song, dance and instruments share one tune"}
 ```
+
+## 延伸核对
+
+《唐代教坊与乐工》延伸对照围绕[[glossary:yanyue]]、[[glossary:daqu]]、[[glossary:qupai]]展开；音色参照可对照[[instrument:pipa]]。条目附带的 3 条曲库参照（essen-009678、chinafolk-007859、chinafolk-005565）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ The jiaofang is often taken for a popular theatre troupe, or its musicians assum
 ```audiolab
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["D4","E4","F#4","A4","B4","A4","F#4","E4","D4"],"label":"Jiaofang tune frame, koto approximation","label_en":"Jiaofang tune frame, koto approximation","hint":"Hear the long phrases unfold and close, then how song, dance and instruments share one tune","hint_en":"Hear the long phrases unfold and close, then how song, dance and instruments share one tune"}
 ```
+
+## Verification notes
+
+For Tang Jiaofang and Court Musicians, further reading centres on [[glossary:yanyue]], [[glossary:daqu]], [[glossary:qupai]]; timbre references include [[instrument:pipa]]. The 3 catalogue references (essen-009678, chinafolk-007859, chinafolk-005565) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

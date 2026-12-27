@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Bayreuth".
   - Richard Taruskin, The Oxford History of Western Music (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bayreuth%201876 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于[[period:romantic]]，连接[[glossary:opera]]、[[glossary:overture]]与[[instrument:french-horn]]。
+
+## 延伸核对
+
+《拜罗伊特1876》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]、[[glossary:overture]]展开；音色参照可对照[[instrument:french-horn]]。条目附带的 3 条曲库参照（pdmx-000293、pdmx-000354、pdmx-001254）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Begin with the opening of Das Rheingold and hear how a sustained bass draws the 
 ## Read next
 
 This turn belongs to [[period:romantic]] and connects [[glossary:opera]], [[glossary:overture]] and [[instrument:french-horn]].
+
+## Verification notes
+
+For Bayreuth 1876, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]], [[glossary:overture]]; timbre references include [[instrument:french-horn]]. The 3 catalogue references (pdmx-000293, pdmx-000354, pdmx-001254) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

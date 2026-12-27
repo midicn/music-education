@@ -17,7 +17,8 @@ links:
   - "[[concept:tempo]]"
 sources:
   - più mosso 的速度含义，参 The New Grove Dictionary of Music and Musicians, "Tempo and tempo marks"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pi%C3%B9%20Mosso · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -23,7 +23,8 @@ instances:
 sources:
   - Arnold Shaw, Honkers and Shouters（Macmillan, 1978），用于核对节奏布鲁斯与跳跃布鲁斯场景
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Jump blues，用于交叉核对年代与人物
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Jump%20Blues · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Tenor Sax","synth":"reed","phrase":["C4","C4","Eb4","F4","F4","Eb4","C4","Bb3","C4"],"label":"萨克斯的短 riff","label_en":"A short tenor riff","hint":"听同一句被反复吹，尾音粗而短，像在喊人","hint_en":"Hear the same phrase repeated with a short, rough tail, like a shout across the room"}
 ```
+
+## 延伸核对
+
+《跳跃布鲁斯》时间坐标落在[[period:modern]]；音色参照可对照[[instrument:tenor-saxophone]]、[[instrument:trumpet]]。条目附带的 4 条曲库参照（groove-000478、groove-000285、groove-000625、giantmidi-003471）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Jump blues is not rock and roll. It keeps the shuffle swing and jazz harmony, wh
 ```audiolab
 {"type": "instrument", "gm": "Tenor Sax", "synth": "reed", "phrase": ["C4", "C4", "Eb4", "F4", "F4", "Eb4", "C4", "Bb3", "C4"], "label": "A short tenor riff", "label_en": "A short tenor riff", "hint": "听同一句被反复吹，尾音粗而短，像在喊人", "hint_en": "Hear the same phrase repeated with a short, rough tail, like a shout across the room"}
 ```
+
+## Verification notes
+
+For Jump Blues, its time coordinate is [[period:modern]]; timbre references include [[instrument:tenor-saxophone]], [[instrument:trumpet]]. The 4 catalogue references (groove-000478, groove-000285, groove-000625, giantmidi-003471) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

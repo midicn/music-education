@@ -21,7 +21,8 @@ instances:
 sources:
   - 萨蒂生平、玫瑰十字时期与作品目录，参 The New Grove Dictionary of Music and Musicians, "Satie, Erik"
   - 《烦恼》与家具音乐的观念背景，参通行萨蒂研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Erik%20Satie · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","B4","A4","G4","E4","D4"],"label":"萨蒂的悬置：和弦不急着回家","label_en":"Satie suspended: the chord does not hurry home","hint":"借钢琴近似：听和弦停住，低音不推进。真正的《裸体歌舞》更慢，休止和沉默也是音乐的一部分。","hint_en":"A piano stands in: hear the chord stop and the bass refuse to push. The real Gymnopédie is slower still, and its rests and silence are part of the music."}
 ```
+
+## 延伸核对
+
+《萨蒂》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:ostinato]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-003263、giantmidi-003286、giantmidi-003313）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -78,4 +83,10 @@ Satie influenced Les Six, and later John Cage, minimalism and ambient music. **H
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","B4","A4","G4","E4","D4"],"label":"Satie suspended: the chord does not hurry home","label_en":"Satie suspended: the chord does not hurry home","hint":"A piano stands in: hear the chord stop and the bass refuse to push. The real Gymnopédie is slower still, and its rests and silence are part of the music.","hint_en":"A piano stands in: hear the chord stop and the bass refuse to push. The real Gymnopédie is slower still, and its rests and silence are part of the music."}
 ```
+
+## Verification notes
+
+For Erik Satie, its time coordinate is [[period:modern]]; further reading centres on [[glossary:ostinato]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-003263, giantmidi-003286, giantmidi-003313) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

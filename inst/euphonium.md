@@ -29,7 +29,8 @@ sources:
   - 「音域约 A1–B♭4」依通行配器资料
   - 「记谱惯例有两套：英式铜管乐队按降 B 调移调记谱；美式管乐团与独奏曲多用 C 调实音记谱」依通行惯例
   - 「名称源自希腊语，意为「悦耳的声音」」依乐器史
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Euphonium · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

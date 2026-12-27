@@ -23,7 +23,8 @@ instances:
 sources:
   - Alice Echols, Hot Stuff — Disco and the Remaking of American Culture（W. W. Norton, 2010），用于核对迪斯科的场景与文化争议
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Disco，用于交叉核对风格特征与年代
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Disco · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q","bpm":120,"cycles":4,"label":"四拍落地与反拍开镲","label_en":"Four on the floor with offbeat hi-hat","hint":"每拍落地，再想象反拍上那一下开镲","hint_en":"Land on every beat, then imagine the open hi-hat on the offbeats"}
 ```
+
+## 延伸核对
+
+《迪斯科》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:drum-kit]]、[[instrument:violin]]。条目附带的 4 条曲库参照（groove-001103、groove-001104、groove-000110、groove-000089）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Disco is not just old dance music; its arranging and production shaped house dir
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q","bpm":120,"cycles":4,"label":"Four on the floor with offbeat hi-hat","hint":"Land on every beat, then imagine the open hi-hat on the offbeats"}
 ```
+
+## Verification notes
+
+For Disco, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:drum-kit]], [[instrument:violin]]. The 4 catalogue references (groove-001103, groove-001104, groove-000110, groove-000089) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

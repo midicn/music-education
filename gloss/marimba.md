@@ -17,7 +17,8 @@ links:
   - "[[glossary:vibraphone]]"
 sources:
   - 各语种乐器名与 marimba 的词源，参 The New Grove Dictionary of Music and Musicians, "Marimba"；译名依通行音乐术语词典
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Marimba · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

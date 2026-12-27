@@ -23,7 +23,8 @@ instances:
 sources:
   - 鲁特生平、芝加哥出版事业与内战歌曲，参 The New Grove Dictionary of Music and Musicians, "Root, George Frederick"
   - 十九世纪美国音乐教育与主日学歌曲，参通行鲁特研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=George%20Frederick%20Root · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["G4","G4","A4","B4","B4","A4","G4","E4","D4","G4"],"label":"鲁特：让一群人开口唱","label_en":"Root: giving a crowd something to sing","hint":"借人声合唱近似：听旋律音域不宽、句尾收住，方便所有人跟唱。真正的歌曲还有四声部与副歌重复。","hint_en":"Choir Aahs stands in: hear a narrow melody with clean phrase endings that anyone can follow. The real songs add four parts and a repeated chorus."}
 ```
+
+## 延伸核对
+
+《鲁特》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:march]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（pdmx-002082、cyberhymnal-001209、cyberhymnal-005279、cyberhymnal-001286）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Root's songs fixed the experience of the Civil War in melody and linked American
 ```audiolab
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["G4", "G4", "A4", "B4", "B4", "A4", "G4", "E4", "D4", "G4"], "label": "Root: giving a crowd something to sing", "label_en": "Root: giving a crowd something to sing", "hint": "借人声合唱近似：听旋律音域不宽、句尾收住，方便所有人跟唱。真正的歌曲还有四声部与副歌重复。", "hint_en": "Choir Aahs stands in: hear a narrow melody with clean phrase endings that anyone can follow. The real songs add four parts and a repeated chorus."}
 ```
+
+## Verification notes
+
+For George Frederick Root, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:march]]; timbre references include [[instrument:voice]]. The 4 catalogue references (pdmx-002082, cyberhymnal-001209, cyberhymnal-005279, cyberhymnal-001286) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

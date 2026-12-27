@@ -17,7 +17,8 @@ links:
   - "[[glossary:bit-depth]]"
 sources:
   - 数字音频工作站作为录音、编辑与混音宿主的功能划分，参 The New Grove Dictionary of Music and Musicians, "Computers and music" 与通行录音教材
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Digital%20Audio%20Workstation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -31,6 +32,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** The software host for recording, editing and mixing, not a sound source.
+
+**Common confusion:** A DAW is not a virtual instrument or effect: it is the host for recording, editing, arranging and mixing, inside which instruments and effects run.
+
 A **digital audio workstation (DAW)** is the software host for recording, editing and mixing. It gathers multitrack capture, cutting, effects, automation and export into one project. The host makes no sound of its own: sound comes from microphones, instruments, sample libraries or software instruments.
 
 A project usually holds both audio and MIDI tracks. Audio tracks store waveforms; MIDI tracks store performance instructions that virtual instruments turn into sound. Sample rate and bit depth are chosen when the project is created and set its bandwidth and headroom, while buffer size affects monitoring latency.

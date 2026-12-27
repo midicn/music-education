@@ -22,7 +22,8 @@ instances:
 sources:
   - 查德威克生平、新英格兰音乐学院任期与作品，参 The New Grove Dictionary of Music and Musicians, "Chadwick, George Whitefield"
   - 第二新英格兰乐派的群体与教育背景，参通行美国音乐史研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=George%20Whitefield%20Chadwick · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E4","G4","B4","D5","C5","A4","F#4"],"label":"A lyric line over chromatic harmony","label_en":"A lyric line over chromatic harmony","hint":"Piano stands in. Keep the top line singing while the inner voices slide by semitone.","hint_en":"Piano stands in. Keep the top line singing while the inner voices slide by semitone."}
 ```
+
+## 延伸核对
+
+《乔治·怀特菲尔德·查德威克》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:tonality]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-004969、giantmidi-004971、giantmidi-004970）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ As long-serving director of the New England Conservatory, Chadwick turned the sc
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E4","G4","B4","D5","C5","A4","F#4"],"label":"A lyric line over chromatic harmony","label_en":"A lyric line over chromatic harmony","hint":"Piano stands in. Keep the top line singing while the inner voices slide by semitone.","hint_en":"Piano stands in. Keep the top line singing while the inner voices slide by semitone."}
 ```
+
+## Verification notes
+
+For George Whitefield Chadwick, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:tonality]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-004969, giantmidi-004971, giantmidi-004970) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

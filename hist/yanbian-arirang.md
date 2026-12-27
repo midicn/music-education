@@ -23,7 +23,8 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与朝鲜族聚居区核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Arirang%20in%20Yanbian · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["G4","A4","C5","D5","C5","A4","G4"],"label":"Triple-time Arirang melody, koto for gayageum","label_en":"Triple-time Arirang melody, koto for gayageum","hint":"Plucked strings stand in for the gayageum; hear the triple-time cycle and falling close, though the changgu cycle is lost.","hint_en":"Plucked strings stand in for the gayageum; hear the triple-time cycle and falling close, though the changgu cycle is lost."}
 ```
+
+## 延伸核对
+
+《延边阿里郎》音色参照可对照[[instrument:janggu]]、[[instrument:gayageum]]。条目附带的 5 条曲库参照（essen-008808、chinafolk-006664、chinafolk-006659、chinafolk-006661、chinafolk-006673）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ A common mistake is to treat Arirang as a song unique to China. It is shared acr
 ```audiolab
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["G4","A4","C5","D5","C5","A4","G4"],"label":"Triple-time Arirang melody, koto for gayageum","label_en":"Triple-time Arirang melody, koto for gayageum","hint":"Plucked strings stand in for the gayageum; hear the triple-time cycle and falling close, though the changgu cycle is lost.","hint_en":"Plucked strings stand in for the gayageum; hear the triple-time cycle and falling close, though the changgu cycle is lost."}
 ```
+
+## Verification notes
+
+For Arirang in Yanbian, timbre references include [[instrument:janggu]], [[instrument:gayageum]]. The 5 catalogue references (essen-008808, chinafolk-006664, chinafolk-006659, chinafolk-006661, chinafolk-006673) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

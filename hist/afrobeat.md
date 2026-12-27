@@ -23,7 +23,8 @@ instances:
 sources:
   - Michael E. Veal, Fela（Temple University Press, 2000），用于核对费拉·库蒂与拉各斯场景
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Afrobeat，用于交叉核对编制与年代
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Afrobeat · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ Fela Kuti 把乐队、歌词与舞台做成整体，Tony Allen 定义鼓组的�
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q e e","bpm":100,"cycles":4,"label":"跨过拍点的循环","label_en":"A loop that steps across the beat","hint":"贝斯句尾提前落，鼓的时间线却不动","hint_en":"The bass phrase lands early while the drum timeline stays put"}
 ```
+
+## 延伸核对
+
+《非洲节拍》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:cross-rhythm]]、[[glossary:electric-bass]]展开；音色参照可对照[[instrument:trumpet]]。条目附带的 4 条曲库参照（groove-001066、groove-001108、groove-001090、groove-001118）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Afrobeat is not all African pop; it is a specific 1970s Nigerian line-up. Nor is
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q e e","bpm":100,"cycles":4,"label":"A loop that steps across the beat","hint":"The bass phrase lands early while the drum timeline stays put"}
 ```
+
+## Verification notes
+
+For Afrobeat, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:cross-rhythm]], [[glossary:electric-bass]]; timbre references include [[instrument:trumpet]]. The 4 catalogue references (groove-001066, groove-001108, groove-001090, groove-001118) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

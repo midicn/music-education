@@ -22,9 +22,10 @@ instances:
  - chinafolk-001092 | 《打起竹板唱莲花》 —— 「打起竹板」：卡农琴的每一组弦都装一枚小铜扳键（mandal），按下即把该弦有效弦长缩短、音高抬高四分之一音——**用手一拍就能改音高**（C3 · 仅限学习研究）
  - chinafolk-004016 | 《一根经担三尺三》 —— 「三尺三」：乐器本身就是一把尺——26 组弦、三根一组、约三个半八度（A2–E6），每个音位都精确对应一条被测量的音程（C3 · 仅限学习研究）
 sources:
- - 卡农琴史（Wikipedia Qanun + en-academic Kanun 词条 + 世界乐器数据库 + UNESCO 非遗 + 尼姆鲁德象牙盒 + Arel–Ezgi 调律体系）—— **主线：名字是「规则」**：「The name derives ultimately from Ancient Greek κανών (kanōn) 'rule, law, norm, principle'」； **其他条目命名第八极：抽象概念名**（谚语名 djembe · 译音名 bili · 误会名 a cappella · 祖先名 mbira · 贬低原词 kora/jali · 西方伪名 djun djun · 动作名 balafon · 材料名 oud · **抽象概念名 qanun**）—— **一件乐器的名字是「规则」本身——它是尺子，所以用尺子命名**。 **它真的被当作尺用**：「the Arabic word qānūn originally meant 'rule' or 'law' —— **suggesting the instrument was conceived as a kind of acoustic ruler for measuring and demonstrating musical intervals**」； 「the kanun was designed as a theoretical instrument first, a performance instrument second」； **整部图鉴里唯一一件「先被设计成理论器物、后成为演奏乐器」的乐器**（对照 auto-tune 的算法先于效果 · 姆比拉的音高先于旋律 · **卡农琴的尺先于曲**）。 **最早的记载出自理论家**：al-Farabi（872–950）在《Kitab al-Musiqa al-Kabir》里描述 qānūn—— **一位哲学家的书里出现了这件乐器——它的出身在「音程理论」里，不在「乐曲」里**（对照 al-Kindi 记乌德琴的尺寸 · 乌德琴的出身在「制琴规格」里——**两件中东乐器的出生证明，一份写尺寸，一份写音程**）。 **前史比希腊更早**：「Qanun traces one of its origins to a stringed Assyrian instrument from the Old Assyrian Empire, specifically from the nineteenth century BC in Mesopotamia —— inscribed on a box of elephant ivory found in the old Assyrian capital Nimrud」—— **一件公元前 19 世纪的乐器，证据是一块象牙盒上的刻画**（对照埙的考古：孔数就是年表 · **卡农琴的考古：象牙盒上的一道线**）。 **mandal：整部图鉴里最精巧的「单键微调」装置**——每组弦下有一枚小铜扳键，按下即轻压弦身，**缩短有效振动长度，把该音升高约四分之一音**； **「几百种组合」**：「Hundreds of mandal configurations are at the player's disposal when performing on an ordinary Turkish kanun」—— **这是其他条目「一个旋钮改一个音」的极致：不是改音色，是改音高本身，且在演奏中实时进行**（对照 auto-tune 的音高修正 · 乌德琴的指腹定位 —— **卡农琴用机械杠杆做乌德琴用手指做的事**）。 **mandal 的历史比标准早**：土耳其音乐学家 Rauf Yekta 指出，mandal 技术在 1922 年《音乐百科全书》收录其土耳其音乐专论之前约 30 年已用于常规的七声音阶卡农琴—— **一种「加音高修正」的技术，先于「音高修正需要标准化」的认知**。 **20 世纪的标准**：土耳其音乐学院在 Arel 与 Ezgi 等学者影响下推出 **AEU（Arel–Ezgi–Uzdilek）体系**，配合 AEU makam 理论确定卡农琴的标准调律与扳键配置； **而「一个理论体系 + 一套乐器配置」被绑定在一起——乐器成了理论的实物化**（对照 bianzhong-tuning 钟读律制 —— **卡农琴是「律制」第一次长成了可演奏的实物**）。 **形制**：薄梯形面板 · 一整条长琴码（bridge）架在若干拱形支柱上，支柱下垫鱼皮（阿拉伯式五垫 · 土耳其式四垫， **阿拉伯式垫子多一个 = 极端低音与高音弦有更多余地**）· 一端尼龙或 PVC 弦跨过鱼皮上的琴码，另一端系于木制弦轴 · 土耳其式 **26 组弦**（每组三根）· 音域 **A2–E6**（阿拉伯式可下探 F2、上探 G6）· 尺寸：土耳其式 95–100cm 长 · 38–40cm 宽 · 4–6cm 厚 · 重 4–6kg · 主材胡桃或桃花心木； **面板上的装饰音孔 kafes**—— **「装饰孔是卡农琴习以为常的音色的关键组成」**（ **孔洞不只为装饰：它是这类齐特琴的共鸣结构的一部分**）。 **拨片叫 zihaf**：两枚角质或塑料小拨片用金属环套在食指上， **其余手指与拇指专门去操作扳键—— 一只手要同时做两件事（拨弦 + 改音高），这是整部图鉴里最「分工到指尖」的演奏法**。 **希腊名 κανονάκι（kanonáki）**；**土耳其语 kanun**；**亚美尼亚语 քանոն**；**维吾尔语 قالون（qalon）**； **随阿拉伯移民到达西非与中亚**—— **一件乐器跟着人口走，是其他条目「器物迁徙的第二条路」**（对照班卓琴随奴隶贸易 · 乌德琴随学者与工匠 —— **卡农琴是跟着商人走的**）。 **鄂图曼的贡献**：伊斯坦布尔融合阿拉伯 · 土耳其 · 拜占庭 · 波斯 · 罗姆影响，形成延续至今的卡农琴形制； **fasıl（奥斯曼古典室内乐）乐队的旋律中心就是它**—— **「fasıl 是土耳其版的西方弦乐四重奏」**（对照 ensemble 家族：阿散蒂鼓乐团 · 印度斯坦尼体系 · **奥斯曼室内乐的编制**）。 **「most technically complex acoustic instrument in the Middle Eastern musical tradition」**—— **整部图鉴里最复杂的一件「纯声学」乐器（没有电路、没有机械联动，只有杠杆与弦）**。 **演奏家**：Ruhi Ayangil · Erol Deran · Halil Karaduman · Begoña Olavide； **79 音调律**：Ozan Yarman 2007 年提出并应用于土耳其卡农琴，为土耳其马卡姆音乐提出 79 音方案—— **从 24 平均律到 79 音——一件乐器为一套调律系统改自己的硬件**（对照 auto-tune 的算法 · **79 音卡农琴是「乐器跟着理论走」的极端**）。
+ - https://en.wikipedia.org/wiki/Special:Search?search=The%20qanun · 卡农琴史（Wikipedia Qanun + en-academic Kanun 词条 + 世界乐器数据库 + UNESCO 非遗 + 尼姆鲁德象牙盒 + Arel–Ezgi 调律体系）—— **主线：名字是「规则」**：「The name derives ultimately from Ancient Greek κανών (kanōn) 'rule, law, norm, principle'」； **其他条目命名第八极：抽象概念名**（谚语名 djembe · 译音名 bili · 误会名 a cappella · 祖先名 mbira · 贬低原词 kora/jali · 西方伪名 djun djun · 动作名 balafon · 材料名 oud · **抽象概念名 qanun**）—— **一件乐器的名字是「规则」本身——它是尺子，所以用尺子命名**。 **它真的被当作尺用**：「the Arabic word qānūn originally meant 'rule' or 'law' —— **suggesting the instrument was conceived as a kind of acoustic ruler for measuring and demonstrating musical intervals**」； 「the kanun was designed as a theoretical instrument first, a performance instrument second」； **整部图鉴里唯一一件「先被设计成理论器物、后成为演奏乐器」的乐器**（对照 auto-tune 的算法先于效果 · 姆比拉的音高先于旋律 · **卡农琴的尺先于曲**）。 **最早的记载出自理论家**：al-Farabi（872–950）在《Kitab al-Musiqa al-Kabir》里描述 qānūn—— **一位哲学家的书里出现了这件乐器——它的出身在「音程理论」里，不在「乐曲」里**（对照 al-Kindi 记乌德琴的尺寸 · 乌德琴的出身在「制琴规格」里——**两件中东乐器的出生证明，一份写尺寸，一份写音程**）。 **前史比希腊更早**：「Qanun traces one of its origins to a stringed Assyrian instrument from the Old Assyrian Empire, specifically from the nineteenth century BC in Mesopotamia —— inscribed on a box of elephant ivory found in the old Assyrian capital Nimrud」—— **一件公元前 19 世纪的乐器，证据是一块象牙盒上的刻画**（对照埙的考古：孔数就是年表 · **卡农琴的考古：象牙盒上的一道线**）。 **mandal：整部图鉴里最精巧的「单键微调」装置**——每组弦下有一枚小铜扳键，按下即轻压弦身，**缩短有效振动长度，把该音升高约四分之一音**； **「几百种组合」**：「Hundreds of mandal configurations are at the player's disposal when performing on an ordinary Turkish kanun」—— **这是其他条目「一个旋钮改一个音」的极致：不是改音色，是改音高本身，且在演奏中实时进行**（对照 auto-tune 的音高修正 · 乌德琴的指腹定位 —— **卡农琴用机械杠杆做乌德琴用手指做的事**）。 **mandal 的历史比标准早**：土耳其音乐学家 Rauf Yekta 指出，mandal 技术在 1922 年《音乐百科全书》收录其土耳其音乐专论之前约 30 年已用于常规的七声音阶卡农琴—— **一种「加音高修正」的技术，先于「音高修正需要标准化」的认知**。 **20 世纪的标准**：土耳其音乐学院在 Arel 与 Ezgi 等学者影响下推出 **AEU（Arel–Ezgi–Uzdilek）体系**，配合 AEU makam 理论确定卡农琴的标准调律与扳键配置； **而「一个理论体系 + 一套乐器配置」被绑定在一起——乐器成了理论的实物化**（对照 bianzhong-tuning 钟读律制 —— **卡农琴是「律制」第一次长成了可演奏的实物**）。 **形制**：薄梯形面板 · 一整条长琴码（bridge）架在若干拱形支柱上，支柱下垫鱼皮（阿拉伯式五垫 · 土耳其式四垫， **阿拉伯式垫子多一个 = 极端低音与高音弦有更多余地**）· 一端尼龙或 PVC 弦跨过鱼皮上的琴码，另一端系于木制弦轴 · 土耳其式 **26 组弦**（每组三根）· 音域 **A2–E6**（阿拉伯式可下探 F2、上探 G6）· 尺寸：土耳其式 95–100cm 长 · 38–40cm 宽 · 4–6cm 厚 · 重 4–6kg · 主材胡桃或桃花心木； **面板上的装饰音孔 kafes**—— **「装饰孔是卡农琴习以为常的音色的关键组成」**（ **孔洞不只为装饰：它是这类齐特琴的共鸣结构的一部分**）。 **拨片叫 zihaf**：两枚角质或塑料小拨片用金属环套在食指上， **其余手指与拇指专门去操作扳键—— 一只手要同时做两件事（拨弦 + 改音高），这是整部图鉴里最「分工到指尖」的演奏法**。 **希腊名 κανονάκι（kanonáki）**；**土耳其语 kanun**；**亚美尼亚语 քանոն**；**维吾尔语 قالون（qalon）**； **随阿拉伯移民到达西非与中亚**—— **一件乐器跟着人口走，是其他条目「器物迁徙的第二条路」**（对照班卓琴随奴隶贸易 · 乌德琴随学者与工匠 —— **卡农琴是跟着商人走的**）。 **鄂图曼的贡献**：伊斯坦布尔融合阿拉伯 · 土耳其 · 拜占庭 · 波斯 · 罗姆影响，形成延续至今的卡农琴形制； **fasıl（奥斯曼古典室内乐）乐队的旋律中心就是它**—— **「fasıl 是土耳其版的西方弦乐四重奏」**（对照 ensemble 家族：阿散蒂鼓乐团 · 印度斯坦尼体系 · **奥斯曼室内乐的编制**）。 **「most technically complex acoustic instrument in the Middle Eastern musical tradition」**—— **整部图鉴里最复杂的一件「纯声学」乐器（没有电路、没有机械联动，只有杠杆与弦）**。 **演奏家**：Ruhi Ayangil · Erol Deran · Halil Karaduman · Begoña Olavide； **79 音调律**：Ozan Yarman 2007 年提出并应用于土耳其卡农琴，为土耳其马卡姆音乐提出 79 音方案—— **从 24 平均律到 79 音——一件乐器为一套调律系统改自己的硬件**（对照 auto-tune 的算法 · **79 音卡农琴是「乐器跟着理论走」的极端**）。
  - 对照线 ——**santur（桑图尔 · 中国八音族条目）**： **同族近亲，两种激发**——桑图尔用弓（击弦），卡农琴用拨（拨弦）； **一个用弓敲、一手用拨片——同一片「木条 + 弦」的家族里，弓与拨是两种文明**（对照 dunun 三兄弟 · kora 一人分身）。**cimbalom（匈牙利扬琴）**： **同是击弦扬琴，却有锤子的机械连动**—— **「琴弦下面藏一套杠杆机构」的扬琴，与「琴弦下面藏一枚铜片」的卡农琴，是同族两种解决「怎么改音高」的答案**（ **整部图鉴里最清楚的一次「同题异解」：改音高这件事，一把用机械杠杆联动、一把用单点轻压**）。**yangqin（中国扬琴）**： **中国扬琴以竹槌击弦，卡农琴以指甲与拨片拨弦——击与拨的分界**。**oud（乌德琴）**： **同属中东，两件乐器的分工正好相反**——乌德琴用**无品指板**取得微分音（手指找位置），卡农琴用 **mandal 杠杆**取得微分音（机械改长度）—— **「同一套马卡姆音阶，两种技术实现」**（ **整部图鉴里最漂亮的一次对照：人手 vs 杠杆**）。**guzheng（古筝）**： **同为「一箱多弦」的击弦家族，但中国的筝用摇指与按滑取音高变化，卡农琴用扳键**。
-updated: 2026-10-21
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20qanun · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -105,6 +106,16 @@ Rauf Yekta 注意到，这套技术在 1922 年他那篇专论之前约三十年
  <text x="320" y="350" text-anchor="middle" font-size="10" fill="#6E6A64">AEU 体系把调律与扳键配置标准化（乐器成了理论的实物化）· 2007 年 79 音方案：乐器跟着理论走</text>
 </svg>
 ```
+
+## 练习与入门
+
+卡农琴（qanun）是「扳键改音、双手弹拨、调律体系化」的中东弹拨弦乐器，入门核心是「扳键操作 + 双手弹拨 + 调律认知」。
+
+1. **扳键（mandal）操作。** 卡农琴靠金属扳键改变音高（一枚铜片改一个音），这是它的核心机制。初学先练扳键的位置与操作（升/降/还原）。
+2. **双手弹拨。** 卡农琴双手在琴两侧弹拨（右手常旋律、左手常伴奏或低八度）。初学先练单手基本弹拨，再练双手配合。
+3. **调律体系认知。** 土耳其有 AEU 体系把调律与扳键配置绑在一起，七十九音方案等各有传统。初学先认清自己学的调律体系与扳键配置。
+4. **常见误区**：① 忽视扳键——扳键是卡农琴的核心，不练就不会换音；② 用钢琴式双手分工套卡农——它双手在琴两侧弹拨，姿势不同；③ 一上来就练复杂 maqam——maqam 是规则体系，要先练稳基本弹拨与扳键。
+5. **自测标准**：扳键操作熟练（升/降/还原）；单手基本弹拨干净；认清调律体系与扳键配置。达到这三条，就可以练简单卡农琴曲与 maqam 框架了。
 
 ## 理论长成了实物
 
@@ -202,6 +213,27 @@ The picks are zihaf, two tabs of horn or plastic ringed onto the index fingers, 
  <text x="320" y="350" text-anchor="middle" font-size="10" fill="#6E6A64">AEU fixes tuning and levers together (the instrument as theory made real) · 79 tones in 2007</text>
 </svg>
 ```
+
+## Practice and getting started
+
+The qanun is a Middle Eastern plucked-string instrument of "lever keys changing pitch, two hands plucking and
+a systematised tuning"; the beginner's core is "lever-key operation, two-hand plucking and tuning awareness".
+
+1. **Lever-key (mandal) operation.** The qanun changes pitch by metal lever keys (one copper piece changes one
+   note), its core mechanism. Drill the lever keys' positions and operation (sharp, flat, natural) first.
+2. **Two-hand plucking.** The qanun is plucked with both hands on either side of the instrument (the right
+   hand often melody, the left accompaniment or an octave below). Drill single-hand basic plucking first, then
+   two-hand coordination.
+3. **Tuning-system awareness.** Turkey's AEU system binds tuning to lever-key configuration, and the
+   seventy-nine-tone scheme etc. each have traditions. Know the tuning system and lever-key configuration you
+   are learning first.
+4. **Common pitfalls**: (1) ignoring the lever keys — they are the qanun's core, and without drilling you
+   cannot change pitch; (2) using piano-style two-hand division — the qanun is plucked with both hands on
+   either side, a different posture; (3) jumping to complex maqam at once — the maqam is a rule system and
+   waits until basic plucking and lever keys are steady.
+5. **Self-check**: fluent lever-key operation (sharp, flat, natural); clean single-hand basic plucking; a
+   known tuning system and lever-key configuration. Meet these three and you can play simple qanun pieces and
+   maqam frameworks.
 
 ## Theory grown into an object
 

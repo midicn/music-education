@@ -19,7 +19,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 相声与太平歌词条目核对，未引用
   - 《中国曲艺音乐集成》编辑委员会编，中国曲艺音乐集成（中国 ISBN 中心）— 唱段与表演形式核对，未引用
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Xiangsheng · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-30
 ## 常被误会的地方
 
 常见误解是相声只靠说，或者把唱当成随便哼两句。相声的唱有专指，太平歌词是本门，学唱则要像某一派；它也不是天津独有，北京是天桥的源头，两地一直互相供养。相声的贯口不是越快越好，字要清、气要匀；捧哏的节奏决定逗哏何时抖包袱。相声的段子讲究垫话、正活与攒底，结构清楚。包袱不是越多越好，铺垫不够，抖出来就空，听的时候留意垫话怎样先把人物与情境立住。
+
+## 延伸核对
+
+《相声》延伸对照围绕[[glossary:banyan]]展开。条目附带的 3 条曲库参照（chinafolk-010302、chinafolk-010478、chinafolk-000088）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -72,4 +77,10 @@ Begin with Tianjin Lianhualuo, which shares the bamboo clappers with taiping lyr
 ## What is often mistaken
 
 People say xiangsheng is all talk, or that its singing is casual humming. Its song has a specific sense, taiping lyrics being the household form, while impressions must resemble a particular school. It is not Tianjin's alone; Beijing's Tianqiao is the source, and the two cities have fed each other ever since.
+
+## Verification notes
+
+For Xiangsheng, further reading centres on [[glossary:banyan]]. The 3 catalogue references (chinafolk-010302, chinafolk-010478, chinafolk-000088) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

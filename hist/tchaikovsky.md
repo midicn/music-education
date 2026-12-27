@@ -23,7 +23,8 @@ instances:
 sources:
   - 柴可夫斯基生平、莫斯科时期与芭蕾创作，参 The New Grove Dictionary of Music and Musicians 的 Tchaikovsky 条目
   - 芭蕾与交响曲的听点参通行作品分析，实例说明由本站撰写
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tchaikovsky · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["B4","E5","D5","C5","B4","A4","G4","F#4"],"label":"柴可夫斯基：芭蕾场景的旋律弧线","label_en":"Tchaikovsky: a ballet melody's arc","hint":"借弦乐合奏近似：听旋律先冲上去，再一级级落下。真实的芭蕾里，竖琴与木管会在句尾补上颜色，舞者的动作也跟着这条弧线。","hint_en":"A string ensemble stands in: hear the melody rise, then descend step by step. In the real ballet, harp and woodwind add colour at the cadence, and the dancer follows the same arc."}
 ```
+
+## 延伸核对
+
+《柴可夫斯基》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:ballet-music]]、[[glossary:symphony]]展开；音色参照可对照[[instrument:violin]]。条目附带的 4 条曲库参照（pdmx-000255、pdmx-000378、pdmx-000446、pdmx-001822）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ He raised ballet music from accompaniment to concert repertoire and carried Russ
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["B4","E5","D5","C5","B4","A4","G4","F#4"],"label":"Tchaikovsky: a ballet melody's arc","label_en":"Tchaikovsky: a ballet melody's arc","hint":"A string ensemble stands in: hear the melody rise, then descend step by step. In the real ballet, harp and woodwind add colour at the cadence, and the dancer follows the same arc.","hint_en":"A string ensemble stands in: hear the melody rise, then descend step by step. In the real ballet, harp and woodwind add colour at the cadence, and the dancer follows the same arc."}
 ```
+
+## Verification notes
+
+For Tchaikovsky, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:ballet-music]], [[glossary:symphony]]; timbre references include [[instrument:violin]]. The 4 catalogue references (pdmx-000255, pdmx-000378, pdmx-000446, pdmx-001822) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

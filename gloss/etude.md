@@ -16,10 +16,15 @@ links:
   - "[[glossary:character-piece]]"
 sources:
   - 练习曲从教材到音乐会体裁的发展，参 The New Grove Dictionary of Music and Musicians, "Etude"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Etude · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+**30 秒版：** 为练一种技术而写，也能站上音乐会舞台。
+
+**常见误解：** 练习曲不等于只练技术：练习曲以某个技巧课题为轴，但音乐会练习曲同样可以具备完整的艺术表达。
+
 **练习曲（etude）** 为训练某一项技术而写：一串音阶、八度、颤音或左手跳跃被固定成反复的音型。肖邦、李斯特把练习曲提升为音乐会曲目，技术难题同时成为音乐表达的核心。
 
 它有两种身份：课堂里的教材，与舞台上的作品。教材型练习曲追求可重复、可渐进；音乐会练习曲则把难点写进乐思，让听者忘了这是练习。德彪西、斯克里亚宾、利盖蒂都留下各自的技术命题。
@@ -28,6 +33,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** A piece written to train one technique — and able to hold a concert stage.
+
+**Common confusion:** An etude is not only technique practice: it centres on a technical problem, yet concert etudes can also carry full artistic expression.
+
 **An etude** is written to train one technique: a run of scales, octaves, trills or left-hand leaps is fixed into a repeating figure. Chopin and Liszt raised the etude to the concert platform, so that the technical problem becomes the substance of the music.
 
 It leads a double life: textbook in the studio, artwork on the stage. A teaching etude aims at what can be repeated and gradually mastered; a concert etude writes its difficulty into the musical idea, making the listener forget the exercise. Debussy, Scriabin and Ligeti each left their own technical propositions.

@@ -1,0 +1,21 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="声音从振动到听见的链条">
+<rect x="20" y="40" width="150" height="70" rx="14" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="3"/>
+<text x="95" y="70" text-anchor="middle" font-size="17" font-weight="800" fill="#1F2937">物体振动</text>
+<text x="95" y="94" text-anchor="middle" font-size="13" fill="#4B5563">弦·膜·空气柱</text>
+<path d="M170 75 L200 75" stroke="#7CC6FF" stroke-width="3" marker-end="url(#a)"/>
+<rect x="200" y="40" width="150" height="70" rx="14" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="3"/>
+<text x="275" y="70" text-anchor="middle" font-size="17" font-weight="800" fill="#1F2937">空气传播</text>
+<text x="275" y="94" text-anchor="middle" font-size="13" fill="#4B5563">疏密波·速度约 340m/s</text>
+<path d="M350 75 L380 75" stroke="#7FD8BE" stroke-width="3" marker-end="url(#a)"/>
+<rect x="380" y="40" width="150" height="70" rx="14" fill="#FFF3D6" stroke="#FFD166" stroke-width="3"/>
+<text x="455" y="70" text-anchor="middle" font-size="17" font-weight="800" fill="#1F2937">耳朵接收</text>
+<text x="455" y="94" text-anchor="middle" font-size="13" fill="#4B5563">鼓膜·听小骨·耳蜗</text>
+<path d="M530 75 L560 75" stroke="#FFD166" stroke-width="3" marker-end="url(#a)"/>
+<rect x="560" y="40" width="150" height="70" rx="14" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="3"/>
+<text x="635" y="70" text-anchor="middle" font-size="17" font-weight="800" fill="#1F2937">大脑成声</text>
+<text x="635" y="94" text-anchor="middle" font-size="13" fill="#4B5563">音高·音色·响度</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="#9CA3AF"/></marker></defs>
+<text x="380" y="160" text-anchor="middle" font-size="15" font-weight="700" fill="#374151">频率 → 音高（赫兹）｜振幅 → 响度｜分音分布 → 音色</text>
+<text x="380" y="190" text-anchor="middle" font-size="13" fill="#6B7280">同一把小提琴拉同一个音，音色不同——因为分音的强弱分布不同</text>
+<text x="380" y="230" text-anchor="middle" font-size="13" fill="#6B7280">A4 = 440 Hz 是约定；频率翻倍（880 Hz）听成同一音的高低两级 = 八度</text>
+</svg>

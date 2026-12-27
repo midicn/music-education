@@ -26,11 +26,12 @@ instances:
   - pdmx-002528 | 霍尔斯特《第二军乐组曲》Op.28 No.2 —— 管乐团编制里的金属打击乐用法
 sources:
   - 结构依通行制琴资料：一排**金属管**（多为黄铜或青铜）按音高悬挂，管上有一处**敲击点**标记；另有踩板控制余音
-  - 「管钟属**体鸣**的有音高乐器 —— 金属管本身整体振动」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「管钟属**体鸣**的有音高乐器 —— 金属管本身整体振动」依 Hornbostel–Sachs 分类
   - 「常见音域 C4–F6（一组半），另有音域更宽的形制」依通行乐器资料
   - 「每根管有一个由制造者标定的敲击位置 —— 在那里击奏才得到正确音高」依乐器制作通识
   - 「**管越长 → 音越低**，与气鸣管乐器的方向一致」依金属壳体／管体振动原理
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tubular%20Bells · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

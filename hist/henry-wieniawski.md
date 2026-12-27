@@ -23,7 +23,8 @@ instances:
 sources:
   - 维尼亚夫斯基生平、巴黎音乐学院与圣彼得堡教职，参 The New Grove Dictionary of Music and Musicians 的 Wieniawski, Henryk 条目
   - 十九世纪小提琴炫技传统与波兰舞曲的演奏惯例，参通行小提琴史研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Henryk%20Wieniawski · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -54,6 +55,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["A4","C5","B4","A4","G#4","A4","E4","A4"],"label":"维尼亚夫斯基：玛祖卡的重音","label_en":"Wieniawski: the accent of a mazurka","hint":"借小提琴拉一个三拍短句，把重音放在第二拍。真正的玛祖卡还会加滑音与装饰，速度有弹性。","hint_en":"A violin plays a short triple-time phrase with the accent on the second beat. A real mazurka adds slides, ornaments and flexible speed."}
 ```
+
+## 延伸核对
+
+《维尼亚夫斯基》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:mazurka]]展开；音色参照可对照[[instrument:violin]]。条目附带的 4 条曲库参照（giantmidi-007203、giantmidi-007216、giantmidi-007205、giantmidi-007209）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -84,4 +89,10 @@ His teaching carried French technique into Russia and Belgium, and his shadow is
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["A4","C5","B4","A4","G#4","A4","E4","A4"],"label":"Wieniawski: the accent of a mazurka","label_en":"Wieniawski: the accent of a mazurka","hint":"A violin plays a short triple-time phrase with the accent on the second beat. A real mazurka adds slides, ornaments and flexible speed.","hint_en":"A violin plays a short triple-time phrase with the accent on the second beat. A real mazurka adds slides, ornaments and flexible speed."}
 ```
+
+## Verification notes
+
+For Henryk Wieniawski, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:mazurka]]; timbre references include [[instrument:violin]]. The 4 catalogue references (giantmidi-007203, giantmidi-007216, giantmidi-007205, giantmidi-007209) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

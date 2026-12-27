@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 曲牌与单弦条目核对，未引用
   - 《中国曲艺音乐集成》编辑委员会编，中国曲艺音乐集成（中国 ISBN 中心）— 联缀方式与伴奏核对，未引用
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Paiziqu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ## 常被误会的地方
 
 常见误解是把牌子曲当成单一曲种。它是一种结构，单弦、河南大调曲子、兰州鼓子都用；单弦才是北京那个曲种的名称，牌子曲是它最主要的唱腔规模。八角鼓是乐器，不是八个鼓。单弦的段子有说有唱，岔曲只是其中一种规模；听时数一数一段里换了几支曲牌，换得越多功夫越深。单弦讲究包袱与人物，唱腔只是骨架，说白才是血肉。听的时候别把注意力全放在曲牌上。
+
+## 延伸核对
+
+《牌子曲》延伸对照围绕[[glossary:qupai]]展开；音色参照可对照[[instrument:sanxian]]。条目附带的 4 条曲库参照（chinafolk-008742、chinafolk-008756、chinafolk-008797、chinafolk-005545）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Begin with Shanghai Matou diao, a tune sung north and south, noting the drawn-ou
 ## What is often mistaken
 
 Paiziqu is often taken for a single genre. It is a structure used by danxian, Henan da diao quzi and Lanzhou guzi; danxian is the Beijing genre, and paiziqu its main scale. The octagonal drum is an instrument, not eight drums.
+
+## Verification notes
+
+For Paiziqu, further reading centres on [[glossary:qupai]]; timbre references include [[instrument:sanxian]]. The 4 catalogue references (chinafolk-008742, chinafolk-008756, chinafolk-008797, chinafolk-005545) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

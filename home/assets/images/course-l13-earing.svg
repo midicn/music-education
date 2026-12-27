@@ -1,0 +1,19 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="和声听辨三步：听 bass 定和弦 → 听功能定走向 → 听终止定结构">
+<text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#374151">和声听辨三步（阶段二收官）</text>
+<rect x="60" y="70" width="190" height="56" rx="12" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="3"/>
+<text x="155" y="94" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2937">① 听 bass 定和弦</text>
+<text x="155" y="114" text-anchor="middle" font-size="12" fill="#4B5563">低音线 = 和声骨架</text>
+<path d="M250 98 L290 98" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="290" y="70" width="190" height="56" rx="12" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="3"/>
+<text x="385" y="94" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2937">② 听功能定走向</text>
+<text x="385" y="114" text-anchor="middle" font-size="12" fill="#4B5563">稳-紧张-回稳曲线</text>
+<path d="M480 98 L520 98" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="520" y="70" width="190" height="56" rx="12" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="3"/>
+<text x="615" y="94" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2937">③ 听终止定结构</text>
+<text x="615" y="114" text-anchor="middle" font-size="12" fill="#4B5563">乐句边界完不完</text>
+<text x="60" y="170" font-size="14" font-weight="700" fill="#374151">卡住回哪一课补</text>
+<text x="60" y="196" font-size="13" fill="#6B7280">和弦听不出 → 回第 7 课 · 功能懵 → 回第 9 课 · 结构乱 → 回第 10 课</text>
+<text x="60" y="240" font-size="14" font-weight="700" fill="#374151">练习方法：先分句听（4 小节），再连起来，别一上来啃全曲</text>
+<text x="60" y="266" font-size="12" fill="#6B7280">目标：独立分析一段 8 小节音乐的和声走向，说出稳/紧张/回稳</text>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="#9CA3AF"/></marker></defs>
+</svg>

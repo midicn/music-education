@@ -23,7 +23,8 @@ instances:
 sources:
   - 勃拉姆斯生平、与古典传统的关系及作品，参 The New Grove Dictionary of Music and Musicians, "Brahms"
   - 《四首叙事曲》Op. 10 的听点，参通行勃拉姆斯研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Brahms · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["D3","F3","A3","D4","C4","A3","F3"],"label":"勃拉姆斯：一个动机怎样长大","label_en":"Brahms: how one motive grows","hint":"借钢琴近似：听短动机在低音与内声部之间变形。勃拉姆斯的重复从不原样，注意每次回来时和声与节奏的微差。","hint_en":"A piano stands in: listen to a short motive transforming between bass and inner voices. Brahms never repeats literally — hear the tiny harmonic and rhythmic differences each time."}
 ```
+
+## 延伸核对
+
+《勃拉姆斯》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:theme-variations]]、[[glossary:sonata-form]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-002973、atepp-002974、atepp-002975）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ Brahms proved that Classical form could still carry modern feeling; his developi
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["D3","F3","A3","D4","C4","A3","F3"],"label":"Brahms: how one motive grows","label_en":"Brahms: how one motive grows","hint":"A piano stands in: listen to a short motive transforming between bass and inner voices. Brahms never repeats literally — hear the tiny harmonic and rhythmic differences each time.","hint_en":"A piano stands in: listen to a short motive transforming between bass and inner voices. Brahms never repeats literally — hear the tiny harmonic and rhythmic differences each time."}
 ```
+
+## Verification notes
+
+For Brahms, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:theme-variations]], [[glossary:sonata-form]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-002973, atepp-002974, atepp-002975) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

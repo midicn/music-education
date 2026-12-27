@@ -11,7 +11,10 @@ tags: [路径, 写歌]
 tags_en: [path, songwriting]
 alias: [写歌, 作曲入门, 写一首歌, songwriting path]
 order: 3
-updated: 2026-10-30
+sources:
+  - 本页为路径导航，链接目标为已发布条目（2026-12-01 核对）
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Writing%20a%20Song · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +48,16 @@ updated: 2026-10-30
 1. 先学和声学再动笔。写歌靠判断，判断靠写完几首。
 2. 每首写到副歌就换新的。十首半成品不如一首完整的。
 3. 用音色和混音掩盖结构问题。结构不对，越混越假。
+
+## 学完能做什么
+
+- 写出主歌—副歌结构完整、有一句能记住的旋律的 Demo，而不是十首半成品。
+- 说清旋律、和声与歌词各自承担什么，能主动删掉拖后腿的部分。
+- 完成基础编曲与混音，让作品能发出去供人试听并收集具体反馈。
+
+## 预计课时与课程入口
+
+大约 6–8 周，每周 4–6 小时。读[课程总目录](../course/course-index/)第 7–13 课（和声、曲式、织体）和第 28–32 课（制作与毕业项目），先看[想写歌、做编曲](../start/goal-make-music/)。
 :::
 
 ::: en
@@ -78,4 +91,14 @@ The specifics of mixing and mastering, orchestration, AI prompting, the full the
 1. Studying harmony before writing. Songwriting runs on judgement, and judgement comes from finishing songs.
 2. Abandoning each song at the chorus. Ten half-songs are worth less than one complete one.
 3. Using timbre and mixing to hide structural problems. The structure is wrong; the more you mix, the faker it gets.
+
+## What you can do afterwards
+
+- Finish a demo with a complete verse–chorus structure and one memorable melodic idea, not ten half-songs.
+- Explain what melody, harmony and lyrics each contribute, and cut what drags the song down.
+- Complete a basic arrangement and mix that you can share for concrete feedback.
+
+## Estimated time and course entry
+
+About 6–8 weeks at 4–6 hours a week. Take lessons 7–13 in the [course catalogue](../course/course-index/) (harmony, form, texture) and lessons 28–32 (production and capstone); start with [want to write or arrange](../start/goal-make-music/).
 :::

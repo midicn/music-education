@@ -17,7 +17,8 @@ links:
   - "[[glossary:harmonium]]"
 sources:
   - 各语种乐器名与班多钮的构造，参 The New Grove Dictionary of Music and Musicians, "Bandoneon"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bandoneon · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

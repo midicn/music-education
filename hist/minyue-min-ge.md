@@ -23,7 +23,8 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与地域核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Fujian%20and%20Guangdong%20Folk%20Songs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["A4","C5","E5","D5","C5","A4","G4","A4"],"label":"客家山歌的高腔与下滑（二胡近似）","label_en":"Hakka mountain-song opening and fall (erhu approximation)","hint":"听高起句与句尾下滑，再想客家话的字调怎样改变音高。","hint_en":"Hear the high opening and the falling close, then imagine how Hakka tones bend the pitch."}
 ```
+
+## 延伸核对
+
+《闽粤民歌》延伸对照围绕[[glossary:shange]]、[[glossary:qupai]]展开；音色参照可对照[[instrument:sanxian]]、[[instrument:erhu]]。条目附带的 4 条曲库参照（essen-000243、essen-000253、essen-000065、essen-000071）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ A common mistake is to equate these songs with Cantonese opera or nanyin. Opera 
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["A4","C5","E5","D5","C5","A4","G4","A4"],"label":"Hakka mountain-song opening and fall (erhu approximation)","label_en":"Hakka mountain-song opening and fall (erhu approximation)","hint":"Hear the high opening and the falling close, then imagine how Hakka tones bend the pitch.","hint_en":"Hear the high opening and the falling close, then imagine how Hakka tones bend the pitch."}
 ```
+
+## Verification notes
+
+For Fujian and Guangdong Folk Songs, further reading centres on [[glossary:shange]], [[glossary:qupai]]; timbre references include [[instrument:sanxian]], [[instrument:erhu]]. The 4 catalogue references (essen-000243, essen-000253, essen-000065, essen-000071) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

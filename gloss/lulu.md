@@ -17,7 +17,8 @@ links:
   - "[[glossary:concert-pitch]]"
 sources:
   - 十二律与律管的制度，参《中国音乐词典》与 Grove "China"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=L%C3%BCl%C3%BC · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -16,7 +16,8 @@ links:
   - "[[glossary:manban]]"
 sources:
   - 导板单句散起、引导转板的用法与导板头锣鼓，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Daoban%20%28Lead-in%20Metre%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

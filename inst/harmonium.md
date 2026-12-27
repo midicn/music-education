@@ -26,11 +26,12 @@ instances:
   - pdmx-000062 | 管乐五重奏（长笛 · 双簧管 · 单簧管 · 圆号 · 巴松）—— 无键盘的编制，可作对照
 sources:
   - 结构依通行制琴资料：**脚踏风箱**供气，气流通过**自由簧（free reed）**发声；键盘控制进气，另有音栓（stops）改变音色与音量
-  - 「簧风琴属**气鸣**乐器 —— 气流使自由簧振动，管式共鸣体辅助放大」依 Hornbostel–Sachs 分类
-  - 「**自由簧**指簧片在一个略大的框内自由振动，频率主要由簧片本身决定；这与木管的**拍簧**（簧片互相拍打）是两种不同机制」依管乐器声学
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「簧风琴属**气鸣**乐器 —— 气流使自由簧振动，管式共鸣体辅助放大」依 Hornbostel–Sachs 分类
+  - https://www.acs.psu.edu/drussell/Demos.html · 「**自由簧**指簧片在一个略大的框内自由振动，频率主要由簧片本身决定；这与木管的**拍簧**（簧片互相拍打）是两种不同机制」依管乐器声学
   - 「常见音域 C2–C6」依通行乐器资料
   - 「19 世纪在欧洲的家庭、小教堂与学校广泛使用；在印度成为常用乐器」依乐器史
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Harmonium · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -219,6 +220,16 @@ updated: 2026-09-26
   且西方民谣与古乐领域也有人使用。
 - "管风琴音栓与簧风琴音栓是一回事。" 功能相似（选择音色），
   但对象不同：一个换"哪组音管"，一个换"哪组簧与共鸣箱"。
+
+## 练习与入门
+
+簧风琴（harmonium）是「脚踏风箱是核心、双手弹键盘、常作伴奏」的自由簧键盘乐器，入门核心是「脚踏风箱控制 + 双手协调」。
+
+1. **脚踏风箱是技术核心。** 脚的力度与均匀度直接决定声音的稳定与呼吸感。初学先练脚踏风箱的平稳（力度均匀、不断风），这是簧风琴的「肺」。
+2. **双手弹键盘 + 音栓。** 双手弹键盘，另有音栓供切换。初学先练脚踏稳 + 单手简单旋律，再练双手协调。
+3. **伴奏与和声定位。** 簧风琴常作伴奏与和声乐器（为独唱、合唱或独奏乐器伴奏）。初学先练左手和声伴奏、右手旋律的分工。
+4. **常见误区**：① 忽视脚踏——脚踏风箱是簧风琴的肺，不稳就全垮；② 用钢琴的力度观念——簧风琴力度靠脚踏，不是触键；③ 一上来就练印度风格——印度用法（右手旋律、左手控风箱）是独特风格，要先练稳基本伴奏。
+5. **自测标准**：脚踏风箱平稳、声音稳定；左手和声右手旋律分工清楚；简单伴奏曲不断风。达到这三条，就可以练簧风琴伴奏任务了。
 
 ## 下一步
 
@@ -418,6 +429,26 @@ instrument in India — the same instrument can have opposite fates in different
   used in Western folk and early-music circles.
 - "Organ stops and harmonium stops are the same." Similar in purpose (selecting colour), but their objects
   differ: one chooses pipe ranks, the other reed and resonator sets.
+
+## Practice and getting started
+
+The harmonium is a free-reed keyboard instrument where "the foot bellows are the core, the hands play the
+keyboard, and it often accompanies"; the beginner's core is "foot-bellows control and two-hand coordination".
+
+1. **The foot bellows are the technical core.** The force and evenness of the foot directly decide the sound's
+   stability and sense of breath. Drill steady foot bellows first (even force, no air break) — this is the
+   harmonium's "lung".
+2. **Hands on the keyboard plus stops.** The hands play the keyboard, with stops for switching. Drill steady
+   feet plus a single-hand simple melody first, then two-hand coordination.
+3. **Accompaniment and harmonic role.** The harmonium often accompanies (solo voice, choir or solo
+   instrument). Drill the division of left-hand harmony and right-hand melody first.
+4. **Common pitfalls**: (1) ignoring the feet — the foot bellows are the harmonium's lung, and unsteady feet
+   ruin everything; (2) using piano dynamics ideas — harmonium dynamics come from the feet, not the touch;
+   (3) jumping to Indian style at once — the Indian usage (right-hand melody, left-hand bellows) is a unique
+   style that waits until basic accompaniment is steady.
+5. **Self-check**: steady foot bellows with a stable sound; a clear left-hand harmony and right-hand melody
+   division; a simple accompaniment without an air break. Meet these three and you can take harmonium
+   accompaniment tasks.
 
 ## Next
 

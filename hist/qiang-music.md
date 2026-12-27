@@ -20,10 +20,20 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 羌族音乐与羌笛条目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Qiang%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 年代与地方 | 羌族聚居在四川阿坝州的茂县、汶川、理县、黑水与绵阳北川，岷江上游的高山村寨是核心区。 |
+| 它是怎么来的 | 羌族音乐活在仪式与劳动里。 |
+| 声音的骨架 | 羌笛是双管双簧的竖吹乐器，两支管同时发声，音域约一个八度，用鼓腮换气法可一口气吹很久。 |
+| 听什么 | 先听羌笛两支管同时发声时的微微不准，那是双簧叠韵的效果。 |
+
 ## 年代与地方
 
 羌族聚居在四川阿坝州的茂县、汶川、理县、黑水与绵阳北川，岷江上游的高山村寨是核心区。羌语属汉藏语系藏缅语族羌语支，分南北两大方言，没有传统文字。瓦尔俄足在农历五月初五前后举行，是妇女的节庆；祭山、还愿与婚礼由释比主持。2008年汶川地震后，许多村寨重建，音乐传承也随之调整。
@@ -47,9 +57,22 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Shakuhachi","synth":"blown","phrase":["G4","A4","B4","C5","D5","C5","B4","A4","G4"],"label":"Qiang flute narrow range, shakuhachi approximation","label_en":"Qiang flute narrow range, shakuhachi approximation","hint":"Hear the legato within one octave and the falling phrase end, then imagine the slight mistuning of two pipes sounding together. The shakuhachi is a single edge-blown pipe, not a double-reed pair.","hint_en":"Hear the legato within one octave and the falling phrase end, then imagine the slight mistuning of two pipes sounding together. The shakuhachi is a single edge-blown pipe, not a double-reed pair."}
 ```
+
+## 延伸核对
+
+《羌族音乐》音色参照可对照[[instrument:qiangdi]]、[[instrument:kouxian]]。条目附带的 3 条曲库参照（essen-009699、essen-000496、chinafolk-008875）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| When and where | The Qiang live in Mao County, Wenchuan, Lixian and Heishui in Aba Prefecture, and in Beichuan in Mianyang, Sichuan, with highland villages along the upper Min River as the core. |
+| How it came about | Qiang music lives in ritual and work. |
+| The sound's frame | The qiangdi is a vertical double pipe with double reeds; both pipes sound together, the range is about one octave, and circular breathing sustains a phrase for a long time. |
+| What to listen for | Hear the slight mistuning of the two pipes sounding together. |
+
 ## When and where
 
 The Qiang live in Mao County, Wenchuan, Lixian and Heishui in Aba Prefecture, and in Beichuan in Mianyang, Sichuan, with highland villages along the upper Min River as the core. Qiang belongs to the Qiangic branch of Sino-Tibetan and has two major dialect groups but no traditional script. Wal'ezu falls around the fifth day of the fifth lunar month and is a women's festival; mountain sacrifices, vow fulfilments and weddings are led by ritual specialists called shibi. After the 2008 Wenchuan earthquake many villages were rebuilt, and transmission adjusted with them.
@@ -73,4 +96,10 @@ The qiangdi is often mistaken for the Han dizi. It is a vertical double pipe wit
 ```audiolab
 {"type":"instrument","gm":"Shakuhachi","synth":"blown","phrase":["G4","A4","B4","C5","D5","C5","B4","A4","G4"],"label":"Qiang flute narrow range, shakuhachi approximation","label_en":"Qiang flute narrow range, shakuhachi approximation","hint":"Hear the legato within one octave and the falling phrase end, then imagine the slight mistuning of two pipes sounding together. The shakuhachi is a single edge-blown pipe, not a double-reed pair.","hint_en":"Hear the legato within one octave and the falling phrase end, then imagine the slight mistuning of two pipes sounding together. The shakuhachi is a single edge-blown pipe, not a double-reed pair."}
 ```
+
+## Verification notes
+
+For Qiang Music, timbre references include [[instrument:qiangdi]], [[instrument:kouxian]]. The 3 catalogue references (essen-009699, essen-000496, chinafolk-008875) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

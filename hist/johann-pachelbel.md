@@ -23,7 +23,8 @@ instances:
 sources:
   - 帕赫贝尔生平、纽伦堡与埃尔福特任职及 P 编号，参 The New Grove Dictionary of Music and Musicians 的 Pachelbel 条
   - 南德管风琴传统与《阿波罗的六弦琴》1699 年印本，参通行巴洛克管风琴研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Johann%20Pachelbel · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["D3","A2","B2","F#2","G2","D2","G2","A2"],"label":"卡农的低音，八个音一遍遍回来","label_en":"The canon bass, eight notes returning again and again","hint":"这是《D 大调卡农》固定低音的前半。真实的曲子里三把小提琴在它上面依次进入，这里只有低音本身。","hint_en":"This is the first half of the ground bass of the Canon in D. In the piece three violins enter above it in turn; here you hear the bass alone."}
 ```
+
+## 延伸核对
+
+《约翰·帕赫贝尔》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:chaconne]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（mutopia-001330、pdmx-000910、giantmidi-006491、mutopia-001333）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ His chorale preludes are the most complete set of models before Bach. Bach's eld
 ```audiolab
 {"type": "instrument", "gm": "Harpsichord", "synth": "plucked", "phrase": ["D3", "A2", "B2", "F#2", "G2", "D2", "G2", "A2"], "label": "The canon bass, eight notes returning again and again", "label_en": "The canon bass, eight notes returning again and again", "hint": "这是《D 大调卡农》固定低音的前半。真实的曲子里三把小提琴在它上面依次进入，这里只有低音本身。", "hint_en": "This is the first half of the ground bass of the Canon in D. In the piece three violins enter above it in turn; here you hear the bass alone."}
 ```
+
+## Verification notes
+
+For Johann Pachelbel, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:chaconne]]; timbre references include [[instrument:organ]]. The 4 catalogue references (mutopia-001330, pdmx-000910, giantmidi-006491, mutopia-001333) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

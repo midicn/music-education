@@ -23,7 +23,8 @@ instances:
 sources:
   - Horace Clarence Boyer, How Sweet the Sound, The Golden Age of Gospel（Elliot and Clark, 1995），用于核对福音音乐与教会场景
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Gospel blues，用于交叉核对风格与人物
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Gospel%20Blues · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (steel)","synth":"plucked","phrase":["E3","G3","A3","Bb3","A3","G3","E3","D3","E3"],"label":"滑棒吉他像在祈祷","label_en":"A slide guitar that sounds like prayer","hint":"听长音在弦上晃动，句子之间留出呼吸","hint_en":"Hear long notes waver on the string and phrases leave room to breathe"}
 ```
+
+## 延伸核对
+
+《福音布鲁斯》时间坐标落在[[period:modern]]；音色参照可对照[[instrument:acoustic-guitar]]、[[instrument:hammond-organ]]。条目附带的 4 条曲库参照（cyberhymnal-002828、cyberhymnal-006708、cyberhymnal-000462、groove-000431）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Gospel blues is not blues with bad words replaced; its lyrics belong entirely to
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Guitar (steel)", "synth": "plucked", "phrase": ["E3", "G3", "A3", "Bb3", "A3", "G3", "E3", "D3", "E3"], "label": "A slide guitar that sounds like prayer", "label_en": "A slide guitar that sounds like prayer", "hint": "听长音在弦上晃动，句子之间留出呼吸", "hint_en": "Hear long notes waver on the string and phrases leave room to breathe"}
 ```
+
+## Verification notes
+
+For Gospel Blues, its time coordinate is [[period:modern]]; timbre references include [[instrument:acoustic-guitar]], [[instrument:hammond-organ]]. The 4 catalogue references (cyberhymnal-002828, cyberhymnal-006708, cyberhymnal-000462, groove-000431) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

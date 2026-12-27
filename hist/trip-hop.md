@@ -21,7 +21,8 @@ instances:
 sources:
   - David Toop, Ocean of Sound（Serpent's Tail, 1995），用于核对布里斯托场景与采样美学
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Trip hop，用于交叉核对年代与代表艺人
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Trip-Hop · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ trip hop 不是悲伤歌曲的类型，它首先是一套采样与鼓组做法�
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q s q s q s q s","bpm":88,"cycles":4,"label":"慢速的嘻哈鼓组","hint":"底鼓与军鼓之间留空，听那种拖着的重量"}
 ```
+
+## 延伸核对
+
+《神游舞曲》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:dub]]展开；音色参照可对照[[instrument:mpc-series]]。条目附带的 3 条曲库参照（groove-000005、groove-000002、groove-000003）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ Trip-hop is not a genre of sad songs; it is first a set of sampling and drum pra
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q s q s q s q s","bpm":88,"cycles":4,"label":"慢速的嘻哈鼓组","hint":"底鼓与军鼓之间留空，听那种拖着的重量"}
 ```
+
+## Verification notes
+
+For Trip-Hop, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:dub]]; timbre references include [[instrument:mpc-series]]. The 3 catalogue references (groove-000005, groove-000002, groove-000003) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

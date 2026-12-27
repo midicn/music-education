@@ -16,7 +16,8 @@ links:
   - "[[glossary:virelai]]"
 sources:
   - 法语叙事歌的三节叠句结构、马肖的复调处理与后续演变，参 The New Grove Dictionary of Music and Musicians, "Ballade"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ballade · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

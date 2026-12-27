@@ -21,7 +21,8 @@ instances:
 sources:
   - 《礼记·礼运》— 旋相为宫一段核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Xuangong%2C%20Rotating%20the%20Gong · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["D4","E4","G4","A4","B4","A4","G4","E4","G4","A4","C5","D5","C5","A4","G4"],"label":"同一五声骨架移高四度（筝近似）","label_en":"The same pentatonic frame moved up a fourth, koto approximation","hint":"前半以 D 为宫，后半移到 G；旋宫是把宫音搬走，调式骨架不变。","hint_en":"The first half centres on D, the second moves to G. Xuangong moves the gong while the modal frame stays put."}
 ```
+
+## 延伸核对
+
+《旋宫》延伸对照围绕[[glossary:xuangong]]、[[glossary:gongdiao]]、[[glossary:qupai]]展开。条目附带的 3 条曲库参照（chinafolk-001108、chinafolk-003344、chinafolk-008721）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ The common error is to equate xuangong with modulation of any kind. Xuangong mea
 ```audiolab
 {"type": "instrument", "gm": "Koto", "synth": "plucked", "phrase": ["D4", "E4", "G4", "A4", "B4", "A4", "G4", "E4", "G4", "A4", "C5", "D5", "C5", "A4", "G4"], "label": "The same pentatonic frame moved up a fourth, koto approximation", "label_en": "The same pentatonic frame moved up a fourth, koto approximation", "hint": "The first half centres on D, the second moves to G. Xuangong moves the gong while the modal frame stays put.", "hint_en": "The first half centres on D, the second moves to G. Xuangong moves the gong while the modal frame stays put."}
 ```
+
+## Verification notes
+
+For Xuangong, Rotating the Gong, further reading centres on [[glossary:xuangong]], [[glossary:gongdiao]], [[glossary:qupai]]. The 3 catalogue references (chinafolk-001108, chinafolk-003344, chinafolk-008721) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

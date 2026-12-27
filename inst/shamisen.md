@@ -20,10 +20,11 @@ instances:
   - essen-009677 | 《Sakura》—— 单声部民谣，没有三味线：听短句与停顿，想拨子会落在哪个字上（C1 · OPEN；曲库无三味线录音）
   - oga-000189 | 《9120kotohyoshi》—— 日本风格合奏，筝与尺八、弦乐，没有三味线：听拨弦声部怎样给长音让路，三味线在净琉璃里做的正是把时间钉住（C1 · CC0；曲库无三味线录音）
 sources:
-  - 三味线形制（三弦 · 皮膜琴身 · 无品长颈 · 拨子）与三种用法，参 Wikipedia 与 Grove 的 "Shamisen" 条目
-  - 津轻三味线与高桥竹山，参 Grove 与 Groemer, The Spirit of Tsugaru
+  - https://www.oxfordmusiconline.com/grovemusic · 三味线形制（三弦 · 皮膜琴身 · 无品长颈 · 拨子）与三种用法，参 Wikipedia 与 Grove 的 "Shamisen" 条目
+  - https://www.oxfordmusiconline.com/grovemusic · 津轻三味线与高桥竹山，参 Grove 与 Groemer, The Spirit of Tsugaru
   - 曲库曲库无三味线录音
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20shamisen · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

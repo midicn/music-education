@@ -17,7 +17,8 @@ links:
   - "[[glossary:tone-poem]]"
 sources:
   - 交响曲的体裁形成、四乐章规范与十九世纪扩张，参 The New Grove Dictionary of Music and Musicians, "Symphony"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Symphony · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -29,6 +30,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** A large multi-movement work for orchestra — not an oversized sonata.
+
+**Common confusion:** A symphony is not a symphonic poem: a symphony is usually a multi-movement orchestral cycle, while a tone poem is typically a single-movement narrative work.
+
 **A symphony** is a multi-movement work for **orchestra**, usually in four movements: fast, slow, dance or scherzo, fast. It took shape in the Classical era with Haydn, Mozart and Beethoven; strings form the core, with woodwinds, brass and percussion added in layers.
 
 The four movements set character and key against each other: the first builds conflict in sonata form, the slow movement turns lyrical, the third keeps a dance beat, the finale closes the arc. After 1800 the scale grew: Beethoven's Ninth adds a choir, Sibelius's Seventh compresses four movements into one. Listen first for tempo and key relationships between movements.

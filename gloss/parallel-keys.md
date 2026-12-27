@@ -16,7 +16,8 @@ links:
   - "[[glossary:key]]"
 sources:
   - 同主音调的定义与借用关系，参 The New Grove Dictionary of Music and Musicians, "Key"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Parallel%20Keys · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

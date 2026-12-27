@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Guillaume Tell".
   - Philip Gossett, Divas and Scholars (University of Chicago Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=William%20Tell%20Premieres · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,9 @@ updated: 2026-10-28
 
 这条转折属于 [[period:romantic]]；体裁见 [[glossary:grand-opera]] 与 [[glossary:overture]]，乐器见 [[instrument:cello]]。
 
+## 延伸核对
+
+《《威廉·退尔》首演》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:grand-opera]]、[[glossary:overture]]展开；音色参照可对照[[instrument:cello]]。条目附带的 3 条曲库参照（pdmx-001917、pdmx-002737、pdmx-002511）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +80,10 @@ Begin with the opening, where five cellos answer one another in the low register
 ## Read next
 
 This turn belongs to [[period:romantic]]; see [[glossary:grand-opera]] and [[glossary:overture]], and [[instrument:cello]].
+
+## Verification notes
+
+For William Tell Premieres, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:grand-opera]], [[glossary:overture]]; timbre references include [[instrument:cello]]. The 3 catalogue references (pdmx-001917, pdmx-002737, pdmx-002511) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

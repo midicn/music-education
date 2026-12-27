@@ -32,9 +32,10 @@ instances:
  - chinafolk-002119 | 《党给的好歌喉》 — 比较长音与短音的连接，观察乐句轮廓；MIDI播放不提供真人咬字证据。（仅限学习研究）
  - chinafolk-000570 | 《姑嫂对唱》 — 查看旋律的起落与分句；不能仅凭“对唱”的标题认定文件含两个声部。（仅限学习研究）
 sources:
-  - "UNSW — Voice Acoustics: an introduction. https://www.phys.unsw.edu.au/jw/voice.html"
+  - "UNSW — Voice Acoustics：an introduction. https://www.phys.unsw.edu.au/jw/voice.html"
   - "NIDCD — Taking Care of Your Voice. https://www.nidcd.nih.gov/health/taking-care-your-voice"
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20human%20voice · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -22,11 +22,21 @@ instances:
 sources:
   - Grove Music Online 的 Publishing of music 条目，用于核对十九世纪出版商与版税制度
   - D. W. Krummel, Music Printing and Publishing（Macmillan），用于核对石版印刷与廉价谱的流通
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Sheet%20Music%20Trade · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 石版印刷把乐谱从手工刻版里解放出来，家庭第一次能买到刚在剧院听到的曲子。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1800 至 1900 年，伦敦、莱比锡、巴黎、米兰与纽约。 |
+| 发生了什么 | 出版商买下作品，或按销售付版税，然后印出声乐谱、钢琴缩编、舞曲改编与单页歌谱。 |
+| 改变了什么 | 音乐成为有标价、有上架周期的商品。 |
+| 听这个转折 | 先听《圣洁女神》的钢琴改编，咏叹调被压成两只手，装饰简化，长气息改成可弹的句子。 |
 
 ## 时间与地点
 
@@ -51,10 +61,23 @@ updated: 2026-10-30
 ## 相关条目
 
 这条转折属于 [[period:romantic]]，产业面见 [[glossary:music-publisher]] 与 [[glossary:music-copyright]]，更早的技术起点是彼特鲁奇的活字印刷。
+
+## 延伸核对
+
+《乐谱生意》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:music-publisher]]、[[glossary:music-copyright]]展开。条目附带的 3 条曲库参照（pdmx-000268、giantmidi-009383、pdmx-001631）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 Lithography freed music from the engraver's plate, and for the first time a household could buy the tune it had just heard at the theatre.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | London, Leipzig, Paris, Milan and New York, from 1800 to 1900. |
+| What happened | Publishers bought works outright or paid a royalty on sales, then issued vocal scores, piano reductions, dance arrangements and single sheet songs. |
+| What changed | Music became a commodity with a price and a shelf life. |
+| Listen for the turn | Begin with the piano transcription of Casta Diva, the aria pressed into two hands, its ornament simplified and its long breath cut into playable phrases. |
 
 ## Time and place
 
@@ -79,4 +102,10 @@ Begin with the piano transcription of Casta Diva, the aria pressed into two hand
 ## Related entries
 
 The turn belongs to [[period:romantic]], with the industry at [[glossary:music-publisher]] and [[glossary:music-copyright]], and the earlier technical start in Petrucci's movable type.
+
+## Verification notes
+
+For The Sheet Music Trade, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:music-publisher]], [[glossary:music-copyright]]. The 3 catalogue references (pdmx-000268, giantmidi-009383, pdmx-001631) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

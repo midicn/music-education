@@ -23,7 +23,8 @@ instances:
 sources:
   - Jon Savage, England's Dreaming（Faber and Faber, 1991），用于核对伦敦朋克场景与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Punk，用于交叉核对风格特征与谱系
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Punk · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":160,"cycles":4,"label":"从头到尾的八分推进","label_en":"Eighth notes pushing from start to finish","hint":"不要等前奏，第一拍就已经是全速","hint_en":"Do not wait for an intro; the first beat is already full speed"}
 ```
+
+## 延伸核对
+
+《朋克》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:timbre]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 4 条曲库参照（groove-000366、groove-000336、groove-000321、groove-000342）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Punk is not inability; it is playing reduced to a minimum. Nor is it only fast; 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":160,"cycles":4,"label":"Eighth notes pushing from start to finish","hint":"Do not wait for an intro; the first beat is already full speed"}
 ```
+
+## Verification notes
+
+For Punk, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:timbre]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 4 catalogue references (groove-000366, groove-000336, groove-000321, groove-000342) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

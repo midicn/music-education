@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Madrigal".
   - Tim Carter, Music in Late Renaissance and Early Baroque Italy (Amadeus, 1992).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Madrigal · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["A4","G4","F4","E4","D4","C#4","D4","E4","F4","E4","D4"],"label":"牧歌的半音叹息","label_en":"A chromatic sigh in a madrigal","hint":"听小二度下行，像诗句里的叹息被写成音程","hint_en":"Hear the falling semitone, a sigh in the poem turned into an interval"}
 ```
+
+## 延伸核对
+
+《文艺复兴牧歌》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:madrigal]]、[[glossary:word-painting]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（pdmx-001614、pdmx-000866、mutopia-001160、pdmx-000511）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ A madrigal is not a shepherd's folk song; its texts are mostly literary poetry. 
 ```audiolab
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["A4", "G4", "F4", "E4", "D4", "C#4", "D4", "E4", "F4", "E4", "D4"], "label": "A chromatic sigh in a madrigal", "label_en": "A chromatic sigh in a madrigal", "hint": "听小二度下行，像诗句里的叹息被写成音程", "hint_en": "Hear the falling semitone, a sigh in the poem turned into an interval"}
 ```
+
+## Verification notes
+
+For Madrigal, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:madrigal]], [[glossary:word-painting]]; timbre references include [[instrument:voice]]. The 4 catalogue references (pdmx-001614, pdmx-000866, mutopia-001160, pdmx-000511) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

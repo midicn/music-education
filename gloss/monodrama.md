@@ -16,7 +16,8 @@ links:
   - "[[glossary:melodrama]]"
 sources:
   - 独角音乐剧的独唱者配置与勋伯格、普朗克作品，参 The New Grove Dictionary of Music and Musicians, "Monodrama"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Monodrama · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

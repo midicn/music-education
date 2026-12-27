@@ -26,11 +26,21 @@ sources:
   - Taruskin, Music in the Late Twentieth Century（Oxford, 2010），用于核对战后流派与机构年代
   - Grove Music Online 的 Serialism、Electronic music、Minimalism、Spectral music 条目，用于交叉核对
   - midi-lib v1.23 catalog 的时期与许可字段，用于实例核验
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Contemporary · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 1945 年以后，音乐不再有一条共同的前沿。整体序列、电子与磁带、极简重复、频谱分析同时发生，彼此并不承认对方是“未来”。战后的技术、大学、音乐节与唱片工业，把作曲变成了多种生态。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时代背景 | 二战结束、冷战、去殖民化与 1968 年运动重画了世界。 |
+| 音乐特征 | 整体序列把音高、时值、力度与音色都编成序列；布列兹与施托克豪森把参数写成表格。 |
+| 体裁与形式 | 磁带作品、现场电子、乐器与电子结合、开放形式、图形谱与声音装置出现；传统体裁仍在写，但常被拆成片段或放进空间。 |
+| 乐器与编制 | 合成器、采样器、计算机、磁带机与调音台成为新乐器；马特诺琴、特雷门琴与电吉他进入室内乐。 |
 
 ## 时代背景
 
@@ -106,6 +116,15 @@ updated: 2026-10-28
 
 ::: en
 After 1945 music no longer had a single frontier. Total serialism, electronic tape, minimal repetition and spectral analysis happened at once, and none accepted the others as the future. Postwar technology, universities, festivals and the record industry turned composition into several ecologies.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| The historical setting | The end of World War II, the Cold War, decolonisation and 1968 redrew the world. |
+| What you hear | Total serialism turns pitch, duration, dynamics and timbre into rows; Boulez and Stockhausen wrote them as tables. |
+| Genres and forms | Tape works, live electronics, instrument-plus-electronics, open form, graphic scores and sound installation appear; traditional genres are still written, often fragmented or placed in space. |
+| Instruments and forces | Synthesizer, sampler, computer, tape machine and mixing desk become instruments; ondes Martenot, theremin and electric guitar enter chamber music. |
 
 ## The historical setting
 

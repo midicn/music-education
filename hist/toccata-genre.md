@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Toccata.
   - Richard Taruskin, The Oxford History of Western Music, Vol. 3 (Oxford University Press, 2005).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Toccata · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C5","D5","E5","F5","G5","F5","E5","D5","C5"],"label":"不停的十六分音符","label_en":"Unbroken sixteenths","hint":"听右手跑动不换气，左手只给拍点，像机器一样均匀","hint_en":"Hear the right hand run without a breath while the left marks time like a machine"}
 ```
+
+## 延伸核对
+
+《托卡塔》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:toccata]]展开；音色参照可对照[[instrument:harpsichord]]、[[instrument:piano]]。条目附带的 4 条曲库参照（atepp-002737、atepp-005494、atepp-006163、aria-037173）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ A toccata is not merely fast, since it has clear sections and a harmonic frame. 
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C5", "D5", "E5", "F5", "G5", "F5", "E5", "D5", "C5"], "label": "Unbroken sixteenths", "label_en": "Unbroken sixteenths", "hint": "听右手跑动不换气，左手只给拍点，像机器一样均匀", "hint_en": "Hear the right hand run without a breath while the left marks time like a machine"}
 ```
+
+## Verification notes
+
+For Toccata, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:toccata]]; timbre references include [[instrument:harpsichord]], [[instrument:piano]]. The 4 catalogue references (atepp-002737, atepp-005494, atepp-006163, aria-037173) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

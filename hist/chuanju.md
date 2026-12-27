@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sichuan%20Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["A4","C5","E5","D5","C5","A4","G4","A4"],"label":"高腔的跳进与落句（提琴近似）","label_en":"Gaoqiang leaps and cadence, fiddle approximation","hint":"听四度五度的跳进与突然收束，再想帮腔在句尾怎样接住","hint_en":"Hear the fourths and fifths leap and the abrupt close, then how the chorus answers"}
 ```
+
+## 延伸核对
+
+《川剧》延伸对照围绕[[glossary:qupai]]展开；音色参照可对照[[instrument:gaohu]]、[[instrument:bangzi]]。条目附带的 3 条曲库参照（chinafolk-009164、chinafolk-009181、chinafolk-009190）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Sichuan opera is often reduced to face changing, or gaoqiang mistaken for simply
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["A4","C5","E5","D5","C5","A4","G4","A4"],"label":"Gaoqiang leaps and cadence, fiddle approximation","label_en":"Gaoqiang leaps and cadence, fiddle approximation","hint":"Hear the fourths and fifths leap and the abrupt close, then how the chorus answers","hint_en":"Hear the fourths and fifths leap and the abrupt close, then how the chorus answers"}
 ```
+
+## Verification notes
+
+For Sichuan Opera, further reading centres on [[glossary:qupai]]; timbre references include [[instrument:gaohu]], [[instrument:bangzi]]. The 3 catalogue references (chinafolk-009164, chinafolk-009181, chinafolk-009190) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

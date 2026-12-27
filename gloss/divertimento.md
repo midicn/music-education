@@ -16,7 +16,8 @@ links:
   - "[[glossary:symphony]]"
 sources:
   - 嬉游曲的宫廷社交功能与莫扎特作品，参 The New Grove Dictionary of Music and Musicians, "Divertimento"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Divertimento · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

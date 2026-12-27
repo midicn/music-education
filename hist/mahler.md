@@ -23,7 +23,8 @@ instances:
 sources:
   - 马勒生平、指挥职位与交响曲，参 The New Grove Dictionary of Music and Musicians, "Mahler"
   - 第一、第五交响曲与《亡儿之歌》的听点，参通行马勒研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mahler · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","F#4","A4","F#4","D4"],"label":"马勒的世界：一段旋律里有两个世界","label_en":"Mahler's world: two worlds inside one melody","hint":"借钢琴近似：听甜美旋律里的阴影与突然的转折。马勒的「美」很少是单纯的，注意它怎样被反讽打断。","hint_en":"A piano stands in: listen for shadow and sudden turns inside a sweet melody. Mahler's beauty is rarely pure — hear how irony interrupts it."}
 ```
+
+## 延伸核对
+
+《马勒》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:symphony]]、[[glossary:lied]]展开；音色参照可对照[[instrument:french-horn]]。条目附带的 3 条曲库参照（pdmx-000763、pdmx-001010、pdmx-001525）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ After Mahler, the symphony could contain everything; Shostakovich, Britten and B
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","F#4","A4","F#4","D4"],"label":"Mahler's world: two worlds inside one melody","label_en":"Mahler's world: two worlds inside one melody","hint":"A piano stands in: listen for shadow and sudden turns inside a sweet melody. Mahler's beauty is rarely pure — hear how irony interrupts it.","hint_en":"A piano stands in: listen for shadow and sudden turns inside a sweet melody. Mahler's beauty is rarely pure — hear how irony interrupts it."}
 ```
+
+## Verification notes
+
+For Mahler, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:symphony]], [[glossary:lied]]; timbre references include [[instrument:french-horn]]. The 3 catalogue references (pdmx-000763, pdmx-001010, pdmx-001525) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

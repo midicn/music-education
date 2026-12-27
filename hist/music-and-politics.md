@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 National anthem 与 Music and politics 条目，用于核对仪式音乐与革命歌曲的场合
   - Esteban Buch, Beethoven's Ninth（A Political History，University of Chicago Press，2003），用于核对音乐被政治征用的方式
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Politics · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 政治仪式离不开 [[glossary:anthem]] 与 [[glossary:march]]，这一主题横跨 [[period:romantic]]。
+
+## 延伸核对
+
+《音乐与政治》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:anthem]]、[[glossary:march]]展开。条目附带的 3 条曲库参照（pdmx-001542、pdmx-001671、atepp-001554）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Listen to the fanfare opening, then to how the bass steadies the step. Notice wh
 ## Read next
 
 Political ritual depends on [[glossary:anthem]] and [[glossary:march]]; this theme runs through [[period:romantic]].
+
+## Verification notes
+
+For Music and Politics, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:anthem]], [[glossary:march]]. The 3 catalogue references (pdmx-001542, pdmx-001671, atepp-001554) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

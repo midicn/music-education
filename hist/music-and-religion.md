@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online 的 Sacred music 与 Gregorian chant 条目，用于核对圣咏与清唱剧的仪式功能
   - John Rutter, The Oxford Book of English Church Music 导言，用于核对赞美诗与教会音乐实践
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Religion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 弥撒 [[glossary:mass]] 与安魂曲 [[glossary:requiem]] 是宗教音乐的两大体裁，[[period:medieval]] 的单声圣咏是它们的共同源头，管风琴 [[instrument:organ]] 则把教堂的低频变成身体感受。
+
+## 延伸核对
+
+《音乐与宗教》时间坐标落在[[period:medieval]]；延伸对照围绕[[glossary:mass]]、[[glossary:requiem]]展开；音色参照可对照[[instrument:organ]]。条目附带的 3 条曲库参照（pdmx-002777、pdmx-000444、pdmx-000312）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Listen to repetition and breath, and to how organ or voices open a space. The po
 ## Read next
 
 The [[glossary:mass]] and [[glossary:requiem]] are its two major genres; the monophonic chant of [[period:medieval]] is their common source, and the [[instrument:organ]] turns the church's low register into bodily sensation.
+
+## Verification notes
+
+For Music and Religion, its time coordinate is [[period:medieval]]; further reading centres on [[glossary:mass]], [[glossary:requiem]]; timbre references include [[instrument:organ]]. The 3 catalogue references (pdmx-002777, pdmx-000444, pdmx-000312) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

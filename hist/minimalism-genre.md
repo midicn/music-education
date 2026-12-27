@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Minimalism.
   - The Grove Dictionary of American Music, 2nd ed. (Oxford University Press, 2013), entry Minimalism.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Minimalism · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Marimba","synth":"struck","phrase":["C4","E4","G4","E4","C4","E4","G4","E4"],"label":"相位错的马林巴","label_en":"Marimbas out of phase","hint":"听两个相同音型慢慢错开，重音从整齐变成滚动","hint_en":"Hear two identical patterns drift apart until the accents roll"}
 ```
+
+## 延伸核对
+
+《极简主义》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:ostinato]]展开；音色参照可对照[[instrument:marimba]]、[[instrument:piano]]。条目附带的 3 条曲库参照（pdmx-002257、pdmx-002767、pdmx-000605）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Minimalism is not simple, since phase and orchestration demand exact control. No
 ```audiolab
 {"type": "instrument", "gm": "Marimba", "synth": "struck", "phrase": ["C4", "E4", "G4", "E4", "C4", "E4", "G4", "E4"], "label": "Marimbas out of phase", "label_en": "Marimbas out of phase", "hint": "听两个相同音型慢慢错开，重音从整齐变成滚动", "hint_en": "Hear two identical patterns drift apart until the accents roll"}
 ```
+
+## Verification notes
+
+For Minimalism, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:ostinato]]; timbre references include [[instrument:marimba]], [[instrument:piano]]. The 3 catalogue references (pdmx-002257, pdmx-002767, pdmx-000605) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

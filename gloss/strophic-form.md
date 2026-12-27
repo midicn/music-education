@@ -16,7 +16,8 @@ links:
   - "[[glossary:ballade]]"
 sources:
   - 分节歌的定义、变化分节与歌曲用法，参 The New Grove Dictionary of Music and Musicians, "Strophic"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Strophic%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -22,7 +22,8 @@ instances:
 sources:
   - 威尔第生平、意大利歌剧传统与晚年创作，参 The New Grove Dictionary of Music and Musicians 的 Verdi 条目
   - 《弄臣》《茶花女》的听点参通行歌剧分析，实例为 Mutopia 缩编谱，说明由本站撰写
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Verdi · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["A4","B4","C5","B4","A4","G#4","A4","E4"],"label":"威尔第：像说话一样开始的咏叹调","label_en":"Verdi: an aria that begins like speech","hint":"借人声哼鸣近似：听旋律从窄音域起步，再向上打开。真实歌剧里歌词决定重音与呼吸，乐队会在句尾给出和声支点。","hint_en":"A wordless voice stands in: hear the melody start in a narrow range, then open upward. In real opera the words decide accent and breath, and the orchestra gives a harmonic floor at each cadence."}
 ```
+
+## 延伸核对
+
+《威尔第》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]、[[glossary:aria]]展开；音色参照可对照[[instrument:voice]]。条目附带的 3 条曲库参照（m21-003065、mutopia-001821、mutopia-001825）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ He made opera both popular entertainment and political or moral statement. Veris
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["A4","B4","C5","B4","A4","G#4","A4","E4"],"label":"Verdi: an aria that begins like speech","label_en":"Verdi: an aria that begins like speech","hint":"A wordless voice stands in: hear the melody start in a narrow range, then open upward. In real opera the words decide accent and breath, and the orchestra gives a harmonic floor at each cadence.","hint_en":"A wordless voice stands in: hear the melody start in a narrow range, then open upward. In real opera the words decide accent and breath, and the orchestra gives a harmonic floor at each cadence."}
 ```
+
+## Verification notes
+
+For Verdi, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]], [[glossary:aria]]; timbre references include [[instrument:voice]]. The 3 catalogue references (m21-003065, mutopia-001821, mutopia-001825) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -1,0 +1,21 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="键盘乐器：按键触发击弦送风送气三种发声机构">
+<text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#374151">键盘：按键 → 触发发声机构</text>
+<rect x="300" y="56" width="160" height="44" rx="12" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/>
+<text x="380" y="83" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2937">按键（控制界面）</text>
+<path d="M330 100 L200 130" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M380 100 L380 130" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M430 100 L560 130" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="80" y="130" width="240" height="76" rx="12" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="2"/>
+<text x="200" y="154" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">钢琴：锤击弦</text>
+<text x="200" y="174" text-anchor="middle" font-size="11" fill="#4B5563">弦振动 + 音板放大</text>
+<text x="200" y="192" text-anchor="middle" font-size="11" fill="#4B5563">振动衰减 · 延音靠踏板</text>
+<rect x="360" y="130" width="240" height="76" rx="12" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="2"/>
+<text x="480" y="154" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">管风琴：开阀送风</text>
+<text x="480" y="174" text-anchor="middle" font-size="11" fill="#4B5563">气流过音管发声</text>
+<text x="480" y="192" text-anchor="middle" font-size="11" fill="#4B5563">可持续长音 · 脚键盘低音</text>
+<rect x="220" y="226" width="320" height="44" rx="12" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="380" y="244" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">手风琴：开阀送气</text>
+<text x="380" y="261" text-anchor="middle" font-size="11" fill="#4B5563">气流过簧片 · 推拉风箱 · 便携</text>
+<text x="60" y="288" font-size="12" fill="#6B7280">键盘是"控制方式"不是"一种乐器"——三种发声原理完全不同</text>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="#9CA3AF"/></marker></defs>
+</svg>

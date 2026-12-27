@@ -25,7 +25,7 @@ sources:
   - "https://chopin.nifc.pl/en/chopin/gatunki/11_nokturny"
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Nocturne".
   - Jim Samson, The Music of Chopin.
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -54,6 +54,10 @@ updated: 2026-11-02
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E4","G4","B4","E5","D5","B4","G4","E4","A4","C5","E5","A5","G5","E5","C5","A4"],"label":"旋律浮在琶音上","label_en":"Melody floating on arpeggios","hint":"低音先落，和弦铺开，旋律在最上面慢慢唱","hint_en":"The bass lands, the chord spreads, and the melody sings on top"}
 ```
+
+## 延伸核对
+
+《夜曲》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:nocturne]]、[[glossary:rubato]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-001319、atepp-001286、atepp-000369）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +86,10 @@ The title does not prescribe one plot or mood. A piano nocturne may contain forc
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["E4", "G4", "B4", "E5", "D5", "B4", "G4", "E4", "A4", "C5", "E5", "A5", "G5", "E5", "C5", "A4"], "label": "Melody floating on arpeggios", "label_en": "Melody floating on arpeggios", "hint": "低音先落，和弦铺开，旋律在最上面慢慢唱", "hint_en": "The bass lands, the chord spreads, and the melody sings on top"}
 ```
+
+## Verification notes
+
+For Nocturne, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:nocturne]], [[glossary:rubato]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-001319, atepp-001286, atepp-000369) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

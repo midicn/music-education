@@ -23,7 +23,8 @@ instances:
 sources:
   - 维多利亚生平、罗马时期与马德里晚年，参 The New Grove Dictionary of Music and Musicians, "Victoria, Tomás Luis de"
   - 西班牙文艺复兴宗教音乐与特伦托改革后的礼仪背景，参通行维多利亚研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tom%C3%A1s%20Luis%20de%20Victoria · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["D4","F4","A4","G4","F4","E4","D4","A3"],"label":"维多利亚的经文歌：让文字落在和弦上","label_en":"Victoria's motet: letting the words land on a chord","hint":"借合唱音色近似：听声部在关键词上突然并成和弦，再散开成复调。真正的演唱还要听不协和音怎样被拖住、再解决。","hint_en":"Choral voices stand in: hear the parts suddenly merge on a key word, then fan out into polyphony. The real singing also holds the dissonance before resolving it."}
 ```
+
+## 延伸核对
+
+《维多利亚》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:motet]]、[[glossary:mass]]、[[glossary:counterpoint]]展开。条目附带的 4 条曲库参照（pdmx-002123、giantmidi-010080、giantmidi-010073、giantmidi-010088）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Victoria is the summit of sacred music in the Spanish Golden Age; his works were
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["D4","F4","A4","G4","F4","E4","D4","A3"],"label":"Victoria's motet: letting the words land on a chord","label_en":"Victoria's motet: letting the words land on a chord","hint":"Choral voices stand in: hear the parts suddenly merge on a key word, then fan out into polyphony. The real singing also holds the dissonance before resolving it.","hint_en":"Choral voices stand in: hear the parts suddenly merge on a key word, then fan out into polyphony. The real singing also holds the dissonance before resolving it."}
 ```
+
+## Verification notes
+
+For Tomás Luis de Victoria, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:motet]], [[glossary:mass]], [[glossary:counterpoint]]. The 4 catalogue references (pdmx-002123, giantmidi-010080, giantmidi-010073, giantmidi-010088) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

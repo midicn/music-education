@@ -27,11 +27,12 @@ instances:
   - pdmx-000120 | 科普兰的《凡人号角》—— 号声式的音型在三和弦上，现代管弦乐里"信号"的遗存
 sources:
   - 结构依通行乐器资料：**一段圆锥管绕成一圈或两圈**，小端为号嘴、大端为喇叭口；**无阀 · 无指孔 · 无滑管**
-  - 「号角属**气鸣**乐器，唇振驱动，圆锥管」依 Hornbostel–Sachs 分类 —— 与[[instrument:hunting-horn|猎号]]同一类，与[[instrument:trumpet|小号]]同族但管形不同
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「号角属**气鸣**乐器，唇振驱动，圆锥管」依 Hornbostel–Sachs 分类 —— 与[[instrument:hunting-horn|猎号]]同一类，与[[instrument:trumpet|小号]]同族但管形不同
   - 「只能用一条管子的泛音列；军号令实际只用主三和弦上的几个音（含八度）」依军乐与乐器通识
   - 「号令的区别主要来自**音的顺序与长短（节奏型）**，而不是音高数量」依信号乐器的通行描述
   - 「18 世纪后期在英军中出现并逐步取代部分鼓笛职能，19 世纪各国军队普遍采用」依军乐史
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bugle · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -232,6 +233,16 @@ updated: 2026-09-26
   能演奏完整半音阶的音乐。"只有几个音"是它自己的选择，不是物理必然。
 - "号角和猎号是同一件乐器。" 同一原理，不同形制与用途：
   一个在林中，一个在军中；音区与管长也不同。
+
+## 练习与入门
+
+军号是「无按键、靠泛音列取音、信息在节奏里」的铜管乐器，入门核心是「唇部取音 + 节奏极准」。
+
+1. **嘴唇唯一负责取音。** 军号无按键，四个泛音之间的跳进全靠唇部松紧。初学先练中音区长音，找到稳定口型，再练泛音跳进。
+2. **节奏要极准。** 军号的信息在节奏里，长短吹错就等于命令说错——这是号手最重要的功夫。先练基本节奏型（集合、催促、强调），节拍要稳。
+3. **音量由气息控制。** 军号不需要渐强渐弱，需要的是稳定而远传。先练气息支撑（腹式呼吸），再练长音。
+4. **常见误区**：① 用按键想法吹军号——军号无按键，音高全靠唇部；② 忽视节奏——军号的信息在节奏里，吹错节奏等于说错命令；③ 追求渐强渐弱——军号要的是稳定远传，不是动态变化。
+5. **自测标准**：中音区长音口型稳定；基本泛音（2-4）能吹出；基本节奏型节拍稳。达到这三条，就可以练简单军号命令信号了。
 
 ## 下一步
 
@@ -442,6 +453,25 @@ irreplaceable, the level of technology stops being the test.**
   law of physics.**
 - "The bugle and the hunting horn are the same instrument." One principle, different forms and jobs: one in
   the forest, one in the field — different registers and lengths too.
+
+## Practice and getting started
+
+The bugle is a brass instrument with "no valves, pitch from the harmonic series, and the message in the
+rhythm"; the beginner's core is "lip pitch-taking and extremely accurate rhythm".
+
+1. **The lips alone take the pitch.** The bugle has no valves; the leaps between its four harmonics depend
+   entirely on lip tension. Drill middle-register long tones first to find a stable embouchure, then harmonic
+   leaps.
+2. **Rhythm must be extremely accurate.** The bugle's message is in the rhythm; a wrong length is a wrong
+   command — this is the bugler's most important skill. Drill basic rhythm patterns (assembly, urge, emphasis)
+   with a steady beat first.
+3. **Volume is controlled by breath.** The bugle needs no crescendo or diminuendo, but a steady, far-carrying
+   sound. Drill breath support (belly breathing) first, then long tones.
+4. **Common pitfalls**: (1) thinking in terms of valves — the bugle has none, and pitch is all lip-work;
+   (2) ignoring rhythm — the message is in the rhythm, and a wrong rhythm is a wrong command; (3) chasing
+   dynamics — the bugle wants steady projection, not dynamic change.
+5. **Self-check**: a stable embouchure on middle-register long tones; harmonics 2–4 producible; basic rhythm
+   patterns on a steady beat. Meet these three and you can play simple bugle call signals.
 
 ## Next
 

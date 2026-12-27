@@ -26,11 +26,21 @@ sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Classical".
   - Philip G. Downs, Classical Music.
   - Richard Taruskin, The Oxford History of Western Music, vol. 2.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Classical%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 古典主义不是优雅的同义词，而是一场关于清晰、比例与公共性的重组。音乐从宫廷客厅走向售票音乐厅，作曲家开始为不确定的听众写作。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时代背景 | 18世纪中叶，启蒙运动把理性、自然与普遍人性推到前台。 |
+| 音乐特征 | 古典风格追求句法清晰：四小节、八小节的乐句前后呼应，主题容易记住。 |
+| 体裁与形式 | 交响曲从歌剧序曲与宫廷娱乐音乐中独立，四乐章成为标准：快板、慢板、小步舞曲或谐谑曲、终曲。 |
+| 乐器与编制 | 钢琴在18世纪后期逐渐取代羽管键琴，成为家庭与音乐会的核心乐器；它的强弱变化让渐强渐弱真正可奏。 |
 
 ## 时代背景
 
@@ -125,6 +135,15 @@ updated: 2026-10-28
 
 ::: en
 Classical music is not a synonym for elegance. It reorganised music on clarity, proportion and public life: the court salon gave way to the ticket-selling hall, and composers wrote for listeners they would never meet.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| The world behind the music | The mid-eighteenth-century Enlightenment put reason, nature and common humanity first. |
+| What the music does | The Classical style wants clear syntax: four- and eight-bar phrases answer one another, and themes are memorable. |
+| Genres and forms | Symphony grows independent of the opera overture and court entertainment, with four movements the norm: fast, slow, minuet or scherzo, finale. |
+| Instruments and forces | The piano gradually replaces the harpsichord in the late eighteenth century and becomes the instrument of home and concert hall; its dynamic range makes crescendo and diminuendo real. |
 
 ## The world behind the music
 

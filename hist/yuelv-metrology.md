@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 律名与年代核对，未引用
   - Joseph Needham, Science and Civilisation in China, vol. 4 part 1 (Cambridge University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pitch%20Pipes%20and%20the%20Measure%20of%20All%20Things · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 相关
 
 这条线连着[[period:renaissance]]与[[period:baroque]]，音高概念见[[glossary:pitch]]，标准器落在[[instrument:bianzhong]]。
+
+## 延伸核对
+
+《乐律与度量衡》时间坐标落在[[period:renaissance]]、[[period:baroque]]；延伸对照围绕[[glossary:pitch]]展开；音色参照可对照[[instrument:bianzhong]]。条目附带的 3 条曲库参照（essen-009678、essen-000160、atepp-002766）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Begin with a qin song, where pentatonic landing points and the fourths and fifth
 ## Related
 
 This line runs through [[period:renaissance]] and [[period:baroque]]; pitch itself is in [[glossary:pitch]], and the standard vessel in [[instrument:bianzhong]].
+
+## Verification notes
+
+For Pitch Pipes and the Measure of All Things, its time coordinate is [[period:renaissance]], [[period:baroque]]; further reading centres on [[glossary:pitch]]; timbre references include [[instrument:bianzhong]]. The 3 catalogue references (essen-009678, essen-000160, atepp-002766) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

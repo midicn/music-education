@@ -17,7 +17,8 @@ links:
   - "[[glossary:mode]]"
 sources:
   - 调性为中心音及其等级关系的通行表述（参 The New Grove Dictionary of Music and Musicians, "Tonality"）
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tonality · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

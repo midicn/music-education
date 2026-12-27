@@ -36,7 +36,8 @@ sources:
  - **二人台与长调（非遗背景）**：二人台「因演出内容皆以**两人对歌对舞**而命名」，主要伴奏乐器包括**笛子 · 四胡 · 扬琴**，另辅以**梆子和四块瓦**等敲击乐器以加强节奏感；**2006 年被列入中国第一批《国家级非物质文化遗产名录》**依中国香港康乐及文化事务署「民族音乐巡迴展览·内蒙古篇」资料
  - ⚠️ **别名与族源提醒**：「四胡」虽名含"胡"，但其蒙古语名为**胡尔 · 朝勒**，而汉语旧籍《**律吕正义后编**》称之为「**提琴**」—— **三套名字并存，本身就是"这件乐器跨越两种语言传统"的证据**
  - 「四胡属八音中的**丝**」依通行资料
-updated: 2026-10-03
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sihu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -284,6 +285,16 @@ updated: 2026-10-03
 它不只属于蒙古族，也长在二人台、京韵大鼓这些说唱戏曲里。
 一件乐器的名字，藏着一个民族和一段流动的唱腔史。
 
+## 练习与入门
+
+四胡是「一弓拉两组弦、定弦给嗓子让路」的拉弦乐器，入门核心是「分弓控制 + 定弦适应」。
+
+1. **一弓拉两组弦是核心难点。** 四胡弓毛分两股同时拉响两组弦（两组间纯五度），初学先练「分弓控制」：让弓毛两股分别贴合两组弦，声音清楚不混。
+2. **定弦要先认清。** 四胡有三路定弦（分属不同唱腔传统），定弦是「给嗓子让路」。初学先认清自己学的是哪一路定弦，再练音阶。
+3. **左右手分工。** 左手「顶弦」与「按弦」是两种手技（指同一件乐器），右手运弓。初学先练左手按弦音准，再练右手运弓平稳。
+4. **常见误区**：① 用二胡的方式拉四胡——四胡一弓两组弦，弓法要专门练；② 忽视定弦差异——三路定弦对应不同唱腔，要先认清；③ 一上来就练伴奏跨度——四胡伴奏跨度极大，要先练稳基本音阶。
+5. **自测标准**：分弓控制清楚（两组弦声音不混）；认清定弦并音阶可靠；左手按弦音准、右手运弓平稳。达到这三条，就可以跟简单唱腔伴奏了。
+
 ## 小结：一句话记住四胡
 
 | 问 | 答 |
@@ -477,6 +488,26 @@ travelling singing style at once.
 | Sub-type | bowed (wooden sound box, round / hexagonal / octagonal · sheep or python skin at one end · neck of redwood or ebony, longer and thicker than the erhu · four pegs · flat undecorated head) · four strings in two unison pairs · the bow hair split in two, sounding both groups at once · the two groups a perfect fifth apart |
 | **Family** | China · bowed strings (**descends from the ancient xiqin** · shared by the **Mongolian and Han** peoples · three sets of tunings across different song traditions) |
 | **Bayin** | **silk** |
+
+## Practice and getting started
+
+The sihu is a bowed instrument where "one bow sounds two string groups and the tuning gives way to the
+voice"; the beginner's core is "bow-splitting control and adapting to the tuning".
+
+1. **One bow sounding two groups is the core difficulty.** The sihu bow's hair splits in two to sound two
+   string groups at once (a pure fifth apart); a beginner should drill "bow-splitting control" first: let the
+   two hair strands lie on the two groups clearly, without muddling.
+2. **Know the tuning first.** The sihu has three tunings (each tied to a vocal tradition), and the tuning
+   "gives way to the voice". Know which tuning you are learning first, then drill scales.
+3. **Division of labour between hands.** The left hand's "pinging" and "stopping" are two techniques on one
+   instrument, and the right hand bows. Drill left-hand intonation first, then steady right-hand bowing.
+4. **Common pitfalls**: (1) bowing the sihu like the erhu — one bow sounds two groups, so the bowing needs
+   dedicated practice; (2) ignoring tuning differences — the three tunings match different vocal styles, so
+   know yours first; (3) jumping to wide accompaniment ranges at once — the sihu spans a great range, so
+   steady basic scales first.
+5. **Self-check**: clear bow-splitting control (the two groups not muddling); a known tuning with reliable
+   scales; accurate left-hand intonation and steady right-hand bowing. Meet these three and you can follow
+   simple vocal accompaniment.
 
 ## Recap in one table
 

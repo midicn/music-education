@@ -1,0 +1,17 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="拍子与强弱">
+<text x="60" y="40" font-size="16" font-weight="800" fill="#374151">4/4 拍：强 弱 次强 弱</text>
+<g font-size="14" font-weight="700">
+<rect x="60" y="60" width="70" height="44" rx="10" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="3"/><text x="95" y="88" text-anchor="middle" fill="#1F2937">强</text>
+<rect x="150" y="60" width="70" height="44" rx="10" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/><text x="185" y="88" text-anchor="middle" fill="#4B5563">弱</text>
+<rect x="240" y="60" width="70" height="44" rx="10" fill="#FFF3D6" stroke="#FFD166" stroke-width="3"/><text x="275" y="88" text-anchor="middle" fill="#1F2937">次强</text>
+<rect x="330" y="60" width="70" height="44" rx="10" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/><text x="365" y="88" text-anchor="middle" fill="#4B5563">弱</text>
+</g>
+<text x="60" y="140" font-size="16" font-weight="800" fill="#374151">3/4 拍：强 弱 弱（圆舞曲）</text>
+<g font-size="14" font-weight="700">
+<rect x="60" y="160" width="70" height="44" rx="10" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="3"/><text x="95" y="188" text-anchor="middle" fill="#1F2937">强</text>
+<rect x="150" y="160" width="70" height="44" rx="10" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/><text x="185" y="188" text-anchor="middle" fill="#4B5563">弱</text>
+<rect x="240" y="160" width="70" height="44" rx="10" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/><text x="275" y="188" text-anchor="middle" fill="#4B5563">弱</text>
+</g>
+<text x="60" y="240" font-size="14" fill="#6B7280">拍号上数 = 每小节几拍，下数 = 以什么音符为一拍</text>
+<text x="60" y="268" font-size="13" fill="#6B7280">强弱拍循环 = 律动；速度（BPM）决定快慢</text>
+</svg>

@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Sheng%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ## 常见误解
 
 常见误解是把笙当成唢呐的同类，或以为它只能伴奏。笙是自由簧，唢呐是双簧；笙能同时奏几个音，唢呐主要奏单线。笙也不只属于宫廷雅乐，江南丝竹、民间吹打与少数民族的芦笙都有它的亲戚。
+
+## 延伸核对
+
+《笙传统》延伸对照围绕[[glossary:yayue]]、[[glossary:qupai]]展开；音色参照可对照[[instrument:sheng]]、[[instrument:suona]]。条目附带的 3 条曲库参照（giantmidi-003222、essen-000024、chinafolk-002518）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Hear the reed vibration inside a long note, then whether the change from blow to
 ## Common misunderstandings
 
 The sheng is often grouped with the suona, or assumed to be only an accompanist. The sheng uses free reeds, the suona double reeds; the sheng sounds several notes at once, the suona mostly one line. Nor is it confined to court ritual: Jiangnan sizhu, folk wind bands and the lusheng of minority cultures are all relatives.
+
+## Verification notes
+
+For The Sheng Tradition, further reading centres on [[glossary:yayue]], [[glossary:qupai]]; timbre references include [[instrument:sheng]], [[instrument:suona]]. The 3 catalogue references (giantmidi-003222, essen-000024, chinafolk-002518) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

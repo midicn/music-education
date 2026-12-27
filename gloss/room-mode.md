@@ -16,7 +16,8 @@ links:
   - "[[glossary:comb-filtering]]"
 sources:
   - 房间模式与低频驻波，参 Everest & Pohlmann, Master Handbook of Acoustics 与 Philip Newell, Recording Studio Design
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Room%20Mode · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Ein musikalischer Spass 与 Humoresque 条目，用于核对音乐玩笑的手法
   - 伦纳德·拉特纳，《Classic Music》（Schirmer Books，1980），用于核对古典时期的听众预期与修辞
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Humor · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-11-02
 ## 接着读
 
 幽默常借 [[glossary:march]] 的庄严外壳，[[period:classical]] 的社交场合提供听众，[[instrument:piano]] 则让玩笑可以在客厅重演。
+
+## 延伸核对
+
+《幽默与音乐》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:march]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（mutopia-001299、pdmx-001469、giantmidi-003055）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Identify an expectation before locating its disruption: a repeated phrase may re
 ## Read next
 
 Humor often borrows the solemn shell of a [[glossary:march]]; the social occasions of [[period:classical]] supplied listeners, and the [[instrument:piano]] let the joke be replayed at home.
+
+## Verification notes
+
+For Music and Humor, its time coordinate is [[period:classical]]; further reading centres on [[glossary:march]]; timbre references include [[instrument:piano]]. The 3 catalogue references (mutopia-001299, pdmx-001469, giantmidi-003055) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

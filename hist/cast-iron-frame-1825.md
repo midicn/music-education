@@ -22,11 +22,21 @@ instances:
 sources:
   - Grove Music Online, entry Pianoforte.
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Steinway.
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Cast-Iron%20Frame · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 木框钢琴的琴弦不能拉得太紧，否则框架会被拉弯。一整块铸铁框出现之后，琴弦可以更粗、更紧，钢琴的音量第一次够得上大音乐厅。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1825年，波士顿。 |
+| 发生了什么 | 钢琴的琴弦总张力在十九世纪不断上升，木框靠铁条加固也撑不住。 |
+| 改变了什么 | 钢琴从客厅乐器变成音乐厅乐器。 |
+| 听这个转折 | 先听肖邦的第一叙事曲，写作年代早，钢琴的张力小，声音靠色彩与 rubato，不靠音量。 |
 
 ## 时间与地点
 
@@ -52,10 +62,22 @@ updated: 2026-10-30
 
 这条转折属于[[period:romantic]]，通向[[period:modern]]，乐器见[[instrument:piano]]，音色见[[glossary:timbre]]。
 
+## 延伸核对
+
+《铸铁框与钢琴的音量》时间坐标落在[[period:romantic]]、[[period:modern]]；延伸对照围绕[[glossary:timbre]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-001114、atepp-000483、atepp-006366）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 The strings of a wooden-framed piano cannot be pulled too tight, or the frame bends. A one-piece cast-iron plate allowed thicker strings at higher tension, and for the first time the piano could fill a large hall.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Boston, 1825. |
+| What happened | Total string tension rose throughout the nineteenth century, and wooden frames braced with iron bars could not keep up. |
+| What changed | The piano moved from the parlour to the concert hall. |
+| Listen for the turn | Begin with Chopin's First Ballade, written when tension was lower, its sound carried by colour and rubato rather than power. |
 
 ## Time and place
 
@@ -80,5 +102,10 @@ Begin with Chopin's First Ballade, written when tension was lower, its sound car
 ## Related entries
 
 This turn belongs to [[period:romantic]] and leads toward [[period:modern]]; see [[instrument:piano]] and [[glossary:timbre]].
+
+## Verification notes
+
+For The Cast-Iron Frame, its time coordinate is [[period:romantic]], [[period:modern]]; further reading centres on [[glossary:timbre]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-001114, atepp-000483, atepp-006366) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

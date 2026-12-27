@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Bianqing%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Tubular Bells","synth":"metal","phrase":["C4","D4","E4","G4","A4","G4","E4"],"label":"编磬的石片（管钟近似）","label_en":"Bianqing stone slabs, tubular bells approximation","hint":"管钟给金属泛音，编磬是石灰岩板，音更冷、余音更短，一磬一音不能转调","hint_en":"Tubular bells give a metal ring; the bianqing is limestone, colder, shorter, one note per slab and no transposition"}
 ```
+
+## 延伸核对
+
+《编磬传统》延伸对照围绕[[glossary:yayue]]展开；音色参照可对照[[instrument:bianqing]]、[[instrument:bianzhong]]。条目附带的 3 条曲库参照（essen-000482、essen-001204、chinafolk-000113）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ The bianqing is often confused with the bronze bowl chime of Buddhist temples. T
 ```audiolab
 {"type":"instrument","gm":"Tubular Bells","synth":"metal","phrase":["C4","D4","E4","G4","A4","G4","E4"],"label":"Bianqing stone slabs, tubular bells approximation","label_en":"Bianqing stone slabs, tubular bells approximation","hint":"Tubular bells give a metal ring; the bianqing is limestone, colder, shorter, one note per slab and no transposition","hint_en":"Tubular bells give a metal ring; the bianqing is limestone, colder, shorter, one note per slab and no transposition"}
 ```
+
+## Verification notes
+
+For The Bianqing Tradition, further reading centres on [[glossary:yayue]]; timbre references include [[instrument:bianqing]], [[instrument:bianzhong]]. The 3 catalogue references (essen-000482, essen-001204, chinafolk-000113) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

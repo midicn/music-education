@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 曲种条目与曲牌名核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sichuan%20Qingyin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 常见误解
 
 常见误解是把清音当成川剧唱段或普通小调。它站唱、自击鼓板，有固定的曲牌体系；也不是清唱无伴奏，琵琶与月琴始终在托腔。
+
+## 延伸核对
+
+《四川清音》延伸对照围绕[[glossary:qupai]]、[[glossary:banyan]]展开；音色参照可对照[[instrument:pipa]]、[[instrument:paiban]]。条目附带的 3 条曲库参照（essen-001107、essen-000494、essen-000263）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Hear how the bamboo drum and clappers divide the sections, then the leap of the 
 ## Common misunderstandings
 
 Qingyin is often taken for a Sichuan opera aria or an ordinary ditty. It is sung standing, with the performer beating drum and clappers, and it has a fixed qupai system. Nor is it unaccompanied singing; pipa and yueqin support the voice throughout.
+
+## Verification notes
+
+For Sichuan Qingyin, further reading centres on [[glossary:qupai]], [[glossary:banyan]]; timbre references include [[instrument:pipa]], [[instrument:paiban]]. The 3 catalogue references (essen-001107, essen-000494, essen-000263) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

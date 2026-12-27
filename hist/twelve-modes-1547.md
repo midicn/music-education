@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online, entry Dodecachordon.
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Mode.
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Codifying%20the%20Twelve%20Modes · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,9 @@ updated: 2026-10-30
 
 这条转折落在[[period:renaissance]]，上接[[period:medieval]]，术语见[[glossary:mode]]。
 
+## 延伸核对
+
+《十二调式的确立》时间坐标落在[[period:renaissance]]、[[period:medieval]]；延伸对照围绕[[glossary:mode]]展开。条目附带的 3 条曲库参照（pdmx-001598、pdmx-000540、m21-000599）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,5 +83,10 @@ Begin with Perotin's Viderunt Omnes, where the chant melody sits in the fifth mo
 ## Read next
 
 This turn belongs to [[period:renaissance]] and follows [[period:medieval]]; see [[glossary:mode]].
+
+## Verification notes
+
+For Codifying the Twelve Modes, its time coordinate is [[period:renaissance]], [[period:medieval]]; further reading centres on [[glossary:mode]]. The 3 catalogue references (pdmx-001598, pdmx-000540, m21-000599) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

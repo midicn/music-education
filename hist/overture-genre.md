@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Overture, 用于核对法国与意大利两种序曲
   - Richard Taruskin, The Oxford History of Western Music, Vol. 3, 用于核对十九世纪音乐会序曲的独立过程
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Overture · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["B3","B3","B3","F#4","D4","B3","E4","D4","C#4","B3"],"label":"序曲开头的动机","label_en":"The opening motif of an overture","hint":"听这三个重复音怎样立住调性，随后整首序曲都靠它认出自己","hint_en":"Hear how three repeated notes establish the key, and how the whole overture later recognises itself by them"}
 ```
+
+## 延伸核对
+
+《序曲》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:overture]]、[[glossary:sonata-form]]展开。条目附带的 4 条曲库参照（pdmx-001201、pdmx-002234、pdmx-000861、pdmx-000049）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Not every overture is an opera excerpt, since nineteenth-century concert overtur
 ```audiolab
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["B3", "B3", "B3", "F#4", "D4", "B3", "E4", "D4", "C#4", "B3"], "label": "The opening motif of an overture", "label_en": "The opening motif of an overture", "hint": "听这三个重复音怎样立住调性，随后整首序曲都靠它认出自己", "hint_en": "Hear how three repeated notes establish the key, and how the whole overture later recognises itself by them"}
 ```
+
+## Verification notes
+
+For Overture, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:overture]], [[glossary:sonata-form]]. The 4 catalogue references (pdmx-001201, pdmx-002234, pdmx-000861, pdmx-000049) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

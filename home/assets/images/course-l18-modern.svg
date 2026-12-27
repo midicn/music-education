@@ -1,0 +1,21 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="现代音乐：印象派色彩、爵士即兴、流行工业化、电子声音">
+<text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#374151">二十世纪至今：语言爆炸</text>
+<rect x="60" y="56" width="300" height="72" rx="12" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="2"/>
+<text x="210" y="80" text-anchor="middle" font-size="14" font-weight="800" fill="#1F2937">印象派（德彪西）</text>
+<text x="210" y="100" text-anchor="middle" font-size="12" fill="#4B5563">色彩并置替代功能解决</text>
+<text x="210" y="118" text-anchor="middle" font-size="12" fill="#4B5563">七/九和弦 · 调性模糊</text>
+<rect x="400" y="56" width="300" height="72" rx="12" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="2"/>
+<text x="550" y="80" text-anchor="middle" font-size="14" font-weight="800" fill="#1F2937">爵士（1900s-）</text>
+<text x="550" y="100" text-anchor="middle" font-size="12" fill="#4B5563">即兴：同一旋律每人不同演绎</text>
+<text x="550" y="118" text-anchor="middle" font-size="12" fill="#4B5563">摇摆节奏 · 和声替代</text>
+<rect x="60" y="148" width="300" height="72" rx="12" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="210" y="172" text-anchor="middle" font-size="14" font-weight="800" fill="#1F2937">流行（工业化）</text>
+<text x="210" y="192" text-anchor="middle" font-size="12" fill="#4B5563">录音 + 广播 + MTV</text>
+<text x="210" y="210" text-anchor="middle" font-size="12" fill="#4B5563">写歌→录→发行→打榜</text>
+<rect x="400" y="148" width="300" height="72" rx="12" fill="#FFF3D6" stroke="#FFD166" stroke-width="2"/>
+<text x="550" y="172" text-anchor="middle" font-size="14" font-weight="800" fill="#1F2937">电子（声音实验）</text>
+<text x="550" y="192" text-anchor="middle" font-size="12" fill="#4B5563">合成器 · 采样 · DAW</text>
+<text x="550" y="210" text-anchor="middle" font-size="12" fill="#4B5563">噪音/环境声/算法都成音乐</text>
+<text x="380" y="252" text-anchor="middle" font-size="13" font-weight="700" fill="#374151">没有统一"现代风格"，只有"语言爆炸"</text>
+<text x="380" y="276" text-anchor="middle" font-size="12" fill="#6B7280">听现代音乐抓多样性：印象派听色彩 · 爵士听即兴 · 流行听制作 · 电子听音色</text>
+</svg>

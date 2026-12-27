@@ -23,7 +23,8 @@ instances:
 sources:
   - Grove Music Online, entry "Love".
   - Denis de Rougemont, Love in the Western World (Princeton University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Love · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 接着读
 
 爱情主题横跨[[period:romantic]]与[[period:modern]]，咏叹调见[[glossary:aria]]，钢琴独白落到[[instrument:piano]]。
+
+## 延伸核对
+
+《音乐与爱情》时间坐标落在[[period:romantic]]、[[period:modern]]；延伸对照围绕[[glossary:aria]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（pdmx-000025、pdmx-000799、atepp-006334、pdmx-001318）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ Hear whether the melody rises at the end of a phrase. Hear whether the harmony a
 ## Read next
 
 Love crosses [[period:romantic]] and [[period:modern]]. The aria is explained under [[glossary:aria]], and the piano soliloquy under [[instrument:piano]].
+
+## Verification notes
+
+For Music and Love, its time coordinate is [[period:romantic]], [[period:modern]]; further reading centres on [[glossary:aria]]; timbre references include [[instrument:piano]]. The 4 catalogue references (pdmx-000025, pdmx-000799, atepp-006334, pdmx-001318) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -17,7 +17,8 @@ links:
   - "[[glossary:con-brio]]"
 sources:
   - agitato 的表情含义与用法，参 The New Grove Dictionary of Music and Musicians, "Agitato"
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Agitato · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -11,7 +11,10 @@ tags: [路径, 乐器]
 tags_en: [path, instrument]
 alias: [学乐器, 学琴, 乐器入门, instrument path]
 order: 2
-updated: 2026-10-30
+sources:
+  - 本页为路径导航，链接目标为已发布条目（2026-12-01 核对）
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Learning%20an%20Instrument · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -44,6 +47,16 @@ updated: 2026-10-30
 1. 先买贵琴，再发现自己不喜欢。先用[按预算分级](../start/budget-instrument/)和[二手乐器](../start/used-instruments/)试三个月。
 2. 每周换一首新曲。手还没记住，注意力先散了。
 3. 只练曲子不练音阶，或只练音阶不碰曲子。两边都要留一点。
+
+## 学完能做什么
+
+- 过一遍预算、试琴与二手检查清单，确定适合自己的第一件乐器。
+- 用三个月稳定试用验证兴趣，能读简易谱并完整弹下一首短曲。
+- 把每周练习拆成可反馈的小目标，知道卡住时该慢练、拆段还是换材料。
+
+## 预计课时与课程入口
+
+大约 8–12 周，每周 3–5 小时。用[课程总目录](../course/course-index/)第 1–6 课补读谱，第 22–27 课补乐器与音色；起步问题先看[想学一门乐器](../start/goal-instrument/)。
 :::
 
 ::: en
@@ -76,4 +89,14 @@ Mixing and mastering, orchestration, AI generation, harmony. What you need is st
 1. Buying an expensive instrument before knowing you like it. Try three months with [budget tiers](../start/budget-instrument/) and [used instruments](../start/used-instruments/).
 2. A new piece every week. Your hands never memorise anything before your attention moves on.
 3. Only pieces and no scales, or only scales and no pieces. Keep a little of both.
+
+## What you can do afterwards
+
+- Work through budget, try-out and used-instrument checklists to choose a first instrument that fits you.
+- Validate your interest with three months of steady trial, read simple scores and finish a short piece.
+- Break weekly practice into feedback-ready targets and know when to slow down, isolate a passage or change material.
+
+## Estimated time and course entry
+
+About 8–12 weeks at 3–5 hours a week. Use lessons 1–6 in the [course catalogue](../course/course-index/) for reading and lessons 22–27 for instruments and timbre; start with [want to learn an instrument](../start/goal-instrument/).
 :::

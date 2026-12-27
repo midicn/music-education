@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Banhu%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["A4","B4","C#5","E5","D5","C#5","B4","A4"],"label":"板胡的木板面板（提琴近似）","label_en":"Banhu wooden soundboard, fiddle approximation","hint":"板胡不用蛇皮，用薄桐木板，音色比二胡更亮更硬；听高把位的尖与短促的滑音","hint_en":"No snakeskin here: a thin paulownia board makes the banhu brighter and harder than an erhu. Hear the high register and short slides"}
 ```
+
+## 延伸核对
+
+《板胡传统》延伸对照围绕[[glossary:banqiangti]]展开；音色参照可对照[[instrument:banhu]]。条目附带的 4 条曲库参照（chinafolk-002620、essen-000134、essen-000626、chinafolk-007651）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ The banhu is often taken for a small erhu, or assumed to be an opera instrument 
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["A4","B4","C#5","E5","D5","C#5","B4","A4"],"label":"Banhu wooden soundboard, fiddle approximation","label_en":"Banhu wooden soundboard, fiddle approximation","hint":"No snakeskin here: a thin paulownia board makes the banhu brighter and harder than an erhu. Hear the high register and short slides","hint_en":"No snakeskin here: a thin paulownia board makes the banhu brighter and harder than an erhu. Hear the high register and short slides"}
 ```
+
+## Verification notes
+
+For The Banhu Tradition, further reading centres on [[glossary:banqiangti]]; timbre references include [[instrument:banhu]]. The 4 catalogue references (chinafolk-002620, essen-000134, essen-000626, chinafolk-007651) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

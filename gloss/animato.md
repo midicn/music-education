@@ -17,7 +17,8 @@ links:
   - "[[glossary:tempo]]"
 sources:
   - animato 的表情含义与速度用法，参 The New Grove Dictionary of Music and Musicians, "Animato"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Animato · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

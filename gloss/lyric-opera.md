@@ -16,7 +16,8 @@ links:
   - "[[glossary:operetta]]"
 sources:
   - 法国抒情歌剧的中间规模、旋律优先与代表作曲家，参 The New Grove Dictionary of Music and Musicians, "Opéra lyrique"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Lyric%20Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

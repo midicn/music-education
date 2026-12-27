@@ -21,7 +21,8 @@ instances:
 sources:
   - Lockwood, Beethoven — The Music and the Life（Norton, 2003），用于核对 1824 年音乐会与作品
   - Grove Music Online 的 Beethoven 与 Symphony 条目，用于交叉核对首演细节
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Ninth%20Premiere · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:classical]]，关键词见 [[glossary:symphony]] 与 [[glossary:theme-variations]]。
+
+## 延伸核对
+
+《贝九首演》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:symphony]]、[[glossary:theme-variations]]展开。条目附带的 3 条曲库参照（pdmx-000435、pdmx-000242、pdmx-002631）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Begin with the Choral Fantasy: in 1808 Beethoven already ended a work with piano
 ## Read next
 
 This turn belongs to [[period:classical]]; see [[glossary:symphony]] and [[glossary:theme-variations]].
+
+## Verification notes
+
+For The Ninth Premiere, its time coordinate is [[period:classical]]; further reading centres on [[glossary:symphony]], [[glossary:theme-variations]]. The 3 catalogue references (pdmx-000435, pdmx-000242, pdmx-002631) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -26,10 +26,11 @@ instances:
   - pdmx-000510 | Drake's Drum —— 标题指向打击乐的曲目，可作时代语汇的参照
 sources:
   - 结构依通行乐器资料：常为**真铁砧**（小尺寸）或专门制作的**钢制仿件**；用铁锤或大槌击奏
-  - 「乐砧属**体鸣**的无音高乐器 —— 金属块本身振动」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「乐砧属**体鸣**的无音高乐器 —— 金属块本身振动」依 Hornbostel–Sachs 分类
   - 「打击乐谱上的乐砧常注明需要几个不同音高的砧（如高、中、低），以奏出简单的音型」依通行配器惯例
   - 「在歌剧与管弦乐里主要用于模仿冶炼、机械场景（如《游吟诗人》《莱茵的黄金》）」依乐器史
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Anvil · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

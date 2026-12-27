@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry Partimento.
   - Robert O. Gjerdingen, Music in the Galant Style (Oxford University Press).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Partimento%20in%20Naples · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,9 @@ updated: 2026-10-30
 
 这条转折属于[[period:baroque]]，通向[[period:classical]]，术语见[[glossary:figured-bass]]与[[glossary:counterpoint]]。
 
+## 延伸核对
+
+《那不勒斯的 partimento 教学》时间坐标落在[[period:baroque]]、[[period:classical]]；延伸对照围绕[[glossary:figured-bass]]、[[glossary:counterpoint]]展开。条目附带的 3 条曲库参照（atepp-000295、atepp-000299、giantmidi-005064）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,5 +84,10 @@ Begin with Scarlatti's Sonata K.208, where the bass moves slowly and you can hea
 ## Read next
 
 This turn belongs to [[period:baroque]] and leads toward [[period:classical]]; see [[glossary:figured-bass]] and [[glossary:counterpoint]].
+
+## Verification notes
+
+For Partimento in Naples, its time coordinate is [[period:baroque]], [[period:classical]]; further reading centres on [[glossary:figured-bass]], [[glossary:counterpoint]]. The 3 catalogue references (atepp-000295, atepp-000299, giantmidi-005064) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

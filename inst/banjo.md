@@ -31,7 +31,8 @@ sources:
   - 「四弦高音班卓琴（tenor）定弦 C–G–D–A（纯五度）」「班卓里里（banjolele）定弦与尤克里里相同 G–C–E–A」依通行资料
   - 起源自西非的拨弦乐器、经大西洋奴隶贸易传入北美，19 世纪在美国普及，20 世纪成为蓝草音乐的核心乐器，依通行乐器史
   - ⚠️ 库内没有标题或作曲家可确认为班卓琴的曲目 —— 本条给出的是**传统单声部舞曲**（班卓琴最典型的用途之一），音色由试听件负责
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Banjo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -299,6 +300,16 @@ updated: 2026-09-26
   四弦高音班卓是纯五度；班卓里里与尤克里里相同。族群内部的差异很大。
 - "音准调一次就行。" → 膜对温湿度敏感，张力会变。
   班卓琴演奏者需要比吉他手更频繁地检查音准，有时还要调膜。
+
+## 练习与入门
+
+班卓琴的右手分两大流派（爪锤式与三指滚奏），入门先选一派练稳，别两条腿走路。
+
+1. **先认第 5 弦。** 班卓琴最特殊的是那条短第 5 弦（持续音）——爪锤式用拇指拨它、滚奏在 pattern 里插入它。没有第 5 弦，班卓琴的风格就不成立，所以先练熟它的拨法。
+2. **右手选流派。** 爪锤式（clawhammer）手背朝外、指甲向下扫、拇指拨第 5 弦，是老派（old-time）声音；三指滚奏（Scruggs）拇指食指中指戴指套按固定模式轮流拨，是蓝草声音。初学选定一派，练稳基本节奏型。
+3. **左手和弦与第 5 弦配合。** 班卓琴和弦指型与吉他部分重合，但第 5 弦让音响不同；初学练 G-C-D 几个开放和弦，注意第 5 弦在什么时候响、什么时候闷。
+4. **常见误区**：① 用吉他调弦与指型直接套——班卓琴定弦与第 5 弦让音响逻辑不同；② 滚奏求快不求稳——Scruggs 的 roll 讲究颗粒均匀，快而不匀反而乱；③ 忽视音准与膜——班卓琴弦短、膜振动受温湿度影响大，要常查音准、必要时调膜。
+5. **自测标准**：第 5 弦拨法熟练；选定流派的基本节奏型能稳定弹出；左手开放和弦转换流畅。达到这三条，就可以跟简单的老派或蓝草伴奏了。
 
 ## 下一步
 
@@ -569,6 +580,27 @@ instrument to make its harmony sound bright.**
   are tuned in fifths; banjoleles match a ukulele. The family's internal variety is large.
 - "Tune it once and you are done." The head is humidity-sensitive and its tension drifts.
   Banjo players check intonation more often than guitarists, and sometimes adjust the head itself.
+
+## Practice and getting started
+
+The banjo's right hand splits into two schools (clawhammer and three-finger roll); a beginner should pick one
+and settle it rather than walking on two legs.
+
+1. **Know the 5th string first.** The banjo's most special feature is that short 5th string (the drone) —
+   clawhammer strikes it with the thumb and rolls insert it. Without the 5th string the banjo's style does not
+   stand, so drill its stroke first.
+2. **Choose a right-hand school.** Clawhammer holds the hand back-out, scrapes down with the nail and strikes
+   the 5th string with the thumb — the old-time sound; Scruggs roll uses thumb, index and middle (often with
+   picks) in a fixed pattern — the bluegrass sound. Pick one and drill the basic rhythm.
+3. **Left-hand chords with the 5th string.** Banjo chord shapes partly overlap the guitar, but the 5th string
+   changes the sound; learn a few open chords (G-C-D) and watch when the 5th string rings and when it is
+   muted.
+4. **Common pitfalls**: (1) copying guitar tuning and shapes — the banjo's tuning and 5th string change the
+   harmonic logic; (2) rushing the roll for speed over steadiness — Scruggs rolls want even attack, and
+   fast-but-uneven is messy; (3) ignoring tuning and the head — short strings and a vibrating head are
+   sensitive to temperature and humidity, so check intonation often and adjust the head if needed.
+5. **Self-check**: the 5th string stroke is fluent; the chosen school's basic rhythm is steady; left-hand open
+   chords change smoothly. Meet these three and you can follow simple old-time or bluegrass accompaniment.
 
 ## Next
 

@@ -17,7 +17,8 @@ links:
   - "[[concept:form]]"
 sources:
   - 康塔塔的体裁演变与巴赫的教堂康塔塔，参 The New Grove Dictionary of Music and Musicians, "Cantata"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Cantata · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

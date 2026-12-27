@@ -23,7 +23,8 @@ instances:
 sources:
   - 瓦格纳生平、音乐戏剧与拜罗伊特，参 The New Grove Dictionary of Music and Musicians, "Wagner"
   - 歌曲与钢琴作品 WWV 的听点，参通行瓦格纳研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Richard%20Wagner · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A3","C4","E4","G#4","B4","G#4","E4"],"label":"瓦格纳的和声：一条不肯落地的线","label_en":"Wagner's harmony: a line that will not land","hint":"借钢琴近似：听半音与远关系和声怎样延迟解决。瓦格纳的张力来自「不回家」，不是音量。","hint_en":"A piano stands in: listen to chromatic and distant harmony delaying resolution. Wagner's tension comes from not going home, not from volume."}
 ```
+
+## 延伸核对
+
+《瓦格纳》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]、[[glossary:motive]]展开；音色参照可对照[[instrument:french-horn]]。条目附带的 3 条曲库参照（giantmidi-009106、giantmidi-009108、giantmidi-009109）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ After Wagner, opera is no longer a collection of numbers but a complete dramatic
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A3","C4","E4","G#4","B4","G#4","E4"],"label":"Wagner's harmony: a line that will not land","label_en":"Wagner's harmony: a line that will not land","hint":"A piano stands in: listen to chromatic and distant harmony delaying resolution. Wagner's tension comes from not going home, not from volume.","hint_en":"A piano stands in: listen to chromatic and distant harmony delaying resolution. Wagner's tension comes from not going home, not from volume."}
 ```
+
+## Verification notes
+
+For Richard Wagner, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]], [[glossary:motive]]; timbre references include [[instrument:french-horn]]. The 3 catalogue references (giantmidi-009106, giantmidi-009108, giantmidi-009109) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

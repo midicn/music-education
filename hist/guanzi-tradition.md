@@ -20,7 +20,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Guanzi%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Oboe","synth":"reed","phrase":["D4","F4","G4","A4","C5","A4","G4","F4","D4"],"label":"管子的暗与厚（双簧管近似）","label_en":"Guanzi darkness, oboe approximation","hint":"双簧管给出双簧的芯，管子管身更粗、哨更大，音色更暗更厚，循环换气让长句不断","hint_en":"An oboe gives the double-reed core; the guanzi has a wider bore and a bigger reed, darker and thicker, its long phrases held by circular breathing"}
 ```
+
+## 延伸核对
+
+《管子传统》音色参照可对照[[instrument:guanzi]]、[[instrument:sheng]]。条目附带的 3 条曲库参照（essen-000160、essen-000163、chinafolk-000320）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -73,4 +78,10 @@ The guanzi is often mistaken for a kind of suona, or assumed to belong only to f
 ```audiolab
 {"type":"instrument","gm":"Oboe","synth":"reed","phrase":["D4","F4","G4","A4","C5","A4","G4","F4","D4"],"label":"Guanzi darkness, oboe approximation","label_en":"Guanzi darkness, oboe approximation","hint":"An oboe gives the double-reed core; the guanzi has a wider bore and a bigger reed, darker and thicker, its long phrases held by circular breathing","hint_en":"An oboe gives the double-reed core; the guanzi has a wider bore and a bigger reed, darker and thicker, its long phrases held by circular breathing"}
 ```
+
+## Verification notes
+
+For The Guanzi Tradition, timbre references include [[instrument:guanzi]], [[instrument:sheng]]. The 3 catalogue references (essen-000160, essen-000163, chinafolk-000320) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -17,7 +17,8 @@ links:
   - "[[glossary:french-horn]]"
 sources:
   - 各语种乐器名与 tuba 的拉丁词源，参 The New Grove Dictionary of Music and Musicians, "Tuba"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tuba · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

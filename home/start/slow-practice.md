@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用器乐教学经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Why%20Practise%20Slowly%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -75,7 +76,16 @@ updated: 2026-09-28
 - 方法总览：[[concept:practice-method|练习方法]]。
 - 慢练要检查什么：回到 [[concept:slow-practice|慢练]] 一节找细节。
 - 弦乐尤其吃慢练的红利（弓段、音准都靠它）：从 [[instrument:cello|大提琴]] 看起。
-:::
+
+## 继续系统学习
+
+围绕「为什么要慢练」这个起步问题，下面按由浅入深列出课程；若想把“慢练不是慢速表演，是让大脑全程参与的动作重写”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 1 课 · 声音是什么](../../course/course-l01-sound/)
+- [第 3 课 · 节奏与拍子](../../course/course-l03-rhythm/)
+- [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
+
+
 
 ::: en
 "Practise slowly" — almost every player has heard it. Few are told **why**, so it degrades into a slogan: slow practice as detention, fast playing as the real skill.
@@ -127,4 +137,13 @@ Let every beat land exactly where it belongs. This is slow practice's metronome 
 - The method at large: [[concept:practice-method|How to Practise]].
 - What to check while slow: revisit [[concept:slow-practice|Slow Practice]] for details.
 - Strings feast on slow work (bow distribution, intonation): start from the [[instrument:cello|cello]].
-:::
+
+## Continue with the course
+
+For the starting question “Why Practise Slowly?”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Not a slow performance — a rewrite of the action with the brain present
+
+- [Lesson 1 · What Sound Is](../../course/course-l01-sound/)
+- [Lesson 3 · Rhythm and Metre](../../course/course-l03-rhythm/)
+- [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
+
+

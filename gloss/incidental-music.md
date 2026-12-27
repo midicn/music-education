@@ -16,7 +16,8 @@ links:
   - "[[glossary:suite]]"
 sources:
   - 戏剧配乐的功能与十九世纪代表作品，参 The New Grove Dictionary of Music and Musicians, "Incidental music"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Incidental%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

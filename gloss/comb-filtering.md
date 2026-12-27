@@ -16,7 +16,8 @@ links:
   - "[[glossary:phase-check]]"
 sources:
   - 短延迟叠加与梳状滤波，参 Everest & Pohlmann, Master Handbook of Acoustics 与 Huber & Runstein, Modern Recording Techniques
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Comb%20Filtering · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

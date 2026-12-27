@@ -17,7 +17,8 @@ links:
   - "[[concept:counterpoint]]"
 sources:
   - 持续音的定义、类型与和声功能，参 The New Grove Dictionary of Music and Musicians, "Pedal point"
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pedal%20Point · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

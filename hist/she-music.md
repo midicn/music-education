@@ -21,10 +21,20 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 畲族民歌与高皇歌条目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=She%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 年代与地方 | 畲族分布在福建宁德、福州，浙江丽水、温州，江西上饶、赣州，广东潮州、梅州与安徽宁国。 |
+| 它是怎么来的 | 畲歌又称歌言，是畲族口传的主体。 |
+| 声音的骨架 | 畲歌多为单声部清唱，假声与真声交替，起句高，句尾上扬，常用啰、哩一类衬词。 |
+| 听什么 | 先听假声起句怎样站住，再听句尾的上扬与衬词。 |
+
 ## 年代与地方
 
 畲族分布在福建宁德、福州，浙江丽水、温州，江西上饶、赣州，广东潮州、梅州与安徽宁国。闽东、浙南的山区是主要聚居区。畲语属苗瑶语族，接近客家话的地区多兼用汉语，没有通行的传统文字。三月三是最重要的歌会，婚礼、采茶与秋收也唱。畲歌在村里由长辈教，孩子从旁听会。
@@ -48,9 +58,22 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["A4","C5","D5","C5","A4","G4","A4"],"label":"She falsetto opening, vocal approximation","label_en":"She falsetto opening, vocal approximation","hint":"Hear the high opening and the rising phrase end, then imagine the alternation of falsetto and chest voice with refrain syllables. The vocal pad gives pitch only, not She words.","hint_en":"Hear the high opening and the rising phrase end, then imagine the alternation of falsetto and chest voice with refrain syllables. The vocal pad gives pitch only, not She words."}
 ```
+
+## 延伸核对
+
+《畲族音乐》音色参照可对照[[instrument:dizi]]、[[instrument:kouxian]]。条目附带的 4 条曲库参照（chinafolk-001265、chinafolk-001564、chinafolk-001569、chinafolk-001575）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| When and where | The She live in Ningde and Fuzhou in Fujian; Lishui and Wenzhou in Zhejiang; Shangrao and Ganzhou in Jiangxi; Chaozhou and Meizhou in Guangdong and Ningguo in Anhui. |
+| How it came about | She songs, also called song words, are the core of oral tradition. |
+| The sound's frame | She songs are mostly unaccompanied solo, alternating falsetto and chest voice, with a high opening, rising phrase ends and refrain syllables such as luo and li. |
+| What to listen for | Hear how the falsetto opening holds, then the rising end and refrain. |
+
 ## When and where
 
 The She live in Ningde and Fuzhou in Fujian; Lishui and Wenzhou in Zhejiang; Shangrao and Ganzhou in Jiangxi; Chaozhou and Meizhou in Guangdong and Ningguo in Anhui. The mountains of eastern Fujian and southern Zhejiang form the main area. She belongs to the Hmong-Mien family; in areas close to Hakka speech many people are bilingual, and there is no widely used traditional script. The third-day-of-the-third-month gathering is the main song event, and weddings, tea picking and harvest also bring songs. Elders teach in the village.
@@ -74,4 +97,10 @@ She songs are often classified as a branch of Hakka mountain song. She and Hakka
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["A4","C5","D5","C5","A4","G4","A4"],"label":"She falsetto opening, vocal approximation","label_en":"She falsetto opening, vocal approximation","hint":"Hear the high opening and the rising phrase end, then imagine the alternation of falsetto and chest voice with refrain syllables. The vocal pad gives pitch only, not She words.","hint_en":"Hear the high opening and the rising phrase end, then imagine the alternation of falsetto and chest voice with refrain syllables. The vocal pad gives pitch only, not She words."}
 ```
+
+## Verification notes
+
+For She Music, timbre references include [[instrument:dizi]], [[instrument:kouxian]]. The 4 catalogue references (chinafolk-001265, chinafolk-001564, chinafolk-001569, chinafolk-001575) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

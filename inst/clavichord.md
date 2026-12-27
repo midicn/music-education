@@ -26,10 +26,11 @@ instances:
   - pdmx-001402 | G 大调竖笛奏鸣曲 —— 室内乐编制，正是击弦古钢琴最合适的场合
 sources:
   - 结构依通行制琴资料：**键盘**经杠杆驱动一枚**铜片（tangent）**从下方击弦；铜片击弦后**继续抵住弦**，同时充当弦的"上端"
-  - 「击弦古钢琴属**弦鸣**乐器（键盘击弦）」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「击弦古钢琴属**弦鸣**乐器（键盘击弦）」依 Hornbostel–Sachs 分类
   - 「常见音域 C2–C6」依通行乐器资料
-  - 「铜片持续抵弦这一结构使其能做 Bebung（后触颤音）—— 按键后再改变压力即可让音高微动；但音量极小，只能在小房间内使用」依乐器声学与演奏通识
-updated: 2026-09-26
+  - https://www.acs.psu.edu/drussell/Demos.html · 「铜片持续抵弦这一结构使其能做 Bebung（后触颤音）—— 按键后再改变压力即可让音高微动；但音量极小，只能在小房间内使用」依乐器声学与演奏通识
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Clavichord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -210,6 +211,16 @@ updated: 2026-09-26
   不能控制力度的是大键琴。
 - "它只能在博物馆里听。" 20 世纪以来有仿古乐器与现代制作，
   当代也有人在演奏与录音。
+
+## 练习与入门
+
+古钢琴（clavichord）是「触键直接控制力度、音量极小、触键技术极细」的键盘乐器，入门核心是「手指控制力 + Bebung 后触颤音」。
+
+1. **触键直接控制力度。** 这是古钢琴与钢琴同侧、与大键琴相反的特点——按键力度直接决定音量。初学先练均匀的触键控制（每个音力度一致）。
+2. **触键技术极细。** 因为音量太小，任何不均匀都会被听出来，所以它被认为是训练手指控制力的好乐器。初学专门练手指的均匀与控制。
+3. **Bebbung（后触颤音）。** 按键后继续加压使音高微动，是古钢琴特有的表情技法。初学先练基本触键，再学 Bebung。
+4. **常见误区**：① 用大键琴的触键观念弹古钢琴——古钢琴触键直接控制力度，要练控制；② 忽视音量限制——古钢琴音量极小，适合私人演奏/教学/小型室内乐，不必追求传远；③ 一上来就练 Bebung——后触颤音是细技术，要先练稳基本触键。
+5. **自测标准**：触键力度均匀、每个音一致；手指控制力稳（不均匀听不出来）；能弹简单旋律不断。达到这三条，就可以练古钢琴私人演奏曲与教学曲了。
 
 ## 下一步
 
@@ -401,6 +412,26 @@ instrument replacement, two different explanations.**
 - "Like a harpsichord, it cannot control dynamics." The opposite: it can; the harpsichord cannot.
 - "You can only hear it in museums." Since the 20th century there are copies and modern instruments, and
   performers record on it today.
+
+## Practice and getting started
+
+The clavichord is a keyboard instrument where "touch directly controls dynamics, the volume is tiny and the
+touch technique extremely fine"; the beginner's core is "finger control and the Bebung".
+
+1. **Touch directly controls dynamics.** This is the clavichord's kinship with the piano and its opposite of
+   the harpsichord — key force directly decides volume. Drill even touch control first (consistent force on
+   every note).
+2. **The touch technique is extremely fine.** Because the volume is so small, any unevenness is heard, so it
+   is considered a good instrument for training finger control. Drill finger evenness and control specifically.
+3. **The Bebung.** Pressing further after the key sounds makes the pitch tremble slightly — a clavichord-
+   specific expressive technique. Drill basic touch first, then the Bebung.
+4. **Common pitfalls**: (1) using harpsichord touch ideas — the clavichord's touch directly controls dynamics
+   and needs control drilling; (2) ignoring the volume limit — the clavichord is tiny, suited to private
+   playing, teaching and small chamber music, not projection; (3) jumping to the Bebung at once — it is a fine
+   technique and waits until basic touch is steady.
+5. **Self-check**: even touch with consistent force on every note; steady finger control (unevenness inaudible);
+   a simple melody played without breaking. Meet these three and you can play clavichord private pieces and
+   teaching pieces.
 
 ## Next
 

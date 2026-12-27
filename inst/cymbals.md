@@ -26,10 +26,11 @@ instances:
   - groove-000002 | 另一段含闭合踩镲的鼓组演奏，可比较重复击打的力度与音符密度 | Another drum performance with closed hi-hat permits comparison of velocity and note density in repeated strokes
 sources:
   - 结构依通行制琴资料：多为**青铜合金**（如 B20）制成的圆形薄片，中心有隆起（bell），经手工锤打与车削成型
-  - 「铙钹属**体鸣**乐器 —— 合金材料本身整体振动，没有膜、没有空气柱」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「铙钹属**体鸣**乐器 —— 合金材料本身整体振动，没有膜、没有空气柱」依 Hornbostel–Sachs 分类
   - 「无固定音高，但不同尺寸与厚度有相对的音高感（小的偏高、大的偏低）」依乐器制作通识
   - 「常见形态：两片对击（对镲 / crash）、单面吊击（吊镲 / ride）、踩镲（hi-hat）」依通行打击乐惯例
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Cymbals · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

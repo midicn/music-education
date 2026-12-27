@@ -23,7 +23,8 @@ instances:
 sources:
   - Ted Gioia, The History of Jazz（Oxford University Press, 3rd ed., 2021），用于核对哈莱姆钢琴与跨步人物
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Stride，用于交叉核对织体与年代
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Stride%20Piano · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","A4","G4","E4","D4","C4","Eb4","E4","G4","C5"],"label":"右手切分，左手大跳","label_en":"A syncopated right hand over a leaping left","hint":"听右手重音避开拍点，想象左手每拍跨十度换位","hint_en":"Hear the right hand accent off the beat while the left leaps a tenth every beat"}
 ```
+
+## 延伸核对
+
+《跨步钢琴》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:syncopation]]、[[glossary:seventh-chord]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-003538、giantmidi-006251、giantmidi-010777、giantmidi-004937）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Stride is not faster ragtime. Ragtime is mostly written in strains, while stride
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "E4", "G4", "A4", "G4", "E4", "D4", "C4", "Eb4", "E4", "G4", "C5"], "label": "A syncopated right hand over a leaping left", "label_en": "A syncopated right hand over a leaping left", "hint": "听右手重音避开拍点，想象左手每拍跨十度换位", "hint_en": "Hear the right hand accent off the beat while the left leaps a tenth every beat"}
 ```
+
+## Verification notes
+
+For Stride Piano, its time coordinate is [[period:modern]]; further reading centres on [[glossary:syncopation]], [[glossary:seventh-chord]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-003538, giantmidi-006251, giantmidi-010777, giantmidi-004937) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

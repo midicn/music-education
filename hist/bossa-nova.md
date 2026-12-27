@@ -23,7 +23,8 @@ instances:
 sources:
   - Ruy Castro, Bossa Nova（Chicago Review Press, 2000），用于核对里约场景与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Bossa nova（Oxford University Press），用于交叉核对人物与曲目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bossa%20Nova · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ Jobim 写下大量核心曲目并把和声写得像印象派，João Gilberto �
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E3","B3","D4","G4","F#4","D4","B3","A3","G3","E3"],"label":"波萨诺瓦的吉他切分","label_en":"A bossa nova guitar syncopation","hint":"听低音与和弦音交错，像吉他一边走低音一边切分","hint_en":"Hear bass notes and chord tones interlock, the guitar walking and syncopating at once"}
 ```
+
+## 延伸核对
+
+《波萨诺瓦》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:ninth-chord]]展开；音色参照可对照[[instrument:classical-guitar]]、[[instrument:piano]]。条目附带的 4 条曲库参照（pdmx-000237、pdmx-002760、pdmx-002160、pdmx-000135）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Bossa nova is not simply slow samba, since its batida and harmony form their own
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E3","B3","D4","G4","F#4","D4","B3","A3","G3","E3"],"label":"A bossa nova guitar syncopation","hint":"Hear bass notes and chord tones interlock, the guitar walking and syncopating at once"}
 ```
+
+## Verification notes
+
+For Bossa Nova, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:ninth-chord]]; timbre references include [[instrument:classical-guitar]], [[instrument:piano]]. The 4 catalogue references (pdmx-000237, pdmx-002760, pdmx-002160, pdmx-000135) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

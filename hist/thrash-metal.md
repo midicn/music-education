@@ -22,7 +22,8 @@ instances:
 sources:
   - Joel McIver, Justice for All, The Truth About Metallica（Omnibus Press, 2004），用于核对湾区场景与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Thrash Metal，用于交叉核对风格特征
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Thrash%20Metal · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ Metallica 的 James Hetfield 把下拨 riff 变成标志，Slayer 的 Kerry King
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":168,"cycles":4,"label":"下拨的十六分 riff","label_en":"A downpicked sixteenth riff","hint":"每个音都要一样重，手腕放松但下拨方向不变","hint_en":"Every note carries the same weight, wrist loose but the stroke stays down"}
 ```
+
+## 延伸核对
+
+《鞭击金属》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:tempo]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 3 条曲库参照（groove-000695、groove-000342、groove-000240）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -67,4 +72,10 @@ The common claim is that thrash belongs to Britain, when the main scenes were in
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":168,"cycles":4,"label":"A downpicked sixteenth riff","hint":"Every note carries the same weight, wrist loose but the stroke stays down"}
 ```
+
+## Verification notes
+
+For Thrash Metal, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:tempo]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 3 catalogue references (groove-000695, groove-000342, groove-000240) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -6,6 +6,11 @@
       "intro": {"zh": "从想弄懂的问题开始，找到乐理、乐器、音乐史和词典里的具体内容。", "en": "Start with a question, then find a useful entry in theory, instruments, history or the glossary."},
       "sites": ["theo", "inst", "hist", "gloss"],
       "topics": [
+        {"id": "course", "title": {"zh": "系统课程 · 学音乐 32 课", "en": "Full course · 32 lessons"}, "description": {"zh": "五阶段 32 课：声音与读谱、乐理核心、音乐史与听赏、乐器与音色、制作与表达；每课带自绘示意图、练习与验收。", "en": "Five stages, 32 lessons: sound and notation, core theory, music history and listening, instruments and timbre, production and expression — each with original diagrams, practice and a check."}, "more": "home", "entries": [
+          {"site": "home", "slug": "course/course-index", "description": {"zh": "从零到专业：32 课总目录与学习路线。", "en": "From zero to pro: the 32-lesson index and study route."}},
+          {"site": "home", "slug": "course/course-l01-sound", "description": {"zh": "L1 声音是什么：振动、频率、音高与音色。", "en": "L1 What sound is: vibration, frequency, pitch and timbre."}},
+          {"site": "ai", "slug": "course-index", "description": {"zh": "另一条线：AI 做音乐 16 课（从工具选型到交付）。", "en": "The other track: 16 lessons on making music with AI, from tool choice to delivery."}}
+        ]},
         {"id": "start", "title": {"zh": "从零开始", "en": "Start learning"}, "description": {"zh": "先选方向，再安排练习。", "en": "Choose a direction and find a way to practise."}, "more": "home", "entries": [
           {"site": "home", "slug": "start/first-steps", "description": {"zh": "找到适合自己的起点。", "en": "Find a starting point that fits you."}},
           {"site": "home", "slug": "start/theory-or-instrument-first", "description": {"zh": "把乐理和演奏放在一起学。", "en": "Connect theory with playing."}},

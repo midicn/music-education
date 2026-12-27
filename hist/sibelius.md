@@ -22,7 +22,8 @@ instances:
 sources:
   - 西贝柳斯生平、芬兰民族觉醒与七部交响曲，参 The New Grove Dictionary of Music and Musicians 的 Sibelius 条目
   - 交响曲与音诗的听点参通行作品分析，实例均为钢琴缩编，说明由本站撰写
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sibelius · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D4","A4","F4","D4","C#4","D4","E4","F4"],"label":"西贝柳斯：从低音长出的旋律","label_en":"Sibelius: a melody grown from the bass","hint":"借弦乐合奏近似：先听低音站稳，再听上方声部一点点长出来。真实配器里圆号与木管会接力，寒冷感来自音色的空白，而不是音量。","hint_en":"A string ensemble stands in: hear the bass settle, then the upper voices grow note by note. In the real score horn and woodwind take over, and the cold comes from gaps in colour, not volume."}
 ```
+
+## 延伸核对
+
+《西贝柳斯》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:symphony]]、[[glossary:tone-poem]]展开；音色参照可对照[[instrument:violin]]。条目附带的 3 条曲库参照（aria-059509、aria-116449、aria-142214）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ He turned national epic into modern symphonic thought and shaped Nordic and Angl
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D4","A4","F4","D4","C#4","D4","E4","F4"],"label":"Sibelius: a melody grown from the bass","label_en":"Sibelius: a melody grown from the bass","hint":"A string ensemble stands in: hear the bass settle, then the upper voices grow note by note. In the real score horn and woodwind take over, and the cold comes from gaps in colour, not volume.","hint_en":"A string ensemble stands in: hear the bass settle, then the upper voices grow note by note. In the real score horn and woodwind take over, and the cold comes from gaps in colour, not volume."}
 ```
+
+## Verification notes
+
+For Sibelius, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:symphony]], [[glossary:tone-poem]]; timbre references include [[instrument:violin]]. The 3 catalogue references (aria-059509, aria-116449, aria-142214) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

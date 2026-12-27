@@ -33,8 +33,9 @@ sources:
  - **「synthesizer」一词的来历（词源彩蛋）** —— 「**1929 年法国人 Coupleux 与 Givelet 推出电子振荡型自动运行乐器……非官方名称缩短为 Coupleux-Givelet 合成器——这是第一次将乐器称为『合成器』**」；「**该术语于 1956 年随 RCA Mark I 问世被正式引入**」； **RCA Mark I：「12 个音叉组成双声部声音生成系统，由电磁方式激发；由纸带信息控制——可以实现连续的音高、音量、音色与包络自动化，但自发演奏不可能」**（**programmable 而不可 play**——对照 Moog 的现场可奏）
  - **模块化的衰退与复兴（时间线）** —— 「**1979 年复音预置合成器洪流**（Prophet-5 · Jupiter-4）——**第一代模块化的黄金时代落幕**」；「**1983 年 MIDI 到来，模块化退入地下**——学术工作室、实验作曲家与忠实的地下社群」；「**2010s：Eurorack 复兴**（Make Noise · Mutable Instruments 等）」依专题类资料
  - **标准的确立** —— 「**Moog 的设计为合成器行业确立了多项标准：1V/octave CV 控制、连接与同步多组件的脉冲触发信号**」（与 voltage-control 条呼应：**1V/oct 与 GATE 从此成为行业方言**）
- - 「合成器属**电鸣**（Electrophone · 电子振荡 + 电压控制）」依 Hornbostel–Sachs 分类
-updated: 2026-10-04
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「合成器属**电鸣**（Electrophone · 电子振荡 + 电压控制）」依 Hornbostel–Sachs 分类
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Moog%20modular%20synthesizer · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -23,7 +23,8 @@ instances:
 sources:
   - 李斯特生平、魏玛时期、交响诗与钢琴作品，参 The New Grove Dictionary of Music and Musicians, "Liszt"
   - 《音乐会练习曲》S.144/S.145 的听点，参通行李斯特研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Liszt · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","E5","G5","C6"],"label":"李斯特：一台钢琴像一支乐队","label_en":"Liszt: one piano like an orchestra","hint":"借钢琴近似：听音型从低到高铺开、踏板把声音连成一片。李斯特的炫技是为了制造乐队的重量与光影。","hint_en":"A piano stands in: listen to the figure spreading from low to high, the pedal joining the sound. Liszt's virtuosity aims at orchestral weight and light."}
 ```
+
+## 延伸核对
+
+《李斯特》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:tone-poem]]、[[glossary:prelude]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-000483、atepp-000488、atepp-000492）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ After Liszt, the piano recital became a standalone stage form (he was the first 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","E5","G5","C6"],"label":"Liszt: one piano like an orchestra","label_en":"Liszt: one piano like an orchestra","hint":"A piano stands in: listen to the figure spreading from low to high, the pedal joining the sound. Liszt's virtuosity aims at orchestral weight and light.","hint_en":"A piano stands in: listen to the figure spreading from low to high, the pedal joining the sound. Liszt's virtuosity aims at orchestral weight and light."}
 ```
+
+## Verification notes
+
+For Liszt, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:tone-poem]], [[glossary:prelude]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-000483, atepp-000488, atepp-000492) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

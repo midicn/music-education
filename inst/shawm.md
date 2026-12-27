@@ -26,10 +26,11 @@ instances:
   - pdmx-002065 | 为竖笛与长笛而作的协奏曲 —— 巴洛克木管的写法，与文艺复兴肖姆管的用法形成对照
 sources:
   - 结构依通行制琴资料：**圆锥管身**（整木挖成或分节），顶端插**双簧哨片**（常置于一个**哨座/簧仓**中），末端为宽喇叭口；**基本无键**
-  - 「肖姆管属**气鸣**乐器，双簧驱动，圆锥管」依 Hornbostel–Sachs 分类 —— 与双簧管同族
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「肖姆管属**气鸣**乐器，双簧驱动，圆锥管」依 Hornbostel–Sachs 分类 —— 与双簧管同族
   - 「音域约 C4–D6，视形制而定」依通行乐器资料
-  - 「管径较粗、哨片较大，故音量远大于现代双簧管，是户外与仪典场合的常用乐器」依乐器史与声学通识
-updated: 2026-09-26
+  - https://www.acs.psu.edu/drussell/Demos.html · 「管径较粗、哨片较大，故音量远大于现代双簧管，是户外与仪典场合的常用乐器」依乐器史与声学通识
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Shawm · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -201,6 +202,16 @@ updated: 2026-09-26
   这与"[[instrument:recorder|竖笛]] vs [[instrument:flute|长笛]]"的关系类似。
 - "它已经灭绝。" 古乐运动让它复活；地中海地区的民间双簧管乐器（如 dulzaina）
   也被认为是它民间支系的延续。
+
+## 练习与入门
+
+肖姆管是「大哨片、无键交叉指法、唇部控制要求高」的文艺复兴双簧木管，入门核心是「唇部支撑 + 叉指 + 循环呼吸」。
+
+1. **唇部支撑要求高。** 肖姆管的大哨片需要更强的唇部支撑，高音尤其困难。初学先练中音区长音，找到稳定口型与唇部支撑。
+2. **无键→交叉指法。** 半音靠「叉指」得到（中间漏一个孔），音色会略闷——这是所有无键木管的共同问题。初学先练基本音阶指法，再练叉指半音。
+3. **循环呼吸常见。** 此类乐器常需持续外声部，循环呼吸很常见。这是进阶技法，要在基本发音稳后才碰。
+4. **常见误区**：① 用现代双簧管口型吹肖姆——大哨片要更强唇部支撑；② 忽视叉指——半音靠叉指，不按就不全；③ 一上来就练循环呼吸——要在基本发音与音阶稳后才碰。
+5. **自测标准**：中音区长音唇部支撑稳、音不抖；基本音阶指法干净（含叉指半音）；能吹简单乐句不断气。达到这三条，就可以练肖姆管声部与成套合奏了。
 
 ## 下一步
 
@@ -380,6 +391,25 @@ the design goal changed.**
   [[instrument:recorder|recorder]] relates to the [[instrument:flute|flute]].
 - "It is extinct." The early-music movement revived it, and Mediterranean folk double reeds (such as the
   dulzaina) are regarded as continuations of its folk branches.
+
+## Practice and getting started
+
+The shawm is a Renaissance double-reed woodwind with "a large reed, keyless cross-fingerings and high lip
+demands"; the beginner's core is "lip support, cross-fingerings and circular breathing".
+
+1. **Lip support is demanding.** The shawm's large reed needs stronger lip support, especially in the high
+   register. Drill middle-register long tones first to find a stable embouchure and lip support.
+2. **Keyless means cross-fingerings.** Semitones come from "forked fingerings" (leaving one middle hole open),
+   with a slightly muted tone — a shared problem of all keyless woodwinds. Drill basic scale fingerings first,
+   then forked semitones.
+3. **Circular breathing is common.** Such instruments often need a sustained outer part, so circular breathing
+   is common. It is advanced and waits until basic tone is steady.
+4. **Common pitfalls**: (1) using a modern oboe embouchure — the large reed needs stronger lip support;
+   (2) ignoring cross-fingerings — semitones need them; (3) jumping to circular breathing at once — it waits
+   until basic tone and scales are steady.
+5. **Self-check**: steady lip support on middle-register long tones with no wobble; clean basic scale
+   fingerings (including forked semitones); a simple phrase played without breaking breath. Meet these three
+   and you can play shawm parts and ensemble sets.
 
 ## Next
 

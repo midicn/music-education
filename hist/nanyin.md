@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Fujian%20Nanyin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["D4","F4","G4","A4","C5","A4","G4","F4"],"label":"南音琵琶的骨干音（筝近似）","label_en":"Nanyin lute skeleton (koto approximation)","hint":"听骨干音的落点与句尾的长音，再想洞箫和二弦怎样在空隙里加花。拨弦给不出南音的唱腔与横抱琵琶的指法。","hint_en":"Hear where the skeletal notes land and the long note at the close, then imagine the flute and fiddle filling the gaps. Plucked strings cannot give the vocal style or the lute's held position."}
 ```
+
+## 延伸核对
+
+《福建南音》延伸对照围绕[[glossary:gongchepu]]、[[glossary:qupai]]展开；音色参照可对照[[instrument:pipa]]、[[instrument:xiao]]。条目附带的 3 条曲库参照（essen-000799、essen-000064、essen-000473）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Nanyin is often taken for Fujian folk song, or confused with southern opera and 
 ```audiolab
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["D4","F4","G4","A4","C5","A4","G4","F4"],"label":"Nanyin lute skeleton (koto approximation)","label_en":"Nanyin lute skeleton (koto approximation)","hint":"Hear where the skeletal notes land and the long note at the close, then imagine the flute and fiddle filling the gaps. Plucked strings cannot give the vocal style or the lute's held position.","hint_en":"Hear where the skeletal notes land and the long note at the close, then imagine the flute and fiddle filling the gaps. Plucked strings cannot give the vocal style or the lute's held position."}
 ```
+
+## Verification notes
+
+For Fujian Nanyin, further reading centres on [[glossary:gongchepu]], [[glossary:qupai]]; timbre references include [[instrument:pipa]], [[instrument:xiao]]. The 3 catalogue references (essen-000799, essen-000064, essen-000473) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

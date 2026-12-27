@@ -26,11 +26,12 @@ instances:
   - pdmx-002697 | 维多利亚的复调圣咏《Pange lingua》—— 几条声部同时进行；手摇风琴用一件乐器就把"持续支撑层 + 上方旋律"同时做出来
 sources:
   - 结构依通行乐器资料：**摇柄 → 涂松香的木轮 → 摩擦琴弦**；琴弦分两组，**持续低音弦**（drone）永远发声，**旋律弦**由键盘的**推键**顶住弦、改变有效弦长来取音
-  - 「手摇风琴属**弦鸣**乐器」依 Hornbostel–Sachs 分类 —— **发声体是弦**，与[[instrument:portative-organ|便携管风琴]]的**空气柱**不同
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「手摇风琴属**弦鸣**乐器」依 Hornbostel–Sachs 分类 —— **发声体是弦**，与[[instrument:portative-organ|便携管风琴]]的**空气柱**不同
   - 「音域约 G3–G5，视形制而不同」依通行乐器资料
   - 「只要轮子在转，弦就没有不响的时刻 → 没有真正的休止与断音」依乐器结构与演奏通识
   - 「中世纪与文艺复兴时期常见于舞曲与宗教场合；近代在法国中部等地的民间音乐中延续，20 世纪被民谣复兴运动重新带红」依乐器史
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hurdy-Gurdy · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

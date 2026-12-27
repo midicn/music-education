@@ -24,7 +24,8 @@ instances:
 sources:
   - 阿瓜多生平、马德里与巴黎经历及两部教程，参 The New Grove Dictionary of Music and Musicians, "Aguado, Dionisio"
   - 十九世纪吉他的构造改良与教学法，参通行阿瓜多研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Dionisio%20Aguado · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E3","B3","E4","G4","F4","E4","B3","A3","G3","E3"],"label":"阿瓜多：固定低音上的旋律","label_en":"Aguado: a melody over a steady bass","hint":"借古典吉他近似：听低音像脚步一样稳定，旋律在上面自由呼吸。真正的练习曲还会要求消音与换把。","hint_en":"A nylon-string guitar stands in: hear the bass steady as footsteps while the melody breathes above. The real studies also ask for damping and shifts."}
 ```
+
+## 延伸核对
+
+《阿瓜多》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:etude]]展开；音色参照可对照[[instrument:classical-guitar]]。条目附带的 5 条曲库参照（mutopia-000005、mutopia-000015、mutopia-000023、mutopia-000030、mutopia-000031）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ Aguado and Sor together defined nineteenth-century guitar teaching; his methods 
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Guitar (nylon)", "synth": "plucked", "phrase": ["E3", "B3", "E4", "G4", "F4", "E4", "B3", "A3", "G3", "E3"], "label": "Aguado: a melody over a steady bass", "label_en": "Aguado: a melody over a steady bass", "hint": "借古典吉他近似：听低音像脚步一样稳定，旋律在上面自由呼吸。真正的练习曲还会要求消音与换把。", "hint_en": "A nylon-string guitar stands in: hear the bass steady as footsteps while the melody breathes above. The real studies also ask for damping and shifts."}
 ```
+
+## Verification notes
+
+For Dionisio Aguado, its time coordinate is [[period:classical]]; further reading centres on [[glossary:etude]]; timbre references include [[instrument:classical-guitar]]. The 5 catalogue references (mutopia-000005, mutopia-000015, mutopia-000023, mutopia-000030, mutopia-000031) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

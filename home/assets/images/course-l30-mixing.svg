@@ -1,0 +1,27 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="混音四件事：平衡均衡动态空间与顺序">
+<text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#374151">混音四件事：顺序对了才不白修</text>
+<rect x="40" y="56" width="160" height="80" rx="12" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="120" y="80" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">① 平衡</text>
+<text x="120" y="100" text-anchor="middle" font-size="11" fill="#4B5563">各轨音量比例</text>
+<text x="120" y="118" text-anchor="middle" font-size="11" fill="#4B5563">90% 难听是平衡问题</text>
+<path d="M200 96 L230 96" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="230" y="56" width="160" height="80" rx="12" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="2"/>
+<text x="310" y="80" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">② 均衡 EQ</text>
+<text x="310" y="100" text-anchor="middle" font-size="11" fill="#4B5563">切冲突频率 · 提亮增暖</text>
+<text x="310" y="118" text-anchor="middle" font-size="11" fill="#4B5563">清理 + 塑形</text>
+<path d="M390 96 L420 96" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="420" y="56" width="160" height="80" rx="12" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="2"/>
+<text x="500" y="80" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">③ 动态（压缩）</text>
+<text x="500" y="100" text-anchor="middle" font-size="11" fill="#4B5563">太响压下去</text>
+<text x="500" y="118" text-anchor="middle" font-size="11" fill="#4B5563">太轻提上来 · 整体稳</text>
+<path d="M580 96 L610 96" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="610" y="56" width="120" height="80" rx="12" fill="#FFF3D6" stroke="#FFD166" stroke-width="2"/>
+<text x="670" y="80" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">④ 空间</text>
+<text x="670" y="100" text-anchor="middle" font-size="11" fill="#4B5563">混响/延迟</text>
+<text x="670" y="118" text-anchor="middle" font-size="11" fill="#4B5563">干声进"房间"</text>
+<text x="380" y="170" text-anchor="middle" font-size="14" font-weight="700" fill="#374151">顺序：先平衡 → 再均衡 → 再动态 → 再空间</text>
+<text x="380" y="196" text-anchor="middle" font-size="12" fill="#6B7280">平衡没对就 EQ 是白调 · 动态没控就加混响是糊上浇油</text>
+<text x="60" y="238" font-size="13" font-weight="700" fill="#374151">听混音想：什么推前（主唱）· 什么糊了（频率冲突/混响过量）· 空间感（干/湿）</text>
+<text x="60" y="264" font-size="12" fill="#6B7280">误区：一上来加混响 · EQ 乱切（要有理由）· 响度当质量（全压死的响最难听）</text>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="#9CA3AF"/></marker></defs>
+</svg>

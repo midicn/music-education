@@ -22,7 +22,8 @@ instances:
 sources:
   - 《战地新歌》— 1972年起编印的歌曲集，曲目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Songs%20of%20the%20Cultural%20Revolution · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["G4","G4","A4","C5","D5","C5","A4","G4","E4","G4","A4","C5","A4","G4"],"label":"文革颂歌的铜管骨架（小号近似）","label_en":"The brass frame of a praise song, trumpet approximation","hint":"小号代替铜管齐奏，听不到高音喇叭与群众齐唱；颂歌常用五声加大调式收束。","hint_en":"A trumpet stands in for brass unison, without the loudspeakers and massed voices. Praise songs often close with a pentatonic major cadence."}
 ```
+
+## 延伸核对
+
+《文革时期歌曲》延伸对照围绕[[glossary:strophic-form]]展开；音色参照可对照[[instrument:trumpet]]、[[instrument:snare-drum]]。条目附带的 4 条曲库参照（essen-000278、chinafolk-001700、chinafolk-004356、norbeck-001109）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ The usual mistake is to reduce the period to quotation songs. They were one stra
 ```audiolab
 {"type": "instrument", "gm": "Trumpet", "synth": "brass", "phrase": ["G4", "G4", "A4", "C5", "D5", "C5", "A4", "G4", "E4", "G4", "A4", "C5", "A4", "G4"], "label": "The brass frame of a praise song, trumpet approximation", "label_en": "The brass frame of a praise song, trumpet approximation", "hint": "A trumpet stands in for brass unison, without the loudspeakers and massed voices. Praise songs often close with a pentatonic major cadence.", "hint_en": "A trumpet stands in for brass unison, without the loudspeakers and massed voices. Praise songs often close with a pentatonic major cadence."}
 ```
+
+## Verification notes
+
+For Songs of the Cultural Revolution, further reading centres on [[glossary:strophic-form]]; timbre references include [[instrument:trumpet]], [[instrument:snare-drum]]. The 4 catalogue references (essen-000278, chinafolk-001700, chinafolk-004356, norbeck-001109) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

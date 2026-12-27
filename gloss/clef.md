@@ -17,7 +17,8 @@ links:
   - "[[glossary:key-signature]]"
 sources:
   - 三类谱号的定位与用法，参 The New Grove Dictionary of Music and Musicians, "Clef"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Clef · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

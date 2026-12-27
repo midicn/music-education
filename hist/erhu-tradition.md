@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Erhu%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ## 常见误解
 
 常见误解是二胡只能拉悲曲，或把它当成小提琴的低配。二胡的曲目有欢快的《赛马》《良宵》，也有大型协奏曲；无指板与夹弓构造带来独特滑音，不是西方提琴的替代品。阿炳也不是只凭天赋，他的演奏有清楚的师承与街头经验。
+
+## 延伸核对
+
+《二胡传统》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:qiyun]]展开；音色参照可对照[[instrument:erhu]]、[[instrument:jinghu]]。条目附带的 3 条曲库参照（essen-000461、essen-009701、chinafolk-003376）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Hear whether the long bow stays steady, then the depth of vibrato and the direct
 ## Common misunderstandings
 
 The erhu is often thought to be only for sad tunes, or a cut-price violin. Its repertory includes the cheerful Horse Racing and A Happy Night as well as large concertos; its fretless neck and interlocked bow produce slides a Western violin cannot copy. Abing was not merely gifted: his playing rested on clear lineage and years on the street.
+
+## Verification notes
+
+For The Erhu Tradition, its time coordinate is [[period:modern]]; further reading centres on [[glossary:qiyun]]; timbre references include [[instrument:erhu]], [[instrument:jinghu]]. The 3 catalogue references (essen-000461, essen-009701, chinafolk-003376) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

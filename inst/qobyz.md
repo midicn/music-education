@@ -27,10 +27,11 @@ instances:
  - chinafolk-008742 | 《马头调》 —— 「马头」：库布兹的**琴头常常雕成马头**，而它的弦与弓**都是马鬃**——**一件用马鬃做的乐器，顶着一颗马头**；此处借用这首江南小调的曲牌名，不作乐器指认，但这个巧合恰好说中了它（C3 · 仅限学习研究；曲库无库布兹语料，取这首以「马头」为名的民歌作形制同源参照）
  - chinafolk-006577 | 《请你答应我俩配成双》 —— 「一唱一和」：卡拉卡尔帕克的 **jyrau（说唱艺人）用库布兹伴奏史诗**——唱段与旋律线齐奏，说话人不唱时由琴接住旋律；这首吉林小调正是「一人一琴一唱一和」的体裁参照（C3 · 仅限学习研究；曲库无库布兹语料，取这首对唱民歌作体裁同源参照）
 sources:
- - 库布兹史（Wikipedia Kobyz + UNESCO 人类非物质文化遗产代表作名录 2025 年乌兹别克斯坦申报条目 · 编号 02329 + Encyclopaedia Iranica 与俄语系突厥乐器文献 + 哈萨克与卡拉卡尔帕克民间音乐研究 + 乌兹别克斯坦国家民族乐器博物馆藏品说明 + 英文乐器数据库条目）—— **主线：两匹马**——**一件由马鬃做成、雕着马头、用来模仿马蹄声的琴**： **马鬃同时是它的弦、它的弓、也是它模仿的对象**——**整部图鉴里最集中的一次「一种材料贯穿一件乐器的全部」**（对照竖琴：木与弦两种材料；对照小提琴：木与羊肠或钢弦）。 **名称**：哈萨克语 **qobyz / kobyz**；巴什基尔语 **qumıź**；鞑靼语 **qylqubız / qubız**； **吉尔吉斯语 kyl kyyak（кыл кыяк）——「kyl」＝马鬃**， **这是整部图鉴里最老实的一次「名字即材料」**（对照「名字史」系列：名字与文献停在最典型的样子上的同族，但这里名字记的是**材料**不是数量）。 **形制**：**整块木头挖制**（吉尔吉斯版多用**杏木**），**通常长 60–70 厘米**；**共鸣腔蒙山羊皮**（有的版本底面也蒙皮）； **一根手柄从琴身中穿出、末端像一根尖杆（spike）**——**演奏时竖直夹在两膝之间，像大提琴一样**；**两根弦**（一根主旋律 ＋ 一根共鸣/持续音），**弦与弓都用马鬃制成**；**许多琴头雕成马头**； **弦不是按在指板上的，是用指甲掐在琴杆上（squeezed against the handle）**——**所以音高是连续的、可滑动的**； **弓也短，传统上绷马鬃**。 **历史与制度**：**突厥古老的弓弦乐器**，流行于**哈萨克 · 卡拉卡尔帕克 · 巴什基尔 · 鞑靼**； **传统上是萨满（shaman）与民间治疗者（baksı / bahsı）持有的神圣乐器**——**传说它能驱邪、治病、甚至驱走死亡**； **乌兹别克 2025 年列入 UNESCO 人类非物质文化遗产代表作名录（编号 02329）**； **苏联时期（1930 年代）为了建民族管弦乐团，库布兹被改成四根金属弦的新版本、变得接近小提琴**（能演奏小提琴文献里最难的作品）—— **「为了进音乐厅而被改造」的其他条目标本**（对照 auto-tune 的算法先于效果 · 桑图尔被调式限制住 · 库布兹被乐团编制改造）； **但两弦的老式今天仍在乡村与民间被珍视**。 **音乐角色**： **哈萨克的 küi —— 短小的标题性器乐**（instrumental narration）， **常刻意模仿鸟鸣与马蹄**——**「purposeful imitation of sounds such as bird calls or horse hooves」**； **卡拉卡尔帕克的 jyrau（说唱艺人）用它伴奏史诗与 dastan**：**在唱段与旋律线齐奏、用反复拉同一个音托住人声的持续音、说话人不唱时由它接旋律**； **jyrau 那种沙哑的嗓音，现代被解释为「在模仿库布兹自己的声音」**（历史上那被关联于萨满 practices）—— **「人的嗓子在模仿琴」——整部图鉴里最漂亮的一次「乐器反过来塑造人声」**； **鞑靼**：**卡赞汗国（1552）灭亡前兴盛，18 世纪末仍在托钵僧（dervish）中保存**。 **HS**：**弦鸣 · 擦弦 · 尖杆琴**（321.311 尖杆碗形鲁特琴）。
+ - https://en.wikipedia.org/wiki/Special:Search?search=The%20kobyz · 库布兹史（Wikipedia Kobyz + UNESCO 人类非物质文化遗产代表作名录 2025 年乌兹别克斯坦申报条目 · 编号 02329 + Encyclopaedia Iranica 与俄语系突厥乐器文献 + 哈萨克与卡拉卡尔帕克民间音乐研究 + 乌兹别克斯坦国家民族乐器博物馆藏品说明 + 英文乐器数据库条目）—— **主线：两匹马**——**一件由马鬃做成、雕着马头、用来模仿马蹄声的琴**： **马鬃同时是它的弦、它的弓、也是它模仿的对象**——**整部图鉴里最集中的一次「一种材料贯穿一件乐器的全部」**（对照竖琴：木与弦两种材料；对照小提琴：木与羊肠或钢弦）。 **名称**：哈萨克语 **qobyz / kobyz**；巴什基尔语 **qumıź**；鞑靼语 **qylqubız / qubız**； **吉尔吉斯语 kyl kyyak（кыл кыяк）——「kyl」＝马鬃**， **这是整部图鉴里最老实的一次「名字即材料」**（对照「名字史」系列：名字与文献停在最典型的样子上的同族，但这里名字记的是**材料**不是数量）。 **形制**：**整块木头挖制**（吉尔吉斯版多用**杏木**），**通常长 60–70 厘米**；**共鸣腔蒙山羊皮**（有的版本底面也蒙皮）； **一根手柄从琴身中穿出、末端像一根尖杆（spike）**——**演奏时竖直夹在两膝之间，像大提琴一样**；**两根弦**（一根主旋律 ＋ 一根共鸣/持续音），**弦与弓都用马鬃制成**；**许多琴头雕成马头**； **弦不是按在指板上的，是用指甲掐在琴杆上（squeezed against the handle）**——**所以音高是连续的、可滑动的**； **弓也短，传统上绷马鬃**。 **历史与制度**：**突厥古老的弓弦乐器**，流行于**哈萨克 · 卡拉卡尔帕克 · 巴什基尔 · 鞑靼**； **传统上是萨满（shaman）与民间治疗者（baksı / bahsı）持有的神圣乐器**——**传说它能驱邪、治病、甚至驱走死亡**； **乌兹别克 2025 年列入 UNESCO 人类非物质文化遗产代表作名录（编号 02329）**； **苏联时期（1930 年代）为了建民族管弦乐团，库布兹被改成四根金属弦的新版本、变得接近小提琴**（能演奏小提琴文献里最难的作品）—— **「为了进音乐厅而被改造」的其他条目标本**（对照 auto-tune 的算法先于效果 · 桑图尔被调式限制住 · 库布兹被乐团编制改造）； **但两弦的老式今天仍在乡村与民间被珍视**。 **音乐角色**： **哈萨克的 küi —— 短小的标题性器乐**（instrumental narration）， **常刻意模仿鸟鸣与马蹄**——**「purposeful imitation of sounds such as bird calls or horse hooves」**； **卡拉卡尔帕克的 jyrau（说唱艺人）用它伴奏史诗与 dastan**：**在唱段与旋律线齐奏、用反复拉同一个音托住人声的持续音、说话人不唱时由它接旋律**； **jyrau 那种沙哑的嗓音，现代被解释为「在模仿库布兹自己的声音」**（历史上那被关联于萨满 practices）—— **「人的嗓子在模仿琴」——整部图鉴里最漂亮的一次「乐器反过来塑造人声」**； **鞑靼**：**卡赞汗国（1552）灭亡前兴盛，18 世纪末仍在托钵僧（dervish）中保存**。 **HS**：**弦鸣 · 擦弦 · 尖杆琴**（321.311 尖杆碗形鲁特琴）。
  - 对照线 ——**rebab（拉巴卜）**： **同是尖杆弓弦，一蒙皮一整木，一被小提琴淘汰一被体制改造**——拉巴卜的共鸣箱是**一整张羊皮或羊皮纸**、1–3 根弦、**在阿拉伯世界被小提琴逐步取代**；库布兹是**整块木头挖制**、两根马鬃弦、**在苏联时期被改造成四弦小提琴式的乐团乐器**； **一个被市场淘汰，一个被体制改造——「消失」与「变形」是两种完全不同的结局**。**erhu（二胡）与 yehu（椰胡）**： **中国尖杆琴族**——同为**杆贯穿琴身、蒙皮共鸣、竖持**，但**二胡有指板、库布兹没有**；**matouqin（马头琴）**： **同一个「马头」在两件乐器上的意义完全不同**——马头琴的马头是**形制的标记**，库布兹的马头是**被模仿的对象**；**bowed-family（拉弦乐器弓法与韵味）**： **中国拉弦族分「弓在弦内」与「弓在弦外」两派，库布兹的短弓绷马鬃是又一种配置**。**violin（小提琴）与 cello（大提琴）**： **库布兹的「改造目标」与「大提琴的姿势」**——**1930 年代那把四弦金属弦的库布兹是照着小提琴改的，而它的原始姿势却像大提琴**；**dombra（冬不拉）与 dutar（都塔尔）**： **哈萨克与中亚的拨弦邻居**—— **同样是两弦，一边是拨弦一边是擦弦**；**santur-persian（波斯桑图尔）**： **同为「乐器被某种体系约束」的标本**—— **桑图尔被调式限制住（换调必须换琴），库布兹被乐团编制改造**。
  - 这一条只写两弦的老式与 1930 年代改造式两个阶段，四弦金属弦版与蒙古相关变体不在这一条展开
-updated: 2026-10-21
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20kobyz · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -127,6 +128,16 @@ updated: 2026-10-21
 ```range
 {"range":"D3–D5","common":"A3–C5","caption":"库布兹的「音域」（两弦 · 无指板 · 掐弦定音高 · 示意）","caption_en":"The kobyz 「range」 (two strings, no fingerboard, pitch squeezed against the handle, schematic)","note":"库布兹属擦弦弦鸣乐器（弦鸣 · 擦弦 · 尖杆琴）。形制：整块木头挖制（吉尔吉斯版多用杏木），通常长六十至七十厘米；共鸣腔蒙山羊皮，有的版本底面也蒙皮；一根手柄从琴身中穿出、末端像一根尖杆，演奏时竖直夹在两膝之间，像大提琴一样；两根弦，一根主旋律、一根共鸣持续音，弦与弓都用马鬃制成；许多琴头雕成马头。⚠️ 未见公开的实测音域记载，本图按两弦无指板的常见幅度取约两个八度示意，不代表实测值，常用区取中段。 这条音域的成因与别的弓弦乐器不同： 它没有指板，弦不是按在指板上，而是用指甲掐在琴杆上——所以音高是连续的、可滑动的，能按出来的位置也就没有台阶可数，只有连续的一根线。 作为对照，中国的二胡有指板，音高落在品格与把位上；同一件琴的另一个身份—— 苏联 1930 年代那把为民族管弦乐团改造出来的库布兹被加上了四根金属弦、变成了接近小提琴的东西，能演奏小提琴文献里最难的作品—— 同一个名字下，两弦的窄与四弦的宽，是两种完全不同的活法。记谱即实音。","note_en":"The kobyz is a bowed chordophone (chordophone · bowed · spike fiddle). Form: carved in one piece of wood (apricot in the Kyrgyz version), usually sixty to seventy centimetres long; the sound chamber is covered with goatskin, and in some versions the back is skinned as well; a handle runs through the body and ends in a spike, and the instrument is held upright between the knees like a cello; two strings, one for the melody and one for resonance and drone, both made of horsehair, as is the bow, which is short; many pegboxes are carved as horse heads. ⚠️ No published measurement of its compass was found, so the figure takes about two octaves, the usual span of a two-stringed fretless instrument, as a schematic and not as a measured value; the middle is taken as the usual working register. The reason for this compass is unlike that of any other bowed string: it has no fingerboard, and the string is not stopped on a board but squeezed against the handle with the fingernail — so the pitch is continuous and sliding, and the positions available are not a ladder of steps but one unbroken line. For comparison, the Chinese erhu has a fingerboard and its pitches fall on frets and positions; and the kobyz's other identity — the four-string metal version made for the Soviet national orchestras in the 1930s, which came close to a violin and could play the hardest pieces in the violin literature — under one name, the narrowness of two strings and the breadth of four are two entirely different ways of living. Written equals sounding."}
 ```
+
+## 练习与入门
+
+科布孜（qobyz/kobyz）是「两弦、马鬃弓、萨满传统」的中亚拉弦乐器，入门核心是「马鬃弓法 + 两弦音准 + 传统认知」。
+
+1. **马鬃弓法。** 科布孜用马鬃弓（弓毛在两根弦之间），音头与连奏靠弓速与压力。初学先练空弦长音（弓速均匀、音不抖）。
+2. **两弦音准。** 科布孜常两弦（传统皮弦、改革版金属弦）、无指板，音准靠耳朵与手指记忆。初学先练常用把位音准。
+3. **传统认知。** 传统上它握在萨满与民间治疗者手里（传说能驱邪治病），1930 年代被改成四根金属弦进音乐厅。初学先认清自己学的是传统版还是改革版。
+4. **常见误区**：① 用现代小提琴的持琴方式套科布孜——它的姿势由「一根杆决定」，与传统不同；② 忽视两弦音准——无指板，音准全靠耳朵；③ 一上来就练改革版难曲——传统版与改革版岗位不同，要先练稳基本。
+5. **自测标准**：马鬃弓法空弦长音平稳；两弦常用把位音准可靠；认清传统版/改革版。达到这三条，就可以练简单科布孜曲与伴奏声部了。
 
 ## 神圣的，被改造的，又被列名的
 
@@ -236,6 +247,26 @@ Two strings, one melody and one drone. In a jyrau's epic the drone holds the voi
 ```range
 {"range":"D3–D5","common":"A3–C5","caption":"库布兹的「音域」（两弦 · 无指板 · 掐弦定音高 · 示意）","caption_en":"The kobyz 「range」 (two strings, no fingerboard, pitch squeezed against the handle, schematic)","note":"库布兹属擦弦弦鸣乐器（弦鸣 · 擦弦 · 尖杆琴）。形制：整块木头挖制（吉尔吉斯版多用杏木），通常长六十至七十厘米；共鸣腔蒙山羊皮，有的版本底面也蒙皮；一根手柄从琴身中穿出、末端像一根尖杆，演奏时竖直夹在两膝之间，像大提琴一样；两根弦，一根主旋律、一根共鸣持续音，弦与弓都用马鬃制成；许多琴头雕成马头。⚠️ 未见公开的实测音域记载，本图按两弦无指板的常见幅度取约两个八度示意，不代表实测值，常用区取中段。 这条音域的成因与别的弓弦乐器不同： 它没有指板，弦不是按在指板上，而是用指甲掐在琴杆上——所以音高是连续的、可滑动的，能按出来的位置也就没有台阶可数，只有连续的一根线。 作为对照，中国的二胡有指板，音高落在品格与把位上；同一件琴的另一个身份—— 苏联 1930 年代那把为民族管弦乐团改造出来的库布兹被加上了四根金属弦、变成了接近小提琴的东西，能演奏小提琴文献里最难的作品—— 同一个名字下，两弦的窄与四弦的宽，是两种完全不同的活法。记谱即实音。","note_en":"The kobyz is a bowed chordophone (chordophone · bowed · spike fiddle). Form: carved in one piece of wood (apricot in the Kyrgyz version), usually sixty to seventy centimetres long; the sound chamber is covered with goatskin, and in some versions the back is skinned as well; a handle runs through the body and ends in a spike, and the instrument is held upright between the knees like a cello; two strings, one for the melody and one for resonance and drone, both made of horsehair, as is the bow, which is short; many pegboxes are carved as horse heads. ⚠️ No published measurement of its compass was found, so the figure takes about two octaves, the usual span of a two-stringed fretless instrument, as a schematic and not as a measured value; the middle is taken as the usual working register. The reason for this compass is unlike that of any other bowed string: it has no fingerboard, and the string is not stopped on a board but squeezed against the handle with the fingernail — so the pitch is continuous and sliding, and the positions available are not a ladder of steps but one unbroken line. For comparison, the Chinese erhu has a fingerboard and its pitches fall on frets and positions; and the kobyz's other identity — the four-string metal version made for the Soviet national orchestras in the 1930s, which came close to a violin and could play the hardest pieces in the violin literature — under one name, the narrowness of two strings and the breadth of four are two entirely different ways of living. Written equals sounding."}
 ```
+
+## Practice and getting started
+
+The qobyz (kobyz) is a Central Asian bowed instrument of "two strings, a horsehair bow and a shaman tradition";
+the beginner's core is "horsehair bowing, two-string intonation and tradition awareness".
+
+1. **Horsehair bowing.** The qobyz uses a horsehair bow (hair between the two strings), with attack and legato
+   from bow speed and pressure. Drill open-string long tones first (even speed, no wobble).
+2. **Two-string intonation.** The qobyz often has two strings (traditional hide, reform metal), fretless, so
+   intonation is by ear and finger memory. Drill common-position intonation first.
+3. **Tradition awareness.** Traditionally it is held by shamans and folk healers (said to ward off evil and
+   cure), rebuilt in the 1930s into four metal strings for the concert hall. Know whether you are learning the
+   traditional or reform version first.
+4. **Common pitfalls**: (1) using a modern violin's holding — the qobyz's posture is set by "one rod",
+   differing from tradition; (2) ignoring two-string intonation — fretless, so intonation is all by ear;
+   (3) jumping to reform-version difficult pieces at once — the traditional and reform versions hold different
+   roles, so steady the basics first.
+5. **Self-check**: steady bowing on open-string long tones; reliable intonation in common two-string positions;
+   the traditional or reform version known. Meet these three and you can play simple qobyz pieces and
+   accompaniment parts.
 
 ## Sacred, rebuilt, inscribed
 

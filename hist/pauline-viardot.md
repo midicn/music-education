@@ -23,7 +23,8 @@ instances:
 sources:
   - 维亚尔多生平、巴黎与巴登巴登沙龙及歌曲编号，参 The New Grove Dictionary of Music and Musicians, "Viardot, Pauline"
   - 十九世纪法国艺术歌曲与女作曲家处境的背景，参通行维亚尔多研究；实例 why 为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pauline%20Viardot · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["E4","F4","G4","A4","G4","F4","E4","D4","E4","G4","B4","E4"],"label":"维亚尔多的歌——旋律跟着法语走","label_en":"Viardot's song: melody following the French line","hint":"借合成人声近似，听乐句的呼吸与重音。真正的版本是女声加钢琴，钢琴会在句尾接话。","hint_en":"A synthesised voice stands in: hear the breath and the accents of the phrase. The real version is a woman's voice with piano, the piano answering at the ends of lines."}
 ```
+
+## 延伸核对
+
+《维亚尔多》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:chanson]]、[[glossary:coloratura]]展开。条目附带的 4 条曲库参照（openscore-000593、openscore-001216、openscore-001095、openscore-001115）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Viardot's compositions were long hidden behind her fame as a singer and have ret
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["E4","F4","G4","A4","G4","F4","E4","D4","E4","G4","B4","E4"],"label":"Viardot's song: melody following the French line","label_en":"Viardot's song: melody following the French line","hint":"A synthesised voice stands in: hear the breath and the accents of the phrase. The real version is a woman's voice with piano, the piano answering at the ends of lines.","hint_en":"A synthesised voice stands in: hear the breath and the accents of the phrase. The real version is a woman's voice with piano, the piano answering at the ends of lines."}
 ```
+
+## Verification notes
+
+For Pauline Viardot, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:chanson]], [[glossary:coloratura]]. The 4 catalogue references (openscore-000593, openscore-001216, openscore-001095, openscore-001115) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

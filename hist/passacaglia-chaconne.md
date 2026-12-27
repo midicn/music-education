@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Passacaglia.
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2 (Oxford University Press, 2005).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Passacaglia%20and%20Chaconne · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["C3","G3","C3","E3","F3","C3","G3","C3"],"label":"固定低音","label_en":"A ground bass","hint":"听低音每次回到同一个落点，上方声部却一次比一次厚","hint_en":"Hear the bass return to the same point while the upper parts thicken"}
 ```
+
+## 延伸核对
+
+《帕萨卡利亚与恰空》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:passacaglia]]、[[glossary:chaconne]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（pdmx-000869、aria-083995、giantmidi-005763、giantmidi-000014）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ The names are often confused, but the passacaglia leans on a bass theme and the 
 ```audiolab
 {"type": "instrument", "gm": "Church Organ", "synth": "blown", "phrase": ["C3", "G3", "C3", "E3", "F3", "C3", "G3", "C3"], "label": "A ground bass", "label_en": "A ground bass", "hint": "听低音每次回到同一个落点，上方声部却一次比一次厚", "hint_en": "Hear the bass return to the same point while the upper parts thicken"}
 ```
+
+## Verification notes
+
+For Passacaglia and Chaconne, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:passacaglia]], [[glossary:chaconne]]; timbre references include [[instrument:organ]]. The 4 catalogue references (pdmx-000869, aria-083995, giantmidi-005763, giantmidi-000014) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

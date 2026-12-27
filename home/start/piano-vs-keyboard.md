@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用键盘乐器选购经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Acoustic%20Piano%2C%20Digital%20Piano%20or%20Keyboard%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -65,7 +66,16 @@ updated: 2026-09-28
 - 了解这件乐器本身：[[instrument:piano|钢琴]]。
 - 键盘家族的另一支：[[instrument:organ|管风琴]]——同一个键盘，另一种哲学。
 - 键盘为什么是学乐理的理想工具：从 [[concept:major-scale|大调音阶]] 看起。
-:::
+
+## 继续系统学习
+
+围绕「钢琴、电钢还是键盘」这个起步问题，下面按由浅入深列出课程；若想把“三件东西对应三种需求——先问需求，再问品牌”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 22 课 · 弦乐](../../course/course-l22-strings/)
+- [第 23 课 · 键盘](../../course/course-l23-keys/)
+- [第 29 课 · DAW 入门](../../course/course-l29-daw/)
+
+
 
 ::: en
 "Piano or keyboard?" The answer depends first on **which thing you actually want**. The names sit close together; the design goals do not.
@@ -107,4 +117,13 @@ A keyboard's layout is itself a theory diagram: neighbouring keys sit one semito
 - Meet the instrument itself: [[instrument:piano|Piano]].
 - The keyboard family's other branch: [[instrument:organ|Organ]] — same keys, another philosophy.
 - Why keyboards are ideal for learning theory: start from the [[concept:major-scale|Major Scale]].
-:::
+
+## Continue with the course
+
+For the starting question “Acoustic Piano, Digital Piano or Keyboard?”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Three things, three needs — ask about the need before the brand
+
+- [Lesson 22 · Strings](../../course/course-l22-strings/)
+- [Lesson 23 · Keyboards](../../course/course-l23-keys/)
+- [Lesson 29 · DAW Introduction](../../course/course-l29-daw/)
+
+

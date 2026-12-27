@@ -43,8 +43,9 @@ sources:
   - 通识性产业概述，综合公开产业结构资料整理，不涉及具体公司或合同数据
 
   - 涉及的曲目均标注来源与许可档位，可在线试听
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Music%20Industry%20Map%20%E2%80%94%20Where%20the%20Money%20Comes%20From · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 
-updated: 2026-09-28
+updated: 2026-12-18
 
 ---
 

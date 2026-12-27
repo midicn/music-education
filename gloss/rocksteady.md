@@ -17,7 +17,8 @@ links:
   - "[[glossary:dub]]"
 sources:
   - rocksteady 的过渡位置与音乐特征，参 The New Grove Dictionary of Music and Musicians, "Rocksteady"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Rocksteady · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

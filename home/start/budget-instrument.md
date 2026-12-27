@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用乐器消费经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=What%20Instrument%20Does%20My%20Budget%20Buy%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,7 +54,17 @@ updated: 2026-11-02
 ```
 
 这段旋律用于观察重复音和跳进；它不是所有乐器的统一入门标准。对照 [[instrument:ukulele|尤克里里]]、[[instrument:harmonica|口琴]]或自己感兴趣的乐器，确认音域、指法与教材，再安排预算。
-:::
+
+## 继续系统学习
+
+围绕「买什么乐器：按预算分级」这个起步问题，下面按由浅入深列出课程；若想把“预算不是「买不买得起」，是「怎么分配」”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 22 课 · 弦乐](../../course/course-l22-strings/)
+- [第 23 课 · 键盘](../../course/course-l23-keys/)
+- [第 24 课 · 木管铜管](../../course/course-l24-winds/)
+- [第 25 课 · 打击乐](../../course/course-l25-percussion/)
+
+
 
 ::: en
 Budget for the conditions needed to practise, not just the instrument's sticker price. List what you already have, what must be added and the recurring costs before comparing purchase, rental or borrowing.
@@ -83,4 +94,14 @@ Choose a short piece or concrete playing goal, then ask a teacher whether the eq
 ```
 
 This melody illustrates repeated notes and leaps; it is not a universal first lesson for every instrument. Compare the [[instrument:ukulele|Ukulele]], [[instrument:harmonica|Harmonica]] or your preferred instrument's range, fingering and learning resources before allocating a budget.
-:::
+
+## Continue with the course
+
+For the starting question “What Instrument Does My Budget Buy?”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward The question is not affordability but allocation
+
+- [Lesson 22 · Strings](../../course/course-l22-strings/)
+- [Lesson 23 · Keyboards](../../course/course-l23-keys/)
+- [Lesson 24 · Winds and Brass](../../course/course-l24-winds/)
+- [Lesson 25 · Percussion](../../course/course-l25-percussion/)
+
+

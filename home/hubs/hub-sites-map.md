@@ -13,7 +13,8 @@ alias: [站点地图, 站点一览, 站点总览, site map]
 order: 307
 sources:
   - 分站职责依据统一站点注册表与当前发布页面整理（2026-11-02）
-updated: "2026-11-03"
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Site%20and%20Content%20Guide · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Symphony no. 3 (Eroica)".
   - Lewis Lockwood, Beethoven, The Music and the Life (W. W. Norton).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Eroica%20Premiere · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,9 @@ updated: 2026-10-28
 
 这条转折属于 [[period:classical]]；体裁见 [[glossary:symphony]] 与 [[glossary:sonata-form]]，乐器见 [[instrument:timpani]]。
 
+## 延伸核对
+
+《《英雄交响曲》首演》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:symphony]]、[[glossary:sonata-form]]展开；音色参照可对照[[instrument:timpani]]。条目附带的 3 条曲库参照（mutopia-000497、mutopia-000514、pdmx-000435）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,5 +80,10 @@ Begin with the first movement of the Fifth, where a short heroic motive is broke
 ## Read next
 
 This turn belongs to [[period:classical]]; see [[glossary:symphony]] and [[glossary:sonata-form]], and [[instrument:timpani]].
+
+## Verification notes
+
+For The Eroica Premiere, its time coordinate is [[period:classical]]; further reading centres on [[glossary:symphony]], [[glossary:sonata-form]]; timbre references include [[instrument:timpani]]. The 3 catalogue references (mutopia-000497, mutopia-000514, pdmx-000435) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

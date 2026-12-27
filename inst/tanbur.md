@@ -30,7 +30,8 @@ sources:
  - **音域与音色**：「音域 g—g²，有两个八度」；「音域宽广，音色**清脆**，富有浓郁的民族风格」；「**音量较小，但音色清亮 · 柔美**」；「适于演奏**热情奔放 · 节奏鲜明**的民间音乐」依辞书与乐器资料
  - **演奏家**：当代著名维吾尔族弹布尔演奏家有**于三江 · 加米** · **阿不力孜汗 · 庥木提** · **黑牙斯丁 · 把拉提** · **库尔班江 · 吾买尔**等依乐器资料
  - 「弹布尔属于八音中的**丝**」依通行资料
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tanbur · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -204,6 +205,16 @@ updated: 2026-09-28
 | **都塔尔** | 木面板 | 两弦（名字即"两弦"） | 弹布尔最常见的二重奏搭档；**同一名号家族** |
 | **冬不拉** | 木面板 | 两弦 | 哈萨克族的同族乐器 |
 | [[instrument:pipa\|琵琶]] | 木面板 | 四弦，每弦皆可弹 | 对照：中原弹拨没有"专职伴奏弦" |
+
+## 练习与入门
+
+坦bur（tanbur）是「长颈、单一旋律弦、专职伴奏」的中亚弹拨乐器，入门核心是「长颈把位 + 单一旋律线 + 伴奏功能」。
+
+1. **长颈把位。** 坦bur 琴颈很长，左手在长颈上按弦的把位跨度大。初学先练长颈把位的音准与手型。
+2. **单一旋律线。** 它常只有一根（或一组）旋律弦可弹，其他弦是持续音/伴奏弦。初学先练单一旋律线的清晰演奏。
+3. **伴奏功能。** 坦bur 常作歌舞伴奏（专职伴奏弦持续响）。初学先练在持续音背景上走旋律线。
+4. **常见误区**：① 用短颈弹拨乐器（如琵琶）的把位感套坦bur——长颈把位跨度大得多；② 忽视伴奏功能——坦bur 常作伴奏，要练在持续音上走旋律；③ 一上来就练复杂装饰——装饰要在基本旋律线稳后才碰。
+5. **自测标准**：长颈把位音准可靠；单一旋律线清晰；能在持续音上走旋律伴奏。达到这三条，就可以跟坦bur 歌舞伴奏任务了。
 
 ## 下一步
 
@@ -384,6 +395,25 @@ Three cues:
 | **Dutar** | wooden board | two strings (the name says so) | the tanbur's commonest duet partner; same name family |
 | **Dombra** | wooden board | two strings | the Kazakh relative |
 | [[instrument:pipa\|Pipa]] | wooden board | four, all playable | contrast: no strings kept solely to accompany |
+
+## Practice and getting started
+
+The tanbur is a Central Asian plucked instrument with "a long neck, a single melodic string and a dedicated
+accompanying role"; the beginner's core is "long-neck positions, a single melodic line and the accompaniment
+role".
+
+1. **Long-neck positions.** The tanbur's neck is long, so the left hand's stopping span is wide. Drill
+   long-neck position intonation and hand shape first.
+2. **A single melodic line.** It often has only one (or one group of) playable melodic string(s), the rest
+   being drone/accompanying strings. Drill clear playing of a single melodic line first.
+3. **Accompanying role.** The tanbur often accompanies song and dance (dedicated drone strings sounding
+   continuously). Drill walking the melodic line over a drone background first.
+4. **Common pitfalls**: (1) using short-neck plucked positions (like the pipa) — the long neck spans far
+   more; (2) ignoring the accompanying role — the tanbur often accompanies, so drill the melody over a drone;
+   (3) jumping to complex ornamentation at once — ornaments wait until the basic melodic line is steady.
+5. **Self-check**: reliable long-neck position intonation; a clear single melodic line; a melodic line walked
+   over a drone for accompaniment. Meet these three and you can take tanbur song-and-dance accompaniment
+   tasks.
 
 ## Next
 

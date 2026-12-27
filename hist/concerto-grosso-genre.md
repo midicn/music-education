@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Concerto grosso".
   - Richard Taruskin, The Oxford History of Western Music, vol. 2.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Concerto%20Grosso · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D4","F4","A4","D5","A4","F4","D4","A3","D4","F4","E4","D4"],"label":"全奏主题与独奏组回应","label_en":"Tutti theme and concertino answer","hint":"前段想象全奏齐声，后段声部变薄，像小组接过去","hint_en":"Hear the full band first, then the thinner group taking over"}
 ```
+
+## 延伸核对
+
+《大协奏曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:concerto-grosso]]、[[glossary:concerto]]展开；音色参照可对照[[instrument:violin]]。条目附带的 4 条曲库参照（pdmx-000582、pdmx-002664、pdmx-000550、pdmx-002054）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ A concerto grosso is not a large concerto, nor a soloist against an orchestra. T
 ```audiolab
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["D4", "F4", "A4", "D5", "A4", "F4", "D4", "A3", "D4", "F4", "E4", "D4"], "label": "Tutti theme and concertino answer", "label_en": "Tutti theme and concertino answer", "hint": "前段想象全奏齐声，后段声部变薄，像小组接过去", "hint_en": "Hear the full band first, then the thinner group taking over"}
 ```
+
+## Verification notes
+
+For Concerto Grosso, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:concerto-grosso]], [[glossary:concerto]]; timbre references include [[instrument:violin]]. The 4 catalogue references (pdmx-000582, pdmx-002664, pdmx-000550, pdmx-002054) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

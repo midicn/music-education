@@ -17,7 +17,8 @@ links:
   - "[[instrument:violin]]"
 sources:
   - portamento 与 glissando 的区别，参 The New Grove Dictionary of Music and Musicians, "Portamento"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Portamento · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

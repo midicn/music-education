@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用二手乐器交易经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=How%20to%20Shop%20for%20a%20Used%20Instrument · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -68,7 +69,17 @@ updated: 2026-09-28
 - 二手市场最主流的品类之一：[[instrument:classical-guitar|古典吉他]]。
 - 弦乐器很值得淘：[[instrument:violin|小提琴]] 的状态怎么读。
 - 音准的基准线是什么：[[concept:concert-pitch|标准音高]]。
-:::
+
+## 继续系统学习
+
+围绕「二手乐器怎么挑」这个起步问题，下面按由浅入深列出课程；若想把“便宜要靠一张检查清单兑现——外行也能做的六个动作”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 22 课 · 弦乐](../../course/course-l22-strings/)
+- [第 23 课 · 键盘](../../course/course-l23-keys/)
+- [第 24 课 · 木管铜管](../../course/course-l24-winds/)
+- [第 25 课 · 打击乐](../../course/course-l25-percussion/)
+
+
 
 ::: en
 Musical instruments are one of the most normal second-hand categories: **they hold value well, many owners upgrade within a year or two, and older instruments are often underpriced**. But "cheap" does not automatically become "a good deal" — a checklist does that.
@@ -113,4 +124,14 @@ Intonation can be checked by ear: a good perfect fifth sounds clean — two note
 - One of the most common second-hand categories: the [[instrument:classical-guitar|classical guitar]].
 - Strings are worth the hunt: how to read the condition of a [[instrument:violin|violin]].
 - What "in tune" is measured against: [[concept:concert-pitch|Concert Pitch]].
-:::
+
+## Continue with the course
+
+For the starting question “How to Shop for a Used Instrument”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward The savings are real if you bring a checklist — six moves anyone can make
+
+- [Lesson 22 · Strings](../../course/course-l22-strings/)
+- [Lesson 23 · Keyboards](../../course/course-l23-keys/)
+- [Lesson 24 · Winds and Brass](../../course/course-l24-winds/)
+- [Lesson 25 · Percussion](../../course/course-l25-percussion/)
+
+

@@ -22,11 +22,21 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 减字谱条目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry China.
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Jianzipu%20and%20Guqin%20Tablature · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 西方的五线谱告诉你音有多高、有多长，古琴的减字谱告诉你用哪根弦、按哪个徽位、用哪个手指。两种谱记录的不是同一件事，减字谱记的是动作。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 唐代，八世纪前后，长安与洛阳一带。 |
+| 发生了什么 | 减字谱把一句指法说明拆成几个部件，上半写左手指法，下半写弦号，旁注徽位，右边写右手的弹法，几个部件拼成一个方块字。 |
+| 改变了什么 | 琴曲可以跨朝代保存，一千多年前的指法今天仍能读出来，这是减字谱最大的功劳。 |
+| 听这个转折 | 曲库里没有古琴录音，这里用三首民歌听减字谱要面对的声音世界。 |
 
 ## 时间与地点
 
@@ -52,10 +62,22 @@ updated: 2026-10-30
 
 这条转折的乐器见[[instrument:guqin]]，术语见[[glossary:jianzipu]]与[[glossary:dapu]]，可对照[[glossary:gongchepu]]。
 
+## 延伸核对
+
+《减字谱与古琴的指法记谱》延伸对照围绕[[glossary:jianzipu]]、[[glossary:dapu]]、[[glossary:gongchepu]]展开；音色参照可对照[[instrument:guqin]]。条目附带的 3 条曲库参照（essen-000191、essen-000517、essen-009701）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 Staff notation tells you how high and how long. Guqin jianzipu tells you which string, which position marker and which finger. The two scripts do not record the same thing; jianzipu records an action.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | China in the Tang dynasty, around the eighth century, in the region of Chang'an and Luoyang. |
+| What happened | Jianzipu breaks a fingering instruction into parts. |
+| What changed | Qin music could survive across dynasties, and fingering written a thousand years ago can still be read, which is the notation's great achievement. |
+| Listen for the turn | The catalogue holds no guqin recording, so these three folk melodies stand in for the sound world the notation had to handle. |
 
 ## Time and place
 
@@ -80,5 +102,10 @@ The catalogue holds no guqin recording, so these three folk melodies stand in fo
 ## Related entries
 
 The instrument is [[instrument:guqin]]; see [[glossary:jianzipu]] and [[glossary:dapu]], and compare [[glossary:gongchepu]].
+
+## Verification notes
+
+For Jianzipu and Guqin Tablature, further reading centres on [[glossary:jianzipu]], [[glossary:dapu]], [[glossary:gongchepu]]; timbre references include [[instrument:guqin]]. The 3 catalogue references (essen-000191, essen-000517, essen-009701) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

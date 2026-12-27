@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 评书条目核对，未引用
   - 《中国曲艺音乐集成》编辑委员会编，中国曲艺音乐集成（中国 ISBN 中心）— 表演形式与书目核对，未引用
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pingshu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ## 常被误会的地方
 
 常见误解是把评书与苏州评弹混为一谈，或以为评书只是照本念故事。评弹有琵琶三弦与唱腔，评书全靠说；评书也不背原文，而是在骨架上现挂，靠书扣子与人物口吻抓人。书馆、茶馆与庙会是它的老场所，收音机是后来的事；短段也叫一回，并非都讲几个月。评书的书目多从史书与小说来，说书人却要按自己的路子重排，谁先出场、哪一段留扣，都有定规，同一部书不同人说，味道差别很大。
+
+## 延伸核对
+
+《评书》延伸对照围绕[[glossary:banyan]]展开；音色参照可对照[[instrument:woodblock]]。条目附带的 4 条曲库参照（chinafolk-000099、chinafolk-004644、chinafolk-003078、chinafolk-010277）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Begin with Beijing Huyan Qing da lei, a Hujia story common in pingshu; note wher
 ## What is often mistaken
 
 Pingshu is often confused with Suzhou pingtan, or assumed to be recitation from a book. Pingtan has pipa, sanxian and singing; pingshu is all speech. Nor is it memorised text, but improvisation on a frame, held by hooks and the voices of characters.
+
+## Verification notes
+
+For Pingshu, further reading centres on [[glossary:banyan]]; timbre references include [[instrument:woodblock]]. The 4 catalogue references (chinafolk-000099, chinafolk-004644, chinafolk-003078, chinafolk-010277) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

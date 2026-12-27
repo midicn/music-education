@@ -21,7 +21,8 @@ instances:
 sources:
   - 斯克里亚宾生平、莫斯科音乐学院经历与作品编号，参 The New Grove Dictionary of Music and Musicians, "Scriabin, Alexander"
   - 神秘和弦与《普罗米修斯》的色彩键盘构想，参通行斯克里亚宾研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Alexander%20Scriabin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","F#4","B4","E5","A#4","D#4","G#4","C#5"],"label":"斯克里亚宾的神秘和弦：四度叠起来","label_en":"Scriabin's mystic chord: stacked fourths","hint":"借钢琴近似：听四度叠置的和弦既不亮也不暗，像悬着。真正的晚期奏鸣曲还会用颤音把它推得更高。","hint_en":"A piano stands in: hear a chord of stacked fourths that is neither bright nor dark, simply suspended. The late sonatas push it higher with trills."}
 ```
+
+## 延伸核对
+
+《斯克里亚宾》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:chromaticism]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-000011、atepp-000094、atepp-000110）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ Scriabin's harmonic experiments influenced the Russian avant-garde, Messiaen and
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","F#4","B4","E5","A#4","D#4","G#4","C#5"],"label":"Scriabin's mystic chord: stacked fourths","label_en":"Scriabin's mystic chord: stacked fourths","hint":"A piano stands in: hear a chord of stacked fourths that is neither bright nor dark, simply suspended. The late sonatas push it higher with trills.","hint_en":"A piano stands in: hear a chord of stacked fourths that is neither bright nor dark, simply suspended. The late sonatas push it higher with trills."}
 ```
+
+## Verification notes
+
+For Alexander Scriabin, its time coordinate is [[period:modern]]; further reading centres on [[glossary:chromaticism]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-000011, atepp-000094, atepp-000110) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Copyright".
   - Ronan Deazley, On the Origin of the Right to Copy (Hart, 2004).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Statute%20of%20Anne%2C%201710 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于[[period:baroque]]，连接[[glossary:music-copyright]]、[[glossary:public-domain]]与[[glossary:music-publisher]]。
+
+## 延伸核对
+
+《安妮法令1710》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:music-copyright]]、[[glossary:public-domain]]、[[glossary:music-publisher]]展开。条目附带的 3 条曲库参照（pdmx-001329、pdmx-002017、pdmx-000625）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ These three works circulated through eighteenth-century publishing. Begin with H
 ## Read next
 
 This turn belongs to [[period:baroque]] and connects [[glossary:music-copyright]], [[glossary:public-domain]] and [[glossary:music-publisher]].
+
+## Verification notes
+
+For The Statute of Anne, 1710, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:music-copyright]], [[glossary:public-domain]], [[glossary:music-publisher]]. The 3 catalogue references (pdmx-001329, pdmx-002017, pdmx-000625) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

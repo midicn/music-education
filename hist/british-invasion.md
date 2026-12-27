@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry British Invasion（Oxford University Press），用于核对年代与风格范围
   - Ian Inglis, The Beatles, Popular Music and Society（Macmillan, 2000），用于核对英国乐队与美国市场的关系
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=British%20Invasion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q e e q","bpm":132,"cycles":4,"label":"节拍组的短句","label_en":"A beat group's short phrase","hint":"强拍落在地上，弱拍留给拍手与和声","hint_en":"The strong beats hit the floor; the weak ones belong to claps and harmony"}
 ```
+
+## 延伸核对
+
+《英伦入侵》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:beat]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 4 条曲库参照（groove-000483、groove-000506、groove-000006、groove-000060）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ It was not one style, since Merseybeat and London R&B differed sharply. Nor was 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q e e q","bpm":132,"cycles":4,"label":"A beat group's short phrase","hint":"Strong beats hit the floor; weak ones belong to claps and harmony"}
 ```
+
+## Verification notes
+
+For British Invasion, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:beat]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 4 catalogue references (groove-000483, groove-000506, groove-000006, groove-000060) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

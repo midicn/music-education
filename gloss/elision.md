@@ -16,7 +16,8 @@ links:
   - "[[glossary:period]]"
 sources:
   - 叠接的定义、句界共用与在乐句结构中的用法，参 The New Grove Dictionary of Music and Musicians, "Elision"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Elision · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

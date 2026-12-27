@@ -16,7 +16,8 @@ links:
   - "[[glossary:opera]]"
 sources:
   - 进行曲的步伐节拍、曲式与在艺术音乐中的用法，参 The New Grove Dictionary of Music and Musicians, "March"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=March · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -28,6 +29,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** A functional genre shaped by the pace of walking, with clear accents and square phrases.
+
+**Common confusion:** A march is not limited to duple metre: 2/4 and 4/4 are common, but 6/8 also occurs; the point is a walking pulse and clear accents.
+
 **A march** is a functional genre: its beat fits the pace of walking, usually in 2/4 or 4/4, with clear accents and square phrases, often scored with drums and wind band. It serves armies, ceremonies, parades, weddings and funerals, and the occasion decides its tempo and character.
 
 The typical shape is a binary or ternary form with an introduction; the trio often moves to the subdominant before the opening returns. Marches also enter art music — the funeral march in Beethoven's Third Symphony, Chopin's Funeral March, Elgar's Pomp and Circumstance — and operatic or symphonic marches often carry irony or mourning.

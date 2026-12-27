@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Concerto, 用于核对独奏协奏曲的形成
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2, 用于核对回归段与奏鸣曲式的结合
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Solo%20Concerto · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Oboe","synth":"reed","phrase":["A4","C5","E5","D5","C5","B4","A4","G#4"],"label":"全奏主题与独奏加花","label_en":"Tutti theme and solo decoration","hint":"先听主题原样，再想象独奏把它加花后交回乐队，乐队每次回来都一模一样","hint_en":"Hear the theme plain, then imagine the solo decorating it before handing it back, the orchestra returning unchanged each time"}
 ```
+
+## 延伸核对
+
+《独奏协奏曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:concerto]]、[[glossary:sonata-form]]展开；音色参照可对照[[instrument:oboe]]。条目附带的 4 条曲库参照（pdmx-002754、pdmx-002012、pdmx-001271、pdmx-002839）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ A solo concerto is not an orchestra accompanying a soloist, since the orchestral
 ```audiolab
 {"type": "instrument", "gm": "Oboe", "synth": "reed", "phrase": ["A4", "C5", "E5", "D5", "C5", "B4", "A4", "G#4"], "label": "Tutti theme and solo decoration", "label_en": "Tutti theme and solo decoration", "hint": "先听主题原样，再想象独奏把它加花后交回乐队，乐队每次回来都一模一样", "hint_en": "Hear the theme plain, then imagine the solo decorating it before handing it back, the orchestra returning unchanged each time"}
 ```
+
+## Verification notes
+
+For Solo Concerto, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:concerto]], [[glossary:sonata-form]]; timbre references include [[instrument:oboe]]. The 4 catalogue references (pdmx-002754, pdmx-002012, pdmx-001271, pdmx-002839) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

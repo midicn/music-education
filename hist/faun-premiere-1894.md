@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Prélude à l'après-midi d'un faune".
   - François Lesure, Claude Debussy (Harvard University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Afternoon%20of%20a%20Faun · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,9 @@ updated: 2026-10-28
 
 这条转折属于 [[period:impressionist]]；音色见 [[glossary:timbre]]，体裁见 [[glossary:prelude]]，乐器见 [[instrument:flute]]。
 
+## 延伸核对
+
+《《牧神午后》首演》时间坐标落在[[period:impressionist]]；延伸对照围绕[[glossary:timbre]]、[[glossary:prelude]]展开；音色参照可对照[[instrument:flute]]。条目附带的 3 条曲库参照（atepp-000127、atepp-000195、giantmidi-008742）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,5 +80,10 @@ Begin with Pagodes from Estampes, where pentatonic scales and parallel chords tu
 ## Read next
 
 This turn belongs to [[period:impressionist]]; see [[glossary:timbre]] and [[glossary:prelude]], and [[instrument:flute]].
+
+## Verification notes
+
+For The Afternoon of a Faun, its time coordinate is [[period:impressionist]]; further reading centres on [[glossary:timbre]], [[glossary:prelude]]; timbre references include [[instrument:flute]]. The 3 catalogue references (atepp-000127, atepp-000195, giantmidi-008742) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

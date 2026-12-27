@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 乐部与乐律条目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20on%20the%20Silk%20Road · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 常见误解
 
 常见误解是把丝路音乐当成一条路线上的单一风格。它是多段、多民族、数百年的往来；也不是单向输出，中原同样在吸收与改造。
+
+## 延伸核对
+
+《丝路音乐交流》延伸对照围绕[[glossary:gongdiao]]展开；音色参照可对照[[instrument:pipa]]、[[instrument:konghou]]。条目附带的 3 条曲库参照（essen-009668、essen-000432、essen-000436）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Listen to the hand-drum pattern and the modal colour of the melody, then to the 
 ## Common misunderstandings
 
 Silk Road music is often imagined as one style along one route. It is a traffic of many segments, peoples and centuries. Nor did it run one way; the Central Plains absorbed and transformed as much as it sent out.
+
+## Verification notes
+
+For Music on the Silk Road, further reading centres on [[glossary:gongdiao]]; timbre references include [[instrument:pipa]], [[instrument:konghou]]. The 3 catalogue references (essen-009668, essen-000432, essen-000436) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

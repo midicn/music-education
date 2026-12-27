@@ -21,7 +21,8 @@ instances:
 sources:
   - 贾凫西《木皮散人鼓词》— 明末鼓词文本核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Guci%2C%20Drum-Song%20Storytelling · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"T s s s T s s s T s s s T s s s","bpm":72,"label":"鼓词的书板与鼓套（示意）","label_en":"The book board and drum pattern of guci, schematic","hint":"鼓板先起，三弦跟腔；真实鼓词还有慢板、快板、垛板的变化。","hint_en":"Drum and clapper lead, the sanxian follows. Real guci also changes between slow, fast and piled boards."}
 ```
+
+## 延伸核对
+
+《鼓词》延伸对照围绕[[glossary:banqiangti]]展开；音色参照可对照[[instrument:bangu]]、[[instrument:sanxian]]。条目附带的 3 条曲库参照（chinafolk-005533、chinafolk-007654、chinafolk-000325）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ The common assumption is that all guci uses a drum. Daoqing uses a fish-drum, Li
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "T s s s T s s s T s s s T s s s", "bpm": 72, "label": "The book board and drum pattern of guci, schematic", "label_en": "The book board and drum pattern of guci, schematic", "hint": "Drum and clapper lead, the sanxian follows. Real guci also changes between slow, fast and piled boards.", "hint_en": "Drum and clapper lead, the sanxian follows. Real guci also changes between slow, fast and piled boards."}
 ```
+
+## Verification notes
+
+For Guci, Drum-Song Storytelling, further reading centres on [[glossary:banqiangti]]; timbre references include [[instrument:bangu]], [[instrument:sanxian]]. The 3 catalogue references (chinafolk-005533, chinafolk-007654, chinafolk-000325) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

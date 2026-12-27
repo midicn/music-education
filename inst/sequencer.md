@@ -35,8 +35,9 @@ sources:
  - **演奏中的音序器（三个活技巧）** —— 「**为避免无限重复序列的单调，先锋电子音乐人如 Tangerine Dream 的 Chris Franke 与 Michael Hoenig 会在演奏中实时操作这些开关——从序列中加入与丢掉音符和节拍**」；「**音高排可以被 patch 到两只以上按音程调音的振荡器，振荡器一次一个地混进混出**」（Phaedra · Rubycon · Ricochet · Encore · **Hoenig《Departure from the Northern Wasteland》**）；「**同步两台音序器并分别操作它们，可以立起**Steve Reich 式**的旋转复节奏相位图样**」； **Klaus Schulze 的移调法**：「**音序器的输出电压可以加到键盘控制器的输出电压上——后者用来现场移调整条序列**」（《Timewind》的 Bayreuth Return ·《Moondawn》的 Floating）
  - **ARP 1050：序列化音频（不只电压）** —— 「**ARP 2500 常配 1050 Mix-Sequencer——不同于只产生电压的当代音序器，**1050 也能序列化音频信号——**序列的每一步可以来自完全不同的声源**」；「**8 个位置可以顺序运行或拆成两个独立的四步音序器**；它那**垂直一列 8 个白色方形按钮会亮起指示活动步**」依专题类资料
  - **TR-808 的编程范式（1980 · 详见鼓机条）** —— 「**步进编程：用户在 16 步网格上一次一步输入图样，点按按钮放置声音 · 图样链接：最多 32 个图样链成歌 · accent track：一条独立的力度音序轨道 · 独立输出**」→ **「808 的步进输入工作流成了鼓编程的模板」**
- - 「音序器属**电鸣**（Electrophone · 电压序列发生器）」依 Hornbostel–Sachs 分类
-updated: 2026-10-04
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「音序器属**电鸣**（Electrophone · 电压序列发生器）」依 Hornbostel–Sachs 分类
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20sequencer · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

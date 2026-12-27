@@ -16,7 +16,8 @@ links:
   - "[[glossary:xipi]]"
 sources:
   - 摇板紧打慢唱、唱腔自由而板鼓紧催的形态与戏剧用途，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Yaoban%20%28Shaking%20Metre%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

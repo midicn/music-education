@@ -21,7 +21,8 @@ instances:
 sources:
   - 格什温生平、百老汇经历与作品目录，参 The New Grove Dictionary of Music and Musicians, "Gershwin, George"
   - 《蓝色狂想曲》与爵士时代音乐背景，参通行格什温研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=George%20Gershwin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","F4","D4","B3","G3","E3"],"label":"格什温的蓝调：三音压低一点","label_en":"Gershwin's blues: the third pressed down","hint":"借钢琴近似：听大三和弦里的三音被压低，味道立刻变了。真正的《蓝色狂想曲》还会把重音挪到弱拍。","hint_en":"A piano stands in: hear the third of the major chord pressed down, and the colour changes at once. The real Rhapsody in Blue also shifts the accent off the beat."}
 ```
+
+## 延伸核对
+
+《格什温》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-004931、giantmidi-004937、giantmidi-004940）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -78,4 +83,10 @@ After Gershwin, American composers no longer had to choose between European trad
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","F4","D4","B3","G3","E3"],"label":"Gershwin's blues: the third pressed down","label_en":"Gershwin's blues: the third pressed down","hint":"A piano stands in: hear the third of the major chord pressed down, and the colour changes at once. The real Rhapsody in Blue also shifts the accent off the beat.","hint_en":"A piano stands in: hear the third of the major chord pressed down, and the colour changes at once. The real Rhapsody in Blue also shifts the accent off the beat."}
 ```
+
+## Verification notes
+
+For George Gershwin, its time coordinate is [[period:modern]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-004931, giantmidi-004937, giantmidi-004940) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

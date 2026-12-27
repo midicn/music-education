@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Opera".
   - Richard Taruskin, The Oxford History of Western Music, vol. 2.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["A4","B4","C5","D5","E5","F5","E5","D5","C5","B4","A4"],"label":"咏叹调的华彩上行","label_en":"A rising flourish in an aria","hint":"听旋律一路向上，像人物把情绪推到台前","hint_en":"Hear the line climb, as if a character stepped forward"}
 ```
+
+## 延伸核对
+
+《歌剧》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:opera]]、[[glossary:aria]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（pdmx-002387、pdmx-000595、pdmx-000368、pdmx-001938）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Opera is not a play with music added; music is the dramatic structure. It is not
 ```audiolab
 {"type": "instrument", "gm": "Voice Oohs", "synth": "vocal", "phrase": ["A4", "B4", "C5", "D5", "E5", "F5", "E5", "D5", "C5", "B4", "A4"], "label": "A rising flourish in an aria", "label_en": "A rising flourish in an aria", "hint": "听旋律一路向上，像人物把情绪推到台前", "hint_en": "Hear the line climb, as if a character stepped forward"}
 ```
+
+## Verification notes
+
+For Opera, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:opera]], [[glossary:aria]]; timbre references include [[instrument:voice]]. The 4 catalogue references (pdmx-002387, pdmx-000595, pdmx-000368, pdmx-001938) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -23,7 +23,8 @@ instances:
 sources:
   - Mervyn Cooke, A History of Film Music (Cambridge University Press).
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Film music".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20Short%20History%20of%20Film%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 相关
 
 这条线穿过[[period:modern]]与[[period:contemporary]]，功能概念见[[glossary:incidental-music]]，电子音色见[[instrument:theremin]]。
+
+## 延伸核对
+
+《电影音乐简史》时间坐标落在[[period:modern]]、[[period:contemporary]]；延伸对照围绕[[glossary:incidental-music]]展开；音色参照可对照[[instrument:theremin]]。条目附带的 4 条曲库参照（pdmx-000160、pdmx-001245、pdmx-000354、aria-193914）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ Hear Danse macabre, the idiom Saint-Saëns brought to the silent screen. Then Pr
 ## Related
 
 The line crosses [[period:modern]] and [[period:contemporary]]; see [[glossary:incidental-music]] and [[instrument:theremin]].
+
+## Verification notes
+
+For A Short History of Film Music, its time coordinate is [[period:modern]], [[period:contemporary]]; further reading centres on [[glossary:incidental-music]]; timbre references include [[instrument:theremin]]. The 4 catalogue references (pdmx-000160, pdmx-001245, pdmx-000354, aria-193914) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -21,7 +21,8 @@ instances:
 sources:
   - 只讲分成「结构」不承诺具体金额；比例与模式的通行描述来自公开的产业讨论
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Streaming%20Economics%20%E2%80%94%20The%20Ledger%20of%20One%20Play · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -17,7 +17,8 @@ links:
   - "[[glossary:clef]]"
 sources:
   - 八度的频率比与听觉等价性，参 The New Grove Dictionary of Music and Musicians, "Octave"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Octave · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

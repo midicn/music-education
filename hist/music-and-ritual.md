@@ -22,7 +22,8 @@ instances:
 sources:
   - Catherine Bell, Ritual Theory, Ritual Practice (Oxford University Press).
   - Grove Music Online, entry "Ritual".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Ritual · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 仪式横跨[[period:classical]]与[[period:romantic]]，安魂曲见[[glossary:requiem]]，管风琴落到[[instrument:organ]]。
+
+## 延伸核对
+
+《音乐与仪式》时间坐标落在[[period:classical]]、[[period:romantic]]；延伸对照围绕[[glossary:requiem]]展开；音色参照可对照[[instrument:organ]]。条目附带的 3 条曲库参照（pdmx-000369、pdmx-000092、pdmx-002119）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Hear how the Dies irae of the Requiem uses brass and timpani to sound like judgm
 ## Read next
 
 Ritual crosses [[period:classical]] and [[period:romantic]]. The Requiem is explained under [[glossary:requiem]], and the organ under [[instrument:organ]].
+
+## Verification notes
+
+For Music and Ritual, its time coordinate is [[period:classical]], [[period:romantic]]; further reading centres on [[glossary:requiem]]; timbre references include [[instrument:organ]]. The 3 catalogue references (pdmx-000369, pdmx-000092, pdmx-002119) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

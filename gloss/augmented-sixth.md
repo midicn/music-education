@@ -16,7 +16,8 @@ links:
   - "[[glossary:chord]]"
 sources:
   - 三种类型、构造与解决参 The New Grove Dictionary of Music and Musicians, "Augmented sixth chord"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Augmented%20Sixth%20Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

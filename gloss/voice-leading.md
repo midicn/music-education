@@ -16,7 +16,8 @@ links:
   - "[[glossary:interval]]"
 sources:
   - 定义、禁则与转位选择参 The New Grove Dictionary of Music and Musicians, "Voice leading"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Voice%20Leading · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

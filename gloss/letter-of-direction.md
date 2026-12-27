@@ -16,7 +16,8 @@ links:
   - "[[glossary:music-distributor]]"
 sources:
   - 指示函的用途与付款流程，参通行音乐产业教材；不构成法律意见
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Letter%20of%20Direction · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

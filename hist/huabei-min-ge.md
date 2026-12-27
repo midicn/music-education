@@ -23,7 +23,8 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与地域核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=North%20China%20Folk%20Songs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Shanai","synth":"reed","phrase":["G4","A4","C5","D5","C5","A4","G4"],"label":"华北秧歌与开花调的跳进（唢呐近似）","label_en":"Leaps of a North China yangge or kaihua tune (suona approximation)","hint":"听四度、五度跳进后接级进，再想锣鼓与秧歌步。","hint_en":"Hear the fourth and fifth leaps resolve by step, then imagine the gongs and yangge steps."}
 ```
+
+## 延伸核对
+
+《华北民歌》延伸对照围绕[[glossary:shange]]、[[glossary:banyan]]展开；音色参照可对照[[instrument:suona]]、[[instrument:dizi]]。条目附带的 4 条曲库参照（essen-000160、essen-000516、essen-000443、essen-000598）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ A common mistake is to think North China has only xiaodiao. Mountain songs, yang
 ```audiolab
 {"type":"instrument","gm":"Shanai","synth":"reed","phrase":["G4","A4","C5","D5","C5","A4","G4"],"label":"Leaps of a North China yangge or kaihua tune (suona approximation)","label_en":"Leaps of a North China yangge or kaihua tune (suona approximation)","hint":"Hear the fourth and fifth leaps resolve by step, then imagine the gongs and yangge steps.","hint_en":"Hear the fourth and fifth leaps resolve by step, then imagine the gongs and yangge steps."}
 ```
+
+## Verification notes
+
+For North China Folk Songs, further reading centres on [[glossary:shange]], [[glossary:banyan]]; timbre references include [[instrument:suona]], [[instrument:dizi]]. The 4 catalogue references (essen-000160, essen-000516, essen-000443, essen-000598) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

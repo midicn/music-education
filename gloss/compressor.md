@@ -17,7 +17,8 @@ links:
   - "[[glossary:sidechain]]"
 sources:
   - 压缩器参数与听感，参通行录音教材（Huber & Runstein, Modern Recording Techniques）与 The New Grove Dictionary of Music and Musicians, "Compression"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Compressor · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -29,6 +30,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** Turning down what passes a threshold — reducing dynamic range.
+
+**Common confusion:** A compressor is not a limiter: a compressor attenuates signal above threshold at a ratio, while a limiter usually uses a very high ratio to cap peaks.
+
 **A compressor** turns down whatever passes a **threshold**, by a **ratio**, reducing **dynamic range**. It also has attack and release times, deciding how fast it clamps and how fast it lets go.
 
 It differs from a limiter: a limiter usually uses a very high ratio and catches only peaks to prevent clipping; a compressor is more often used to shape tone and steady level. The usual mistake is to think compression makes things louder — compression reduces dynamics; loudness comes from makeup gain. **The more you compress, the more gain you need back, and the easier it is to lose life.**

@@ -23,7 +23,7 @@ sources:
   - "https://www.midamerica-music.com/_files/ugd/52570c_4b65bdcaaf204a47af414e3c116d97d3.pdf"
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Requiem mass".
   - Richard Taruskin, The Oxford History of Western Music, vol. 3.
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +52,10 @@ updated: 2026-11-02
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["D4","F4","A4","D5","C5","A4","F4","D4","Bb3","D4","F4","Bb4","A4","F4","D4","D4"],"label":"进台经的合唱主题","label_en":"The introit's choral theme","hint":"合唱从低到高铺开，末尾落回主音，像一次祈祷的收束","hint_en":"The choir opens upward and settles home, like a prayer closing"}
 ```
+
+## 延伸核对
+
+《安魂曲》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:requiem]]、[[glossary:counterpoint]]展开；音色参照可对照[[instrument:voice]]。条目附带的 3 条曲库参照（pdmx-000583、pdmx-000789、pdmx-000450）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +84,10 @@ A requiem is not always in Latin; Brahms used German. It is not always gloomy, s
 ```audiolab
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["D4", "F4", "A4", "D5", "C5", "A4", "F4", "D4", "Bb3", "D4", "F4", "Bb4", "A4", "F4", "D4", "D4"], "label": "The introit's choral theme", "label_en": "The introit's choral theme", "hint": "合唱从低到高铺开，末尾落回主音，像一次祈祷的收束", "hint_en": "The choir opens upward and settles home, like a prayer closing"}
 ```
+
+## Verification notes
+
+For Requiem, its time coordinate is [[period:classical]]; further reading centres on [[glossary:requiem]], [[glossary:counterpoint]]; timbre references include [[instrument:voice]]. The 3 catalogue references (pdmx-000583, pdmx-000789, pdmx-000450) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

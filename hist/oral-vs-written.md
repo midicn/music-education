@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Oral tradition".
   - Albert Lord, The Singer of Tales (Harvard University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Oral%20and%20Written · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 相关
 
 这条线从[[period:medieval]]伸到[[period:modern]]，核心术语是[[glossary:melody]]，民间演奏可落到[[instrument:violin]]。
+
+## 延伸核对
+
+《口传与书面》时间坐标落在[[period:medieval]]、[[period:modern]]；延伸对照围绕[[glossary:melody]]展开；音色参照可对照[[instrument:violin]]。条目附带的 4 条曲库参照（thesession-000000、pdmx-002604、mutopia-000453、pdmx-001303）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ Begin with the repeats and ornaments of the Irish reel Cooley's, and notice that
 ## Related
 
 This line runs from [[period:medieval]] to [[period:modern]], with [[glossary:melody]] and [[instrument:violin]].
+
+## Verification notes
+
+For Oral and Written, its time coordinate is [[period:medieval]], [[period:modern]]; further reading centres on [[glossary:melody]]; timbre references include [[instrument:violin]]. The 4 catalogue references (thesession-000000, pdmx-002604, mutopia-000453, pdmx-001303) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -21,7 +21,8 @@ instances:
 sources:
   - Andrew F. Jones, Yellow Music（Duke University Press, 2001），用于核对上海唱片业与时代曲背景
   - Grove Music Online 的中国流行音乐相关条目，用于交叉核对年代与人物
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Origins%20of%20Chinese%20Popular%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 常见误解
 
 不要把时代曲当成纯爵士或纯民歌，它是唱片工业、城市娱乐与民间腔调的混合；歌词也不只有爱情，救亡歌曲同时在写。另一个误解是把 1980 年代当成华语流行起点，上海早在三十年前已有完整的唱片与明星制度。
+
+## 延伸核对
+
+《中国流行音乐的起点》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:gong-shang-jue-zhi-yu]]展开；音色参照可对照[[instrument:trumpet]]。条目附带的 3 条曲库参照（wikifonia-000009、essen-000160、pdmx-001031）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Hear the pentatonic skeleton, then the syncopated accompaniment. Zhou Xuan's dic
 ## Common misunderstandings
 
 Shidaiqu was neither pure jazz nor pure folk song; it mixed the record industry, urban entertainment and regional tunes. Its lyrics were not only about love, since resistance songs were written too. Nor did Chinese pop begin in the 1980s: Shanghai had a star system thirty years earlier.
+
+## Verification notes
+
+For The Origins of Chinese Popular Music, its time coordinate is [[period:modern]]; further reading centres on [[glossary:gong-shang-jue-zhi-yu]]; timbre references include [[instrument:trumpet]]. The 3 catalogue references (wikifonia-000009, essen-000160, pdmx-001031) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

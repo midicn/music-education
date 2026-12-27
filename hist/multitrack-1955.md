@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online, entry "Recording"（Oxford University Press），用于核对 Sel-Sync 与八轨机的年代
   - Ampex Corporation, Sel-Sync 技术说明（1955），用于核对同步放音头的原理
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Multitrack%20Recording · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:contemporary]]，乐器见 [[instrument:electric-guitar]]，产业见 [[glossary:record-label]]。
+
+## 延伸核对
+
+《多轨录音的诞生》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:record-label]]展开；音色参照可对照[[instrument:electric-guitar]]。条目附带的 3 条曲库参照（oga-000004、oga-000039、oga-000011）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Battle 01 is a game cue, its instruments recorded as separate tracks and stacked
 ## Read next
 
 The turn belongs to [[period:contemporary]]; see the [[instrument:electric-guitar]] and the [[glossary:record-label]].
+
+## Verification notes
+
+For Multitrack Recording, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:record-label]]; timbre references include [[instrument:electric-guitar]]. The 3 catalogue references (oga-000004, oga-000039, oga-000011) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

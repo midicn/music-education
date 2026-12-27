@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Sonata, 用于核对巴洛克两类奏鸣曲的划分
   - Charles Rosen, Sonata Forms, 用于核对十八世纪以后键盘声部地位的变化
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chamber%20Sonata · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["D3","A3","D4","F#4","E4","D4","A3","F#3"],"label":"独奏声部先唱主题","label_en":"The solo part states the theme first","hint":"听这条低音区的旋律，再想象钢琴在下一句原样接过去，两件乐器分量相同","hint_en":"Hear this low-register line, then imagine the piano taking it over unchanged in the next phrase, with both players equal"}
 ```
+
+## 延伸核对
+
+《室内奏鸣曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:sonata]]展开；音色参照可对照[[instrument:cello]]、[[instrument:piano]]。条目附带的 4 条曲库参照（pdmx-000271、musicnet-000166、musicnet-000224、musicnet-000218）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ A chamber sonata is not a scaled-down sonata, since in the Baroque it stood besi
 ```audiolab
 {"type": "instrument", "gm": "Cello", "synth": "bowed", "phrase": ["D3", "A3", "D4", "F#4", "E4", "D4", "A3", "F#3"], "label": "The solo part states the theme first", "label_en": "The solo part states the theme first", "hint": "听这条低音区的旋律，再想象钢琴在下一句原样接过去，两件乐器分量相同", "hint_en": "Hear this low-register line, then imagine the piano taking it over unchanged in the next phrase, with both players equal"}
 ```
+
+## Verification notes
+
+For Chamber Sonata, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:sonata]]; timbre references include [[instrument:cello]], [[instrument:piano]]. The 4 catalogue references (pdmx-000271, musicnet-000166, musicnet-000224, musicnet-000218) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

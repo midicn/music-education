@@ -21,7 +21,8 @@ instances:
 sources:
   - 沈心工《学校唱歌集》— 1904年初版与选曲填词方式核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Xuetang%20Yuege%2C%20School%20Songs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G4","E4","G4","C5","B4","A4","G4","E4","D4","E4","G4","A4","G4"],"label":"学堂乐歌的齐唱骨架（钢琴近似）","label_en":"The unison frame of a school song, piano approximation","hint":"风琴或钢琴领唱，众人齐唱；《送别》原曲来自美国，经日本填词转来。","hint_en":"Harmonium or piano leads and the class sings. The tune of Songbie came from America via a Japanese setting."}
 ```
+
+## 延伸核对
+
+《学堂乐歌》延伸对照围绕[[glossary:gongchepu]]展开；音色参照可对照[[instrument:piano]]、[[instrument:harmonium]]。条目附带的 3 条曲库参照（giantmidi-002858、giantmidi-009641、chinafolk-008987）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ School songs are often taken for folk song. They were products of the new school
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["G4", "E4", "G4", "C5", "B4", "A4", "G4", "E4", "D4", "E4", "G4", "A4", "G4"], "label": "The unison frame of a school song, piano approximation", "label_en": "The unison frame of a school song, piano approximation", "hint": "Harmonium or piano leads and the class sings. The tune of Songbie came from America via a Japanese setting.", "hint_en": "Harmonium or piano leads and the class sings. The tune of Songbie came from America via a Japanese setting."}
 ```
+
+## Verification notes
+
+For Xuetang Yuege, School Songs, further reading centres on [[glossary:gongchepu]]; timbre references include [[instrument:piano]], [[instrument:harmonium]]. The 3 catalogue references (giantmidi-002858, giantmidi-009641, chinafolk-008987) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

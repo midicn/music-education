@@ -23,7 +23,8 @@ instances:
 sources:
   - 格拉纳多斯生平、巴塞罗那教学与 1916 年海难，参 The New Grove Dictionary of Music and Musicians 的 Granados 条目
   - 《戈雅之画》与西班牙舞曲的写作背景，参通行西班牙音乐研究，实例说明由本站撰写
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Enrique%20Granados · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E4","F4","G#4","A4","B4","C5","B4","A4","G#4","F4","E4","E4"],"label":"格拉纳多斯：吉他式的舞曲轮廓","label_en":"Granados: a dance outlined as if on guitar","hint":"借尼龙弦吉他近似他的伴奏写法，听低音与和弦交替，旋律浮在最上面。","hint_en":"A nylon-string guitar stands in for his accompaniments: hear bass and chord alternate while the melody floats above."}
 ```
+
+## 延伸核对
+
+《格拉纳多斯》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:character-piece]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-003194、giantmidi-003198、giantmidi-003201、giantmidi-003207）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ His influence lies in piano teaching and repertoire. Goyescas raised Spanish mat
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E4","F4","G#4","A4","B4","C5","B4","A4","G#4","F4","E4","E4"],"label":"Granados: a dance outlined as if on guitar","label_en":"Granados: a dance outlined as if on guitar","hint":"A nylon-string guitar stands in for his accompaniments: hear bass and chord alternate while the melody floats above.","hint_en":"A nylon-string guitar stands in for his accompaniments: hear bass and chord alternate while the melody floats above."}
 ```
+
+## Verification notes
+
+For Enrique Granados, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:character-piece]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-003194, giantmidi-003198, giantmidi-003201, giantmidi-003207) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

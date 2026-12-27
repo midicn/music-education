@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Waltz 与 Ballroom dance 条目，用于核对舞曲与社交服饰的关系
   - 伊丽莎白·奥尔德里奇，《From the Ballroom to Hell》（Northwestern University Press，1991），用于核对19世纪舞会文化中的身体与礼仪
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Fashion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-11-02
 ## 接着读
 
 时尚与舞曲共享 [[glossary:waltz]] 的三拍，[[period:romantic]] 的舞会把礼服变成身份，[[instrument:piano]] 则让舞曲进入家庭。
+
+## 延伸核对
+
+《时尚与音乐》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:waltz]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（thesession-002713、giantmidi-009404、giantmidi-005825）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Hear whether the first beat of the three turns the body, whether syncopation bre
 ## Read next
 
 Fashion and dance share the three beats of the [[glossary:waltz]]; the balls of [[period:romantic]] turned dress into status, and the [[instrument:piano]] carried the dance into the home.
+
+## Verification notes
+
+For Music and Fashion, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:waltz]]; timbre references include [[instrument:piano]]. The 3 catalogue references (thesession-002713, giantmidi-009404, giantmidi-005825) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

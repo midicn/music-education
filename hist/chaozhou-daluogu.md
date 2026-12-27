@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chaozhou%20Da%20Luogu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Taiko Drum","synth":"perc","phrase":["C2","C2","G2","C2","D2","C2","G2","C2"],"label":"潮州大锣鼓的鼓点（太鼓近似）","label_en":"Chaozhou drum pattern, taiko approximation","hint":"太鼓只有一种皮声，潮州大鼓上还叠着斗锣、深波与唢呐；听司鼓怎样用重音换段","hint_en":"A taiko gives one skin sound, while Chaozhou adds douluo, shenbo and suona above the drum; hear the drummer change sections by accent"}
 ```
+
+## 延伸核对
+
+《潮州大锣鼓》音色参照可对照[[instrument:daluo]]、[[instrument:suona]]。条目附带的 4 条曲库参照（essen-000688、chinafolk-001244、chinafolk-001284、essen-000491）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ The da luogu is often taken for improvised noise. It has suites, named drum patt
 ```audiolab
 {"type":"instrument","gm":"Taiko Drum","synth":"perc","phrase":["C2","C2","G2","C2","D2","C2","G2","C2"],"label":"Chaozhou drum pattern, taiko approximation","label_en":"Chaozhou drum pattern, taiko approximation","hint":"A taiko gives one skin sound, while Chaozhou adds douluo, shenbo and suona above the drum; hear the drummer change sections by accent","hint_en":"A taiko gives one skin sound, while Chaozhou adds douluo, shenbo and suona above the drum; hear the drummer change sections by accent"}
 ```
+
+## Verification notes
+
+For Chaozhou Da Luogu, timbre references include [[instrument:daluo]], [[instrument:suona]]. The 4 catalogue references (essen-000688, chinafolk-001244, chinafolk-001284, essen-000491) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

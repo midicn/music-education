@@ -17,7 +17,8 @@ links:
   - "[[glossary:preamp]]"
 sources:
   - 阻抗匹配与乐器信号的通行原则，参通行录音教材
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Impedance · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

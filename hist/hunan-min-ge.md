@@ -23,7 +23,8 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与地域核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hunan%20Folk%20Songs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Shanai","synth":"reed","phrase":["A4","C5","D5","E5","D5","C5","A4"],"label":"湘中山歌的高腔起句（唢呐近似）","label_en":"High opening of a Hunan mountain song (suona approximation)","hint":"听第一句拔高后怎样下滑，再想真声与衬词。唢呐近似给不出方言字调。","hint_en":"Hear the phrase leap up and then fall, and imagine a real voice with vocables. A suona stand-in cannot give the dialect tones."}
 ```
+
+## 延伸核对
+
+《湖南民歌》延伸对照围绕[[glossary:shange]]、[[glossary:banyan]]展开；音色参照可对照[[instrument:suona]]、[[instrument:daluo]]。条目附带的 4 条曲库参照（essen-000005、essen-000008、essen-000232、essen-000233）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ A common mistake is to hear all Hunan song as high mountain calls. Work songs, t
 ```audiolab
 {"type":"instrument","gm":"Shanai","synth":"reed","phrase":["A4","C5","D5","E5","D5","C5","A4"],"label":"High opening of a Hunan mountain song (suona approximation)","label_en":"High opening of a Hunan mountain song (suona approximation)","hint":"Hear the phrase leap up and then fall, and imagine a real voice with vocables. A suona stand-in cannot give the dialect tones.","hint_en":"Hear the phrase leap up and then fall, and imagine a real voice with vocables. A suona stand-in cannot give the dialect tones."}
 ```
+
+## Verification notes
+
+For Hunan Folk Songs, further reading centres on [[glossary:shange]], [[glossary:banyan]]; timbre references include [[instrument:suona]], [[instrument:daluo]]. The 4 catalogue references (essen-000005, essen-000008, essen-000232, essen-000233) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -16,7 +16,8 @@ links:
   - "[[glossary:aria]]"
 sources:
   - 瓦格纳乐剧的整体艺术、主导动机与连续结构，参 The New Grove Dictionary of Music and Musicians, "Music drama"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20Drama · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

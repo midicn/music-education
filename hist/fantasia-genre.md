@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Fantasia.
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2 (Oxford University Press, 2005).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Fantasia · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","B4","G#4","F4","D4"],"label":"幻想曲的突然转弯","label_en":"A fantasia turns suddenly","hint":"听和弦突然换到远关系调，像说话中途改了主意","hint_en":"Hear the chord jump to a distant key, as if a speaker changed their mind"}
 ```
+
+## 延伸核对
+
+《幻想曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:fantasia]]、[[glossary:counterpoint]]展开；音色参照可对照[[instrument:harpsichord]]。条目附带的 4 条曲库参照（atepp-006622、atepp-000651、atepp-001235、aria-010102）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ A fantasia is not unstructured, since its irregular sections follow an audible l
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "E4", "G4", "C5", "B4", "G#4", "F4", "D4"], "label": "A fantasia turns suddenly", "label_en": "A fantasia turns suddenly", "hint": "听和弦突然换到远关系调，像说话中途改了主意", "hint_en": "Hear the chord jump to a distant key, as if a speaker changed their mind"}
 ```
+
+## Verification notes
+
+For Fantasia, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:fantasia]], [[glossary:counterpoint]]; timbre references include [[instrument:harpsichord]]. The 4 catalogue references (atepp-006622, atepp-000651, atepp-001235, aria-010102) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

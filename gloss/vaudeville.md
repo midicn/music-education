@@ -16,7 +16,8 @@ links:
   - "[[glossary:musical-theatre]]"
 sources:
   - 美国杂耍剧场的院线制度与法国 vaudeville 源流，参 The New Grove Dictionary of Music and Musicians, "Vaudeville"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Vaudeville · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

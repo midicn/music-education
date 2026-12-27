@@ -22,7 +22,8 @@ instances:
 sources:
   - Taruskin, Music in the Seventeenth and Eighteenth Centuries（Oxford, 2010），用于核对佛罗伦萨歌剧与威尼斯公开剧院
   - Grove Music Online 的 Opera 与 Monteverdi 条目，用于交叉核对作品与年代
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Birth%20of%20Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:baroque]]，关键词见 [[glossary:opera]]、[[glossary:aria]] 与 [[glossary:madrigal]]。
+
+## 延伸核对
+
+《歌剧的诞生》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:opera]]、[[glossary:aria]]、[[glossary:madrigal]]展开。条目附带的 3 条曲库参照（pdmx-001285、pdmx-001717、pdmx-002351）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Arianna's lament is the only surviving fragment of Monteverdi's lost opera, the 
 ## Read next
 
 This turn belongs to [[period:baroque]]; see [[glossary:opera]], [[glossary:aria]] and [[glossary:madrigal]].
+
+## Verification notes
+
+For Birth of Opera, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:opera]], [[glossary:aria]], [[glossary:madrigal]]. The 3 catalogue references (pdmx-001285, pdmx-001717, pdmx-002351) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

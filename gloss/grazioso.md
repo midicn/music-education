@@ -17,7 +17,8 @@ links:
   - "[[glossary:giocoso]]"
 sources:
   - grazioso 的表情含义与词源，参 The New Grove Dictionary of Music and Musicians, "Grazioso"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Grazioso · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

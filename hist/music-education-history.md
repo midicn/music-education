@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Education in music".
   - Harold F. Abeles et al., Foundations of Music Education (Schirmer).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20History%20of%20Music%20Education · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ## 相关
 
 教育把[[glossary:etude]]变成日常，也把[[instrument:piano]]送进千家万户；它的制度史横跨[[period:classical]]与[[period:romantic]]。
+
+## 延伸核对
+
+《音乐教育史》时间坐标落在[[period:classical]]、[[period:romantic]]；延伸对照围绕[[glossary:etude]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-001489、atepp-002770、giantmidi-001391、pdmx-002651）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Hear a Czerny study's repetition, then how a Well-Tempered Clavier prelude hides
 ## Related
 
 Education turns [[glossary:etude]] into daily work and carries [[instrument:piano]] into ordinary homes; its institutional history runs through [[period:classical]] and [[period:romantic]].
+
+## Verification notes
+
+For A History of Music Education, its time coordinate is [[period:classical]], [[period:romantic]]; further reading centres on [[glossary:etude]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-001489, atepp-002770, giantmidi-001391, pdmx-002651) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

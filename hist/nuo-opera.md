@@ -20,7 +20,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 傩戏与端公戏条目核对，未引用
   - 《中国戏曲音乐集成》编辑委员会编，中国戏曲音乐集成（中国 ISBN 中心）— 唱腔与锣鼓核对，未引用
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Nuo%20Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ## 常见误解
 
 常见误解是把傩戏等同于贵州一地的傩堂戏，或把它当成装神弄鬼的表演。傩戏分布在多省，各有唱腔与剧目；它是仪式与戏曲叠合的演出，有固定的班社、面具与传承，不是随意跳神。各地傩戏的剧目与面具都不同，不能拿一地的样子去套另一地；听时先找鼓，再找领唱。
+
+## 延伸核对
+
+《傩戏》音色参照可对照[[instrument:daluo]]、[[instrument:bangu]]。条目附带的 3 条曲库参照（chinafolk-003717、chinafolk-003712、chinafolk-008303）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -73,4 +78,10 @@ Begin with Hebei Tiaoshen, ritual song and dance, hearing how the drum drives th
 ## Common misunderstandings
 
 Nuo is often equated with Guizhou nuotang opera alone, or dismissed as superstition. It exists in many provinces with distinct tunes and plays; it is a performance where ritual and theatre overlap, with established troupes, masks and transmission, not random spirit dancing.
+
+## Verification notes
+
+For Nuo Opera, timbre references include [[instrument:daluo]], [[instrument:bangu]]. The 3 catalogue references (chinafolk-003717, chinafolk-003712, chinafolk-008303) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

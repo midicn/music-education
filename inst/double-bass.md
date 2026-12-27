@@ -30,11 +30,12 @@ sources:
   - "https://getd.libs.uga.edu/pdfs/amaral_claudia_s_201805_dma.pdf"
   - "https://www.vsl.co.at/academy/strings/double-bass"
   - 琴体尺寸取通行制琴数据：低音提琴（3/4 尺寸，乐队最常用）琴体长约 1,070 毫米、弦长约 1,050 毫米
-  - 定弦 E–A–D–G（纯四度）与"记谱比实音高一个八度"属通行乐器学常识，各版乐器词典表述一致
+  - https://www.oxfordmusiconline.com/grovemusic · 定弦 E–A–D–G（纯四度）与"记谱比实音高一个八度"属通行乐器学常识，各版乐器词典表述一致
   - 全音指距的换算依弦长与频率关系逐条计算（小提琴 328 毫米得约 36 毫米、大提琴 690 毫米得约 75 毫米、低音提琴 1,050 毫米得约 115 毫米）
   - 血统上出自低音维奥尔（violone）而非小提琴家族的放大、以及德式与法式两种握弓，依通行乐器史叙述
   - ⚠️ 库内标题或作曲家明确指向低音提琴的曲目只找到 4 首，本条已全部列出（数据集覆盖限制，非本条取舍）
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Double%20Bass · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -297,6 +298,16 @@ updated: 2026-11-02
 - 四度定弦有助于指法安排，但跨弦的横向距离来自弦距，并非相邻空弦是四度还是五度。
 - 1–2–4 是常见低把位方案；换把、拇指把位与其他指法共同覆盖更宽的音域。
 
+## 练习与入门
+
+低音提琴是弦乐家族里体积最大的乐器，站姿（或高凳）演奏、琴身巨大，入门要先解决「怎么站稳、怎么够到弦」。
+
+1. **站姿与持琴。** 低音提琴通常站着拉（或用高凳），琴身靠身体与背带支撑；左手要能够到指板全长的把位。初学先调好背带长度与站姿，别弯腰凑琴——是琴来找你，不是你去找琴。
+2. **右手选法式或德式。** 法式弓（手心向下）与大提琴法式同构；德式弓（手心向上托弓毛箱）是低音维奥尔老传统。两派配重与跳弓做法不同，初学选定一派练稳。
+3. **左手 1-2-4 三指法 + 频繁换把。** 低音提琴弦长、把位宽，常用 1-2-4 三指方案，换把频繁。初学先练低把位音阶，再学换把与拇指把位。
+4. **常见误区**：① 用坐姿小琴的方式站——低音提琴要适应站立演奏，姿势不对会累且够不到；② 拨弦只用指尖——弦粗张力大，拨弦要用整个手指甚至手掌带动；③ 弓压不足——弦粗需要更大压力，弓毛张力要调够。
+5. **自测标准**：站姿稳定、左手能 comfortable 够到常用把位；低把位音阶音准可靠；拨弦与运弓声音扎实。达到这三条，就可以练低音提琴旋律与简单爵士走路低音了。
+
 ## 下一步
 
 到这里，西洋弦乐四件套就齐了。想回看对照，
@@ -558,6 +569,27 @@ unrelated techniques — also a first in this family.
 - Pitch depends jointly on vibrating length, tension and mass per unit length: f = (1/2L)√(T/μ). Gauge and tension are not merely secondary adjustments.
 - Fourths tuning helps organise fingering. Lateral distance between strings comes from string spacing, not from the interval between open strings.
 - 1–2–4 is a common lower-position pattern; shifting, thumb position and other fingerings extend its reach.
+
+## Practice and getting started
+
+The double bass is the largest of the string family, played standing (or on a tall stool) with a huge body; a
+beginner must first solve "how to stand steady and how to reach the strings".
+
+1. **Posture and holding.** The double bass is usually played standing (or on a tall stool), supported by the
+   body and a strap; the left hand must reach positions along the full neck. Set the strap length and stance
+   first, and do not hunch toward the instrument — the instrument comes to you, not the other way round.
+2. **Choose French or German bow.** French (palm down) is isomorphic with the cello's French bow; German
+   (palm up, supporting the frog) is the old bass-viol tradition. The two differ in balance and bounced-bow
+   action, so pick one and settle it.
+3. **Left-hand 1-2-4 fingering plus frequent shifts.** The bass has long strings and wide positions, commonly
+   using a 1-2-4 pattern with frequent shifts. Drill low-position scales first, then shifts and thumb position.
+4. **Common pitfalls**: (1) using a seated small-instrument posture — the bass demands standing technique, and
+   a wrong pose tires you and leaves you short of reach; (2) plucking only with fingertips — thick, high-
+   tension strings need the whole finger or even the palm; (3) insufficient bow pressure — thick strings need
+   more pressure, so set the bow hair tension high enough.
+5. **Self-check**: a steady stance with the left hand comfortably reaching common positions; reliable
+   low-position scales; a solid plucked and bowed sound. Meet these three and you can play bass melodies and
+   simple jazz walking bass.
 
 ## Next
 

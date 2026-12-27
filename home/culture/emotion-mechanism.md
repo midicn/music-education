@@ -19,7 +19,8 @@ instances:
 sources:
   - 「期待理论」为音乐情绪研究的主流解释框架之一；效价与唤醒度的研究结论有差异，按「较可靠／仍有讨论」分级表述
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=How%20Music%20Moves%20Us%20%E2%80%94%20Expectation%20and%20Resolution · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 order: 65
 ---
 

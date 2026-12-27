@@ -18,7 +18,8 @@ instances:
 sources:
   - 这一条为音色家族的听辨演示说明；音色模型命名依据这套合成器的九类模型
   - 实例均标注来源与许可档位，可在线试听
-updated: 2026-10-03
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Timbre%20Families%20%E2%80%94%20Eight%20Ways%20of%20Making%20a%20Sound · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -16,7 +16,8 @@ links:
   - "[[glossary:enharmonic-modulation]]"
 sources:
   - 等音关系与拼写的调性依据，参 The New Grove Dictionary of Music and Musicians, "Enharmonic"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Enharmonic%20Spelling · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

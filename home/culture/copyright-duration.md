@@ -20,7 +20,8 @@ instances:
 sources:
   - 中国「作者终生加死后 50 年」、欧美「死后 70 年」（美国 1998 年延长法案）为通行制度表述，不构成法律意见
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Copyright%20Duration%20%E2%80%94%2050%20Years%2C%2070%20Years%20and%20the%20Public%20Domain · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

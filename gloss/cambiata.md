@@ -17,7 +17,8 @@ links:
   - "[[glossary:counterpoint]]"
 sources:
   - cambiata 的定义与对位用法，参 The New Grove Dictionary of Music and Musicians, "Cambiata"
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Cambiata · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

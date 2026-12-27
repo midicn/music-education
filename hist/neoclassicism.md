@@ -23,7 +23,8 @@ instances:
 sources:
   - Richard Taruskin, The Oxford History of Western Music, Vol. 4（Oxford University Press, 2005），用于核对新古典主义的年代与代表作品
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Neoclassicism，用于交叉核对风格定义与人物
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Neoclassicism · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","B4","G4","E4","C4","D4","F4","A4","D5"],"label":"旧体裁里的清楚轮廓","label_en":"A clear outline inside an old form","hint":"听主题怎样按四小节成句，再听和声并不复古","hint_en":"Hear the four-bar phrasing, then notice the harmony is not antique"}
 ```
+
+## 延伸核对
+
+《新古典主义》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:counterpoint]]展开；音色参照可对照[[instrument:piano]]、[[instrument:clarinet]]。条目附带的 4 条曲库参照（atepp-005464、atepp-005567、giantmidi-008768、atepp-006246）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Not revivalism; it rarely copies eighteenth-century harmony. Nor is it emotionle
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","B4","G4","E4","C4","D4","F4","A4","D5"],"label":"A clear outline inside an old form","hint":"Hear the four-bar phrasing, then notice the harmony is not antique"}
 ```
+
+## Verification notes
+
+For Neoclassicism, its time coordinate is [[period:modern]]; further reading centres on [[glossary:counterpoint]]; timbre references include [[instrument:piano]], [[instrument:clarinet]]. The 4 catalogue references (atepp-005464, atepp-005567, giantmidi-008768, atepp-006246) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

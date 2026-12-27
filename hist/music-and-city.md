@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Tin Pan Alley 与 Popular music 条目，用于核对城市歌曲与出版业的关系
   - The Cambridge History of American Music（Cambridge University Press，1998），用于核对19世纪美国城市歌曲与娱乐业
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20the%20City · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-11-02
 ## 接着读
 
 城市听觉依赖 [[glossary:program-music]] 的提示，也依赖 [[instrument:piano]] 进入客厅；[[period:modern]] 的录音与广播把街道搬进收音机。
+
+## 延伸核对
+
+《城市与音乐》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:program-music]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（pdmx-002646、giantmidi-000233、giantmidi-004980）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Distinguish how a work presents the city: words may name places or street charac
 ## Read next
 
 Urban listening depends on the cues of [[glossary:program-music]] and on the [[instrument:piano]] entering the parlor; the recording and radio of [[period:modern]] carried the street into the living room.
+
+## Verification notes
+
+For Music and the City, its time coordinate is [[period:modern]]; further reading centres on [[glossary:program-music]]; timbre references include [[instrument:piano]]. The 3 catalogue references (pdmx-002646, giantmidi-000233, giantmidi-004980) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

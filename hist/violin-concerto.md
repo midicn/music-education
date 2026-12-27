@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Concerto".
   - Boris Schwarz, Great Masters of the Violin.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Violin%20Concerto · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G3","D4","G4","B4","A4","G4","F#4","D4","E4","G4","B4","D5","C5","B4","A4","G4"],"label":"独奏的歌唱线条","label_en":"A singing solo line","hint":"长音上揉弦，句尾轻轻收住，再交给乐队","hint_en":"Vibrato on the long notes, a gentle close, then the orchestra answers"}
 ```
+
+## 延伸核对
+
+《小提琴协奏曲》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:concerto]]、[[glossary:sonata-form]]展开；音色参照可对照[[instrument:violin]]。条目附带的 4 条曲库参照（pdmx-001157、pdmx-000775、pdmx-000770、pdmx-000720）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ A violin concerto does not always win by display; many passages are extremely qu
 ```audiolab
 {"type": "instrument", "gm": "Violin", "synth": "bowed", "phrase": ["G3", "D4", "G4", "B4", "A4", "G4", "F#4", "D4", "E4", "G4", "B4", "D5", "C5", "B4", "A4", "G4"], "label": "A singing solo line", "label_en": "A singing solo line", "hint": "长音上揉弦，句尾轻轻收住，再交给乐队", "hint_en": "Vibrato on the long notes, a gentle close, then the orchestra answers"}
 ```
+
+## Verification notes
+
+For Violin Concerto, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:concerto]], [[glossary:sonata-form]]; timbre references include [[instrument:violin]]. The 4 catalogue references (pdmx-001157, pdmx-000775, pdmx-000770, pdmx-000720) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

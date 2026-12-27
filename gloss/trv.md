@@ -16,7 +16,8 @@ links:
   - "[[glossary:op-posthumous]]"
 sources:
   - 施特劳斯 TrV 与 AV 两套编号，参 The New Grove Dictionary of Music and Musicians, "Strauss, Richard"；目录本体参 Franz Trenner, Richard Strauss. Werkverzeichnis（1999）
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=TrV%20Richard%20Strauss%20Works%20Catalogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

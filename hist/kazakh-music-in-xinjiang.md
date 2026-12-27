@@ -20,7 +20,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 哈萨克音乐与冬不拉条目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Kazakh%20Music%20in%20Xinjiang · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Shamisen","synth":"plucked","phrase":["D4","F4","G4","A4","G4","F4","D4"],"label":"Dombra plucking frame, shamisen approximation","label_en":"Dombra plucking frame, shamisen approximation","hint":"Hear the alternation of bass and treble strings, then imagine the dombra's two-string tuning and fast strumming. The shamisen only gives a plucked attack.","hint_en":"Hear the alternation of bass and treble strings, then imagine the dombra's two-string tuning and fast strumming. The shamisen only gives a plucked attack."}
 ```
+
+## 延伸核对
+
+《新疆哈萨克音乐》音色参照可对照[[instrument:dombra]]、[[instrument:qobyz]]。条目附带的 3 条曲库参照（essen-008754、essen-008759、essen-008753）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -73,4 +78,10 @@ Kazakh music is often equated with dombra solo, or aytys is assumed to be memori
 ```audiolab
 {"type":"instrument","gm":"Shamisen","synth":"plucked","phrase":["D4","F4","G4","A4","G4","F4","D4"],"label":"Dombra plucking frame, shamisen approximation","label_en":"Dombra plucking frame, shamisen approximation","hint":"Hear the alternation of bass and treble strings, then imagine the dombra's two-string tuning and fast strumming. The shamisen only gives a plucked attack.","hint_en":"Hear the alternation of bass and treble strings, then imagine the dombra's two-string tuning and fast strumming. The shamisen only gives a plucked attack."}
 ```
+
+## Verification notes
+
+For Kazakh Music in Xinjiang, timbre references include [[instrument:dombra]], [[instrument:qobyz]]. The 3 catalogue references (essen-008754, essen-008759, essen-008753) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

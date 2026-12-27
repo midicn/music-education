@@ -23,7 +23,8 @@ instances:
 sources:
   - 肖斯塔科维奇生平、斯大林时期与解冻年代，参 The New Grove Dictionary of Music and Musicians 的 Shostakovich 条目
   - 交响曲、四重奏与前奏曲赋格的听点参通行作品分析，实例说明由本站撰写
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Shostakovich · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["D4","Eb4","C4","B3","C4","D4","Eb4","D4"],"label":"肖斯塔科维奇：DSCH 签名动机","label_en":"Shostakovich: the DSCH signature","hint":"借大提琴近似：听四个音组成的短动机，像名字被念出。真实作品里它常藏在伴奏或低声部，要等主题走完才发现它一直在。","hint_en":"A cello stands in: hear the four-note motive as a name being spoken. In the real works it often hides in accompaniment or bass, noticed only after the theme has passed."}
 ```
+
+## 延伸核对
+
+《肖斯塔科维奇》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:symphony]]、[[glossary:string-quartet]]展开；音色参照可对照[[instrument:cello]]。条目附带的 4 条曲库参照（pdmx-002214、atepp-000219、atepp-000238、atepp-000228）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ He made the symphony a record of public events again and gave chamber music the 
 ```audiolab
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["D4","Eb4","C4","B3","C4","D4","Eb4","D4"],"label":"Shostakovich: the DSCH signature","label_en":"Shostakovich: the DSCH signature","hint":"A cello stands in: hear the four-note motive as a name being spoken. In the real works it often hides in accompaniment or bass, noticed only after the theme has passed.","hint_en":"A cello stands in: hear the four-note motive as a name being spoken. In the real works it often hides in accompaniment or bass, noticed only after the theme has passed."}
 ```
+
+## Verification notes
+
+For Shostakovich, its time coordinate is [[period:modern]]; further reading centres on [[glossary:symphony]], [[glossary:string-quartet]]; timbre references include [[instrument:cello]]. The 4 catalogue references (pdmx-002214, atepp-000219, atepp-000238, atepp-000228) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -22,11 +22,21 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Le Sacre du printemps".
   - Richard Taruskin, The Oxford History of Western Music (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Rite%20of%20Spring%20Premiere · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 1913年5月29日，巴黎香榭丽舍剧院。斯特拉文斯基的《春之祭》首演，观众在剧场里争吵、吹口哨，警察进场。音乐史的首演骚乱有了代名词。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1913年5月29日，巴黎香榭丽舍剧院。 |
+| 发生了什么 | 舞剧分两部分，大地的崇拜与献祭。 |
+| 改变了什么 | 节奏从背景变成主角，不协和不再是需要解决的东西，而是可以持续的状态。 |
+| 听这个转折 | 库中没有《春之祭》本身。 |
 
 ## 时间与地点
 
@@ -51,10 +61,23 @@ updated: 2026-10-28
 ## 相关条目
 
 这条转折属于[[period:modern]]，连接[[glossary:ballet-music]]、[[glossary:polyrhythm]]与[[glossary:cross-rhythm]]。
+
+## 延伸核对
+
+《《春之祭》首演》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:ballet-music]]、[[glossary:polyrhythm]]、[[glossary:cross-rhythm]]展开。条目附带的 3 条曲库参照（giantmidi-005792、giantmidi-005794、giantmidi-005793）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 On 29 May 1913 the Théâtre des Champs-Élysées in Paris presented Stravinsky's The Rite of Spring. The audience argued and whistled, and the police came in. The premiere scandal had found its synonym.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | 29 May 1913, Théâtre des Champs-Élysées, Paris. |
+| What happened | The ballet has two parts, the Adoration of the Earth and the Sacrifice. |
+| What changed | Rhythm moved from background to protagonist, and dissonance stopped being something that had to resolve. |
+| Listen for the turn | The Rite itself is not in the library. |
 
 ## Time and place
 
@@ -79,4 +102,10 @@ The Rite itself is not in the library. Begin with Stravinsky's Four Etudes, whos
 ## Related entries
 
 This turn belongs to [[period:modern]] and connects [[glossary:ballet-music]], [[glossary:polyrhythm]] and [[glossary:cross-rhythm]].
+
+## Verification notes
+
+For The Rite of Spring Premiere, its time coordinate is [[period:modern]]; further reading centres on [[glossary:ballet-music]], [[glossary:polyrhythm]], [[glossary:cross-rhythm]]. The 3 catalogue references (giantmidi-005792, giantmidi-005794, giantmidi-005793) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

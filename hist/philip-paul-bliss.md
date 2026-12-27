@@ -22,10 +22,20 @@ instances:
 sources:
   - 布利斯生平、歌本与福音诗歌作品，参 The New Grove Dictionary of Music and Musicians, "Bliss, Philip Paul"
   - 十九世纪美国布道会音乐与《Gospel Songs》歌本，参通行美国宗教音乐研究；实例为管风琴或钢琴改编，说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Philip%20Paul%20Bliss · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 出身与师承 | 菲利普·保罗·布利斯（1838–1876）生于宾夕法尼亚州罗马，做过教师，1864 年迁到芝加哥，先做音乐出版与教唱，后来成为布道会的歌唱传道人。 |
+| 时代与位置 | 布利斯活动的年代，美国福音诗歌正从布道会走向家庭与主日学。 |
+| 先听什么 | 先听副歌怎样给出答复。 |
+| 作品与写法 | - 歌曲：《It Is Well with My Soul》《Hallelujah! What a Savior》《Jesus Loves Even Me》 - 其他：《Let the Lower Lights Be B… |
+
 ## 出身与师承
 
 **菲利普·保罗·布利斯**（1838–1876）生于宾夕法尼亚州罗马，做过教师，1864 年迁到芝加哥，先做音乐出版与教唱，后来成为布道会的歌唱传道人。他从小在教会唱诗环境里长大，也教过唱歌学校。他写词也写曲，编过《Gospel Songs》等歌本，《Let the Lower Lights Be Burning》《Wonderful Words of Life》《Hallelujah! What a Savior》都在短短几年内传开。1876 年 12 月，他与妻子在俄亥俄州阿什塔比拉的火车事故中遇难，年仅三十八岁。
@@ -51,9 +61,22 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["C4","E4","F4","G4","E4","C4","G3","C4"],"label":"A refrain that answers doubt","label_en":"A refrain that answers doubt","hint":"Organ stands in. The phrase climbs, then settles; that settling is the message.","hint_en":"Organ stands in. The phrase climbs, then settles; that settling is the message."}
 ```
+
+## 延伸核对
+
+《菲利普·布利斯》时间坐标落在[[period:romantic]]；音色参照可对照[[instrument:organ]]、[[instrument:voice]]。条目附带的 3 条曲库参照（pdmx-002472、cyberhymnal-004088、cyberhymnal-000422）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Training and teachers | Philip Paul Bliss (1838–1876) was born in Rome, Pennsylvania, worked as a teacher, moved to Chicago in 1864, and moved from publishing and singing schools into work as a singing… |
+| His place | Bliss worked as gospel song moved from revival meeting into homes and Sunday schools. |
+| Where to start | Hear first how the refrain answers. |
+| Works and craft | - Songs: It Is Well with My Soul, Hallelujah! |
+
 ## Training and teachers
 
 **Philip Paul Bliss** (1838–1876) was born in Rome, Pennsylvania, worked as a teacher, moved to Chicago in 1864, and moved from publishing and singing schools into work as a singing evangelist. He wrote words and music and compiled songbooks including Gospel Songs; Let the Lower Lights Be Burning, Wonderful Words of Life and Hallelujah! What a Savior spread within a few years. In December 1876 he and his wife were killed in the Ashtabula train disaster; he was thirty-eight.
@@ -79,4 +102,10 @@ Bliss's songs kept being sung after his death, and It Is Well with My Soul becam
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["C4","E4","F4","G4","E4","C4","G3","C4"],"label":"A refrain that answers doubt","label_en":"A refrain that answers doubt","hint":"Organ stands in. The phrase climbs, then settles; that settling is the message.","hint_en":"Organ stands in. The phrase climbs, then settles; that settling is the message."}
 ```
+
+## Verification notes
+
+For Philip Paul Bliss, its time coordinate is [[period:romantic]]; timbre references include [[instrument:organ]], [[instrument:voice]]. The 3 catalogue references (pdmx-002472, cyberhymnal-004088, cyberhymnal-000422) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

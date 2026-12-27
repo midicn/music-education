@@ -1,0 +1,28 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="弦乐：弓弦拨弦锤弦三种奏法与代表乐器">
+<text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#374151">弦乐：弦振动 + 共鸣箱放大</text>
+<text x="60" y="58" font-size="14" font-weight="700" fill="#374151">三种奏法 → 三种音色气质</text>
+<rect x="40" y="70" width="210" height="52" rx="12" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="2"/>
+<text x="145" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2937">弓弦（拉）</text>
+<text x="145" y="110" text-anchor="middle" font-size="11" fill="#4B5563">连绵可唱 · 揉弦人声化</text>
+<rect x="270" y="70" width="210" height="52" rx="12" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="2"/>
+<text x="375" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2937">拨弦（弹）</text>
+<text x="375" y="110" text-anchor="middle" font-size="11" fill="#4B5563">颗粒感 · 振动衰减</text>
+<rect x="500" y="70" width="210" height="52" rx="12" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="605" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2937">锤弦（击）</text>
+<text x="605" y="110" text-anchor="middle" font-size="11" fill="#4B5563">明亮打击感 · 快衰减</text>
+<text x="60" y="152" font-size="14" font-weight="700" fill="#374151">代表乐器（音域从低到高）</text>
+<rect x="40" y="164" width="160" height="44" rx="10" fill="#FFF3D6" stroke="#FFD166" stroke-width="2"/>
+<text x="120" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">大提琴</text>
+<text x="120" y="199" text-anchor="middle" font-size="11" fill="#4B5563">低八度"歌唱男声"</text>
+<rect x="220" y="164" width="160" height="44" rx="10" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="2"/>
+<text x="300" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">小提琴</text>
+<text x="300" y="199" text-anchor="middle" font-size="11" fill="#4B5563">四弦 G-D-A-E 明亮</text>
+<rect x="400" y="164" width="160" height="44" rx="10" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="2"/>
+<text x="480" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">吉他</text>
+<text x="480" y="199" text-anchor="middle" font-size="11" fill="#4B5563">六弦拨弦 和声旋律兼备</text>
+<rect x="580" y="164" width="140" height="44" rx="10" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="650" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">竖琴</text>
+<text x="650" y="199" text-anchor="middle" font-size="11" fill="#4B5563">多弦 音色如水泻下</text>
+<text x="380" y="244" text-anchor="middle" font-size="13" fill="#6B7280">听弦乐抓三点：奏法（弓连绵 vs 拨颗粒）· 音区 · 揉弦/滑音等"人声化"技巧</text>
+<text x="380" y="270" text-anchor="middle" font-size="12" fill="#6B7280">误区：弦乐≠小提琴（家族大）· 没共鸣箱弦声听不见 · 奏法决定音色气质</text>
+</svg>

@@ -16,7 +16,8 @@ links:
   - "[[glossary:chord]]"
 sources:
   - 定义、标记与解决参 The New Grove Dictionary of Music and Musicians, "Suspension"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Suspension%20and%20Retardation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -22,7 +22,8 @@ instances:
 sources:
   - 乔普林生平、出版与作品，参 The New Grove Dictionary of Music and Musicians, "Joplin, Scott"
   - 经典拉格泰姆的段落结构与左手伴奏型，参通行拉格泰姆研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Scott%20Joplin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A3","C4","E4","A4","G4","E4","C4","A3"],"label":"Ragtime syncopation","label_en":"Ragtime syncopation","hint":"Piano stands in. The left hand holds the beat; the right arrives early.","hint_en":"Piano stands in. The left hand holds the beat; the right arrives early."}
 ```
+
+## 延伸核对
+
+《斯科特·乔普林》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-009383、giantmidi-009402、giantmidi-009397）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ For decades after publication his rags were treated as cheap dance music. The En
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A3","C4","E4","A4","G4","E4","C4","A3"],"label":"Ragtime syncopation","label_en":"Ragtime syncopation","hint":"Piano stands in. The left hand holds the beat; the right arrives early.","hint_en":"Piano stands in. The left hand holds the beat; the right arrives early."}
 ```
+
+## Verification notes
+
+For Scott Joplin, its time coordinate is [[period:modern]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-009383, giantmidi-009402, giantmidi-009397) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -17,7 +17,8 @@ links:
   - "[[glossary:fp]]"
 sources:
   - 韦伯 J. 编号的来源，参 The New Grove Dictionary of Music and Musicians, "Weber"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=J.%20Number%20%28Weber%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

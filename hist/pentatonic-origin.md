@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Pentatonic".
   - Bruno Nettl, The Study of Ethnomusicology (University of Illinois Press).
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Origins%20of%20the%20Pentatonic%20Scale · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-11-02
 ## 相关
 
 音阶结构见[[glossary:scale]]，五声调式见[[glossary:mode]]，最古老的载体之一是[[instrument:guqin]]，近现代又常落在[[instrument:pipa]]。
+
+## 延伸核对
+
+《五声音阶的由来》延伸对照围绕[[glossary:scale]]、[[glossary:mode]]展开；音色参照可对照[[instrument:guqin]]、[[instrument:pipa]]。条目附带的 4 条曲库参照（thesession-015836、giantmidi-003907、thesession-003947、giantmidi-009597）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Hear the steps and leaps of Jasmine Flower, the guitar arpeggios of Tárrega's P
 ## Related
 
 The scale itself is [[glossary:scale]], its modes are [[glossary:mode]], one of its oldest vehicles is the [[instrument:guqin]], and modern settings often use the [[instrument:pipa]].
+
+## Verification notes
+
+For The Origins of the Pentatonic Scale, further reading centres on [[glossary:scale]], [[glossary:mode]]; timbre references include [[instrument:guqin]], [[instrument:pipa]]. The 4 catalogue references (thesession-015836, giantmidi-003907, thesession-003947, giantmidi-009597) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

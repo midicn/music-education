@@ -17,7 +17,8 @@ links:
   - "[[concept:tempo]]"
 sources:
   - maestoso 的表情与速度含义，参 The New Grove Dictionary of Music and Musicians, "Maestoso"
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Maestoso · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

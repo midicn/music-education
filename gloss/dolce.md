@@ -17,7 +17,8 @@ links:
   - "[[glossary:espressivo]]"
 sources:
   - dolce 的表情含义与演奏实现，参 The New Grove Dictionary of Music and Musicians, "Dolce"
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Dolce · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

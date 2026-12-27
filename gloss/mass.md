@@ -17,7 +17,8 @@ links:
   - "[[glossary:cantata]]"
 sources:
   - 弥撒曲的五个常规段落与循环弥撒的结构，参 The New Grove Dictionary of Music and Musicians, "Mass"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mass · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

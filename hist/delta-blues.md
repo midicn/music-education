@@ -23,7 +23,8 @@ instances:
 sources:
   - Paul Oliver, The Story of the Blues（Chilton Books, 1969），用于核对三角洲场景与唱片
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Blues，用于交叉核对地域风格
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Delta%20Blues · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (steel)","synth":"plucked","phrase":["G3","Bb3","C4","Db4","C4","Bb3","G3","F3","G3"],"label":"滑棒在弦上拖行","label_en":"A slide dragging along the strings","hint":"听 Db 到 C 之间那条不肯落地的音，想象滑棒压弦","hint_en":"Hear the note between Db and C refuse to settle, as if a slide were pressing the string"}
 ```
+
+## 延伸核对
+
+《三角洲布鲁斯》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:scale]]展开；音色参照可对照[[instrument:acoustic-guitar]]、[[instrument:voice]]。条目附带的 4 条曲库参照（pdmx-001889、groove-000655、wikifonia-000347、cyberhymnal-002828）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ The Delta is not the single origin of the blues, since staged blues was publishe
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Guitar (steel)", "synth": "plucked", "phrase": ["G3", "Bb3", "C4", "Db4", "C4", "Bb3", "G3", "F3", "G3"], "label": "A slide dragging along the strings", "label_en": "A slide dragging along the strings", "hint": "听 Db 到 C 之间那条不肯落地的音，想象滑棒压弦", "hint_en": "Hear the note between Db and C refuse to settle, as if a slide were pressing the string"}
 ```
+
+## Verification notes
+
+For Delta Blues, its time coordinate is [[period:modern]]; further reading centres on [[glossary:scale]]; timbre references include [[instrument:acoustic-guitar]], [[instrument:voice]]. The 4 catalogue references (pdmx-001889, groove-000655, wikifonia-000347, cyberhymnal-002828) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

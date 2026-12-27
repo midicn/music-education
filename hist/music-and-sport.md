@@ -23,7 +23,7 @@ sources:
   - "https://baseballhall.org/discover/baseballs-anthem-began-as-tin-pan-alley-hit"
   - Grove Music Online 的 March 与 Band 条目，用于核对进行曲在公共竞技中的使用
   - The Cambridge History of American Music（Cambridge University Press，1998），用于核对美国进行曲与公共娱乐
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +50,10 @@ updated: 2026-11-02
 ## 接着读
 
 体育声音依赖 [[glossary:march]] 的步伐，[[period:modern]] 的扩声技术把它放大，[[instrument:trumpet]] 则负责把信号送上看台。
+
+## 延伸核对
+
+《体育与音乐》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:march]]展开；音色参照可对照[[instrument:trumpet]]。条目附带的 3 条曲库参照（pdmx-000115、pdmx-000156、pdmx-002084）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +80,10 @@ Hear whether the bass drum beats like a heart, whether the brass sounds like a c
 ## Read next
 
 Sporting sound depends on the step of a [[glossary:march]]; the amplification of [[period:modern]] magnified it, and the [[instrument:trumpet]] carried the signal to the stands.
+
+## Verification notes
+
+For Music and Sport, its time coordinate is [[period:modern]]; further reading centres on [[glossary:march]]; timbre references include [[instrument:trumpet]]. The 3 catalogue references (pdmx-000115, pdmx-000156, pdmx-002084) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

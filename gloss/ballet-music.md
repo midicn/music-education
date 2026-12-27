@@ -15,7 +15,8 @@ links:
   - "[[glossary:opera]]"
 sources:
   - 芭蕾音乐与舞剧配乐的历史，参 The New Grove Dictionary of Music and Musicians, "Ballet"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ballet%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -183,6 +183,16 @@
       "href": "scene-client-delivery/",
       "zh": "给客户交付成品",
       "en": "Deliver to a client"
+    },
+    {
+      "href": "scene-teaching-music/",
+      "zh": "开始教音乐",
+      "en": "Starting to teach music"
+    },
+    {
+      "href": "scene-releasing-music/",
+      "zh": "独立发行一首作品",
+      "en": "Releasing a track independently"
     }
   ],
   "quiz": "diagnose/",
@@ -347,6 +357,97 @@
           "href": "https://ai.midicn.com/contract-checklist/",
           "zh": "AI 合同清单",
           "en": "Contract checklist"
+        }
+      ]
+    },
+    {
+      "zh": {
+        "t": "从 A=440 到朱载堉",
+        "d": "音高基准与律学方案是两件事：先定位，再读历史与词典。"
+      },
+      "en": {
+        "t": "From A=440 to Zhu Zaiyu",
+        "d": "Pitch reference and temperament are separate questions: locate first, then read history and glossary."
+      },
+      "stops": [
+        {
+          "href": "https://gloss.midicn.com/concert-pitch/",
+          "zh": "标准音高",
+          "en": "Concert pitch"
+        },
+        {
+          "href": "https://gloss.midicn.com/equal-temperament/",
+          "zh": "十二平均律",
+          "en": "Equal temperament"
+        },
+        {
+          "href": "https://hist.midicn.com/a440-history/",
+          "zh": "A=440 的历史",
+          "en": "History of A=440"
+        },
+        {
+          "href": "https://hist.midicn.com/just-intonation/",
+          "zh": "纯律",
+          "en": "Just intonation"
+        }
+      ]
+    },
+    {
+      "zh": {
+        "t": "AI 主阶梯：从判断到交付",
+        "d": "零基础走一条主线：先判断该不该用，再做到能交付。"
+      },
+      "en": {
+        "t": "AI mastery: from judgement to delivery",
+        "d": "One path from zero: decide whether to use AI, then deliver something usable."
+      },
+      "stops": [
+        {
+          "href": "https://ai.midicn.com/learn/mastery/",
+          "zh": "从零到独立交付",
+          "en": "From zero to independent delivery"
+        },
+        {
+          "href": "https://ai.midicn.com/learn/foundations/",
+          "zh": "基础原理",
+          "en": "Foundations"
+        },
+        {
+          "href": "https://ai.midicn.com/learn/evaluation/",
+          "zh": "评测与验收",
+          "en": "Evaluation"
+        },
+        {
+          "href": "https://ai.midicn.com/learn/commercial-rights/",
+          "zh": "商业权利",
+          "en": "Commercial rights"
+        }
+      ]
+    },
+    {
+      "zh": {
+        "t": "系统学音乐：32 课从零到专业",
+        "d": "五阶段课程：读谱、乐理、音乐史、乐器与制作，每课带示意图、练习与验收。"
+      },
+      "en": {
+        "t": "Learn music systematically: 32 lessons",
+        "d": "Five stages from notation and theory to history, instruments and production, each with diagrams, practice and a check."
+      },
+      "stops": [
+        {
+          "href": "https://midicn.com/course/course-index/",
+          "zh": "课程总目录",
+          "en": "Course index"
+        },
+        {
+          "href": "https://midicn.com/course/course-l01-sound/",
+          "zh": "L1 声音是什么",
+          "en": "L1 What sound is"
+        },
+        {
+          "href": "https://midicn.com/course/course-l02-staff/",
+          "zh": "L2 五线谱与高音谱号",
+          "en": "L2 Staff and clef"
         }
       ]
     }

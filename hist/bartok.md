@@ -22,7 +22,8 @@ instances:
 sources:
   - 巴托克生平、与柯达伊的民歌采集及美国流亡时期，参 The New Grove Dictionary of Music and Musicians 的 Bartók 条目
   - 民间舞曲、小宇宙与弦乐四重奏的听点参通行作品分析，实例说明由本站撰写
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bart%C3%B3k · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["D4","F4","G4","A4","C5","A4","G4","D4"],"label":"巴托克：民间舞曲的棱角","label_en":"Bartók: the edges of a folk dance","hint":"借钢琴近似：听旋律围绕 D 旋转，重音却故意错开拍点。真实的民间演奏还会有微分音与粗粝的弓弦声，钢琴只能给出骨架。","hint_en":"A piano stands in: hear the melody circle D while accents deliberately miss the beat. Real folk playing adds microtones and a rough bow; the piano can only give the skeleton."}
 ```
+
+## 延伸核对
+
+《巴托克》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:string-quartet]]、[[glossary:mode]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（mutopia-000453、aria-008426、aria-004100）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ He showed that folk music could be a structural principle rather than decoration
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["D4","F4","G4","A4","C5","A4","G4","D4"],"label":"Bartók: the edges of a folk dance","label_en":"Bartók: the edges of a folk dance","hint":"A piano stands in: hear the melody circle D while accents deliberately miss the beat. Real folk playing adds microtones and a rough bow; the piano can only give the skeleton.","hint_en":"A piano stands in: hear the melody circle D while accents deliberately miss the beat. Real folk playing adds microtones and a rough bow; the piano can only give the skeleton."}
 ```
+
+## Verification notes
+
+For Bartók, its time coordinate is [[period:modern]]; further reading centres on [[glossary:string-quartet]], [[glossary:mode]]; timbre references include [[instrument:piano]]. The 3 catalogue references (mutopia-000453, aria-008426, aria-004100) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

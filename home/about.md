@@ -2,70 +2,56 @@
 id: about
 site: home
 cat: META
-title: 关于midicn
-title_en: About midicn
-summary: 始于1999年的音乐故事，以及今天的midicn
-summary_en: Our story since 1999 and midicn today
+title: 关于本站
+title_en: About This Site
+summary: 本站内容范围、使用提醒与权利说明
+summary_en: Content scope, use notes and rights information
 level: page
 tags: [关于, 导航]
 tags_en: [about, navigation]
 order: 95
-sources:
-  - 创办者提供的网站沿革（1999年起，2026-11-03整理）
-  - 本站站点注册表与当前页面功能（2026-11-03）
-updated: 2026-11-03
+sources: []
+updated: 2026-12-27
 ---
 
 ::: zh
-midicn，曾用名“中国MIDI音乐”。听音乐，学音乐，做音乐。
+midicn 是一个公开的音乐学习与资料查阅网站，内容涵盖乐理、乐器、音乐史、音乐词典、音频制作、AI 音乐，以及 MIDI 与音色目录。
 
-## 从1999年说起
-
-1999年，网站以 `midi.163.net` 为起点，最初只是一个音乐爱好者的个人网站。那是拨号上网的年代，一份小小的 MIDI 文件，就能把一段旋律带到另一台电脑上。建站的初衷也很简单：把喜欢的音乐留下来，与同样喜欢音乐的人分享。
-
-这个小站后来被雅虎中国目录收录，也渐渐有了更多同路人。到了“中国MIDI音乐网”的论坛时期，来自全国各地的音乐爱好者和专业人士在这里相聚。MIDI 是共同的话题，音乐则把不同经历的人联系在了一起。
-
-从个人小站到音乐社区，再到今天的 midicn，网站的样子变了，音乐的制作与传播方式也变了。我们仍想保留那个朴素的起点：让人更容易接近音乐，找到资料、学会一点东西，也做出属于自己的声音。
-
-## 今天的midicn
-
-网站整理音乐知识、创作方法与音乐资料，提供试听、学习和制作的查阅入口。
+## 使用入口
 
 - [学音乐](../learn/)：从读谱、节奏、乐器和听赏进入具体条目。
-- [做音乐](../make/)：按写作、编曲、录音、混音与交付找到资料。
-- [MIDI 库](https://lib.midicn.com/)与[音色库](https://sf.midicn.com/)：查看文件、试听及逐项来源许可。
-- [音乐导航](https://nav.midicn.com/)：浏览本站分站与音乐外站。
+- [做音乐](../make/)：按写作、编曲、录音、混音与交付查找资料。
+- [MIDI 库](https://lib.midicn.com/)与[音色库](https://sf.midicn.com/)：查看文件、试听及来源说明。
+- [音乐导航](https://nav.midicn.com/)：浏览本站分站与音乐相关网站。
 
-知识内容在乐理、乐器、音乐史、音乐词典、音频制作和 AI 音乐等分站展开。可以用[全站搜索](../search/)查关键词，或看[站点与内容导航](../hubs/hub-sites-map/)。
+也可以用[全站搜索](../search/)查找关键词，或从[找曲子与数据](../hubs/hub-find-music/)直接进入曲库与下载入口。页脚广告用于支持网站运行；广告展示不代表本站认可其商品、服务或说法。
 
-页脚广告支持网站运行。本站自有内容与第三方材料的使用条件不同，详见[版权说明](../legal/copyright/)和[数据使用条款](../legal/data/terms/)；数据处理见[隐私政策](../legal/privacy/)。
+## 使用提醒
 
-发现错误，请到[项目反馈页](https://github.com/midicn/midi-library/issues)提供页面地址、原句和依据。正文中的例子、试听和练习用于帮助理解，不能代替对作品、设备文档及来源许可的核对。
+本站内容仅供学习与一般信息参考，不构成法律、税务、财务、投资、医疗、工程或其他专业建议，也不建立专业服务关系。内容按“现状”和“可用”状态提供，可能存在错误、遗漏或变更；部分页面可能使用自动化工具辅助整理、翻译或生成示例。涉及正式出版、演出、商业交付、发行、设备操作或权利判断时，请核对原始来源、设备文档与当前适用条款，必要时咨询有资质的专业人士。使用本站的全部风险由使用者自行承担；详细的责任限制见[免责声明](../legal/disclaimer/)与[使用条款](../legal/terms/)。
+
+本站自有文字与图表除另有标注外依 CC BY 4.0 许可，自有代码依 MIT 许可；曲目、音色、录音、图片及其他第三方材料按各自来源许可使用，详见[版权与侵权通知](../legal/copyright/)与[数据使用条款](../legal/data/terms/)。数据处理见[隐私政策](../legal/privacy/)。
+
+发现错误或权利问题，请通过页脚反馈入口提交页面地址、原句或文件标识及可核验依据；请勿在公开反馈中提交个人敏感资料。
 :::
 
 ::: en
-midicn, formerly 中国MIDI音乐, brings together listening, learning and music making.
+midicn is a public music-learning and reference site covering music theory, instruments, music history, the glossary, audio production, AI music, and MIDI and soundbank catalogues.
 
-## Our story began in 1999
-
-In 1999, the site began at `midi.163.net` as a music enthusiast’s personal website. It was the dial-up era: a small MIDI file could carry a melody from one computer to another. The idea was simple—keep the music we loved and share that interest with others.
-
-The site was later listed in the Yahoo China directory. During the China MIDI Music Network forum years, it brought together enthusiasts and music professionals from across China. MIDI provided a common topic; music connected people with different backgrounds.
-
-From a personal homepage to a music community and today’s midicn, both the site and the ways people make and share music have changed. The original wish remains: help people find their way into music, learn something useful and make a sound of their own.
-
-## midicn today
-
-The site provides reference material for music study, creative work and music resources.
+## Starting points
 
 - [Learn music](../learn/): enter topics through notation, rhythm, instruments and listening.
 - [Create music](../make/): find material on writing, arranging, recording, mixing and delivery.
-- [MIDI Library](https://lib.midicn.com/) and [SoundFonts](https://sf.midicn.com/): browse files, listen and check their source licences.
+- [MIDI Library](https://lib.midicn.com/) and [SoundFonts](https://sf.midicn.com/): browse files, listen and check source information.
 - [Music Directory](https://nav.midicn.com/): explore midicn sites and music websites.
 
-Theory, instruments, history, the glossary, production and AI music are covered on their respective sites. Use [site-wide search](../search/) or the [site and content guide](../hubs/hub-sites-map/) to find a topic.
+Use [site-wide search](../search/) for keywords, or go directly to [Find music and data](../hubs/hub-find-music/) for library and download entry points. Footer advertising supports operation; display of an ad is not an endorsement of the advertised goods, services or claims.
 
-Footer advertising supports operation. Site-owned explanations and third-party materials have different terms: see [content rights](../legal/copyright/), [data terms](../legal/data/terms/) and the [privacy policy](../legal/privacy/).
+## Use notes
 
-To report an error, use the [project issue page](https://github.com/midicn/midi-library/issues) and include the page, disputed wording and evidence. Examples, playback and exercises support learning; they do not replace checking works, device documentation and source licences.
+This site is for study and general information only and does not constitute legal, tax, financial, investment, medical, engineering or other professional advice, nor create a professional relationship. Content is provided “as is” and “as available” and may contain errors, omissions or changes; some pages may use automated tools to assist with organisation, translation or examples. Before publication, performance, commercial delivery, distribution, equipment operation or rights decisions, verify the original sources, device documentation and current terms, and consult a qualified professional where appropriate. You use the site at your own risk; see the [Disclaimer](../legal/disclaimer/) and [Terms of Use](../legal/terms/) for liability limits.
+
+Unless otherwise marked, the site's own text and diagrams use CC BY 4.0 and its own code uses the MIT licence. Tracks, soundbanks, recordings, images and other third-party material remain subject to their source licences; see [Copyright & Takedown](../legal/copyright/) and [Data Terms](../legal/data/terms/). See the [Privacy Policy](../legal/privacy/) for data handling.
+
+Use the footer feedback link to report errors or rights concerns with the page URL, wording or file identifier and verifiable basis; do not post sensitive personal information publicly.
 :::

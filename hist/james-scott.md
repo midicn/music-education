@@ -22,7 +22,8 @@ instances:
 sources:
   - 斯科特生平与圣路易斯出版圈，参 The New Grove Dictionary of Music and Musicians, "Scott, James"
   - 经典拉格泰姆的右手动机与左手伴奏，参通行拉格泰姆研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=James%20Scott · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","A4","G4","E4","C4"],"label":"Scott's call figure","label_en":"Scott's call figure","hint":"Piano stands in. A short figure repeats while the bass keeps the beat.","hint_en":"Piano stands in. A short figure repeats while the bass keeps the beat."}
 ```
+
+## 延伸核对
+
+《詹姆斯·斯科特》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-005962、giantmidi-005963、giantmidi-005958）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -77,4 +82,10 @@ Scott was a popular rag composer in his lifetime and long remembered only as a s
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","A4","G4","E4","C4"],"label":"Scott's call figure","label_en":"Scott's call figure","hint":"Piano stands in. A short figure repeats while the bass keeps the beat.","hint_en":"Piano stands in. A short figure repeats while the bass keeps the beat."}
 ```
+
+## Verification notes
+
+For James Scott, its time coordinate is [[period:modern]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-005962, giantmidi-005963, giantmidi-005958) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

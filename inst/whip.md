@@ -26,10 +26,11 @@ instances:
   - pdmx-002820 | 为三支小号与定音鼓而作的协奏曲 TWV 54:D4 —— 巴洛克打击乐写法，与鞭响器的现代用法形成对照
 sources:
   - 结构依通行乐器资料：**两块硬木板**（现代亦有合成材料）以铰链相连，对拍发声；亦有"两块木板对拍"的简易形制
-  - 「鞭响器属**体鸣**的无音高乐器 —— 木板本身振动」依 Hornbostel–Sachs 分类
-  - 「声音极短、极尖，几乎没有余音 —— 因此只能作"点"，不能作"层"」依乐器声学
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「鞭响器属**体鸣**的无音高乐器 —— 木板本身振动」依 Hornbostel–Sachs 分类
+  - https://www.acs.psu.edu/drussell/Demos.html · 「声音极短、极尖，几乎没有余音 —— 因此只能作"点"，不能作"层"」依乐器声学
   - 「常用于标记强拍或制造突然的冲击；在管弦乐里也可模仿鞭声」依通行配器惯例
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Whip · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

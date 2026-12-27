@@ -32,8 +32,9 @@ sources:
  - **选择的代价：option anxiety** —— 「**如此多的选择会让一些用户在配置系统或购买模块时经历『选择焦虑』**」；「**选项的令人眩晕的阵列会让系统看起来杂乱，人体工学不如更大的 5U**」→ **对照 minimoog「预接线」的哲学——自由与易用永远在拉锯**；**但「Eurorack 毫无疑问是今天模块化合成中最具活力与激情的领域」**
  - **DIY 精神的谱系** —— 「**1975 年 Serge Tcherepnin 以成本价把模块卖给同学与音乐人——Serge 系统开创『patch 即乐器』与穿越零点 FM，其亲民定价是现代 DIY Eurorack 精神的直系前身**」依专题类资料
  - **复兴的时间线** —— 「**2010s：Eurorack 复兴**（Make Noise · Mutable Instruments 等）」；「**从 1990 年代中期的 humble beginnings 到今天深受喜爱的地位，Eurorack 合成器已牢固确立为重要的当代乐器**」；「**从地下冒出来，独立世界 of Eurorack 一直是让 live、硬件为本的电子音乐保持繁荣与必要的革命性力量**」依专题类资料
- - 「Eurorack 模块属**电鸣**（Electrophone · 模块化电压控制合成系统的现代形态）」依 Hornbostel–Sachs 分类
-updated: 2026-10-04
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Eurorack 模块属**电鸣**（Electrophone · 模块化电压控制合成系统的现代形态）」依 Hornbostel–Sachs 分类
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Modular%20and%20Eurorack · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

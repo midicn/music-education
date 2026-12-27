@@ -23,7 +23,8 @@ instances:
 sources:
   - Gunther Schuller, The Swing Era（Oxford University Press, 1989），用于核对编曲手法与乐队编制
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Big band，用于交叉核对年代与人物
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Big%20Band · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Brass Section","synth":"brass","phrase":["Bb3","D4","F4","Bb4","F4","D4","Bb3","F4"],"label":"铜管声部的短 riff","label_en":"A short riff for the brass section","hint":"听四个音一组的短句被重复，想象簧片声部在空隙里接上","hint_en":"Hear the four-note figure repeat, with the reed section answering in the gaps"}
 ```
+
+## 延伸核对
+
+《大乐队》时间坐标落在[[period:modern]]；音色参照可对照[[instrument:trumpet]]、[[instrument:tenor-saxophone]]。条目附带的 4 条曲库参照（pdmx-002755、groove-000494、groove-000477、groove-000285）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ A big band is not a genre; it can play swing, blues, Latin or rock, and the line
 ```audiolab
 {"type": "instrument", "gm": "Brass Section", "synth": "brass", "phrase": ["Bb3", "D4", "F4", "Bb4", "F4", "D4", "Bb3", "F4"], "label": "A short riff for the brass section", "label_en": "A short riff for the brass section", "hint": "听四个音一组的短句被重复，想象簧片声部在空隙里接上", "hint_en": "Hear the four-note figure repeat, with the reed section answering in the gaps"}
 ```
+
+## Verification notes
+
+For Big Band, its time coordinate is [[period:modern]]; timbre references include [[instrument:trumpet]], [[instrument:tenor-saxophone]]. The 4 catalogue references (pdmx-002755, groove-000494, groove-000477, groove-000285) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

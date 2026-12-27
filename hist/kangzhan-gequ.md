@@ -23,7 +23,8 @@ instances:
 sources:
   - 聂耳《义勇军进行曲》— 1935年电影《风云儿女》主题歌核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Wartime%20Mass%20Singing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"T q q q T q q q T q q q T q q q","bpm":120,"label":"救亡歌咏的进行曲步态（示意）","label_en":"The march gait of salvation singing, schematic","hint":"强拍像鼓点，句尾常收在口号上；真实歌咏是成百人齐唱。","hint_en":"The strong beat is the drum, and phrases often end on a slogan. Real singing was hundreds of voices together."}
 ```
+
+## 延伸核对
+
+《抗战歌咏》延伸对照围绕[[glossary:anthem]]、[[glossary:strophic-form]]展开；音色参照可对照[[instrument:trumpet]]、[[instrument:snare-drum]]。条目附带的 4 条曲库参照（chinafolk-000290、chinafolk-004363、chinafolk-002045、chinafolk-008987）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ Wartime singing is often assumed to be all marches. It also includes lyrical, na
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "T q q q T q q q T q q q T q q q", "bpm": 120, "label": "The march gait of salvation singing, schematic", "label_en": "The march gait of salvation singing, schematic", "hint": "The strong beat is the drum, and phrases often end on a slogan. Real singing was hundreds of voices together.", "hint_en": "The strong beat is the drum, and phrases often end on a slogan. Real singing was hundreds of voices together."}
 ```
+
+## Verification notes
+
+For Wartime Mass Singing, further reading centres on [[glossary:anthem]], [[glossary:strophic-form]]; timbre references include [[instrument:trumpet]], [[instrument:snare-drum]]. The 4 catalogue references (chinafolk-000290, chinafolk-004363, chinafolk-002045, chinafolk-008987) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

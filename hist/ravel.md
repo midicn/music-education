@@ -23,7 +23,8 @@ instances:
 sources:
   - 拉威尔生平、配器与作品，参 The New Grove Dictionary of Music and Musicians, "Ravel"
   - 《夜之幽灵》M.55 的听点，参通行拉威尔研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ravel · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G#3","G#3","C#4","G#3","D#4","G#3","C#4"],"label":"拉威尔的钟声：重复到静止","label_en":"Ravel's bell: repetition until stillness","hint":"借钢琴近似：听同一个音/音型反复时的细微变化。拉威尔的重复不是机械，每一次都在改变压力。","hint_en":"A piano stands in: listen to the tiny changes as a note or figure repeats. Ravel's repetition is not mechanical — the pressure changes each time."}
 ```
+
+## 延伸核对
+
+《拉威尔》时间坐标落在[[period:impressionist]]；延伸对照围绕[[glossary:timbre]]、[[glossary:ostinato]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-005385、atepp-005387、atepp-005391）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ After Ravel, orchestration is not just "adding colour" but a precise composition
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G#3","G#3","C#4","G#3","D#4","G#3","C#4"],"label":"Ravel's bell: repetition until stillness","label_en":"Ravel's bell: repetition until stillness","hint":"A piano stands in: listen to the tiny changes as a note or figure repeats. Ravel's repetition is not mechanical — the pressure changes each time.","hint_en":"A piano stands in: listen to the tiny changes as a note or figure repeats. Ravel's repetition is not mechanical — the pressure changes each time."}
 ```
+
+## Verification notes
+
+For Ravel, its time coordinate is [[period:impressionist]]; further reading centres on [[glossary:timbre]], [[glossary:ostinato]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-005385, atepp-005387, atepp-005391) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

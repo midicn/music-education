@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Trio, 用于核对钢琴三重奏的编制演变
   - Charles Rosen, Sonata Forms, 用于核对十八世纪键盘与弦乐的分工
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Piano%20Trio · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["Eb4","G4","Bb4","Eb5","D5","Bb4","G4","F4"],"label":"钢琴在三重奏里的和声骨架","label_en":"The piano's harmonic frame in a trio","hint":"听钢琴的分解和弦怎样铺底，再想象小提琴在上方唱主题、大提琴在下方补低音","hint_en":"Hear the piano lay out broken chords, then imagine the violin singing above and the cello filling the bass below"}
 ```
+
+## 延伸核对
+
+《钢琴三重奏》延伸对照围绕[[glossary:chamber-music]]展开；音色参照可对照[[instrument:piano]]、[[instrument:cello]]。条目附带的 4 条曲库参照（musicnet-000292、musicnet-000288、pdmx-000724、musicnet-000307）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ A piano trio is not three pianos, since the piano is only one of the parts. Nor 
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["Eb4", "G4", "Bb4", "Eb5", "D5", "Bb4", "G4", "F4"], "label": "The piano's harmonic frame in a trio", "label_en": "The piano's harmonic frame in a trio", "hint": "听钢琴的分解和弦怎样铺底，再想象小提琴在上方唱主题、大提琴在下方补低音", "hint_en": "Hear the piano lay out broken chords, then imagine the violin singing above and the cello filling the bass below"}
 ```
+
+## Verification notes
+
+For Piano Trio, further reading centres on [[glossary:chamber-music]]; timbre references include [[instrument:piano]], [[instrument:cello]]. The 4 catalogue references (musicnet-000292, musicnet-000288, pdmx-000724, musicnet-000307) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

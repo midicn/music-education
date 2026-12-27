@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Rock and Roll（Oxford University Press），用于核对 1950 年代的风格与产业背景
   - Charlie Gillett, The Sound of the City（Outerbridge and Dienstfrey, 1970），用于核对早期摇滚的城市场景与唱片公司
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Rock%20and%20Roll · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":152,"cycles":4,"label":"二四拍上的反拍","label_en":"The backbeat on two and four","hint":"用脚打二四拍，听军鼓落在手上，底鼓把一三拍钉住","hint_en":"Tap two and four with your foot, hear the snare land there and the kick hold one and three"}
 ```
+
+## 延伸核对
+
+《早期摇滚》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:rhythm]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 4 条曲库参照（groove-000060、groove-000483、groove-000506、groove-000672）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ No one person invented it, and it was not purely white music; it came from a col
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":152,"cycles":4,"label":"The backbeat on two and four","hint":"Tap two and four, hear the snare there and the kick on one and three"}
 ```
+
+## Verification notes
+
+For Rock and Roll, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:rhythm]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 4 catalogue references (groove-000060, groove-000483, groove-000506, groove-000672) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -16,7 +16,8 @@ links:
   - "[[glossary:360-deal]]"
 sources:
   - 净利润分成的合同结构，参通行音乐产业教材；不构成法律意见
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Net%20Profit%20Split · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

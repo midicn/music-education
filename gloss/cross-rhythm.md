@@ -16,7 +16,8 @@ links:
   - "[[glossary:syncopation]]"
 sources:
   - 定义、分组与实例参 The New Grove Dictionary of Music and Musicians, "Cross-rhythm"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Cross-rhythm · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

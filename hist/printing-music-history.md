@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Printing and publishing of music".
   - Tim Carter, Music in Late Renaissance and Early Baroque Italy (Amadeus Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Printing%20and%20the%20Spread%20of%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 相关
 
 这条线属于[[period:renaissance]]，向下接[[period:baroque]]，体裁见[[glossary:chanson]]，乐器落到[[instrument:lute]]。
+
+## 延伸核对
+
+《印刷术与音乐传播》时间坐标落在[[period:renaissance]]、[[period:baroque]]；延伸对照围绕[[glossary:chanson]]展开；音色参照可对照[[instrument:lute]]。条目附带的 4 条曲库参照（pdmx-000483、pdmx-000377、pdmx-001622、pdmx-000678）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ Begin with a chanson from Petrucci's circle, its four voices set on one page and
 ## Related
 
 This line belongs to [[period:renaissance]] and leads into [[period:baroque]], with the genre in [[glossary:chanson]] and the instrument in [[instrument:lute]].
+
+## Verification notes
+
+For Printing and the Spread of Music, its time coordinate is [[period:renaissance]], [[period:baroque]]; further reading centres on [[glossary:chanson]]; timbre references include [[instrument:lute]]. The 4 catalogue references (pdmx-000483, pdmx-000377, pdmx-001622, pdmx-000678) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -17,7 +17,8 @@ links:
   - "[[glossary:syncopation]]"
 sources:
   - 雷鬼的节奏特征与牙买加音乐谱系，参 The New Grove Dictionary of Music and Musicians, "Reggae"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Reggae · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -13,7 +13,8 @@ alias: [聆听枢纽, 听辨枢纽, 听得懂, listening hub]
 order: 304
 sources:
   - 本页为导航页，内容为据实整理；工具可用性以 2026-10-03 实测的 18 件为准
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=I%20Want%20to%20Understand%20Music%20Better · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

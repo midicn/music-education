@@ -22,7 +22,8 @@ instances:
 sources:
   - The Cambridge Companion to Video Game Music, edited by Melanie Fritsch and Tim Summers（Cambridge University Press, 2021），用于核对芯片音源与游戏音乐
   - Karen Collins, Game Sound（MIT Press, 2008），用于核对早期游戏音频的技术限制
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chiptune · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Lead 1 (square)","synth":"struck","phrase":["C5","E5","G5","C6","G5","E5","C5","G4","C5","E5","G5","E5"],"label":"方波主旋律","label_en":"A square-wave lead","hint":"听脉冲波的高音与快速琶音模拟的和弦","hint_en":"Hear the pulse lead and fast arpeggios standing in for chords"}
 ```
+
+## 延伸核对
+
+《芯片音乐》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:bit-depth]]展开；音色参照可对照[[instrument:software-synth]]。条目附带的 4 条曲库参照（oga-000014、oga-000015、oga-000013、oga-000016）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Chiptune is not all game music, since games have long used orchestral and sample
 ```audiolab
 {"type":"instrument","gm":"Lead 1 (square)","synth":"struck","phrase":["C5","E5","G5","C6","G5","E5","C5","G4","C5","E5","G5","E5"],"label":"A square-wave lead","label_en":"A square-wave lead","hint":"Hear the pulse lead and fast arpeggios standing in for chords","hint_en":"Hear the pulse lead and fast arpeggios standing in for chords"}
 ```
+
+## Verification notes
+
+For Chiptune, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:bit-depth]]; timbre references include [[instrument:software-synth]]. The 4 catalogue references (oga-000014, oga-000015, oga-000013, oga-000016) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

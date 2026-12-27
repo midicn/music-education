@@ -16,7 +16,8 @@ links:
   - "[[glossary:rhapsody]]"
 sources:
   - 随想曲从巴洛克键盘曲到帕格尼尼、勃拉姆斯的演变，参 The New Grove Dictionary of Music and Musicians, "Capriccio"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Capriccio · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

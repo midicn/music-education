@@ -17,7 +17,8 @@ links:
   - "[[glossary:counterpoint]]"
 sources:
   - 声部交错的判定与例外，参 The New Grove Dictionary of Music and Musicians, "Voice leading"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Voice%20Crossing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

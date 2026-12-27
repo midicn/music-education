@@ -31,11 +31,12 @@ instances:
   - thesession-000001 | 《The Butterfly》为单通道旋律文件，可把民间舞曲的旋律线与前面的多声部编排对照 | The Butterfly is a single-channel melody file, contrasting a folk dance line with the preceding multi-part arrangements
 sources:
   - 琴体比例取通行制琴数据：琴体长 356 毫米、上琴腰宽 168 毫米、腰宽 112 毫米、下琴腰宽 208 毫米
-  - 定弦 G–D–A–E（纯五度）与常用音域属通行乐器学常识，各版乐器词典表述一致
+  - https://www.oxfordmusiconline.com/grovemusic · 定弦 G–D–A–E（纯五度）与常用音域属通行乐器学常识，各版乐器词典表述一致
   - 四个空弦的音高（G3 D4 A4 E5）依通行乐谱，属公有领域
   - 巴洛克琴与现代琴在琴颈角度、低音梁、指板长度、琴弦材质上的差异，依通行制琴史叙述
   - 「**琴体越大 → 声音越低**（弦长与共鸣体同步增大）」依弦鸣乐器原理 —— 这也是小提琴族四件成为一组的原因
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Violin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -305,6 +306,16 @@ Guarneri 三代把琴体比例推到今天的标准。此后最大的变化不�
   这也是为什么低音弦要更长（琴颈短了不行），以及为什么低音提琴的定弦改成了四度。
 - "琴越大声音越低，所以低音提琴就是放大版的小提琴。" → 低音提琴不只是放大的小提琴，
   它的定弦是四度（E–A–D–G）、琴颈角度与琴弓握法都不同，弓法体系也是独立的一套。
+
+## 练习与入门
+
+小提琴是「入门最慢、上限最高」的乐器之一——右手运弓和左手音准是两道长期关，没有捷径。
+
+1. **持琴与持弓分开练。** 琴夹在下颌与肩之间（不用手扶）、左手自然托颈；右手握弓像握信封、手腕放松。初学先把空弦运弓练稳（弓速均匀、音不抖），再带左手按指——别一开始就同时兼顾。
+2. **空弦是地基。** 四根空弦（G-D-A-E）各拉长音，听声音是否干净、有没有杂音。空弦不稳，后面所有换弦、换把都会跟着晃。
+3. **左手音准靠耳不靠眼。** 小提琴无品，音全凭耳朵和手指记忆。初学用指板贴纸定位只是过渡，最终要脱离它。先练第一把位（C 大调音阶），再学换把。
+4. **常见误区**：① 左手拇指过度用力夹颈——会让手僵硬、换把困难；② 右手只会「拉」不会「分」——连弓与分弓是最基础句法，要分开练；③ 一上来就练揉弦——揉弦要在音准稳定、手型放松后才加，急练只会毁音准。
+5. **自测标准**：四根空弦长音干净不抖；第一把位 C 大调音阶音准基本可靠；连弓与分弓能分清。达到这三条，就可以练简单旋律曲（如《小星星》变奏）了。
 
 ## 下一步
 
@@ -601,6 +612,29 @@ the historical-performance movement puts instruments back to Baroque specificati
   to fourths.
 - "A bigger instrument is just an enlarged violin." The double bass is tuned in fourths
   (E–A–D–G), with a different neck angle and bow grip; its bowing technique is a system of its own.
+
+## Practice and getting started
+
+The violin is one of the instruments with "the slowest start and the highest ceiling" — the right-hand bowing
+and the left-hand intonation are two long gates with no shortcut.
+
+1. **Practise holding and bowing separately.** Clamp the instrument between jaw and shoulder (no hand
+   support), the left hand cradling the neck naturally; hold the bow like an envelope with a relaxed wrist.
+   Drill bowing on open strings first (even bow speed, no wobble), then add the left hand — do not try both
+   at once at the start.
+2. **Open strings are the foundation.** Draw long tones on each of the four (G-D-A-E), listening for a clean
+   sound with no noise. If the open strings are unstable, every later string crossing and shift wobbles with
+   them.
+3. **Left-hand intonation by ear, not by eye.** The violin is fretless, so pitch depends entirely on ear and
+   finger memory. Board tape is only a bridge for beginners; in the end you must leave it. Learn first
+   position (C major scale) before shifts.
+4. **Common pitfalls**: (1) gripping the neck too hard with the left thumb — it stiffens the hand and hinders
+   shifts; (2) the right hand that can only "draw" and not "divide" — legato and détaché are the most basic
+   phrasing tools and must be drilled apart; (3) jumping to vibrato at once — vibrato comes after intonation
+   is steady and the hand is relaxed; rushing it only ruins intonation.
+5. **Self-check**: clean, unshaky long tones on all four open strings; first-position C major scale broadly in
+   tune; legato and détaché distinguished. Meet these three and you can play simple tunes (variations on
+   "Twinkle Twinkle").
 
 ## Next
 

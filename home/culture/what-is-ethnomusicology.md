@@ -43,8 +43,9 @@ sources:
   - 学科通识性介绍，采录伦理与田野方法的表述参照该领域的公开讨论与常见规范；具体项目的做法需以当地法律与社区意愿为准
 
   - 涉及的曲目均标注来源与许可档位，可在线试听
+  - "https://en.wikipedia.org/wiki/Special:Search?search=What%20Is%20Ethnomusicology%20%E2%80%94%20From%20Comparing%20to%20Understanding · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 
-updated: 2026-09-29
+updated: 2026-12-18
 
 ---
 

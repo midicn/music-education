@@ -16,7 +16,8 @@ links:
   - "[[glossary:erliu]]"
 sources:
   - 流水板有板无眼、字多腔少的形态与西皮流水的用法，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Liushuiban%20%28Flowing%20Metre%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

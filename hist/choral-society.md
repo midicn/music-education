@@ -22,11 +22,21 @@ instances:
 sources:
   - Grove Music Online 的 Choral society 条目，用于核对柏林歌唱学院与英美合唱协会的成立
   - William Weber, The Great Transformation of Musical Taste（Cambridge University Press），用于核对合唱节与曲目的形成
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Choral%20Society · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 十九世纪的市民自己凑钱租谱、请乐队，把清唱剧从宫廷剧院搬进市政厅。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1791 年，柏林歌唱学院成立，由法施主持，成员多为市民与官员。 |
+| 发生了什么 | 协会由商人、职员、教师与他们的家属组成，每周排练，交会费，租场地，自己选理事与司库。 |
+| 改变了什么 | 演出从宫廷与歌剧院转到市民结社，听众不是买票的旁观者，而是参与者。 |
+| 听这个转折 | 先听《弥赛亚》的合唱段，声部进入清楚，和声以块状进行，业余团练几周就能站住。 |
 
 ## 时间与地点
 
@@ -51,10 +61,23 @@ updated: 2026-10-30
 ## 相关条目
 
 这条转折属于 [[period:romantic]]，体裁见 [[glossary:oratorio]] 与 [[glossary:anthem]]，1846 年的首演是这条线索的顶点。
+
+## 延伸核对
+
+《合唱协会》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:oratorio]]、[[glossary:anthem]]展开。条目附带的 3 条曲库参照（pdmx-000172、pdmx-000760、mutopia-001171）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 Nineteenth-century citizens pooled money for scores and hired orchestras, moving oratorio from court theatre into the city hall.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Berlin, 1791, where Fasch founded the Sing-Akademie, its members mostly burghers and officials. |
+| What happened | Societies were made of merchants, clerks, teachers and their families. |
+| What changed | Performance moved from court and opera house to civic association, and listeners became participants rather than ticket buyers. |
+| Listen for the turn | Begin with a chorus from Messiah, its entries clear and its harmony mostly blocklike, music an amateur group can steady in a few weeks. |
 
 ## Time and place
 
@@ -79,4 +102,10 @@ Begin with a chorus from Messiah, its entries clear and its harmony mostly block
 ## Related entries
 
 The turn belongs to [[period:romantic]], with genres at [[glossary:oratorio]] and [[glossary:anthem]], and the 1846 premiere marking the peak of the line.
+
+## Verification notes
+
+For The Choral Society, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:oratorio]], [[glossary:anthem]]. The 3 catalogue references (pdmx-000172, pdmx-000760, mutopia-001171) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

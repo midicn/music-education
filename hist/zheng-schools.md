@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Zheng%20Schools · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["D4","E4","G4","A4","C5","A4","G4","E4","D4"],"label":"筝曲的骨架（筝近似）","label_en":"Zheng frame, koto approximation","hint":"听颗粒性的拨弦与句尾留白，再想左手按滑怎样补出腔韵","hint_en":"Hear the plucked attack and phrase-end space, then imagine the left-hand bends"}
 ```
+
+## 延伸核对
+
+《筝乐流派》延伸对照围绕[[glossary:qupai]]、[[glossary:gongchepu]]、[[glossary:gongdiao]]展开；音色参照可对照[[instrument:zheng]]。条目附带的 3 条曲库参照（chinafolk-000171、chinafolk-005553、chinafolk-000542）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ The zheng is often confused with the guqin, or the schools assumed to be exactly
 ```audiolab
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["D4","E4","G4","A4","C5","A4","G4","E4","D4"],"label":"Zheng frame, koto approximation","label_en":"Zheng frame, koto approximation","hint":"Hear the plucked attack and phrase-end space, then imagine the left-hand bends","hint_en":"Hear the plucked attack and phrase-end space, then imagine the left-hand bends"}
 ```
+
+## Verification notes
+
+For Zheng Schools, further reading centres on [[glossary:qupai]], [[glossary:gongchepu]], [[glossary:gongdiao]]; timbre references include [[instrument:zheng]]. The 3 catalogue references (chinafolk-000171, chinafolk-005553, chinafolk-000542) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

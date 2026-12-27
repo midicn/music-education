@@ -1,0 +1,29 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="中国音乐史：贾湖骨笛、曾侯乙编钟、燕乐、学堂乐歌">
+<text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#374151">中国音乐的两千年</text>
+<rect x="40" y="60" width="155" height="86" rx="12" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="117" y="84" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">贾湖骨笛</text>
+<text x="117" y="104" text-anchor="middle" font-size="11" fill="#4B5563">约 9000 年前</text>
+<text x="117" y="122" text-anchor="middle" font-size="11" fill="#4B5563">鹤骨七孔能吹七声</text>
+<text x="117" y="138" text-anchor="middle" font-size="11" fill="#4B5563">世界最早可吹乐器之一</text>
+<path d="M195 103 L225 103" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="225" y="60" width="155" height="86" rx="12" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="2"/>
+<text x="302" y="84" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">曾侯乙编钟</text>
+<text x="302" y="104" text-anchor="middle" font-size="11" fill="#4B5563">战国 · 65 件青铜钟</text>
+<text x="302" y="122" text-anchor="middle" font-size="11" fill="#4B5563">十二律俱全 · 一钟双音</text>
+<text x="302" y="138" text-anchor="middle" font-size="11" fill="#4B5563">青铜时代声学高峰</text>
+<path d="M380 103 L410 103" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="410" y="60" width="155" height="86" rx="12" fill="#FFF3D6" stroke="#FFD166" stroke-width="2"/>
+<text x="487" y="84" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">燕乐（唐宋）</text>
+<text x="487" y="104" text-anchor="middle" font-size="11" fill="#4B5563">融合西域的宫廷宴乐</text>
+<text x="487" y="122" text-anchor="middle" font-size="11" fill="#4B5563">琵琶箜篌盛行</text>
+<text x="487" y="138" text-anchor="middle" font-size="11" fill="#4B5563">文人：古琴减字谱</text>
+<path d="M565 103 L595 103" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="595" y="60" width="130" height="86" rx="12" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="2"/>
+<text x="660" y="84" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">学堂乐歌</text>
+<text x="660" y="104" text-anchor="middle" font-size="11" fill="#4B5563">清末 · 沈心工李叔同</text>
+<text x="660" y="122" text-anchor="middle" font-size="11" fill="#4B5563">西式学校音乐教育</text>
+<text x="660" y="138" text-anchor="middle" font-size="11" fill="#4B5563">"唱歌"进现代教育</text>
+<text x="380" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#374151">与西方是两套体系：五声为骨架 · 重线性轻纵向 · 记谱重框架</text>
+<text x="380" y="212" text-anchor="middle" font-size="12" fill="#6B7280">当下：专业音乐教育 + 流行产业 + 传统复兴并存（双轨交汇）</text>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="#9CA3AF"/></marker></defs>
+</svg>

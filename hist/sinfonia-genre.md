@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Sinfonia, 用于核对三种用法的年代
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2, 用于核对意大利序曲到交响曲的过渡
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sinfonia · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["C4","C4","G4","E4","C4","C4","G4","F4","E4","D4"],"label":"歌剧辛弗尼亚的重复音型","label_en":"The repeated figure of an opera sinfonia","hint":"听同音反复怎样代替旋律，这是开场段最常见的写法","hint_en":"Hear repeated notes standing in for a tune, the most common opening gesture"}
 ```
+
+## 延伸核对
+
+《辛弗尼亚》时间坐标落在[[period:baroque]]、[[period:classical]]；延伸对照围绕[[glossary:overture]]、[[glossary:symphony]]展开。条目附带的 4 条曲库参照（pdmx-002711、atepp-002565、giantmidi-004753、giantmidi-005069）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Translating every sinfonia as symphony misreads a great many titles, since a sev
 ```audiolab
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["C4", "C4", "G4", "E4", "C4", "C4", "G4", "F4", "E4", "D4"], "label": "The repeated figure of an opera sinfonia", "label_en": "The repeated figure of an opera sinfonia", "hint": "听同音反复怎样代替旋律，这是开场段最常见的写法", "hint_en": "Hear repeated notes standing in for a tune, the most common opening gesture"}
 ```
+
+## Verification notes
+
+For Sinfonia, its time coordinate is [[period:baroque]], [[period:classical]]; further reading centres on [[glossary:overture]], [[glossary:symphony]]. The 4 catalogue references (pdmx-002711, atepp-002565, giantmidi-004753, giantmidi-005069) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

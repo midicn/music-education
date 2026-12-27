@@ -23,7 +23,8 @@ instances:
 sources:
   - 梅森生平、波士顿音乐教育与赞美诗编集，参 The New Grove Dictionary of Music and Musicians, "Mason, Lowell"
   - 十九世纪美国公立学校音乐课程与歌本传统，参通行梅森研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Lowell%20Mason · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["F4","A4","C5","F5","E5","C5","A4","F4","G4","F4"],"label":"梅森：四个声部一起走","label_en":"Mason: four parts moving together","hint":"借管风琴近似：听高声部领路，下面三个声部不抢。真正的赞美诗还要听每个声部自己的方向。","hint_en":"A church organ stands in: hear the top voice lead while the three below do not crowd it. The real hymns also let each part keep its own direction."}
 ```
+
+## 延伸核对
+
+《梅森》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:harmony]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（cyberhymnal-000883、cyberhymnal-002748、cyberhymnal-001395、cyberhymnal-004181）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Mason joined the European hymn tradition, American songbook publishing and the p
 ```audiolab
 {"type": "instrument", "gm": "Church Organ", "synth": "blown", "phrase": ["F4", "A4", "C5", "F5", "E5", "C5", "A4", "F4", "G4", "F4"], "label": "Mason: four parts moving together", "label_en": "Mason: four parts moving together", "hint": "借管风琴近似：听高声部领路，下面三个声部不抢。真正的赞美诗还要听每个声部自己的方向。", "hint_en": "A church organ stands in: hear the top voice lead while the three below do not crowd it. The real hymns also let each part keep its own direction."}
 ```
+
+## Verification notes
+
+For Lowell Mason, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:harmony]]; timbre references include [[instrument:voice]]. The 4 catalogue references (cyberhymnal-000883, cyberhymnal-002748, cyberhymnal-001395, cyberhymnal-004181) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用教学实践整理，不涉及外部数据引用
   - 涉及的旋律均标注来源与许可档位，可在线试听
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=First%20Steps%20%E2%80%94%20Where%20to%20Begin%20with%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,7 +52,16 @@ updated: 2026-11-02
 如果主要困难是看谱，可从 [[concept:pitch|音高]]与读谱开始；如果是不知道怎样安排练习，读 [[concept:practice-method|练习方法]]。器材方面先确认实际需要的音域、功能和使用场所，再比较借用、租赁或购买。
 
 一周后回看记录：哪些内容能独立完成，哪些还需要示范？据此调整目标，不用把完成同一首曲子的速度当作人与人之间的排名。
-:::
+
+## 继续系统学习
+
+围绕「从零开始学音乐，第一步做什么」这个起步问题，下面按由浅入深列出课程；若想把“选择一段短音乐，从模仿、节拍与音高开始建立练习目标”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 1 课 · 声音是什么](../../course/course-l01-sound/)
+- [第 3 课 · 节奏与拍子](../../course/course-l03-rhythm/)
+- [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
+
+
 
 ::: en
 Choose a small, finishable goal: recognising sections in a short piece, playing a melody, or writing eight bars in software. Different goals call for different knowledge and practice.
@@ -79,4 +89,13 @@ With a scale, first count the notes and sing two or three back. Learning every t
 For notation, begin with [[concept:pitch|Pitch]] and reading. For organising the work, consult [[concept:practice-method|Practice Methods]]. Before comparing borrowing, rental or purchase, establish the range, functions and practice space you actually need.
 
 Review your notes after a week: what can you now do independently, and what still needs a demonstration? Adjust the goal accordingly rather than ranking learners by how quickly they complete one piece.
-:::
+
+## Continue with the course
+
+For the starting question “First Steps — Where to Begin with Music”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Choose a short passage and set a goal using imitation, pulse and pitch
+
+- [Lesson 1 · What Sound Is](../../course/course-l01-sound/)
+- [Lesson 3 · Rhythm and Metre](../../course/course-l03-rhythm/)
+- [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
+
+

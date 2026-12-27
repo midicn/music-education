@@ -26,10 +26,11 @@ instances:
   - pdmx-002528 | 霍尔斯特《第二军乐组曲》Op.28 No.2 —— 管乐团编制里的金属打击乐用法
 sources:
   - 结构依通行制琴资料：两个**钢制半球壳**压合，上表面有一圈**凹陷音区（dimples）**与中心一处"ding"；下表面有一个开口（亥姆霍兹共鸣口）
-  - 「手碟属**体鸣**的有音高乐器 —— 钢壳本身整体振动」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「手碟属**体鸣**的有音高乐器 —— 钢壳本身整体振动」依 Hornbostel–Sachs 分类
   - 「常见音域约 D3–D5（依具体调式而定，通常 8–10 个音）」依通行乐器资料
   - 「2000 年前后由瑞士 PANArt 制成（原名 Hang），2000 年代后各地制作者大量仿制并统称 handpan」依乐器史
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Handpan · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

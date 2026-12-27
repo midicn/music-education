@@ -13,7 +13,8 @@ alias: [婚礼配乐, 婚礼视频音乐, wedding video music]
 order: 1
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
-updated: 2026-10-31
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Scoring%20a%20Wedding%20Video · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -42,7 +43,17 @@ updated: 2026-10-31
 - 每段切点与画面差在 ±0.5 秒内，誓言段落音乐低于 −18 LUFS 或直接静音。
 - 主旋律在成片里出现至少两次，第二次能被听出是同一段。
 - 交付 48 kHz / 24-bit WAV，另附一条 −14 LUFS 参考版给手机预览。
-:::
+
+## 衔接系统课程
+
+要把「婚礼视频配乐」这件事真正做成，建议顺着下面的课程把“婚礼配乐的任务不是写一首情歌，而是给誓言让位”背后的基础补齐；每课都有讲解、图示、练习与验收。
+
+- [第 20 课 · 听赏方法](../course/course-l20-listening/)
+- [第 28 课 · 录音基础](../course/course-l28-recording/)
+- [第 30 课 · 混音概念](../course/course-l30-mixing/)
+- [第 32 课 · 毕业项目](../course/course-l32-capstone/)
+
+
 
 ::: en
 In a wedding film, a score that steals the scene ruins half the edit. This path goes picture first, music second, voices last.
@@ -70,4 +81,14 @@ Three to six minutes of music that fits the cut exactly: entrance, ceremony, vow
 - Every cut lands within ±0.5 s of the intended frame; music under the vows sits below −18 LUFS or is muted.
 - The theme appears at least twice and the second appearance is recognisably the same theme.
 - Deliver 48 kHz / 24-bit WAV plus a −14 LUFS reference for phone preview.
-:::
+
+## Where this connects in the course
+
+To build the foundations behind “Scoring a Wedding Video”, work through the matching lessons below in order; each includes explanations, diagrams, practice and acceptance checks — focus: The job is not to write a love song; it is to leave room for the vows
+
+- [Lesson 20 · Listening Methods](../course/course-l20-listening/)
+- [Lesson 28 · Recording Basics](../course/course-l28-recording/)
+- [Lesson 30 · Mixing Concepts](../course/course-l30-mixing/)
+- [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
+
+

@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tang%20Daqu%20and%20Yanyue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 常被误会的地方
 
 常有人说《霓裳羽衣曲》原谱尚存，或把燕乐等同于胡乐。现存唐乐多为片段与后世重建，燕乐是中原与西域长期融合的结果，不是外来音乐的简单移植。
+
+## 延伸核对
+
+《唐代大曲与燕乐》延伸对照围绕[[glossary:daqu]]、[[glossary:yanyue]]、[[glossary:xuangong]]展开；音色参照可对照[[instrument:pipa]]。条目附带的 3 条曲库参照（essen-009678、chinafolk-007859、chinafolk-005565）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Begin with Yangguan Sandie, a later qin song on Wang Wei's poem, not a daqu, but
 ## What is often mistaken
 
 A common claim is that the score of Nishang Yuyi survives, or that yanyue was simply foreign music. Tang survivals are fragments and later reconstructions; yanyue was a long fusion of Central Plains and Central Asian practice, not a transplant.
+
+## Verification notes
+
+For Tang Daqu and Yanyue, further reading centres on [[glossary:daqu]], [[glossary:yanyue]], [[glossary:xuangong]]; timbre references include [[instrument:pipa]]. The 3 catalogue references (essen-009678, chinafolk-007859, chinafolk-005565) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

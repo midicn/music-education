@@ -18,11 +18,21 @@ instances:
   - essen-000829 | 《滚滚的黄河向东方》，听黄土高原的宽音域怎样被放进集体歌唱
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）.
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Yan%27an%20Forum%20on%20Literature%20and%20Art · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 当"为谁写"成为第一个问题，采风就不再是收集材料，而是规定作曲家必须去的地方。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1942年5月，延安杨家岭。 |
+| 发生了什么 | 1942年5月，延安召开文艺座谈会，毛泽东在5月2日与23日讲话，提出文艺为工农兵服务，讨论普及与提高的关系，并要求作家到群众中去。 |
+| 改变了什么 | 音乐的评价标准从作品好不好，扩展到为谁写、给谁听。 |
+| 听这个转折 | 先听《东方有一颗亮明星》，它与《东方红》同属一个曲调家族，听旋律骨架怎样容纳不同的词。 |
 
 ## 时间与地点
 
@@ -47,10 +57,23 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["D4","G4","A4","C5","A4","G4","E4","D4","G4","A4","C5","D5","C5","A4"],"label":"高腔与齐唱的接合","label_en":"A high solo line folding into unison","hint":"先听一个人唱的高音，再想整队人齐唱同一个音时会失去什么","hint_en":"Hear one voice reach the top note, then what is lost when a whole group sings it together"}
 ```
+
+## 延伸核对
+
+《延安文艺座谈会》的延伸阅读可从页首所列来源出发。条目附带的 3 条曲库参照（essen-000839、essen-000285、essen-000829）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 Once the first question became whom the music was for, collecting folk song stopped being research and became a place composers were required to go.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Yangjialing, Yan'an, May 1942. |
+| What happened | The Yan'an forum met in May 1942. |
+| What changed | The test of music widened from whether a work was good to whom it was written for and who heard it. |
+| Listen for the turn | Begin with the northern Shaanxi song A Bright Star in the East, which belongs to the same tune family as The East Is Red; hear how one melodic frame holds different words. |
 
 ## Time and place
 
@@ -75,4 +98,10 @@ This turn connects 音乐与政治, 民歌采集运动 and 中国音乐史分期
 ```audiolab
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["D4", "G4", "A4", "C5", "A4", "G4", "E4", "D4", "G4", "A4", "C5", "D5", "C5", "A4"], "label": "A high solo line folding into unison", "label_en": "A high solo line folding into unison", "hint": "先听一个人唱的高音，再想整队人齐唱同一个音时会失去什么", "hint_en": "Hear one voice reach the top note, then what is lost when a whole group sings it together"}
 ```
+
+## Verification notes
+
+For The Yan'an Forum on Literature and Art, follow the sources listed at the top. The 3 catalogue references (essen-000839, essen-000285, essen-000829) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -17,7 +17,8 @@ links:
   - "[[glossary:sync-license]]"
 sources:
   - 许可的类型与合同要素，参通行音乐产业教材；不构成法律意见
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=License · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

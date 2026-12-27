@@ -23,7 +23,8 @@ instances:
 sources:
   - Grove Music Online 的 Piano 条目，用于核对立式钢琴的批量生产
   - Cyril Ehrlich, The Piano, A History（Oxford University Press），用于核对钢琴价格与家庭普及
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Piano%20in%20the%20Home · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ## 接着读
 
 这条转折属于 [[period:romantic]]，乐器见 [[instrument:piano]]，体裁见 [[glossary:character-piece]]，公开独奏会是它的后续。
+
+## 延伸核对
+
+《客厅里的钢琴》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:character-piece]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（atepp-000330、atepp-000401、giantmidi-004587、atepp-005794）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Begin with the Arietta from Grieg's first Lyric Pieces, two phrases and a simple
 ## Read next
 
 The turn belongs to [[period:romantic]], with the instrument at [[instrument:piano]], the genre at [[glossary:character-piece]], and the public recital coming later.
+
+## Verification notes
+
+For The Piano in the Home, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:character-piece]]; timbre references include [[instrument:piano]]. The 4 catalogue references (atepp-000330, atepp-000401, giantmidi-004587, atepp-005794) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

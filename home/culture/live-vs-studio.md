@@ -21,7 +21,8 @@ instances:
 sources:
   - 现场与棚录差异的通识性讨论；不涉及具体唱片版本优劣的评价
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-10-03
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Live%20and%20Studio%20%E2%80%94%20Two%20Worlds%20of%20Sound · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

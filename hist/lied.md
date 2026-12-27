@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Lied（Oxford University Press），用于核对体裁定义与代表作曲家
   - The Cambridge Companion to the Lied, edited by James Parsons（Cambridge University Press, 2004），用于核对舒伯特与舒曼的歌曲
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Lied · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["G4","G4","G4","F#4","G4","A4","B4","A4","G4","F#4","E4","D4"],"label":"艺术歌曲的声乐线条","label_en":"A lied's vocal line","hint":"听歌声怎样用短句与重音跟着诗句走","hint_en":"Hear the voice shape short phrases and stresses around the poem"}
 ```
+
+## 延伸核对
+
+《艺术歌曲》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:lied]]、[[glossary:strophic-form]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（openscore-000008、m21-002947、m21-002953、openscore-000319）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ A lied is not a folk song, since its words are usually literary poetry. The pian
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["G4","G4","G4","F#4","G4","A4","B4","A4","G4","F#4","E4","D4"],"label":"A lied's vocal line","label_en":"A lied's vocal line","hint":"Hear the voice shape short phrases and stresses around the poem","hint_en":"Hear the voice shape short phrases and stresses around the poem"}
 ```
+
+## Verification notes
+
+For Lied, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:lied]], [[glossary:strophic-form]]; timbre references include [[instrument:voice]]. The 4 catalogue references (openscore-000008, m21-002947, m21-002953, openscore-000319) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

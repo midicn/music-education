@@ -16,7 +16,8 @@ links:
   - "[[glossary:opus]]"
 sources:
   - 许茨 SWV 与刊印集的对应，参 The New Grove Dictionary of Music and Musicians, "Schütz, Heinrich"；目录本体参 Werner Bittinger, Schütz-Werke-Verzeichnis（1960）
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=SWV%20Sch%C3%BCtz%20Works%20Catalogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

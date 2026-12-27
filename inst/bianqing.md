@@ -37,7 +37,8 @@ sources:
   - 「《考工记·磬氏》：**『已上则磨其旁，已下则磨其端』** —— 音过高就磨两个正面（相对变薄 → 降音），音过低就磨端面（相对变厚 → 升音）；唐贾公彦疏：**『凡乐器，厚则声清，薄则声浊』**」依文献
   - 「清代宫廷编磬**十六枚一组，大小同制，以磬体之薄厚区分音高**，声音由低到高，厚度依次递增」依清宫编磬资料
   - 「磬属于八音中的**石**」依通行资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bianqing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -222,6 +223,16 @@ updated: 2026-09-26
 - "磬的音高可以在演奏中调整。" 不能。它事先磨定，与编钟一样属于"交出音高"的乐器。
 - "磬只是钟的陪衬。" 它能独奏旋律。合奏时专管钟做不好的事：把轮廓点清楚。
 - "编磬和特磬是一回事。" 特磬是单件大磬，用于祭祀；编磬成组，用于宫廷音乐。
+
+## 练习与入门
+
+编磬是「跪坐而击、敲鼓部、音高固定」的石制打击乐器，入门核心是「击法多样 + 节奏准确 + 金石合奏」。
+
+1. **跪坐而击。** 编磬是一人双手执槌、跽而击（磬小得多，不需多人协作）。初学先练正确的持槌与击奏姿势。
+2. **敲「鼓部」。** 较长一臂叫鼓（主要敲击部位），较短一臂叫股。初学先练敲鼓部的准确位置与音头。
+3. **多种击法。** 单击、双击、轮击、刮奏、摇奏——音高固定，手法却不只是「敲一下」。初学先练单击与双击，再练轮击刮奏。
+4. **常见误区**：① 敲错部位——要敲鼓部（长臂），不是股；② 忽视击法变化——编磬手法多样，不只是敲一下；③ 一上来就练金石合奏——金石同鸣是正式位置，要先练稳单磬节奏。
+5. **自测标准**：持槌击奏姿势正确；鼓部敲击音头准确；单击双击节奏稳。达到这三条，就可以练简单编磬节奏与金石合奏声部了。
 
 ## 下一步
 
@@ -455,6 +466,25 @@ era, one ritual system — one set came through almost untouched, the other left
   a set (for court music) — two classes by venue and arrangement.
 - "Stone in the bayin is just a material label." It is only a material label — **but here it decides three
   things: the craft (grinding only), the colour (thin and hollow), and whether the object survives time.**
+
+## Practice and getting started
+
+The bianqing is a stone percussion instrument "struck while kneeling, on the drum part, at fixed pitches";
+the beginner's core is "varied strokes, accurate rhythm and bell-stone ensemble".
+
+1. **Struck while kneeling.** The bianqing is played by one person holding mallets in both hands, kneeling to
+   strike (the chime stones are much smaller, needing no teamwork). Drill the correct mallet-holding and
+   striking posture first.
+2. **Strike the "drum" part.** The longer arm is the drum (the main striking area), the shorter the gu arm.
+   Drill the accurate position and attack on the drum part first.
+3. **Varied strokes.** Single, double, tremolo, scraping and shaking — the pitch is fixed but the technique is not
+   just "one strike". Drill single and double strokes first, then tremolo and scraping.
+4. **Common pitfalls**: (1) striking the wrong part — hit the drum (long arm), not the gu arm; (2) ignoring stroke
+   variety — the bianqing has varied strokes, not just one strike; (3) jumping to bell-stone ensemble at once
+   — bells and chimes sounding together is its formal place, so steady single-chime rhythm first.
+5. **Self-check**: a correct mallet-holding and striking posture; an accurate attack on the drum part; steady
+   single and double stroke rhythm. Meet these three and you can play simple bianqing rhythms and bell-stone
+   ensemble parts.
 
 ## Next
 

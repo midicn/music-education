@@ -22,7 +22,8 @@ instances:
 sources:
   - Taruskin, Music in the Early Twentieth Century（Oxford, 2010），用于核对勋伯格、贝尔格与韦伯恩的年代
   - Grove Music Online 的 Atonality 与 Twelve-note music 条目，用于交叉核对术语与作品
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Atonality · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:modern]]，关键词见 [[glossary:tonality]]、[[glossary:chromaticism]] 与 [[glossary:motivic-development]]。
+
+## 延伸核对
+
+《无调性革命》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:tonality]]、[[glossary:chromaticism]]、[[glossary:motivic-development]]展开。条目附带的 3 条曲库参照（giantmidi-000181、giantmidi-001027、giantmidi-000930）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Berg's Piano Sonata keeps the frame of a sonata, yet the theme cannot find a ton
 ## Read next
 
 This turn belongs to [[period:modern]]; see [[glossary:tonality]], [[glossary:chromaticism]] and [[glossary:motivic-development]].
+
+## Verification notes
+
+For Atonality, its time coordinate is [[period:modern]]; further reading centres on [[glossary:tonality]], [[glossary:chromaticism]], [[glossary:motivic-development]]. The 3 catalogue references (giantmidi-000181, giantmidi-001027, giantmidi-000930) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

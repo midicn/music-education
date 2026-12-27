@@ -26,7 +26,7 @@ sources:
   - https://committee.iso.org/standard/3601.html?browse=tc
   - https://cdn.standards.iteh.ai/samples/3601/3e7b175fdcae4a2aa09f9d0db4ac099d/ISO-16-1975.pdf
   - https://www.forschung.schola-cantorum-basiliensis.ch/en/forschung/ina-lohr-project/smith-low-pitch.html
-updated: 2026-11-03
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +53,10 @@ ISO/R 16-1955是1955年的推荐文件。1975年发布的ISO 16以技术内容�
 ## 相关
 
 见 [[glossary:pitch]]、[[glossary:concert-pitch]] 与 [[instrument:organ]]。
+
+## 延伸核对
+
+《A=440 的由来》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:pitch]]、[[glossary:concert-pitch]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（pdmx-000922、pdmx-000726、pdmx-001563、pdmx-002214）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +83,10 @@ These works illustrate musical writing across periods, not the tuning of their o
 ## Related
 
 See [[glossary:pitch]], [[glossary:concert-pitch]] and [[instrument:organ]].
+
+## Verification notes
+
+For The Rise of A=440, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:pitch]], [[glossary:concert-pitch]]; timbre references include [[instrument:organ]]. The 4 catalogue references (pdmx-000922, pdmx-000726, pdmx-001563, pdmx-002214) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

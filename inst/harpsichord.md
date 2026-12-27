@@ -26,10 +26,11 @@ instances:
   - pdmx-001882 | Carol of the Bells —— 标题指向钟铃一类音色的曲目，可作音色联想
 sources:
   - 结构依通行制琴资料：**键盘**经拨子（传统为**羽管**，现代多为塑料）拨弦；每音可有多根弦与多组拨子；**音栓（stops）**控制哪一组弦发声
-  - 「大键琴属**弦鸣**乐器（键盘拨弦）」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「大键琴属**弦鸣**乐器（键盘拨弦）」依 Hornbostel–Sachs 分类
   - 「常见音域约 F1–F6，视乐器形制而定」依通行乐器资料
-  - 「拨弦的力度由机械固定，按键快慢不影响音量 —— 因此大键琴不能靠触键控制力度」依乐器声学
-updated: 2026-09-26
+  - https://www.acs.psu.edu/drussell/Demos.html · 「拨弦的力度由机械固定，按键快慢不影响音量 —— 因此大键琴不能靠触键控制力度」依乐器声学
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Harpsichord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -210,6 +211,16 @@ updated: 2026-09-26
   也用到了音栓切换等它独有的手段。
 - "它和大键琴、击弦古钢琴是一回事。" 三者都是"早期键盘"，
   但触发方式不同（拨弦 / 击弦），可控性与音量差别极大。
+
+## 练习与入门
+
+大键琴是「拨弦发声、触键不影响力度、装饰音是核心」的巴洛克键盘乐器，入门核心是「装饰音 + 音栓切换 + 不平均律」。
+
+1. **装饰音是核心技法。** 大键琴不能靠力度做表情，所以装饰音（颤音、波音、倚音）承担了大量表现任务。初学先练基本装饰音（颤音与倚音），按巴洛克惯例加花。
+2. **触键影响音色细节。** 触键不改变力度，但按键速度与深度会稍影响拨子动作。初学先练干净触键（音不闷不炸），再练速度变化。
+3. **音栓切换与多排键盘。** 较大乐器有两排键盘，可分别对应不同音栓组合，做音色对比。初学先练单排键盘单音栓，再学音栓切换。
+4. **常见误区**：① 用钢琴的力度观念弹大键琴——它触键不改变力度，表情靠装饰音；② 忽视装饰音——装饰音是大键琴的表现核心，不练就丢了它的味道；③ 用现代平均律——巴洛克调律方式不同，直接影响和声色彩。
+5. **自测标准**：基本装饰音按惯例弹出；触键干净、音不闷不炸；单排键盘音阶可靠。达到这三条，就可以练简单巴洛克大键琴曲与装饰音练习了。
 
 ## 下一步
 
@@ -401,6 +412,27 @@ it cannot do. A change in taste alone was enough to retire a dominant instrument
   including music exploiting its unique stop changes.
 - "Harpsichord, clavichord, spinet — all the same." All are "early keyboards" but their triggers differ
   (plucked versus struck), with huge differences in control and volume.
+
+## Practice and getting started
+
+The harpsichord is a Baroque keyboard instrument that "sounds by plucking, where touch does not affect
+dynamics and ornamentation is the core"; the beginner's core is "ornamentation, stop changes and
+non-equal temperament".
+
+1. **Ornamentation is the core technique.** The harpsichord cannot express through dynamics, so ornamentation
+   (trills, mordents, appoggiaturas) carries much of the expressive task. Drill basic ornaments (trills and
+   appoggiaturas) first, adding graces by Baroque convention.
+2. **Touch affects tone detail.** Touch does not change dynamics, but key speed and depth slightly affect the
+   plectrum's action. Drill clean touching first (no dull or harsh notes), then speed variation.
+3. **Stop changes and two manuals.** Larger instruments have two manuals for different stop combinations,
+   allowing tonal contrast. Drill a single manual and stop first, then stop changes.
+4. **Common pitfalls**: (1) using piano dynamics on the harpsichord — its touch does not change volume, and
+   expression comes from ornamentation; (2) ignoring ornaments — they are the expressive core, and without
+   them its flavour is lost; (3) using modern equal temperament — Baroque tuning differs and directly affects
+   harmonic colour.
+5. **Self-check**: basic ornaments played by convention; clean touch with no dull or harsh notes; reliable
+   scales on a single manual. Meet these three and you can play simple Baroque harpsichord pieces and
+   ornament drills.
 
 ## Next
 

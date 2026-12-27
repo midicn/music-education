@@ -33,7 +33,8 @@ sources:
   - 簧片归类：按簧管三分法（单簧 / 双簧 / **自由簧**），巴乌与**笙**同列**自由簧**；「**巴乌的簧片虽为硬质铜簧，由于做得很薄和舌端渐窄，振动受空气柱影响，兼具软簧性质。笙的铜簧也很薄，须与空气柱耦合振动。这两种乐器均为世所鲜见的特例**」；「**自体簧**的簧舌是从座板或管体本身割出，如巴乌 · 中国笙」依乐器分类资料
   - ⚠️ **术语口径**：部分资料将巴乌写作「**单簧**气鸣乐器」—— 此处「单簧」指**一管一枚簧片**；按乐器分类的簧管三分法，它与笙同列**自由簧**依分类资料
   - 「巴乌属于八音中的**竹** —— 以竹管制成」依通行资料
-updated: 2026-09-27
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bawu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -146,6 +147,16 @@ updated: 2026-09-27
 ## 名字：两个人拼成一个词
 
 它在各民族的口袋里没有一个统一的公式。彝语叫吉非里、比鲁、乌勒，哈尼语叫梅巴、妞巴、各比，傣语叫筚、毕姑，侗语叫拜。葫芦丝那边，五种语言都是「管词加葫芦」，同一条加法各写一遍；巴乌这边各写各的，汉语名再从传说里单独发明一个。
+
+## 练习与入门
+
+巴乌是「一支竹子一片铜簧、吹吸皆发声」的自由簧吹管乐器，入门核心是「口风稳定 + 吹吸对称 + 气息控制」。
+
+1. **口风与含簧。** 巴乌靠铜簧振动发声，含簧不要太大（太大漏气）也不要太小（音发紧）。初学先练「虚吹」找稳定发音位置。
+2. **吹吸皆发声是特色。** 巴乌吹与吸都能发声（类似笙），这是它的特色。初学先练单音吹与吸发音，建立吹吸对称手感。
+3. **气息控制是核心。** 巴乌耗气适中但吹吸阻力不同，气息不稳音就虚。先练单音长音（音不抖、气不断），再练音阶。
+4. **常见误区**：① 把吸当换气——巴乌的吸是发声方向，不是换气；② 忽视口风稳定——含簧大小影响发音，要先固定；③ 一上来就练快速乐句——要先练稳单音与音阶。
+5. **自测标准**：能找到稳定发音的口风位置；单音吹吸发音干净；音阶吹匀、长音气稳。达到这三条，就可以练简单巴乌曲了。
 
 ## 从山野到舞台
 
@@ -282,6 +293,24 @@ Each explains one thing: the name, the purpose, the structure. And the tongue th
 ## A name spliced from two people
 
 Yi, Hani, Dai and Dong each have their own word for it. The hulusi next door did the same sum in five languages, pipe word plus gourd. The bawu did not; each language went its own way, and the Chinese name was invented separately, out of the legend.
+
+## Practice and getting started
+
+The bawu is a free-reed wind instrument of "one bamboo and one copper reed, sounding on both blow and draw";
+the beginner's core is "a stable embouchure, blow-draw symmetry and breath control".
+
+1. **Embouchure and the reed.** The bawu sounds by a copper reed vibrating; do not take too big a mouthful (air
+   leaks) or too small (tight tone). Drill "breathing tone" first to find a stable speaking position.
+2. **Sounding on both blow and draw is its trait.** The bawu sounds on both blowing and drawing (like the
+   sheng), which is its signature. Drill single-note blow and draw first to build symmetry.
+3. **Breath control is the core.** The bawu's air demand is moderate but blow and draw resistance differs;
+   unsteady breath makes the tone airy. Drill single-note long tones first (steady air, no wobble), then
+   scales.
+4. **Common pitfalls**: (1) treating drawing as breathing — the bawu's draw is a sounding direction; (2)
+   ignoring embouchure stability — the mouthful size affects the sound, so fix it first; (3) jumping to fast
+   passages at once — steady single notes and scales come first.
+5. **Self-check**: you can find a stable speaking embouchure; clean single-note blow and draw; even scales
+   with steady long tones. Meet these three and you can play simple bawu pieces.
 
 ## From the hills to the stage
 

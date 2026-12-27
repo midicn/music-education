@@ -16,7 +16,8 @@ links:
   - "[[glossary:clef]]"
 sources:
   - 8va 与 8vb 的记谱含义，参 The New Grove Dictionary of Music and Musicians, "Octave"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=8va · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

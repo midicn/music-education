@@ -16,7 +16,8 @@ links:
   - "[[glossary:multiband-compression]]"
 sources:
   - 动态均衡的阈值与频段处理，参 Bobby Owsinski, The Mixing Engineer's Handbook 与 Huber & Runstein, Modern Recording Techniques
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Dynamic%20EQ · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

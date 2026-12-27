@@ -22,7 +22,8 @@ instances:
 sources:
   - 《宋书·乐志》— 相和歌与三调记载核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Xianghe%20Song · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"T q q q T q q q","bpm":60,"label":"相和歌的执节与应和（示意）","label_en":"Beat-keeping and answering in xianghe song, schematic","hint":"强拍像执节者，弱拍像丝竹与众人应和；真实相和歌还有解、趋、乱的段落变化。","hint_en":"The strong beat is the singer's drum, the weak beats the answering instruments and voices. Real xianghe song also had jie, qu and luan sections."}
 ```
+
+## 延伸核对
+
+《相和歌》延伸对照围绕[[glossary:xianghe-ge]]、[[glossary:qingyue]]展开；音色参照可对照[[instrument:sheng]]、[[instrument:paiban]]。条目附带的 3 条曲库参照（essen-000005、essen-000170、chinafolk-000000）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ The usual mistake is to equate xianghe song with labour haozi. A haozi is a work
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "T q q q T q q q", "bpm": 60, "label": "Beat-keeping and answering in xianghe song, schematic", "label_en": "Beat-keeping and answering in xianghe song, schematic", "hint": "The strong beat is the singer's drum, the weak beats the answering instruments and voices. Real xianghe song also had jie, qu and luan sections.", "hint_en": "The strong beat is the singer's drum, the weak beats the answering instruments and voices. Real xianghe song also had jie, qu and luan sections."}
 ```
+
+## Verification notes
+
+For Xianghe Song, further reading centres on [[glossary:xianghe-ge]], [[glossary:qingyue]]; timbre references include [[instrument:sheng]], [[instrument:paiban]]. The 3 catalogue references (essen-000005, essen-000170, chinafolk-000000) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Protest song 条目，用于核对工人歌曲与民权歌曲的传播方式
   - Dorian Lynskey, 33 Revolutions per Minute（A History of Protest Songs，Faber，2011），用于核对Bella Ciao与二十世纪抗议歌曲的场合
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Protest%20Song · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 一把 [[instrument:acoustic-guitar]] 和一群人的 [[instrument:voice]] 就够，录音工业让这种声音进入 [[period:contemporary]] 的全球媒体。
+
+## 延伸核对
+
+《抗议歌曲》时间坐标落在[[period:contemporary]]；音色参照可对照[[instrument:acoustic-guitar]]、[[instrument:voice]]。条目附带的 3 条曲库参照（pdmx-001427、pdmx-001594、pdmx-002082）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Listen to the alternation of leader and chorus, and whether the chorus sits high
 ## Read next
 
 One [[instrument:acoustic-guitar]] and a crowd of [[instrument:voice]] are enough; the recording industry carried this sound into the global media of [[period:contemporary]].
+
+## Verification notes
+
+For Protest Song, its time coordinate is [[period:contemporary]]; timbre references include [[instrument:acoustic-guitar]], [[instrument:voice]]. The 3 catalogue references (pdmx-001427, pdmx-001594, pdmx-002082) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

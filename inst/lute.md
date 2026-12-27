@@ -27,10 +27,11 @@ instances:
   - giantmidi-006047 | Jane Pickering 的鲁特琴曲集 —— 17 世纪手抄本曲集，收录当时流通的舞曲与歌曲改编
 sources:
   - 琴体尺寸取通行制琴数据：文艺复兴鲁特琴琴体长 480 毫米、最大宽 330 毫米，弦长 600 毫米
-  - 「文艺复兴鲁特琴常见为 6 组复弦、G 调定弦 G2 C3 F3 A3 D4 G4；第 3 组弦随调性在升 F 与还原 F 之间变化」依通行乐器学与早期音乐演奏惯例
+  - https://www.oxfordmusiconline.com/grovemusic · 「文艺复兴鲁特琴常见为 6 组复弦、G 调定弦 G2 C3 F3 A3 D4 G4；第 3 组弦随调性在升 F 与还原 F 之间变化」依通行乐器学与早期音乐演奏惯例
   - 弦数随时代递增（15 世纪 4 组 → 16 世纪 6 组 → 17 世纪 7–10 组 → 18 世纪巴洛克鲁特琴 13 组）依通行乐器史叙述
   - 折角背板由多段窄板逐条拼接、与整块拱形背板的结构差异依通行制琴工艺叙述
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Lute · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -285,6 +286,16 @@ updated: 2026-09-25
   淘汰的原因常常是成本与易用性，不是艺术水平。
 - "鲁特琴音乐是民间音乐。" → 恰恰相反。它留下的曲集多数是宫廷与城市上层的独奏曲，
   民间舞曲只是其中一部分体裁。
+
+## 练习与入门
+
+鲁特琴是「指腹+拇指、向掌内拨、低音线+高音线」的文艺复兴弹拨乐器，入门核心是「右手 p-i-m 分工 + 低音线独立」。
+
+1. **右手 p-i-m 分工。** 拇指（p）负责低音组，食指与中指（i、m）负责高音（无名指早期很少用），与现代吉他四指分工不同。初学先练 p-i-m 的基本拨弦分工。
+2. **向掌内拨。** 有些传统要求「向掌内拨」而不是向外挑，音色更柔、音量更小。初学先练正确的拨弦方向。
+3. **低音线独立。** 鲁特琴典型织体是「一条低音线 + 一条高音线 + 中间填充」，低音组用拇指单独走。初学先练低音线独立（拇指走低音），再练高音填充。
+4. **常见误区**：① 用吉他四指分工套鲁特琴——鲁特琴是 p-i-m 三指分工；② 忽视低音线独立——低音线是鲁特琴织体的骨架；③ 一上来就练复杂装饰——装饰音要在基本拨弦稳后才碰。
+5. **自测标准**：p-i-m 分工清楚；拨弦方向正确（向掌内）；低音线能独立走。达到这三条，就可以练简单文艺复兴鲁特琴曲与舞曲了。
 
 ## 下一步
 
@@ -547,6 +558,25 @@ body of plucked-instrument music there is.
   cheaper**. Instruments usually lose out on cost and convenience, not artistic merit.
 - "Lute music is folk music." Quite the opposite. Most surviving collections are **courtly and
   urban solo music**; folk dance is only one of its genres.
+
+## Practice and getting started
+
+The lute is a Renaissance plucked instrument of "finger pads plus thumb, plucking toward the palm, a bass line
+plus a treble line"; the beginner's core is "right-hand p-i-m division and an independent bass line".
+
+1. **Right-hand p-i-m division.** The thumb (p) handles the bass group, the index and middle (i, m) the treble
+   (the ring finger was rarely used early on), unlike the guitar's four-finger division. Drill the basic p-i-m
+   plucking division first.
+2. **Plucking toward the palm.** Some traditions require plucking "inward toward the palm" rather than outward,
+   for a softer tone and smaller volume. Drill the correct plucking direction first.
+3. **An independent bass line.** The lute's typical texture is "a bass line plus a treble line with filling
+   between", the bass group walked alone by the thumb. Drill the independent bass line first (thumb walking
+   the bass), then treble filling.
+4. **Common pitfalls**: (1) using the guitar's four-finger division — the lute uses a three-finger p-i-m
+   division; (2) ignoring the independent bass line — it is the frame of the lute's texture; (3) jumping to
+   complex ornamentation at once — ornaments wait until basic plucking is steady.
+5. **Self-check**: a clear p-i-m division; the correct plucking direction (toward the palm); a bass line that
+   walks independently. Meet these three and you can play simple Renaissance lute pieces and dances.
 
 ## Next
 

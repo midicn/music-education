@@ -15,7 +15,8 @@ links:
   - "[[glossary:woo]]"
 sources:
   - Op. posth. 的出版性质与肖邦遗作号，参 The New Grove Dictionary of Music and Musicians, "Opus" 与 "Chopin, Fryderyk Franciszek"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Op.%20posth.%20Posthumous%20Opus · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

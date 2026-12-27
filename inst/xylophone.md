@@ -26,11 +26,12 @@ instances:
   - pdmx-002528 | 霍尔斯特《第二军乐组曲》Op.28 No.2 —— 管乐团编制里木琴类乐器的用法
 sources:
   - 结构依通行制琴资料：**硬木条**（传统为玫瑰木，现代亦用合成材料）按音高排列，下方各有**共鸣管**（金属或木制）增强低频与音量
-  - 「木琴属**体鸣**的有音高乐器 —— 木条本身是振源」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「木琴属**体鸣**的有音高乐器 —— 木条本身是振源」依 Hornbostel–Sachs 分类
   - 「音域约 F4–C8（视琴条数）」依通行乐器资料
-  - 「木琴条更硬更薄、共鸣管更短，因此音色比马林巴更干更脆、余音更短」依乐器制作与声学通识
+  - https://www.acs.psu.edu/drussell/Demos.html · 「木琴条更硬更薄、共鸣管更短，因此音色比马林巴更干更脆、余音更短」依乐器制作与声学通识
   - 「**木条越短 → 音越高**」依板振动原理（频率与长度的平方成反比）
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Xylophone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

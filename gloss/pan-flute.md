@@ -17,7 +17,8 @@ links:
   - "[[glossary:ney]]"
 sources:
   - 各语种乐器名与形制，参 The New Grove Dictionary of Music and Musicians, "Panpipes"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pan%20Flute · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

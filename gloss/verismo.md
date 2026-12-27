@@ -16,7 +16,8 @@ links:
   - "[[glossary:opera-seria]]"
 sources:
   - 意大利真实主义的文学渊源、代表作品与声乐风格，参 The New Grove Dictionary of Music and Musicians, "Verismo"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Verismo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

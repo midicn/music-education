@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Recorded sound".
   - Michael Chanan, Repeated Takes (Verso).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20History%20of%20Recording · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 相关
 
 录音史横跨[[period:modern]]与[[period:contemporary]]，技术术语见[[glossary:midi-protocol]]，媒介落到[[instrument:tape-music]]。
+
+## 延伸核对
+
+《录音技术史》时间坐标落在[[period:modern]]、[[period:contemporary]]；延伸对照围绕[[glossary:midi-protocol]]展开；音色参照可对照[[instrument:tape-music]]。条目附带的 4 条曲库参照（pdmx-002895、giantmidi-009383、atepp-002446、atepp-000016）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ Begin with the melody of Mattinata and imagine it written for a tenor and a gram
 ## Related
 
 Recording history crosses [[period:modern]] and [[period:contemporary]], with [[glossary:midi-protocol]] and [[instrument:tape-music]].
+
+## Verification notes
+
+For A History of Recording, its time coordinate is [[period:modern]], [[period:contemporary]]; further reading centres on [[glossary:midi-protocol]]; timbre references include [[instrument:tape-music]]. The 4 catalogue references (pdmx-002895, giantmidi-009383, atepp-002446, atepp-000016) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

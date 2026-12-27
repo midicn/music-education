@@ -23,7 +23,8 @@ instances:
 sources:
   - Larry Stempel, Showtime：A History of the Broadway Musical Theater（W. W. Norton, 2010），用于核对百老汇音乐剧的年代与作品
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Musical Theatre，用于交叉核对体裁边界与人物
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Musical%20Theatre · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["G4","C5","E5","D5","C5","G4","A4","C5"],"label":"序曲式的铜管号角","label_en":"An overture-like brass call","hint":"听这个短句怎样在剧首交代时代与地点","hint_en":"Hear how this short call sets time and place at the top of the show"}
 ```
+
+## 延伸核对
+
+《音乐剧》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:musical-theatre]]展开；音色参照可对照[[instrument:voice]]、[[instrument:trumpet]]。条目附带的 4 条曲库参照（pdmx-001853、pdmx-002775、pdmx-000551、pdmx-000545）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Musical theatre is not opera, since it relies on microphones and popular singing
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["G4","C5","E5","D5","C5","G4","A4","C5"],"label":"An overture-like brass call","hint":"Hear how this short call sets time and place at the top of the show"}
 ```
+
+## Verification notes
+
+For Musical Theatre, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:musical-theatre]]; timbre references include [[instrument:voice]], [[instrument:trumpet]]. The 4 catalogue references (pdmx-001853, pdmx-002775, pdmx-000551, pdmx-000545) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

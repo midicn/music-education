@@ -11,7 +11,10 @@ tags: [能力, 写作]
 tags_en: [level, writing]
 alias: [能写歌, 会编曲, 有作品, writer level]
 order: 3
-updated: 2026-10-30
+sources:
+  - 本页为路径导航，链接目标为已发布条目（2026-12-01 核对）
+  - "https://en.wikipedia.org/wiki/Special:Search?search=You%20Write%20or%20Arrange · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -38,6 +41,16 @@ updated: 2026-10-30
 - 同一张混音在三套系统上暴露的问题一致。
 - 能对着参考曲说出自己作品的三处具体差异。
 - 交付文件一次通过平台或客户的要求，不用返工。
+
+## 学完能做什么
+
+- 把同一个混音放到三套系统上核对，指出一致的问题，并对照参考曲说出三处具体差别。
+- 把一个动机发展成结构完整的成品，按平台或客户规范一次交付、不返工。
+- 写出一份自己能重复使用的制作与检查清单，而不是每次从零试错。
+
+## 预计课时与课程入口
+
+大约 8–10 周，每周 4–6 小时。读[课程总目录](../course/course-index/)第 7–13 课（和声、曲式、织体、听辨）与第 28–32 课（录音、DAW、混音、AI、毕业项目），并配合[修复、混音与交付](../path-finish/)。
 :::
 
 ::: en
@@ -64,4 +77,14 @@ The mastering chain and multiband compression, film scoring workflow, AI licensi
 - The same mix shows the same problems on three different systems.
 - Against a reference you can name three concrete differences in your own track.
 - A delivery passes platform or client requirements first time, with no rework.
+
+## What you can do afterwards
+
+- Check the same mix on three systems, identify problems that persist, and name three concrete differences from a reference.
+- Develop a motif into a finished piece and deliver it once against platform or client specs with no rework.
+- Keep a repeatable production and checklist routine instead of starting from zero every time.
+
+## Estimated time and course entry
+
+About 8–10 weeks at 4–6 hours a week. Take lessons 7–13 in the [course catalogue](../course/course-index/) (harmony, form, texture, ear training) plus lessons 28–32 (recording, DAW, mixing, AI, capstone), together with [repair, mix and deliver](../path-finish/).
 :::

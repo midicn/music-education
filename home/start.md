@@ -13,7 +13,8 @@ alias: [新手入门, 入门引导, 从零开始, start here, beginners guide]
 order: 0
 sources:
   - 入门引导的目录页：按阶段和问题分组，各条目均可在站内继续读
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Start%20Here%20%E2%80%94%20a%20Beginner%27s%20Guide%20to%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -76,7 +77,17 @@ updated: 2026-11-02
 3. **随时回来**——卡住的时候，回来换一篇读，比硬扛有效。
 
 想继续找内容？可以看[学音乐](../learn/)、[做音乐](../make/)，或进入[互动工具](../tools/)动手试一试。
-:::
+
+## 衔接系统课程
+
+这份引导回答“从哪里开始”；若想按顺序补齐读谱、听辨与制作基础，可进入系统课程。
+
+- [音乐课程总目录](../course/course-index/)
+- [第 1 课 · 声音是什么](../course/course-l01-sound/)
+- [第 3 课 · 节奏与拍子](../course/course-l03-rhythm/)
+- [第 6 课 · 读谱练习](../course/course-l06-sightread/)
+
+
 
 ::: en
 "You want to learn music and have no idea where to start" — this guide is written for exactly that.
@@ -138,4 +149,14 @@ Thirty short pieces, one question each; **every one ends with a "Next"** that se
 3. **Come back any time** — when stuck, switching to another piece beats pushing through.
 
 Looking for another topic? Try [Learn music](../learn/), [Make music](../make/) or the [interactive tools](../tools/).
-:::
+
+## Where this connects in the course
+
+This guide answers where to start; to build reading, listening and production foundations in order, continue with the course.
+
+- [Course index](../course/course-index/)
+- [Lesson 1 · What Sound Is](../course/course-l01-sound/)
+- [Lesson 3 · Rhythm and Metre](../course/course-l03-rhythm/)
+- [Lesson 6 · Sight-reading Practice](../course/course-l06-sightread/)
+
+

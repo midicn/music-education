@@ -17,7 +17,8 @@ links:
   - "[[glossary:patchbay]]"
 sources:
   - 延迟补偿在 DAW 中的机制，参通行录音教材
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Latency%20Compensation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

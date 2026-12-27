@@ -18,7 +18,8 @@ instances:
   - essen-000231 | 西北花儿《枝枝花儿顺墙栽》，高腔与自由延长，听本土唱法与美声训练的差距
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）.
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20National%20Conservatory%20of%201927 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","G4","F#4","D4","B3","G3","A3","C4","E4","A4"],"label":"艺术歌曲的钢琴伴奏型","label_en":"A piano figure from an art song","hint":"听伴奏的三连音怎样托住人声的长音，再想五声旋律放进去会哪里不合","hint_en":"Hear the triplets supporting a long vocal line, then where a pentatonic tune would fit badly"}
 ```
+
+## 延伸核对
+
+《国立音乐院》的延伸阅读可从页首所列来源出发。条目附带的 3 条曲库参照（openscore-000250、essen-000496、essen-000231）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ This turn connects 巴黎音乐学院建立, 中国音乐史分期 and 音乐教
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["G3", "B3", "D4", "G4", "F#4", "D4", "B3", "G3", "A3", "C4", "E4", "A4"], "label": "A piano figure from an art song", "label_en": "A piano figure from an art song", "hint": "听伴奏的三连音怎样托住人声的长音，再想五声旋律放进去会哪里不合", "hint_en": "Hear the triplets supporting a long vocal line, then where a pentatonic tune would fit badly"}
 ```
+
+## Verification notes
+
+For The National Conservatory of 1927, follow the sources listed at the top. The 3 catalogue references (openscore-000250, essen-000496, essen-000231) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

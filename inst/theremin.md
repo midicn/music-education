@@ -32,8 +32,9 @@ sources:
  - **古典一侧也不缺**：「**Henry Cowell 与 Edgard Varèse** 等古典作曲家为它写过作品」；「**肖斯塔科维奇**是**最早把特雷门琴写进管弦乐**的作曲家之一（1931 年电影《Aldna》配乐）」； **名家**：**Clara Rockmore** 是它最著名的演奏大家
  - **原型结构**：「**第一台原型**是一只木箱装电子电路 + 一根垂直天线控音高 + **一个踏板控音量**；捷尔明很快把踏板**换成了水平环形天线**——即今天通行的形制」；「1920 年代电路全用**真空管**；现代设计用运放、模拟乘法器与 CMOS 振荡器 IC——**原理完全相同，元件只是更小更稳**」依专题类资料
  - **定位（电子段的起点）**：「它是**最早的电子乐器之一**」与「**合成器的先声**（a forerunner of the synthesizer）」—— **电子段从它写起，因为后面所有合成器的「以电发声、以电压控形」都从这一步开始**
- - 「特雷门琴属**电鸣**（Electrophone · 电子振荡发声）」依 Hornbostel–Sachs 分类（1940 年后增补的第五类）
-updated: 2026-10-04
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「特雷门琴属**电鸣**（Electrophone · 电子振荡发声）」依 Hornbostel–Sachs 分类（1940 年后增补的第五类）
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Theremin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

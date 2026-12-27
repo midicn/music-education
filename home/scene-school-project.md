@@ -13,7 +13,8 @@ alias: [音乐作业, 学校音乐作业, school music project]
 order: 8
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
-updated: 2026-10-31
+  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20School%20Music%20Project · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -42,7 +43,19 @@ updated: 2026-10-31
 - 小节总数、拍号与调号前后一致，无越界或漏拍的音符。
 - 音频与谱面逐小节对得上，速度标记与实际演奏一致。
 - 文件格式与命名符合老师要求（PDF / MP3 / WAV），附带一段 100 字以内的创作说明。
-:::
+
+## 衔接系统课程
+
+要把「学校音乐作业」这件事真正做成，建议顺着下面的课程把“作业先按评分点做，再谈创意”背后的基础补齐；每课都有讲解、图示、练习与验收。
+
+- [第 3 课 · 节奏与拍子](../course/course-l03-rhythm/)
+- [第 7 课 · 音程深化：和弦](../course/course-l07-chords/)
+- [第 8 课 · 调与调号](../course/course-l08-key/)
+- [第 10 课 · 曲式](../course/course-l10-form/)
+- [第 12 课 · 中国音乐元素](../course/course-l12-chinese/)
+- [第 32 课 · 毕业项目](../course/course-l32-capstone/)
+
+
 
 ::: en
 School projects usually lose marks for **wrong format, incomplete structure or missing the brief**, not for lack of invention.
@@ -70,4 +83,16 @@ Whatever the assignment asks for: a score, a recording, an analysis, or a combin
 - Bar count, time signature and key signature agree throughout, with no stray or missing beats.
 - Audio matches the score bar for bar, and the tempo marking matches the performance.
 - File format and naming follow the teacher's requirement (PDF / MP3 / WAV), with a note under 100 words.
-:::
+
+## Where this connects in the course
+
+To build the foundations behind “A School Music Project”, work through the matching lessons below in order; each includes explanations, diagrams, practice and acceptance checks — focus: Build to the marking scheme first, then talk about creativity
+
+- [Lesson 3 · Rhythm and Metre](../course/course-l03-rhythm/)
+- [Lesson 7 · Intervals Deeper: Chords](../course/course-l07-chords/)
+- [Lesson 8 · Keys and Key Signatures](../course/course-l08-key/)
+- [Lesson 10 · Musical Form](../course/course-l10-form/)
+- [Lesson 12 · Chinese Musical Elements](../course/course-l12-chinese/)
+- [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
+
+

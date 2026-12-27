@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Bach, Johann Sebastian 与 Drinking song 条目，用于核对饮食歌曲的场合与体裁
   - 詹姆斯·盖恩斯，《Evening in the Palace of Reason》中关于巴赫与莱比锡咖啡文化的章节，用于核对《咖啡康塔塔》的背景
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Food · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-11-02
 ## 接着读
 
 餐桌音乐常落在 [[glossary:cantata]] 与歌曲之间，[[period:baroque]] 的咖啡馆给它公共空间，[[instrument:harpsichord]] 则是沙龙餐桌的常客。
+
+## 延伸核对
+
+《饮食与音乐》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:cantata]]展开；音色参照可对照[[instrument:harpsichord]]。条目附带的 3 条曲库参照（pdmx-001408、essen-001316、giantmidi-006866）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Separate the uses of the examples: a cantata advances a dramatic exchange, a dri
 ## Read next
 
 Table music sits between the [[glossary:cantata]] and the song; the coffee houses of [[period:baroque]] gave it a public room, and the [[instrument:harpsichord]] was a regular at the salon table.
+
+## Verification notes
+
+For Music and Food, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:cantata]]; timbre references include [[instrument:harpsichord]]. The 3 catalogue references (pdmx-001408, essen-001316, giantmidi-006866) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

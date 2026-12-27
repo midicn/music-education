@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Invention, 用于核对创作年代与教学用途
   - Christoph Wolff, Johann Sebastian Bach, The Learned Musician, 用于核对克滕时期的键盘教材背景
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Invention · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["C4","E4","G4","C5","B4","G4","E4","D4","C4"],"label":"创意曲主题的骨架","label_en":"The frame of an invention subject","hint":"先听这条单线，再想象第二声部在同一主题上晚一小节进入，两条线互相追赶","hint_en":"Hear this single line, then imagine a second voice entering a bar later on the same subject, the two chasing each other"}
 ```
+
+## 延伸核对
+
+《创意曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:counterpoint]]、[[glossary:contrapuntal-imitation]]展开；音色参照可对照[[instrument:harpsichord]]。条目附带的 4 条曲库参照（atepp-001884、atepp-001886、atepp-001875、giantmidi-006502）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ An invention is not free improvisation, because every piece has a strict plan of
 ```audiolab
 {"type": "instrument", "gm": "Harpsichord", "synth": "plucked", "phrase": ["C4", "E4", "G4", "C5", "B4", "G4", "E4", "D4", "C4"], "label": "The frame of an invention subject", "label_en": "The frame of an invention subject", "hint": "先听这条单线，再想象第二声部在同一主题上晚一小节进入，两条线互相追赶", "hint_en": "Hear this single line, then imagine a second voice entering a bar later on the same subject, the two chasing each other"}
 ```
+
+## Verification notes
+
+For Invention, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:counterpoint]], [[glossary:contrapuntal-imitation]]; timbre references include [[instrument:harpsichord]]. The 4 catalogue references (atepp-001884, atepp-001886, atepp-001875, giantmidi-006502) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

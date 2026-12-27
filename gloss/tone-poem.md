@@ -16,7 +16,8 @@ links:
   - "[[glossary:opera]]"
 sources:
   - 交响诗的单乐章标题性构思、李斯特的奠基与主题变形，参 The New Grove Dictionary of Music and Musicians, "Symphonic poem"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tone%20Poem · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

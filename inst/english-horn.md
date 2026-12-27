@@ -32,7 +32,8 @@ sources:
   - 「名称 cor anglais 与英国无关，源自 cor anglé（折角管）的讹变」依乐器史通说
   - 「德沃夏克第九交响曲第二乐章的主要主题由英国管奏出」依作品通行分析
   - ⚠️ 库内标题可确认为英国管的曲目只有 3 条，其中 2 条在 study 区（C3）—— 因**英国管的独奏文献本就稀少**，而这两条恰能呈现它最著名的用法（交响曲里的独奏段）与抒情性格，故在 C1 缺位时按 R8 选用并在本条写明理由
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=English%20Horn · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -13,14 +13,15 @@ alias: [搜索, 检索, search]
 order: 2
 sources:
   - 索引由构建脚本从各站 front-matter 生成，不收录曲目库数据
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Search · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 输入一个词，检索 7 个知识站的标题、摘要与别名。结果直接跳到条目页，不在本页展开。
 
 <form class="v3-quiz" data-search data-index="../search-index.json">
-  <label class="v3-opt" for="q"><input id="q" type="search" name="q" placeholder="例如：属七和弦、巴洛克、压缩器、Suno" autocomplete="off" style="flex:1;border:0;background:transparent;color:inherit;font:inherit;padding:.4rem"></label>
+  <label class="v3-opt" for="q"><input id="q" type="search" name="q" data-zh-label="搜索站内内容" data-en-label="Search this site" aria-label="搜索站内内容" placeholder="例如：属七和弦、巴洛克、压缩器、Suno" autocomplete="off" style="flex:1;border:0;background:transparent;color:inherit;font:inherit;padding:.4rem"></label>
   <p><button class="v6-btn primary" type="submit">检索</button></p>
 </form>
 

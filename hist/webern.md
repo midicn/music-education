@@ -23,7 +23,8 @@ instances:
 sources:
   - 韦伯恩生平、第二维也纳乐派与十二音技术，参 The New Grove Dictionary of Music and Musicians, "Webern"
   - 《钢琴变奏曲》Op. 27 的听点，参通行韦伯恩研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Anton%20Webern · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","F#4","G3","D#5","A3","E4"],"label":"韦伯恩的点：每个音都是一颗星","label_en":"Webern's points: every note a star","hint":"借钢琴近似：听音与音之间的跳进、音区与静默。韦伯恩的音乐不是「没有旋律」，而是把旋律拆成点。","hint_en":"A piano stands in: listen to the leaps, registral changes and silences. Webern's music is not 'without melody' — it takes melody apart into points."}
 ```
+
+## 延伸核对
+
+《韦伯恩》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:chromaticism]]、[[glossary:motive]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-000115、atepp-000118、atepp-000117）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ After Webern, total serialism (Boulez, Stockhausen) took him as a starting point
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","F#4","G3","D#5","A3","E4"],"label":"Webern's points: every note a star","label_en":"Webern's points: every note a star","hint":"A piano stands in: listen to the leaps, registral changes and silences. Webern's music is not 'without melody' — it takes melody apart into points.","hint_en":"A piano stands in: listen to the leaps, registral changes and silences. Webern's music is not 'without melody' — it takes melody apart into points."}
 ```
+
+## Verification notes
+
+For Anton Webern, its time coordinate is [[period:modern]]; further reading centres on [[glossary:chromaticism]], [[glossary:motive]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-000115, atepp-000118, atepp-000117) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

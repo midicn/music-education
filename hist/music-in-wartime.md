@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "War and music".
   - Annegret Fauser, Sounds of War (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20in%20Wartime · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ## 相关
 
 战争音乐横跨[[period:romantic]]与[[period:modern]]，进行曲见[[glossary:march]]，仪式重音常落在[[instrument:timpani]]。
+
+## 延伸核对
+
+《战争中的音乐》时间坐标落在[[period:romantic]]、[[period:modern]]；延伸对照围绕[[glossary:march]]展开；音色参照可对照[[instrument:timpani]]。条目附带的 4 条曲库参照（cyberhymnal-005039、giantmidi-008946、pdmx-001372、atepp-001554）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Hear the brass-like drive of The Battle Hymn of the Republic, the ceremonial tre
 ## Related
 
 Wartime music crosses [[period:romantic]] and [[period:modern]], its pulse is [[glossary:march]], and its ceremonial weight often falls on [[instrument:timpani]].
+
+## Verification notes
+
+For Music in Wartime, its time coordinate is [[period:romantic]], [[period:modern]]; further reading centres on [[glossary:march]]; timbre references include [[instrument:timpani]]. The 4 catalogue references (cyberhymnal-005039, giantmidi-008946, pdmx-001372, atepp-001554) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Symphonic poem.
   - Richard Taruskin, The Oxford History of Western Music, Vol. 3 (Oxford University Press, 2005).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Symphonic%20Poem · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"French Horn","synth":"brass","phrase":["E4","F4","G4","A4","G4","F4","E4","C4"],"label":"一个动机的变形","label_en":"A motive transformed","hint":"听同一短句换乐器换和声，像人物换了表情","hint_en":"Hear the same short phrase change instrument and harmony, like a character changing expression"}
 ```
+
+## 延伸核对
+
+《交响诗》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:tone-poem]]、[[glossary:program-music]]展开；音色参照可对照[[instrument:french-horn]]。条目附带的 4 条曲库参照（pdmx-001246、aria-034953、aria-193914、aria-066976）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ A symphonic poem is not orchestral music with a text attached, since the program
 ```audiolab
 {"type": "instrument", "gm": "French Horn", "synth": "brass", "phrase": ["E4", "F4", "G4", "A4", "G4", "F4", "E4", "C4"], "label": "A motive transformed", "label_en": "A motive transformed", "hint": "听同一短句换乐器换和声，像人物换了表情", "hint_en": "Hear the same short phrase change instrument and harmony, like a character changing expression"}
 ```
+
+## Verification notes
+
+For Symphonic Poem, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:tone-poem]], [[glossary:program-music]]; timbre references include [[instrument:french-horn]]. The 4 catalogue references (pdmx-001246, aria-034953, aria-193914, aria-066976) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

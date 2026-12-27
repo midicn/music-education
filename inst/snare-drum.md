@@ -26,10 +26,11 @@ instances:
   - pdmx-002820 | 为三支小号与定音鼓而作的协奏曲 TWV 54:D4 —— 巴洛克打击乐的写法，与小鼓的现代用法形成对照
 sources:
   - 结构依通行制琴资料：圆筒形鼓身，**两面蒙皮**；下方（响弦面）绷着一组**响弦（snare）**，由响弦扳手控制贴合或离开
-  - 「小鼓属**膜鸣**乐器；响弦使音高感消失，因此归入**无固定音高**一类」依 Hornbostel–Sachs 分类与乐器声学
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「小鼓属**膜鸣**乐器；响弦使音高感消失，因此归入**无固定音高**一类」依 Hornbostel–Sachs 分类与乐器声学
   - 「鼓面直径常见 14 英寸、深度 5–8 英寸」依通行制琴规格
   - 「军乐与爵士鼓组的核心；管弦乐里承担节奏骨架」依通行配器惯例
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Snare%20Drum · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

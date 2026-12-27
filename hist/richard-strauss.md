@@ -23,7 +23,8 @@ instances:
 sources:
   - 施特劳斯生平、交响诗与歌剧，参 The New Grove Dictionary of Music and Musicians, "Strauss, Richard"
   - 钢琴小品与歌曲 TrV/Op. 的听点，参通行施特劳斯研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Richard%20Strauss · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G#4","C5","B4","G#4","E4"],"label":"施特劳斯：一个和弦里的画面","label_en":"Strauss: a picture inside one chord","hint":"借钢琴近似：听增和弦与远关系和声怎样制造画面。施特劳斯的管弦乐色彩，在钢琴上也能听出方向。","hint_en":"A piano stands in: listen to augmented and distant harmony creating an image. Strauss's orchestral colour has a direction even at the keyboard."}
 ```
+
+## 延伸核对
+
+《理查·施特劳斯》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:tone-poem]]、[[glossary:opera]]展开；音色参照可对照[[instrument:french-horn]]。条目附带的 3 条曲库参照（giantmidi-009099、giantmidi-009100、giantmidi-009101）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ After Strauss, orchestration and musical narrative reached a new complexity; his
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G#4","C5","B4","G#4","E4"],"label":"Strauss: a picture inside one chord","label_en":"Strauss: a picture inside one chord","hint":"A piano stands in: listen to augmented and distant harmony creating an image. Strauss's orchestral colour has a direction even at the keyboard.","hint_en":"A piano stands in: listen to augmented and distant harmony creating an image. Strauss's orchestral colour has a direction even at the keyboard."}
 ```
+
+## Verification notes
+
+For Richard Strauss, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:tone-poem]], [[glossary:opera]]; timbre references include [[instrument:french-horn]]. The 3 catalogue references (giantmidi-009099, giantmidi-009100, giantmidi-009101) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

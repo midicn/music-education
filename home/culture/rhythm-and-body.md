@@ -20,7 +20,8 @@ instances:
 sources:
   - 「听觉—运动耦合」（entrainment）为节奏认知研究的通行框架；婴幼儿律动反应的观察来自发展心理学研究，具体年龄与程度仍有讨论
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Rhythm%20and%20the%20Body%20%E2%80%94%20Why%20We%20Cannot%20Keep%20Still · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

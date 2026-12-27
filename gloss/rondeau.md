@@ -16,7 +16,8 @@ links:
   - "[[glossary:virelai]]"
 sources:
   - 法语回旋歌的叠句结构、马肖与迪费的复调写作，参 The New Grove Dictionary of Music and Musicians, "Rondeau"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Rondeau · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -16,10 +16,15 @@ links:
   - "[[glossary:etude]]"
 sources:
   - 特性小品的定义与十九世纪钢琴小品的传统，参 The New Grove Dictionary of Music and Musicians, "Character piece"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Character%20Piece · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+**30 秒版：** 一页篇幅抓一种性格，钢琴小品最典型的形态。
+
+**常见误解：** 特性小品不等于练习曲：特性小品侧重描绘性格、情绪或场景，练习曲主要服务于技术训练（音乐会练习曲例外）。
+
 **特性小品（character piece）** 是短小的器乐作品，一件乐器（多半是钢琴）用一页到几页的篇幅抓住一种性格、情绪或场景：即兴曲、音乐瞬间、无词歌、摇篮曲都可以归入。
 
 它不靠大型曲式展开，而靠一个鲜明的乐思反复打磨；标题常提示性格而非故事，如「间奏曲」「册页」。舒伯特、门德尔松、舒曼、勃拉姆斯与福雷把这门体裁写成私人化的日记。
@@ -28,6 +33,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** A short piece built around a single character — the piano miniature at its most typical.
+
+**Common confusion:** A character piece is not an etude: a character piece depicts a mood, character or scene, whereas an etude mainly trains technique (concert etudes can be both).
+
 **A character piece** is a short instrumental work in which one instrument, usually the piano, seizes a single character, mood or scene in a page or two: impromptus, moments musicaux, songs without words and berceuses all belong here.
 
 It unfolds not through a large form but through the repeated polishing of one vivid idea; titles usually point to a character rather than a story, as in "intermezzo" or "album leaf". Schubert, Mendelssohn, Schumann, Brahms and Faure turned the genre into a private diary.

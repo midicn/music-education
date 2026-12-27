@@ -29,10 +29,11 @@ instances:
   - musicnet-000069 | 弦乐四重奏的慢乐章 —— 大提琴在重奏里最常见的职能，用长音与走动铺住地基
 sources:
   - 琴体尺寸取通行制琴数据：琴体长 760 毫米（4/4），弦长约 690 毫米，上琴腰宽 340、腰宽 240、下琴腰宽 450 毫米
-  - 定弦 C–G–D–A（比中提琴低一个八度）与音域范围属通行乐器学常识，各版乐器词典表述一致
+  - https://www.oxfordmusiconline.com/grovemusic · 定弦 C–G–D–A（比中提琴低一个八度）与音域范围属通行乐器学常识，各版乐器词典表述一致
   - 尾柱（endpin）19 世纪中叶起普及、以及它同时承担"固定琴身"与"耦合地板"两项功能，依通行制琴史与演奏史叙述
   - 谱号用法（低音谱号为主，高把位转次中音谱号或高音谱号）依通行记谱规范
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Cello · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -297,6 +298,16 @@ updated: 2026-09-25
   （解放左手）与把振动耦合到地板。换场地时低频听感变化，原因就在这里。
 - "五个谱号太复杂。" → 大提琴主要在三个谱号间切换（低音、次中音、高音），
   而且切换是为了少画加线。会读三个谱号是大提琴手的日常，不是特殊技能。
+
+## 练习与入门
+
+大提琴左手与小提琴同源，但持琴、右手弓法、把位都有独属特点——尾柱支撑让左手更自由，拇指把位是高把位必需。
+
+1. **持琴靠尾柱与双腿。** 琴身被地面（尾柱）支撑、夹在两膝之间，左手不必再「稳住琴」——这让换把比小提琴式夹持更自由。初学先调好琴凳高度与琴的角度。
+2. **右手选法式或德式。** 法式弓（正握、手心朝下）与更小的弦乐器接近；德式弓（下握）是低音弦乐老传统。两派配重与手腕发力不同，初学选定一派练稳，别来回换。
+3. **拇指把位是高把位必需。** 上到高把位时左手越过琴颈、拇指直接按弦——这是大提琴特有的技术。初学先练低把位，再逐步上移适应拇指把位。
+4. **常见误区**：① 左手用力夹琴——尾柱已支撑，夹琴只会限制换把；② 双音硬拉——大提琴弦张力高、弦距大，和弦通常要分解成两弓；③ 忽视谱号切换——大提琴常在高音/低音/中音谱号间切换，初学就要养成读三个谱号的habit。
+5. **自测标准**：持琴稳定、左手自由不夹琴；低把位音阶音准可靠；能读三种谱号的基本音高。达到这三条，就可以练大提琴旋律曲与简单室内乐了。
 
 ## 下一步
 
@@ -581,6 +592,27 @@ and it is a main force in each.
 - "Five clefs is too complicated." The cello mostly uses three (bass, tenor, treble), and it
   switches to avoid piles of ledger lines. Reading three clefs is a cellist's daily routine, not a
   special skill.
+
+## Practice and getting started
+
+The cello's left hand is shared with the violin, but holding, right-hand bowing and positions all have their
+own traits — the endpin support frees the left hand, and thumb position is essential for the high register.
+
+1. **Holding rests on the endpin and the legs.** The body is supported by the floor (endpin) and held between
+   the knees, so the left hand no longer has to "hold the instrument" — this makes shifting freer than the
+   violin-style clamp. Set the stool height and instrument angle first.
+2. **Choose French or German bow.** French (overhand, palm down) is closer to the smaller strings; German
+   (underhand) is the old bass-string tradition. The two differ in balance and wrist action, so pick one and
+   settle it rather than switching back and forth.
+3. **Thumb position is essential up high.** In the high register the left hand passes over the neck and the
+   thumb presses the string directly — a cello-specific technique. Drill low positions first, then move up to
+   adapt to thumb position.
+4. **Common pitfalls**: (1) clamping the instrument with the left hand — the endpin already supports it, and
+   clamping only restricts shifting; (2) forcing double stops — the cello's high tension and wide spacing mean
+   chords are usually broken into two bows; (3) ignoring clef switching — the cello moves among treble, bass
+   and tenor clefs, so build the habit of reading all three from the start.
+5. **Self-check**: a stable hold with a free, unclamped left hand; reliable low-position scales; reading basic
+   pitches in all three clefs. Meet these three and you can play cello melodies and simple chamber music.
 
 ## Next
 

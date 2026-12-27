@@ -17,7 +17,8 @@ links:
   - "[[glossary:legato]]"
 sources:
   - 空弦的定弦、记谱与音色，参 The New Grove Dictionary of Music and Musicians, "Open string"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Open%20string · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

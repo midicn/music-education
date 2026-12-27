@@ -24,9 +24,10 @@ instances:
  - chinafolk-006142 | 《鼓儿冬冬睡不着觉》 —— 「冬冬」写的是小鼓的音色，而拉巴卜的共鸣箱本身是**一整张羊皮或羊皮纸**（不是木板）——同一个「蒙皮」在两条路上各自成了乐器；这首江苏小调是「夜里睡不着」时一个人和一面小鼓（C3 · 曲库无拉巴卜语料，只能取体裁同源 · 仅限学习研究）
  - chinafolk-008742 | 《马头调》 —— 「马头」是江南小调的曲牌名，**不是指马头琴**（此处借用其名，不作乐器指认）； 但它恰好说中一件事：拉巴卜在每个地方都叫别的名字（joza · ghichak · kamanche · rebab），**名字从来不来自形制本身**——这句上海小调的曲牌名，正是一张「名字与器物可以各说各话」的注脚（C3 · 曲库无拉巴卜语料，只能取体裁同源 · 仅限学习研究）
 sources:
- - 拉巴卜史（Wikipedia Rebab + Britannica Rebab + 世界乐器数据库 worldinstruments 条目 + 维基 Mevlevî 音乐与土耳其 kemence 条目 + 印尼 gamelan rebab 文献 + K.P.H. Notoprojo 演奏家资料）—— **主线：它是被小提琴取代的那一把**——「the ancestor of almost all European bowed instruments」（几乎所有欧洲弓弦乐器的祖先）—— **整部图鉴里最反讽的一次「身世与结局」**：**它自己被小提琴淘汰**——**在整个阿拉伯世界被小提琴与 kemenche 逐渐取代**—— **更狠的一层在土耳其**：**18 世纪后半叶 viola d'amore 从欧洲传入并被热衷采用后，kemençe 在世俗音乐中失宠，只在 Mevlevî（旋转派）道场中以 rebab 之名存续**—— **原来的名字 kemân / kemânçe 被忘掉了，rebab 反而成了它唯一的名字**；道场里**甚至把一种神圣性归给 kemançe**—— **形制**：小圆琴身或椰壳琴身 · 正面蒙羊皮或羊皮纸（parchment or sheepskin）· **长而细的琴颈，末端有弦轴箱** · **1–3 根弦**（伊拉克 joza 有 4 弦）· **没有指板**（no fingerboard）· **底部一根铁刺（spike）撑在地上** → 归入**尖杆琴**（spike fiddle）· 演奏时竖直持，搁在膝上或立于地面—— **音域**：「little over an octave」（一个八度多一点），**价值在于「像人声的音色」**（valued for its voice-like tone），但音域极有限—— **弓**：**比小提琴弓弯得多**，弓毛通常用马尾；**弓夹在两弦之间还是弦外，各家做法不同**—— **历史**：**8 世纪已有记载**（so named no later than the 8th century）· **10 世纪 al-Farabi 提到过这种琴**· **经伊斯兰贸易路线传遍北非、中东、欧洲部分地区与远东**· **ancient rabab 是中世纪欧洲 rebec（11–18 世纪）与拜占庭 lira 的祖先**· **梨形变体在 11 世纪传到西欧并变成 rebec**· 传统上把它的起源归于**北伊朗的库尔德斯坦地区**—— **分布**：**伊朗 kamanche**（波斯语「小弓」· 大型 · 音域接近维奥尔琴）· **伊拉克与叙利亚 joza**（椰壳琴身 · 四弦）· **土耳其 rebab** · **埃及与地中海 rabab** · **阿富汗与巴基斯坦 ghichak / kabuli rabab** · **中亚** · **印度尼西亚 gamelan 里的 rebab**（两弦 · 椰壳蒙皮 · 弓毛用马尾且弓不绷紧 · **张力靠弓手控制** · **gamelan 里两把，一把 pelog 一把 slendro，绝不同奏**）· **泰国 saw sam sai**· **中国新疆的相关形制**—— **音乐家**：哈桑·埃格扎尔（Hassaan Egzaar · 伊朗歌手兼拉巴卜演奏家）· K.P.H. Notoprojo（印尼）
+ - https://en.wikipedia.org/wiki/Special:Search?search=The%20rebab · 拉巴卜史（Wikipedia Rebab + Britannica Rebab + 世界乐器数据库 worldinstruments 条目 + 维基 Mevlevî 音乐与土耳其 kemence 条目 + 印尼 gamelan rebab 文献 + K.P.H. Notoprojo 演奏家资料）—— **主线：它是被小提琴取代的那一把**——「the ancestor of almost all European bowed instruments」（几乎所有欧洲弓弦乐器的祖先）—— **整部图鉴里最反讽的一次「身世与结局」**：**它自己被小提琴淘汰**——**在整个阿拉伯世界被小提琴与 kemenche 逐渐取代**—— **更狠的一层在土耳其**：**18 世纪后半叶 viola d'amore 从欧洲传入并被热衷采用后，kemençe 在世俗音乐中失宠，只在 Mevlevî（旋转派）道场中以 rebab 之名存续**—— **原来的名字 kemân / kemânçe 被忘掉了，rebab 反而成了它唯一的名字**；道场里**甚至把一种神圣性归给 kemançe**—— **形制**：小圆琴身或椰壳琴身 · 正面蒙羊皮或羊皮纸（parchment or sheepskin）· **长而细的琴颈，末端有弦轴箱** · **1–3 根弦**（伊拉克 joza 有 4 弦）· **没有指板**（no fingerboard）· **底部一根铁刺（spike）撑在地上** → 归入**尖杆琴**（spike fiddle）· 演奏时竖直持，搁在膝上或立于地面—— **音域**：「little over an octave」（一个八度多一点），**价值在于「像人声的音色」**（valued for its voice-like tone），但音域极有限—— **弓**：**比小提琴弓弯得多**，弓毛通常用马尾；**弓夹在两弦之间还是弦外，各家做法不同**—— **历史**：**8 世纪已有记载**（so named no later than the 8th century）· **10 世纪 al-Farabi 提到过这种琴**· **经伊斯兰贸易路线传遍北非、中东、欧洲部分地区与远东**· **ancient rabab 是中世纪欧洲 rebec（11–18 世纪）与拜占庭 lira 的祖先**· **梨形变体在 11 世纪传到西欧并变成 rebec**· 传统上把它的起源归于**北伊朗的库尔德斯坦地区**—— **分布**：**伊朗 kamanche**（波斯语「小弓」· 大型 · 音域接近维奥尔琴）· **伊拉克与叙利亚 joza**（椰壳琴身 · 四弦）· **土耳其 rebab** · **埃及与地中海 rabab** · **阿富汗与巴基斯坦 ghichak / kabuli rabab** · **中亚** · **印度尼西亚 gamelan 里的 rebab**（两弦 · 椰壳蒙皮 · 弓毛用马尾且弓不绷紧 · **张力靠弓手控制** · **gamelan 里两把，一把 pelog 一把 slendro，绝不同奏**）· **泰国 saw sam sai**· **中国新疆的相关形制**—— **音乐家**：哈桑·埃格扎尔（Hassaan Egzaar · 伊朗歌手兼拉巴卜演奏家）· K.P.H. Notoprojo（印尼）
  - 对照线 ——**violin（小提琴）**： **取代它的那一把**——同属弓弦，却把音域从「一个八度多一点」放大到四个八度，也把「贴着脸唱」换成「站在台上独奏」；**cello（大提琴）**： **姿态的同族**——**底部那根撑地的铁刺**，大提琴换成了一根尾针；**erhu（二胡）**： **中国拉弦族的无品弓擦**——同样是手指直接按弦定音，差别在弓毛夹不夹在两弦之间；**yehu（椰胡）**： **形制最接近的一件**——椰壳挖成琴身 · 蒙桐木薄板 · 两弦 · 底托，与伊拉克 joza 的椰壳琴身同属一条「就地取材」的路；**oud（乌德琴）**： **同一片音乐里的另一种弓弦**——同一个马卡姆世界，一个用拨片、一个用弓；**ney（奈伊笛）**： **伊斯兰世界里的同场者**——道场里的声音不止一把琴；**tanbur（弹布尔）**： **波斯与中亚的长颈拨弦邻居**—— **拉弦段的总账在 [[instrument:bowed-family|拉弦乐器弓法与韵味]]**，**马头琴（matouqin）那一支的「弓毛在两弦外面擦奏」，正是拉巴卜「各家做法不同」的一个具体坐标**
-updated: 2026-10-21
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20rebab · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -120,6 +121,16 @@ updated: 2026-10-21
 阿拉伯语叫 rebab，伊拉克与叙利亚叫 joza，波斯叫 kamanche，意思是「小弓」；阿富汗叫 ghichak，埃及与科威特还有 kamanga，泰国叫 saw sam sai。
 
 印尼 gamelan 里的那一支最特别：只有两弦，琴身椰壳蒙皮，弓毛不绷紧，张力靠手腕给——同一个人每一弓都在微微改音高。爪哇的乐队里放两把，一把调 pelog，一把调 slendro，两把从不同时出声。
+
+## 练习与入门
+
+雷贝布（rebab）是「一弦或数弦、弓拉、竖持」的拉弦乐器（小提琴家族远亲），入门核心是「竖持姿势 + 弓法 + 单弦音准」。
+
+1. **竖持姿势。** 雷贝布常竖持（置于腿或怀中），琴杆垂直，右手运弓、左手按弦。初学先调好竖持姿势（琴身稳定、弓路顺畅）。
+2. **弓法。** 雷贝布用弓拉奏（弓毛在弦上），音头与连奏靠弓速与压力。初学先练空弦长音（弓速均匀、音不抖）。
+3. **单弦音准。** 雷贝布弦数少（一弦或数弦）、常无品，音准靠耳朵与手指记忆。初学先练常用把位音准，建立音高感。
+4. **常见误区**：① 用现代小提琴的持琴方式套雷贝布——它常竖持，姿势不同；② 忽视单弦音准——弦少无品，音准全靠耳朵；③ 一上来就练复杂弓法——弓法要在基本空弦与音准稳后才碰。
+5. **自测标准**：竖持姿势稳定；空弦长音运弓平稳；常用把位音准可靠。达到这三条，就可以练简单雷贝布曲与伴奏声部了。
 
 ## 祖先被后代赶出了门
 
@@ -226,6 +237,23 @@ With no fingerboard the finger stops the string directly; there are only so many
 Arabic says rebab, Iraq joza, Persian kamanche, meaning little bow; Afghanistan ghichak, Egypt kamanga, Thailand saw sam sai.
 
 The gamelan rebab is the strangest branch: two strings, a coconut body with a skin face, and bow hair left slack so tension comes from the wrist — every stroke retunes the note a little. A Javanese ensemble keeps two, in pelog and slendro, never played together.
+
+## Practice and getting started
+
+The rebab is a bowed string instrument (a distant cousin of the violin family) of "one or few strings, bowed
+and held upright"; the beginner's core is "upright holding, bowing and single-string intonation".
+
+1. **Upright holding.** The rebab is often held upright (on the lap or in the arms), the neck vertical, the
+   right hand bowing and the left stopping. Set the upright posture first (a stable body, a smooth bow path).
+2. **Bowing.** The rebab is played with a bow (hair on the string), attack and legato from bow speed and
+   pressure. Drill open-string long tones first (even speed, no wobble).
+3. **Single-string intonation.** The rebab has few strings (one or a few), often fretless, so intonation is by
+   ear and finger memory. Drill common-position intonation first to build a sense of pitch.
+4. **Common pitfalls**: (1) using a modern violin's holding — the rebab is often held upright, a different
+   posture; (2) ignoring single-string intonation — with few fretless strings, intonation is all by ear;
+   (3) jumping to complex bowing at once — bowing waits until basic open strings and intonation are steady.
+5. **Self-check**: a stable upright hold; steady bowing on open-string long tones; reliable intonation in
+   common positions. Meet these three and you can play simple rebab pieces and accompaniment parts.
 
 ## The ancestor shown the door
 

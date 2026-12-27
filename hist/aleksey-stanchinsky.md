@@ -23,7 +23,8 @@ instances:
 sources:
   - 斯坦钦斯基生平、莫斯科音乐学院学习与 1914 年早逝，参 The New Grove Dictionary of Music and Musicians 的 Stanchinsky 条目
   - 俄罗斯钢琴音乐中的调式实验与卡农写法，参通行二十世纪初俄国音乐研究；实例说明由本站撰写
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Aleksey%20Stanchinsky · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["D4","E4","F#4","G#4","A4","B4","C#5","D5"],"label":"斯坦钦斯基：利底亚的升四度","label_en":"Stanchinsky: the raised fourth of Lydian","hint":"借钢琴近似他的调式实验，听升四度如何让大调偏离半步。真正的《利底亚调式前奏曲》还会把这条音阶放进不解决的七和弦里。","hint_en":"A piano stands in for his modal experiment: hear the raised fourth pull the major scale half a step off course. The real Lydian prelude also sets that scale inside unresolved seventh chords."}
 ```
+
+## 延伸核对
+
+《斯坦钦斯基》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:mode]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-000486、giantmidi-000475、giantmidi-000481、giantmidi-000488）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ His influence worked through the fascination of a few colleagues and later resea
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["D4","E4","F#4","G#4","A4","B4","C#5","D5"],"label":"Stanchinsky: the raised fourth of Lydian","label_en":"Stanchinsky: the raised fourth of Lydian","hint":"A piano stands in for his modal experiment: hear the raised fourth pull the major scale half a step off course. The real Lydian prelude also sets that scale inside unresolved seventh chords.","hint_en":"A piano stands in for his modal experiment: hear the raised fourth pull the major scale half a step off course. The real Lydian prelude also sets that scale inside unresolved seventh chords."}
 ```
+
+## Verification notes
+
+For Aleksey Stanchinsky, its time coordinate is [[period:modern]]; further reading centres on [[glossary:mode]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-000486, giantmidi-000475, giantmidi-000481, giantmidi-000488) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

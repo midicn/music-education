@@ -16,7 +16,8 @@ links:
   - "[[glossary:sonata-form]]"
 sources:
   - 二部曲式的类型、反复与回归写法，参 The New Grove Dictionary of Music and Musicians, "Binary form"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Binary%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

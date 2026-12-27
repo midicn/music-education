@@ -21,7 +21,8 @@ instances:
 sources:
   - Potter, Four Musical Minimalists（Cambridge, 2000），用于核对赖利、赖希、格拉斯与扬的创作
   - Grove Music Online 的 Minimalism 条目，用于交叉核对首演与年代
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Minimalism · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:contemporary]]，关键词见 [[glossary:ostinato]] 与 [[glossary:polyrhythm]]。
+
+## 延伸核对
+
+《极简主义登场》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:ostinato]]、[[glossary:polyrhythm]]展开。条目附带的 3 条曲库参照（pdmx-002257、pdmx-002767、pdmx-000605）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ In C lets any ensemble enter through its fifty-three patterns, the whole forming
 ## Read next
 
 This turn belongs to [[period:contemporary]]; see [[glossary:ostinato]] and [[glossary:polyrhythm]].
+
+## Verification notes
+
+For Minimalism, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:ostinato]], [[glossary:polyrhythm]]. The 3 catalogue references (pdmx-002257, pdmx-002767, pdmx-000605) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

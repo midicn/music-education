@@ -23,7 +23,8 @@ instances:
 sources:
   - 拉莫生平、和声论著与歌剧年表，参 The New Grove Dictionary of Music and Musicians, "Rameau, Jean-Philippe"
   - 法国巴洛克键盘音乐与歌剧争论的背景，参通行拉莫研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Jean-Philippe%20Rameau · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["E4","F#4","G4","A4","G4","F#4","E4","B3"],"label":"拉莫的羽管键琴：装饰音是旋律的一部分","label_en":"Rameau's harpsichord: ornaments are part of the melody","hint":"借羽管键琴近似：听装饰音怎样嵌进旋律，而不是浮在表面。真正的法国组曲还要听低音一步步改变和声的重心。","hint_en":"A harpsichord stands in: hear ornaments set inside the melody rather than floating on top. The real French suites also let the bass shift the harmonic centre step by step."}
 ```
+
+## 延伸核对
+
+《拉莫》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:harmony]]、[[glossary:opera]]展开；音色参照可对照[[instrument:harpsichord]]。条目附带的 4 条曲库参照（giantmidi-006162、mutopia-001371、mutopia-001372、giantmidi-006161）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Rameau's harmonic theory, tidied by later writers, became the basis of Classical
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["E4","F#4","G4","A4","G4","F#4","E4","B3"],"label":"Rameau's harpsichord: ornaments are part of the melody","label_en":"Rameau's harpsichord: ornaments are part of the melody","hint":"A harpsichord stands in: hear ornaments set inside the melody rather than floating on top. The real French suites also let the bass shift the harmonic centre step by step.","hint_en":"A harpsichord stands in: hear ornaments set inside the melody rather than floating on top. The real French suites also let the bass shift the harmonic centre step by step."}
 ```
+
+## Verification notes
+
+For Jean-Philippe Rameau, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:harmony]], [[glossary:opera]]; timbre references include [[instrument:harpsichord]]. The 4 catalogue references (giantmidi-006162, mutopia-001371, mutopia-001372, giantmidi-006161) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

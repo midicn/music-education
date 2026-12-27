@@ -30,10 +30,11 @@ instances:
   - giantmidi-003738 | Carulli 的小二重奏 —— 两把吉他对话，对照单把吉他时的声部处理
 sources:
   - 琴体尺寸取通行制琴数据：琴体长 480 毫米、上腰宽 285、腰宽 225、下腰宽 355 毫米，弦长 650 毫米
-  - 定弦 E–A–D–G–B–E（除三度外均为四度）与「记谱比实音高一个八度」属通行乐器学常识
+  - https://www.oxfordmusiconline.com/grovemusic · 定弦 E–A–D–G–B–E（除三度外均为四度）与「记谱比实音高一个八度」属通行乐器学常识
   - 扇形音梁（fan bracing）为尼龙弦吉他常用结构、X 形音梁为钢弦吉他常用结构，依通行制琴工艺叙述
   - 音域数据依通行乐谱与乐器词典
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Classical%20Guitar · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -279,6 +280,16 @@ updated: 2026-09-25
   记谱比实音高一个八度。看音域图上的两行就清楚。
 - "弦越多越好。" → 从六弦到七弦、八弦确实扩展了低音，但复弦（如曼陀林）
   并不意味着更大音量 —— 那是另一种取舍，见 [[instrument:mandolin|曼陀林]]。
+
+## 练习与入门
+
+古典吉他（尼龙弦）不用拨片，右手用拇指与食中指无名指（p/i/a）成体系分工，左手靠弦与滑音发音。
+
+1. **右手 p-i-a 分工先行。** 拇指（p）管低音三弦，食指（i）、中指（m）、无名指（a）管高音三弦。先练靠弦（apoyando，拨完停在下一弦、声音厚）与勾弦（tirando，手指离弦、声音轻）——这是古典吉他右手的底层语法。
+2. **左手按弦与锤弦滑音。** 古典吉他左手除按弦外，还用手指敲品丝发音（锤弦）或滑过去带出下一个音。初学先练基本音阶与简单旋律，再学锤弦滑音。
+3. **轮指（tremolino）是招牌但别急。** 拇指弹低音、i/m/a 依次弹同一高音，听起来像长音其实是同音重复。要在单音稳定、p-i-a 分工清楚后才练，急练只会乱。
+4. **常见误区**：① 用民谣吉他的扫弦方式弹古典——古典吉他右手是指法体系不是扫弦；② 指甲留太长或磨形不对——音色靠指甲与指肉的比例，要按手修形；③ 一上来就练轮指——轮指要在 p-i-a 分工稳了之后，否则只是乱拨。
+5. **自测标准**：p-i-a 分工清楚、靠弦勾弦能分清；基本音阶音准可靠；简单旋律能弹出干净颗粒。达到这三条，就可以练古典吉他入门曲（如《卡尔卡西》前半）了。
 
 ## 下一步
 
@@ -530,6 +541,29 @@ few plucked instruments with both a complete teaching method and a living contem
 - "More strings is simply better." Seven- and eight-string guitars do extend the bass, but doubled
   courses (as on a mandolin) do not mean more volume — that is a different trade-off, see
   [[instrument:mandolin|mandolin]].
+
+## Practice and getting started
+
+The classical guitar (nylon strings) uses no pick; the right hand divides systematically among thumb and
+index/middle/ring (p/i/a), and the left hand sounds notes by stopping and by hammer-on/slide.
+
+1. **Right-hand p-i-a division first.** The thumb (p) handles the three bass strings, index (i), middle (m)
+   and ring (a) the three treble strings. Drill rest stroke (apoyando, finger stops on the next string, fuller
+   tone) and free stroke (tirando, finger leaves the string, lighter) — the underlying grammar of the
+   classical right hand.
+2. **Left-hand stopping and hammer-on/slide.** Besides stopping, the classical left hand sounds notes by
+   tapping a fret with a finger (hammer-on) or sliding to bring out the next note. Drill basic scales and
+   simple melodies first, then hammer-ons and slides.
+3. **Tremolo is the signature but don't rush.** The thumb plays the bass while i/m/a strike the same high note
+   in turn, sounding like a long tone but actually a repetition. Drill it only after single notes are steady
+   and p-i-a is clear; rushing only makes it messy.
+4. **Common pitfalls**: (1) playing classical with folk strumming — the classical right hand is a fingerwork
+   system, not strumming; (2) nails too long or wrongly shaped — tone depends on the nail-to-flesh ratio, so
+   shape them to the hand; (3) jumping to tremolo at once — tremolo waits until p-i-a is steady, or it is just
+   random plucking.
+5. **Self-check**: clear p-i-a division with rest and free strokes told apart; reliable basic scales; clean
+   attack on simple melodies. Meet these three and you can play beginner classical pieces (the first half of
+   *Carlessi*).
 
 ## Next
 

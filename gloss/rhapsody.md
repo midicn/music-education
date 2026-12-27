@@ -17,7 +17,8 @@ links:
   - "[[glossary:capriccio]]"
 sources:
   - 狂想曲的体裁特征与李斯特、格什温的用法，参 The New Grove Dictionary of Music and Musicians, "Rhapsody"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Rhapsody · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

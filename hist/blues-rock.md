@@ -23,7 +23,8 @@ instances:
 sources:
   - Paul Friedlander, Rock and Roll, A Social History（Westview Press, 2nd ed., 2006），用于核对英美布鲁斯复兴
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Blues rock，用于交叉核对风格与年代
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Blues%20Rock · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Overdriven Guitar","synth":"plucked","phrase":["E3","E3","G3","A3","Bb3","A3","G3","E3","D3","E3"],"label":"失真吉他弹十二小节 riff","label_en":"A distorted guitar riff in twelve bars","hint":"听五声音阶的短 riff 反复，鼓把二四拍压重","hint_en":"Hear the pentatonic riff repeat with the snare heavy on two and four"}
 ```
+
+## 延伸核对
+
+《布鲁斯摇滚》时间坐标落在[[period:contemporary]]；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 4 条曲库参照（groove-000060、groove-001069、groove-000521、groove-000478）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Blues rock is not 1950s rock and roll; it arrives later, with longer structures 
 ```audiolab
 {"type": "instrument", "gm": "Overdriven Guitar", "synth": "plucked", "phrase": ["E3", "E3", "G3", "A3", "Bb3", "A3", "G3", "E3", "D3", "E3"], "label": "A distorted guitar riff in twelve bars", "label_en": "A distorted guitar riff in twelve bars", "hint": "听五声音阶的短 riff 反复，鼓把二四拍压重", "hint_en": "Hear the pentatonic riff repeat with the snare heavy on two and four"}
 ```
+
+## Verification notes
+
+For Blues Rock, its time coordinate is [[period:contemporary]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 4 catalogue references (groove-000060, groove-001069, groove-000521, groove-000478) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

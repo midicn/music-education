@@ -31,8 +31,9 @@ sources:
  - **Roland 的一句总结** —— 「**近 40 年对电子打击乐创新的坚持，把 Roland 的地位抬高到成为世界上最大的鼓公司**」—— **对照其他条目：**「**从 Kakehashi 创立 Roland（1972）到「最大鼓公司」，电子鼓是这家公司的成年礼**」
  - **V-Drums 的研发年表（配件生态的完整性）** —— 「**1998 KD-120：第一款网状底鼓触发器 · 2001 CY-14C/CY-15R：第一款镲面镲边独立感应的电子镲 · 2004 VH-12：第一款上下浮动的 V-踩镲 · 2007 HD-1：家用一体化 · 2008 RMP-12：行进打击 · 2011 Friend Jam：鼓手社交网络应用**」—— **一套电鼓不是一件乐器，是一个生态**（**对照 workstation：**「**箱子装下一切」的逻辑扩展到了鼓**）
  - **一句话总结（Roland 自己的）** —— 「**V-Drums 将成为鼓手的电吉他——允许安静练习与无限的音色可能性。无需调音，一根 MIDI 线简化录音——革命化鼓组的理念**」—— **「鼓手的电吉他」：**「**对照电吉他条（吉他的电声化改写了它的命运）——电鼓的愿景正是对鼓做同一件事**」
- - 「电鼓属**电鸣**（Electrophone · 触发器 + 音源模块的电子打击乐系统）」依 Hornbostel–Sachs 分类
-updated: 2026-10-15
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「电鼓属**电鸣**（Electrophone · 触发器 + 音源模块的电子打击乐系统）」依 Hornbostel–Sachs 分类
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Electronic%20drums · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

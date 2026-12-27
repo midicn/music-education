@@ -17,7 +17,8 @@ links:
   - "[[concept:form]]"
 sources:
   - 咏叹调与宣叙调的分工及返始形式，参 The New Grove Dictionary of Music and Musicians, "Aria"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Aria · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -29,6 +30,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** The solo number where opera stops to reflect.
+
+**Common confusion:** An aria is not recitative: an aria pauses the action for lyrical, melodic expression, while recitative follows speech rhythms to advance the plot.
+
 **An aria** is the **solo number where opera stops to reflect** — in opera, oratorio or cantata the plot pauses and a character unfolds a feeling into a complete song. It divides the work with **recitative**: recitative moves the plot, aria expands the emotion.
 
 The Baroque **da capo aria** is A–B–A: sing A, then B, then return to A, with the singer ornamenting the repeat. The usual mistake is to call any song in an opera an aria — it specifically means a self-contained solo number that can be performed alone; choruses, ensembles and recitative are not arias.

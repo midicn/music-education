@@ -22,7 +22,8 @@ instances:
 sources:
   - Richie Unterberger, Turn! Turn! Turn! The 1960s Folk-Rock Revolution（Backbeat Books, 2002），用于核对洛杉矶场景与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Folk Rock，用于交叉核对风格与谱系
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Folk%20Rock · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ Byrds 的 McGuinn 用十二弦吉他定义音色，迪伦把歌词密度与电�
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q e e q","bpm":120,"cycles":4,"label":"民歌句尾的短切分","label_en":"A short syncopation at the phrase end","hint":"前三拍平稳，第四拍前半拍切一下，像歌词的换气","hint_en":"Three steady beats, then a half-beat cut before the fourth, like a breath in the lyric"}
 ```
+
+## 延伸核对
+
+《民谣摇滚》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:strophic-form]]展开；音色参照可对照[[instrument:acoustic-guitar]]、[[instrument:voice]]。条目附带的 3 条曲库参照（groove-000485、groove-000591、thesession-006606）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -67,4 +72,10 @@ The common claim is that Dylan invented folk rock alone, though the Byrds' singl
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q e e q","bpm":120,"cycles":4,"label":"A short syncopation at the phrase end","hint":"Three steady beats, then a half-beat cut before the fourth, like a breath in the lyric"}
 ```
+
+## Verification notes
+
+For Folk Rock, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:strophic-form]]; timbre references include [[instrument:acoustic-guitar]], [[instrument:voice]]. The 3 catalogue references (groove-000485, groove-000591, thesession-006606) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

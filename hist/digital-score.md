@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Computers and music".
   - Nicholas Cook, Beyond the Score (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Score%20in%20the%20Digital%20Age · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 相关
 
 数字谱属于[[period:contemporary]]，工具见[[glossary:daw]]与[[glossary:score]]，输入设备落到[[instrument:midi-controller]]。
+
+## 延伸核对
+
+《数字时代的乐谱》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:daw]]、[[glossary:score]]展开；音色参照可对照[[instrument:midi-controller]]。条目附带的 3 条曲库参照（mutopia-001093、openscore-000025、atepp-002441）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Begin with the Mutopia edition of Maple Leaf Rag, whose plain-text source compil
 ## Related
 
 The digital score belongs to [[period:contemporary]], with [[glossary:daw]], [[glossary:score]] and [[instrument:midi-controller]].
+
+## Verification notes
+
+For The Score in the Digital Age, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:daw]], [[glossary:score]]; timbre references include [[instrument:midi-controller]]. The 3 catalogue references (mutopia-001093, openscore-000025, atepp-002441) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

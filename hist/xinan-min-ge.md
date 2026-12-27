@@ -23,7 +23,8 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与地域核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Southwest%20China%20Folk%20Songs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["E4","G4","A4","C5","A4","G4","E4"],"label":"西南山歌的羽调长句（二胡近似）","label_en":"Yu-mode mountain-song phrase from the southwest (erhu approximation)","hint":"听羽音的暗淡色彩与句尾下滑，再想真声的高腔。","hint_en":"Hear the darker yu colour and the falling close, then imagine a full-voice high register."}
 ```
+
+## 延伸核对
+
+《西南民歌》延伸对照围绕[[glossary:shange]]、[[glossary:sanban]]展开；音色参照可对照[[instrument:dizi]]、[[instrument:suona]]。条目附带的 4 条曲库参照（essen-000495、essen-000016、essen-000032、essen-000279）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ A common mistake is to treat all southwest song as minority music. Han mountain 
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["E4","G4","A4","C5","A4","G4","E4"],"label":"Yu-mode mountain-song phrase from the southwest (erhu approximation)","label_en":"Yu-mode mountain-song phrase from the southwest (erhu approximation)","hint":"Hear the darker yu colour and the falling close, then imagine a full-voice high register.","hint_en":"Hear the darker yu colour and the falling close, then imagine a full-voice high register."}
 ```
+
+## Verification notes
+
+For Southwest China Folk Songs, further reading centres on [[glossary:shange]], [[glossary:sanban]]; timbre references include [[instrument:dizi]], [[instrument:suona]]. The 4 catalogue references (essen-000495, essen-000016, essen-000032, essen-000279) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

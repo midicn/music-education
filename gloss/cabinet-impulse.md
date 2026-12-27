@@ -17,7 +17,8 @@ links:
   - "[[glossary:eq]]"
 sources:
   - 箱体脉冲的采集与卷积回放，参通行录音教材
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Cabinet%20Impulse · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

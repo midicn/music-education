@@ -16,7 +16,8 @@ links:
   - "[[glossary:singspiel]]"
 sources:
   - 轻歌剧的巴黎与维也纳源流、圆舞曲与歌舞结构，参 The New Grove Dictionary of Music and Musicians, "Operetta"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Operetta · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

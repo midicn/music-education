@@ -24,7 +24,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Dowland".
   - Diana Poulton, John Dowland (Faber and Faber, 2nd ed. 1982).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Lute%20Song%20Takes%20Shape · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ## 接着读
 
 这条转折属于[[period:renaissance]]，体裁上与[[glossary:madrigal]]、[[glossary:chanson]]相邻，乐器是[[instrument:lute]]。
+
+## 延伸核对
+
+《鲁特琴歌曲的诞生》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:madrigal]]、[[glossary:chanson]]展开；音色参照可对照[[instrument:lute]]。条目附带的 4 条曲库参照（mutopia-000775、mutopia-000774、pdmx-001242、giantmidi-006717）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ In Come again, hear voice and lute take turns to breathe, the lute finishing phr
 ## Read next
 
 This turn belongs to [[period:renaissance]], sits beside [[glossary:madrigal]] and [[glossary:chanson]], and its instrument is the [[instrument:lute]].
+
+## Verification notes
+
+For The Lute Song Takes Shape, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:madrigal]], [[glossary:chanson]]; timbre references include [[instrument:lute]]. The 4 catalogue references (mutopia-000775, mutopia-000774, pdmx-001242, giantmidi-006717) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

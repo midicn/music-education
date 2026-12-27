@@ -17,7 +17,8 @@ links:
   - "[[glossary:voice-leading]]"
 sources:
   - 斜向进行的定义与用法，参 The New Grove Dictionary of Music and Musicians, "Voice leading"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Oblique%20Motion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

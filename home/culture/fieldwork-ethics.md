@@ -43,8 +43,9 @@ sources:
   - 伦理议题的通识性整理，参照该领域公开讨论与常见研究规范；具体项目须以当地法律、社区意愿与研究机构规定为准
 
   - 涉及的曲目均标注来源与许可档位，可在线试听
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Fieldwork%20Ethics%20%E2%80%94%20Whose%20Voice%2C%20Whose%20Rights · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 
-updated: 2026-09-29
+updated: 2026-12-18
 
 ---
 

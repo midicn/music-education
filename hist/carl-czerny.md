@@ -24,7 +24,8 @@ instances:
 sources:
   - 车尔尼生平、维也纳教学与作品目录，参 The New Grove Dictionary of Music and Musicians, "Czerny, Carl"
   - 十九世纪钢琴练习曲的教学功能，参通行车尔尼研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Carl%20Czerny · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","D4","E4","F4","G4","A4","G4","F4","E4","D4","C4"],"label":"车尔尼：五个手指走同一条路","label_en":"Czerny: five fingers on one road","hint":"借钢琴近似：听每个音一样清楚，拇指转弯时不要重。真正的练习曲还要把这种均匀放进不同的音型。","hint_en":"A piano stands in: hear every note equally clear and the thumb crossing without a bump. The real studies put that evenness into many different figures."}
 ```
+
+## 延伸核对
+
+《车尔尼》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:etude]]展开；音色参照可对照[[instrument:piano]]。条目附带的 5 条曲库参照（giantmidi-001489、giantmidi-001491、giantmidi-001495、giantmidi-001511、giantmidi-001538）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ His books entered homes and conservatories along with the nineteenth-century pia
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "D4", "E4", "F4", "G4", "A4", "G4", "F4", "E4", "D4", "C4"], "label": "Czerny: five fingers on one road", "label_en": "Czerny: five fingers on one road", "hint": "借钢琴近似：听每个音一样清楚，拇指转弯时不要重。真正的练习曲还要把这种均匀放进不同的音型。", "hint_en": "A piano stands in: hear every note equally clear and the thumb crossing without a bump. The real studies put that evenness into many different figures."}
 ```
+
+## Verification notes
+
+For Carl Czerny, its time coordinate is [[period:classical]]; further reading centres on [[glossary:etude]]; timbre references include [[instrument:piano]]. The 5 catalogue references (giantmidi-001489, giantmidi-001491, giantmidi-001495, giantmidi-001511, giantmidi-001538) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

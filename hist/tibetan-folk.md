@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与曲目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tibetan%20Folk%20Song · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["D4","F#4","A4","B4","A4","F#4","D4"],"label":"高原山歌的起句","label_en":"A plateau song opening","hint":"听高音起句与句尾衬词，再想堆谐的舞步重音","hint_en":"Hear the high opening and closing vocables, then imagine zhe dance accents"}
 ```
+
+## 延伸核对
+
+《藏族民歌》延伸对照围绕[[glossary:shange]]、[[glossary:gong-shang-jue-zhi-yu]]展开；音色参照可对照[[instrument:voice]]。条目附带的 3 条曲库参照（essen-008813、essen-000827、essen-008677）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ A common mistake is to take Tibetan-style concert songs for traditional folk son
 ```audiolab
 {"type": "instrument", "gm": "Voice Oohs", "synth": "vocal", "phrase": ["D4", "F#4", "A4", "B4", "A4", "F#4", "D4"], "label": "A plateau song opening", "label_en": "A plateau song opening", "hint": "听高音起句与句尾衬词，再想堆谐的舞步重音", "hint_en": "Hear the high opening and closing vocables, then imagine zhe dance accents"}
 ```
+
+## Verification notes
+
+For Tibetan Folk Song, further reading centres on [[glossary:shange]], [[glossary:gong-shang-jue-zhi-yu]]; timbre references include [[instrument:voice]]. The 3 catalogue references (essen-008813, essen-000827, essen-008677) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -17,7 +17,8 @@ links:
   - "[[glossary:interval]]"
 sources:
   - 三度叠置、三和弦四型与转位的定义为通行乐理（参 The New Grove Dictionary of Music and Musicians, "Chord"）
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

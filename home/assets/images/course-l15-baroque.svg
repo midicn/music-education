@@ -1,0 +1,15 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="巴洛克：赋格多线交织、通奏低音、歌剧诞生">
+<text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#374151">巴洛克（1600-1750）：复调的顶峰</text>
+<text x="60" y="60" font-size="14" font-weight="700" fill="#374151">赋格：多条独立旋律模仿交织（巴赫）</text>
+<path d="M60 100 C 160 75, 260 125, 380 95" fill="none" stroke="#FF7B9C" stroke-width="2.5"/>
+<path d="M60 110 C 160 135, 260 85, 380 115" fill="none" stroke="#7CC6FF" stroke-width="2.5"/>
+<path d="M60 120 C 160 95, 260 145, 380 105" fill="none" stroke="#7FD8BE" stroke-width="2.5"/>
+<text x="400" y="98" font-size="12" fill="#6B7280">声部 1 主题先出</text>
+<text x="400" y="118" font-size="12" fill="#6B7280">声部 2 模仿跟进</text>
+<text x="400" y="138" font-size="12" fill="#6B7280">声部 3 再跟进 → 汇合</text>
+<text x="60" y="176" font-size="14" font-weight="700" fill="#374151">通奏低音：低音线 + 数字（指示和弦），演奏者即兴填和声</text>
+<rect x="60" y="188" width="640" height="36" rx="8" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1.5"/>
+<text x="380" y="211" text-anchor="middle" font-size="13" font-weight="700" fill="#374151">低音线 C — G — F — C（数字：6/3 · 5/3 · 6/5 · —）→ 即兴填和声</text>
+<text x="60" y="252" font-size="14" font-weight="700" fill="#374151">歌剧诞生（约 1600 佛罗伦萨）：独唱推进剧情 · 合唱场面 · 器乐序曲</text>
+<text x="60" y="278" font-size="12" fill="#6B7280">听巴洛克抓三点：多线交织 · 通奏低音律动 · 装饰音多</text>
+</svg>

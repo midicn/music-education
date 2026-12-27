@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry String quartet（Oxford University Press），用于核对体裁定义与曲目
   - The Cambridge Companion to the String Quartet, edited by Robin Stowell（Cambridge University Press, 2003），用于核对四重奏的历史与演奏
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=String%20Quartet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D4","F4","A4","F4","D4","C4","Bb3","A3","D4","F4","G4","A4"],"label":"四重奏的主题传递","label_en":"A quartet theme passing","hint":"听主题在四个声部间接力，而不是齐奏","hint_en":"Hear the theme handed between four voices rather than played in unison"}
 ```
+
+## 延伸核对
+
+《弦乐四重奏》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:string-quartet]]展开；音色参照可对照[[instrument:violin]]、[[instrument:cello]]。条目附带的 3 条曲库参照（musicnet-000067、musicnet-000272、musicnet-000296）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ A string quartet is not a small string orchestra, since the four parts remain in
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D4","F4","A4","F4","D4","C4","Bb3","A3","D4","F4","G4","A4"],"label":"A quartet theme passing","label_en":"A quartet theme passing","hint":"Hear the theme handed between four voices rather than played in unison","hint_en":"Hear the theme handed between four voices rather than played in unison"}
 ```
+
+## Verification notes
+
+For String Quartet, its time coordinate is [[period:classical]]; further reading centres on [[glossary:string-quartet]]; timbre references include [[instrument:violin]], [[instrument:cello]]. The 3 catalogue references (musicnet-000067, musicnet-000272, musicnet-000296) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

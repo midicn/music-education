@@ -27,7 +27,7 @@ instances:
   - chinafolk-000568 | 《拆书叹情》 —— 「书」：**说书** —— 三弦在曲艺里最典型的岗位（**C3 · 仅限学习研究**）
 sources:
   - 构造依通行乐器资料：分**鼓头 · 琴杆 · 琴头 · 琴轸 · 琴码**；**鼓头为椭圆形木框，两面蒙蟒皮**（亦有蒙木板者）构成共鸣箱，**皮面上架竹制琴马**；**琴杆长而无品柱**；三根弦
-  - 「三弦属**弦鸣**乐器（拨弦）」依 Hornbostel–Sachs 分类 —— **振动体是弦**，蟒皮是**共鸣体**
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「三弦属**弦鸣**乐器（拨弦）」依 Hornbostel–Sachs 分类 —— **振动体是弦**，蟒皮是**共鸣体**
   - 起源：「相传三弦起于秦时；公元前 214 年秦修长城时，北方民众将一种**有柄的小摇鼓（鼗）**加以改造、在上面拴上丝弦，制成圆形 · 皮面 · 长柄、可以弹拨的乐器，当时称为**弦鼗** —— 这就是三弦的前身」依通行资料
   - 「『三弦』之名初见于明代杨慎（1488—1559）《升庵外集》『今之三弦，始于元时』；元代盛传于中原，是**元曲的主要伴奏乐器**，当时曾称『弦索』」依通行资料
   - 「**琴杆无品格是其特征**；因无品，**演奏滑指与走音十分方便，也便于自由转调**」依通行资料
@@ -37,7 +37,8 @@ sources:
   - 「乐队中大三弦定弦多为 G · d · g，常用音域 G–d²，最高可到 d³；音域约三个八度」依通行资料
   - 「中国三弦传入琉球后发展为**三线**，三线传入日本后发展为**三味线**」依通行资料
   - 「三弦属于八音中的**丝**」依通行资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sanxian · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -267,6 +268,16 @@ updated: 2026-09-26
    流行与摇滚音乐里偶尔也能听到它。
 - "八音说它是丝，所以只能用丝弦。" 与[[instrument:guqin|古琴]]同理：
    八音记的是它诞生时的材料；现代用金属或尼龙弦，音量与稳定性都更好。
+
+## 练习与入门
+
+三弦是指法源于琵琶、但只有三根弦的弹拨乐器，入门难点在于「弦少、把位跨度大」——左手要在长琴杆上够得准。
+
+1. **持琴姿势。** 侧抱于怀，琴鼓（共鸣箱）置于右腿上，琴头朝左上方倾斜；右手在琴鼓处弹弦，左手托琴杆按音。这个姿势要坐稳，否则按弦够不到把位。
+2. **右手基本指法。** 弹、挑、搓、双弹、双挑为主，指法源于琵琶。先把单音弹匀、颗粒清楚；大三弦常戴假指甲、小三弦多用拨片，触弦方式不同音色也不同。
+3. **左手按音与润饰。** 用食指、中指、无名指、小指按音，以吟、揉、擞、带起、滑指、走音润饰曲调。三弦无品、琴杆长，按音位置全凭耳朵和手感——初学先练「走音」（在弦上滑动找音高），建立把位感。
+4. **常见误区**：① 用琵琶的把位感直接套三弦——三弦只有三弦、琴杆更长，把位跨度完全不同；② 忽视定弦——三弦定弦随乐种而变（硬中弦最常用），唱的人不同、腔调不同就换定弦，入门先认清自己学的是哪种；③ 右手只练弹不练挑搓——三弦的韵味在右手的变化。
+5. **自测标准**：持琴稳定、左手能在琴杆上够到常用把位；右手弹挑搓均匀；左手能走音找出可控的滑音。达到这三条，就可以跟简单的伴奏或单声部曲调了。
 
 ## 下一步
 
@@ -509,6 +520,29 @@ past or from someone else's renaming — two instruments, two ways of having his
   developed as a solo instrument; it occasionally appears in pop and rock as well.
 - "The bayin says silk, so only silk strings will do." As with the [[instrument:guqin|guqin]]: **the bayin
   records the material of its own time**; metal or nylon strings are now standard, louder and more stable.
+
+## Practice and getting started
+
+The sanxian is a plucked instrument whose fingerwork comes from the pipa but has only three strings; the
+beginner's difficulty is "few strings, wide span" — the left hand must reach accurately along a long neck.
+
+1. **Holding posture.** Hold it to the side, with the body on the right thigh and the neck tilted up to the
+   left; the right hand plucks at the body and the left hand supports the neck and stops the notes. Sit
+   steadily in this pose, or the left hand cannot reach the positions.
+2. **Basic right-hand strokes.** Tan, tiao, cuo, shuang tan and shuang tiao dominate; the fingerwork comes
+   from the pipa. Even out single notes with a clear attack; the large sanxian often wears false nails while
+   the small one uses a plectrum, and the two touch the string differently for different tones.
+3. **Left-hand stopping and ornament.** The index, middle, ring and little fingers stop the notes, ornamented
+   by yin, rou, sou, dai qi, sliding and zouyin. The sanxian is fretless with a long neck, so stopping
+   positions depend entirely on ear and feel — start with zouyin (sliding along the string to find pitch) to
+   build a sense of position.
+4. **Common pitfalls**: (1) copying pipa positions straight onto the sanxian — three strings and a longer neck
+   make the spans entirely different; (2) ignoring tuning — sanxian tuning changes with the genre (hard
+   middle-string is most common), so first know which kind you are learning; (3) drilling only tan and not
+   tiao or cuo — the sanxian's flavour is in the right hand's variety.
+5. **Self-check**: a steady hold with the left hand reaching the common positions; even tan, tiao and cuo; a
+   controllable slide from zouyin. Meet these three and you can follow simple accompaniment or single-line
+   tunes.
 
 ## Next
 

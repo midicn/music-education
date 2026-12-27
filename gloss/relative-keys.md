@@ -16,7 +16,8 @@ links:
   - "[[glossary:modulation]]"
 sources:
   - 关系调的定义与转调，参 The New Grove Dictionary of Music and Musicians, "Key"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Relative%20Keys · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

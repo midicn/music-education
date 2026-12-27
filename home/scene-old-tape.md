@@ -13,7 +13,8 @@ alias: [修复磁带, 老录音修复, tape restoration]
 order: 5
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
-updated: 2026-10-31
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Restoring%20an%20Old%20Tape · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -42,7 +43,16 @@ updated: 2026-10-31
 - 修复前后 A/B 明显可辨，但人声不"塑料"、无泵动与金属味。
 - 底噪下降至少 10 dB，且没有整段忽大忽小的呼吸感。
 - 交付 48 kHz / 24-bit WAV，另存一份未处理的采集原始文件。
-:::
+
+## 衔接系统课程
+
+要把「修复老磁带」这件事真正做成，建议顺着下面的课程把“修复的目标是"能听"，不是"像新录的”背后的基础补齐；每课都有讲解、图示、练习与验收。
+
+- [第 28 课 · 录音基础](../course/course-l28-recording/)
+- [第 30 课 · 混音概念](../course/course-l30-mixing/)
+- [第 32 课 · 毕业项目](../course/course-l32-capstone/)
+
+
 
 ::: en
 Hiss, wow and dropouts on an old tape are physical facts, not software bugs. **The harder you clean, the more of the original you lose**, so the skill here is knowing where to stop.
@@ -70,4 +80,13 @@ A listenable, archivable digital file, usually alongside the raw capture. Not "r
 - The before/after A/B is clearly audible, yet the voice is not plasticky and shows no pumping or metallic edge.
 - Noise floor drops by at least 10 dB with no section-to-section breathing.
 - Deliver 48 kHz / 24-bit WAV and keep the unprocessed capture alongside it.
-:::
+
+## Where this connects in the course
+
+To build the foundations behind “Restoring an Old Tape”, work through the matching lessons below in order; each includes explanations, diagrams, practice and acceptance checks — focus: The goal is listenable, not indistinguishable from a new recording
+
+- [Lesson 28 · Recording Basics](../course/course-l28-recording/)
+- [Lesson 30 · Mixing Concepts](../course/course-l30-mixing/)
+- [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
+
+

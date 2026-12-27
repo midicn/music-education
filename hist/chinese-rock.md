@@ -22,7 +22,8 @@ instances:
 sources:
   - 郝舫《伤花怒放：摇滚的被缚与抗争》与相关中国摇滚访谈，用于核对乐队与场景年代
   - Grove Music Online 的中国流行音乐相关条目，用于交叉核对人物与作品
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Path%20of%20Chinese%20Rock · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 常见误解
 
 中国摇滚不只有 1990 年代，也不只在北京；地下与商业两条线并存。摇滚不等于反抗口号，作品多写城市、日常与地方经验。把中国摇滚等同于重金属会漏掉朋克、民谣摇滚与后摇。音乐节兴起后，现场文化成为行业基础。
+
+## 延伸核对
+
+《中国摇滚的路径》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:ostinato]]展开；音色参照可对照[[instrument:electric-guitar]]。条目附带的 4 条曲库参照（groove-000007、groove-000504、groove-000340、essen-000285）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Hear whether bass and drums lock, then whether guitar lays chords or plays a rif
 ## Common misunderstandings
 
 Chinese rock is not only the 1990s and not only Beijing; underground and commercial lines coexist. Rock is not necessarily a protest slogan, since many songs write about cities and daily life. Equating it with metal misses punk, folk rock and post-rock. The festival boom made live culture a base, not an endpoint.
+
+## Verification notes
+
+For The Path of Chinese Rock, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:ostinato]]; timbre references include [[instrument:electric-guitar]]. The 4 catalogue references (groove-000007, groove-000504, groove-000340, essen-000285) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

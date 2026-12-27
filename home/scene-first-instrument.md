@@ -13,7 +13,8 @@ alias: [孩子第一件乐器, 儿童乐器选择, kids first instrument]
 order: 9
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
-updated: 2026-10-31
+  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20Child%27s%20First%20Instrument · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -42,7 +43,18 @@ updated: 2026-10-31
 - 孩子连续两周自愿碰它，每周至少三次、每次十分钟以上。
 - 家里没有因为练琴发生持续冲突，音量与时段在可接受范围。
 - 第一年总投入（乐器、教材、课费）在预算内，且琴不是最贵的那一项。
-:::
+
+## 衔接系统课程
+
+要把「给孩子选第一件乐器」这件事真正做成，建议顺着下面的课程把“选的是孩子肯每天碰十分钟的那一件，不是最有前途的那一件”背后的基础补齐；每课都有讲解、图示、练习与验收。
+
+- [第 22 课 · 弦乐](../course/course-l22-strings/)
+- [第 23 课 · 键盘](../course/course-l23-keys/)
+- [第 24 课 · 木管铜管](../course/course-l24-winds/)
+- [第 25 课 · 打击乐](../course/course-l25-percussion/)
+- [第 26 课 · 民族乐器](../course/course-l26-folk/)
+
+
 
 ::: en
 The biggest waste in choosing a child's instrument is not overspending — it is **buying something the child will not touch**. No deliverable here, just one decision.
@@ -70,4 +82,15 @@ A concrete choice: which instrument, rent or buy, how many lessons a week. The p
 - The child touches it voluntarily for two straight weeks, at least three times a week for ten minutes.
 - Practice does not cause ongoing conflict at home, and volume and hours stay acceptable.
 - First-year spend (instrument, books, lessons) stays in budget, and the instrument is not the largest line.
-:::
+
+## Where this connects in the course
+
+To build the foundations behind “A Child's First Instrument”, work through the matching lessons below in order; each includes explanations, diagrams, practice and acceptance checks — focus: Choose the one a child will touch for ten minutes a day, not the most promising one
+
+- [Lesson 22 · Strings](../course/course-l22-strings/)
+- [Lesson 23 · Keyboards](../course/course-l23-keys/)
+- [Lesson 24 · Winds and Brass](../course/course-l24-winds/)
+- [Lesson 25 · Percussion](../course/course-l25-percussion/)
+- [Lesson 26 · Folk Instruments](../course/course-l26-folk/)
+
+

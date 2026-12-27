@@ -20,7 +20,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Konghou%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Orchestral Harp","synth":"plucked","phrase":["D3","A3","D4","E4","G4","A4","D5"],"label":"箜篌的竖弦与琶音（竖琴近似）","label_en":"Konghou vertical strings, harp approximation","hint":"现代箜篌双排弦、可转调，音色近竖琴；古代竖箜篌是角形音箱，弦数少得多","hint_en":"The modern konghou has double courses and can modulate, close to a harp; the ancient vertical harp had an angular body and far fewer strings"}
 ```
+
+## 延伸核对
+
+《箜篌传统》延伸对照围绕[[glossary:yanyue]]展开；音色参照可对照[[instrument:konghou]]。条目附带的 3 条曲库参照（essen-000425、essen-000345、essen-000167）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -73,4 +78,10 @@ The konghou is often called simply the Chinese harp, or assumed to have been pla
 ```audiolab
 {"type":"instrument","gm":"Orchestral Harp","synth":"plucked","phrase":["D3","A3","D4","E4","G4","A4","D5"],"label":"Konghou vertical strings, harp approximation","label_en":"Konghou vertical strings, harp approximation","hint":"The modern konghou has double courses and can modulate, close to a harp; the ancient vertical harp had an angular body and far fewer strings","hint_en":"The modern konghou has double courses and can modulate, close to a harp; the ancient vertical harp had an angular body and far fewer strings"}
 ```
+
+## Verification notes
+
+For The Konghou Tradition, further reading centres on [[glossary:yanyue]]; timbre references include [[instrument:konghou]]. The 3 catalogue references (essen-000425, essen-000345, essen-000167) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

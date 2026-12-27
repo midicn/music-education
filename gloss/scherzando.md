@@ -17,7 +17,8 @@ links:
   - "[[concept:tempo]]"
 sources:
   - scherzando 的表情含义与谐谑曲的关系，参 The New Grove Dictionary of Music and Musicians, "Scherzo" 与 "Scherzando"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Scherzando · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

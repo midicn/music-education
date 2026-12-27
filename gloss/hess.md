@@ -16,7 +16,8 @@ links:
   - "[[glossary:anh]]"
 sources:
   - 贝多芬 Hess 号的收录范围，参 The New Grove Dictionary of Music and Musicians, "Beethoven, Ludwig van"；目录本体参 Willy Hess, Verzeichnis der nicht in der Gesamtausgabe veröffentlichten Werke Ludwig van Beethovens（1957）
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hess%20Beethoven%20Supplement%20Catalogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

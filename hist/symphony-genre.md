@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Symphony".
   - Richard Taruskin, The Oxford History of Western Music, vol. 2.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Symphony · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["G4","G4","G4","E4","B4","B4","B4","F4","G4","G4","G4","E4","A4","F4","D4","G4"],"label":"四音动机的生长","label_en":"A four-note motif growing","hint":"短动机先出现，再被拉长、转调，最后回到主音","hint_en":"A short motif appears, stretches and modulates, then comes home"}
 ```
+
+## 延伸核对
+
+《交响曲》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:symphony]]、[[glossary:sonata-form]]展开；音色参照可对照[[instrument:timpani]]。条目附带的 4 条曲库参照（pdmx-000007、pdmx-000180、pdmx-001010、pdmx-002616）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ A symphony need not have four movements, and it is not simply a long sonata. It 
 ```audiolab
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["G4", "G4", "G4", "E4", "B4", "B4", "B4", "F4", "G4", "G4", "G4", "E4", "A4", "F4", "D4", "G4"], "label": "A four-note motif growing", "label_en": "A four-note motif growing", "hint": "短动机先出现，再被拉长、转调，最后回到主音", "hint_en": "A short motif appears, stretches and modulates, then comes home"}
 ```
+
+## Verification notes
+
+For Symphony, its time coordinate is [[period:classical]]; further reading centres on [[glossary:symphony]], [[glossary:sonata-form]]; timbre references include [[instrument:timpani]]. The 4 catalogue references (pdmx-000007, pdmx-000180, pdmx-001010, pdmx-002616) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

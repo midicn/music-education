@@ -16,7 +16,8 @@ links:
   - "[[glossary:qupai]]"
 sources:
   - 苏州评话与弹词的体制、书调、流派与伴奏乐器，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pingtan · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

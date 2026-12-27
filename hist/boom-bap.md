@@ -21,7 +21,8 @@ instances:
 sources:
   - Jeff Chang, Can't Stop Won't Stop（St. Martin's Press, 2005），用于核对纽约采样说唱与 1980 年代场景
   - The Cambridge Companion to Hip-Hop, edited by Justin A. Williams（Cambridge University Press, 2015），用于交叉核对制作技术与年代
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Boom%20Bap · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ boom-bap 不是老派说唱的同义词，1990 年代也有大量不这样做的
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q s q s q s q s","bpm":90,"cycles":4,"label":"一沉一响的鼓组","hint":"底鼓与军鼓交替，军鼓落在二四拍，踩镲细碎"}
 ```
+
+## 延伸核对
+
+《布姆巴普》时间坐标落在[[period:contemporary]]；音色参照可对照[[instrument:mpc-series]]、[[instrument:samplers]]。条目附带的 3 条曲库参照（groove-000596、groove-000598、groove-000723）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ Boom bap is not a synonym for old-school rap, since plenty of 1990s records did 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q s q s q s q s","bpm":90,"cycles":4,"label":"一沉一响的鼓组","hint":"底鼓与军鼓交替，军鼓落在二四拍，踩镲细碎"}
 ```
+
+## Verification notes
+
+For Boom Bap, its time coordinate is [[period:contemporary]]; timbre references include [[instrument:mpc-series]], [[instrument:samplers]]. The 3 catalogue references (groove-000596, groove-000598, groove-000723) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

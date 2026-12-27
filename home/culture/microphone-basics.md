@@ -21,7 +21,8 @@ instances:
 sources:
   - 麦克风工作原理的通识性介绍；具体型号参数、测量方法与选购建议不在这里展开
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-10-03
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Microphone%20Basics%20%E2%80%94%20Dynamic%2C%20Condenser%2C%20Direction · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

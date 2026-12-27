@@ -33,8 +33,9 @@ sources:
  - **模组的代价（Manzarek 的挫败）** —— 「**Doors 键盘手 Ray Manzarek 描述了乐队把喜欢的效果与配置复原时的挫败——完美的声音永远无法一模一样地复现——『模拟合成的美与挫败』**」；「模组化 Moog 的体积也是问题」依专题类资料
  - **其他核心模块（速览）** —— **Sub-oscillator（副振荡器）**「加一个低一两八度的振荡器，把声音变厚」· **Ring modulator（环形调制器）**「输出是两输入频率的**和与差**——通常产生西方音阶『之间』的频率，**最常用于金属声**」· **Glide/Portamento/Slew limiter**「把一个音滑到另一个音——**键盘手天然做不到这个效果，因为每颗键都是分离的半音**，这个模块给他们滑音能力」· **Sample & hold**「采样输入并保持，直到下一个触发——输入噪声就是**随机音符序列**」依专题类资料
  - **1V/octave 的标准化** —— 「**缺点之一是标准化——这跟 CV 原则无关，而是各家实现不同：不同厂商用不同电压系统，一家公司的合成器难以接到另一家上——最终 1V/octave 系统胜出**」（**Buchla 用的是别的标准**——两位发明人的分歧至今仍在 Eurorack 里）依专题类资料
- - 「合成器属**电鸣**（Electrophone · 电子振荡 + 电压控制）」依 Hornbostel–Sachs 分类
-updated: 2026-10-04
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「合成器属**电鸣**（Electrophone · 电子振荡 + 电压控制）」依 Hornbostel–Sachs 分类
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Voltage%20control · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

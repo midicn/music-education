@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Tchaikovsky 与 Ballet 条目，用于核对 1877 年《天鹅湖》首演与彼季帕的 1890 年制作
   - Roland John Wiley, Tchaikovsky's Ballets (Oxford, 1985), for the symphonic design of the three scores
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ballet%20Music%20Becomes%20Symphonic · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:romantic]]，关键词见 [[glossary:rhythm]]，旋律常由 [[instrument:violin]] 承担。
+
+## 延伸核对
+
+《芭蕾音乐交响化》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:rhythm]]展开；音色参照可对照[[instrument:violin]]。条目附带的 3 条曲库参照（pdmx-000203、pdmx-000446、aria-038140）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ In Swan Lake hear the oboe theme first, then follow how the strings thicken it; 
 ## Read next
 
 This turn belongs to [[period:romantic]]; see [[glossary:rhythm]], and the melody often passes to [[instrument:violin]].
+
+## Verification notes
+
+For Ballet Music Becomes Symphonic, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:rhythm]]; timbre references include [[instrument:violin]]. The 3 catalogue references (pdmx-000203, pdmx-000446, aria-038140) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

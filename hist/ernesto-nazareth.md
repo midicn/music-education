@@ -22,7 +22,8 @@ instances:
 sources:
   - 纳扎雷特生平、里约热内卢的钢琴职业与作品，参 The New Grove Dictionary of Music and Musicians, "Nazareth, Ernesto"
   - 巴西探戈、马克西谢与乔罗的关系，参通行巴西流行音乐研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ernesto%20Nazareth · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E4","G4","A4","B4","A4","G4","E4"],"label":"A dance tune with syncopated accents","label_en":"A dance tune with syncopated accents","hint":"Nylon guitar stands in for the piano. The bass stays steady; the accents arrive early.","hint_en":"Nylon guitar stands in for the piano. The bass stays steady; the accents arrive early."}
 ```
+
+## 延伸核对
+
+《埃内斯托·纳扎雷特》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-003410、giantmidi-003398、giantmidi-003396）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Nazareth's pieces became staples of choro groups, recorded by generation after g
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E4","G4","A4","B4","A4","G4","E4"],"label":"A dance tune with syncopated accents","label_en":"A dance tune with syncopated accents","hint":"Nylon guitar stands in for the piano. The bass stays steady; the accents arrive early.","hint_en":"Nylon guitar stands in for the piano. The bass stays steady; the accents arrive early."}
 ```
+
+## Verification notes
+
+For Ernesto Nazareth, its time coordinate is [[period:modern]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-003410, giantmidi-003398, giantmidi-003396) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Canzona, 用于核对从尚松到器乐的改编过程
   - Richard Taruskin, The Oxford History of Western Music, Vol. 1, 用于核对威尼斯分组写作的背景
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Canzona · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Trombone","synth":"brass","phrase":["G3","G3","A3","B3","C4","B3","A3","G3"],"label":"尚松节奏的主题","label_en":"A subject in chanson rhythm","hint":"听长短短长的步伐，四个声部会依次用同一节奏进入","hint_en":"Hear the long-short-short-long step that each of the four voices takes up in turn"}
 ```
+
+## 延伸核对
+
+《坎佐纳》时间坐标落在[[period:renaissance]]、[[period:baroque]]；延伸对照围绕[[glossary:counterpoint]]展开；音色参照可对照[[instrument:trombone]]。条目附带的 4 条曲库参照（giantmidi-005072、pdmx-001112、giantmidi-010044、giantmidi-009882）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ A canzona is not a song, since it borrows the rhythm and subjects of a chanson b
 ```audiolab
 {"type": "instrument", "gm": "Trombone", "synth": "brass", "phrase": ["G3", "G3", "A3", "B3", "C4", "B3", "A3", "G3"], "label": "A subject in chanson rhythm", "label_en": "A subject in chanson rhythm", "hint": "听长短短长的步伐，四个声部会依次用同一节奏进入", "hint_en": "Hear the long-short-short-long step that each of the four voices takes up in turn"}
 ```
+
+## Verification notes
+
+For Canzona, its time coordinate is [[period:renaissance]], [[period:baroque]]; further reading centres on [[glossary:counterpoint]]; timbre references include [[instrument:trombone]]. The 4 catalogue references (giantmidi-005072, pdmx-001112, giantmidi-010044, giantmidi-009882) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -23,7 +23,8 @@ instances:
 sources:
   - Grove Music Online 的 Exoticism 与 Gamelan 条目，用于核对 1889 年巴黎世界博览会与德彪西的接触
   - Ralph P. Locke, Musical Exoticism (Cambridge, 2009), for the critique of Western orientalist representation
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Exotic%20Tones%20Enter%20Western%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:impressionist]]，音阶见 [[glossary:mode]]，色彩见 [[glossary:timbre]]，长笛常被用来模仿远方吹管 [[instrument:flute]]。
+
+## 延伸核对
+
+《异域音调涌入》时间坐标落在[[period:impressionist]]；延伸对照围绕[[glossary:mode]]、[[glossary:timbre]]展开；音色参照可对照[[instrument:flute]]。条目附带的 4 条曲库参照（atepp-000127、pdmx-000269、pdmx-000302、pdmx-001810）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ In Pagodes hear how high and low layers open like gamelan, then how the melody a
 ## Read next
 
 This turn belongs to [[period:impressionist]]; see [[glossary:mode]] for the scale and [[glossary:timbre]] for colour, with [[instrument:flute]] often evoking a distant pipe.
+
+## Verification notes
+
+For Exotic Tones Enter Western Music, its time coordinate is [[period:impressionist]]; further reading centres on [[glossary:mode]], [[glossary:timbre]]; timbre references include [[instrument:flute]]. The 4 catalogue references (atepp-000127, pdmx-000269, pdmx-000302, pdmx-001810) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

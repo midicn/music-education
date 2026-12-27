@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Colonialism and music 与 Rule, Britannia! 条目，用于核对帝国歌曲的传播
   - Adria Imada, Aloha America（Hula Circuits through the U.S. Empire，Duke University Press，2012），用于核对夏威夷音乐的殖民与旅游语境
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Colonialism · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 帝国仪式离不开 [[glossary:anthem]] 与 [[instrument:trumpet]]，殖民时期的军乐传统在 [[period:romantic]] 达到顶点。
+
+## 延伸核对
+
+《音乐与殖民》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:anthem]]展开；音色参照可对照[[instrument:trumpet]]。条目附带的 3 条曲库参照（pdmx-002102、pdmx-001165、m21-000484）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Hear whether brass is standing in for an administrative order, and how a local m
 ## Read next
 
 Imperial ritual depends on [[glossary:anthem]] and [[instrument:trumpet]]; the military band tradition of the colonial era peaked in [[period:romantic]].
+
+## Verification notes
+
+For Music and Colonialism, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:anthem]]; timbre references include [[instrument:trumpet]]. The 3 catalogue references (pdmx-002102, pdmx-001165, m21-000484) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

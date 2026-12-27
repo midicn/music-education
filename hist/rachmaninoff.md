@@ -23,7 +23,8 @@ instances:
 sources:
   - 拉赫玛尼诺夫生平、俄罗斯与美国时期、作品，参 The New Grove Dictionary of Music and Musicians, "Rachmaninoff"
   - 《十首前奏曲》Op. 23 的听点，参通行拉赫玛尼诺夫研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Rachmaninoff · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","G4","F4","D4","B3"],"label":"拉赫玛尼诺夫：钟声与地平线","label_en":"Rachmaninoff: bells and horizon","hint":"借钢琴近似：听低音像钟声一样鸣响、旋律在宽阔的音程里展开。拉赫玛尼诺夫的「宽」不是慢，而是空间。","hint_en":"A piano stands in: listen to the bass ringing like a bell and the melody opening across wide intervals. Rachmaninoff's breadth is space, not slowness."}
 ```
+
+## 延伸核对
+
+《拉赫玛尼诺夫》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:prelude]]、[[glossary:concerto]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-006366、atepp-006367、atepp-006368）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ After Rachmaninoff, the late Romantic piano tradition continues in him; his conc
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","G4","F4","D4","B3"],"label":"Rachmaninoff: bells and horizon","label_en":"Rachmaninoff: bells and horizon","hint":"A piano stands in: listen to the bass ringing like a bell and the melody opening across wide intervals. Rachmaninoff's breadth is space, not slowness.","hint_en":"A piano stands in: listen to the bass ringing like a bell and the melody opening across wide intervals. Rachmaninoff's breadth is space, not slowness."}
 ```
+
+## Verification notes
+
+For Rachmaninoff, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:prelude]], [[glossary:concerto]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-006366, atepp-006367, atepp-006368) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

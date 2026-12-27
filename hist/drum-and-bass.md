@@ -21,7 +21,8 @@ instances:
 sources:
   - Simon Reynolds, Energy Flash（Faber, 1998 及 2013 修订版），用于核对伦敦 jungle 场景与 1990 年代厂牌
   - The Cambridge Companion to Electronic Music, edited by Nick Collins and Julio d'Escrivan（Cambridge University Press, 2007），用于核对碎拍采样与低音写法
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Drum%20and%20Bass · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ drum and bass 与 jungle 常被当成同义词，1990 年代两者有场景与�
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e s e s e s e s","bpm":172,"cycles":4,"label":"切碎的快拍鼓组","hint":"数军鼓落在哪里，底鼓留白，低音在下面拖长"}
 ```
+
+## 延伸核对
+
+《鼓与贝斯》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:sampler]]、[[glossary:syncopation]]展开。条目附带的 3 条曲库参照（groove-000089、groove-000090、oga-000057）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ Drum and bass and jungle are often used as synonyms; in the 1990s the scenes and
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e s e s e s e s","bpm":172,"cycles":4,"label":"切碎的快拍鼓组","hint":"数军鼓落在哪里，底鼓留白，低音在下面拖长"}
 ```
+
+## Verification notes
+
+For Drum and Bass, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:sampler]], [[glossary:syncopation]]. The 3 catalogue references (groove-000089, groove-000090, oga-000057) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

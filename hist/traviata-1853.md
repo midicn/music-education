@@ -22,10 +22,20 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "La traviata".
   - Grove Music Online 的 Verdi 条目，用于核对 1853 年威尼斯首演与 1854 年修订
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=La%20Traviata%20Premieres · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1853年3月6日，威尼斯凤凰剧院。 |
+| 发生了什么 | 首演把当代服装搬上舞台，观众觉得不合体统。 |
+| 改变了什么 | 歌剧开始正面处理当代人的疾病、金钱与爱情。 |
+| 听这个转折 | 先听第一幕的旋律，注意乐队如何用圆舞曲节奏包住薇奥莱塔的独白。 |
+
 ## 时间与地点
 
 1853年3月6日，威尼斯凤凰剧院。脚本由弗朗切斯科·马里亚·皮亚韦根据小仲马的小说《茶花女》改写。故事发生在当代巴黎，女主角是交际花，不是古代王后。
@@ -49,9 +59,22 @@ updated: 2026-10-28
 ## 相关条目
 
 这条转折属于[[period:romantic]]，连接[[glossary:opera]]、[[glossary:aria]]与[[glossary:coloratura]]。
+
+## 延伸核对
+
+《茶花女首演》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]、[[glossary:aria]]、[[glossary:coloratura]]展开。条目附带的 3 条曲库参照（mutopia-001827、pdmx-001965、pdmx-002270）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | 6 March 1853, Teatro La Fenice, Venice. |
+| What happened | The production put modern dress on the stage, which the audience found improper. |
+| What changed | Opera began to face contemporary life directly. |
+| Listen for the turn | Begin with the first-act melody and notice how the orchestra wraps Violetta's monologue in waltz rhythm. |
+
 ## Time and place
 
 6 March 1853, Teatro La Fenice, Venice. Francesco Maria Piave adapted the libretto from Dumas fils's novel La Dame aux camélias. The story is set in contemporary Paris, and Violetta is a courtesan, not a queen.
@@ -75,4 +98,10 @@ Begin with the first-act melody and notice how the orchestra wraps Violetta's mo
 ## Related entries
 
 This turn belongs to [[period:romantic]] and connects [[glossary:opera]], [[glossary:aria]] and [[glossary:coloratura]].
+
+## Verification notes
+
+For La Traviata Premieres, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]], [[glossary:aria]], [[glossary:coloratura]]. The 3 catalogue references (mutopia-001827, pdmx-001965, pdmx-002270) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

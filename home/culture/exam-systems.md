@@ -21,7 +21,8 @@ instances:
 sources:
   - 考级体系功能的通识性说明；不涉及任何具体机构体系的等级数量、通过率或政策细节
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-29
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Exam%20Systems%20%E2%80%94%20What%20Each%20One%20Actually%20Tests · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

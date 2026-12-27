@@ -13,7 +13,8 @@ alias: [通识, 文化, 音乐通识, music general, culture]
 order: 1
 sources:
   - 目录页：每篇都带可点开的实例，来源与许可档位逐条标注
-updated: 2026-10-03
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20in%20General%20%E2%80%94%20Seventy%20Guides · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

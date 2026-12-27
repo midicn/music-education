@@ -21,7 +21,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Gregorian chant".
   - Richard Hoppin, Medieval Music (Norton, 1978).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Gregorian%20Chant · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["D4","F4","G4","A4","G4","F4","E4","D4"],"label":"圣咏的调式线条","label_en":"A modal chant line","hint":"听旋律围绕 D 收拢，句尾下行，像拉丁文句号后的停顿","hint_en":"Hear the line settle on D at the phrase end, like a pause after a Latin sentence"}
 ```
+
+## 延伸核对
+
+《格里高利圣咏》时间坐标落在[[period:medieval]]；延伸对照围绕[[glossary:mode]]展开；音色参照可对照[[instrument:organ]]。条目附带的 3 条曲库参照（pdmx-000303、pdmx-002271、pdmx-002777）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -78,4 +83,10 @@ Chant was not all written by Gregory; most pieces are anonymous and the corpus g
 ```audiolab
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["D4", "F4", "G4", "A4", "G4", "F4", "E4", "D4"], "label": "A modal chant line", "label_en": "A modal chant line", "hint": "听旋律围绕 D 收拢，句尾下行，像拉丁文句号后的停顿", "hint_en": "Hear the line settle on D at the phrase end, like a pause after a Latin sentence"}
 ```
+
+## Verification notes
+
+For Gregorian Chant, its time coordinate is [[period:medieval]]; further reading centres on [[glossary:mode]]; timbre references include [[instrument:organ]]. The 3 catalogue references (pdmx-000303, pdmx-002271, pdmx-002777) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

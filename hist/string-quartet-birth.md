@@ -22,7 +22,8 @@ instances:
 sources:
   - Taruskin, Music in the Eighteenth Century（Oxford, 2005），用于核对海顿早期四重奏与维也纳室内乐环境
   - Grove Music Online 的 String quartet 条目，用于交叉核对编制、出版与莫扎特题献
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Birth%20of%20the%20String%20Quartet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:classical]]，关键词见 [[glossary:string-quartet]] 与 [[glossary:chamber-music]]，乐器见 [[instrument:violin]]。
+
+## 延伸核对
+
+《弦乐四重奏的诞生》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:string-quartet]]、[[glossary:chamber-music]]展开；音色参照可对照[[instrument:violin]]。条目附带的 3 条曲库参照（pdmx-001794、pdmx-002196、musicnet-000269）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Haydn's early Op. 1 movement still sounds like a divertimento, the four parts on
 ## Read next
 
 This turn belongs to [[period:classical]]; see [[glossary:string-quartet]] and [[glossary:chamber-music]], and the [[instrument:violin]].
+
+## Verification notes
+
+For Birth of the String Quartet, its time coordinate is [[period:classical]]; further reading centres on [[glossary:string-quartet]], [[glossary:chamber-music]]; timbre references include [[instrument:violin]]. The 3 catalogue references (pdmx-001794, pdmx-002196, musicnet-000269) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

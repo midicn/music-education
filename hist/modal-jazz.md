@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Modal jazz（Oxford University Press），用于核对年代与曲目
   - George Russell, The Lydian Chromatic Concept of Tonal Organization（1953），用于核对调式理论背景
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Modal%20Jazz · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["D4","E4","F4","G4","A4","B4","C5","A4","G4","E4","D4"],"label":"D 多利亚上的一条长线","label_en":"A long line in D Dorian","hint":"听旋律在同一个调式里绕行，不靠换和弦制造方向","hint_en":"Hear the line circle inside one mode, making direction without chord changes"}
 ```
+
+## 延伸核对
+
+《模态爵士》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:mode]]、[[glossary:pedal-point]]展开；音色参照可对照[[instrument:trumpet]]。条目附带的 4 条曲库参照（groove-000281、groove-000056、aria-020441、aria-015990）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Modal jazz is not harmony-free, only slow-moving; nor is it one scale played end
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["D4","E4","F4","G4","A4","B4","C5","A4","G4","E4","D4"],"label":"A long line in D Dorian","hint":"Hear the line circle inside one mode, making direction without chord changes"}
 ```
+
+## Verification notes
+
+For Modal Jazz, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:mode]], [[glossary:pedal-point]]; timbre references include [[instrument:trumpet]]. The 4 catalogue references (groove-000281, groove-000056, aria-020441, aria-015990) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

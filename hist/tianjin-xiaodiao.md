@@ -22,7 +22,8 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与城区核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tianjin%20Short%20Songs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Pizzicato Strings","synth":"plucked","phrase":["D4","F4","G4","A4","G4","F4","D4","C4","D4"],"label":"Phrase shape of a Tianjin short song (plucked strings standing in for sanxian)","label_en":"Phrase shape of a Tianjin short song (plucked strings standing in for sanxian)","hint":"用拨弦音色近似三弦的伴奏，听四句的方正与句尾收束；人声字调无法还原","hint_en":"Plucked strings stand in for the sanxian; hear the square phrases and clipped endings, though vocal tone is lost"}
 ```
+
+## 延伸核对
+
+《天津小调》延伸对照围绕[[glossary:banyan]]、[[glossary:qupai]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（chinafolk-009991、chinafolk-010071、chinafolk-010311、chinafolk-010043）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ A common mistake is to call Tianjin shidiao a folk song. Shidiao is narrative ar
 ```audiolab
 {"type":"instrument","gm":"Pizzicato Strings","synth":"plucked","phrase":["D4","F4","G4","A4","G4","F4","D4","C4","D4"],"label":"Phrase shape of a Tianjin short song (plucked strings standing in for sanxian)","label_en":"Phrase shape of a Tianjin short song (plucked strings standing in for sanxian)","hint":"用拨弦音色近似三弦的伴奏，听四句的方正与句尾收束；人声字调无法还原","hint_en":"Plucked strings stand in for the sanxian; hear the square phrases and clipped endings, though vocal tone is lost"}
 ```
+
+## Verification notes
+
+For Tianjin Short Songs, further reading centres on [[glossary:banyan]], [[glossary:qupai]]; timbre references include [[instrument:voice]]. The 4 catalogue references (chinafolk-009991, chinafolk-010071, chinafolk-010311, chinafolk-010043) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

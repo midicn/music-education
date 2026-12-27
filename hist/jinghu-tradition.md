@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Jinghu%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["E5","F#5","A5","B5","A5","F#5","E5","D5"],"label":"京胡的竹筒蛇皮（小提琴高音近似）","label_en":"Jinghu bamboo and skin, high violin approximation","hint":"京胡的音区比二胡高，竹筒蛇皮使声音更尖更干；听托腔时与唱腔同呼吸的短弓","hint_en":"The jinghu sits above the erhu, and bamboo with snakeskin makes it sharper and drier. Hear the short bows breathing with the voice"}
 ```
+
+## 延伸核对
+
+《京胡传统》延伸对照围绕[[glossary:xipi]]、[[glossary:erhuang]]展开；音色参照可对照[[instrument:jinghu]]。条目附带的 3 条曲库参照（essen-000215、chinafolk-000201、chinafolk-000076）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ The jinghu is often described as a shrunk erhu. It has a bamboo tube and snakesk
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["E5","F#5","A5","B5","A5","F#5","E5","D5"],"label":"Jinghu bamboo and skin, high violin approximation","label_en":"Jinghu bamboo and skin, high violin approximation","hint":"The jinghu sits an octave or so above the erhu; bamboo and snakeskin make it sharper and drier. Hear the short bows breathing with the voice","hint_en":"The jinghu sits an octave or so above the erhu; bamboo and snakeskin make it sharper and drier. Hear the short bows breathing with the voice"}
 ```
+
+## Verification notes
+
+For The Jinghu Tradition, further reading centres on [[glossary:xipi]], [[glossary:erhuang]]; timbre references include [[instrument:jinghu]]. The 3 catalogue references (essen-000215, chinafolk-000201, chinafolk-000076) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

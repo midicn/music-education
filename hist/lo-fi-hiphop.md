@@ -21,7 +21,8 @@ instances:
 sources:
   - The Cambridge Companion to Hip-Hop, edited by Justin A. Williams（Cambridge University Press, 2015），用于核对采样与器乐说唱的发展
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Hip Hop，用于交叉核对节奏与编制
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Lo-Fi%20Hip-Hop · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ lo-fi 嘻哈不是 1990 年代的旧流派，它是 2010 年代对旧声音的�
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q s q s q s q s","bpm":78,"cycles":4,"label":"松垮的慢速鼓组","hint":"军鼓略早或略晚，像没有对齐的采样"}
 ```
+
+## 延伸核对
+
+《低保真嘻哈》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:reverb]]展开；音色参照可对照[[instrument:mpc-series]]。条目附带的 3 条曲库参照（groove-000972、groove-000834、groove-000904）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ Lo-fi hip-hop is not a genre of the 1990s but a 2010s remaking of old sound. Nor
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q s q s q s q s","bpm":78,"cycles":4,"label":"松垮的慢速鼓组","hint":"军鼓略早或略晚，像没有对齐的采样"}
 ```
+
+## Verification notes
+
+For Lo-Fi Hip-Hop, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:reverb]]; timbre references include [[instrument:mpc-series]]. The 3 catalogue references (groove-000972, groove-000834, groove-000904) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

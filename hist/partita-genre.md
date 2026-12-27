@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Partita, 用于核对变奏与组曲两义
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2, 用于核对德国键盘组曲的乐章排列
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Partita · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["B3","D4","F#4","B4","A4","F#4","D4","B3"],"label":"萨拉班德的重音","label_en":"The accent of a sarabande","hint":"听第二拍被加重，句尾用装饰音重复一次，舞曲骨架仍在","hint_en":"Hear the weight on the second beat, the phrase repeated with ornaments while the dance frame holds"}
 ```
+
+## 延伸核对
+
+《帕蒂塔》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:suite]]展开；音色参照可对照[[instrument:harpsichord]]。条目附带的 4 条曲库参照（atepp-002530、atepp-002534、atepp-002539、atepp-002668）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Not every partita is a dance suite, since seventeenth-century partitas were ofte
 ```audiolab
 {"type": "instrument", "gm": "Harpsichord", "synth": "plucked", "phrase": ["B3", "D4", "F#4", "B4", "A4", "F#4", "D4", "B3"], "label": "The accent of a sarabande", "label_en": "The accent of a sarabande", "hint": "听第二拍被加重，句尾用装饰音重复一次，舞曲骨架仍在", "hint_en": "Hear the weight on the second beat, the phrase repeated with ornaments while the dance frame holds"}
 ```
+
+## Verification notes
+
+For Partita, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:suite]]; timbre references include [[instrument:harpsichord]]. The 4 catalogue references (atepp-002530, atepp-002534, atepp-002539, atepp-002668) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -16,7 +16,8 @@ links:
   - "[[glossary:opera]]"
 sources:
   - 戏曲作为综合艺术的定义、剧种声腔乐种的区分、曲牌体与板腔体，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Xiqu%20%28Traditional%20Chinese%20Drama%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

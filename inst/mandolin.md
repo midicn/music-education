@@ -28,10 +28,11 @@ instances:
   - thesession-007583 | 第三首传统舞曲，节奏更方整，适合对照同一条旋律的不同拨法
 sources:
   - 琴体尺寸取通行制琴数据：A 型曼陀林琴体长 330 毫米、最大宽 200 毫米，弦长 350 毫米
-  - 「四组复弦、定弦 G–D–A–E 与小提琴完全相同」属通行乐器学常识
+  - https://www.oxfordmusiconline.com/grovemusic · 「四组复弦、定弦 G–D–A–E 与小提琴完全相同」属通行乐器学常识
   - 曼陀林出自 17–18 世纪的意大利 mandolino 一族、维瓦尔第与贝多芬都为其写过作品、20 世纪在美国蓝草音乐中成为核心乐器，依通行乐器史叙述
   - 音域数据依通行乐谱与乐器词典
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mandolin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -273,6 +274,16 @@ mandolino（意大利的小型复弦拨弦乐器）也是。它们当时的定�
   定弦相同，音响差别不小。
 - "它只是民间乐器。" → 18 世纪欧洲作曲界就为它写过作品（协奏曲、奏鸣曲），
   古典传统一直在。蓝草只是它的第二个舞台。
+
+## 练习与入门
+
+曼陀林是「双手都要独立训练」的乐器——右手拨片（pick）的速度与左手和弦的转换，是两条并行的线。
+
+1. **持琴与拨片。** 琴身贴胸、琴颈略抬，右手持拨片（蓝草常用较厚拨片）、左手按品。曼陀林弦距小、张力大，拨片角度要略向内，否则音头发涩。
+2. **右手先练上下拨的均匀。** 八分音符的下拨—上拨交替（down-up）是蓝草与流行伴奏的骨架，先用空弦练手腕的均匀摆动，再带到和弦上。 tremolo（ rapid 上下拨同一音）是曼陀林标志技法，要在下拨上拨稳了再练。
+3. **左手和弦与换把。** 曼陀林成对调弦（如 G-D-A-E），和弦指型与吉他部分重合但音高不同；初学先练几个开放和弦的转换（G-C-D），再学把位移动。
+4. **常见误区**：① 用吉他的和弦表直接套——曼陀林定弦与吉他不同，同一指型音响不同；② 只练右手不练左手换和弦——蓝草旋律在右手、和弦骨架在左手，缺一不行；③ tremolo 求快不求稳——曼陀林的 tremolo 讲究颗粒均匀，快而不匀反而难听。
+5. **自测标准**：右手 down-up 八分音符均匀、颗粒清楚；左手能流畅转换两三个开放和弦；能在慢速曲调上同时保持拨片节奏与和弦。达到这三条，就可以跟简单的蓝草或流行伴奏了。
 
 ## 下一步
 
@@ -523,6 +534,30 @@ in bluegrass.
   F-style (with f-holes). Same tuning, noticeably different sound.
 - "It is only a folk instrument." European composers wrote concertos and sonatas for it in the 18th
   century; the classical tradition never stopped. Bluegrass is its second stage.
+
+## Practice and getting started
+
+The mandolin is an instrument that "trains both hands independently" — the speed of the right-hand pick and
+the chord changes of the left hand are two parallel lines.
+
+1. **Holding and the pick.** The body rests against the chest with the neck raised slightly; the right hand
+   holds a pick (bluegrass favours a thicker one) and the left hand stops the frets. The mandolin has narrow
+   string spacing and high tension, so angle the pick slightly inward or the attack turns rough.
+2. **The right hand drills even down-up strokes first.** Alternating down-up eighths are the frame of
+   bluegrass and pop accompaniment; drill the wrist's even swing on open strings before carrying it to chords.
+   Tremolo (rapid repeated up-down strokes on one note) is the mandolin's signature, but only after down and
+   up are steady.
+3. **Left-hand chords and position shifts.** The mandolin is tuned in pairs (e.g. G-D-A-E); some chord shapes
+   overlap the guitar but at different pitches. Learn a few open chords and their changes (G-C-D) first, then
+   position shifts.
+4. **Common pitfalls**: (1) copying guitar chord charts straight over — the mandolin is tuned differently, so
+   the same shape sounds different; (2) drilling only the right hand and not the left chord changes — the
+   bluegrass melody is in the right hand but the harmonic frame is in the left, and neither works alone;
+   (3) rushing tremolo for speed over steadiness — mandolin tremolo wants even attack, and fast-but-uneven is
+   just unpleasant.
+5. **Self-check**: even down-up eighths with a clear attack; two or three open chords changed smoothly; pick
+   rhythm and chords held together over a slow tune. Meet these three and you can follow simple bluegrass or
+   pop accompaniment.
 
 ## Next
 

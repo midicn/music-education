@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用练习方法研究常识整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Practice%20That%20Works%20%E2%80%94%20Three%20Moves · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -87,7 +88,17 @@ updated: 2026-09-28
 - 慢练为什么是默认速度：[[concept:slow-practice|慢练]]。
 - 把方法排进每周计划：[[concept:practice-method|练习方法]]。
 - 把同一套方法用在键盘上：从 [[instrument:piano|钢琴]] 的练习材料开始。
-:::
+
+## 继续系统学习
+
+围绕「怎么练才有效：把「练」拆成三个动作」这个起步问题，下面按由浅入深列出课程；若想把“定义问题、缩小范围、立刻反馈——让练习变成进步”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
+- [第 13 课 · 和声听辨练习](../../course/course-l13-earing/)
+- [第 27 课 · 音色听辨练习](../../course/course-l27-timbre/)
+- [第 32 课 · 毕业项目](../../course/course-l32-capstone/)
+
+
 
 ::: en
 "I have practised for three years" — the most deceptive word in that sentence is **"practised"**. Same three years: one person solved a thousand problems; another played the same pass a thousand times.
@@ -151,4 +162,14 @@ The same notes at 60 and at 132 — deliberate practice starts at 60, where full
 - Why slow is the default: [[concept:slow-practice|Slow Practice]].
 - Putting method into a weekly plan: [[concept:practice-method|How to Practise]].
 - Apply it all at the keyboard: start with the [[instrument:piano|piano]]'s practice material.
-:::
+
+## Continue with the course
+
+For the starting question “Practice That Works — Three Moves”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Name the problem, narrow the range, get instant feedback — practice that compounds
+
+- [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
+- [Lesson 13 · Harmonic Ear Training](../../course/course-l13-earing/)
+- [Lesson 27 · Timbre Ear Training](../../course/course-l27-timbre/)
+- [Lesson 32 · Capstone Project](../../course/course-l32-capstone/)
+
+

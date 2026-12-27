@@ -17,7 +17,8 @@ links:
   - "[[glossary:pedal-point]]"
 sources:
   - 帕萨卡利亚的固定低音与历史用法，参 The New Grove Dictionary of Music and Musicians, "Passacaglia"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Passacaglia · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -17,7 +17,8 @@ links:
   - "[[glossary:timpani]]"
 sources:
   - 各语种乐器名与小军鼓的响弦构造，参 The New Grove Dictionary of Music and Musicians, "Snare drum"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Snare%20Drum · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

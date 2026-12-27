@@ -26,10 +26,11 @@ instances:
   - pdmx-000746 | 霍尔斯特《行星组曲》Op.32 —— 配器里打击乐丰富，钢条琴一族的用法可在此听到
 sources:
   - 结构依通行制琴资料：**钢条**（部分形制加装短共鸣管或共鸣箱）按音高排列，用硬头槌击奏
-  - 「钟琴属**体鸣**的有音高乐器」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「钟琴属**体鸣**的有音高乐器」依 Hornbostel–Sachs 分类
   - 「常见音域 G5–C8（两至三组，另有一种音域更低的音乐会钟琴）」依通行乐器资料
-  - 「钢条极薄且硬，因此高次泛音丰富、音量穿透力强，是打击乐里最亮的一件」依乐器声学
-updated: 2026-09-26
+  - https://www.acs.psu.edu/drussell/Demos.html · 「钢条极薄且硬，因此高次泛音丰富、音量穿透力强，是打击乐里最亮的一件」依乐器声学
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Glockenspiel · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

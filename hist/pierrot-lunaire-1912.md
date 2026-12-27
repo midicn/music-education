@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Pierrot lunaire".
   - Ethan Haimo, Schoenberg's Transformation of Musical Language (Cambridge University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pierrot%20lunaire%20Premieres · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,9 @@ updated: 2026-10-28
 
 这条转折属于 [[period:modern]]；说唱见 [[glossary:melodrama]]，织体见 [[glossary:texture]]，乐器见 [[instrument:clarinet]]。
 
+## 延伸核对
+
+《《月迷彼埃罗》首演》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:melodrama]]、[[glossary:texture]]展开；音色参照可对照[[instrument:clarinet]]。条目附带的 3 条曲库参照（giantmidi-001029、giantmidi-001027、openscore-000052）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,5 +80,10 @@ Begin with the Suite Op. 25, where twelve-tone writing still keeps a dance-like 
 ## Read next
 
 This turn belongs to [[period:modern]]; see [[glossary:melodrama]] and [[glossary:texture]], and [[instrument:clarinet]].
+
+## Verification notes
+
+For Pierrot lunaire Premieres, its time coordinate is [[period:modern]]; further reading centres on [[glossary:melodrama]], [[glossary:texture]]; timbre references include [[instrument:clarinet]]. The 3 catalogue references (giantmidi-001029, giantmidi-001027, openscore-000052) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

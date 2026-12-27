@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Serenade.
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2 (Oxford University Press, 2005).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Serenade · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G3","D4","G4","B4","A4","G4","F#4","D4"],"label":"弦乐小夜曲的歌唱","label_en":"A singing string serenade","hint":"听第一小提琴唱旋律，其他声部只轻轻托住和声","hint_en":"Hear the first violin sing while the other parts lightly hold the harmony"}
 ```
+
+## 延伸核对
+
+《小夜曲》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:serenade]]展开；音色参照可对照[[instrument:violin]]、[[instrument:french-horn]]。条目附带的 4 条曲库参照（pdmx-000758、pdmx-002875、pdmx-001619、musicnet-000283）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ A serenade is not necessarily slow, since marches and dances are common. Nor doe
 ```audiolab
 {"type": "instrument", "gm": "Violin", "synth": "bowed", "phrase": ["G3", "D4", "G4", "B4", "A4", "G4", "F#4", "D4"], "label": "A singing string serenade", "label_en": "A singing string serenade", "hint": "听第一小提琴唱旋律，其他声部只轻轻托住和声", "hint_en": "Hear the first violin sing while the other parts lightly hold the harmony"}
 ```
+
+## Verification notes
+
+For Serenade, its time coordinate is [[period:classical]]; further reading centres on [[glossary:serenade]]; timbre references include [[instrument:violin]], [[instrument:french-horn]]. The 4 catalogue references (pdmx-000758, pdmx-002875, pdmx-001619, musicnet-000283) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

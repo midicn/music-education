@@ -21,7 +21,8 @@ instances:
 sources:
   - Simon Reynolds, Energy Flash（Faber, 1998 及 2013 修订版），用于核对 Croydon 与 FWD>> 场景
   - The Cambridge Companion to Electronic Music, edited by Nick Collins and Julio d'Escrivan（Cambridge University Press, 2007），用于核对低频与半速节奏的写法
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Dubstep · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ dubstep 不等于 2010 年代北美体育场里的 drop 音乐，那只是它的
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"h h","bpm":140,"cycles":4,"label":"半速的两拍骨架","hint":"一底鼓一军鼓跨四拍，听中间的空白"}
 ```
+
+## 延伸核对
+
+《回响贝斯》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:sidechain]]展开；音色参照可对照[[instrument:samplers]]。条目附带的 3 条曲库参照（groove-000870、groove-000871、groove-000872）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ Dubstep is not the arena drop music of the 2010s, which is one branch of it. Nor
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"h h","bpm":140,"cycles":4,"label":"半速的两拍骨架","hint":"一底鼓一军鼓跨四拍，听中间的空白"}
 ```
+
+## Verification notes
+
+For Dubstep, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:sidechain]]; timbre references include [[instrument:samplers]]. The 3 catalogue references (groove-000870, groove-000871, groove-000872) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

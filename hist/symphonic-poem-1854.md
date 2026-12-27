@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online 的 Symphonic poem 条目，用于核对李斯特在魏玛的创作与 1854 年《前奏曲》首演
   - Richard Taruskin, The Oxford History of Western Music, vol. 3 (Oxford, 2005), for programme music and the Weimar circle
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Invention%20of%20the%20Symphonic%20Poem · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:romantic]]，动机的写法见 [[glossary:motive]]，配器色彩见 [[glossary:timbre]]，弦乐承担主要叙事 [[instrument:violin]]。
+
+## 延伸核对
+
+《交响诗的发明》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:motive]]、[[glossary:timbre]]展开；音色参照可对照[[instrument:violin]]。条目附带的 3 条曲库参照（giantmidi-004116、aria-140033、aria-059509）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ In Mazeppa hear a short motive first, then follow its transformation across regi
 ## Read next
 
 This turn belongs to [[period:romantic]]; see [[glossary:motive]] for the motive and [[glossary:timbre]] for colour, with [[instrument:violin]] carrying much of the narrative.
+
+## Verification notes
+
+For The Invention of the Symphonic Poem, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:motive]], [[glossary:timbre]]; timbre references include [[instrument:violin]]. The 3 catalogue references (giantmidi-004116, aria-140033, aria-059509) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

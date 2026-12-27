@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Guqin%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["C3","D3","E3","G3","A3","G3","E3"],"label":"古琴：散音的空与泛音的亮（近似）","label_en":"Guqin: open-string space and harmonic light (approximation)","hint":"借尼龙弦吉他近似：听低音的空、余响与泛音。真实的古琴没有品，左手走手与吟猱会产生连续的滑音，这条试听件给不了。","hint_en":"A nylon-string guitar stands in: listen to the open bass, the ring and the harmonics. A real qin has no frets, and the left hand's slides and vibrato cannot be reproduced here."}
 ```
+
+## 延伸核对
+
+《古琴传统》延伸对照围绕[[glossary:jianzipu]]、[[glossary:dapu]]、[[glossary:qiyun]]展开；音色参照可对照[[instrument:guqin]]。条目附带的 3 条曲库参照（essen-000191、essen-000517、chinafolk-000171）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ The qin is often confused with the guzheng, or assumed to play only five notes. 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["C3","D3","E3","G3","A3","G3","E3"],"label":"Guqin: open-string space and harmonic light (approximation)","label_en":"Guqin: open-string space and harmonic light (approximation)","hint":"A nylon-string guitar stands in: listen to the open bass, the ring and the harmonics. A real qin has no frets, and the left hand's slides and vibrato cannot be reproduced here.","hint_en":"A nylon-string guitar stands in: listen to the open bass, the ring and the harmonics. A real qin has no frets, and the left hand's slides and vibrato cannot be reproduced here."}
 ```
+
+## Verification notes
+
+For The Guqin Tradition, further reading centres on [[glossary:jianzipu]], [[glossary:dapu]], [[glossary:qiyun]]; timbre references include [[instrument:guqin]]. The 3 catalogue references (essen-000191, essen-000517, chinafolk-000171) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

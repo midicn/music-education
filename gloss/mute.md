@@ -17,7 +17,8 @@ links:
   - "[[instrument:trumpet]]"
 sources:
   - 各类弱音器的构造与音色效果，参 The New Grove Dictionary of Music and Musicians, "Mute"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mute · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -21,7 +21,8 @@ instances:
 sources:
   - 穆索尔斯基生平、强力集团与作品整理情况，参 The New Grove Dictionary of Music and Musicians, "Mussorgsky, Modest"
   - 《图画展览会》的创作背景与钢琴写法，参通行穆索尔斯基研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Modest%20Mussorgsky · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["B3","E4","F#4","G4","F#4","E4","B3","A3"],"label":"穆索尔斯基的漫步：一步一换景","label_en":"Mussorgsky's promenade: a new room at every step","hint":"借钢琴近似：听一段短主题走完又回来，音区与和声每次不同。真正的套曲里，步伐还带着俄罗斯歌曲的重音。","hint_en":"A piano stands in: hear a short theme walk out and return with a different register and harmony each time. In the real cycle the steps also carry the accent of Russian song."}
 ```
+
+## 延伸核对
+
+《穆索尔斯基》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:program-music]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-005546、atepp-005538、atepp-005560）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -78,4 +83,10 @@ Ravel orchestrated Pictures in 1922 and turned the piano cycle into an orchestra
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["B3","E4","F#4","G4","F#4","E4","B3","A3"],"label":"Mussorgsky's promenade: a new room at every step","label_en":"Mussorgsky's promenade: a new room at every step","hint":"A piano stands in: hear a short theme walk out and return with a different register and harmony each time. In the real cycle the steps also carry the accent of Russian song.","hint_en":"A piano stands in: hear a short theme walk out and return with a different register and harmony each time. In the real cycle the steps also carry the accent of Russian song."}
 ```
+
+## Verification notes
+
+For Modest Mussorgsky, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:program-music]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-005546, atepp-005538, atepp-005560) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

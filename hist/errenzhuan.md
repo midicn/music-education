@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 曲牌与表演条目核对，未引用
   - 《中国曲艺音乐集成》编辑委员会编，中国曲艺音乐集成（中国 ISBN 中心）— 唱腔与伴奏核对，未引用
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Errenzhuan · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ## 常见误解
 
 常见误解是二人转只有两个人转手绢，或把它与二人台当成同一种。二人转是东北的说唱型小戏，说唱扮舞俱全；二人台在陕晋与内蒙古，唱的是另一套曲牌。二人转也不等于纯歌舞。二人转的绝指手绢、扇子与身子功夫，不是杂技的堆砌。二人转的段子常带即兴成分，同一出戏在不同屯子唱来，词句会有出入，骨架却不变，这正是走唱艺术的特点。
+
+## 延伸核对
+
+《二人转》延伸对照围绕[[glossary:qupai]]、[[glossary:banqiangti]]展开；音色参照可对照[[instrument:suona]]。条目附带的 3 条曲库参照（chinafolk-006251、chinafolk-006410、chinafolk-006298）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Start with Jilin Xiao kanxi, a xiaomao, for the teasing two-phrase close and its
 ## Common misunderstandings
 
 People reduce errenzhuan to two people twirling handkerchiefs, or confuse it with errentai. Errenzhuan is a northeastern sung-and-spoken play with speech, song, acting and dance; errentai belongs to Shaanxi, Shanxi and Inner Mongolia with a different set of tunes. It is also not mere song and dance.
+
+## Verification notes
+
+For Errenzhuan, further reading centres on [[glossary:qupai]], [[glossary:banqiangti]]; timbre references include [[instrument:suona]]. The 3 catalogue references (chinafolk-006251, chinafolk-006410, chinafolk-006298) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

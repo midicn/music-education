@@ -17,7 +17,8 @@ links:
   - "[[glossary:dizi]]"
 sources:
   - 名称与形制，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "Sheng"；译名参通行音乐术语词典
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sheng · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

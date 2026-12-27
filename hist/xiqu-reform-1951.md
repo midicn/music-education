@@ -18,11 +18,21 @@ instances:
   - essen-000050 | 《一盏明灯照北京》，旧调新词的歌唱，接近戏改推陈出新的做法
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）.
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Opera%20Reform%20of%201951 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 一份政务院指示，把在市场上讨生活的戏班，变成了有编制、有审查、有排练制度的单位。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1950年11月，北京召开全国戏曲工作会议。 |
+| 发生了什么 | 1950年11月，全国戏曲工作会议在北京召开。 |
+| 改变了什么 | 戏曲从市场里的班社变成国家文化系统的一部分。 |
+| 听这个转折 | 先听《姑苏风光·大九连环》，曲牌一支接一支，唱的是风景与风俗，这是需要整理的旧套曲。 |
 
 ## 时间与地点
 
@@ -47,10 +57,23 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D4","G4","A4","C5","A4","G4","E4","D4","A4","C5","D5","C5"],"label":"旧调新词的句尾","label_en":"An old tune with new words","hint":"听同一句旋律换了词以后重音落在哪，再想整理与改写从哪里开始","hint_en":"Hear where the accents fall once new words are fitted, then where editing begins"}
 ```
+
+## 延伸核对
+
+《戏曲改革1951》的延伸阅读可从页首所列来源出发。条目附带的 3 条曲库参照（essen-000024、essen-000461、essen-000050）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 One government directive turned troupes that lived by the market into units with payrolls, censorship and rehearsal schedules.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Beijing, November 1950, where a national conference on opera met. |
+| What happened | The national conference met in Beijing in November 1950. |
+| What changed | Opera moved from a market institution into part of the state cultural system. |
+| Listen for the turn | Begin with Beautiful Scenes of Suzhou, a suite of linked qupai describing scenery and customs, exactly the old form that needed editing. |
 
 ## Time and place
 
@@ -75,4 +98,10 @@ This turn connects 戏曲导论, 京剧的形成 and 审查与禁曲.
 ```audiolab
 {"type": "instrument", "gm": "Fiddle", "synth": "bowed", "phrase": ["D4", "G4", "A4", "C5", "A4", "G4", "E4", "D4", "A4", "C5", "D5", "C5"], "label": "An old tune with new words", "label_en": "An old tune with new words", "hint": "听同一句旋律换了词以后重音落在哪，再想整理与改写从哪里开始", "hint_en": "Hear where the accents fall once new words are fitted, then where editing begins"}
 ```
+
+## Verification notes
+
+For The Opera Reform of 1951, follow the sources listed at the top. The 3 catalogue references (essen-000024, essen-000461, essen-000050) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

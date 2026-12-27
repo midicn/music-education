@@ -17,7 +17,8 @@ links:
   - "[[glossary:symphony]]"
 sources:
   - 小步舞曲的宫廷来源与曲式位置，参 The New Grove Dictionary of Music and Musicians, "Minuet"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Minuet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

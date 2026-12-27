@@ -17,7 +17,8 @@ links:
   - "[[glossary:mass]]"
 sources:
   - 清唱剧的罗马起源、亨德尔的英语清唱剧与合唱职能，参 The New Grove Dictionary of Music and Musicians, "Oratorio"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Oratorio · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -29,6 +30,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** A large vocal drama with narrative but no staging, in which the chorus carries unusual weight.
+
+**Common confusion:** An oratorio is not an opera: it is usually performed by soloists, choir and orchestra without sets, costumes or staging.
+
 **An oratorio** is a large-scale vocal drama for soloists, chorus and orchestra, usually given in concert with **no sets, costumes or stage action**. Its subjects are often religious but can be secular. It took shape in seventeenth-century Rome; Handel made it an English form.
 
 The decisive difference from [[glossary:opera|opera]] is the **absence of staging**, so the narrative leans on words, recitative and choral commentary; the chorus often acts as crowd, congregation or observer, carrying more weight than in opera. Compared with a [[glossary:cantata|cantata]], an oratorio is longer, has more characters and usually tells a complete story.

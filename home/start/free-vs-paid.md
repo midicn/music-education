@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用数字内容消费经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Free%20vs%20Paid%20%E2%80%94%20What%20You%20Are%20Really%20Buying · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -64,7 +65,16 @@ updated: 2026-09-28
 - 不花钱也能先练的：[[concept:ear-training|练耳的意义与方法]]。
 - 自律型初学者的方法论：[[concept:practice-method|练习方法]]。
 - 最低成本的起步乐器：[[instrument:harmonica|口琴]]。
-:::
+
+## 继续系统学习
+
+围绕「免费与付费的差别」这个起步问题，下面按由浅入深列出课程；若想把“不是好坏之分，是成本结构之分——看清三笔隐藏账”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 29 课 · DAW 入门](../../course/course-l29-daw/)
+- [第 31 课 · 用 AI 辅助](../../course/course-l31-ai/)
+- [第 32 课 · 毕业项目](../../course/course-l32-capstone/)
+
+
 
 ::: en
 "Free" vs "paid" in music learning is not about quality — it is about **cost structure**. Read three hidden bills and you can answer "should I pay?" yourself.
@@ -105,4 +115,13 @@ This Sicilienne comes from a French master — and it waits in a free, verifiabl
 - Trainable before spending a cent: [[concept:ear-training|Ear Training]].
 - A method for the self-disciplined: [[concept:practice-method|How to Practise]].
 - The lowest-cost starting instrument: the [[instrument:harmonica|harmonica]].
-:::
+
+## Continue with the course
+
+For the starting question “Free vs Paid — What You Are Really Buying”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Not quality but cost structure — read the three hidden bills
+
+- [Lesson 29 · DAW Introduction](../../course/course-l29-daw/)
+- [Lesson 31 · Working with AI](../../course/course-l31-ai/)
+- [Lesson 32 · Capstone Project](../../course/course-l32-capstone/)
+
+

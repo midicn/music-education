@@ -16,7 +16,8 @@ links:
   - "[[glossary:pitch]]"
 sources:
   - 还原号的记号来源与生效范围，参 The New Grove Dictionary of Music and Musicians, "Accidental"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Natural%20Sign · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

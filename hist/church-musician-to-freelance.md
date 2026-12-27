@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Patronage".
   - Richard Taruskin, The Oxford History of Western Music, vol. 2.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=From%20Church%20Musician%20to%20Freelance%20Artist · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ## 相关
 
 这条线从[[period:baroque]]延伸到[[period:classical]]，教会音乐的代表是[[glossary:oratorio]]，管风琴是教堂职位的核心技能[[instrument:organ]]，市场化的一步是公共音乐会。
+
+## 延伸核对
+
+《从教堂乐师到自由艺术家》时间坐标落在[[period:baroque]]、[[period:classical]]；延伸对照围绕[[glossary:oratorio]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（pdmx-000813、pdmx-001715、pdmx-000523、pdmx-001129）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Bach's cantatas are church work, shaped by the liturgical year. Haydn's London s
 ## Related
 
 The line runs from [[period:baroque]] into [[period:classical]]; the church genre is [[glossary:oratorio]], the organ its core skill [[instrument:organ]], and the market's decisive step was the public concert.
+
+## Verification notes
+
+For From Church Musician to Freelance Artist, its time coordinate is [[period:baroque]], [[period:classical]]; further reading centres on [[glossary:oratorio]]; timbre references include [[instrument:organ]]. The 4 catalogue references (pdmx-000813, pdmx-001715, pdmx-000523, pdmx-001129) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

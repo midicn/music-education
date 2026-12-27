@@ -21,7 +21,8 @@ instances:
 sources:
   - 1877 年爱迪生留声机、1948 年 LP、1982 年 CD 等时间节点为录音史通行表述
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20Short%20History%20of%20the%20Record%20Industry%20%E2%80%94%20Wax%20to%20Streaming · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

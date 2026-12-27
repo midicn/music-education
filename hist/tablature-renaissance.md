@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online, entry "Tablature"（Oxford University Press），用于核对起源与各国体系
   - Howard Mayer Brown, Instrumental Music Printed before 1600（Harvard University Press, 1965），用于核对佩特鲁奇 1507 年印本
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Rise%20of%20Lute%20Tablature · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:renaissance]]，记谱方式见 [[glossary:tablature]]，乐器见 [[instrument:lute]]。
+
+## 延伸核对
+
+《琉特琴指法谱的兴起》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:tablature]]展开；音色参照可对照[[instrument:lute]]。条目附带的 3 条曲库参照（giantmidi-006717、giantmidi-009128、giantmidi-006047）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Dowland's Galliard divides bass and treble across six courses. A Varietie of Lut
 ## Read next
 
 This turn belongs to [[period:renaissance]]; see [[glossary:tablature]] and the [[instrument:lute]].
+
+## Verification notes
+
+For The Rise of Lute Tablature, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:tablature]]; timbre references include [[instrument:lute]]. The 3 catalogue references (giantmidi-006717, giantmidi-009128, giantmidi-006047) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

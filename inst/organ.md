@@ -26,10 +26,11 @@ instances:
   - pdmx-002065 | 为竖笛与长笛而作的协奏曲 —— 巴洛克室内乐编制，管风琴可作通奏低音乐器
 sources:
   - 结构依通行制琴资料：**键盘**控制**气阀**，气流由风箱（或电动鼓风）送入**音管**；音管按音高与音色分组，由**音栓（stops）**选择
-  - 「管风琴属**气鸣**乐器 —— 振动的是音管内的空气柱」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「管风琴属**气鸣**乐器 —— 振动的是音管内的空气柱」依 Hornbostel–Sachs 分类
   - 「音管分两大类：**哨管**（气流切过棱边）与**簧管**（气流使簧片振动）」依管风琴制作通识
   - 「音域随乐器差别极大，常见约 C2–C7；大型管风琴可超出此范围」依通行乐器资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Organ · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -224,6 +225,16 @@ updated: 2026-09-26
   且有大量非宗教的独奏与协奏曲目。
 - "它的音色都是"管风琴味"。" 一台大管风琴的音色范围极广 ——
   它可以接近长笛、弦乐、小号、双簧管等等。
+
+## 练习与入门
+
+管风琴是「触键不改变力度、连奏是核心、踏板键盘」的键盘乐器，入门核心是「手指连奏 + 踏板 + 音栓注册」。
+
+1. **手指连奏是核心。** 管风琴音能持续，触键不改变力度，所以乐句靠手指重叠做无缝连奏。初学先在手动键盘上练长音与连奏音阶（手指不离键、声部不断）。
+2. **踏板键盘是标配。** 用脚演奏的低音键盘让一个演奏者能同时奏三四个声部。初学先练单手手动声部，再逐步加脚踏板低音。
+3. **音栓注册（registration）。** 音量靠音栓与渐强箱控制，不是触键。初学先练单一音栓组合的音阶，学会「注册」概念，再学音栓切换。
+4. **常见误区**：① 用钢琴的方式触键求力度——管风琴触键不改变力度，力度靠音栓；② 忽视踏板——踏板是管风琴标配，不练踏板就只能弹两个声部；③ 一上来就练复杂注册——注册是进阶，要先练稳单音栓连奏。
+5. **自测标准**：手动能做无缝连奏；踏板低音能跟上；单一音栓组合的音阶干净。达到这三条，就可以练简单管风琴声部与众赞歌了。
 
 ## 下一步
 
@@ -429,6 +440,25 @@ Nowhere else is the relationship between instrument and architecture so close.
   non-religious solo and concerto repertoire.
 - "It has only one organ sound." A large organ's range is enormous — close to flutes, strings, trumpets,
   oboes and more.
+
+## Practice and getting started
+
+The organ is a keyboard instrument where "touching a key does not change the volume, legato is the core, and
+there is a pedal keyboard"; the beginner's core is "finger legato, pedals and stop registration".
+
+1. **Finger legato is the core.** The organ's notes sustain and touch does not change dynamics, so phrases are
+   made by overlapping fingers into seamless legato. Drill long tones and legato scales on the manuals first
+   (fingers leaving no key, voices unbroken).
+2. **The pedal keyboard is standard.** A bass keyboard played with the feet lets one player sound three or
+   four voices at once. Drill a single manual voice first, then add the pedal bass gradually.
+3. **Registration.** Volume is controlled by stops and the swell box, not by touch. Drill scales on a single
+   stop combination first to learn the idea of "registration", then stop changes.
+4. **Common pitfalls**: (1) using piano touch to seek dynamics — organ touch does not change volume, which
+   comes from stops; (2) ignoring the pedals — they are standard, and without them you can play only two
+   voices; (3) jumping to complex registration at once — registration is advanced, so steady single-stop
+   legato first.
+5. **Self-check**: seamless legato on the manuals; the pedal bass keeping up; clean scales on a single stop
+   combination. Meet these three and you can play simple organ voices and chorales.
 
 ## Next
 

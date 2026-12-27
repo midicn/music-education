@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用音乐教育观察整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Must%20You%20Take%20Graded%20Exams%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -66,7 +67,16 @@ updated: 2026-09-28
 - 让练习服务音乐而不是分数：[[concept:practice-method|练习方法]]。
 - 上台这件事本身值得专门练：[[concept:performance-anxiety|演奏紧张]]。
 - 无论考不考，键盘都会陪你走很远：[[instrument:piano|钢琴]]。
-:::
+
+## 继续系统学习
+
+围绕「考级是不是必须」这个起步问题，下面按由浅入深列出课程；若想把“考级是工具，不是目标——先看它对谁有用”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 4 课 · 音程与音阶](../../course/course-l04-scale/)
+- [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
+- [第 13 课 · 和声听辨练习](../../course/course-l13-earing/)
+
+
 
 ::: en
 "Should I take graded exams?" has been argued for years, because the two sides mean different things: **one is defending what exams do, the other is warning what exams cost.** Taken apart, the answer is clear.
@@ -109,4 +119,13 @@ This chord (a major seventh) is not on any beginner list — it waits further al
 - Let practice serve the music, not the score: [[concept:practice-method|How to Practise]].
 - Performing is a skill of its own: [[concept:performance-anxiety|Performance Anxiety]].
 - Exam or not, a keyboard goes far with you: the [[instrument:piano|piano]].
-:::
+
+## Continue with the course
+
+For the starting question “Must You Take Graded Exams?”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward An instrument, not the goal — check whom it serves before signing up
+
+- [Lesson 4 · Intervals and Scales](../../course/course-l04-scale/)
+- [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
+- [Lesson 13 · Harmonic Ear Training](../../course/course-l13-earing/)
+
+

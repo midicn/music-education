@@ -17,7 +17,8 @@ links:
   - "[[glossary:gong-shang-jue-zhi-yu]]"
 sources:
   - 工尺谱的谱字、相对音高与使用场合，参 The New Grove Dictionary of Music and Musicians, "China" 与《中国音乐词典》相关条目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Gongche%20Notation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

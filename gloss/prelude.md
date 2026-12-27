@@ -16,7 +16,8 @@ links:
   - "[[glossary:etude]]"
 sources:
   - 前奏曲从引子到独立钢琴体裁的演变，参 The New Grove Dictionary of Music and Musicians, "Prelude"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Prelude · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Diaspora 与 Irish music in America 条目，用于核对移民音乐的传播与再使用
   - Mark Slobin, Fiddler on the Move（Exploring the Klezmer World，Oxford University Press，2000），用于核对克莱兹梅尔在北美的发展
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Migration · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 小提琴 [[instrument:violin]] 与手风琴 [[instrument:accordion]] 是移民舞会最常见的组合，[[period:romantic]] 的民族主义与20世纪的唱片业一起把地方曲调变成可携带的标签。
+
+## 延伸核对
+
+《移民与音乐》时间坐标落在[[period:romantic]]；音色参照可对照[[instrument:violin]]、[[instrument:accordion]]。条目附带的 3 条曲库参照（pdmx-001104、wikifonia-000360、pdmx-002606）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Listen for ornaments and slides, and whether the rhythm is for walking, dancing,
 ## Read next
 
 [[instrument:violin]] and [[instrument:accordion]] are the most common pair at migrant dances; the nationalism of [[period:romantic]] and the twentieth-century record industry turned local tunes into portable labels.
+
+## Verification notes
+
+For Music and Migration, its time coordinate is [[period:romantic]]; timbre references include [[instrument:violin]], [[instrument:accordion]]. The 3 catalogue references (pdmx-001104, wikifonia-000360, pdmx-002606) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

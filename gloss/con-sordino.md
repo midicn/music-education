@@ -16,7 +16,8 @@ links:
   - "[[glossary:sul-tasto]]"
 sources:
   - con sordino 的用法与音色变化，参 The New Grove Dictionary of Music and Musicians, "Mute"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Con%20sordino · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

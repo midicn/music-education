@@ -17,7 +17,8 @@ links:
   - "[[glossary:automation]]"
 sources:
   - 缩混流程，参 Bobby Owsinski, The Mixing Engineer's Handbook 与 Huber & Runstein, Modern Recording Techniques
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mixdown · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -20,9 +20,10 @@ instances:
   - pdmx-001385 | 《Rumba Calypso》—— calypso 是特立尼达狂欢节与钢鼓乐队的核心语汇；这条传统曲调给出节奏骨架，曲库无钢鼓录音（C1 · CC0）
   - groove-000651 | afrocuban-calypso 鼓循环（124 BPM）—— 钢鼓乐队的 engine room 用铁、牛铃与鼓守住律动；这条循环给出同一骨架，但没有钢鼓（C1 · CC-BY-4.0）
 sources:
-  - 钢鼓起源、油桶制作、五度圈音位与钢鼓乐队编制，参 Wikipedia "Steelpan"、联合国世界钢鼓日页面与特立尼达和多巴哥国家钢鼓资料
+  - https://en.wikipedia.org/wiki/Special:Search?search=The%20steel%20drum · 钢鼓起源、油桶制作、五度圈音位与钢鼓乐队编制，参 Wikipedia "Steelpan"、联合国世界钢鼓日页面与特立尼达和多巴哥国家钢鼓资料
   - 凹面定音、音区浅沟与 1992 年国家乐器，参通行制琴与官方资料；早期发展并录多位制作者，不归功于单一人
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20steel%20drum · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -16,7 +16,8 @@ links:
   - "[[glossary:appassionato]]"
 sources:
   - 术语的释义与用法，参 The New Grove Dictionary of Music and Musicians（Oxford Music Online）相关条目
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bravura · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

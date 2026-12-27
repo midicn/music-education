@@ -22,11 +22,21 @@ instances:
 sources:
   - Grove Music Online, entry Mensuration.
   - Anna Maria Busse Berger, Medieval Music and the Art of Memory (University of California Press).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mensural%20Proportions%20and%20the%20Tactus · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 音符画出长短之后，乐曲还需要一个基准速度。中世纪的理论家用比例记号与 tactus 把这件事写成可计算的东西，节拍第一次有了纸面上的依据。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 十三世纪到十六世纪，巴黎、尼德兰与意大利。 |
+| 发生了什么 | 有量记谱用音符形状表示相对长短，相对长短还需要基准。 |
+| 改变了什么 | 速度第一次成为可以写下来的参数，而不只是表演习惯。 |
+| 听这个转折 | 先听马肖《圣母弥撒》，各段的音值比例不同，听同一类旋律换比例后步伐怎样改变。 |
 
 ## 时间与地点
 
@@ -52,10 +62,22 @@ updated: 2026-10-30
 
 这条转折属于[[period:renaissance]]，上接[[period:medieval]]，术语见[[glossary:meter]]与[[glossary:tempo]]。
 
+## 延伸核对
+
+《有量比例与节拍基准》时间坐标落在[[period:renaissance]]、[[period:medieval]]；延伸对照围绕[[glossary:meter]]、[[glossary:tempo]]展开。条目附带的 3 条曲库参照（pdmx-000540、giantmidi-006696、pdmx-002041）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 Once note shapes showed relative length, a piece still needed a base speed. Medieval theorists made that speed calculable with proportion signs and the tactus, and the beat acquired a basis on the page.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | From the thirteenth to the sixteenth century, in Paris, the Low Countries and Italy. |
+| What happened | Mensural notation used note shapes for relative length, but relative length still needed a reference. |
+| What changed | Tempo became a parameter that could be written down instead of a habit of performance. |
+| Listen for the turn | Begin with Machaut's Mass of Our Lady, where sections use different proportions and the pace of similar melodic writing shifts with them. |
 
 ## Time and place
 
@@ -80,5 +102,10 @@ Begin with Machaut's Mass of Our Lady, where sections use different proportions 
 ## Related entries
 
 This turn belongs to [[period:renaissance]] and follows [[period:medieval]]; see [[glossary:meter]] and [[glossary:tempo]].
+
+## Verification notes
+
+For Mensural Proportions and the Tactus, its time coordinate is [[period:renaissance]], [[period:medieval]]; further reading centres on [[glossary:meter]], [[glossary:tempo]]. The 3 catalogue references (pdmx-000540, giantmidi-006696, pdmx-002041) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

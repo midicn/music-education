@@ -17,7 +17,8 @@ links:
   - "[[glossary:staccato]]"
 sources:
   - 突强记号与邻近力度记号的区别，参 The New Grove Dictionary of Music and Musicians, "Sforzando"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sforzando · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

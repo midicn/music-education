@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Incidental Music, 用于核对体裁范围与代表作品
   - Richard Taruskin, The Oxford History of Western Music, Vol. 3, 用于核对十九世纪剧场音乐的功能
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Incidental%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["E5","G5","B5","A5","G5","E5","D5","B4"],"label":"谐谑曲式的轻巧跳音","label_en":"The light staccato of a scherzo","hint":"听短促的断奏与快速的音区跳跃，这是为舞台换景写的动作音乐","hint_en":"Hear the clipped staccato and quick register jumps, action music written for a scene change"}
 ```
+
+## 延伸核对
+
+《戏剧配乐》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:incidental-music]]、[[glossary:suite]]、[[glossary:program-music]]展开。条目附带的 4 条曲库参照（pdmx-000092、atepp-000398、mutopia-000511、pdmx-001843）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Incidental music is not simply background, since it often carries structural wei
 ```audiolab
 {"type": "instrument", "gm": "Flute", "synth": "blown", "phrase": ["E5", "G5", "B5", "A5", "G5", "E5", "D5", "B4"], "label": "The light staccato of a scherzo", "label_en": "The light staccato of a scherzo", "hint": "听短促的断奏与快速的音区跳跃，这是为舞台换景写的动作音乐", "hint_en": "Hear the clipped staccato and quick register jumps, action music written for a scene change"}
 ```
+
+## Verification notes
+
+For Incidental Music, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:incidental-music]], [[glossary:suite]], [[glossary:program-music]]. The 4 catalogue references (pdmx-000092, atepp-000398, mutopia-000511, pdmx-001843) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

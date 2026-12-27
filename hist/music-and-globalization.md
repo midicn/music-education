@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online 的 Globalization 与 World music 条目，用于核对世界音乐分类与唱片流通
   - Timothy Taylor, Global Pop（World Music, World Markets，Routledge，1997），用于核对世界音乐的市场与改编机制
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Globalization · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 唱片公司 [[glossary:record-label]] 与版权 [[glossary:music-copyright]] 是全球流通的基础设施，[[period:contemporary]] 的流媒体把这种流通加速到实时，吉他 [[instrument:acoustic-guitar]] 则是最常见的跨界接口。
+
+## 延伸核对
+
+《全球化与音乐》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:record-label]]、[[glossary:music-copyright]]展开；音色参照可对照[[instrument:acoustic-guitar]]。条目附带的 3 条曲库参照（giantmidi-009402、mutopia-001630、pdmx-001945）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Hear whether a local instrument is decoration, and whether the beat has been ste
 ## Read next
 
 [[glossary:record-label]] and [[glossary:music-copyright]] are the infrastructure of circulation, and streaming in [[period:contemporary]] speeds it to real time, with [[instrument:acoustic-guitar]] as a common crossover interface.
+
+## Verification notes
+
+For Music and Globalization, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:record-label]], [[glossary:music-copyright]]; timbre references include [[instrument:acoustic-guitar]]. The 3 catalogue references (giantmidi-009402, mutopia-001630, pdmx-001945) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

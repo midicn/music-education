@@ -16,7 +16,8 @@ links:
   - "[[glossary:etude]]"
 sources:
   - 托卡塔的起源、巴洛克对位传统与现代钢琴写法，参 The New Grove Dictionary of Music and Musicians, "Toccata"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Toccata · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

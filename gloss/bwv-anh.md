@@ -16,7 +16,8 @@ links:
   - "[[glossary:hess]]"
 sources:
   - BWV Anh. 的分组与佩措尔德归属，参 The New Grove Dictionary of Music and Musicians, "Bach, Johann Sebastian"；目录本体参 Wolfgang Schmieder, Bach-Werke-Verzeichnis（1990 修订版）
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=BWV%20Anh.%20Bach%20Appendix · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

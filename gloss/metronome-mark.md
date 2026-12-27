@@ -16,7 +16,8 @@ links:
   - "[[glossary:meter]]"
 sources:
   - 节拍器标记的写法与历史，参 The New Grove Dictionary of Music and Musicians, "Metronome"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Metronome%20Mark · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

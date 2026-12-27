@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Fugue".
   - Richard Taruskin, The Oxford History of Western Music, vol. 2.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Fugue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["D4","A4","F4","D4","E4","F4","G4","A4","D4","C4","D4","E4","F4","E4","D4"],"label":"赋格主题与答题","label_en":"Fugue subject and answer","hint":"先听主题单独出现，再听它在高五度回答","hint_en":"Hear the subject alone, then its answer a fifth above"}
 ```
+
+## 延伸核对
+
+《赋格》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:fugue]]、[[glossary:counterpoint]]展开；音色参照可对照[[instrument:harpsichord]]。条目附带的 4 条曲库参照（pdmx-000091、atepp-002906、atepp-004800、atepp-000239）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ A fugue is not a fixed template; the spacing and key of each entry can change. I
 ```audiolab
 {"type": "instrument", "gm": "Church Organ", "synth": "blown", "phrase": ["D4", "A4", "F4", "D4", "E4", "F4", "G4", "A4", "D4", "C4", "D4", "E4", "F4", "E4", "D4"], "label": "Fugue subject and answer", "label_en": "Fugue subject and answer", "hint": "先听主题单独出现，再听它在高五度回答", "hint_en": "Hear the subject alone, then its answer a fifth above"}
 ```
+
+## Verification notes
+
+For Fugue, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:fugue]], [[glossary:counterpoint]]; timbre references include [[instrument:harpsichord]]. The 4 catalogue references (pdmx-000091, atepp-002906, atepp-004800, atepp-000239) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

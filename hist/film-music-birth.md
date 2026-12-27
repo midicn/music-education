@@ -23,7 +23,8 @@ instances:
 sources:
   - Grove Music Online 的 Film music 条目，用于核对1908年《吉斯公爵遇刺》配乐与早期放映实践
   - Rick Altman, Silent Film Sound (Columbia University Press, 2004)，用于核对默片伴奏与选曲单的运作
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Birth%20of%20Film%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:modern]]，近亲是 [[glossary:incidental-music]] 与 [[glossary:program-music]]，产业面见 [[glossary:sync-license]]。
+
+## 延伸核对
+
+《电影音乐诞生》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:incidental-music]]、[[glossary:program-music]]、[[glossary:sync-license]]展开。条目附带的 3 条曲库参照（pdmx-000160、m21-000481、mutopia-001090）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ The library has no score for The Assassination of the Duke of Guise. Begin with 
 ## Read next
 
 This turn belongs to [[period:modern]]; its relatives are [[glossary:incidental-music]] and [[glossary:program-music]], and the industry side is [[glossary:sync-license]].
+
+## Verification notes
+
+For The Birth of Film Music, its time coordinate is [[period:modern]]; further reading centres on [[glossary:incidental-music]], [[glossary:program-music]], [[glossary:sync-license]]. The 3 catalogue references (pdmx-000160, m21-000481, mutopia-001090) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

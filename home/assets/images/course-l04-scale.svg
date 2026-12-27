@@ -1,0 +1,18 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="音阶与音程">
+<text x="60" y="36" font-size="16" font-weight="800" fill="#374151">大调音阶：全 全 半 全 全 全 半</text>
+<g font-size="13" font-weight="700">
+<rect x="60" y="56" width="60" height="40" rx="8" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="2"/><text x="90" y="82" text-anchor="middle">C</text>
+<rect x="140" y="56" width="60" height="40" rx="8" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="2"/><text x="170" y="82" text-anchor="middle">D</text>
+<rect x="220" y="56" width="60" height="40" rx="8" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/><text x="250" y="82" text-anchor="middle">E</text>
+<rect x="300" y="56" width="60" height="40" rx="8" fill="#FFF3D6" stroke="#FFD166" stroke-width="2"/><text x="330" y="82" text-anchor="middle">F</text>
+<rect x="380" y="56" width="60" height="40" rx="8" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="2"/><text x="410" y="82" text-anchor="middle">G</text>
+<rect x="460" y="56" width="60" height="40" rx="8" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="2"/><text x="490" y="82" text-anchor="middle">A</text>
+<rect x="540" y="56" width="60" height="40" rx="8" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/><text x="570" y="82" text-anchor="middle">B</text>
+<rect x="620" y="56" width="60" height="40" rx="8" fill="#FFF3D6" stroke="#FFD166" stroke-width="2"/><text x="650" y="82" text-anchor="middle">C</text>
+</g>
+<text x="60" y="130" font-size="14" fill="#6B7280">音程 = 两个音之间的距离，用"数"表示（一度到八度）</text>
+<text x="60" y="158" font-size="14" fill="#6B7280">纯四度 = C 到 F（4 个音级）；大三度 = C 到 E（3 个音级）</text>
+<text x="60" y="200" font-size="15" font-weight="700" fill="#374151">五声音阶：C D E G A（去掉 4 和 7）</text>
+<text x="60" y="230" font-size="13" fill="#6B7280">中国音乐、 blues、许多民歌都建立在五声上</text>
+<text x="60" y="262" font-size="13" fill="#6B7280">音阶是"材料"，音程是"关系"——和声与旋律都从这来</text>
+</svg>

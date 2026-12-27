@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用音乐教育与练习研究常识整理，不涉及外部数据引用
   - 涉及的旋律均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Do%20I%20Have%20Talent%3F%22%20%E2%80%94%20The%20Wrong%20Question · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -72,7 +73,16 @@ updated: 2026-09-28
 - 耳朵能练到什么程度：[[concept:ear-training|练耳的意义与方法]]。
 - 把「重复」安排得有章法：[[concept:practice-method|练习方法]]。
 - 想做一次低成本的「30 天实验」：[[instrument:harmonica|口琴]] 这类随身小乐器是最好的实验材料。
-:::
+
+## 继续系统学习
+
+围绕「「我有没有天赋」：一个问错的问题」这个起步问题，下面按由浅入深列出课程；若想把“它无法测量，也不影响你今天要做什么”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 1 课 · 声音是什么](../../course/course-l01-sound/)
+- [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
+- [第 32 课 · 毕业项目](../../course/course-l32-capstone/)
+
+
 
 ::: en
 "Do I have talent?" Almost everyone asks it on day one. It looks like honest self-assessment; in fact it is a double trap.
@@ -121,4 +131,13 @@ Below is a major third — the distance between two notes. At first it may mean 
 - How far the ear can go: [[concept:ear-training|Ear Training]].
 - Making repetition systematic: [[concept:practice-method|How to Practise]].
 - Want a low-cost thirty-day experiment? A pocket instrument like the [[instrument:harmonica|harmonica]] is the best material.
-:::
+
+## Continue with the course
+
+For the starting question “Do I Have Talent?" — The Wrong Question”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward It cannot be measured, and it changes nothing about what you do today
+
+- [Lesson 1 · What Sound Is](../../course/course-l01-sound/)
+- [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
+- [Lesson 32 · Capstone Project](../../course/course-l32-capstone/)
+
+

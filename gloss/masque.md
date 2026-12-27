@@ -16,7 +16,8 @@ links:
   - "[[glossary:incidental-music]]"
 sources:
   - 英国宫廷假面剧的琼森与琼斯合作、弥尔顿《科摩斯》与复辟时期的半歌剧转向，参 The New Grove Dictionary of Music and Musicians, "Masque"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Masque · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

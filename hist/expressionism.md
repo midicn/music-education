@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Expressionism".
   - Richard Taruskin, The Oxford History of Western Music, vol. 4.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Expressionism · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","F#4","G4","B3","D#4","A4","G#3","E4","C4","F#4","A#4","D4","G#3","G4"],"label":"没有主音的和弦","label_en":"Chords without a home key","hint":"每个音都像要解决却没有解决，音程跳动很大","hint_en":"Each chord seems about to resolve and never does; the leaps are wide"}
 ```
+
+## 延伸核对
+
+《表现主义音乐》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:chromaticism]]、[[glossary:tonality]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（aria-000437、aria-000058、aria-000772）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Expressionism is not noise, nor is it emotionless. It is not always loud; many p
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "F#4", "G4", "B3", "D#4", "A4", "G#3", "E4", "C4", "F#4", "A#4", "D4", "G#3", "G4"], "label": "Chords without a home key", "label_en": "Chords without a home key", "hint": "每个音都像要解决却没有解决，音程跳动很大", "hint_en": "Each chord seems about to resolve and never does; the leaps are wide"}
 ```
+
+## Verification notes
+
+For Expressionism, its time coordinate is [[period:modern]]; further reading centres on [[glossary:chromaticism]], [[glossary:tonality]]; timbre references include [[instrument:piano]]. The 3 catalogue references (aria-000437, aria-000058, aria-000772) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

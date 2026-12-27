@@ -24,16 +24,17 @@ instances:
  - chinafolk-001350 | 《一齐起锚一齐驶》 —— 「一齐」：**Combi 模式**「**最多把八个程序叠在键盘与力度分区上同时演奏**」——**八种音色一齐起锚一齐驶**（**C3 · 仅限学习研究**）
 sources:
  - **主线：一个箱子装下整个制作流程（本页最该记住的一条）** —— 「**Korg M1 是第一台『music workstation』——为后来的合成器奠定了基础**」； **「在 M1 之前，制作一首曲子需要单独的合成器、鼓机、效果机架和音序器。Korg 把所有这些放进一台 61 键力度+触后键盘背后，定价在职业乐手够得着的范围**」——**「What made the M1 revolutionary was not any single feature but the combination of everything in one box」（让它革命的不是任何单一功能，而是一切装进一个箱子）**
- - **AI synthesis / S&S：采样的源 + 减法的处理（行业标准架构）** —— 「Korg 扩展了 Sample & Synthesis 的理念——1986 年在 DSS-1 上正式实现：不用经典模拟减法合成的简单模拟波形，而是用**泛音丰富的复杂数字采样**（真实原声乐器+过去的经典合成器）作为源，再施加**完整的减法合成处理**：滤波、LFO、包络发生器、数字效果」；「**结果的声音丰富、多彩、自然**」； **「S&S synthesis 以不同的名字被今天各大合成器厂商使用——Roland 的 SuperNatural · Yamaha 的 AWM · Korg 的 HI（hyper-integrated）是近年的例子」——M1 的架构成了整个行业的模板**
- - **250,000 台与「卖琴救公司」** —— 「**六年生产周期卖出约 250,000 台——M1 成为 Korg 直到 Triton 发布前最成功的合成器**」；「**Outselling the Yamaha DX7 and Roland D-50**」； **「M1 的巨大销量让 Korg 高管得以买回 Yamaha 持有的公司股份」**—— **对照 Prophet-5（Smith 卖公司）与 Moog（卖公司）：**「**造出最畅销的琴，也确实能救公司**」
+ - https://www.yamaha.com/en/musical_instrument_guide/ · **AI synthesis / S&S：采样的源 + 减法的处理（行业标准架构）** —— 「Korg 扩展了 Sample & Synthesis 的理念——1986 年在 DSS-1 上正式实现：不用经典模拟减法合成的简单模拟波形，而是用**泛音丰富的复杂数字采样**（真实原声乐器+过去的经典合成器）作为源，再施加**完整的减法合成处理**：滤波、LFO、包络发生器、数字效果」；「**结果的声音丰富、多彩、自然**」； **「S&S synthesis 以不同的名字被今天各大合成器厂商使用——Roland 的 SuperNatural · Yamaha 的 AWM · Korg 的 HI（hyper-integrated）是近年的例子」——M1 的架构成了整个行业的模板**
+ - https://www.yamaha.com/en/musical_instrument_guide/ · **250,000 台与「卖琴救公司」** —— 「**六年生产周期卖出约 250,000 台——M1 成为 Korg 直到 Triton 发布前最成功的合成器**」；「**Outselling the Yamaha DX7 and Roland D-50**」； **「M1 的巨大销量让 Korg 高管得以买回 Yamaha 持有的公司股份」**—— **对照 Prophet-5（Smith 卖公司）与 Moog（卖公司）：**「**造出最畅销的琴，也确实能救公司**」
  - **blown bottle：采样时代的音色设计** —— 「**独特的 blown bottle 声音由 Athan Billias 在一个大清酒瓶上吹潘笛采样而来——给乐器库添加空灵有机的质感**」—— **对照 Fairlight 的光笔画波形：**「**采样时代的音色设计不是拧旋钮，是满世界找声音——**连清酒瓶都不放过」
  - **规格速览** —— 「**4MB PCM 波形 ROM（144 个多采样音色）**· **16 声部** · **8 部多音色（Combi：最多八个程序叠在键盘与力度分区上）** · **8 轨音序器（10 songs · 100 patterns · 7,700 音符）** · **双数字效果处理器（混响/延迟/合唱/EQ/过载/旋转喇叭）** · **滤波无共鸣**（「对戏剧性滤波的需求被采样库的宽泛削弱了」）
  - **4MB 的宝箱（对照 1988 年的电脑）** —— 「**M1 的内部 4MB 波形 ROM 以 1988 年的标准是巨量——当时台式 PC 的典型内存是 512 或 640 KB**」→ **一台合成器的音色库比整台电脑的内存还大**（实例《手拿钥匙开铜箱》——**钥匙就是那 61 个键**）
  - **第一次「世界音色」成标配** —— 「**第一次，来自世界各地（尤其亚洲）的民族与异域音色作为标准提供**」—— **对照其他条目：M1 让「非西方音色」从「异国情调的特例」变成「音色库的默认一部分」**
  - **House 与 rave 的两大预设** —— 「**M1 的两个预设被 90 年代 house 与 rave 音乐大量使用：『Piano16』与『Organ2』**」—— **对照 DX7 的 E.PIANO 1（1986 年冠军单曲的 40%）：**「**每一台王牌合成器都有一两支统治舞池的预设**」；「**Madonna 的 Vogue · Queen 的 Don't Try So Hard · 后来的 Beyoncé 与 Calvin Harris**」
  - **谱系与软件复刻** —— 「**M1 一直生产到 1995 年底——比它的后继 T 系列停产还久**」；「**Trinity → Triton（1999 · M1 之后 Korg 最成功）→ Kronos**」；「**Korg Legacy Collection 与 iM1 app 软件复刻**」—— **一条从 1988 到今天不断的血脉**
- - 「工作站属**电鸣**（Electrophone · PCM 采样 + 减法处理 + 音序 + 效果的一体机）」依 Hornbostel–Sachs 分类
-updated: 2026-10-05
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「工作站属**电鸣**（Electrophone · PCM 采样 + 减法处理 + 音序 + 效果的一体机）」依 Hornbostel–Sachs 分类
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20music%20workstation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

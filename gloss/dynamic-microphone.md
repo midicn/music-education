@@ -16,7 +16,8 @@ links:
   - "[[glossary:ribbon-microphone]]"
 sources:
   - 动圈换能与高声压拾音，参 Huber & Runstein, Modern Recording Techniques 与 Bartlett, Practical Recording Techniques
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Dynamic%20Microphone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

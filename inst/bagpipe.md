@@ -21,9 +21,10 @@ instances:
   - thesession-018016 | 《Cicerenella For Bagpipe》是那不勒斯曲调，标题写明为风笛而作，把风笛放进意大利南方的舞曲语境
   - thesession-007335 | 《Svanda The Bagpiper》源自波希米亚的风笛手故事，同一件乐器在另一片传统里成了人物绰号
 sources:
-  - 结构、高地九音与低音 A 470–480 Hz 定音，uilleann 风箱与 regulators、gaida 与 mizwad 分布，参 Wikipedia "Bagpipes" 与 Grove "Bagpipe"
+  - https://www.oxfordmusiconline.com/grovemusic · 结构、高地九音与低音 A 470–480 Hz 定音，uilleann 风箱与 regulators、gaida 与 mizwad 分布，参 Wikipedia "Bagpipes" 与 Grove "Bagpipe
   - 曲库无风笛录音，实例取 C1 相关旋律并说明
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20bagpipe · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Andes（Oxford University Press），用于核对高原乐器与舞曲
   - Thomas Turino, Music in the Andes（Oxford University Press, 2008），用于核对社会场景与新歌运动
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Andean%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Pan Flute","synth":"blown","phrase":["G4","A4","B4","D5","B4","A4","G4","E4"],"label":"五声的下行句子","label_en":"A falling pentatonic phrase","hint":"听五声音阶的跳进与句尾落下，想象两支排箫轮流接音","hint_en":"Hear the pentatonic leaps and the falling close, then imagine two panpipe rows trading notes"}
 ```
+
+## 延伸核对
+
+《安第斯音乐》延伸对照围绕[[glossary:mode]]、[[glossary:rhythm]]展开；音色参照可对照[[instrument:siku]]、[[instrument:charango]]。条目附带的 4 条曲库参照（norbeck-003460、norbeck-003471、norbeck-003472、pdmx-000128）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ El Condor Pasa is not an ancient Inca tune but a composition from 1913. Andean m
 ```audiolab
 {"type":"instrument","gm":"Pan Flute","synth":"blown","phrase":["G4","A4","B4","D5","B4","A4","G4","E4"],"label":"A falling pentatonic phrase","hint":"Hear the pentatonic leaps and the falling close, then imagine two panpipe rows trading notes"}
 ```
+
+## Verification notes
+
+For Andean Music, further reading centres on [[glossary:mode]], [[glossary:rhythm]]; timbre references include [[instrument:siku]], [[instrument:charango]]. The 4 catalogue references (norbeck-003460, norbeck-003471, norbeck-003472, pdmx-000128) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

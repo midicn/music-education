@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Suona%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Shanai","synth":"reed","phrase":["A4","B4","D5","E5","G5","E5","D5","B4","A4"],"label":"唢呐的双簧与吐音（唢呐类音色近似）","label_en":"Suona reed and tonguing, shanai approximation","hint":"借印度唢呐的音色，听双簧的鼻音与连续吐音，再想铜碗怎样把声音送过整条街","hint_en":"A shehnai stands in: hear the nasal double reed and the tonguing, then imagine the brass bell carrying the sound across the street"}
 ```
+
+## 延伸核对
+
+《唢呐传统》延伸对照围绕[[glossary:qupai]]展开；音色参照可对照[[instrument:suona]]。条目附带的 4 条曲库参照（essen-001197、essen-000169、essen-000087、chinafolk-007956）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ A common mistake is to hear the suona as mere noise for weddings and funerals. I
 ```audiolab
 {"type":"instrument","gm":"Shanai","synth":"reed","phrase":["A4","B4","D5","E5","G5","E5","D5","B4","A4"],"label":"Suona reed and tonguing, shanai approximation","label_en":"Suona reed and tonguing, shanai approximation","hint":"A shehnai stands in: hear the nasal double reed and the tonguing, then imagine the brass bell carrying the sound across the street","hint_en":"A shehnai stands in: hear the nasal double reed and the tonguing, then imagine the brass bell carrying the sound across the street"}
 ```
+
+## Verification notes
+
+For The Suona Tradition, further reading centres on [[glossary:qupai]]; timbre references include [[instrument:suona]]. The 4 catalogue references (essen-001197, essen-000169, essen-000087, chinafolk-007956) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -20,7 +20,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 鼓词与子弟书条目核对，未引用
   - 《中国曲艺音乐集成》编辑委员会编，中国曲艺音乐集成（中国 ISBN 中心）— 唱词与伴奏核对，未引用
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Guci%20Drum%20Song · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ## 常见误解
 
 常见误解是把鼓词与京韵大鼓当成一回事，或以为子弟书是子弟读的书。鼓词是明清说唱的大类，京韵大鼓只是其中一支；子弟书是八旗子弟唱的短段，以唱为主，没有说白。鼓词有说有唱，子弟书却只唱不说，两者不能混为一谈；听时先听鼓，鼓点乱了板眼就散。
+
+## 延伸核对
+
+《鼓词》音色参照可对照[[instrument:sanxian]]、[[instrument:shougu]]。条目附带的 3 条曲库参照（chinafolk-000133、chinafolk-004603、chinafolk-003290）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -73,4 +78,10 @@ Begin with Beijing Grand West Chamber, the zidishu favourite, hearing how seven-
 ## Common misunderstandings
 
 Guci is often conflated with jingyun dagu, or zidishu mistaken for books read by the young. Guci is the broad Ming-Qing family, jingyun dagu only one branch; zidishu are short sung items by banner youths, melody first, with no spoken passages.
+
+## Verification notes
+
+For Guci Drum Song, timbre references include [[instrument:sanxian]], [[instrument:shougu]]. The 3 catalogue references (chinafolk-000133, chinafolk-004603, chinafolk-003290) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

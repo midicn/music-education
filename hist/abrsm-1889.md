@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Associated Board of the Royal Schools of Music"（Oxford University Press），用于核对 1889 年成立与分级设置
   - ABRSM 官方历史页，用于核对首届考试年份与八级结构
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Graded%20Music%20Exam · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条线始于 [[period:romantic]]，延续到 [[period:modern]]，乐器见 [[instrument:piano]] 与 [[instrument:violin]]。
+
+## 延伸核对
+
+《考级制度的建立》时间坐标落在[[period:romantic]]、[[period:modern]]；音色参照可对照[[instrument:piano]]、[[instrument:violin]]。条目附带的 3 条曲库参照（atepp-001875、giantmidi-008414、giantmidi-004467）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Bach's Three-part Invention No. 10 is a common grade five or six piece; hear the
 ## Read next
 
 The thread starts in [[period:romantic]] and continues into [[period:modern]]; see the [[instrument:piano]] and the [[instrument:violin]].
+
+## Verification notes
+
+For The Graded Music Exam, its time coordinate is [[period:romantic]], [[period:modern]]; timbre references include [[instrument:piano]], [[instrument:violin]]. The 3 catalogue references (atepp-001875, giantmidi-008414, giantmidi-004467) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

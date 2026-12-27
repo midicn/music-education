@@ -1,0 +1,22 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="音乐会听赏流程：曲目 → 时期 → 四维分析 → 个人判断">
+<text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#374151">音乐会听赏：听 → 说 → 判断</text>
+<rect x="40" y="60" width="150" height="66" rx="12" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="2"/>
+<text x="115" y="86" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">① 曲目信息</text>
+<text x="115" y="104" text-anchor="middle" font-size="11" fill="#4B5563">作曲家/时期/体裁</text>
+<text x="115" y="120" text-anchor="middle" font-size="11" fill="#4B5563">先定位"这是什么"</text>
+<path d="M190 93 L220 93" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="220" y="60" width="150" height="66" rx="12" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="295" y="86" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">② 四维分析</text>
+<text x="295" y="104" text-anchor="middle" font-size="11" fill="#4B5563">主题/和声/织体/曲式</text>
+<text x="295" y="120" text-anchor="middle" font-size="11" fill="#4B5563">各说一句（第 20 课法）</text>
+<path d="M370 93 L400 93" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="400" y="60" width="150" height="66" rx="12" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="2"/>
+<text x="475" y="86" text-anchor="middle" font-size="13" font-weight="800" fill="#1F2937">③ 个人判断</text>
+<text x="475" y="104" text-anchor="middle" font-size="11" fill="#4B5563">喜欢/不喜欢+为什么</text>
+<text x="475" y="120" text-anchor="middle" font-size="11" fill="#4B5563">哪里打动/没打动</text>
+<text x="60" y="166" font-size="14" font-weight="700" fill="#374151">一份好报告 = 曲目信息 2 句 + 四维分析 4 句 + 个人判断 2 句</text>
+<text x="60" y="192" font-size="12" fill="#6B7280">例：贝多芬第五交响曲第一乐章，三短一长动机贯穿，c 小调与 C 大调戏剧转换，</text>
+<text x="60" y="210" font-size="12" fill="#6B7280">奏鸣曲式展开部冲突强烈——"命运敲门"的听觉化。</text>
+<text x="60" y="248" font-size="13" fill="#6B7280">误区：只"打卡"不分析 · 分析脱离听感 · 判断只给"好听/难听"不给理由</text>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="#9CA3AF"/></marker></defs>
+</svg>

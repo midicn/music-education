@@ -22,11 +22,21 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Monody".
   - Richard Taruskin, The Oxford History of Western Music (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Monody · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 十六世纪末的佛罗伦萨人相信，古希腊悲剧的力量来自一个人对着琴唱歌。他们放弃密集的复调，把歌词、语气和情感放回一条独唱线上。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 约1570至1600年，佛罗伦萨。 |
+| 发生了什么 | 单声歌曲是一位歌者加一件和弦乐器，通常还有一条低音线。 |
+| 改变了什么 | 人声成为音乐的主角，和声退到支撑的位置。 |
+| 听这个转折 | 先听卡契尼的《Al fonte al prato》，人声在简单的和弦上自由走动；再听蒙特威尔第的《仙女哀歌》，固定低音托住一段哀诉；最后听弗朗切斯卡·卡契尼的《Non sò se quel sorriso》，听女性作曲家… |
 
 ## 时间与地点
 
@@ -51,10 +61,23 @@ updated: 2026-10-28
 ## 相关条目
 
 这条转折属于[[period:baroque]]，与[[glossary:aria]]、[[glossary:madrigal]]和[[instrument:voice]]相连。
+
+## 延伸核对
+
+《单声歌曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:aria]]、[[glossary:madrigal]]展开；音色参照可对照[[instrument:voice]]。条目附带的 3 条曲库参照（pdmx-002351、pdmx-000158、pdmx-001762）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 Late sixteenth-century Florentines believed that Greek tragedy drew its power from a single singer with a lyre. They gave up dense polyphony and put the text, its accent and its feeling back into one solo line.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Florence, roughly 1570–1600. |
+| What happened | Monody is one singer with a chordal instrument, usually over a bass line. |
+| What changed | The voice became the protagonist and harmony moved into support. |
+| Listen for the turn | Begin with Caccini's Al fonte al prato, where the voice moves freely over simple chords; then hear Monteverdi's Lamento della ninfa, with a ground bass under a lament; finally Francesca… |
 
 ## Time and place
 
@@ -79,4 +102,10 @@ Begin with Caccini's Al fonte al prato, where the voice moves freely over simple
 ## Related entries
 
 This turn belongs to [[period:baroque]] and connects [[glossary:aria]], [[glossary:madrigal]] and [[instrument:voice]].
+
+## Verification notes
+
+For Monody, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:aria]], [[glossary:madrigal]]; timbre references include [[instrument:voice]]. The 3 catalogue references (pdmx-002351, pdmx-000158, pdmx-001762) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

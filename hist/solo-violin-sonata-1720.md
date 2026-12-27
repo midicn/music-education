@@ -24,7 +24,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Bach".
   - Joel Lester, Bach's Works for Solo Violin (Oxford University Press, 1999).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Unaccompanied%20Violin%20Sonata · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ## 接着读
 
 这条转折属于[[period:baroque]]，形式见[[glossary:sonata]]，乐器是[[instrument:violin]]，多声写法见[[glossary:counterpoint]]。
+
+## 延伸核对
+
+《无伴奏小提琴奏鸣曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:sonata]]、[[glossary:counterpoint]]展开；音色参照可对照[[instrument:violin]]。条目附带的 4 条曲库参照（musicnet-000039、musicnet-000040、musicnet-000045、musicnet-000000）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ Begin with the Adagio of the first sonata in G minor, chords like an improvised 
 ## Read next
 
 This turn belongs to [[period:baroque]]; the form is at [[glossary:sonata]], the instrument [[instrument:violin]] and the polyphony [[glossary:counterpoint]].
+
+## Verification notes
+
+For The Unaccompanied Violin Sonata, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:sonata]], [[glossary:counterpoint]]; timbre references include [[instrument:violin]]. The 4 catalogue references (musicnet-000039, musicnet-000040, musicnet-000045, musicnet-000000) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

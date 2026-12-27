@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Jazz".
   - Gunther Schuller, Musings (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=How%20Jazz%20Entered%20Classical%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 相关
 
 这条线属[[period:modern]]，节奏概念见[[glossary:syncopation]]，音色见[[glossary:timbre]]，鼓组落在[[instrument:drum-kit]]。
+
+## 延伸核对
+
+《爵士如何进入古典》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:syncopation]]、[[glossary:timbre]]展开；音色参照可对照[[instrument:drum-kit]]。条目附带的 4 条曲库参照（giantmidi-004931、giantmidi-003459、pdmx-001877、pdmx-002297）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ Hear Gershwin's preludes, blue notes set beside concert-hall piano idiom. Then S
 ## Related
 
 The line belongs to [[period:modern]]; see [[glossary:syncopation]], [[glossary:timbre]] and [[instrument:drum-kit]].
+
+## Verification notes
+
+For How Jazz Entered Classical Music, its time coordinate is [[period:modern]]; further reading centres on [[glossary:syncopation]], [[glossary:timbre]]; timbre references include [[instrument:drum-kit]]. The 4 catalogue references (giantmidi-004931, giantmidi-003459, pdmx-001877, pdmx-002297) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

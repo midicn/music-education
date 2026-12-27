@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用器乐教学经验整理，不涉及外部数据引用
   - 涉及的练习曲均标注来源与许可档位，可在线试听
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=How%20Long%20Should%20You%20Practise%20Each%20Day%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -56,7 +57,16 @@ updated: 2026-11-02
 ## 记录的最小内容
 
 日期、片段、速度或任务、一个观察、下一次动作，已经足够。几天后比较记录，决定继续、换方法或向教师请教。更多方法见 [[concept:practice-method|练习方法]]与 [[concept:slow-practice|慢练]]。
-:::
+
+## 继续系统学习
+
+围绕「每天该练多久」这个起步问题，下面按由浅入深列出课程；若想把“安排可持续的练习时段，记录目标、完成情况与下一步”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 3 课 · 节奏与拍子](../../course/course-l03-rhythm/)
+- [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
+- [第 20 课 · 听赏方法](../../course/course-l20-listening/)
+
+
 
 ::: en
 Practice duration depends on goals, experience, concentration and the playing task. Begin with a manageable time slot and record what was achieved rather than adopting a universal number of minutes.
@@ -87,4 +97,13 @@ The 60 BPM example is a pulse reference. State which note value receives the bea
 ## A minimal practice record
 
 Date, passage, tempo or task, one observation and the next action are enough. Compare entries after a few days to decide whether to continue, change the method or ask a teacher. See [[concept:practice-method|Practice Methods]] and [[concept:slow-practice|Slow Practice]].
-:::
+
+## Continue with the course
+
+For the starting question “How Long Should You Practise Each Day?”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Plan a sustainable session and record goals, observations and the next step
+
+- [Lesson 3 · Rhythm and Metre](../../course/course-l03-rhythm/)
+- [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
+- [Lesson 20 · Listening Methods](../../course/course-l20-listening/)
+
+

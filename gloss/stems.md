@@ -17,7 +17,8 @@ links:
   - "[[glossary:lufs]]"
 sources:
   - stems 的交付规范与用途，参通行录音教材与影视/游戏音频交付惯例
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Stems · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -29,6 +30,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** Grouped mixes delivered for remix or mastering — not the raw tracks.
+
+**Common confusion:** Stems are not a full score: stems are grouped audio exports (drums, bass, vocals), while a score is the notated multi-part text.
+
 **Stems** are **grouped** mixes: typically drums, bass, guitars, keys, vocals and effects, each as one stereo file, so that playing all stems together reconstructs the full mix. They are used for film re-mixing, adaptive game audio, mastering and rights delivery.
 
 They differ from **raw multitracks**: raw tracks are individual instruments or microphones, while stems are **already mixed and summed by group**. The usual mistake is to call "export every track" stems — real stems have their internal balance fixed and align with one another; **before delivery, confirm sample rate, bit depth, start point and loudness reference.**

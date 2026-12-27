@@ -23,7 +23,8 @@ instances:
 sources:
   - 格里格生平、卑尔根与挪威民族音乐，参 The New Grove Dictionary of Music and Musicians, "Grieg"
   - 《抒情小品》Op. 12 的听点，参通行格里格研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Grieg · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E4","G4","B4","D5","B4","G4","E4"],"label":"格里格：小曲子里的北方","label_en":"Grieg: the North inside a small piece","hint":"借钢琴近似：听短句的转折与清冷的和声。格里格的「民族」不是大口号，而是一首小曲的语气。","hint_en":"A piano stands in: listen to the turn of short phrases and the cool harmony. Grieg's nationalism is not a slogan but the manner of a small piece."}
 ```
+
+## 延伸核对
+
+《格里格》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:character-piece]]、[[glossary:incidental-music]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-000330、atepp-000334、atepp-000337）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ After Grieg, the small national genre became a voice of its own; his harmony and
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E4","G4","B4","D5","B4","G4","E4"],"label":"Grieg: the North inside a small piece","label_en":"Grieg: the North inside a small piece","hint":"A piano stands in: listen to the turn of short phrases and the cool harmony. Grieg's nationalism is not a slogan but the manner of a small piece.","hint_en":"A piano stands in: listen to the turn of short phrases and the cool harmony. Grieg's nationalism is not a slogan but the manner of a small piece."}
 ```
+
+## Verification notes
+
+For Grieg, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:character-piece]], [[glossary:incidental-music]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-000330, atepp-000334, atepp-000337) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

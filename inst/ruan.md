@@ -27,7 +27,7 @@ instances:
   - chinafolk-001750 | 《姑作调声来和伴》 —— 「和伴」：**陪和 · 作伴** —— 正是阮在合奏里的位置（**C3 · 仅限学习研究**）
 sources:
   - 形制依通行乐器资料：**圆形音箱**（面板与背板略呈拱形）· **直项**（直颈）· **四弦** · **二十四品**（按十二平均律排列）· 以拨片弹奏
-  - 「阮属**弦鸣**乐器（拨弦）」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「阮属**弦鸣**乐器（拨弦）」依 Hornbostel–Sachs 分类
   - 「汉唐时期此类乐器原称『琵琶』，记载中明确为『**圆形直项**』；唐代曲项梨形琵琶大流行并**独占了『琵琶』这一名称**，这种直柄圆形的琵琶才改称『阮咸』」依通行资料
   - 「得名于西晋『竹林七贤』中的**阮咸**（最擅弹此器）；宋代称『阮』」依通行资料
   - 「传统形制为圆体 · 直项 · 四弦 · 十二柱（品）」依汉至魏晋文史资料
@@ -36,7 +36,8 @@ sources:
   - 「阮的古曲谱均失传，且现代阮与传统阮性能差别很大，故**现代阮没有传统乐曲**；1987 年刘星的《云南回忆》中阮协奏曲奠定了阮独奏乐器的地位」依通行资料
   - 「阮与**月琴**曾为同器异名直到近代；改良之后两者成为两种乐器」依通行资料
   - 「阮属于八音中的**丝**」依通行资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ruan · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -261,6 +262,16 @@ updated: 2026-09-26
    现代阮几乎没有传统乐曲，曲目都是当代创作。
 - "八音说它是丝，所以只能用丝弦。" 与[[instrument:guqin|古琴]]同理：
    八音记的是它诞生时的材料；现代用钢弦，音量与稳定性都更好。
+
+## 练习与入门
+
+阮是一件「复兴中的乐器」——教材和流派都还在统一，入门者要有「先打基础、别急着找标准答案」的心态。
+
+1. **坐姿与持琴。** 琴身置于大腿、抱于胸前，左手按弦、右手持拨片弹奏（现代多用拨片，早期用假甲）。琴颈角度让左手能自由在指板上移动。
+2. **右手先练基本点。** 弹、挑、勾、抹是骨架，先把单音弹均匀、颗粒清楚。阮的右手技法有三十余种，但入门只需这几个；轮（连续摇弹把点连成线）要等单音稳了再练。
+3. **左手按弦与推挽。** 阮有品，滑音要靠推弦改变张力（与琵琶同一套办法）。初学先练「推」：按住某品同时轻推琴弦使音升高，找到音高落点；再学吟、揉润饰。
+4. **常见误区**：① 一上来就追技法数量——阮技法虽多，但根基是右手均匀与左手音准；② 拨片角度外翻或用力过猛——音色会刺；③ 因「各家方法不统一」而犹豫不练——基础指法（弹挑勾抹）是共通的，先把它们练牢。
+5. **自测标准**：右手弹挑勾抹均匀、颗粒清楚；左手能推弦做出可控的滑音；抱琴姿势稳定、左手在指板上移动自如。达到这三条，就可以接触入门级的阮独奏小曲了。
 
 ## 下一步
 
@@ -499,6 +510,28 @@ category.
   no traditional pieces**; the repertoire is contemporary.
 - "The bayin says silk, so only silk strings will do." As with the [[instrument:guqin|guqin]]: **the bayin
   records the material of its own time**; steel strings are now standard, louder and more stable.
+
+## Practice and getting started
+
+The ruan is an instrument "in revival" — its teaching materials and schools are still being unified, so a
+beginner should settle for "build the foundation first, don't rush to a single right answer".
+
+1. **Posture and holding.** The body rests on the thigh and is held against the chest; the left hand stops
+   the strings and the right hand plays with a plectrum (modern players favour the plectrum; early players used
+   false nails). Angle the neck so the left hand can move freely along the fingerboard.
+2. **The right hand learns basic strokes first.** Tan, tiao, gou and mo are the frame; even out single notes
+   with a clear attack. The ruan has thirty-odd right-hand strokes, but a beginner needs only these; lun
+   (continuous reed-like tremolo that turns dots into a line) waits until single notes are steady.
+3. **Left-hand stopping and pushing.** The ruan is fretted, so slides come from pushing the string to change
+   tension (the same method as the pipa). Start with the push: hold a fret and press the string lightly to
+   raise the pitch, finding the landing note; then learn yin and rou for ornament.
+4. **Common pitfalls**: (1) chasing the number of techniques at once — the ruan has many, but the roots are an
+   even right hand and an accurate left hand; (2) angling the plectrum outward or striking too hard — the tone
+   turns harsh; (3) hesitating to practise because "schools disagree" — the basic strokes are common to all,
+   so drill those first.
+5. **Self-check**: tan, tiao, gou and mo come out evenly with a clear attack; the left hand pushes for a
+   controllable slide; the holding is stable and the left hand moves freely on the fingerboard. Meet these
+   three and you can take up a beginner ruan solo.
 
 ## Next
 

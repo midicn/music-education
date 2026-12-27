@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Sturm und Drang".
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Haydn, Joseph".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sturm%20und%20Drang%20Enters%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["G3","Bb3","D4","Eb4","D4","Bb3","G3","F#3","G3","Bb3","C4","F#3","G3"],"label":"小调里的切分与突强","label_en":"Syncopation and sudden accents in minor","hint":"听重音怎样落在弱拍上，再想乐队为何要这样打断自己","hint_en":"Hear accents falling off the beat, then why the band keeps interrupting itself"}
 ```
+
+## 延伸核对
+
+《狂飙突进进入音乐》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:sonata-form]]、[[glossary:mode]]展开。条目附带的 3 条曲库参照（mutopia-001257、giantmidi-001633、atepp-000474）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ This turn belongs to [[period:classical]] and connects 海顿, [[glossary:sonata
 ```audiolab
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["G3", "Bb3", "D4", "Eb4", "D4", "Bb3", "G3", "F#3", "G3", "Bb3", "C4", "F#3", "G3"], "label": "Syncopation and sudden accents in minor", "label_en": "Syncopation and sudden accents in minor", "hint": "听重音怎样落在弱拍上，再想乐队为何要这样打断自己", "hint_en": "Hear accents falling off the beat, then why the band keeps interrupting itself"}
 ```
+
+## Verification notes
+
+For Sturm und Drang Enters Music, its time coordinate is [[period:classical]]; further reading centres on [[glossary:sonata-form]], [[glossary:mode]]. The 3 catalogue references (mutopia-001257, giantmidi-001633, atepp-000474) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

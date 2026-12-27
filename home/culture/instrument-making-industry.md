@@ -21,7 +21,8 @@ instances:
 sources:
   - 乐器制造业的通识性描述，不涉及具体品牌与工艺细节
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Instrument-Making%20Industry%20%E2%80%94%20A%20Fiddle%27s%20Journey · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Yunnan%20Folk%20Songs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["A4","C5","D5","E5","D5","C5","A4","G4"],"label":"云南山歌的高腔与长句（长笛近似）","label_en":"Yunnan mountain-song high register and long phrase (flute approximation)","hint":"听句首的跳进与句尾的下滑，再想衬词怎样延长句子。长笛给不出真假声与方言。","hint_en":"Hear the leap at the start and the fall at the close, then imagine how refrain syllables stretch the phrase. A flute cannot give the voice or the dialect."}
 ```
+
+## 延伸核对
+
+《云南民歌》延伸对照围绕[[glossary:scale]]、[[glossary:ornaments]]、[[glossary:sanban]]展开。条目附带的 3 条曲库参照（essen-000035、essen-000030、essen-000391）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Yunnan folk song is often equated with minority music. Han communities are numer
 ```audiolab
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["A4","C5","D5","E5","D5","C5","A4","G4"],"label":"Yunnan mountain-song high register and long phrase (flute approximation)","label_en":"Yunnan mountain-song high register and long phrase (flute approximation)","hint":"Hear the leap at the start and the fall at the close, then imagine how refrain syllables stretch the phrase. A flute cannot give the voice or the dialect.","hint_en":"Hear the leap at the start and the fall at the close, then imagine how refrain syllables stretch the phrase. A flute cannot give the voice or the dialect."}
 ```
+
+## Verification notes
+
+For Yunnan Folk Songs, further reading centres on [[glossary:scale]], [[glossary:ornaments]], [[glossary:sanban]]. The 3 catalogue references (essen-000035, essen-000030, essen-000391) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

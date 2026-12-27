@@ -21,7 +21,8 @@ instances:
 sources:
   - Simon Reynolds, Energy Flash（Faber, 1998 及 2013 修订版），用于核对芝加哥俱乐部与 1988 年英国 acid house
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry House，用于交叉核对速度、编制与厂牌
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=House · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ Frankie Knuckles 与 Ron Hardy 是俱乐部里的两位塑造者；Larry Heard �
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q q q q q","bpm":122,"cycles":4,"label":"四拍一踩的底鼓","hint":"底鼓每拍落地，开镲在反拍，二四拍加拍手"}
 ```
+
+## 延伸核对
+
+《浩室》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:drum-machine]]展开；音色参照可对照[[instrument:tr-909]]。条目附带的 3 条曲库参照（groove-000110、groove-000481、groove-000013）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ House is not a blanket term for all dance music; tempo, drum pattern and harmony
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q q q q q","bpm":122,"cycles":4,"label":"四拍一踩的底鼓","hint":"底鼓每拍落地，开镲在反拍，二四拍加拍手"}
 ```
+
+## Verification notes
+
+For House, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:drum-machine]]; timbre references include [[instrument:tr-909]]. The 3 catalogue references (groove-000110, groove-000481, groove-000013) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

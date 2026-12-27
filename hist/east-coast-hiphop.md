@@ -22,7 +22,8 @@ instances:
 sources:
   - Brian Coleman, Check the Technique（Villard Books, 2007），用于核对东岸经典专辑的制作方式
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Hip Hop，用于交叉核对风格与年代
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=East%20Coast%20Hip%20Hop · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ Rakim 定下内部押韵与冷静 flow 的标准，Wu-Tang Clan 用粗糙采样�
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q q","bpm":90,"cycles":4,"label":"boom-bap 的松弛二四拍","label_en":"A loose boom-bap two and four","hint":"鼓不必填满，空出来的地方给人声","hint_en":"The drums need not fill every inch; the gaps are for the voice"}
 ```
+
+## 延伸核对
+
+《东岸说唱》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:mpc-series]]、[[instrument:voice]]。条目附带的 3 条曲库参照（groove-001052、groove-001054、groove-001064）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ East Coast rap is not necessarily slow, since much of it moves at medium tempo. 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q q","bpm":90,"cycles":4,"label":"A loose boom-bap two and four","hint":"The drums need not fill every inch; the gaps are for the voice"}
 ```
+
+## Verification notes
+
+For East Coast Hip Hop, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:mpc-series]], [[instrument:voice]]. The 3 catalogue references (groove-001052, groove-001054, groove-001064) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

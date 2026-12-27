@@ -29,7 +29,8 @@ sources:
   - 「音域与大号相同，约 D1–F4」依通行配器资料
   - 「1890 年代由 John Philip Sousa 与美国乐器制造商共同定型并推广」依乐器史
   - 「喇叭口朝前是行进乐队的关键设计 —— 让声音朝观众而不是朝地面」依乐器制作与行进乐队通识
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sousaphone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

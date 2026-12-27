@@ -22,7 +22,8 @@ instances:
 sources:
   - 仪式音乐功能的通识性介绍；各传统的仪式程序差异很大，不作具体教派或礼制描述
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-29
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ceremony%20and%20Music%20%E2%80%94%20Why%20a%20Melody%20Cannot%20Be%20Changed%20Casually · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

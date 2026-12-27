@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online, entry "Solesmes".
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Gregorian chant".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Chant%20Revival%20of%201903 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["D4","F4","G4","A4","G4","F4","E4","D4","C4","D4","F4","E4","D4"],"label":"圣咏式的单声部线条","label_en":"A chant-like monophonic line","hint":"听每个音是否等长、句尾是否跟着文字的停顿，再想版本差异从哪里来","hint_en":"Hear the even notes and the pauses that follow the words, then where editions begin to differ"}
 ```
+
+## 延伸核对
+
+《圣咏复兴1903》时间坐标落在[[period:medieval]]；延伸对照围绕[[glossary:mode]]展开。条目附带的 3 条曲库参照（cyberhymnal-008680、pdmx-002697、pdmx-002894）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -78,4 +83,10 @@ This turn belongs to [[period:medieval]] and connects 格里高利圣咏, [[glos
 ```audiolab
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["D4", "F4", "G4", "A4", "G4", "F4", "E4", "D4", "C4", "D4", "F4", "E4", "D4"], "label": "A chant-like monophonic line", "label_en": "A chant-like monophonic line", "hint": "听每个音是否等长、句尾是否跟着文字的停顿，再想版本差异从哪里来", "hint_en": "Hear the even notes and the pauses that follow the words, then where editions begin to differ"}
 ```
+
+## Verification notes
+
+For The Chant Revival of 1903, its time coordinate is [[period:medieval]]; further reading centres on [[glossary:mode]]. The 3 catalogue references (cyberhymnal-008680, pdmx-002697, pdmx-002894) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

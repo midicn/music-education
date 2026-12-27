@@ -30,7 +30,8 @@ sources:
  - **四插座：插件格式简史** —— 「VST（Steinberg · 1996 与 Cubase 3.7）→ 1999 VST 2.0 加 MIDI 输入（VSTi 诞生）→ 2008 VST 3（side-chaining · 可缩放 GUI）→ 2011 VST 3.5 per-note expression（复音触后 on steroids）→ 2025 VST 3.8 以 MIT 许可完全开源」；「AU（Apple · macOS/iOS）· AAX（Avid · Pro Tools · HDX 的 DSP 加速）· CLAP（u-he & Bitwig · per-note automation）」； **对照 midi-controller 条的 1983 NAMM：MIDI 是「对手们共建一个标准」；插件格式是「各建各的插座+适配器」——声音的 USB 与 Lightning 之争，四十年后来到了软件世界**
  - **管弦乐库的民主化与技术** —— 「democratizing access to orchestral sounds——让独立作曲人以 modest 预算创作大规模作品」；技术三件套：「multi-sampling（每个音多力度层录制）· velocity layers（捕捉强弱带来的音色变化）· round-robin（重复音的多个版本，减少 machine gun 效应）」；「Kontakt 脚本实现了智能连奏过渡、真实动态交叉淡化、自适应奏法切换」； **「$200 笔记本 + 免费插件就能给独立电影配乐」——对照 DX7 的预设分发（声音像唱片一样被复制）：虚拟乐器把「整个乐团」变成了可下载的东西——一个 bedroom producer 与 Hans Zimmer 之间，曾经隔着一整个音乐厅**
  - **AI 的入口** —— 「Kontakt 7（2023）引入 AI 辅助采样清理」—— **从 Fairlight 的光笔画波形，到 AI 清理采样——「做声音」的工具本身也在被自动化（对照 Schaeffer 的具体音乐：剪辑的自动化是半个世纪前开始的）**
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Virtual%20instruments%20and%20plug-ins · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

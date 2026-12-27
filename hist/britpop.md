@@ -23,7 +23,8 @@ instances:
 sources:
   - John Harris, Britpop! Cool Britannia and the Spectacular Demise of English Rock（Da Capo Press, 2004），用于核对伦敦场景与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Britpop，用于交叉核对风格与谱系
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Britpop · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ Blur 的 Damon Albarn 与 Graham Coxon 把英国生活细节写进歌里，Oasis
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e q e e q","bpm":130,"cycles":4,"label":"合唱副歌的推进","label_en":"A push into a singalong chorus","hint":"短音集中在拍点前后，副歌一来就能跟着唱","hint_en":"Short notes cluster around the beat so the chorus is easy to join"}
 ```
+
+## 延伸核对
+
+《英伦摇滚》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:beat]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:voice]]。条目附带的 4 条曲库参照（groove-001116、groove-000849、groove-000509、giantmidi-009383）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ The common claim is that Britpop was one unified movement, when the bands differ
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e q e e q","bpm":130,"cycles":4,"label":"A push into a singalong chorus","hint":"Short notes cluster around the beat so the chorus is easy to join"}
 ```
+
+## Verification notes
+
+For Britpop, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:beat]]; timbre references include [[instrument:electric-guitar]], [[instrument:voice]]. The 4 catalogue references (groove-001116, groove-000849, groove-000509, giantmidi-009383) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

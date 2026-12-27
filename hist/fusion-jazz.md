@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Fusion（Oxford University Press），用于核对年代与人物
   - Paul Tingen, Miles Beyond（Billboard Books, 2001），用于核对迈尔斯电声时期
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Fusion%20Jazz · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Electric Guitar (clean)","synth":"plucked","phrase":["E3","G3","A3","B3","D4","B3","A3","G3","E3","D3"],"label":"融合爵士的切分吉他线","label_en":"A syncopated fusion guitar line","hint":"听短句的重音错位，像放克吉他在爵士和声上切分","hint_en":"Hear the accents fall off the beat, like funk guitar cutting across jazz harmony"}
 ```
+
+## 延伸核对
+
+《融合爵士》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:extended-chord]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:minimoog]]。条目附带的 4 条曲库参照（groove-000859、groove-000013、aria-020441、aria-034095）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Fusion is not smooth jazz: the former often has sharp timbres and complex rhythm
 ```audiolab
 {"type":"instrument","gm":"Electric Guitar (clean)","synth":"plucked","phrase":["E3","G3","A3","B3","D4","B3","A3","G3","E3","D3"],"label":"A syncopated fusion guitar line","hint":"Hear the accents fall off the beat, like funk guitar cutting across jazz harmony"}
 ```
+
+## Verification notes
+
+For Fusion Jazz, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:extended-chord]]; timbre references include [[instrument:electric-guitar]], [[instrument:minimoog]]. The 4 catalogue references (groove-000859, groove-000013, aria-020441, aria-034095) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

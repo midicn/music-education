@@ -22,7 +22,8 @@ instances:
 sources:
   - Weber, The Great Transformation of Musical Taste（Cambridge, 2008），用于核对公共音乐会与曲目变迁
   - Grove Music Online 的 Concert 与 London 条目，用于交叉核对班尼斯特、所罗门音乐会
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Public%20Concert · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折横跨 [[period:baroque]] 与 [[period:classical]]，关键词见 [[glossary:oratorio]] 与 [[glossary:symphony]]。
+
+## 延伸核对
+
+《公共音乐会兴起》时间坐标落在[[period:baroque]]、[[period:classical]]；延伸对照围绕[[glossary:oratorio]]、[[glossary:symphony]]展开。条目附带的 3 条曲库参照（pdmx-001399、pdmx-002210、pdmx-001715）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Handel's Hallelujah was written for a Dublin charity concert, sacred music turni
 ## Read next
 
 This turn spans [[period:baroque]] and [[period:classical]]; see [[glossary:oratorio]] and [[glossary:symphony]].
+
+## Verification notes
+
+For The Public Concert, its time coordinate is [[period:baroque]], [[period:classical]]; further reading centres on [[glossary:oratorio]], [[glossary:symphony]]. The 3 catalogue references (pdmx-001399, pdmx-002210, pdmx-001715) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

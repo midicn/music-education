@@ -23,7 +23,8 @@ instances:
 sources:
   - 戈特沙尔克生平、新奥尔良与巴黎经历及作品编号，参 The New Grove Dictionary of Music and Musicians, "Gottschalk, Louis Moreau"
   - 十九世纪美国钢琴沙龙与加勒比舞曲背景，参通行戈特沙尔克研究；实例 why 为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Louis%20Moreau%20Gottschalk · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C3","C3","E3","G3","E3","C3","D3","F3","A3","F3","D3","C3"],"label":"戈特沙尔克的左手——钢琴当鼓用","label_en":"Gottschalk's left hand: the piano as a drum","hint":"借钢琴中低音区近似，听固定音型的重复与右手的切分。真正的《班布拉》还有更密的织体与更强的低音。","hint_en":"A piano's middle-low register stands in: hear the repeating figure and the syncopation above it. The real Bamboula adds a denser texture and a heavier bass."}
 ```
+
+## 延伸核对
+
+《戈特沙尔克》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-007605、giantmidi-007624、giantmidi-007647、giantmidi-007652）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Gottschalk let American audiences hear their own local rhythms in the concert ha
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C3","C3","E3","G3","E3","C3","D3","F3","A3","F3","D3","C3"],"label":"Gottschalk's left hand: the piano as a drum","label_en":"Gottschalk's left hand: the piano as a drum","hint":"A piano's middle-low register stands in: hear the repeating figure and the syncopation above it. The real Bamboula adds a denser texture and a heavier bass.","hint_en":"A piano's middle-low register stands in: hear the repeating figure and the syncopation above it. The real Bamboula adds a denser texture and a heavier bass."}
 ```
+
+## Verification notes
+
+For Louis Moreau Gottschalk, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-007605, giantmidi-007624, giantmidi-007647, giantmidi-007652) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

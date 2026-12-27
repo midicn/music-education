@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry Pitch.
   - Bruce Haynes, A History of Performing Pitch (Scarecrow Press).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Tuning%20Fork · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,9 @@ updated: 2026-10-30
 
 这条转折属于[[period:baroque]]，术语见[[glossary:pitch]]与[[glossary:concert-pitch]]，乐器见[[instrument:organ]]。
 
+## 延伸核对
+
+《音叉与音高的物化》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:pitch]]、[[glossary:concert-pitch]]展开；音色参照可对照[[instrument:organ]]。条目附带的 3 条曲库参照（pdmx-002736、pdmx-002789、mutopia-000493）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,5 +84,10 @@ Begin with Handel's organ concerto, where pitch is built into the pipework and c
 ## Read next
 
 This turn belongs to [[period:baroque]]; see [[glossary:pitch]], [[glossary:concert-pitch]] and [[instrument:organ]].
+
+## Verification notes
+
+For The Tuning Fork, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:pitch]], [[glossary:concert-pitch]]; timbre references include [[instrument:organ]]. The 3 catalogue references (pdmx-002736, pdmx-002789, mutopia-000493) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

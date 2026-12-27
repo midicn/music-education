@@ -23,7 +23,8 @@ instances:
 sources:
   - Neil V. Rosenberg, Bluegrass 研究专著（University of Illinois Press, 1985），用于核对 1945 年大奥普里编制与第一代乐手
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Bluegrass，用于交叉核对曲目与和声特征
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bluegrass · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ Bill Monroe 定义了曲目与编制，Earl Scruggs 的三指滚奏成为班卓�
 ```audiolab
 {"type":"instrument","gm":"Banjo","synth":"plucked","phrase":["G4","D5","G5","B4","G5","D5","G4","A4"],"label":"三指滚奏的班卓","hint":"听连续的八分音流，重音不在正拍"}
 ```
+
+## 延伸核对
+
+《蓝草》时间坐标落在[[period:modern]]；音色参照可对照[[instrument:banjo]]、[[instrument:mandolin]]。条目附带的 4 条曲库参照（thesession-007621、thesession-000009、norbeck-001606、groove-000287）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Bluegrass is not country music with a banjo added; line-up, solo method and harm
 ```audiolab
 {"type":"instrument","gm":"Banjo","synth":"plucked","phrase":["G4","D5","G5","B4","G5","D5","G4","A4"],"label":"三指滚奏的班卓","hint":"听连续的八分音流，重音不在正拍"}
 ```
+
+## Verification notes
+
+For Bluegrass, its time coordinate is [[period:modern]]; timbre references include [[instrument:banjo]], [[instrument:mandolin]]. The 4 catalogue references (thesession-007621, thesession-000009, norbeck-001606, groove-000287) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -16,7 +16,8 @@ links:
   - "[[glossary:dynamic-eq]]"
 sources:
   - 齿音消除的频率范围与分频方式，参 Bobby Owsinski, The Mixing Engineer's Handbook 与 Huber & Runstein, Modern Recording Techniques
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=De-esser · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

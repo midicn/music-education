@@ -22,7 +22,8 @@ instances:
 sources:
   - 蒙克生平、伦敦教堂管风琴职位与《古今圣诗集》编辑工作，参 The New Grove Dictionary of Music and Musicians 的 Monk 条
   - 维多利亚时代赞美诗集与 Eventide 曲调 1861 年的刊行，参通行英国赞美诗研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=William%20Henry%20Monk · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["G4","G4","E4","F4","G4","A4","B4","C5"],"label":"四句式曲调，第三句推到顶点","label_en":"A four-line tune, the third line reaching the top","hint":"借 Church Organ 示意 Eventide 的轮廓。真实演奏里会众多唱最高声部，管风琴补足和声，这里只有旋律。","hint_en":"A Church Organ suggests the shape of Eventide. In performance the congregation sings the top part and the organ supplies the harmony; here you hear the melody alone."}
 ```
+
+## 延伸核对
+
+《威廉·亨利·蒙克》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:voice-leading]]展开；音色参照可对照[[instrument:organ]]。条目附带的 3 条曲库参照（cyberhymnal-003336、cyberhymnal-001785、cyberhymnal-008727）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ Hymns Ancient and Modern fixed the practice of one tune per text, and most Engli
 ```audiolab
 {"type": "instrument", "gm": "Church Organ", "synth": "blown", "phrase": ["G4", "G4", "E4", "F4", "G4", "A4", "B4", "C5"], "label": "A four-line tune, the third line reaching the top", "label_en": "A four-line tune, the third line reaching the top", "hint": "借 Church Organ 示意 Eventide 的轮廓。真实演奏里会众多唱最高声部，管风琴补足和声，这里只有旋律。", "hint_en": "A Church Organ suggests the shape of Eventide. In performance the congregation sings the top part and the organ supplies the harmony; here you hear the melody alone."}
 ```
+
+## Verification notes
+
+For William Henry Monk, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:voice-leading]]; timbre references include [[instrument:organ]]. The 3 catalogue references (cyberhymnal-003336, cyberhymnal-001785, cyberhymnal-008727) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

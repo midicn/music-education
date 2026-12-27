@@ -23,7 +23,8 @@ instances:
 sources:
   - 门德尔松生平、莱比锡布商大厦与巴赫复兴，参 The New Grove Dictionary of Music and Musicians, "Mendelssohn"
   - 《仲夏夜之梦》与《无词歌》的听点，参通行门德尔松研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mendelssohn · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G4","A4","B4","D5","C5","B4","A4"],"label":"门德尔松：精灵的速度，古典的清晰","label_en":"Mendelssohn: elfin speed, Classical clarity","hint":"借钢琴近似：听快速音型里的清晰轮廓。门德尔松的轻盈不是模糊，而是每一颗音都被安排好。","hint_en":"A piano stands in: listen for a clear outline inside fast figuration. Mendelssohn's lightness is not blur — every note is placed."}
 ```
+
+## 延伸核对
+
+《门德尔松》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:incidental-music]]、[[glossary:lied]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-000398、atepp-000400、atepp-000399）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ After Mendelssohn, Bach became public repertoire, and conducting and conservatoi
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G4","A4","B4","D5","C5","B4","A4"],"label":"Mendelssohn: elfin speed, Classical clarity","label_en":"Mendelssohn: elfin speed, Classical clarity","hint":"A piano stands in: listen for a clear outline inside fast figuration. Mendelssohn's lightness is not blur — every note is placed.","hint_en":"A piano stands in: listen for a clear outline inside fast figuration. Mendelssohn's lightness is not blur — every note is placed."}
 ```
+
+## Verification notes
+
+For Mendelssohn, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:incidental-music]], [[glossary:lied]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-000398, atepp-000400, atepp-000399) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

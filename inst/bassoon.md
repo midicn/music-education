@@ -32,7 +32,8 @@ sources:
   - 「音域 B♭1–E5」依通行配器资料（约三个半八度）
   - 「低音区用低音谱号、高音区改用次中音谱号」依通行记谱惯例
   - 「S 管（bocal）的几何形状会明显影响音准与音色」依乐器制作与演奏通识
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bassoon · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -201,6 +202,16 @@ updated: 2026-11-02
   同族里需要移调的是[[instrument:contrabassoon|低音巴松]]（高一个八度记谱）。
 - "它的 S 管只是连接件。" S 管的几何形状直接影响音准与音色，
   演奏者常备多支以适配不同温度、湿度与音高标准。
+
+## 练习与入门
+
+巴松是双簧管族里体积最大、入门门槛最高的乐器之一——哨片要自己做、持琴靠背带、管身长，三道关都要过。
+
+1. **哨片是第一课。** 巴松哨片比双簧管大得多，削起来更花时间。初学可买成品哨片起步，但要逐步学会削制（不同厚度对应不同音区与阻力）。哨片不合适，口型和气息再对也吹不好。
+2. **持琴与手位。** 巴松由背带吊在身体右侧，双手只负责按键与扶管；管身从右下向左上斜跨。初学先适应这个姿势，别用手臂用力夹管——按键靠手指自然弯曲。
+3. **口型与气息。** 双簧族口型：嘴唇包裹哨片、嘴角微收、靠牙齿轻搭上门牙（不是咬）。气息要深而稳，巴松管身长、阻力大，气息不足音就虚。
+4. **常见误区**：① 忽视哨片——巴松的哨片差异极大，买来的不一定适合你，要试多种；② 用臂力夹管——背带已经承重，手臂用力只会疲劳且按键僵；③ 一上来就追低音区——低音区阻力大、反应慢，先在中音区建立稳定口型与气息，再下行。
+5. **自测标准**：能用合适哨片在中音区吹稳长音；持琴姿势稳定、双手按键自然；气息支撑够、音不虚。达到这三条，就可以练简单旋律与入门曲了。
 
 ## 下一步
 
@@ -388,6 +399,28 @@ bassoon's high register is not a by-product but an expressive region in its own 
   of this family is the [[instrument:contrabassoon|contrabassoon]] (written an octave up).
 - "The bocal is just a connector." Its geometry directly affects pitch and colour; players keep
   several for different temperatures, humidities and pitch standards.
+
+## Practice and getting started
+
+The bassoon is one of the largest and hardest-to-start instruments in the double-reed family — you make your
+own reed, you hold it with a strap, and the body is long; three gates to pass.
+
+1. **The reed is the first lesson.** The bassoon reed is much larger than an oboe's and takes longer to scrape.
+   Start on factory reeds but learn to scrape gradually (different thicknesses suit different registers and
+   resistances). With the wrong reed, no embouchure or breath will save the tone.
+2. **Holding and hand position.** The bassoon hangs on a strap at the body's right side; the hands only press
+   keys and support the boot, with the body running from lower right to upper left. Get used to this pose
+   first, and do not clamp the boot with your arms — the keys are pressed by naturally curved fingers.
+3. **Embouchure and breath.** Double-reed embouchure: lips wrap the reed, corners drawn in slightly, upper
+   teeth resting lightly on the top teeth (not biting). The breath must be deep and steady; the bassoon's long
+   body means high resistance, and thin breath makes the tone airy.
+4. **Common pitfalls**: (1) ignoring the reed — bassoon reeds vary enormously and a bought one may not suit
+   you, so try several; (2) clamping the boot with arm strength — the strap already carries the weight, and
+   forcing the arms only tires you and stiffens the keys; (3) chasing the low register at once — it has high
+   resistance and slow response, so build a stable embouchure and breath in the middle first, then descend.
+5. **Self-check**: steady long tones in the middle register on a suitable reed; a stable hold with natural
+   finger key-work; enough breath support that the tone is not airy. Meet these three and you can play simple
+   melodies and beginner pieces.
 
 ## Next
 

@@ -21,7 +21,8 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与鲁南民歌核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Yimeng%20Short%20Tunes · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["G4","A4","C5","D5","C5","A4","G4","E4","G4"],"label":"Four-phrase outline of a Yimeng tune (flute approximation)","label_en":"Four-phrase outline of a Yimeng tune (flute approximation)","hint":"用 GM 长笛吹出五声骨架，听四句的起承转合；长笛给不出方言字调与滑音","hint_en":"A GM flute gives the pentatonic frame and the four-phrase shape, but not the dialect tones or slides"}
 ```
+
+## 延伸核对
+
+《沂蒙小调》延伸对照围绕[[glossary:shange]]、[[glossary:gong-shang-jue-zhi-yu]]展开；音色参照可对照[[instrument:voice]]。条目附带的 3 条曲库参照（chinafolk-010311、chinafolk-002679、chinafolk-002724）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ A common mistake is to treat The Yimeng Mountain Tune as an ancient song passed 
 ```audiolab
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["G4","A4","C5","D5","C5","A4","G4","E4","G4"],"label":"Four-phrase outline of a Yimeng tune (flute approximation)","label_en":"Four-phrase outline of a Yimeng tune (flute approximation)","hint":"用 GM 长笛吹出五声骨架，听四句的起承转合；长笛给不出方言字调与滑音","hint_en":"A GM flute gives the pentatonic frame and the four-phrase shape, but not the dialect tones or slides"}
 ```
+
+## Verification notes
+
+For Yimeng Short Tunes, further reading centres on [[glossary:shange]], [[glossary:gong-shang-jue-zhi-yu]]; timbre references include [[instrument:voice]]. The 3 catalogue references (chinafolk-010311, chinafolk-002679, chinafolk-002724) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

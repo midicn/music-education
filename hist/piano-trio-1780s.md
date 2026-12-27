@@ -24,7 +24,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Piano trio".
   - Charles Rosen, The Classical Style (W. W. Norton, rev. ed. 1997).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Piano%20Trio%20Takes%20Shape · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ## 接着读
 
 这条转折属于[[period:classical]]，编制属于[[glossary:chamber-music]]，键盘是[[instrument:piano]]，结构见[[glossary:sonata-form]]。
+
+## 延伸核对
+
+《钢琴三重奏的形成》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:chamber-music]]、[[glossary:sonata-form]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（musicnet-000292、musicnet-000288、musicnet-000070、musicnet-000307）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ Begin with the slow movement of Mozart's Trio No. 3 in B flat, the piano supplyi
 ## Read next
 
 This turn belongs to [[period:classical]]; the scoring is part of [[glossary:chamber-music]], the keyboard is the [[instrument:piano]], and the structure at [[glossary:sonata-form]].
+
+## Verification notes
+
+For The Piano Trio Takes Shape, its time coordinate is [[period:classical]]; further reading centres on [[glossary:chamber-music]], [[glossary:sonata-form]]; timbre references include [[instrument:piano]]. The 4 catalogue references (musicnet-000292, musicnet-000288, musicnet-000070, musicnet-000307) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

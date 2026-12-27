@@ -22,7 +22,8 @@ instances:
 sources:
   - 鲍罗丁生平、化学教职与五人团关系，参 The New Grove Dictionary of Music and Musicians, "Borodin, Aleksandr"
   - 《伊戈尔王》的续完过程与《在中亚细亚草原上》的背景，参通行鲍罗丁研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Alexander%20Borodin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Oboe","synth":"reed","phrase":["A4","B4","C5","B4","A4","G4","E4","A4"],"label":"鲍罗丁：草原上的长旋律","label_en":"Borodin: a long melody across the steppe","hint":"借双簧管近似：听旋律缓慢地起伏，句子很长却始终不断。真正的舞曲里，这支旋律会由人声唱出，下面垫着合唱与鼓。","hint_en":"An oboe stands in: hear the tune rise and fall slowly, one long unbroken sentence. In the real dance it is sung by voices, with chorus and drums underneath."}
 ```
+
+## 延伸核对
+
+《鲍罗丁》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:symphony]]、[[glossary:string-quartet]]展开。条目附带的 4 条曲库参照（pdmx-001105、pdmx-001200、pdmx-002458、giantmidi-000313）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ His harmony and scoring shaped Rimsky-Korsakov and the French school, and the Po
 ```audiolab
 {"type":"instrument","gm":"Oboe","synth":"reed","phrase":["A4","B4","C5","B4","A4","G4","E4","A4"],"label":"Borodin: a long melody across the steppe","label_en":"Borodin: a long melody across the steppe","hint":"An oboe stands in: hear the tune rise and fall slowly, one long unbroken sentence. In the real dance it is sung by voices, with chorus and drums underneath.","hint_en":"An oboe stands in: hear the tune rise and fall slowly, one long unbroken sentence. In the real dance it is sung by voices, with chorus and drums underneath."}
 ```
+
+## Verification notes
+
+For Alexander Borodin, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:symphony]], [[glossary:string-quartet]]. The 4 catalogue references (pdmx-001105, pdmx-001200, pdmx-002458, giantmidi-000313) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

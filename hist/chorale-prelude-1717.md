@@ -24,11 +24,21 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Chorale prelude".
   - Peter Williams, The Organ Music of J. S. Bach (Cambridge University Press, 2nd ed. 2003).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Chorale%20Prelude · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 众赞歌前奏曲不是某一天发明的。到巴赫手里，它才从礼拜前的即兴铺垫，变成一套有编号、可教学、可传抄的体裁。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1710年代，魏玛。 |
+| 发生了什么 | 做法本身很朴素：把会众熟悉的赞美诗旋律交给管风琴，在旋律周围加对位、加装饰、加模仿，让会众在开口之前先听到旋律，也让管风琴师有活可干。 |
+| 改变了什么 | 管风琴师有了标准教材，礼拜前的即兴变成可抄写、可出版的曲目；众赞歌旋律因此获得独立的器乐生命，舒曼、勃拉姆斯、雷格都写过众赞歌前奏曲。 |
+| 听这个转折 | 先听巴赫《Wer nur den lieben Gott lässt walten》，旋律在最高声部，下面三条线各自走动；再听瓦尔特的同类作品，装饰更多，节奏更松；最后听巴赫《In dulci jubilo》，同一首圣诞… |
 
 ## 时间与地点
 
@@ -53,10 +63,23 @@ updated: 2026-10-30
 ## 相关条目
 
 这条转折属于[[period:baroque]]，乐器是[[instrument:organ]]，写法见[[glossary:counterpoint]]，句尾见[[glossary:cadence]]。
+
+## 延伸核对
+
+《众赞歌前奏曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:counterpoint]]、[[glossary:cadence]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（mutopia-000437、pdmx-000974、mutopia-000190、giantmidi-003224）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 The chorale prelude was not invented on one day. In Bach's hands it became a numbered, teachable, copyable genre rather than an improvised warming-up before the service.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Weimar, in the 1710s. |
+| What happened | The method is simple. |
+| What changed | Organists gained a standard textbook, and the pre-service improvisation became something that could be copied and published. |
+| Listen for the turn | Begin with Bach's Wer nur den lieben Gott lasst walten, the tune in the top voice while three lines move beneath. |
 
 ## Time and place
 
@@ -81,4 +104,10 @@ Begin with Bach's Wer nur den lieben Gott lasst walten, the tune in the top voic
 ## Related entries
 
 This turn belongs to [[period:baroque]]; the instrument is the [[instrument:organ]], the craft [[glossary:counterpoint]] and the phrase endings [[glossary:cadence]].
+
+## Verification notes
+
+For The Chorale Prelude, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:counterpoint]], [[glossary:cadence]]; timbre references include [[instrument:organ]]. The 4 catalogue references (mutopia-000437, pdmx-000974, mutopia-000190, giantmidi-003224) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

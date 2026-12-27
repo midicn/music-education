@@ -4,82 +4,71 @@ site: home
 cat: LEGAL
 title: 隐私政策
 title_en: Privacy Policy
-summary: "托管、网页分析、浏览器偏好、播放和广告的数据处理说明"
-summary_en: "Hosting, Cloudflare Web Analytics, browser preferences, playback files and Google advertising"
+summary: 最少化说明访问日志、浏览器偏好、播放与第三方服务的数据处理
+summary_en: Minimal notice on access logs, browser preferences, playback and third-party services
 level: page
 tags: [法律, 隐私]
 tags_en: [legal, privacy]
 alias: [Privacy, 隐私, 数据收集]
 order: 92
-updated: "2026-11-03"
+updated: 2026-12-27
 sources:
   - "https://support.google.com/adsense/answer/13554020"
   - "https://policies.google.com/technologies/partner-sites"
-  - "https://developers.cloudflare.com/web-analytics/about/"
-  - "https://developers.cloudflare.com/web-analytics/data-metrics/core-web-vitals/"
-  - 本站自订政策，据实描述这里的实际技术行为
 ---
 
 ::: zh
-## 网站与托管
+## 概述
 
-midicn 由境外运营，提供公开的音乐知识、MIDI 与音色目录，无需注册账号。浏览页面、下载文件和播放谱例会向托管服务发送普通网络请求，包括 IP 地址、请求地址和浏览器信息；托管方可能保留访问日志。
+本站是公开的音乐学习与资料网站，无需注册账号即可浏览。除你主动通过反馈入口提交的信息外，本站不要求填写姓名、电话、住址等身份信息。我们按最少必要原则处理与访问有关的信息。
 
-## Cloudflare 服务
+## 访问日志与托管
 
-部分页面通过 Cloudflare 提供缓存与安全服务，并加载 Cloudflare Web Analytics，统计访问和页面性能。该网页分析不使用 Cookie 或 localStorage 记录访客身份；网络请求仍可能向 Cloudflare 发送 IP 地址、页面地址等信息。详情见 [网页分析说明](https://developers.cloudflare.com/web-analytics/about/)和 [Cloudflare 隐私政策](https://www.cloudflare.com/privacypolicy/)。
+浏览页面、播放或下载文件时，浏览器会向托管与分发服务发送标准网络请求信息，例如 IP 地址、请求地址、时间、来源页面、浏览器与设备类型。这些信息用于内容分发、安全防护、防滥用、故障排查和汇总统计；服务商可能按其自身政策保留日志。
 
-## 偏好与本地文件
+## 浏览器偏好与本地播放
 
-主题和语言选择保存在浏览器的 `localStorage` 中，并通过 `midicn-theme`、`midicn-lang` Cookie 在 `.midicn.com` 分站间同步。Cookie 随相应域名的请求发送，不应视为“从不离开浏览器”的数据。
+主题、语言和播放设置可能保存在浏览器的 `localStorage` 或 Cookie 中；`midicn-theme`、`midicn-lang` Cookie 可能用于在 `.midicn.com` 分站之间同步偏好。你可以通过浏览器清除站点数据和 Cookie，这会重置相关偏好。选择本地 SoundFont 时，播放器在浏览器中读取文件，不把该文件上传到本站。
 
-播放器还可能保存音量、播放设置及缓存。选择本地 SoundFont 时，播放器在浏览器中读取文件，不把该文件上传到本站。你可以在浏览器中清除站点数据和 Cookie；这也会重置相关偏好。
+## 第三方服务与广告
 
-## 广告
+本站可能使用第三方托管、内容分发、访问统计和广告服务。这些服务可能接收 IP 地址、页面地址、Cookie、设备或浏览器信息，用于内容分发、统计、广告展示、频控、衡量与反滥用。页脚广告由 Google AdSense 提供；Google 可能读取或设置 Cookie，并按地区、用户选择和账号设置处理信息。详情见 [Google 如何使用合作伙伴网站的信息](https://policies.google.com/technologies/partner-sites)；可通过 [Google 广告设置](https://adssettings.google.com/)管理个性化广告，关闭个性化不等于停止全部广告请求。
 
-页脚接入 Google AdSense。广告加载时，浏览器会向 Google 发送页面地址、IP 地址等信息；Google 可能读取或设置 Cookie，并按地区、你的选择及账号设置处理信息，用于广告展示、衡量与反滥用。
+如果页面出现同意提示，可按提示选择、调整或撤回同意。浏览器也可以限制第三方 Cookie；屏蔽广告不影响正文基本阅读。
 
-具体说明见 [Google 如何使用合作伙伴网站的信息](https://policies.google.com/technologies/partner-sites)。可以通过 [Google 广告设置](https://adssettings.google.com/)管理个性化广告；关闭个性化不等于停止所有广告请求。
+## 外部链接
 
-若页面提供同意消息，请按消息选择、调整或撤回同意。浏览器也可以限制第三方 Cookie。屏蔽广告不会影响本站正文的基本阅读。
-
-## 播放与外部链接
-
-播放可能从本站其他分站读取音频引擎、MIDI 和 SoundFont。点击外站链接后，对方的隐私规则适用。本站没有接入独立的 Google Analytics 或社交登录。
+点击外站链接后，对方网站的隐私政策和数据处理规则适用，本站不控制其行为。
 
 ## 联系与更新
 
-如需反馈隐私问题，可到 [项目反馈页](https://github.com/midicn/midi-library/issues)提交问题，请勿公开提交敏感个人资料。本页随实际功能更新，页面顶部注明修订日期。
+如需就隐私问题、数据查询、更正或删除你主动提交的信息与我们联系，请使用页脚反馈入口，并避免在公开页面提交敏感个人资料。本页随功能变化更新，修订日期见页面顶部。本政策不构成对任何特定司法辖区合规状态的承诺；在适用法律要求范围内，我们将按法律处理相关请求。
 :::
 
 ::: en
-## Website and hosting
+## Overview
 
-midicn is operated outside mainland China and offers public music articles, MIDI resources and a SoundFont directory without registration. Page views, downloads and playback send ordinary network requests to hosting services, including the IP address, requested URL and browser information. Hosting providers may retain access logs.
+This is a public music-learning and reference site that can be browsed without registration. Apart from information you voluntarily submit through the feedback link, the site does not ask for your name, telephone number, address or similar identity information. We aim to handle visit-related information on a minimal-necessary basis.
 
-## Cloudflare services
+## Access logs and hosting
 
-Some pages use Cloudflare caching and security services and load Cloudflare Web Analytics for page-view and performance measurements. That analytics feature does not use cookies or localStorage to identify visitors. Network requests can still send an IP address and page URL to Cloudflare. See the [analytics documentation](https://developers.cloudflare.com/web-analytics/about/) and [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/).
+When you view pages, play audio or download files, your browser sends standard network request information to hosting and delivery services, such as IP address, requested URL, time, referring page, browser and device type. This information is used for content delivery, security, abuse prevention, troubleshooting and aggregate statistics; providers may retain logs under their own policies.
 
-## Preferences and local files
+## Browser preferences and local playback
 
-Theme and language choices use browser `localStorage`. The `midicn-theme` and `midicn-lang` cookies also synchronise these choices across `.midicn.com`. Those cookies accompany requests to that domain; they do not remain exclusively inside the browser.
+Theme, language and playback settings may be stored in browser `localStorage` or cookies; `midicn-theme` and `midicn-lang` cookies may synchronise preferences across `.midicn.com` subdomains. You can clear site data and cookies in your browser, which resets those preferences. A local SoundFont selected in the player is read in the browser and is not uploaded to this site.
 
-Players may retain volume, playback settings and caches. A SoundFont selected from your device is read in the browser rather than uploaded to this site. Clearing site data and cookies removes associated preferences and caches.
+## Third-party services and advertising
 
-## Advertising
+The site may use third-party hosting, content-delivery, analytics and advertising services. These services may receive IP addresses, page URLs, cookies and device or browser information for delivery, statistics, ad display, frequency control, measurement and abuse prevention. Footer advertising is provided by Google AdSense; Google may read or set cookies and process information according to region, your choices and account settings. See [how Google uses information from partner sites](https://policies.google.com/technologies/partner-sites); manage personalised advertising through [Google Ad Settings](https://adssettings.google.com/). Turning personalisation off does not stop every advertising request.
 
-The footer uses Google AdSense. When an ad loads, the browser sends Google information such as the page URL and IP address. Google may read or set cookies and process information for ad delivery, measurement and abuse prevention, subject to region, your choices and account settings.
+Where a consent prompt is shown, use it to make, change or withdraw your choice. Browser settings can also restrict third-party cookies; blocking ads does not prevent basic reading of articles.
 
-See [how Google uses information from partner sites](https://policies.google.com/technologies/partner-sites). [Google Ad Settings](https://adssettings.google.com/) provides controls for ad personalisation. Turning personalisation off does not stop every advertising request.
+## External links
 
-Where a consent message is provided, use it to make, change or withdraw your choice. Browser settings can also restrict third-party cookies. Blocking ads does not prevent basic reading of site articles.
-
-## Playback and external links
-
-Playback may retrieve engines, MIDI files and SoundFonts from other midicn subdomains. Following an external link brings that provider's privacy rules into effect. No separate Google Analytics integration or social login is installed.
+Following an external link brings that provider's privacy policy and data practices into effect; this site does not control them.
 
 ## Contact and changes
 
-Use the [project issue page](https://github.com/midicn/midi-library/issues) for privacy questions, without posting sensitive personal information publicly. This page is revised when site behaviour changes; its revision date appears above.
+For privacy questions, or to request access to, correction of or deletion of information you voluntarily submitted, use the footer feedback link and avoid posting sensitive personal information publicly. This page is updated when site functionality changes; the revision date appears at the top. This policy is not a representation of compliance with any particular jurisdiction; where applicable law requires, we will handle requests in accordance with that law.
 :::

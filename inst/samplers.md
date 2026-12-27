@@ -32,8 +32,9 @@ sources:
  - **SP-1200 与 hip-hop（12-bit 的砂砾）** —— 「**E-mu SP-1200（1987）曾是且仍是 hip-hop 制作中最受推崇的采样器之一。它的 12-bit 采样引擎给乐器一种可取的温暖、给鼓一种砂砾感（gritty punch）**」—— **对照 Minimoog 漂移与 TB-303 的咕噜：**「**低精度」又一次成了「味道」**——**hip-hop 的声音考古学从 12-bit 开始**
  - **Fairlight 的衰落（1986 破产）** —— 「**1985 年，市面上的其它采样器在价格点上打压 CMI**」；「**CMI 的处理架构对采样这件事其实不够高效，E-mu Emulator 与 Ensoniq Mirage 等键盘以零头价格做基本采样**」；「**原 Fairlight 公司 1986 年破产**」； **Vogel 转做影视设备（Fairlight ESP 至今仍在）——2009 年又spin off 新 Fairlight Instruments 尝试新版 CMI**依专题类资料
  - **谱系速览** —— **Synclavier（1978 · New England Digital · ABLE 16-bit 电脑 + 加法/FM）**：**与 Fairlight 并列的采样先驱**；**Emulator II（1984）**：「设计为填补 Fairlight CMI 与 Synclavier 和 Ensoniq Mirage 之间的空隙——8 音复音 · 8-bit · 512kB RAM · 8 轨音序器 · **模拟滤波**」；**Emulator III（1987）**：16-bit 立体声 · 16 音 · **40 MB 硬盘**；**Emax（1985–95）**：「瞄准市场低端」依专题类资料
- - 「采样器属**电鸣**（Electrophone · 数字采样回放）」依 Hornbostel–Sachs 分类
-updated: 2026-10-04
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「采样器属**电鸣**（Electrophone · 数字采样回放）」依 Hornbostel–Sachs 分类
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Samplers · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

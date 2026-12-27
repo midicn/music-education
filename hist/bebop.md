@@ -23,7 +23,8 @@ instances:
 sources:
   - Scott DeVeaux, The Birth of Bebop（University of California Press, 1997），用于核对纽约场景与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Bebop，用于交叉核对人物与风格
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bebop · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Alto Sax","synth":"reed","phrase":["D4","F4","G4","Ab4","G4","E4","D4","C4","A3","C4","D4","Eb4","D4"],"label":"半音绕行的波普线条","label_en":"A bebop line circling with semitones","hint":"听半音怎样包住目标和弦音，再跳开","hint_en":"Hear the line enclose a target chord tone with semitones, then jump away"}
 ```
+
+## 延伸核对
+
+《比波普》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:seventh-chord]]展开；音色参照可对照[[instrument:alto-saxophone]]、[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-004940、groove-000495、aria-001968、aria-015990）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Bebop is not melodyless; its heads are short and difficult, and the solos are lo
 ```audiolab
 {"type":"instrument","gm":"Alto Sax","synth":"reed","phrase":["D4","F4","G4","Ab4","G4","E4","D4","C4","A3","C4","D4","Eb4","D4"],"label":"A bebop line circling with semitones","hint":"Hear the line enclose a target chord tone with semitones, then jump away"}
 ```
+
+## Verification notes
+
+For Bebop, its time coordinate is [[period:modern]]; further reading centres on [[glossary:seventh-chord]]; timbre references include [[instrument:alto-saxophone]], [[instrument:piano]]. The 4 catalogue references (giantmidi-004940, groove-000495, aria-001968, aria-015990) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

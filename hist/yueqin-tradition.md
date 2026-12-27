@@ -20,7 +20,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Yueqin%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Banjo","synth":"plucked","phrase":["A3","C4","D4","E4","G4","E4","D4","C4","A3"],"label":"月琴的颗粒（班卓近似）","label_en":"Yueqin grain, banjo approximation","hint":"班卓给出拨子的颗粒，但月琴是木面圆箱，声音更圆、更短，京剧里只弹骨干音","hint_en":"A banjo supplies the plectrum grain, but the yueqin has a round wooden body, rounder and shorter, playing only skeleton notes in opera"}
 ```
+
+## 延伸核对
+
+《月琴传统》音色参照可对照[[instrument:yueqin]]、[[instrument:ruan]]。条目附带的 3 条曲库参照（essen-000035、essen-000271、chinafolk-000217）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -73,4 +78,10 @@ The yueqin is often confused with the ruan. The ruan has a long neck, four singl
 ```audiolab
 {"type":"instrument","gm":"Banjo","synth":"plucked","phrase":["A3","C4","D4","E4","G4","E4","D4","C4","A3"],"label":"Yueqin grain, banjo approximation","label_en":"Yueqin grain, banjo approximation","hint":"A banjo supplies the plectrum grain, but the yueqin has a round wooden body, rounder and shorter, playing only skeleton notes in opera","hint_en":"A banjo supplies the plectrum grain, but the yueqin has a round wooden body, rounder and shorter, playing only skeleton notes in opera"}
 ```
+
+## Verification notes
+
+For The Yueqin Tradition, timbre references include [[instrument:yueqin]], [[instrument:ruan]]. The 3 catalogue references (essen-000035, essen-000271, chinafolk-000217) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

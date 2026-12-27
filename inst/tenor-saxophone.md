@@ -33,7 +33,8 @@ sources:
   - 「音域记谱 B♭3–F♯6（实音 A♭2–E5）」依通行配器资料
   - 「大乐队萨克斯声部的标准编制为两支中音 + 两支次中音 + 一支上低音」依通行爵士编制惯例
   - ⚠️ 库内标题可确认为次中音萨克斯的曲目很少 —— 本条另给**同族其他支**的曲目作音色对照，音色由试听件负责
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tenor%20Saxophone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -199,6 +200,16 @@ updated: 2026-11-02
 - "它只用在爵士里。" 它也是管乐团的中低音声部、流行乐与电影配乐的常用音色。
 - "大乐队里萨克斯有四五支，是随意编的。" 标准编制是两支中音 + 两支次中音 + 一支上低音，
   这个配置兼顾了亮度、厚度与低音。
+
+## 练习与入门
+
+次中音萨克斯技法与中音萨克斯完全一致（同族同指法），差别在气息与体量：耗气更多、持握更沉、嘶声气声更容易。
+
+1. **口型与含嘴。** 次中音含嘴与中音同（哨片绑吹嘴、嘴角收紧），但管更粗更长、耗气更多。初学先练中音区长音，找到稳定口型。
+2. **气息要更充沛。** 管更粗更长，维持同样音量需要更大气流。先练腹式呼吸建立气量支撑，再练长音与音阶。
+3. **持握更沉。** 颈带承重更多，长时间演奏对手臂与颈肩有实际负担。初学先调好颈带长度与角度，分散重量。
+4. **常见误区**：① 用中音的气量吹次中音——要的气量大得多，气不足音就虚；② 忽视颈带负担——次中音沉，要用合适的颈带分散重量；③ 一上来就练超吹——altissimo 在次中音常见，但要在中音区稳后才碰。
+5. **自测标准**：中音区长音口型稳定、气量够；持握稳定不累；音阶吹匀。达到这三条，就可以练次中音萨克斯音阶与简单曲（尤其爵士）了。
 
 ## 下一步
 
@@ -377,6 +388,25 @@ so one blends registers and the other splits them. The same shift does not mean 
   film scores.
 - "A big band's sax section is whatever the arranger chose." The standard is **two altos, two tenors and
   a baritone**, balancing brightness, weight and bass.
+
+## Practice and getting started
+
+The tenor saxophone's technique is identical to the alto's (same family, same fingerings); the difference is
+in breath and bulk — more air, a heavier hold, and easier hiss and breath tone.
+
+1. **Embouchure and mouthful.** The tenor's mouthful is as on the alto (reed tied to mouthpiece, corners
+   drawn in), but the thicker, longer tube needs more air. Drill middle-register long tones first to find a
+   stable embouchure.
+2. **The breath must be fuller.** The thicker, longer tubing needs a larger airflow for the same volume. Drill
+   belly breathing for volume support first, then long tones and scales.
+3. **The hold is heavier.** The neck strap carries more, and long playing really loads the arms and neck and
+   shoulders. Set the strap length and angle first to spread the weight.
+4. **Common pitfalls**: (1) using alto-sized air — the tenor needs far more, and thin air makes the tone
+   airy; (2) ignoring the strap load — the tenor is heavy, so use a proper strap to spread the weight;
+   (3) jumping to altissimo at once — it is common on the tenor but waits until the middle register is
+   steady.
+5. **Self-check**: a stable embouchure on middle-register long tones with enough air; a stable, un-tiring
+   hold; even scales. Meet these three and you can drill tenor scales and simple pieces (especially jazz).
 
 ## Next
 

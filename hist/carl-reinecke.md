@@ -23,7 +23,8 @@ instances:
 sources:
   - 赖内克生平、布商大厦乐团与莱比锡音乐学院职位，参 The New Grove Dictionary of Music and Musicians, "Reinecke, Carl"
   - 十九世纪莱比锡钢琴教学与变奏曲体裁的背景，参通行赖内克研究；实例 why 为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Carl%20Reinecke · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","G4","F4","D4","B3","G3","A3","C4","E4","A4"],"label":"赖内克的变奏——主题每次回来都更厚","label_en":"Reinecke's variations: the theme returns thicker","hint":"借钢琴近似，听同一和声骨架在两次陈述里的差别。真正的 Op.24 用巴赫的萨拉班德作主题，逐段加厚。","hint_en":"A piano stands in: hear one harmonic frame in two statements. The real Op.24 takes a Bach sarabande as its theme and thickens it step by step."}
 ```
+
+## 延伸核对
+
+《赖内克》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:theme-variations]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-001721、giantmidi-001718、giantmidi-001709、giantmidi-001711）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Reinecke's name survives in two places: the Undine Sonata in the flute repertory
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","G4","F4","D4","B3","G3","A3","C4","E4","A4"],"label":"Reinecke's variations: the theme returns thicker","label_en":"Reinecke's variations: the theme returns thicker","hint":"A piano stands in: hear one harmonic frame in two statements. The real Op.24 takes a Bach sarabande as its theme and thickens it step by step.","hint_en":"A piano stands in: hear one harmonic frame in two statements. The real Op.24 takes a Bach sarabande as its theme and thickens it step by step."}
 ```
+
+## Verification notes
+
+For Carl Reinecke, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:theme-variations]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-001721, giantmidi-001718, giantmidi-001709, giantmidi-001711) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

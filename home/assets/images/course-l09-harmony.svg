@@ -1,0 +1,26 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="和声进行：I-IV-V-I 正三和循环与终止式">
+<text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#374151">和弦怎么走：从稳到动再回稳</text>
+<rect x="80" y="70" width="90" height="44" rx="10" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="125" y="97" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2937">I 家</text>
+<path d="M170 92 L210 92" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="210" y="70" width="90" height="44" rx="10" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="2"/>
+<text x="255" y="97" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2937">IV 出门</text>
+<path d="M300 92 L340 92" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="340" y="70" width="90" height="44" rx="10" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="2"/>
+<text x="385" y="97" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2937">V 紧张</text>
+<path d="M430 92 L470 92" stroke="#9CA3AF" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="470" y="70" width="90" height="44" rx="10" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="515" y="97" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2937">I 回家</text>
+<text x="125" y="136" text-anchor="middle" font-size="12" fill="#6B7280">稳定</text>
+<text x="385" y="136" text-anchor="middle" font-size="12" fill="#6B7280">最远/想回家</text>
+<text x="640" y="97" font-size="13" font-weight="700" fill="#374151">I-IV-V-I 是流行歌骨架</text>
+<text x="80" y="176" font-size="15" font-weight="700" fill="#374151">终止式 = 和声的标点</text>
+<rect x="80" y="192" width="190" height="40" rx="10" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="175" y="217" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2937">完全终止 V-I（句号）</text>
+<rect x="290" y="192" width="190" height="40" rx="10" fill="#FFF3D6" stroke="#FFD166" stroke-width="2"/>
+<text x="385" y="217" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2937">半终止 …-V（逗号）</text>
+<rect x="500" y="192" width="190" height="40" rx="10" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="2"/>
+<text x="595" y="217" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2937">变格终止 IV-I（柔和）</text>
+<text x="380" y="268" text-anchor="middle" font-size="13" fill="#6B7280">声部进行：共同音保持 · 级进优先 · 避免平行五八度</text>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="#9CA3AF"/></marker></defs>
+</svg>

@@ -26,10 +26,11 @@ instances:
   - pdmx-000510 | Drake's Drum —— 标题指向打击乐的曲目，可作时代语汇的参照
 sources:
   - 结构依通行乐器资料：**硬木挖空**的长方体（亦有圆筒形制），侧壁开一条**长缝**；用鼓棒或硬头槌击奏
-  - 「木鱼（西洋用法）属**体鸣**的无音高乐器；因腔体形状明确，音高感比实心的敲击棒更清楚」依 Hornbostel–Sachs 分类与乐器声学
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「木鱼（西洋用法）属**体鸣**的无音高乐器；因腔体形状明确，音高感比实心的敲击棒更清楚」依 Hornbostel–Sachs 分类与乐器声学
   - 「成对或成套使用（不同大小 = 不同音高感），可做出两个音的音型」依通行配器惯例
   - 「西方作曲家借自东亚的木鱼类乐器；中国木鱼另有独立传统与用法，见中国乐器部分」依乐器史
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Woodblock · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

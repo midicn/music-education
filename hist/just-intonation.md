@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Just intonation".
   - J. Murray Barbour, Tuning and Temperament, A Historical Survey (Michigan State College Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Just%20Intonation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ## 相关
 
 音程的数学见[[glossary:interval]]，协和与不协和见[[glossary:consonance]]，这套听法在[[period:renaissance]]的声乐里最清楚，弦乐则把它带进[[instrument:violin]]的日常音准。
+
+## 延伸核对
+
+《纯律与自然音程》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:interval]]、[[glossary:consonance]]展开；音色参照可对照[[instrument:violin]]。条目附带的 3 条曲库参照（m21-000599、pdmx-000912、pdmx-002131）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Begin with a Palestrina mass, where voices fuse the thirds. Then Tallis's forty-
 ## Related
 
 The mathematics is [[glossary:interval]], the judgement of sweetness [[glossary:consonance]]; the sound is clearest in [[period:renaissance]] vocal music, and strings carry it into intonation on the [[instrument:violin]].
+
+## Verification notes
+
+For Just Intonation, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:interval]], [[glossary:consonance]]; timbre references include [[instrument:violin]]. The 3 catalogue references (m21-000599, pdmx-000912, pdmx-002131) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

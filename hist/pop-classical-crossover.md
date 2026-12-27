@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Jazz".
   - Bernard Gendron, Between Montmartre and the Mudd Club (University of Chicago Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pop%20and%20Classical%20Crossovers · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ## 相关
 
 跨界集中在[[period:modern]]与[[period:contemporary]]，节奏术语见[[glossary:syncopation]]，最典型的音色是[[instrument:alto-saxophone]]。
+
+## 延伸核对
+
+《流行与古典互渗》时间坐标落在[[period:modern]]、[[period:contemporary]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:alto-saxophone]]。条目附带的 4 条曲库参照（giantmidi-004931、atepp-005568、pdmx-000551、pdmx-002297）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Hear the blue notes in Gershwin's preludes, the mechanical syncopation of Hindem
 ## Related
 
 Crossover is concentrated in [[period:modern]] and [[period:contemporary]]; its rhythmic term is [[glossary:syncopation]], and its signature colour is the [[instrument:alto-saxophone]].
+
+## Verification notes
+
+For Pop and Classical Crossovers, its time coordinate is [[period:modern]], [[period:contemporary]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:alto-saxophone]]. The 4 catalogue references (giantmidi-004931, atepp-005568, pdmx-000551, pdmx-002297) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

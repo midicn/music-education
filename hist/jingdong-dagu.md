@@ -20,7 +20,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 曲种条目核对，未引用
   - 《中国曲艺音乐集成》编辑委员会编，中国曲艺音乐集成（中国 ISBN 中心）— 唱腔与伴奏核对，未引用
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Jingdong%20Dagu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ## 常被误会的地方
 
 常见误解是把京东大鼓当成京韵大鼓的别称，或以为它产自北京城。京东指北京以东的香河、宝坻一带，语音与唱腔都比京韵更土更直；京韵大鼓由木板大鼓改京音而成，两支同源而各走各路。京东大鼓的伴奏只有三弦，没有四胡，音色比京韵更单薄；听时先听字，字不清就失去一半。京东大鼓的书目多从鼓词与评书来，唱的是故事，不是抒情小诗。听的时候跟着人物走，别只等唱段，短段里也常有一个完整的小冲突。
+
+## 延伸核对
+
+《京东大鼓》音色参照可对照[[instrument:sanxian]]、[[instrument:shougu]]。条目附带的 3 条曲库参照（chinafolk-003293、chinafolk-003202、chinafolk-003397）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -73,4 +78,10 @@ Begin with Hebei Yang Bajie you chun, a Yang-family drum item, hearing how seven
 ## What is often mistaken
 
 Jingdong dagu is often taken for another name for jingyun dagu, or assumed to come from Beijing city. Jingdong means the Xianghe and Baodi belt east of Beijing; its speech and tunes are earthier and blunter. Jingyun dagu was wooden-board song refitted to Beijing pronunciation, the same root taking a different road.
+
+## Verification notes
+
+For Jingdong Dagu, timbre references include [[instrument:sanxian]], [[instrument:shougu]]. The 3 catalogue references (chinafolk-003293, chinafolk-003202, chinafolk-003397) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

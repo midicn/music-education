@@ -22,10 +22,20 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Beethoven".
   - Grove Music Online 的 Symphony 条目，用于核对第五与第六交响曲的创作与首演
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Beethoven%27s%20Fifth%20Premieres · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1808年12月22日，维也纳河畔剧院。 |
+| 发生了什么 | 《第五交响曲》以三短一长的动机开场，四个乐章从C小调的紧张走向C大调的胜利。 |
+| 改变了什么 | 交响曲不再只是宫廷或沙龙里的器乐，它成为作曲家向公众发言的形式。 |
+| 听这个转折 | 先听《第五交响曲》的开头，数清三短一长怎样从弱到强。 |
+
 ## 时间与地点
 
 1808年12月22日，维也纳河畔剧院。贝多芬租下剧院办个人音乐会，亲自演奏第四钢琴协奏曲，并指挥第五、第六交响曲和《合唱幻想曲》首演。演出超长，排练不足，剧院没有暖气。
@@ -49,9 +59,22 @@ updated: 2026-10-28
 ## 相关条目
 
 这条转折属于[[period:classical]]，连接[[glossary:symphony]]、[[glossary:motive]]与[[instrument:timpani]]。
+
+## 延伸核对
+
+《贝多芬第五首演》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:symphony]]、[[glossary:motive]]展开；音色参照可对照[[instrument:timpani]]。条目附带的 3 条曲库参照（pdmx-001129、pdmx-002093、pdmx-000717）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | 22 December 1808, Theater an der Wien. |
+| What happened | The Fifth opens with a three-short, one-long motive and moves from C minor to C major. |
+| What changed | The symphony was no longer instrumental music for court or salon. |
+| Listen for the turn | Begin with the Fifth's opening and count the three shorts and the long note. |
+
 ## Time and place
 
 22 December 1808, Theater an der Wien. Beethoven rented the hall for a benefit concert, played the Fourth Piano Concerto himself and conducted the premieres of the Fifth and Sixth Symphonies and the Choral Fantasy. Rehearsal was thin and the hall cold.
@@ -75,4 +98,10 @@ Begin with the Fifth's opening and count the three shorts and the long note. The
 ## Related entries
 
 This turn belongs to [[period:classical]] and connects [[glossary:symphony]], [[glossary:motive]] and [[instrument:timpani]].
+
+## Verification notes
+
+For Beethoven's Fifth Premieres, its time coordinate is [[period:classical]]; further reading centres on [[glossary:symphony]], [[glossary:motive]]; timbre references include [[instrument:timpani]]. The 3 catalogue references (pdmx-001129, pdmx-002093, pdmx-000717) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

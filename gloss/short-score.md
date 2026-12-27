@@ -16,7 +16,8 @@ links:
   - "[[glossary:vocal-score]]"
 sources:
   - 缩写总谱的形态与用途，参 The New Grove Dictionary of Music and Musicians, "Short score"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Short%20Score · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

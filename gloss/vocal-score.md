@@ -16,7 +16,8 @@ links:
   - "[[glossary:aria]]"
 sources:
   - 声乐谱的编制与用途，参 The New Grove Dictionary of Music and Musicians, "Vocal score"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Vocal%20Score · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

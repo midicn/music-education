@@ -21,7 +21,8 @@ instances:
 sources:
   - Colin McPhee, Music in Bali（Yale University Press, 1966），用于核对巴厘编制与调律
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Gamelan，用于交叉核对爪哇宫廷传统与年代
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Gamelan · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Vibraphone","synth":"metal","phrase":["C4","E4","G4","C5","G4","E4","C4","E4"],"label":"金属排琴的层叠","hint":"想象两层金属琴同时敲，一层慢一层快"}
 ```
+
+## 延伸核对
+
+《加美兰》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:ostinato]]展开；音色参照可对照[[instrument:gong]]。条目附带的 3 条曲库参照（atepp-000127、atepp-000161、giantmidi-007475）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ Gamelan is not a single style, since Java and Bali differ in line-up, tempo and 
 ```audiolab
 {"type":"instrument","gm":"Vibraphone","synth":"metal","phrase":["C4","E4","G4","C5","G4","E4","C4","E4"],"label":"金属排琴的层叠","hint":"想象两层金属琴同时敲，一层慢一层快"}
 ```
+
+## Verification notes
+
+For Gamelan, its time coordinate is [[period:modern]]; further reading centres on [[glossary:ostinato]]; timbre references include [[instrument:gong]]. The 3 catalogue references (atepp-000127, atepp-000161, giantmidi-007475) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

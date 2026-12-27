@@ -16,7 +16,8 @@ links:
   - "[[glossary:key]]"
 sources:
   - 罗马数字和声标记的级数与性质，参 The New Grove Dictionary of Music and Musicians, "Analysis"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Roman%20Numeral · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

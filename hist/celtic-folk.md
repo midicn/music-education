@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Ireland（Oxford University Press），用于核对爱尔兰传统音乐
   - Fintan Vallely, ed., The Companion to Irish Traditional Music, 2nd ed.（Cork University Press, 2011），用于核对舞曲型与装饰
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Celtic%20Folk · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D4","E4","F#4","G4","A4","B4","A4","G4","F#4","E4","D4","A3"],"label":"吉格舞曲的旋律","label_en":"A jig melody","hint":"听 6/8 的律动与句尾的装饰音","hint_en":"Hear the 6/8 lilt and the ornament at the phrase end"}
 ```
+
+## 延伸核对
+
+《凯尔特民谣》时间坐标落在[[period:traditional]]；延伸对照围绕[[glossary:mode]]展开；音色参照可对照[[instrument:violin]]、[[instrument:flute]]。条目附带的 4 条曲库参照（norbeck-000432、norbeck-000420、norbeck-000124、norbeck-001401）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Celtic is not one people's music, since it covers several regions and languages.
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D4","E4","F#4","G4","A4","B4","A4","G4","F#4","E4","D4","A3"],"label":"A jig melody","label_en":"A jig melody","hint":"Hear the 6/8 lilt and the ornament at the phrase end","hint_en":"Hear the 6/8 lilt and the ornament at the phrase end"}
 ```
+
+## Verification notes
+
+For Celtic Folk, its time coordinate is [[period:traditional]]; further reading centres on [[glossary:mode]]; timbre references include [[instrument:violin]], [[instrument:flute]]. The 4 catalogue references (norbeck-000432, norbeck-000420, norbeck-000124, norbeck-001401) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

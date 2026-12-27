@@ -23,7 +23,8 @@ instances:
 sources:
   - 莫什科夫斯基生平、布雷斯劳与柏林学习经历及作品编号，参 The New Grove Dictionary of Music and Musicians, "Moszkowski, Moritz"
   - 十九世纪钢琴练习曲与沙龙舞曲的背景，参通行莫什科夫斯基研究；实例 why 为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Moritz%20Moszkowski · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","B4","G4","E4","C4","D4","F4","A4","D5"],"label":"莫什科夫斯基的练习曲——一个动作，一句旋律","label_en":"Moszkowski's study: one motion, one melody","hint":"借钢琴近似，听上行琶音与回到主音的路。真正的 Op.72 每首锁定一种技巧，左手还要独立成句。","hint_en":"A piano stands in: hear the climbing arpeggio and the way back to the tonic. Each real Op.72 study locks onto one technique while the left hand keeps its own phrase."}
 ```
+
+## 延伸核对
+
+《莫什科夫斯基》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:etude]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-008351、giantmidi-008350、giantmidi-008376、giantmidi-008387）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Moszkowski founded no school, but he entered the teaching tradition deeply. Op.7
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","B4","G4","E4","C4","D4","F4","A4","D5"],"label":"Moszkowski's study: one motion, one melody","label_en":"Moszkowski's study: one motion, one melody","hint":"A piano stands in: hear the climbing arpeggio and the way back to the tonic. Each real Op.72 study locks onto one technique while the left hand keeps its own phrase.","hint_en":"A piano stands in: hear the climbing arpeggio and the way back to the tonic. Each real Op.72 study locks onto one technique while the left hand keeps its own phrase."}
 ```
+
+## Verification notes
+
+For Moritz Moszkowski, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:etude]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-008351, giantmidi-008350, giantmidi-008376, giantmidi-008387) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -16,7 +16,8 @@ links:
   - "[[glossary:fugue]]"
 sources:
   - 可转位对位的音程计算、常见转位与赋格用法，参 The New Grove Dictionary of Music and Musicians, "Invertible counterpoint"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Invertible%20Counterpoint · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

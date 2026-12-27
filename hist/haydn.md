@@ -23,7 +23,8 @@ instances:
 sources:
   - 海顿生平、埃斯特哈齐任职与体裁贡献，参 The New Grove Dictionary of Music and Musicians, "Haydn"
   - 舞曲与对舞作品 Hob.IX / Hob.XXXIc 的听点，参通行海顿研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Joseph%20Haydn · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","G4","D4","B3","G3"],"label":"海顿的句法：清楚、对称、带一点笑","label_en":"Haydn's phrasing: clear, symmetrical, with a smile","hint":"借钢琴近似：听乐句的对称与句尾的转折。海顿的幽默常藏在「早一点」或「晚一点」的终止里。","hint_en":"A piano stands in: listen to the symmetry of phrases and the turn at their ends. Haydn's humour often hides in a cadence that arrives early or late."}
 ```
+
+## 延伸核对
+
+《海顿》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:symphony]]、[[glossary:string-quartet]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-006889、giantmidi-006891、giantmidi-006893）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ Haydn established the four-movement frame of the Classical symphony and quartet,
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","G4","D4","B3","G3"],"label":"Haydn's phrasing: clear, symmetrical, with a smile","label_en":"Haydn's phrasing: clear, symmetrical, with a smile","hint":"A piano stands in: listen to the symmetry of phrases and the turn at their ends. Haydn's humour often hides in a cadence that arrives early or late.","hint_en":"A piano stands in: listen to the symmetry of phrases and the turn at their ends. Haydn's humour often hides in a cadence that arrives early or late."}
 ```
+
+## Verification notes
+
+For Joseph Haydn, its time coordinate is [[period:classical]]; further reading centres on [[glossary:symphony]], [[glossary:string-quartet]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-006889, giantmidi-006891, giantmidi-006893) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

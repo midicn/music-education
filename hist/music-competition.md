@@ -23,7 +23,8 @@ instances:
 sources:
   - Grove Music Online 的 Competitions 条目，用于核对华沙肖邦比赛与伊丽莎白王后比赛的起始
   - Harold C. Schonberg, The Great Pianists（Simon and Schuster），用于核对比赛与演奏生涯的关系
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Music%20Competition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ## 接着读
 
 这条转折属于 [[period:contemporary]]，演奏风格见 [[glossary:bravura]]，赛场上的主力乐器见 [[instrument:violin]]，职业训练的机构是音乐学院。
+
+## 延伸核对
+
+《音乐比赛》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:bravura]]展开；音色参照可对照[[instrument:violin]]。条目附带的 4 条曲库参照（pdmx-000775、pdmx-000770、atepp-001115、atepp-003113）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Begin with Tchaikovsky's Violin Concerto, its first-movement cadenza and final A
 ## Read next
 
 The turn belongs to [[period:contemporary]], with playing style at [[glossary:bravura]], the hall's main instrument at [[instrument:violin]], and professional training belonging to the conservatory.
+
+## Verification notes
+
+For The Music Competition, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:bravura]]; timbre references include [[instrument:violin]]. The 4 catalogue references (pdmx-000775, pdmx-000770, atepp-001115, atepp-003113) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

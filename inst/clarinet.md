@@ -30,9 +30,10 @@ sources:
   - 结构依通行制琴资料：全长约 66 厘米，分吹嘴、上节、下节、喇叭口四段，木质（或树脂）圆柱管，单片芦竹簧绑在吹嘴上
   - 「单簧管为降 B 调移调乐器，记谱比实音高大二度」依通行配器资料
   - 「音域记谱 E3–C7（实音 D3–B♭6）」依通行配器资料
-  - 「圆柱管只产生奇次泛音、超吹得十二度，因此单簧管拥有三个性格差异明显的音区」依管乐器声学
+  - https://www.acs.psu.edu/drussell/Demos.html · 「圆柱管只产生奇次泛音、超吹得十二度，因此单簧管拥有三个性格差异明显的音区」依管乐器声学
   - 「现代单簧管键系分成法式 Böhm 体系与德式 Oehler 体系两支」依乐器史
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Clarinet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -198,6 +199,16 @@ updated: 2026-11-02
 - 单簧与双簧描述簧片结构，圆柱与圆锥描述管形；两种分类轴应分别辨认。
 - 泛音键、指法与气流配合改变音区；真实频谱不等于理想管模型。
 - 低音单簧管比常用降 B 单簧管低一个八度，记谱比实音高大九度。
+
+## 练习与入门
+
+单簧管是「换音区是最大一道坎」的木管——哨片振动发声，入门核心是「口型 + 跨过 B♭4 连接处」，超吹与滑音是招牌。
+
+1. **口型与哨片。** 单簧管哨片绑在硬质吹嘴上，含嘴要深、嘴角收紧、下唇垫在哨片下方。口型太松音发虚、太紧音发硬。初学先练中音区长音，找到稳定口型。
+2. **换音区（the break）是必修课。** 跨过 B♭4 附近的连接处时，手指、气压、口型要同时调整——这是所有单簧管学习者的最大一道坎。初学先练低中音区（不跨 break），稳定后再练跨音区音阶。
+3. **气息支撑与超吹。** 单簧管耗气适中但气压要求高，气息不足音就虚。高音区靠超吹（十二度键与口型把中音区推到高音区），要在中音区稳后才练。
+4. **常见误区**：① 用牙咬吹嘴控制音高——音高靠口型松紧与气息，咬嘴只会伤唇且音不准；② 一上来就练跨音区——break 是最大坎，要先练稳低中音区；③ 忽视哨片——哨片太硬或太软都会让口型事倍功半，初选中硬哨片起步。
+5. **自测标准**：中音区长音口型稳定、音不抖；低中音区音阶能吹匀；含嘴位置稳定不靠牙。达到这三条，就可以练跨音区音阶与简单单簧管曲了。
 
 
 ## 下一步
@@ -380,6 +391,29 @@ range. Those four make it both the easiest woodwind to start and the most versat
 - Reed count and bore shape are separate classification axes.
 - Register keys, fingering and airflow work together; a real spectrum is not identical to an ideal pipe model.
 - The bass clarinet sounds an octave below the usual B♭ clarinet and is written a major ninth above sounding pitch.
+
+## Practice and getting started
+
+The clarinet is a woodwind where "the register break is the biggest hurdle" — the reed vibrates to sound, and
+the beginner's core is "embouchure plus crossing the break near B♭4", with overblowing and smears as the
+signature.
+
+1. **Embouchure and reed.** The clarinet reed is tied to a hard mouthpiece; take a deep mouthful, draw the
+   corners in, and tuck the lower lip under the reed. Too loose and the tone is airy, too tight and it is hard.
+   Drill middle-register long tones first to find a stable embouchure.
+2. **The break is a required course.** Crossing the junction near B♭4 requires fingers, air pressure and
+   embouchure to adjust together — the biggest hurdle for every clarinet student. Drill the low and middle
+   registers first (without crossing the break), then scales across it once steady.
+3. **Breath support and overblowing.** The clarinet's air demand is moderate but pressure is high; thin breath
+   makes the tone airy. The high register comes from overblowing (twelfth key plus embouchure pushing the
+   middle up), and waits until the middle is steady.
+4. **Common pitfalls**: (1) biting the mouthpiece to control pitch — pitch comes from embouchure tension and
+   breath, and biting only hurts the lips and misses the note; (2) jumping to the break at once — it is the
+   biggest hurdle, so steady the low and middle registers first; (3) ignoring the reed — too hard or too soft
+   and the embouchure works at half value; start on a medium reed.
+5. **Self-check**: stable embouchure on middle-register long tones with no wobble; even scales in the low and
+   middle registers; a steady mouthpiece position that does not rely on the teeth. Meet these three and you can
+   drill break-crossing scales and simple clarinet pieces.
 
 
 ## Next

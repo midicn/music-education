@@ -19,11 +19,12 @@ links:
 sources:
   - 贝多芬生平、三个创作时期与作品，参 The New Grove Dictionary of Music and Musicians, "Beethoven"
   - 钢琴作品 Op. 51 与 Op. 120 的听点，参通行贝多芬研究；实例 why 为本站听辨提示
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Beethoven · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 instances:
   - atepp-003117 | 《C 大调回旋曲》Op. 51 No. 1——早期贝多芬的优雅与机智，句法仍然古典，但重音与转折已经开始「不听话」（C1 · CC-BY-4.0）
   - atepp-003119 | 《G 大调回旋曲》Op. 51 No. 2——更歌唱、更流动，听主题每次回来时怎样被装饰与改写（C1 · CC-BY-4.0）
   - atepp-003121 | 《迪亚贝利变奏曲》Op. 120 的主题与第一变奏——晚期贝多芬把一首小圆舞曲拆成三十三次变形，听「同一个材料能走多远」（C1 · CC-BY-4.0）
-updated: 2026-10-28
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","C4","C4","E4","G4","C5","G4","E4"],"label":"贝多芬的动机：四个音能长成什么","label_en":"Beethoven's motive: what four notes can become","hint":"借钢琴近似：听短动机的重复与变形。贝多芬常从一个极短的音型长出一整段音乐，注意它每次回来时的差别。","hint_en":"A piano stands in: listen to the repetition and transformation of a short motive. Beethoven often grows a whole passage from a tiny figure — hear how it differs each time it returns."}
 ```
+
+## 延伸核对
+
+《贝多芬》时间坐标落在[[period:classical]]、[[period:romantic]]；延伸对照围绕[[glossary:sonata-form]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-003117、atepp-003119、atepp-003121）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ After Beethoven, composers could live by their works and express themselves thro
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","C4","C4","E4","G4","C5","G4","E4"],"label":"Beethoven's motive: what four notes can become","label_en":"Beethoven's motive: what four notes can become","hint":"A piano stands in: listen to the repetition and transformation of a short motive. Beethoven often grows a whole passage from a tiny figure — hear how it differs each time it returns.","hint_en":"A piano stands in: listen to the repetition and transformation of a short motive. Beethoven often grows a whole passage from a tiny figure — hear how it differs each time it returns."}
 ```
+
+## Verification notes
+
+For Beethoven, its time coordinate is [[period:classical]], [[period:romantic]]; further reading centres on [[glossary:sonata-form]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-003117, atepp-003119, atepp-003121) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -16,7 +16,8 @@ links:
   - "[[glossary:chromatic-mediant]]"
 sources:
   - 借用和弦与调式交替的关系，参 The New Grove Dictionary of Music and Musicians, "Modal mixture"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Borrowed%20Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

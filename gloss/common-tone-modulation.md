@@ -16,7 +16,8 @@ links:
   - "[[glossary:enharmonic-modulation]]"
 sources:
   - 共同音转调的手法与边界，参 The New Grove Dictionary of Music and Musicians, "Modulation"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Common-Tone%20Modulation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

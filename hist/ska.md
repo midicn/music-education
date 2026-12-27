@@ -22,11 +22,21 @@ instances:
 sources:
   - Steve Barrow and Peter Dalton, The Rough Guide to Reggae（Rough Guides, 2004），用于核对金斯敦录音室与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Ska，用于交叉核对风格特征
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ska · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 斯卡把牙买加舞曲的切分吉他、行走贝斯与铜管合奏结合起来，1960 年代初在金斯敦成形。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 年代与地点 | 1962 年牙买加独立前后，金斯敦的音响系统与录音室把美国节奏布鲁斯加速，加上本地民谣与铜管，形成斯卡。 |
+| 听辨特征 | 吉他以反拍上扫为主，每拍的后半拍短促一挑，形成常说的 skank。 |
+| 代表人物 | Skatalites 的 Don Drummond 与 Tommy McCook 定义了器乐编制，Prince Buster 把叙事与幽默带进录音。 |
+| 前后脉络 | 上承牙买加 mento、美国节奏布鲁斯与爵士铜管，下接 rocksteady、雷鬼、2 Tone 与 1990 年代的第三波斯卡。 |
 
 ## 年代与地点
 1962 年牙买加独立前后，金斯敦的音响系统与录音室把美国节奏布鲁斯加速，加上本地民谣与铜管，形成斯卡。Coxsone Dodd 的 Studio One 与 Duke Reid 的 Treasure Isle 是主要录音室，Skatalites 是核心伴奏乐队，Prince Buster 与 Desmond Dekker 留下早期经典。1960 年代末速度放慢，先演化为 rocksteady，再演化为雷鬼。1979 年，考文垂的 Jerry Dammers 成立 2 Tone 厂牌，把斯卡与朋克能量结合。
@@ -45,10 +55,23 @@ Skatalites 的 Don Drummond 与 Tommy McCook 定义了器乐编制，Prince Bust
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":140,"cycles":4,"label":"反拍上的短挑","label_en":"A short chop on the offbeat","hint":"把重音放在每两个八分音符的后一个，就是吉他的反拍","hint_en":"Accent the second of every two eighths and you have the guitar's offbeat"}
 ```
+
+## 延伸核对
+
+《斯卡》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:trumpet]]、[[instrument:electric-guitar]]。条目附带的 3 条曲库参照（groove-000662、groove-000663、groove-000193）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 Ska joined the syncopated guitar, walking bass and horn sections of Jamaican dance music, taking shape in Kingston in the early 1960s.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Era and place | Around Jamaican independence in 1962, Kingston sound systems and studios sped up American rhythm and blues and added local folk material and horns, producing ska. |
+| What you hear | Guitar chops upward on the offbeats, a short stroke after every beat, the pattern usually called the skank. |
+| Key figures | Don Drummond and Tommy McCook of the Skatalites defined the instrumental line-up, and Prince Buster brought storytelling and humour into the studio. |
+| Lines before and after | Jamaican mento, American rhythm and blues and jazz horns feed in; rocksteady, reggae, 2 Tone and the 1990s third wave come out. |
 
 ## Era and place
 Around Jamaican independence in 1962, Kingston sound systems and studios sped up American rhythm and blues and added local folk material and horns, producing ska. Coxsone Dodd's Studio One and Duke Reid's Treasure Isle were the main rooms, the Skatalites the core backing band, and Prince Buster and Desmond Dekker left early classics. In the late 1960s the tempo slowed into rocksteady and reggae. In 1979 Jerry Dammers in Coventry founded the 2 Tone label, joining ska to punk energy.
@@ -67,4 +90,10 @@ The common claim is that ska is a kind of reggae. Chronologically it comes first
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":140,"cycles":4,"label":"A short chop on the offbeat","hint":"Accent the second of every two eighths and you have the guitar's offbeat"}
 ```
+
+## Verification notes
+
+For Ska, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:trumpet]], [[instrument:electric-guitar]]. The 3 catalogue references (groove-000662, groove-000663, groove-000193) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

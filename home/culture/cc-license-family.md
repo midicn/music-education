@@ -20,7 +20,8 @@ instances:
 sources:
   -  CC 许可家族的通识介绍（条款以知识共享组织官方文本为准），不构成法律意见
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Creative%20Commons%20Family%20%E2%80%94%20How%20to%20Read%20the%20Six%20Combinations · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

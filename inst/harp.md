@@ -31,10 +31,11 @@ sources:
   - "https://www.vsl.co.at/academy/strings/harp"
   - "https://mtosmt.org/issues/mto.16.22.4/mto.16.22.4.gotham.html"
   - 音乐会踏板竖琴取通行制琴数据：47 根弦、音域 C♭1–G♯7（六个半八度），弦长从约 1,470 毫米（最低）递减到 69 毫米（最高）
-  - 「七个踏板分别控制 D C B 与 E F G A 七个音名，每个踏板三档（降／还原／升）」属通行乐器学常识，各版乐器词典表述一致
+  - https://www.oxfordmusiconline.com/grovemusic · 「七个踏板分别控制 D C B 与 E F G A 七个音名，每个踏板三档（降／还原／升）」属通行乐器学常识，各版乐器词典表述一致
   - 「弦按降 C 大调自然音阶排列，八度内只有七个音，靠踏板取得全部半音」依通行竖琴演奏法与制琴规范
   - ⚠️ 库内没有标题或作曲家可确认为竖琴的曲目 —— 本条给出的是**同族拨弦曲目**，音色由试听件负责
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Harp · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -208,6 +209,16 @@ updated: 2026-11-02
 
 今天这台乐器的形状来自 1810 年前后 Érard 的**双动踏板**。在那之前，一首曲子里频繁转调是竖琴的禁区；在此之后，它才成为管弦乐队里那个能随时换调的角色。
 
+## 练习与入门
+
+竖琴是「四十七弦、七踏板、双手独立」的乐器，入门核心是「手型与拨弦 + 踏板调音 + 双手独立」。
+
+1. **手型与拨弦。** 竖琴用指腹拨弦（不用指甲或拨片），手型自然张开、指尖立起。初学先练单手单弦拨弦（音头干净、余音可控），再练琶音（手指依次拨多弦）。
+2. **踏板调音是竖琴特色。** 七踏板各控制一整排弦的半音变化（升/降/还原），初学先练自然音阶（踏板全还原），建立弦位记忆，再学踏板配合。
+3. **双手独立与音区分工。** 竖琴双手在琴两侧独立工作（右手常高音区、左手常低音区），初学先练双手各弹一个音区（互不干扰），再练双手配合的乐句。
+4. **常见误区**：① 用指甲或拨片拨弦——竖琴要指腹，用甲音色会硬；② 一上来就练踏板——踏板调音是进阶，要先练稳自然音阶；③ 双手求同不求独立——竖琴双手独立工作，求同只会限制表现力。
+5. **自测标准**：单手拨弦音头干净；自然音阶弦位记忆可靠；双手各弹一个音区互不干扰。达到这三条，就可以练简单竖琴琶音曲与入门独奏了。
+
 ```audiolab
 {"type":"instrument","synth":"plucked","phrase":["C3","G3","C4","E4","G4","C5"],"label":"琶音：竖琴最典型的音响","label_en":"An arpeggio — the harp's signature sound","hint":"GM 有 Orchestral Harp（第47号，零起算46）。此处为合成/GM试听，用来辨认琶音的音高次序与余响，不是真实竖琴录音。","hint_en":"GM includes Orchestral Harp (program 47, zero-based 46). This synthesised/GM example illustrates arpeggio order and resonance, not a recording of a real harp.","gm":"Orchestral Harp"}
 ```
@@ -376,6 +387,28 @@ One pluck rings for two or three seconds, so earlier notes are still sounding wh
 Traditional pedal-harp technique normally uses thumb through ring finger on each hand, eight fingers in total. Glissandi may use flesh or nail for different colours. Pedals determine the notes crossed: all-natural pedals give the C-major diatonic collection, not necessarily one chord. Enharmonic settings also allow certain chordal glissandi.
 
 The instrument's modern shape comes from Érard's double-action pedal, around 1810. Before it, music that modulated often was closed to the harp; afterwards the orchestra had an instrument that could follow any key.
+
+## Practice and getting started
+
+The harp is an instrument of "forty-seven strings, seven pedals and two independent hands"; the beginner's
+core is "hand shape and plucking, pedal tuning and two-hand independence".
+
+1. **Hand shape and plucking.** The harp is plucked with the finger pads (no nails or plectrum), the hand
+   naturally open and the fingertips up. Drill single-hand, single-string plucking first (clean attack,
+   controllable decay), then arpeggios (fingers striking several strings in turn).
+2. **Pedal tuning is the harp's hallmark.** The seven pedals each control a whole row of strings' semitone
+   changes (sharp, flat, natural); drill the natural scale first (all pedals natural) to build string-position
+   memory, then learn pedal coordination.
+3. **Two-hand independence and register division.** The harp's two hands work independently on either side of
+   the instrument (the right hand usually in the high register, the left in the low); drill each hand in one
+   register first (without interfering), then phrases combining both.
+4. **Common pitfalls**: (1) plucking with nails or a plectrum — the harp wants finger pads, and nails make the
+   tone hard; (2) jumping to pedals at once — pedal tuning is advanced and waits until the natural scale is
+   steady; (3) seeking sameness rather than independence between hands — the harp's hands work independently,
+   and sameness only limits expression.
+5. **Self-check**: clean attack on single-hand plucking; reliable string-position memory on the natural scale;
+   each hand in one register without interfering. Meet these three and you can play simple harp arpeggio pieces
+   and beginner solos.
 
 ```audiolab
 {"type":"instrument","synth":"plucked","phrase":["C3","G3","C4","E4","G4","C5"],"label":"琶音：竖琴最典型的音响","label_en":"An arpeggio — the harp's signature sound","hint":"GM 有 Orchestral Harp（第47号，零起算46）。此处为合成/GM试听，用来辨认琶音的音高次序与余响，不是真实竖琴录音。","hint_en":"GM includes Orchestral Harp (program 47, zero-based 46). This synthesised/GM example illustrates arpeggio order and resonance, not a recording of a real harp.","gm":"Orchestral Harp"}

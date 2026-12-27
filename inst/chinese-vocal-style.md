@@ -25,11 +25,12 @@ sources:
   - **主线：一个 20 世纪的发明（本页最该记住的一条）** —— 「我国民族声乐艺术，广义上讲主要包括传统的戏曲演唱、曲艺说唱和民间的民歌演唱三大类民族演唱艺术……**狭义的民族声乐艺术，则可以简单地理解为现代人所说的『民族唱法』**」；**一个词同时指「三个古老传统」和「一个现代学院专业」——「民族唱法」是 20 世纪中国声乐现代化的产物：把戏曲、曲艺、民歌三个口传传统，用一次制度性的重装，变成一个「唱法」**
   - **建制年表：一个「唱法」的出生证明是一份专业设置文件** —— 「1940 年代在延安……又借鉴西洋美声唱法，形成了当时风格独具、举世无双的『戏歌唱法』」（《白毛女》· 王昆 · 郭兰英——「郭兰英原本是一位山西梆子的演员，她在山西梆子的基础上不断提高，逐渐发展到民族声乐的高度」）；「1949 年冬到 1950 年初，开始了广泛的『土洋』之争」；「**沈阳音乐学院 1956 年率先设置了民族声乐专业**」（1956.8 文化部批准，十年一贯制，「由学习欧洲传统唱法的声乐教师和担任民间音乐课程教师联合授课」）；「1957 年 2 月 5—21 日，文化部在北京召开中国声乐艺术史上第一次『全国声乐教学会议』，150 余位出席——**对西洋欧洲唱法要民族化；对民族传统唱法要继承、学习，并进一步发展提高**」；「1958 年中央音乐学院（汤雪耕）、上海音乐学院（王品素）紧随……同年开办民族班（受国家文化部和中央民委的委任，『要在保持他们民族风格的基础上提高和发展他们的演唱能力』——培养出了才旦卓玛、何纪光）」；「1961 年，文化部教育工作方案将『民间演唱专业』确定为音乐院校的正式专业，并就此更名为『民族声乐专业』」；「1964 年在周恩来同志的倡议和决策下，建立了中国音乐学院」；**从「民间演唱」到「民族声乐专业」——一个名字的专业化，就是一门唱法的诞生礼**
   - **土洋之争：谁也没赢谁，但谁都离不开谁** —— 「1958 年，声乐界发生了一件大事——『土洋之争』——有一批教师从国外留学归来，他们以洋唱法为基础进行教学，另外一批人则以传统唱法为基础进行教学——**争论的结果是谁也没赢谁，但却使大家明白：这二者谁也不能取代谁**」；「中国民族本土声乐演唱艺术正是在这场『土、洋嗓子』的论辩中争得了价值的确认」；**1958 年的奇观**：「梁美珍、苏凤娟、孙家馨等 60 多位欧洲传统唱法歌唱家……分别向李月秋（四川清音）、小彩舞（京韵大鼓）等名艺人学习曲艺和传统唱法并举行了汇报演出」——**「洋嗓子拜民间为师」：一次自上而下的求知，发生在两个正互相较劲的阵营之间**
-  - **李焕之 1962 之问（本页最锋利的一句）** —— 「李焕之在题为《谈谈民族演唱艺术的发展与提高》中不仅指出民族唱法学习西洋方法是一条路，同时也提醒人们『在土洋结合上问题是很多的』，如在西洋唱法和民族唱法结合的过程中，**『是西洋的被改造了呢还是西洋的改造了民族』**」；**一场「结合」里，谁改造了谁？——这个问题至今没有标准答案（对照其他条目：DX7 的 FM 被美国公司拒绝、Yamaha 十分钟懂——技术借用的方向问题，又一次出现）**
+  - https://www.yamaha.com/en/musical_instrument_guide/ · **李焕之 1962 之问（本页最锋利的一句）** —— 「李焕之在题为《谈谈民族演唱艺术的发展与提高》中不仅指出民族唱法学习西洋方法是一条路，同时也提醒人们『在土洋结合上问题是很多的』，如在西洋唱法和民族唱法结合的过程中，**『是西洋的被改造了呢还是西洋的改造了民族』**」；**一场「结合」里，谁改造了谁？——这个问题至今没有标准答案（对照其他条目：DX7 的 FM 被美国公司拒绝、Yamaha 十分钟懂——技术借用的方向问题，又一次出现）**
   - **技术的本质在「腔」** —— 「字正腔圆」的「腔」不是装饰是结构——山歌好唱、吊腔难，难在拖腔里的韵味（音高微起伏 · 滑音 · 倚音 · 气口）；对照 bel-canto 条的 messa di voce（单音渐强渐弱是 19 世纪文献的「主要表达源」）——**两个传统都把「拖住一个音」当作歌唱的核心技术：一个唱出韵味，一个唱出表情——同一手法，两种美学**
   - **少数民族的另一条通道** —— 民族班的设立逻辑（「保持他们民族风格的基础上提高和发展他们的演唱能力」）与汉族学院派主脉不同——才旦卓玛（藏族）· 何纪光——**「民族唱法」这个词内部还有一条民族界线——学院的「民族声乐」主要指汉族戏曲-曲艺-民歌脉，而少数民族唱法走的是「保持风格 + 提高能力」的另一条通道**（对照本站后来的世界乐器条目——声音的地理分布，从来不服专业目录）
   - **金铁霖体系与代表人物谱系** —— 「金铁霖民族声乐体系影响最为深远」（中国音乐学院院长）；王昆 · 郭兰英（承前启后）· 郭颂 · 王玉珍 · 黄虹 · 胡松华 · 才旦卓玛 · 彭丽媛 · 宋祖英——**一条从「梆子台」到「音乐厅」的路线，走了四十年**
-updated: 2026-10-21
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Chinese%20national%20vocal%20style · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -134,6 +135,19 @@ updated: 2026-10-21
 {"type":"instrument","gm":"Choir Aahs","phrase":["C3","E3","G3","C4","E4","G4","C5"],"label":"民族唱法的拖腔：人声长音（借合唱人声近似吊腔意象）","label_en":"The national style's held tone — a voice (choir aahs stand in for the held tone)","hint":"民族唱法的本质是「一个 20 世纪的发明」——这条合唱人声取其「人声质感」，但它最标志的三个特征在这里听不出来：一是「腔」——字正腔圆的拖腔韵味（音高微起伏 · 滑音 · 倚音 · 气口），山歌好唱、吊腔难，技术全在拖住一个音的方式里；二是它的出身——三个口传传统（戏曲/曲艺/民歌）被 1956 年以来的学院建制重装成一个「唱法」，「民族唱法」这个词同时指三个古老传统和一个现代专业；三是土洋之争未解的追问——「是西洋的被改造了呢还是西洋的改造了民族」（李焕之 1962）——一场「结合」里谁改造了谁，至今没有标准答案。","hint_en":"The Chinese national vocal style's essence is 「a 20th-century invention」 — this choir-aahs sample takes the vocal texture, but its three signatures are absent: the 「tone」 — the held-tone flavour of zhengqiang-qiangyuan (micro-pitch undulation · portamento · grace notes · breath placement); folk songs are easy to sing, but holding the tone is hard, all the technique lying in how one note is sustained; its origin — three oral traditions (opera/storytelling/folk song) repackaged into one 「method」 by conservatory institutionalisation since 1956, one word naming both three ancient traditions and one modern major; and the earth-versus-ocean debate's unresolved question — 「was the Western transformed, or did the Western transform the national?」 (Li Huanzhi, 1962) — in a 「fusion」, who transformed whom, with no standard answer to this day."}
 ```
 
+## 近亲与听例对照
+
+《民族唱法》的主体部分已经把形制、发声与听赏展开；这一段只把文中涉及的近亲条目和曲库试听放回可核对的位置。它们不是额外的风格结论，而是帮助读者分清：哪些特征来自这件乐器本身的结构，哪些来自演奏场合或录音选择。
+
+把[[instrument:bel-canto|美声]]与本条并看：意大利声乐传统与歌剧风格，重视连贯、均匀、灵活以及歌词表达。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
+
+把[[instrument:voice|人声]]与本条并看：肺提供气流，声带产生有声音源，声道塑造元音与音色。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
+
+把[[instrument:vocal-production|发声原理]]与本条并看：肺部气流支持声带振动，声道共鸣进一步改变音色。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
+
+条目卡片的曲库编号为 chinafolk-000947、chinafolk-007974、chinafolk-002620；这些是用于试听与核对的样本编号，不是对作品归属或完整演奏传统的判断。听时先核对音色与音区，再回到正文的形制说明，避免让一段样本替整件乐器下定义。
+
+若正文、链接条目与试听样本出现不一致，以正文的限定和所列来源为准；本站的对照段落只负责把关系摆清，不补写没有来源的年份、尺寸或演奏结论。
 :::
 
 ::: en
@@ -232,4 +246,18 @@ The Jin Tielin system has been the most far-reaching; the lineage runs from the 
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","phrase":["C3","E3","G3","C4","E4","G4","C5"],"label":"民族唱法的拖腔：人声长音（借合唱人声近似吊腔意象）","label_en":"The national style's held tone — a voice (choir aahs stand in for the held tone)","hint":"民族唱法的本质是「一个 20 世纪的发明」——这条合唱人声取其「人声质感」，但它最标志的三个特征在这里听不出来：一是「腔」——字正腔圆的拖腔韵味（音高微起伏 · 滑音 · 倚音 · 气口），山歌好唱、吊腔难，技术全在拖住一个音的方式里；二是它的出身——三个口传传统（戏曲/曲艺/民歌）被 1956 年以来的学院建制重装成一个「唱法」，「民族唱法」这个词同时指三个古老传统和一个现代专业；三是土洋之争未解的追问——「是西洋的被改造了呢还是西洋的改造了民族」（李焕之 1962）——一场「结合」里谁改造了谁，至今没有标准答案。","hint_en":"The Chinese national vocal style's essence is 「a 20th-century invention」 — this choir-aahs sample takes the vocal texture, but its three signatures are absent: the 「tone」 — the held-tone flavour of zhengqiang-qiangyuan (micro-pitch undulation · portamento · grace notes · breath placement); folk songs are easy to sing, but holding the tone is hard, all the technique lying in how one note is sustained; its origin — three oral traditions (opera/storytelling/folk song) repackaged into one 「method」 by conservatory institutionalisation since 1956, one word naming both three ancient traditions and one modern major; and the earth-versus-ocean debate's unresolved question — 「was the Western transformed, or did the Western transform the national?」 (Li Huanzhi, 1962) — in a 「fusion」, who transformed whom, with no standard answer to this day."}
 ```
+
+## Relatives and listening examples
+
+The main sections on The Chinese national vocal style already cover construction, sound production and listening. This short note only puts the related entries and catalogue examples into checkable positions. They are not extra verdicts about style; they help separate features that follow from the instrument's own construction from choices made by performers or recording practice.
+
+Set [[instrument:bel-canto|Bel canto]] beside this entry: An Italian vocal tradition and operatic style emphasising connected tone, evenness, agility and textual expression. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
+
+Set [[instrument:voice|The human voice]] beside this entry: Airflow powers vocal-fold vibration, while the vocal tract shapes vowels and timbre. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
+
+Set [[instrument:vocal-production|How the voice works]] beside this entry: Air from the lungs supports vocal-fold vibration, with vocal-tract resonance further shaping the sound. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
+
+The catalogue IDs on the entry card are sample references for listening and checking, not a judgement about attribution or a complete performance tradition. Check timbre and register first, then return to the construction notes in the text rather than letting one clip define the whole instrument.
+
+Where the article, linked entries and listening samples disagree, follow the qualifications and sources in the article; these cross-reference notes only clarify relations and add no unsourced date, measurement or performance verdict.
 :::

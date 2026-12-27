@@ -23,7 +23,8 @@ instances:
 sources:
   - 弗兰克生平、圣克洛蒂尔德教堂职位与巴黎音乐学院教职，参 The New Grove Dictionary of Music and Musicians, "Franck, César"
   - 循环形式与法国后期浪漫主义的背景，参通行弗兰克研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=C%C3%A9sar%20Franck · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["F3","A3","C4","F4","E4","C4","A3","F3"],"label":"弗兰克：一句主题的回归","label_en":"Franck: one theme coming back","hint":"借钢琴近似：听同一句旋律先轻后重地回来，和声在第二次变得更暖。真正的作品里，它还要经过赋格与变奏的考验。","hint_en":"A piano stands in: hear the same phrase return, first quietly then with weight, its harmony warmer the second time. In the real work it must also pass through fugue and variation."}
 ```
+
+## 延伸核对
+
+《弗兰克》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:fugue]]、[[glossary:sonata]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（giantmidi-002420、giantmidi-002419、giantmidi-002421、giantmidi-002414）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ Franck's class became the organising core of French music; d'Indy and Chausson t
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["F3","A3","C4","F4","E4","C4","A3","F3"],"label":"Franck: one theme coming back","label_en":"Franck: one theme coming back","hint":"A piano stands in: hear the same phrase return, first quietly then with weight, its harmony warmer the second time. In the real work it must also pass through fugue and variation.","hint_en":"A piano stands in: hear the same phrase return, first quietly then with weight, its harmony warmer the second time. In the real work it must also pass through fugue and variation."}
 ```
+
+## Verification notes
+
+For César Franck, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:fugue]], [[glossary:sonata]]; timbre references include [[instrument:organ]]. The 4 catalogue references (giantmidi-002420, giantmidi-002419, giantmidi-002421, giantmidi-002414) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

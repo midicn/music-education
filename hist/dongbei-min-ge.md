@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Northeast%20Folk%20Songs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["G4","A4","C5","A4","G4","E4","D4","G4"],"label":"东北小调的俏皮句尾（二胡近似）","label_en":"Brisk cadence of a northeast xiaodiao (erhu approximation)","hint":"听短句的顿挫与句尾的上挑，再想板胡、唢呐怎样加花。二胡给不出二人转的扇子与舞蹈。","hint_en":"Hear the short phrases and the lift at the close, then imagine the banhu and suona ornamenting. An erhu cannot give the fans and dance of errenzhuan."}
 ```
+
+## 延伸核对
+
+《东北民歌》延伸对照围绕[[glossary:qupai]]、[[glossary:banshi]]展开；音色参照可对照[[instrument:erhu]]。条目附带的 3 条曲库参照（essen-000441、essen-000439、essen-000442）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Northeast folk song is often equated with errenzhuan. Errenzhuan is a mixed narr
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["G4","A4","C5","A4","G4","E4","D4","G4"],"label":"Brisk cadence of a northeast xiaodiao (erhu approximation)","label_en":"Brisk cadence of a northeast xiaodiao (erhu approximation)","hint":"Hear the short phrases and the lift at the close, then imagine the banhu and suona ornamenting. An erhu cannot give the fans and dance of errenzhuan.","hint_en":"Hear the short phrases and the lift at the close, then imagine the banhu and suona ornamenting. An erhu cannot give the fans and dance of errenzhuan."}
 ```
+
+## Verification notes
+
+For Northeast Folk Songs, further reading centres on [[glossary:qupai]], [[glossary:banshi]]; timbre references include [[instrument:erhu]]. The 3 catalogue references (essen-000441, essen-000439, essen-000442) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

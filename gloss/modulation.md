@@ -17,7 +17,8 @@ links:
   - "[[glossary:key]]"
 sources:
   - 转调的定义、共同和弦与调性到达，参 The New Grove Dictionary of Music and Musicians, "Modulation"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Modulation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

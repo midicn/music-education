@@ -15,10 +15,15 @@ links:
   - "[[glossary:suyue]]"
 sources:
   - 山歌作为民歌体裁的特征、与号子、小调的分野及各地歌种，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Shange%20%28Mountain%20Songs%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+**30 秒版：** 在山野田间唱的歌，节奏自由、音调高亢，多即兴。
+
+**常见误解：** 山歌不等于小调：山歌多在户外劳作或抒情场合演唱，节奏自由、音区高亢；小调更规整、叙事性更强。
+
 **山歌** 是中国**民歌**的一大体裁，与号子、小调并列：人在山野、田间或牧场上歌唱，音调高亢、节奏自由、常即兴编词。它偏向抒情与传情，而不是统一步伐或娱乐表演。
 
 各地山歌差别很大：陕北**信天游**、甘青**花儿**、内蒙古爬山调、客家山歌，各有腔调与句法。山歌是民歌体裁，不是乐种，也不是剧种；它没有固定的节拍框架，同一首歌每次唱都可能不一样。
@@ -27,6 +32,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** Open-air songs with free rhythm, high tessitura and improvised verses.
+
+**Common confusion:** Shange are not xiaodiao: mountain songs are often outdoor, freely paced and high-ranged, while xiaodiao are more regular and narrative.
+
 **Shange** is a major **folk-song genre**, alongside work songs and xiaodiao: sung in the hills, fields, pastures or on the road, with high tessitura, free rhythm and improvised words, and long trailing phrases. It voices the life in front of the singer and the feeling inside, leaning toward lyricism and courtship rather than coordinating labour or entertaining an audience.
 
 Regional forms differ widely: **xintianyou** in northern Shaanxi, **hua'er** in Gansu and Qinghai, pashandiao in Inner Mongolia, and Hakka mountain songs, each with its own tunes and phrasing. Shange is a folk-song genre, not an instrumental genre or an opera genre; it has no fixed metrical frame, and the same song may differ at every singing. What a field record should preserve is often not the "correct notes" but the free breath.

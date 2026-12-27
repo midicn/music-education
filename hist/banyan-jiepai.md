@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 板式术语核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Banyan%20and%20Metre · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q","bpm":66,"cycles":4,"label":"一板三眼的板点","label_en":"One ban and three yan","hint":"第一拍是板，后三拍是眼，跟着点击数四拍。","hint_en":"The first beat is ban, the next three are yan; count four with the clicks."}
 ```
+
+## 延伸核对
+
+《板眼与节拍》延伸对照围绕[[glossary:banshi]]、[[glossary:sanban]]、[[glossary:banqiangti]]展开；音色参照可对照[[instrument:bangu]]。条目附带的 3 条曲库参照（essen-009701、essen-000005、essen-000004）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ A common mistake is to equate banyan with Western bars. Banyan stretches elastic
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q","bpm":66,"cycles":4,"label":"One ban and three yan","label_en":"One ban and three yan","hint":"The first beat is ban, the next three are yan; count four with the clicks.","hint_en":"The first beat is ban, the next three are yan; count four with the clicks."}
 ```
+
+## Verification notes
+
+For Banyan and Metre, further reading centres on [[glossary:banshi]], [[glossary:sanban]], [[glossary:banqiangti]]; timbre references include [[instrument:bangu]]. The 3 catalogue references (essen-009701, essen-000005, essen-000004) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

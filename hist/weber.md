@@ -21,7 +21,8 @@ instances:
 sources:
   - 韦伯生平、德累斯顿歌剧院职位与作品编号，参 The New Grove Dictionary of Music and Musicians, "Weber, Carl Maria von"
   - 《魔弹射手》与德国浪漫主义歌剧的背景，参通行韦伯研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Carl%20Maria%20von%20Weber · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Clarinet","synth":"reed","phrase":["C4","E4","G4","A4","G4","E4","D4","C4"],"label":"韦伯的单簧管：像人声一样换气","label_en":"Weber's clarinet: breathing like a voice","hint":"借单簧管近似：听连奏的圆滑与突然的跳进。真正的协奏曲还有乐队在下面推，独奏因此可以更自由。","hint_en":"A clarinet stands in: hear the smooth legato and the sudden leap. In the real concertino an orchestra pushes underneath, which lets the soloist move more freely."}
 ```
+
+## 延伸核对
+
+《韦伯》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]展开；音色参照可对照[[instrument:clarinet]]。条目附带的 3 条曲库参照（m21-003066、giantmidi-001602、giantmidi-001606）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -78,4 +83,10 @@ Weber showed Wagner that German opera could be both magical and orchestral; Berl
 ```audiolab
 {"type":"instrument","gm":"Clarinet","synth":"reed","phrase":["C4","E4","G4","A4","G4","E4","D4","C4"],"label":"Weber's clarinet: breathing like a voice","label_en":"Weber's clarinet: breathing like a voice","hint":"A clarinet stands in: hear the smooth legato and the sudden leap. In the real concertino an orchestra pushes underneath, which lets the soloist move more freely.","hint_en":"A clarinet stands in: hear the smooth legato and the sudden leap. In the real concertino an orchestra pushes underneath, which lets the soloist move more freely."}
 ```
+
+## Verification notes
+
+For Carl Maria von Weber, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]]; timbre references include [[instrument:clarinet]]. The 3 catalogue references (m21-003066, giantmidi-001602, giantmidi-001606) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -26,11 +26,21 @@ sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Baroque".
   - Claude Palisca, Baroque Music (Prentice Hall, 3rd ed.).
   - Richard Taruskin, The Oxford History of Western Music, vol. 2.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Baroque%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 巴洛克把音乐从声部并列推向低音支撑的和声。持续低音、大小调与戏剧性表达，让歌剧、协奏曲与赋格在同一套语法里生长。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时代背景 | 17世纪欧洲由绝对君主、殖民贸易与科学革命共同塑造。 |
+| 音乐特征 | 通奏低音是巴洛克的骨架：键盘或琉特琴按数字低音补和弦，大提琴或低音管守住低音线，上方声部自由展开。 |
+| 体裁与形式 | 歌剧在1600年诞生，把戏剧、诗歌、布景与音乐合成综合艺术；清唱剧与康塔塔把宗教叙事放进咏叹调、宣叙调与合唱。 |
+| 乐器与编制 | 弦乐组成为乐队核心，小提琴家族取代维奥尔琴；羽管键琴、管风琴与琉特琴负责通奏低音。 |
 
 ## 时代背景
 
@@ -132,6 +142,15 @@ updated: 2026-10-28
 
 ::: en
 The Baroque moved music from equal voices to harmony supported by a bass. A sustained bass, major and minor keys and a dramatic manner of expression let opera, concerto and fugue grow from one grammar.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| The world behind the music | Seventeenth-century Europe was shaped by absolute monarchy, colonial trade and the scientific revolution. |
+| What the music does | Basso continuo is the skeleton: a keyboard or lute fills in chords from figures, a cello or bassoon holds the bass, upper voices move freely. |
+| Genres and forms | Opera takes shape in 1600, joining drama, poetry, scenery and music into one art; oratorio and cantata place sacred narrative in arias, recitatives and choruses. |
+| Instruments and forces | Strings become the core of the orchestra, with the violin family replacing viols; harpsichord, organ and lute supply the continuo. |
 
 ## The world behind the music
 

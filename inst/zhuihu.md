@@ -23,19 +23,20 @@ instances:
  - chinafolk-009578 | 《慢慢打来慢慢唱》 —— 「慢慢」：来源明说坠胡「**一根弦伴奏、一根弦奏旋律**」，一条**永远不抢人声**的慢线条（**C3 · 仅限学习研究**）
  - chinafolk-005318 | 《风吹杨柳绿沉沉》 —— 「沉」：坠胡音色「**接近人声**」「**柔和 · 淳厚**」，是这一族里最像嗓子的一把（**C3 · 仅限学习研究**）
 sources:
- - **出身（两次出生）**：其前身是**小三弦**。清末河南 · 山东一带说唱 / 戏曲伴奏用小三弦，「艺人感到**弹拨乐器的效果难以与唱腔妥帖配合**，遂**仿效胡琴 · 改用马尾弓拉奏**，并将**琴鼓改为胡琴的琴筒**，形成坠胡」依百科资料
- - **「三次转化」的可复原过程**：① **在小三弦的一二弦之间加一根马尾弓** → 弹拨乐器变成拉弦乐器；② **琴鼓改成琴筒**（仍用薄桐木板蒙面时是应急替代）→ 鼓腔变成共鸣腔；③ **20 世纪 20 年代河南曲剧民间艺人仿此经验再改进**，「并**定为曲剧的主奏乐器**」依百科资料
- - **三种形制与「区别就在琴筒」**：坠胡传统分**曲胡 · 坠琴 · 坠子**三类，「这三种乐器的**琴头 · 琴杆 · 指板 · 弓子等，都还照样保留着小三弦的形制**，**区别就在琴筒**」；尺寸示例：**曲胡**琴筒直径约 8 厘米 · 长约 14 厘米，**坠胡**琴筒直径约 11 厘米 · 长约 6.8 厘米（**筒短而粗**）依百科资料
- - **形制（各部件来源不同）**：**琴杆**用红木或花梨木 · 全长约 90 厘米，「**与三弦琴杆相似但较短**，**兼做指板**」（**无品**）· **琴头**似三弦 · **琴筒**多为八方形或圆形，用硬木 · 红木 · 黄桐木或**铜板**制作，**前口蒙蟒皮或蛇皮**，**后口有镂空边框**· **两轸张两弦**，**马尾竹弓**拉奏依百科资料
- - **定弦 · 音域 · 音色**：「一般**定弦为 a · d¹**（**四度关系**），**音域约两个半八度（a～d³）**」；「音色**纯净 · 柔美 · 浑厚**，声音**穿透力强**，**接近人声**」依百科资料
- - **仿声功能（最该记住的一条）**：「其独特之处在于**仿声功能**，能惟妙惟肖地**模仿人声 · 笑声 · 鸟兽鸣叫**及部分**打击乐声音**」；擅长**揉音 · 打音 · 滑音 · 倚音**；「还可采用**双弦演奏手法**，实现**一根弦伴奏 · 一根弦奏旋律**」依百科资料
- - **它是为哪出戏生的**：主要流传于河南 · 山东一带，「是**河南曲剧 · 山东琴书 · 吕剧**的主要伴奏乐器」；20 世纪 20 年代起**定为河南曲剧的主奏乐器**；亦用于**河南坠子 · 泽州坠子**等说唱 / 戏曲伴奏依百科资料
- - **从伴奏走向独奏（马光陆）**：演奏家**马光陆**创作**《新春乐》**等坠胡独奏曲目，拓展了坠胡的表演艺术空间；「马光陆的坠胡独奏曾在**1955 年第五届世界青年联欢节**上比赛获奖」依百科资料
- - **传承人的改良**：制作技艺上「有制作者通过**改变琴筒材质（如前板后皮）**和**加长琴杆**等方式，以**改善音色 · 扩展音域**」依百科资料
- - ⚠️ **一个被传得很广、但要存疑的来历**：相传清代康熙年间宫廷戏班被撤、艺人流落民间，「一天，一位艺人的**小三弦被老鼠咬坏了蒙皮**，情急之下**用桐木板代替蒙皮**，并将**胡琴的弓子夹在两根弦中间**拉奏，由此诞生了最早的坠胡」——这一条按「清末 · 小三弦改弓改筒」的**可考证说法**记述，**老鼠咬皮的故事只作为传说标出**（依百科资料原文另标一说的情形）
- - ⚠️ **涉外与属地按来源原样**：河南 · 山东 · 泽州（今山西晋城一带）等地为来源原文写法依百科资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhuihu · **出身（两次出生）**：其前身是**小三弦**。清末河南 · 山东一带说唱 / 戏曲伴奏用小三弦，「艺人感到**弹拨乐器的效果难以与唱腔妥帖配合**，遂**仿效胡琴 · 改用马尾弓拉奏**，并将**琴鼓改为胡琴的琴筒**，形成坠胡」依百科资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhuihu · **「三次转化」的可复原过程**：① **在小三弦的一二弦之间加一根马尾弓** → 弹拨乐器变成拉弦乐器；② **琴鼓改成琴筒**（仍用薄桐木板蒙面时是应急替代）→ 鼓腔变成共鸣腔；③ **20 世纪 20 年代河南曲剧民间艺人仿此经验再改进**，「并**定为曲剧的主奏乐器**」依百科资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhuihu · **三种形制与「区别就在琴筒」**：坠胡传统分**曲胡 · 坠琴 · 坠子**三类，「这三种乐器的**琴头 · 琴杆 · 指板 · 弓子等，都还照样保留着小三弦的形制**，**区别就在琴筒**」；尺寸示例：**曲胡**琴筒直径约 8 厘米 · 长约 14 厘米，**坠胡**琴筒直径约 11 厘米 · 长约 6.8 厘米（**筒短而粗**）依百科资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhuihu · **形制（各部件来源不同）**：**琴杆**用红木或花梨木 · 全长约 90 厘米，「**与三弦琴杆相似但较短**，**兼做指板**」（**无品**）· **琴头**似三弦 · **琴筒**多为八方形或圆形，用硬木 · 红木 · 黄桐木或**铜板**制作，**前口蒙蟒皮或蛇皮**，**后口有镂空边框**· **两轸张两弦**，**马尾竹弓**拉奏依百科资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhuihu · **定弦 · 音域 · 音色**：「一般**定弦为 a · d¹**（**四度关系**），**音域约两个半八度（a～d³）**」；「音色**纯净 · 柔美 · 浑厚**，声音**穿透力强**，**接近人声**」依百科资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhuihu · **仿声功能（最该记住的一条）**：「其独特之处在于**仿声功能**，能惟妙惟肖地**模仿人声 · 笑声 · 鸟兽鸣叫**及部分**打击乐声音**」；擅长**揉音 · 打音 · 滑音 · 倚音**；「还可采用**双弦演奏手法**，实现**一根弦伴奏 · 一根弦奏旋律**」依百科资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhuihu · **它是为哪出戏生的**：主要流传于河南 · 山东一带，「是**河南曲剧 · 山东琴书 · 吕剧**的主要伴奏乐器」；20 世纪 20 年代起**定为河南曲剧的主奏乐器**；亦用于**河南坠子 · 泽州坠子**等说唱 / 戏曲伴奏依百科资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhuihu · **从伴奏走向独奏（马光陆）**：演奏家**马光陆**创作**《新春乐》**等坠胡独奏曲目，拓展了坠胡的表演艺术空间；「马光陆的坠胡独奏曾在**1955 年第五届世界青年联欢节**上比赛获奖」依百科资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhuihu · **传承人的改良**：制作技艺上「有制作者通过**改变琴筒材质（如前板后皮）**和**加长琴杆**等方式，以**改善音色 · 扩展音域**」依百科资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhuihu · ⚠️ **一个被传得很广、但要存疑的来历**：相传清代康熙年间宫廷戏班被撤、艺人流落民间，「一天，一位艺人的**小三弦被老鼠咬坏了蒙皮**，情急之下**用桐木板代替蒙皮**，并将**胡琴的弓子夹在两根弦中间**拉奏，由此诞生了最早的坠胡」——这一条按「清末 · 小三弦改弓改筒」的**可考证说法**记述，**老鼠咬皮的故事只作为传说标出**（依百科资料原文另标一说的情形）
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhuihu · ⚠️ **涉外与属地按来源原样**：河南 · 山东 · 泽州（今山西晋城一带）等地为来源原文写法依百科资料
  - 「坠胡属八音中的**丝**」依通行资料
-updated: 2026-10-03
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Zhuihu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -250,6 +251,16 @@ updated: 2026-10-03
 改良也在继续：制作者「通过改变琴筒材质（如前板后皮）和加长琴杆等方式，
 以改善音色 · 扩展音域」—— 注意这两条都落在共鸣与长度上，和它"追人声"的目标是一路的。
 
+## 练习与入门
+
+坠胡是「像嗓子、从跟唱到领唱」的拉弦乐器，入门核心是「模仿人声的运弓与按弦 + 伴奏功能」。
+
+1. **「像嗓子」是核心追求。** 坠胡最大的本事是像人声（马光陆那段让它从跟唱到领唱），所以运弓与按弦都要学「唱」的感觉：弓法有呼吸、按弦有滑音。
+2. **定弦与琴筒。** 三种坠胡区别只在琴筒（声音不同），定弦随伴奏唱腔而变。初学先认清自己学的是哪种坠胡与定弦。
+3. **左手滑音是灵魂。** 坠胡无指板、音高连续，滑音（绰注）是它模仿人声的关键。初学先练第一把位音阶，再练滑音。
+4. **常见误区**：① 用二胡的弓法套坠胡——坠胡要模仿人声，弓法要有呼吸感；② 忽视滑音——滑音是坠胡灵魂，不练就丢了它的味道；③ 一上来就追求领唱——坠胡从跟唱起家，先练稳伴奏跟唱。
+5. **自测标准**：运弓有呼吸感、能模仿人声线条；第一把位音阶可靠、滑音自然；能在伴奏里跟唱。达到这三条，就可以跟坠胡伴奏任务了。
+
 ## 小结：一句话记住坠胡
 
 | 问 | 答 |
@@ -459,6 +470,24 @@ Range: about two and a half octaves (a–d³), tuned a–d¹ (a fourth apart).
 An instrument built to follow a voice eventually stepped into the spotlight. Makers keep
 refining the same goal — 「改变琴筒材质（如前板后皮）和加长琴杆」 to improve the tone
 and widen the range.
+
+## Practice and getting started
+
+The zhuihu is a bowed instrument "that sounds like a voice and moved from backing to the front"; the
+beginner's core is "bowing and stopping that imitate the voice, plus the accompaniment role".
+
+1. **"Sounding like a voice" is the core aim.** The zhuihu's greatest skill is resembling the human voice (a
+   move that took it from backing to the front), so bowing and stopping should learn to "sing": the bow breathes
+   and the stops carry slides.
+2. **Tuning and body.** The three kinds of zhuihu differ only in the body (and sound), and the tuning follows
+   the vocal style being backed. Know which kind and tuning you are learning first.
+3. **Left-hand slides are the soul.** With no fingerboard the pitch is continuous, and slides (chuozhu) are key
+   to imitating the voice. Drill first-position scales first, then slides.
+4. **Common pitfalls**: (1) bowing the zhuihu like the erhu — it must imitate the voice, so the bow needs a
+   sense of breath; (2) ignoring slides — they are the soul, and without them its flavour is lost; (3) jumping
+   to the front at once — the zhuihu started as backing, so steady the accompanying role first.
+5. **Self-check**: a breathing bow that can imitate a vocal line; reliable first-position scales with natural
+   slides; following the voice in accompaniment. Meet these three and you can take zhuihu accompaniment tasks.
 
 ## Recap in one table
 

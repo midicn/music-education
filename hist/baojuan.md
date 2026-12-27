@@ -22,7 +22,8 @@ instances:
 sources:
   - 罗清《五部六册》— 明代宝卷与教派文本核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Baojuan%2C%20Precious%20Scrolls · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["G3","A3","C4","D4","E4","D4","C4","A3","G3","A3","C4","D4","C4"],"label":"宣卷的佛号与韵文（人声近似）","label_en":"Buddha invocation and verse in xuanjuan, choir approximation","hint":"人声代替宣卷的领唱与和佛；真实宝卷还有木鱼、磬与当地方言。","hint_en":"Choir stands in for the lead and the answering voices. Real xuanjuan adds wooden fish, bowl gong and local dialect."}
 ```
+
+## 延伸核对
+
+《宝卷》延伸对照围绕[[glossary:qupai]]展开；音色参照可对照[[instrument:muyu]]、[[instrument:paiban]]。条目附带的 4 条曲库参照（chinafolk-000325、chinafolk-000320、chinafolk-003698、chinafolk-003711）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Baojuan are often taken for Buddhist scriptures. They are performance texts used
 ```audiolab
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["G3", "A3", "C4", "D4", "E4", "D4", "C4", "A3", "G3", "A3", "C4", "D4", "C4"], "label": "Buddha invocation and verse in xuanjuan, choir approximation", "label_en": "Buddha invocation and verse in xuanjuan, choir approximation", "hint": "Choir stands in for the lead and the answering voices. Real xuanjuan adds wooden fish, bowl gong and local dialect.", "hint_en": "Choir stands in for the lead and the answering voices. Real xuanjuan adds wooden fish, bowl gong and local dialect."}
 ```
+
+## Verification notes
+
+For Baojuan, Precious Scrolls, further reading centres on [[glossary:qupai]]; timbre references include [[instrument:muyu]], [[instrument:paiban]]. The 4 catalogue references (chinafolk-000325, chinafolk-000320, chinafolk-003698, chinafolk-003711) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

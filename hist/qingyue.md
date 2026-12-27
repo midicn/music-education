@@ -22,7 +22,8 @@ instances:
 sources:
   - 《宋书·乐志》— 清商三调与相和歌记载核对，未引用
   - 郭茂倩《乐府诗集》— 清商曲辞分类核对，未引用
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Qingyue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["C4","D4","E4","F4","G4","A4","B4","C5","B4","A4","G4","F4","E4","D4","C4"],"label":"清乐音阶的七声（筝近似）","label_en":"The seven-note qingyue scale, koto approximation","hint":"第四级是清角 F，不是升 F；这条音阶与清商三调不是一回事。","hint_en":"The fourth degree is F, the qingjiao, not F sharp. This scale is not the qingshang three modes."}
 ```
+
+## 延伸核对
+
+《清乐》延伸对照围绕[[glossary:qingyue]]、[[glossary:xianghe-ge]]、[[glossary:gongdiao]]展开；音色参照可对照[[instrument:sheng]]。条目附带的 3 条曲库参照（essen-009701、essen-000024、chinafolk-000064）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ A term sometimes met online, qingshang jiao zhi yu, conflates the three qingshan
 ```audiolab
 {"type": "instrument", "gm": "Koto", "synth": "plucked", "phrase": ["C4", "D4", "E4", "F4", "G4", "A4", "B4", "C5", "B4", "A4", "G4", "F4", "E4", "D4", "C4"], "label": "The seven-note qingyue scale, koto approximation", "label_en": "The seven-note qingyue scale, koto approximation", "hint": "The fourth degree is F, the qingjiao, not F sharp. This scale is not the qingshang three modes.", "hint_en": "The fourth degree is F, the qingjiao, not F sharp. This scale is not the qingshang three modes."}
 ```
+
+## Verification notes
+
+For Qingyue, further reading centres on [[glossary:qingyue]], [[glossary:xianghe-ge]], [[glossary:gongdiao]]; timbre references include [[instrument:sheng]]. The 3 catalogue references (essen-009701, essen-000024, chinafolk-000064) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

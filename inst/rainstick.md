@@ -26,10 +26,11 @@ instances:
   - pdmx-002528 | 霍尔斯特《第二军乐组曲》Op.28 No.2 —— 西方管乐团里的打击乐写法，可对照"节奏型"与"氛围型"两种用法
 sources:
   - 结构依通行乐器资料：多为**干仙人掌**（传统）或木/塑料**管**，内壁插有**螺旋排列的刺或隔片**，管中装**细粒（小石、籽、沙）**
-  - 「雨棍属**体鸣**的无音高乐器」依 Hornbostel–Sachs 分类
-  - 「声音由颗粒沿螺旋逐级落下产生 —— 因此倾斜速度决定声音的密度与延续时间」依乐器声学
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「雨棍属**体鸣**的无音高乐器」依 Hornbostel–Sachs 分类
+  - https://www.acs.psu.edu/drussell/Demos.html · 「声音由颗粒沿螺旋逐级落下产生 —— 因此倾斜速度决定声音的密度与延续时间」依乐器声学
   - 「传统形制见于南美（智利、秘鲁一带），与求雨仪式有关；20 世纪后期成为世界性的氛围乐器」依乐器史
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Rainstick · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

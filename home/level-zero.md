@@ -11,7 +11,10 @@ tags: [能力, 入门]
 tags_en: [level, beginner]
 alias: [零基础, 完全不懂, 小白, from zero]
 order: 1
-updated: 2026-10-30
+sources:
+  - 本页为路径导航，链接目标为已发布条目（2026-12-01 核对）
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Starting%20from%20Zero · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -38,6 +41,16 @@ updated: 2026-10-30
 - 跟着 4/4 数拍，一分钟不丢。
 - 听一遍就能指出副歌从第几句进。
 - 同一首曲子的两个版本，能说出三处具体差别。
+
+## 学完能做什么
+
+- 跟着 4/4 或 3/4 完整数拍，指出鼓点、副歌和弦变化的具体位置。
+- 比较同一首曲子的两个版本，说出至少三处可核对的差别。
+- 判断下一步该走听辨、乐器还是乐理，不再靠买设备和背术语找安全感。
+
+## 预计课时与课程入口
+
+大约 3–4 周，每周 2–3 小时。从[课程总目录](../course/course-index/)的前 6 课（声音、五线谱、节奏、音阶、简谱、读谱）开始，配合[新手入门](../start/)按自己的处境选读。
 :::
 
 ::: en
@@ -64,4 +77,14 @@ Harmony and voice leading, orchestration, mixing and mastering, AI tool selectio
 - You can count 4/4 for a minute without losing the beat.
 - One listen is enough to point at the line where the chorus enters.
 - You can name three concrete differences between two versions of the same piece.
+
+## What you can do afterwards
+
+- Count through 4/4 or 3/4 and point to where the drums, chorus and chord changes actually happen.
+- Compare two versions of one piece and name at least three checkable differences.
+- Decide whether listening, an instrument or theory is your next step, without buying gear or memorising terms for reassurance.
+
+## Estimated time and course entry
+
+About 3–4 weeks at 2–3 hours a week. Start with lessons 1–6 in the [course catalogue](../course/course-index/) (sound, staff, rhythm, scales, jianpu, sight-reading), alongside the [beginner guides](../start/).
 :::

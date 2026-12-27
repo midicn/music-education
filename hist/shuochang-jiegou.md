@@ -23,7 +23,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 曲种与结构核对，未引用
   - 《中国曲艺音乐集成》编辑委员会编，中国曲艺音乐集成（中国 ISBN 中心）— 唱腔与伴奏核对，未引用
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Structure%20of%20Chinese%20Story-Singing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Shamisen","synth":"plucked","phrase":["D4","F4","G4","A4","G4","F4","D4","C4"],"label":"说唱的三弦托腔（三味线近似）","label_en":"Sanxian backing for story-singing (shamisen approximation)","hint":"听三弦怎样在句尾接腔，再想鼓板怎样划分段落。","hint_en":"Hear the sanxian answer the phrase ending, then imagine the drum marking sections."}
 ```
+
+## 延伸核对
+
+《说唱音乐的结构》延伸对照围绕[[glossary:qupai]]、[[glossary:banqiangti]]展开；音色参照可对照[[instrument:sanxian]]、[[instrument:bangu]]。条目附带的 4 条曲库参照（chinafolk-010302、essen-000230、essen-000560、essen-000454）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ A common mistake is to take story-singing for opera. Story-singing is chiefly na
 ```audiolab
 {"type":"instrument","gm":"Shamisen","synth":"plucked","phrase":["D4","F4","G4","A4","G4","F4","D4","C4"],"label":"Sanxian backing for story-singing (shamisen approximation)","label_en":"Sanxian backing for story-singing (shamisen approximation)","hint":"Hear the sanxian answer the phrase ending, then imagine the drum marking sections.","hint_en":"Hear the sanxian answer the phrase ending, then imagine the drum marking sections."}
 ```
+
+## Verification notes
+
+For The Structure of Chinese Story-Singing, further reading centres on [[glossary:qupai]], [[glossary:banqiangti]]; timbre references include [[instrument:sanxian]], [[instrument:bangu]]. The 4 catalogue references (chinafolk-010302, essen-000230, essen-000560, essen-000454) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

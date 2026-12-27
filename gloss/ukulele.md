@@ -17,7 +17,8 @@ links:
   - "[[instrument:acoustic-guitar]]"
 sources:
   - 各语种乐器名与 ukulele 的词源，参 The New Grove Dictionary of Music and Musicians, "Ukulele"；译名依通行音乐术语词典
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ukulele · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

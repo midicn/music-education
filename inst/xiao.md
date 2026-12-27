@@ -27,7 +27,7 @@ instances:
   - chinafolk-000652 | 《夜雨落》 —— 「夜」：箫最典型的使用场合 —— 幽静 · 独处 · 小空间（**C3 · 仅限学习研究**）
 sources:
   - 形制依通行乐器资料：**竹制单管 · 竖吹**；**上端以竹节封口**，封口边缘开**缺口式吹孔**；管身开**六个按音孔（前五后一）**；下端背面有**出音孔与助音孔**（调音 · 美化音色 · 增大音量 · 拴系飘穗）；**不设膜孔**
-  - 「箫属**气鸣**乐器（边棱音驱动）」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「箫属**气鸣**乐器（边棱音驱动）」依 Hornbostel–Sachs 分类
   - 「常用音域为两个八度（d1–e3），可超吹至更高音域」依通行资料 —— 即 D4–E6
   - 「全长约 70–80 厘米，管身内径约 1.2–1.4 厘米；常见定调为 G 调，另有 D · C · F 调」依通行资料
   - 历史：「秦汉至唐，『箫』指编管的排箫；单管竖吹者称『篴 / 竖篴』。唐代横笛流行以后，竖吹者才专称『箫』」依通行资料
@@ -35,7 +35,8 @@ sources:
   - 「箫在汉代称『竖篴』，初为四孔，西汉增至五孔，西晋乐工列和与荀勖改为六孔；形制至清代完全定型」依通行资料
   - 「闽南与中国台湾的南音洞箫（尺八）是 14 世纪传入日本、演化为日本尺八的原型」依通行资料
   - 「箫属于八音中的**竹**」依通行资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Xiao · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -244,6 +245,16 @@ updated: 2026-09-26
 - "箫只能吹悲伤的曲子。" 它确实以幽静苍凉著称，但它也是江南丝竹 · 广东音乐 · 越剧伴奏的常规乐器。
 - "八音说它是竹，所以只能用竹子做。" 历史上也有玉箫 · 瓷箫；
    八音记的是它最通常的材料（与[[instrument:guqin|古琴]]的"丝"同一个道理）。
+
+## 练习与入门
+
+箫没有吹嘴、没有膜，全靠嘴唇与气流角度发声——口风决定一切，入门核心是「把气吹稳、把音孔按实」。
+
+1. **口风是第一课。** 箫的发声全靠嘴唇对准吹孔 edge 的气流角度。初学先练「虚吹」：不把音按实、只找能让箫响的口风位置，找到稳定发音的唇形与气流角。
+2. **持琴与手位。** 竖持、两手分工：正面五孔由两手指按，背面拇指孔由一只手拇指负责。手型要自然弯曲，别用指关节硬撑。
+3. **长音与弱奏是主要表现手段。** 箫以「气」取胜——长音、弱奏、气息收放是它的主要表现。初学先练各孔长音（音不抖、气不断），再练弱奏（气息渐弱音不散）。
+4. **常见误区**：① 一上来就追超吹高音——高音靠加压激发更高次模式，要在中音区稳定后才碰；② 口风位置来回找不稳——箫的口风个体差异大，先固定一支箫练稳口风再换琴；③ 忽视背面拇指孔——很多人只按正面五孔，背面孔不按音就不全。
+5. **自测标准**：能找到稳定发音的口风位置；各孔长音气稳音不抖；正背面音孔都能按实、音阶吹匀。达到这三条，就可以练简单箫曲与琴箫合奏了。
 
 ## 下一步
 
@@ -469,6 +480,29 @@ often fall out of step with them.**
   sizhu, Cantonese music and Yue opera accompaniment**.
 - "The bayin says bamboo, so only bamboo will do." There were historically jade and porcelain xiao; the bayin
   records its usual material (the same point as the guqin's silk).
+
+## Practice and getting started
+
+The xiao has no mouthpiece and no membrane; it sounds entirely through the angle of lips and airflow — the
+embouchure decides everything, and the beginner's core is "blow the air steady and seal the holes fully".
+
+1. **The embouchure is the first lesson.** The xiao sounds entirely through the angle of the lips' airflow
+   across the blow hole's edge. Drill "breathing tone" first: without sealing the holes, just find the lip
+   shape and airflow angle that make the xiao speak, and settle on a stable one.
+2. **Holding and hand position.** Held vertically with the hands divided: the five front holes are stopped by the
+   two hands' fingers and the back thumb hole by one thumb. Keep the hands naturally curved; do not brace with
+   the knuckles.
+3. **Long tones and soft playing are the main means.** The xiao wins through "breath" — long tones, soft
+   playing and breath control are its main expression. Drill long tones on each hole first (steady air, no
+   wobble), then soft playing (air fading without the tone breaking).
+4. **Common pitfalls**: (1) chasing the altissimo high notes at once — the high register comes from pressurised
+   airflow exciting higher modes, and waits until the middle register is steady; (2) hunting the embouchure
+   spot unstably — each xiao differs, so fix one instrument and settle the embouchure before switching;
+   (3) ignoring the back thumb hole — many stop only the five front holes, and the scale is incomplete without
+   the back.
+5. **Self-check**: you can find a stable speaking embouchure; long tones on each hole with steady air and no
+   wobble; all front and back holes sealed and the scale blown evenly. Meet these three and you can play
+   simple xiao pieces and qin-xiao duets.
 
 ## Next
 

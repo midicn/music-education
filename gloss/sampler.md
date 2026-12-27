@@ -17,7 +17,8 @@ links:
   - "[[glossary:sample-rate]]"
 sources:
   - 采样器架构与映射，参 Huber & Runstein, Modern Recording Techniques 与通行采样器手册
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sampler · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -23,7 +23,8 @@ instances:
 sources:
   - Grove Music Online, entry "Symphony No. 9, From the New World".
   - Michael B. Beckerman, New Worlds of Dvořák (W. W. Norton).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=From%20the%20New%20World%20Premieres · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,9 @@ updated: 2026-10-28
 
 这条转折属于 [[period:romantic]]；体裁见 [[glossary:symphony]] 与 [[glossary:theme]]，乐器见 [[instrument:english-horn]]。
 
+## 延伸核对
+
+《《自新大陆》首演》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:symphony]]、[[glossary:theme]]展开；音色参照可对照[[instrument:english-horn]]。条目附带的 4 条曲库参照（pdmx-000995、pdmx-001131、pdmx-002869、pdmx-001888）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -77,4 +81,10 @@ Begin with the horn call of the first movement, short, rising, like a signal to 
 ## Read next
 
 This turn belongs to [[period:romantic]]; see [[glossary:symphony]] and [[glossary:theme]], and [[instrument:english-horn]].
+
+## Verification notes
+
+For From the New World Premieres, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:symphony]], [[glossary:theme]]; timbre references include [[instrument:english-horn]]. The 4 catalogue references (pdmx-000995, pdmx-001131, pdmx-002869, pdmx-001888) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

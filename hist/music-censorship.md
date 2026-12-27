@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Censorship 与 Boris Godunov 条目，用于核对歌剧审查与修订版差异
   - Richard Taruskin, On Russian Music（University of California Press，2008），用于核对苏联形式主义批判的音乐语境
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Censorship%20and%20Banned%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 歌剧 [[glossary:opera]] 是审查最密集的战场，[[period:romantic]] 与 [[period:modern]] 的国家都把舞台当作意识形态的延伸。
+
+## 延伸核对
+
+《审查与禁曲》时间坐标落在[[period:romantic]]、[[period:modern]]；延伸对照围绕[[glossary:opera]]展开。条目附带的 3 条曲库参照（pdmx-000182、pdmx-002135、atepp-000219）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Hear how a revised passage becomes safe, whether harmony settles and the ending 
 ## Read next
 
 Opera [[glossary:opera]] is the most censored battlefield, and both [[period:romantic]] and [[period:modern]] states treated the stage as an extension of ideology.
+
+## Verification notes
+
+For Censorship and Banned Music, its time coordinate is [[period:romantic]], [[period:modern]]; further reading centres on [[glossary:opera]]. The 3 catalogue references (pdmx-000182, pdmx-002135, atepp-000219) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -17,7 +17,8 @@ links:
   - "[[glossary:preamp]]"
 sources:
   - 噪声底与信噪比，参通行录音教材
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Noise%20Floor · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

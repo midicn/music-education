@@ -24,7 +24,8 @@ instances:
 sources:
   - 卡尔卡西生平、巴黎教学与作品目录，参 The New Grove Dictionary of Music and Musicians, "Carcassi, Matteo"
   - 十九世纪吉他教程与歌剧改编曲，参通行卡尔卡西研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Matteo%20Carcassi · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["A3","E4","C5","A4","E5","C5","A4","E4","A3","E4"],"label":"卡尔卡西：分解和弦里的旋律","label_en":"Carcassi: a melody inside broken chords","hint":"借古典吉他近似：听高音连成旋律，低音只做支撑。真正的练习曲还会要求换把与消音。","hint_en":"A nylon-string guitar stands in: hear the top notes form the tune while the bass only supports. The real studies also ask for shifts and damping."}
 ```
+
+## 延伸核对
+
+《卡尔卡西》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:etude]]展开；音色参照可对照[[instrument:classical-guitar]]。条目附带的 5 条曲库参照（mutopia-000584、mutopia-000587、giantmidi-008091、giantmidi-008097、mutopia-000593）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ Carcassi's studies and method were taken up again in the twentieth century and b
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Guitar (nylon)", "synth": "plucked", "phrase": ["A3", "E4", "C5", "A4", "E5", "C5", "A4", "E4", "A3", "E4"], "label": "Carcassi: a melody inside broken chords", "label_en": "Carcassi: a melody inside broken chords", "hint": "借古典吉他近似：听高音连成旋律，低音只做支撑。真正的练习曲还会要求换把与消音。", "hint_en": "A nylon-string guitar stands in: hear the top notes form the tune while the bass only supports. The real studies also ask for shifts and damping."}
 ```
+
+## Verification notes
+
+For Matteo Carcassi, its time coordinate is [[period:classical]]; further reading centres on [[glossary:etude]]; timbre references include [[instrument:classical-guitar]]. The 5 catalogue references (mutopia-000584, mutopia-000587, giantmidi-008091, giantmidi-008097, mutopia-000593) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

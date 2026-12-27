@@ -16,7 +16,8 @@ links:
   - "[[glossary:coda]]"
 sources:
   - Fine 在 da capo 与 dal segno 结构中的止点作用，参 The New Grove Dictionary of Music and Musicians, "Da capo"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Fine · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

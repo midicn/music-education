@@ -16,7 +16,8 @@ links:
   - "[[glossary:monodrama]]"
 sources:
   - 情节剧的说白配乐传统、卢梭与十九世纪流行剧，参 The New Grove Dictionary of Music and Musicians, "Melodrama"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Melodrama · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

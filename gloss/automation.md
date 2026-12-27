@@ -17,7 +17,8 @@ links:
   - "[[glossary:velocity]]"
 sources:
   - 自动化在 DAW 中的实现与用途，参通行录音教材（Huber & Runstein, Modern Recording Techniques）
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Automation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

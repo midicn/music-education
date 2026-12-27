@@ -20,9 +20,10 @@ instances:
   - pdmx-001890 | 《Pur ti miro》，威尼斯歌剧最著名的二重唱终曲
   - pdmx-001285 | 《阿里安娜的哀歌》，威尼斯歌剧之前宫廷歌剧的独唱遗产
 sources:
-  - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Venice, §I: Opera".
+  - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Venice, §I：Opera".
   - Richard Taruskin, The Oxford History of Western Music (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20First%20Public%20Opera%20House · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于[[period:baroque]]，与[[glossary:opera]]、[[glossary:aria]]和[[glossary:opera-seria]]相连。
+
+## 延伸核对
+
+《威尼斯公共歌剧院》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:opera]]、[[glossary:aria]]、[[glossary:opera-seria]]展开。条目附带的 3 条曲库参照（pdmx-001717、pdmx-001890、pdmx-001285）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Begin with the final duet Pur ti miro from L'incoronazione di Poppea and hear ho
 ## Read next
 
 This turn belongs to [[period:baroque]] and connects [[glossary:opera]], [[glossary:aria]] and [[glossary:opera-seria]].
+
+## Verification notes
+
+For The First Public Opera House, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:opera]], [[glossary:aria]], [[glossary:opera-seria]]. The 3 catalogue references (pdmx-001717, pdmx-001890, pdmx-001285) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -17,7 +17,8 @@ links:
   - "[[glossary:qupai]]"
 sources:
   - 大曲的结构与唐宋音乐制度，参《中国音乐词典》与 Grove "China"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Daqu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

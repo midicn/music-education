@@ -12,8 +12,9 @@ tags_en: [AI music, demo, prompting, versioning]
 alias: [AI demo, AI 做 demo, AI 出小样]
 order: 6
 sources:
-  - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
-updated: 2026-10-31
+  - 本页为场景导航，链接目标为已发布条目（2026-11-30 核对）
+  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20Demo%20Made%20with%20AI · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -36,13 +37,24 @@ Demo 的用途是让别人听懂你的歌大概长什么样。**它不需要发�
 - [评估生成结果](https://ai.midicn.com/evaluating-generations/) —— 先听结构，最后才听混音，别被音色骗。
 - [从想法到成品的工作流](https://ai.midicn.com/workflow-from-idea-to-master/) —— 可重复的流水线比任何单点技巧可靠。
 - [什么时候不该用 AI](https://ai.midicn.com/when-not-to-use-ai/) —— 有些活真人更快、更好，或者根本不能生成。
+- [提示词版本管理](https://ai.midicn.com/project-prompt-versioning/) —— Demo 要改很多版时，把变量和版本记清楚才算可复现。
+- [基础原理路径](https://ai.midicn.com/learn/foundations/) 与[制作人进工程路径](https://ai.midicn.com/learn/producer-daw/) —— 前者先判断该不该用 AI，后者把分段结果拼进工程。
 
 ## 什么算合格
 
 - 能标出主歌、副歌、桥段的位置，总长 2–3 分钟，结构不和歌词打架。
 - 主旋律能被别人听一遍后哼出来，副歌出现不少于两次。
 - 交付时附工具、版本、提示词与人工改动清单，别人能据此复现。
-:::
+
+## 衔接系统课程
+
+要把「用 AI 出 Demo」这件事真正做成，建议顺着下面的课程把“Demo 的目的是让人听懂这首歌，不是证明你不需人”背后的基础补齐；每课都有讲解、图示、练习与验收。
+
+- [第 31 课 · 用 AI 辅助](../course/course-l31-ai/)
+- [第 29 课 · DAW 入门](../course/course-l29-daw/)
+- [第 32 课 · 毕业项目](../course/course-l32-capstone/)
+
+
 
 ::: en
 A demo exists so someone can hear what the song is. **It does not need release quality, but it must have a complete structure and a hummable melody.**
@@ -64,10 +76,21 @@ A complete sketch of two to three minutes: verses, chorus, bridge and a memorabl
 - [Evaluating generations](https://ai.midicn.com/evaluating-generations/) — form first, mix last; do not be fooled by timbre.
 - [Workflow from idea to master](https://ai.midicn.com/workflow-from-idea-to-master/) — a repeatable pipeline beats any single trick.
 - [When not to use AI](https://ai.midicn.com/when-not-to-use-ai/) — some jobs are faster, better or only legal with a human.
+- [Prompt versioning](https://ai.midicn.com/project-prompt-versioning/) — when a demo goes through many versions, record variables and versions so it stays reproducible.
+- The [foundations path](https://ai.midicn.com/learn/foundations/) and [producer-to-session path](https://ai.midicn.com/learn/producer-daw/) — the first judges whether AI should be used, the second assembles the sections into a session.
 
 ## What counts as good
 
 - Verses, chorus and bridge can be marked, total length 2–3 minutes, and the form does not fight the lyric.
 - Someone can hum the melody after one listen, and the chorus appears at least twice.
 - Hand over tool, version, prompt and a list of manual edits so the result can be reproduced.
-:::
+
+## Where this connects in the course
+
+To build the foundations behind “A Demo Made with AI”, work through the matching lessons below in order; each includes explanations, diagrams, practice and acceptance checks — focus: A demo exists so someone can hear the song, not to prove nobody was needed
+
+- [Lesson 31 · Working with AI](../course/course-l31-ai/)
+- [Lesson 29 · DAW Introduction](../course/course-l29-daw/)
+- [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
+
+

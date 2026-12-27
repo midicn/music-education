@@ -1,0 +1,13 @@
+<svg viewBox="0 0 760 280" width="100%" role="img" aria-label="简谱与首调唱名">
+<text x="60" y="36" font-size="16" font-weight="800" fill="#374151">简谱：用数字记音高</text>
+<g font-size="20" font-weight="800" fill="#1F2937">
+<text x="60" y="80">1</text><text x="110" y="80">2</text><text x="160" y="80">3</text><text x="210" y="80">4</text><text x="260" y="80">5</text><text x="310" y="80">6</text><text x="360" y="80">7</text>
+</g>
+<g font-size="13" fill="#6B7280">
+<text x="55" y="104">do</text><text x="105" y="104">re</text><text x="155" y="104">mi</text><text x="205" y="104">fa</text><text x="255" y="104">sol</text><text x="305" y="104">la</text><text x="355" y="104">ti</text>
+</g>
+<text x="60" y="140" font-size="14" fill="#6B7280">数字上方加点 = 高八度；下方加点 = 低八度；数字后加 0 = 休止</text>
+<text x="60" y="180" font-size="15" font-weight="700" fill="#374151">首调唱名：1 = 调主音（不固定 C）</text>
+<text x="60" y="210" font-size="13" fill="#6B7280">G 大调里 1 = G；移调时数字不变，唱名跟着调走</text>
+<text x="60" y="248" font-size="13" fill="#6B7280">固定调：1 永远 = C（管乐/器乐常用）；首调：1 = 当前调主音（民歌/流行常用）</text>
+</svg>

@@ -21,7 +21,8 @@ instances:
 sources:
   - Fend, "Conservatories", Grove Music Online, 用于核对巴黎音乐学院建院与课程
   - Taruskin, Music in the Nineteenth Century（Oxford, 2010），用于核对学院派与十九世纪音乐教育背景
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Paris%20Conservatoire · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:romantic]]，关键词见 [[glossary:opera]] 与 [[instrument:piano]]。
+
+## 延伸核对
+
+《巴黎音乐学院建立》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（pdmx-000580、mutopia-000528、atepp-000127）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ The massive sound of Berlioz's Requiem comes from a Conservatoire-trained compos
 ## Read next
 
 This turn belongs to [[period:romantic]]; see [[glossary:opera]] and the [[instrument:piano]].
+
+## Verification notes
+
+For The Paris Conservatoire, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]]; timbre references include [[instrument:piano]]. The 3 catalogue references (pdmx-000580, mutopia-000528, atepp-000127) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

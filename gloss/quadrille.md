@@ -17,7 +17,8 @@ links:
   - "[[glossary:suite]]"
 sources:
   - 方阵舞的舞厅形式与音乐结构，参 The New Grove Dictionary of Music and Musicians, "Quadrille"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Quadrille · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

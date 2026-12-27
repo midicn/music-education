@@ -17,7 +17,8 @@ links:
   - "[[glossary:mordent]]"
 sources:
   - 邻音的分类与用法，参 The New Grove Dictionary of Music and Musicians, "Non-chord tone"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Neighbor%20Tone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

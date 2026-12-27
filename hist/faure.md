@@ -22,7 +22,8 @@ instances:
 sources:
   - 福雷生平、巴黎音乐学院院长任期与作品编号，参 The New Grove Dictionary of Music and Musicians, "Fauré, Gabriel"
   - 《安魂曲》与法国艺术歌曲的体裁背景，参通行福雷研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Gabriel%20Faur%C3%A9 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["F#4","A4","C#5","B4","A4","G#4","F#4","E4"],"label":"福雷的呼吸：乐句从弱拍起","label_en":"Fauré's breath: phrases begin off the beat","hint":"借钢琴近似：听第一音轻轻提起，重音落在后面。真正的艺术歌曲里，人声还会把法语的分句带进来。","hint_en":"A piano stands in: hear the first note lift quietly and the weight arrive later. In the real song a voice adds the phrasing of French."}
 ```
+
+## 延伸核对
+
+《福雷》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:requiem]]、[[glossary:chamber-music]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（openscore-001329、mutopia-000793、musicnet-000265）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Fauré pulled French music out of Wagner's shadow toward a light, precise direct
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["F#4","A4","C#5","B4","A4","G#4","F#4","E4"],"label":"Fauré's breath: phrases begin off the beat","label_en":"Fauré's breath: phrases begin off the beat","hint":"A piano stands in: hear the first note lift quietly and the weight arrive later. In the real song a voice adds the phrasing of French.","hint_en":"A piano stands in: hear the first note lift quietly and the weight arrive later. In the real song a voice adds the phrasing of French."}
 ```
+
+## Verification notes
+
+For Gabriel Fauré, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:requiem]], [[glossary:chamber-music]]; timbre references include [[instrument:piano]]. The 3 catalogue references (openscore-001329, mutopia-000793, musicnet-000265) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

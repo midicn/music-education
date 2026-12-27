@@ -22,10 +22,20 @@ instances:
 sources:
   - 劳里生平、牧职与赞美诗作品，参 The New Grove Dictionary of Music and Musicians, "Lowry, Robert"
   - 十九世纪美国浸信会与福音诗歌，参通行美国宗教音乐研究；实例为声乐或管风琴改编，说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Robert%20Lowry · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 出身与师承 | 罗伯特·劳里（1826–1899）生于费城，受过大学教育，后来成为浸信会牧师，先后在宾夕法尼亚州西切斯特、纽约布鲁克林与新泽西州普兰菲尔德牧会，也在大学教过文学。 |
+| 时代与位置 | 劳里是牧师兼业余作曲家，这个身份决定了他写作的场合：礼拜、洗礼、复活节、主日学。 |
+| 先听什么 | 先听旋律的流动。 |
+| 作品与写法 | - 歌曲：《Shall We Gather at the River》《Low in the Grave He Lay》《All the Way My Savior Leads Me》 - 其他：《Nothing but… |
+
 ## 出身与师承
 
 **罗伯特·劳里**（1826–1899）生于费城，受过大学教育，后来成为浸信会牧师，先后在宾夕法尼亚州西切斯特、纽约布鲁克林与新泽西州普兰菲尔德牧会，也在大学教过文学。他年轻时在刘易斯堡大学就读，后来被按立为浸信会牧师。他写词也写曲，最著名的是《Shall We Gather at the River》（1864）与复活节诗歌《Low in the Grave He Lay》（1874），还为范妮·克罗斯比的《All the Way My Savior Leads Me》配曲。他长期参与主日学歌曲的编纂，1899 年去世。
@@ -51,9 +61,22 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["F4","F4","A4","C5","A4","G4","F4"],"label":"A tune that flows like a river","label_en":"A tune that flows like a river","hint":"Organ stands in. Four even phrases, almost no leaps; that is why a hall can sing it.","hint_en":"Organ stands in. Four even phrases, almost no leaps; that is why a hall can sing it."}
 ```
+
+## 延伸核对
+
+《罗伯特·劳里》时间坐标落在[[period:romantic]]；音色参照可对照[[instrument:organ]]、[[instrument:voice]]。条目附带的 3 条曲库参照（mutopia-001149、cyberhymnal-005801、cyberhymnal-000807）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Training and teachers | Robert Lowry (1826–1899) was born in Philadelphia, educated at university, became a Baptist minister, serving churches in West Chester, Pennsylvania, Brooklyn and Plainfield, New Jersey. |
+| His place | Lowry was a pastor and amateur composer, and that role fixed his occasions: worship, baptism, Easter, Sunday school. |
+| Where to start | Hear first the flow of the melody. |
+| Works and craft | - Songs: Shall We Gather at the River, Low in the Grave He Lay, All the Way My Savior Leads Me - Others: Nothing but the Blood, Follow On, One More Day's Work for Jesus - Collections:… |
+
 ## Training and teachers
 
 **Robert Lowry** (1826–1899) was born in Philadelphia, educated at university, became a Baptist minister, serving churches in West Chester, Pennsylvania, Brooklyn and Plainfield, New Jersey. He wrote words as well as music. His best-known songs are Shall We Gather at the River (1864) and Low in the Grave He Lay (1874), and he supplied the tune for Fanny Crosby's All the Way My Savior Leads Me. He helped compile Sunday-school songbooks, dying in 1899.
@@ -79,4 +102,10 @@ Shall We Gather at the River is still sung at funerals and baptisms and has been
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["F4","F4","A4","C5","A4","G4","F4"],"label":"A tune that flows like a river","label_en":"A tune that flows like a river","hint":"Organ stands in. Four even phrases, almost no leaps; that is why a hall can sing it.","hint_en":"Organ stands in. Four even phrases, almost no leaps; that is why a hall can sing it."}
 ```
+
+## Verification notes
+
+For Robert Lowry, its time coordinate is [[period:romantic]]; timbre references include [[instrument:organ]], [[instrument:voice]]. The 3 catalogue references (mutopia-001149, cyberhymnal-005801, cyberhymnal-000807) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

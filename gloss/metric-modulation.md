@@ -16,7 +16,8 @@ links:
   - "[[glossary:beat]]"
 sources:
   - 术语、比例换算与实例参 The New Grove Dictionary of Music and Musicians, "Metric modulation"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Metric%20Modulation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

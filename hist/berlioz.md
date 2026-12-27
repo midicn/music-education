@@ -22,7 +22,8 @@ instances:
 sources:
   - 柏辽兹生平、配器论与作品年表，参 The New Grove Dictionary of Music and Musicians, "Berlioz, Hector"
   - 法国浪漫主义标题音乐与《夏夜》的背景，参通行柏辽兹研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hector%20Berlioz · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"French Horn","synth":"brass","phrase":["E4","G4","B4","C5","B4","G4","E4","B3"],"label":"柏辽兹的远处号角：距离也是配器","label_en":"Berlioz's distant horn: distance as orchestration","hint":"借圆号近似：听号声从弱到强再退远，像从山那边传来。真正的总谱还会用幕后乐队与加倍的弦乐拉开空间。","hint_en":"A horn stands in: hear the call swell and recede as if from beyond a hill. The real score also uses offstage bands and doubled strings to open space."}
 ```
+
+## 延伸核对
+
+《柏辽兹》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:program-music]]、[[glossary:symphony]]展开；音色参照可对照[[instrument:french-horn]]。条目附带的 3 条曲库参照（openscore-000022、openscore-000007、openscore-000071）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Berlioz raised programme music to a new level, and his ideas about orchestration
 ```audiolab
 {"type":"instrument","gm":"French Horn","synth":"brass","phrase":["E4","G4","B4","C5","B4","G4","E4","B3"],"label":"Berlioz's distant horn: distance as orchestration","label_en":"Berlioz's distant horn: distance as orchestration","hint":"A horn stands in: hear the call swell and recede as if from beyond a hill. The real score also uses offstage bands and doubled strings to open space.","hint_en":"A horn stands in: hear the call swell and recede as if from beyond a hill. The real score also uses offstage bands and doubled strings to open space."}
 ```
+
+## Verification notes
+
+For Hector Berlioz, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:program-music]], [[glossary:symphony]]; timbre references include [[instrument:french-horn]]. The 3 catalogue references (openscore-000022, openscore-000007, openscore-000071) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

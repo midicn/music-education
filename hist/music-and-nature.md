@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Pastoral 与 Nature 条目，用于核对田园体裁与自然描绘的历史
   - 查尔斯·罗森，《The Romantic Generation》（Harvard University Press，1995），用于核对19世纪自然观念与钢琴小品
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Nature · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-11-02
 ## 接着读
 
 自然音乐常依赖 [[glossary:program-music]] 的标题，[[period:romantic]] 把它变成个人感受，[[instrument:piano]] 则让风景进入家庭。
+
+## 延伸核对
+
+《自然与音乐》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:program-music]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（pdmx-000782、pdmx-000642、atepp-006177）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Hear whether bird calls are short and repeated in the high register, whether the
 ## Read next
 
 Nature music often depends on the titles of [[glossary:program-music]]; [[period:romantic]] made it personal, and the [[instrument:piano]] carried the landscape into the home.
+
+## Verification notes
+
+For Music and Nature, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:program-music]]; timbre references include [[instrument:piano]]. The 3 catalogue references (pdmx-000782, pdmx-000642, atepp-006177) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

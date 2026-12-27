@@ -28,10 +28,11 @@ instances:
   - chinafolk-000170 | 《四根花棍儿》 —— 「四根」：孟加拉的多塔拉（dotara）确有四根弦，波斯语系的现代 dutar 也演化出四弦的形制——同一个名字下的数字，从二漂到四；这首以数词起题的山东小调，正是这种「名与实各说各话」的注脚（仅限学习研究；曲库无中亚都塔尔语料，取这首以「四根」起题的民歌作数字同源参照）
   - chinafolk-010273 | 《一更鼓儿落》 —— 「更鼓」：中亚一侧的都塔尔不独奏，它与 doira 框鼓搭档给歌手伴奏；更鼓的岗位也是「用一段固定节奏型给时间分段」——鼓与琴分做两件事，一起把一个歌者托住（仅限学习研究；曲库无中亚都塔尔语料，取这首以更鼓报时的民歌作「节奏型伴奏」体裁同源参照）
 sources:
-  - 中亚都塔尔史（Wikipedia Dutar + Wikipedia Dotara + Encyclopaedia Iranica 论 dutar 与乌兹别克音乐 + 世界乐器数据库 worldinstruments 的 dutar 条目 + 新格罗夫音乐与音乐家辞典 Groves 论 dutar + 乌兹别克斯坦 2025 年 UNESCO 人类非物质文化遗产代表作名录申报文件）——**主线：一个名字跨国之后就不再是数量，而是出身**——「**dutar**」（亦作 **dotar**）源自波斯语 **du**（二）＋ **tar**（弦），字面义为「**两条弦的乐器**」；乌兹别克语作 **dutor**，土库曼语与阿富汗语仍作 **dutar**，阿富汗另有专名 **herat dutar**，孟加拉与西孟加拉作 **dotara（多塔拉）**，汉语音译多写 都塔尔 · 都他尔 · 独塔尔 · 独它尔。**而「二」只是这个名字记下的那个最典型的样子**——**阿富汗的赫拉特都塔尔有十四根弦**，**部分孟加拉 dotara 有四根弦**，波斯语系的现代 dutar 也演化出四弦的形制。**可带走的规律：民间乐器名里的数字不是规格说明，是出身凭证**——名字跨国之后就不再描述数量，而开始描述来历。**形制**：**长柄梨形（长柄大水瓢形）**；**共鸣箱常由多块木条拼粘**（维吾尔与乌兹别克的大都塔尔用桑木条拼，**接缝外常贴一条半圆凸起的窄条**）；**面板也是薄桑木，无出音孔**；**细长琴杆**（桑木或杏木）**缠丝弦品 16–18**（大 17 · 小 14）；**平顶琴头，T 形弦轴**；**两条丝弦**（传统）或尼龙弦；**全长 1–2 米**（乌兹别克与维吾尔的大都塔尔可达 3 米），**尺寸分大中小**。**演奏**：**右手五指并用，或拨或挑或扫**；**左手两指按第一弦、拇指按第二弦**（维吾尔式），**第二弦常作持续音**；⚠️ **族别与技法不是一一对应**——来源原文「维吾尔族演奏都塔尔时通常用拨弦的技法进行演奏，而乌兹别克族、塔吉克斯坦族、土库曼族和阿富汗人、维吾尔族常用扫弦和拨弦的演奏技法」——**维吾尔族自己也常用扫弦**，故这一条只写「拨与扫并用」。**音乐角色**：**《十二木卡姆》的主要伴奏乐器**；**「维吾尔族乐器之母」**；俗语「**没有都塔尔就没有宴席**」；**许多维吾尔家庭都有一把**；**中亚一侧与 doira 框鼓搭档给歌手伴奏**；**阿富汗的独唱与史诗演唱用它伴奏**。**HS**：**弦鸣 · 拨弦 · 长颈梨形**（321.322 有颈箱体鲁特琴）。
+  - https://www.oxfordmusiconline.com/grovemusic · 中亚都塔尔史（Wikipedia Dutar + Wikipedia Dotara + Encyclopaedia Iranica 论 dutar 与乌兹别克音乐 + 世界乐器数据库 worldinstruments 的 dutar 条目 + 新格罗夫音乐与音乐家辞典 Groves 论 dutar + 乌兹别克斯坦 2025 年 UNESCO 人类非物质文化遗产代表作名录申报文件）——**主线：一个名字跨国之后就不再是数量，而是出身**——「**dutar**」（亦作 **dotar**）源自波斯语 **du**（二）＋ **tar**（弦），字面义为「**两条弦的乐器**」；乌兹别克语作 **dutor**，土库曼语与阿富汗语仍作 **dutar**，阿富汗另有专名 **herat dutar**，孟加拉与西孟加拉作 **dotara（多塔拉）**，汉语音译多写 都塔尔 · 都他尔 · 独塔尔 · 独它尔。**而「二」只是这个名字记下的那个最典型的样子**——**阿富汗的赫拉特都塔尔有十四根弦**，**部分孟加拉 dotara 有四根弦**，波斯语系的现代 dutar 也演化出四弦的形制。**可带走的规律：民间乐器名里的数字不是规格说明，是出身凭证**——名字跨国之后就不再描述数量，而开始描述来历。**形制**：**长柄梨形（长柄大水瓢形）**；**共鸣箱常由多块木条拼粘**（维吾尔与乌兹别克的大都塔尔用桑木条拼，**接缝外常贴一条半圆凸起的窄条**）；**面板也是薄桑木，无出音孔**；**细长琴杆**（桑木或杏木）**缠丝弦品 16–18**（大 17 · 小 14）；**平顶琴头，T 形弦轴**；**两条丝弦**（传统）或尼龙弦；**全长 1–2 米**（乌兹别克与维吾尔的大都塔尔可达 3 米），**尺寸分大中小**。**演奏**：**右手五指并用，或拨或挑或扫**；**左手两指按第一弦、拇指按第二弦**（维吾尔式），**第二弦常作持续音**；⚠️ **族别与技法不是一一对应**——来源原文「维吾尔族演奏都塔尔时通常用拨弦的技法进行演奏，而乌兹别克族、塔吉克斯坦族、土库曼族和阿富汗人、维吾尔族常用扫弦和拨弦的演奏技法」——**维吾尔族自己也常用扫弦**，故这一条只写「拨与扫并用」。**音乐角色**：**《十二木卡姆》的主要伴奏乐器**；**「维吾尔族乐器之母」**；俗语「**没有都塔尔就没有宴席**」；**许多维吾尔家庭都有一把**；**中亚一侧与 doira 框鼓搭档给歌手伴奏**；**阿富汗的独唱与史诗演唱用它伴奏**。**HS**：**弦鸣 · 拨弦 · 长颈梨形**（321.322 有颈箱体鲁特琴）。
   - 对照线 ——**dutar（维吾尔族都塔尔 · 站内另有一条）**：**同一个名字的两条分工**——那一条讲「**维吾尔族的都塔尔＝两条弦：第一弦主奏、第二弦持续音**」与《十二木卡姆》、起源传说与乐器之母的地位；**这一条讲中亚这一支的形制漂移（弦数从二到十四、琴体从长柄水瓢到更接近曼陀林）、多族共享一个名字而各自改造它、以及它与框鼓 doira 的搭档关系**。**tanbur（弹布尔）**：**同一片中亚—波斯音乐圈的同族长颈拨弦**——但**五弦分三组**（两根外弦同度成组主奏 ＋ 三弦伴奏），**都塔尔是两条**；**dombra（冬不拉）**：**哈萨克与卡拉卡尔帕克的两弦拨弦**——**琴身从长柄水瓢换成扁平或铲形、弦品从缠丝换成缠羊肠**，**同在中亚，同是两弦，一个被记住的是弦数，一个被记住的是民族**；**santur-persian（波斯桑图尔）**：**同为「乐器被某种体系约束」的标本**——桑图尔被调式限制住（换调必须换琴），都塔尔被「二弦」这个名字限制住；**cimbalom（钦巴龙）**：**同族的彻底工程化**——加腿加踏板加到全半音，把桑图尔换调的麻烦一次解决掉；**daf（达夫鼓）**：**中亚一侧的老搭档**——**doira 框鼓**与都塔尔配对给歌手伴奏；**rebab（拉巴卜）**：**同一片世界的弓弦**；**erhu（二胡）与 yehu（椰胡）**：**中国尖杆琴与蒙皮共鸣的一支**；**ney（奈伊笛）与 oud（乌德琴）**：**同一个中东—中亚音乐圈里的邻居**。
   - 这一条只负责中亚（乌兹别克 · 塔吉克 · 土库曼 · 阿富汗 · 孟加拉）这一支，维吾尔族一支见 dutar 条
-updated: 2026-10-21
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Central%20Asian%20dutar · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -113,6 +114,16 @@ updated: 2026-10-21
 形制是共用的：长柄梨形的共鸣箱，常由多块木条拼粘，接缝外贴一条半圆凸起的窄条；面板是薄桑木，没有出音孔；琴杆细长，缠十六到十八个丝弦品；平顶琴头，T 形弦轴。全长一到两米，大号能到三米。
 
 五个族群共用同一副箱体、同一条杆、同一种缠法。既然壳是共用的，分化就落在最省力的地方：加弦。改弦不用改箱，不用改杆，不用改指法。
+
+## 练习与入门
+
+杜塔尔（dutar）是「两弦、长柄、拨与扫并用」的中亚弹拨乐器，入门核心是「右手拨扫 + 左手按弦 + 与框鼓配合」。
+
+1. **右手拨与扫。** 右手五指并用，或拨、或挑、或扫（中亚这片土地上拨与扫本来就并用）。初学先练基本拨弦（单音），再练扫弦节奏。
+2. **左手按弦。** 左手两指按第一弦，拇指按第二弦。杜塔尔无品（或极少品），音准靠耳朵。初学先练第一弦按音位置。
+3. **与框鼓配合。** 中亚的老搭档是 doira 框鼓：鼓给节奏，琴给旋律和底。初学先练单手旋律，再练与框鼓节奏配合。
+4. **常见误区**：① 用有品弹拨乐器的按弦方式套杜塔尔——它无品，音准靠耳朵；② 忽视拨扫并用——杜塔尔拨与扫并用，不能只练一种；③ 一上来就练复杂旋律——要先练稳基本拨弦与按音。
+5. **自测标准**：右手拨弦单音干净；左手按弦音准可靠（无品靠耳）；能单手走简单旋律。达到这三条，就可以跟杜塔尔与框鼓配合的歌舞伴奏了。
 
 ## 两只手，一只框鼓
 
@@ -211,6 +222,27 @@ One name, three numbers, none of them connected. Each place altered the instrume
 The form is shared: a long-handled pear-shaped body, often built up from glued strips of wood with a half-round ridge along the seam; a thin mulberry soundboard with no sound holes; a slender neck wound with sixteen to eighteen silk frets; a flat head with T-shaped pegs. One to two metres long, the largest reaching three.
 
 Five peoples share the same box, the same neck, the same way of winding frets. Since the shell is common, divergence happens where it is cheapest: in the strings. Changing strings means changing neither box nor neck nor fingering.
+
+## Practice and getting started
+
+The dutar is a Central Asian plucked instrument of "two strings, a long neck and both plucking and strumming";
+the beginner's core is "right-hand pluck and strum, left-hand stopping and working with a frame drum".
+
+1. **Right-hand pluck and strum.** The right hand uses all five fingers, plucking, picking or sweeping (on
+   this land plucking and strumming are used together). Drill basic plucking (single notes) first, then
+   strumming rhythms.
+2. **Left-hand stopping.** The left hand stops the first string with two fingers and the second with the
+   thumb. The dutar is fretless (or nearly so), so intonation is by ear. Drill first-string stopping positions
+   first.
+3. **Working with a frame drum.** The old Central Asian partner is the doira frame drum: the drum gives rhythm,
+   the instrument melody and ground. Drill single-hand melody first, then coordinating with the frame-drum
+   rhythm.
+4. **Common pitfalls**: (1) using a fretted plucked instrument's stopping — it is fretless, intonation by ear;
+   (2) ignoring the pluck-strum mix — the dutar uses both, so drill only one and it is incomplete; (3) jumping
+   to complex melody at once — steady basic plucking and stopping first.
+5. **Self-check**: clean right-hand single-note plucking; reliable left-hand intonation (by ear, fretless); a
+   simple melody walked single-handed. Meet these three and you can follow dutar-and-frame-drum song-and-dance
+   accompaniment.
 
 ## Two hands, one frame drum
 

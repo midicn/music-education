@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online 的 Philharmonic Society 条目，用于核对 1813 年伦敦爱乐协会的章程
   - Cyril Ehrlich, First Philharmonic（Oxford University Press），用于核对乐团的自治与财务
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Civic%20Orchestra · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-30
 ## 接着读
 
 这条转折属于 [[period:romantic]]，核心体裁见 [[glossary:symphony]]，公开音乐会是它的前一步，乐团的低频支撑见 [[instrument:timpani]]。
+
+## 延伸核对
+
+《市立乐团》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:symphony]]展开；音色参照可对照[[instrument:timpani]]。条目附带的 3 条曲库参照（mutopia-001257、mutopia-000497、pdmx-000770）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Begin with Mozart's Symphony No. 25, a small band led by strings with restrained
 ## Read next
 
 The turn belongs to [[period:romantic]]; its core genre is the [[glossary:symphony]], the public concert was its forerunner, and the orchestra's low support is the [[instrument:timpani]].
+
+## Verification notes
+
+For The Civic Orchestra, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:symphony]]; timbre references include [[instrument:timpani]]. The 3 catalogue references (mutopia-001257, mutopia-000497, pdmx-000770) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

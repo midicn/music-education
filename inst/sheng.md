@@ -27,7 +27,7 @@ instances:
   - chinafolk-000633 | 《铁打葫芦难开口》 —— 民歌里唱的**葫芦**，正是笙斗最初的材质（匏）（**C3 · 仅限学习研究**）
 sources:
   - 形制依通行乐器资料：**笙斗**（早期以葫芦/匏制，唐代以后改木制，后又发展铜斗）· **笙苗**（长短不一的竹管，上端开**音窗/出音孔**、近下端开指孔、下端嵌**木质笙脚**以装簧片）· **笙簧**（古代多竹制，后改用响铜）
-  - 「笙属**气鸣**乐器，簧管耦合发声」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「笙属**气鸣**乐器，簧管耦合发声」依 Hornbostel–Sachs 分类
   - 「发声原理为**一簧一音**：气流通过笙斗使**笙簧振动**，并与笙管内空气柱**耦合**发音；因此能同时演奏多个音符，具备和声与复调表现力」依通行资料 —— **音高由簧片决定，管是共鸣体**
   - 「笙是世界上最早使用自由簧的乐器，具有**吹吸皆鸣**的特点」依通行资料
   - 「是中国传统吹管乐器中**唯一能演奏和声**的乐器」依通行资料
@@ -35,7 +35,8 @@ sources:
   - 「殷商甲骨文中已有其雏形『龢』（小笙）的记载；1978 年湖北随县曾侯乙墓（约公元前 433 年）出土五件匏笙，是中国发现最早的笙」依考古资料
   - 「约 8 世纪东传日本，发展为日本笙（Shō）；**18 世纪西传欧洲，其自由簧结构对风琴 · 口琴 · 手风琴等乐器的发明产生了重要影响**」依通行资料
   - 「笙属于八音中的**匏**（以葫芦/匏为笙斗）」依通行资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sheng · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -254,6 +255,16 @@ updated: 2026-09-26
    今天绝大多数簧片乐器（口琴 · 簧风琴 · 手风琴，乃至管风琴的簧管）都在它的谱系里。
 - "笙只能伴奏。" 它确实常在合奏里担任和声，但同样是独奏乐器；
    1956 年它已作为独奏乐器登上国际舞台。
+
+## 练习与入门
+
+笙是「吹吸都是正音、和音按组合」的自由簧乐器，入门核心是「吹吸对称 + 和音指法 + 气息稳」。
+
+1. **吹与吸都是正音。** 这是笙最特别的一点：吸不是「换气」，而是另一种演奏方向。初学先练单管吹与吸发音，建立「吹吸对称」的手感。
+2. **和音要按组合学。** 传统吹法按几个孔同时发声，所以指法要成组地学（而不是一个一个音地学）。初学先练常用和音组合（如三度、五度），再练乐句。
+3. **气息稳是核心。** 笙耗气适中但吹吸阻力不同，气息不稳音就虚。先练单管长音，再练和音。
+4. **常见误区**：① 把吸当换气——笙的吸是演奏方向，不是换气；② 指法一个一个学——笙的和音要成组学，单学一个音用不上；③ 一上来就练双吐花舌——吸花舌是高级技法，要在吹吸稳后才碰。
+5. **自测标准**：单管吹吸发音干净；常用和音组合指法熟练；长音气稳音不抖。达到这三条，就可以练简单笙曲与和音伴奏了。
 
 ## 下一步
 
@@ -485,6 +496,26 @@ map — and the key was simply a strip of reed free to vibrate**.
   reed instruments today (harmonica, reed organ, accordion, organ reed stops) are in its lineage.
 - "It is only an accompanist." It is often on harmonic duty, but it is equally a solo instrument; by 1956 it had
   reached the international stage as a soloist.
+
+## Practice and getting started
+
+The sheng is a free-reed instrument where "both blowing and drawing are proper tones, and chords are learned
+in groups"; the beginner's core is "blow-draw symmetry, chord fingerings and steady breath".
+
+1. **Blowing and drawing are both proper tones.** This is the sheng's most special trait: drawing is not
+   "breathing" but another playing direction. Drill single-pipe blow and draw first to build the sense of
+   symmetry.
+2. **Learn chords in groups.** Traditional playing sounds several pipes at once, so fingerings are learned in
+   groups (not one note at a time). Drill common chord combinations (thirds, fifths) first, then phrases.
+3. **Steady breath is the core.** The sheng's air demand is moderate but blow and draw resistance differs;
+   unsteady breath makes the tone airy. Drill single-pipe long tones first, then chords.
+4. **Common pitfalls**: (1) treating drawing as breathing — the sheng's draw is a playing direction; (2)
+   learning fingerings note by note — sheng chords are learned in groups, and a single note is useless alone;
+   (3) jumping to double tongue or flutter at once — draw-flutter is advanced and waits until blow and draw
+   are steady.
+5. **Self-check**: clean single-pipe blow and draw; fluent fingerings on common chord combinations; long tones
+   with steady air and no wobble. Meet these three and you can play simple sheng pieces and chord
+   accompaniment.
 
 ## Next
 

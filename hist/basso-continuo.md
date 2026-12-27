@@ -22,11 +22,21 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Continuo".
   - Richard Taruskin, The Oxford History of Western Music (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Basso%20Continuo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 一条低音线，加上几个数字，就能让键盘手在瞬间补出和弦。通奏低音把巴洛克音乐的重心从声部堆叠移到低音与和声的骨架。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 约1600至1750年，意大利与欧洲。 |
+| 发生了什么 | 通奏低音由两件乐器组成：一件持续低音的旋律乐器，如大提琴、低音管或低音维奥尔；一件能奏和弦的乐器，如羽管键琴、管风琴或琉特琴。 |
+| 改变了什么 | 和声成为独立的结构层，作曲家可以用一条低音规划整段音乐。 |
+| 听这个转折 | 先听科雷利的三重奏鸣曲，两条高音声部下面有一条独立的低音；再听珀塞尔的三重奏鸣曲，听数字低音如何让和声站稳；最后听巴赫的《三重奏鸣曲》，长笛与小提琴在上方交错，低音始终托底。 |
 
 ## 时间与地点
 
@@ -51,10 +61,23 @@ updated: 2026-10-28
 ## 相关条目
 
 这条转折属于[[period:baroque]]，连接[[glossary:concerto-grosso]]、[[instrument:harpsichord]]与[[instrument:cello]]。
+
+## 延伸核对
+
+《通奏低音》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:concerto-grosso]]展开；音色参照可对照[[instrument:harpsichord]]、[[instrument:cello]]。条目附带的 3 条曲库参照（pdmx-002136、pdmx-002789、pdmx-002369）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 One bass line and a few figures let a keyboard player supply chords on the spot. Basso continuo moved the centre of Baroque music from stacked voices to a frame of bass and harmony.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Italy and Europe, roughly 1600–1750. |
+| What happened | A continuo group has two parts: a melodic instrument on the bass, such as cello, bassoon or bass viol, and a chordal instrument such as harpsichord, organ or lute. |
+| What changed | Harmony became an independent structural layer, and a composer could plan a whole movement from one bass. |
+| Listen for the turn | Begin with Corelli's trio sonata, where an independent bass runs under two upper voices; then hear Purcell's trio sonata and how the figures keep the harmony upright; finally Bach's trio… |
 
 ## Time and place
 
@@ -79,4 +102,10 @@ Begin with Corelli's trio sonata, where an independent bass runs under two upper
 ## Related entries
 
 This turn belongs to [[period:baroque]] and connects [[glossary:concerto-grosso]], [[instrument:harpsichord]] and [[instrument:cello]].
+
+## Verification notes
+
+For Basso Continuo, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:concerto-grosso]]; timbre references include [[instrument:harpsichord]], [[instrument:cello]]. The 3 catalogue references (pdmx-002136, pdmx-002789, pdmx-002369) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

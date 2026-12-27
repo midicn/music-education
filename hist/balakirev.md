@@ -23,7 +23,8 @@ instances:
 sources:
   - 巴拉基列夫生平、五人团与俄罗斯民族乐派，参 The New Grove Dictionary of Music and Musicians, "Balakirev, Mily"
   - 《伊斯拉美》与民歌改编的听点，参通行巴拉基列夫研究；实例 why 为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mily%20Balakirev · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["D4","Eb4","F#4","G4","A4","Bb4","C5","D5","C5","Bb4","A4","G4"],"label":"巴拉基列夫：东方音阶里的快速音型","label_en":"Balakirev: quick figures inside an oriental scale","hint":"借钢琴近似：听增二度带来的「东方」色彩，再想象《伊斯拉美》里这种音型被加速到极限。","hint_en":"A piano stands in: hear the augmented second colour the scale, then imagine this figure pushed to its limit in Islamey."}
 ```
+
+## 延伸核对
+
+《巴拉基列夫》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:character-piece]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（pdmx-002748、giantmidi-008292、giantmidi-008293、giantmidi-008289）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ His influence as a teacher and organiser outweighed his own works. Rimsky-Korsak
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["D4","Eb4","F#4","G4","A4","Bb4","C5","D5","C5","Bb4","A4","G4"],"label":"Balakirev: quick figures inside an oriental scale","label_en":"Balakirev: quick figures inside an oriental scale","hint":"A piano stands in: hear the augmented second colour the scale, then imagine this figure pushed to its limit in Islamey.","hint_en":"A piano stands in: hear the augmented second colour the scale, then imagine this figure pushed to its limit in Islamey."}
 ```
+
+## Verification notes
+
+For Mily Balakirev, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:character-piece]]; timbre references include [[instrument:piano]]. The 4 catalogue references (pdmx-002748, giantmidi-008292, giantmidi-008293, giantmidi-008289) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

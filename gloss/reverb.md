@@ -17,7 +17,8 @@ links:
   - "[[glossary:bus]]"
 sources:
   - 混响算法与参数，参通行录音教材（Huber & Runstein, Modern Recording Techniques）
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Reverb · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -29,6 +30,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** Simulating reflections — putting a sound in a room.
+
+**Common confusion:** Reverb is not delay: reverb is a dense continuum of reflections, while delay produces distinct, countable echoes.
+
 **Reverb** simulates the **reflections** of a space: after the direct sound, walls, floor and air send it back in a dense, decaying tail. It puts a dry sound "in a room" and decides distance and depth.
 
 The common types are **algorithmic** (delay networks modelling a space) and **convolution** (a real room's impulse response). Parameters include decay time, pre-delay, dry/wet and high-frequency absorption. The usual mistake is to confuse reverb with delay: delay is discrete echoes, reverb dense reflections; **more reverb is not more sophisticated — too much pushes the sound away and blurs it.**

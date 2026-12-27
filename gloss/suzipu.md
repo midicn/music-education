@@ -17,7 +17,8 @@ links:
   - "[[glossary:qupai]]"
 sources:
   - 俗字谱的谱字与使用场合，参《中国音乐词典》与 Grove "China"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Suzipu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

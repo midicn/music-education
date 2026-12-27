@@ -22,7 +22,8 @@ instances:
 sources:
   - 韦斯利生平、赫里福德至格洛斯特各教堂管风琴职位，参 The New Grove Dictionary of Music and Musicians 的 Wesley 条
   - 十九世纪英国教堂音乐改革与《欧洲赞美诗集》1872 年刊行，参通行维多利亚宗教音乐研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Samuel%20Sebastian%20Wesley · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["G4","G4","E4","F4","G4","A4","B4","G4"],"label":"圣咏曲调的四声部骨架","label_en":"The four-part frame of a hymn tune","hint":"借 Church Organ 示意。真实的演奏中旋律在最高声部，另外三个声部同时唱和声，这里只给出旋律。","hint_en":"A Church Organ stands in. In real performance the tune is in the top part while three voices sound the harmony; here you hear the melody alone."}
 ```
+
+## 延伸核对
+
+《塞缪尔·塞巴斯蒂安·韦斯利》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:anthem]]展开；音色参照可对照[[instrument:organ]]。条目附带的 3 条曲库参照（cyberhymnal-000614、cyberhymnal-004143、cyberhymnal-003570）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ He raised English church music from routine to something that could be seriously
 ```audiolab
 {"type": "instrument", "gm": "Church Organ", "synth": "blown", "phrase": ["G4", "G4", "E4", "F4", "G4", "A4", "B4", "G4"], "label": "The four-part frame of a hymn tune", "label_en": "The four-part frame of a hymn tune", "hint": "借 Church Organ 示意。真实的演奏中旋律在最高声部，另外三个声部同时唱和声，这里只给出旋律。", "hint_en": "A Church Organ stands in. In real performance the tune is in the top part while three voices sound the harmony; here you hear the melody alone."}
 ```
+
+## Verification notes
+
+For Samuel Sebastian Wesley, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:anthem]]; timbre references include [[instrument:organ]]. The 3 catalogue references (cyberhymnal-000614, cyberhymnal-004143, cyberhymnal-003570) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

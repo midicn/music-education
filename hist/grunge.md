@@ -22,7 +22,8 @@ instances:
 sources:
   - Michael Azerrad, Come as You Are（Doubleday, 1993），用于核对涅槃与西雅图场景
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Grunge，用于交叉核对风格特征与年代
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Grunge · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"h q q","bpm":140,"cycles":4,"label":"半速的沉重骨架","label_en":"A heavy half-time skeleton","hint":"军鼓隔很久才落一次，空隙就是留给副歌爆发的","hint_en":"The snare falls rarely; the gap is where the chorus will explode"}
 ```
+
+## 延伸核对
+
+《垃圾摇滚》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:dynamics]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 3 条曲库参照（groove-000240、groove-000919、groove-000693）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Grunge is not one fixed sound, since Seattle bands differ widely. Nor is it slap
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"h q q","bpm":140,"cycles":4,"label":"A heavy half-time skeleton","hint":"The snare falls rarely; the gap is where the chorus will explode"}
 ```
+
+## Verification notes
+
+For Grunge, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:dynamics]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 3 catalogue references (groove-000240, groove-000919, groove-000693) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

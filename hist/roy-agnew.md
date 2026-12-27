@@ -23,7 +23,8 @@ instances:
 sources:
   - 阿格纽生平、悉尼的教学生活与钢琴作品，参 The New Grove Dictionary of Music and Musicians 的 Agnew, Roy 条目
   - 澳大利亚二十世纪上半叶的钢琴音乐与近年录音整理，参通行澳大利亚音乐研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Roy%20Agnew · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A3","E4","A4","C5","E5","C5","A4","E4"],"label":"阿格纽：雾里的和弦","label_en":"Agnew: chords in the mist","hint":"借钢琴弹一片不解决的和弦，听上方三度叠置的亮度与下方持续低音的重量怎样错开。真正的《秋晨》更慢，弱音更多。","hint_en":"A piano holds an unresolved chord: hear the bright stacked thirds above against the weight of a held bass. The real An Autumn Morning is slower and much softer."}
 ```
+
+## 延伸核对
+
+《罗伊·阿格纽》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:character-piece]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-009261、giantmidi-009277、giantmidi-009262、giantmidi-009273）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ His music circulated in a small circle while he lived and was hard to find after
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A3","E4","A4","C5","E5","C5","A4","E4"],"label":"Agnew: chords in the mist","label_en":"Agnew: chords in the mist","hint":"A piano holds an unresolved chord: hear the bright stacked thirds above against the weight of a held bass. The real An Autumn Morning is slower and much softer.","hint_en":"A piano holds an unresolved chord: hear the bright stacked thirds above against the weight of a held bass. The real An Autumn Morning is slower and much softer."}
 ```
+
+## Verification notes
+
+For Roy Agnew, its time coordinate is [[period:modern]]; further reading centres on [[glossary:character-piece]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-009261, giantmidi-009277, giantmidi-009262, giantmidi-009273) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

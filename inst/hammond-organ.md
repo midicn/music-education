@@ -34,8 +34,9 @@ sources:
  - **踏板只有 25 键的理由（实用主义）**：「Hammond 用 25 键脚踏板是因为他发现**传统 32 键教堂踏板的最上七个音很少被用到**」→ **把用不到的零件省掉，是工程师的善意**（对照管风琴 32 键 AGO 标准只在 Concert 型号上保留）
  - **转布钢琴线的细节**：「Hammond 手键盘与踏板最初用**钯合金线**制造，保证按键时的高质量电连接——音轮风琴含 **3.2–8.4 克钯**（依型号）」依专题类资料
  - **衰亡与复刻**：「**1975 年放弃音轮转向集成电路，销量下滑，公司 1985 年倒闭**」；「Hammond 名字被 **Suzuki 收购**，转向**数字仿真**——2002 年『**New B-3**』用数字技术复刻原版」； 「**clonewheel**（克隆轮）乐器——Korg CX3 · Roland VK-7 · Nord Electro——名字本身就是对原版的致敬」；「**用现代软件插件仿真音轮 Hammond 的声音是困难的，因为音轮之间的相位关系难以复制**」依专题类资料
- - 「Hammond 风琴属**电机械**（electromechanical · 音轮发电而非电子振荡器）——HS 归**电鸣**之下的机电混合类」依 Hornbostel–Sachs 分类及本页分类讨论
-updated: 2026-10-04
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Hammond 风琴属**电机械**（electromechanical · 音轮发电而非电子振荡器）——HS 归**电鸣**之下的机电混合类」依 Hornbostel–Sachs 分类及本页分类讨论
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Hammond%20organ · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

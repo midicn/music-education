@@ -22,7 +22,8 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与渔场核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=East%20China%20Sea%20Fishermen%27s%20Songs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["A4","C5","D5","E5","D5","A4","G4","A4"],"label":"High opening and long ending of a fishing song (voice approximation)","label_en":"High opening and long ending of a fishing song (voice approximation)","hint":"用合成人声近似渔歌，听第一句冲高后怎样拖住；真声的方言字调与海风感无法还原","hint_en":"A synthetic voice stands in for the singer; hear the opening rise and the held ending, though dialect tone and sea air cannot be reproduced"}
 ```
+
+## 延伸核对
+
+《东海渔歌》延伸对照围绕[[glossary:shange]]、[[glossary:gong-shang-jue-zhi-yu]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（essen-000971、chinafolk-008407、chinafolk-001281、chinafolk-001282）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ A common mistake is to treat Song of the Fisherman, the 1934 film theme by Ren G
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["A4","C5","D5","E5","D5","A4","G4","A4"],"label":"High opening and long ending of a fishing song (voice approximation)","label_en":"High opening and long ending of a fishing song (voice approximation)","hint":"用合成人声近似渔歌，听第一句冲高后怎样拖住；真声的方言字调与海风感无法还原","hint_en":"A synthetic voice stands in for the singer; hear the opening rise and the held ending, though dialect tone and sea air cannot be reproduced"}
 ```
+
+## Verification notes
+
+For East China Sea Fishermen's Songs, further reading centres on [[glossary:shange]], [[glossary:gong-shang-jue-zhi-yu]]; timbre references include [[instrument:voice]]. The 4 catalogue references (essen-000971, chinafolk-008407, chinafolk-001281, chinafolk-001282) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

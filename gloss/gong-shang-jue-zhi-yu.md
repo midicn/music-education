@@ -17,7 +17,8 @@ links:
   - "[[glossary:scale]]"
 sources:
   - 五声阶名的相对音高性质与旋宫转调，参 The New Grove Dictionary of Music and Musicians, "China" 与《中国音乐词典》相关条目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Gong%2C%20Shang%2C%20Jue%2C%20Zhi%2C%20Yu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -29,6 +30,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** The five degrees of the Chinese pentatonic scale — not five fixed pitches.
+
+**Common confusion:** The five notes are not the only allowed pitches: gong, shang, jue, zhi and yu are structural tones, but pieces may add auxiliary notes or modulate.
+
 **Gong, shang, jue, zhi and yu** are the five degree names of the Chinese pentatonic scale. Like solfège (do re mi…), they mark **relative positions**, not five fixed pitches: gong can be set on C or on D and the whole set moves with it. Beyond the five come altered notes such as biangong and bianzhi, giving six- or seven-note scales.
 
 The usual mistake is to equate "pentatonic" with "only five notes": the five are a frame, and real melodies use altered notes, modulate (xuangong), and place complex pitch inflections inside that frame. **These five characters describe relations, not frequencies.**

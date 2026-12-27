@@ -17,7 +17,8 @@ links:
   - "[[glossary:meter]]"
 sources:
   - 波莱罗的西班牙来源与拉威尔的管弦乐用法，参 The New Grove Dictionary of Music and Musicians, "Bolero"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bolero · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

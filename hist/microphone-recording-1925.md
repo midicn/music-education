@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online, entry "Recording"（Oxford University Press），用于核对 1925 年电气录音的采用与频响
   - Tim Brooks, Lost Sounds（University of Illinois Press, 2004），用于核对声学与电气录音的工艺差别
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Electrical%20Recording%2C%201925 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:modern]]，设备见 [[glossary:microphone]]，人声见 [[instrument:voice]]。
+
+## 延伸核对
+
+《麦克风改变歌唱》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:microphone]]展开；音色参照可对照[[instrument:voice]]。条目附带的 3 条曲库参照（giantmidi-009648、giantmidi-006251、giantmidi-004932）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Texas Tommy Swing is a 1910s dance number; hear the density of the tutti and the
 ## Read next
 
 The turn belongs to [[period:modern]]; see the [[glossary:microphone]] and the [[instrument:voice]].
+
+## Verification notes
+
+For Electrical Recording, 1925, its time coordinate is [[period:modern]]; further reading centres on [[glossary:microphone]]; timbre references include [[instrument:voice]]. The 3 catalogue references (giantmidi-009648, giantmidi-006251, giantmidi-004932) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

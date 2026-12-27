@@ -11,7 +11,10 @@ tags: [能力, 职业]
 tags_en: [level, professional]
 alias: [职业音乐人, 半职业, 接活, pro level]
 order: 4
-updated: 2026-10-30
+sources:
+  - 本页为路径导航，链接目标为已发布条目（2026-12-01 核对）
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Professional%20or%20Semi-Pro · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -38,6 +41,16 @@ updated: 2026-10-30
 - 改稿轮次下降，报价能一次说清范围。
 - 交付返工为零，别人照你的清单就能接手。
 - 项目并行时，你能把其中一段完整交给别人做。
+
+## 学完能做什么
+
+- 一次说清报价范围与交付物，减少修订轮次，让返工接近零。
+- 交付结构完整、命名清楚，别人能按你的清单接手，不需要你在场解释。
+- 并行推进多个项目时，可以把其中一个完整段落交出去而不留隐患。
+
+## 预计课时与课程入口
+
+按项目滚动，建议 6–8 周完成一轮复盘。重点读[课程总目录](../course/course-index/)第 28–32 课，把[修复、混音与交付](../path-finish/)与[工具档案](../tools/)当作项目手册随时查。
 :::
 
 ::: en
@@ -64,4 +77,14 @@ Beginner mindset and talent debates, systematic revision of basic theory, trying
 - Revision rounds drop, and a quote states its scope in one pass.
 - Deliverables come back with zero rework; someone else can take over from your checklist.
 - With projects running in parallel, you can hand one section over complete.
+
+## What you can do afterwards
+
+- State scope and deliverables in one quote, cut revision rounds and drive rework toward zero.
+- Hand over well-named, complete deliverables that a colleague can pick up from your checklist without you present.
+- Run parallel projects and hand off one complete section with nothing left dangling.
+
+## Estimated time and course entry
+
+Project-paced; plan one 6–8 week review cycle. Focus on lessons 28–32 in the [course catalogue](../course/course-index/) and use [repair, mix and deliver](../path-finish/) plus [tools](../tools/) as reference manuals.
 :::

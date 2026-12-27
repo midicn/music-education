@@ -16,7 +16,8 @@ links:
   - "[[glossary:leggiero]]"
 sources:
   - semplice 的含义与用法，参 The New Grove Dictionary of Music and Musicians, "Semplice"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Semplice · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

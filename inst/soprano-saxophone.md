@@ -28,9 +28,10 @@ sources:
   - 结构依通行制琴资料：多为**直管形**（管身不折返），末端喇叭口略外张；黄铜圆锥管，单片芦竹簧绑在硬质吹嘴上
   - 「高音萨克斯为降 B 调移调乐器，记谱比实音高大二度」依通行配器资料
   - 「音域记谱 B♭3–F♯6（实音 A♭3–E6）」依通行配器资料
-  - 「高音萨克斯的记谱偏移与降 B 调单簧管完全相同，但管形不同（圆锥 vs 圆柱）」依通行配器与声学资料
+  - https://www.acs.psu.edu/drussell/Demos.html · 「高音萨克斯的记谱偏移与降 B 调单簧管完全相同，但管形不同（圆锥 vs 圆柱）」依通行配器与声学资料
   - ⚠️ 库内没有标题可确认为高音萨克斯的曲目 —— 本条给出的是**同族其他支**的曲目作音色对照，音色由试听件负责
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Soprano%20Saxophone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -211,6 +212,16 @@ updated: 2026-09-26
   与靠嘴唇振动的铜管不同族。
 - "弯颈的就是另一种乐器。" 直管与弯颈只是外形版本（弯颈便于持握、改变投射角度），
   声学上同属高音萨克斯。
+
+## 练习与入门
+
+高音萨克斯技法与中音萨克斯完全一致（同族同指法），差别都在「更难」：音准要更主动控制、气息要更集中。
+
+1. **口型与含嘴。** 高音萨克斯含嘴与中音同（哨片绑吹嘴、嘴角收紧），但管细短、音准要更主动控制。初学先练中音区长音，找到稳定口型。
+2. **气息要更集中。** 同样的气流在细管上会显得过冲，所以高音萨克斯要更集中、更控制的气流。先练缓吹与弱奏长音。
+3. **直管持握。** 直管形没有折返的支撑结构，手腕与手臂负担与中音不同。初学先适应直管持握姿势（可用弯脖或直管）。
+4. **常见误区**：① 用中音萨克斯的气息吹高音——细管上同样气流会过冲，要更集中；② 忽视音准微调——管细短，音准靠口型持续微调；③ 一上来就练超吹——altissimo 要在中音区稳后才碰。
+5. **自测标准**：中音区长音口型稳定、音准可控；弱奏长音不散；直管持握姿势稳定。达到这三条，就可以练高音萨克斯音阶与简单曲了。
 
 ## 下一步
 
@@ -408,6 +419,25 @@ splits. The only cause is the bore.
   lip-vibrated brass family.
 - "A curved neck makes it a different instrument." Straight and curved-neck are body versions
   (the curve eases the hold and changes the projection angle); acoustically both are soprano saxophones.
+
+## Practice and getting started
+
+The soprano saxophone's technique is identical to the alto's (same family, same fingerings); the difference
+is all in "being harder" — intonation needs more active control and the breath more concentration.
+
+1. **Embouchure and mouthful.** The soprano's mouthful is as on the alto (reed tied to mouthpiece, corners
+   drawn in), but the thin, short tube needs more active intonation control. Drill middle-register long tones
+   first to find a stable embouchure.
+2. **The breath must be more concentrated.** The same airflow overshoots on a thin tube, so the soprano wants
+   a more concentrated, controlled breath. Drill slow blowing and soft long tones first.
+3. **Straight-tube holding.** The straight tube has no curved support structure, so the wrist and arm load
+   differs from the alto. Adapt to the straight-tube hold first (with neck or straight body).
+4. **Common pitfalls**: (1) using alto-sized breath — the same airflow overshoots on a thin tube, so
+   concentrate more; (2) ignoring intonation fine-tuning — the thin, short tube needs constant embouchure
+   adjustment; (3) jumping to altissimo at once — it waits until the middle register is steady.
+5. **Self-check**: a stable embouchure on middle-register long tones with controllable intonation; soft long
+   tones that hold together; a stable straight-tube hold. Meet these three and you can drill soprano scales
+   and simple pieces.
 
 ## Next
 

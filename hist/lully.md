@@ -23,7 +23,8 @@ instances:
 sources:
   - 吕利生平、皇家音乐学院特权与 LWV 编号，参 The New Grove Dictionary of Music and Musicians, "Lully, Jean-Baptiste"
   - 法国抒情悲剧与宫廷芭蕾的体裁背景，参通行吕利研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Jean-Baptiste%20Lully · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["G4","G4","A4","B4","B4","A4","G4","D4"],"label":"吕利的法国序曲：附点与庄严","label_en":"Lully's French overture: dotted rhythm and pomp","hint":"借弦乐合奏近似：听附点节奏把重音拉长，低音一步一步走稳。真正的宫廷乐队还要加上双簧管与鼓。","hint_en":"A string ensemble stands in: hear the dotted rhythm stretch the beat while the bass steps firmly. The real court band added oboes and drums."}
 ```
+
+## 延伸核对
+
+《吕利》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:opera]]、[[glossary:ballet-music]]展开；音色参照可对照[[instrument:violin]]。条目附带的 4 条曲库参照（mutopia-001150、pdmx-002494、giantmidi-006149、mutopia-001151）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Lully fixed the grammar of French opera: recitative, chorus, dance and stage mac
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["G4","G4","A4","B4","B4","A4","G4","D4"],"label":"Lully's French overture: dotted rhythm and pomp","label_en":"Lully's French overture: dotted rhythm and pomp","hint":"A string ensemble stands in: hear the dotted rhythm stretch the beat while the bass steps firmly. The real court band added oboes and drums.","hint_en":"A string ensemble stands in: hear the dotted rhythm stretch the beat while the bass steps firmly. The real court band added oboes and drums."}
 ```
+
+## Verification notes
+
+For Jean-Baptiste Lully, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:opera]], [[glossary:ballet-music]]; timbre references include [[instrument:violin]]. The 4 catalogue references (mutopia-001150, pdmx-002494, giantmidi-006149, mutopia-001151) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -32,9 +32,10 @@ sources:
   - 结构依通行制琴资料：管身展开约 2.7 米，靠**滑管（slide）**连续改变管长；管身以圆柱为主 + 圆锥喇叭口，杯形号嘴
   - 「长号是降 B 调乐器，但**按 C 调实音记谱**（不移调）」依通行配器资料
   - 「次中音长号音域约 E2–B♭4」依通行配器资料
-  - 「滑管由七个把位构成，每个把位把音高降低一个半音；取哪个音仍由泛音列决定」依管乐器声学
+  - https://www.acs.psu.edu/drussell/Demos.html · 「滑管由七个把位构成，每个把位把音高降低一个半音；取哪个音仍由泛音列决定」依管乐器声学
   - 「长号的基本形制自 15 世纪的萨克布特（sackbut）以来变化极小，是最古老的仍在使用中的管乐器之一」依乐器史
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Trombone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -218,6 +219,16 @@ updated: 2026-11-02
   在爵士与当代作品里承担实际的音乐功能（连接、叹息、戏谑）。
 - "长号音准靠嘴唇，和圆号一样难。" 比圆号容易 ——
   因为滑管提供了一个连续可调的物理手段。
+
+## 练习与入门
+
+长号是「滑管提供连续可调音准」的铜管，入门核心是「口型 + 把位记忆 + 滑管控制」，连续滑音是招牌。
+
+1. **口型与号嘴。** 长号号嘴比小号大，嘴唇贴在杯口内、嘴角微收如微笑状。口型是「自然闭合+气息通过」，不是用力抿。初学先练中音区长音，找到稳定口型。
+2. **把位记忆是核心。** 长号无按键、靠滑管位置改变管长，七个把位各有位置。初学先练低把位（1-3 把位）长音，建立把位肌肉记忆，再练把位移动。
+3. **气息与滑管配合。** 长号耗气大、气压要求高，气息不足音就虚。滑管移动要快而准（与气息配合），初学先练慢速把位切换，再练乐句。
+4. **常见误区**：① 用嘴唇用力抿控制音高——音高靠滑管位置与气息，抿嘴只会累且音不准；② 一上来就练连续滑音——连续滑音须留在同一分音支线上，要在把位稳后才碰；③ 忽视气息支持——长号费气，要练腹式呼吸建立气息支撑。
+5. **自测标准**：中音区长音口型稳定、音不抖；低把位（1-3）把位记忆可靠；慢速把位切换干净。达到这三条，就可以练简单长号曲与把位音阶了。
 
 ## 下一步
 
@@ -412,6 +423,28 @@ It is a rare case in instrument history where a design was right the first time.
   musical work in jazz and contemporary music (joining, sighing, mocking).
 - "Its intonation is as hard as a horn's." It is easier — the slide provides a continuously
   adjustable physical means.
+
+## Practice and getting started
+
+The trombone is a brass instrument where "the slide provides a continuously adjustable pitch"; the beginner's
+core is "embouchure, position memory and slide control", with continuous glissando as the signature.
+
+1. **Embouchure and mouthpiece.** The trombone mouthpiece is larger than the trumpet's; rest the lips inside
+   the cup with corners drawn slightly as in a smile. The embouchure is "natural closure plus passing air",
+   not a hard pursing. Drill middle-register long tones first to find a stable embouchure.
+2. **Position memory is the core.** The trombone has no valves and changes tube length by slide position, with
+   seven positions each having its own spot. Drill low positions (1–3) long tones first to build positional
+   muscle memory, then position shifts.
+3. **Breath and slide together.** The trombone consumes much air at high pressure; thin breath makes the tone
+   airy. Slide movement must be fast and accurate (coordinated with breath); drill slow position changes
+   first, then phrases.
+4. **Common pitfalls**: (1) pressing the lips hard to control pitch — pitch comes from slide position and
+   breath, and pursing only tires you and misses the note; (2) jumping to continuous glissando at once — a
+   glissando must stay on one harmonic series and waits until positions are steady; (3) ignoring breath
+   support — the trombone is air-hungry, so drill belly breathing to build support.
+5. **Self-check**: stable embouchure on middle-register long tones with no wobble; reliable low-position (1–3)
+   memory; clean slow position changes. Meet these three and you can play simple trombone pieces and position
+   scales.
 
 ## Next
 

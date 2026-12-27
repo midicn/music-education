@@ -17,7 +17,8 @@ links:
   - "[[glossary:gain-staging]]"
 sources:
   - 信噪比的定义与测量，参通行录音教材
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Signal-to-Noise%20Ratio · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

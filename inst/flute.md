@@ -31,9 +31,10 @@ sources:
   - 结构依通行制琴资料：现代 C 调长笛总长约 67 厘米，分头管、管身、尾管三节，管径约 19 毫米，Böhm 体系按键
   - 「现代长笛的管径比例与键系由 Theobald Böhm 在 19 世纪中叶确立」依乐器史（约 1847 年定型）
   - 「音域 C4–D7」依通行配器资料（标准音域 C4–C7，高音可延伸至 D7，低音加键可下探至 B3）
-  - 「长笛属气鸣乐器、不发声体不是簧片而是被吹口边缘切开的气流」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「长笛属气鸣乐器、不发声体不是簧片而是被吹口边缘切开的气流」依 Hornbostel–Sachs 分类
   - ⚠️ 库内标题可确认为长笛的曲目有 105 条 —— 本条取其中许可最宽、文献地位最具代表性者
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Flute · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -205,6 +206,16 @@ updated: 2026-11-02
 - 长笛由嘴唇直接塑造气流，竖笛由固定风道导流；竖笛也能演奏花舌等扩展技法。
 - 更快的气流不仅改变音量和音色，还可能使音偏高或进入高一音区。
 - 键系让演奏者控制手指够不到或不能同时覆盖的音孔，孔位因此能按声学需要安排。
+
+## 练习与入门
+
+长笛是「气声即音色」的木管——没有簧片、全靠气流吹过吹孔 edge 发声，入门核心是「口风角度 + 气息支撑」。
+
+1. **口风是第一课。** 长笛的发声全靠嘴唇对准吹孔 edge 的气流角度。初学先练「虚吹」：不把音按实、只找能让长笛响的口风位置（下唇贴吹孔、气流角度约 30 度），找到稳定发音的唇形。
+2. **气息支撑是根本。** 长笛耗气大、气压要求高，气息不足音就虚且不准。先练各音区（低/中/高）长音（音不抖、气不断），建立足够的气息支撑，再练音阶。
+3. **手指与键系配合。** 长笛键系复杂，初学先练基本音阶的指法（从低音区开始），手指起落要干净、不要抬太高。颤音由腹肌控制气流脉动（不是靠手指），这是长笛与弦乐颤音的重要区别。
+4. **常见误区**：① 口风角度不对图出声——角度偏了音就虚且不准，要先固定口风再谈音准；② 用力的吹——长笛靠气流角度不是靠猛吹，猛吹只会破音且累；③ 一上来就练花舌泛音——近代技法要在基本发音与音阶稳后才碰。
+5. **自测标准**：能找到稳定发音的口风位置；中音区长音气稳音不抖；基本音阶指法干净。达到这三条，就可以练简单长笛曲与入门独奏了。
 
 ## 下一步
 
@@ -389,7 +400,29 @@ The piccolo is written an octave below its sound, the alto flute a perfect fourt
 - Woodwind does not mean wooden: flute materials vary without changing the air-jet principle.
 - The lips shape a flute jet directly; a recorder uses a fixed duct. Recorders can also use flutter tonguing and other extended techniques.
 - A faster jet changes colour and loudness, and may sharpen the pitch or select a higher register.
-- Keywork operates holes beyond the fingers’ reach or coverage, allowing their positions to suit acoustic requirements.
+- Keywork operates holes beyond the fingers' reach or coverage, allowing their positions to suit acoustic requirements.
+
+## Practice and getting started
+
+The flute is a woodwind where "the breath is the tone" — with no reed it sounds entirely through airflow
+across the blow hole's edge, and the beginner's core is "embouchure angle plus breath support".
+
+1. **The embouchure is the first lesson.** The flute sounds entirely through the angle of the lips' airflow
+   across the blow hole's edge. Drill "breathing tone" first: without sealing notes, just find the embouchure
+   position that makes the flute speak (lower lip against the blow hole, airflow angle about 30 degrees) and
+   settle on a stable lip shape.
+2. **Breath support is the foundation.** The flute consumes much air at high pressure; thin breath makes the
+   tone airy and inaccurate. Drill long tones in each register (low, middle, high) first (steady air, no
+   wobble) to build enough support, then scales.
+3. **Fingers and keywork together.** The flute's keywork is complex; drill basic scale fingerings first (from
+   the low register), with clean finger action that does not lift too high. Vibrato comes from abdominal air
+   pulsation (not the fingers) — a key difference from string vibrato.
+4. **Common pitfalls**: (1) forcing a sound with a wrong embouchure angle — off-angle makes the tone airy and
+   inaccurate, so fix the embouchure before pitch; (2) blowing hard — the flute relies on airflow angle, not
+   brute force, and forcing only cracks the tone and tires you; (3) jumping to flutter tongue or harmonics at
+   once — modern techniques wait until basic tone and scales are steady.
+5. **Self-check**: you can find a stable speaking embouchure; steady, unshaky middle-register long tones;
+   clean basic scale fingerings. Meet these three and you can play simple flute pieces and beginner solos.
 
 ## Next
 

@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Variations".
   - Charles Rosen, The Classical Style.
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Variations · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-11-02
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","G4","F#4","D4","B3","G3","G3","B3","D4","B4","A4","D4","B3","G3"],"label":"主题与第一次变形","label_en":"Theme and first reshaping","hint":"低音与和声不动，上面的旋律换了节奏","hint_en":"The bass and harmony stay; the melody changes its rhythm"}
 ```
+
+## 延伸核对
+
+《变奏曲》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:theme-variations]]、[[glossary:ostinato]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-002441、atepp-003121、atepp-003113）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Variation is not repetition; the theme is understood anew each time. It need not
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["G3", "B3", "D4", "G4", "F#4", "D4", "B3", "G3", "G3", "B3", "D4", "B4", "A4", "D4", "B3", "G3"], "label": "Theme and first reshaping", "label_en": "Theme and first reshaping", "hint": "低音与和声不动，上面的旋律换了节奏", "hint_en": "The bass and harmony stay; the melody changes its rhythm"}
 ```
+
+## Verification notes
+
+For Variations, its time coordinate is [[period:classical]]; further reading centres on [[glossary:theme-variations]], [[glossary:ostinato]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-002441, atepp-003121, atepp-003113) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

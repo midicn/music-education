@@ -17,7 +17,8 @@ links:
   - "[[glossary:legato]]"
 sources:
   - 延音线与连音线的区别，参 The New Grove Dictionary of Music and Musicians, "Tie" 与 "Slur"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tie · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

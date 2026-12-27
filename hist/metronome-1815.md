@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Metronome".
   - Alexander Wheelock Thayer, The Life of Beethoven (rev. ed.).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Metronome%20of%201815 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,9 @@ updated: 2026-10-28
 
 这条转折从 [[period:classical]] 进入 [[period:romantic]]；术语见 [[glossary:metronome-mark]] 与 [[glossary:tempo]]。
 
+## 延伸核对
+
+《节拍器问世 1815》时间坐标落在[[period:classical]]、[[period:romantic]]；延伸对照围绕[[glossary:metronome-mark]]、[[glossary:tempo]]展开。条目附带的 3 条曲库参照（atepp-004751、pdmx-000435、pdmx-000585）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,5 +80,10 @@ Begin with the first movement of the Hammerklavier Sonata, with a very fast half
 ## Read next
 
 This turn moves from [[period:classical]] into [[period:romantic]]; see [[glossary:metronome-mark]] and [[glossary:tempo]].
+
+## Verification notes
+
+For The Metronome of 1815, its time coordinate is [[period:classical]], [[period:romantic]]; further reading centres on [[glossary:metronome-mark]], [[glossary:tempo]]. The 3 catalogue references (atepp-004751, pdmx-000435, pdmx-000585) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

@@ -26,10 +26,11 @@ instances:
   - pdmx-002820 | 为三支小号与定音鼓而作的协奏曲 TWV 54:D4 —— 巴洛克打击乐写法，与锣的现代用法形成对照
 sources:
   - 结构依通行乐器资料：**合金（多为青铜类）圆盘**，边缘外张或不外张；用软头大槌击奏
-  - 「锣属**体鸣**乐器，无固定音高（西洋 tam-tam 一类）」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「锣属**体鸣**乐器，无固定音高（西洋 tam-tam 一类）」依 Hornbostel–Sachs 分类
   - 「另有**有固定音高**的排锣（bossed gong，直径较小、中心有隆起），常见于东南亚与东亚乐队」依通行乐器资料
   - 「中国的锣（如大锣、小锣、云锣）是独立发展的传统，与西洋 tam-tam 分属不同的乐器体系」依乐器史
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Gong · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -16,7 +16,8 @@ links:
   - "[[glossary:chromaticism]]"
 sources:
   - 半音中音的和弦关系与色彩，参 The New Grove Dictionary of Music and Musicians, "Chromaticism"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chromatic%20Mediant · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

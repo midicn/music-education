@@ -21,7 +21,8 @@ instances:
 sources:
   - 铃木教学法流程的通识性介绍；各乐器分支的具体差异与争议不在这里展开
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-29
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Suzuki%20Method%20%E2%80%94%20Learning%20Music%20Like%20a%20First%20Language · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用教学实践整理，不涉及外部数据引用
   - 涉及的旋律均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Can%20You%20Learn%20Music%20Without%20Reading%20Notation%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -69,7 +70,16 @@ updated: 2026-09-28
 - 中国人的老朋友：[[concept:jianpu|简谱]] 为什么好用、局限在哪。
 - 音的长短怎么记：[[concept:note-values|音符时值]]。
 - 想顺带认识吉他的六线谱：从 [[instrument:classical-guitar|古典吉他]] 开始。
-:::
+
+## 继续系统学习
+
+围绕「不识谱，能学音乐吗」这个起步问题，下面按由浅入深列出课程；若想把“能开始——但识谱是「自己开路」的能力，值得补上”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 2 课 · 五线谱与谱号](../../course/course-l02-staff/)
+- [第 5 课 · 简谱与首调](../../course/course-l05-jianpu/)
+- [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
+
+
 
 ::: en
 Split the question in two: **Can you learn without notation? Yes. Should you pick it up? Yes, recommended.**
@@ -115,4 +125,13 @@ The other half of notation is duration. The pattern below moves through one beat
 - An old friend in China: why [[concept:jianpu|numbered notation]] works, and where it stops.
 - How lengths are written: [[concept:note-values|Note Values]].
 - Curious about guitar tablature along the way: start from the [[instrument:classical-guitar|classical guitar]].
-:::
+
+## Continue with the course
+
+For the starting question “Can You Learn Music Without Reading Notation?”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward You can start without it — but reading is the skill that lets you go anywhere on your own
+
+- [Lesson 2 · The Staff and the Clef](../../course/course-l02-staff/)
+- [Lesson 5 · Jianpu and Movable Do](../../course/course-l05-jianpu/)
+- [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
+
+

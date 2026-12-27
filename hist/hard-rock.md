@@ -23,7 +23,8 @@ instances:
 sources:
   - Keith Shadwick, Led Zeppelin（Backbeat Books, 2005），用于核对乐队年代与 1970 年代场景
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Hard Rock，用于交叉核对风格特征与谱系
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hard%20Rock · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":130,"cycles":4,"label":"riff 上的八分推进","label_en":"Eighth-note drive under the riff","hint":"把重音放在每小节的第二与第四拍","hint_en":"Put the weight on beats two and four"}
 ```
+
+## 延伸核对
+
+《硬摇滚》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:timbre]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 4 条曲库参照（groove-000507、groove-000654、groove-000672、groove-000811）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Hard rock is not heavy metal, since it keeps a blues skeleton while metal turns 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":130,"cycles":4,"label":"Eighth-note drive under the riff","hint":"Put the weight on beats two and four"}
 ```
+
+## Verification notes
+
+For Hard Rock, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:timbre]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 4 catalogue references (groove-000507, groove-000654, groove-000672, groove-000811) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

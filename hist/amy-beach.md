@@ -23,7 +23,8 @@ instances:
 sources:
   - 比奇生平、波士顿时期与作品编号，参 The New Grove Dictionary of Music and Musicians, "Beach, Amy"
   - 十九世纪美国女性作曲家与交响曲创作的背景，参通行比奇研究；实例 why 为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Amy%20Beach · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["F4","A4","C5","F5","E5","C5","A4","F4","G4","B4","D5","G5"],"label":"比奇的素描——一首小品一种颜色","label_en":"Beach's sketch: one piece, one colour","hint":"借钢琴近似，听和声在两句之间换了颜色。真正的 Op.15 每首都有独立的画面与踏板安排。","hint_en":"A piano stands in: hear the harmony change colour between two phrases. Each real Op.15 piece has its own picture and its own pedalling."}
 ```
+
+## 延伸核对
+
+《比奇》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:character-piece]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-000674、giantmidi-000682、giantmidi-000679、openscore-000866）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -59,7 +64,7 @@ updated: 2026-10-30
 
 **Amy Beach** (1867–1944) was born in Henniker, New Hampshire, and moved to Boston as a child. She studied piano with Perabo and Baermann and taught herself composition from treatises on orchestration and counterpoint by Berlioz and Cherubini. In 1885 she married Dr Henry Beach and largely withdrew from public performance; after his death she toured again, played her own music in Europe in the 1910s, and died in New York in 1944.
 
-## His place
+## Her place
 
 Beach represents the **Boston classical circle of the late nineteenth century** and was the first American woman to compose a symphony. The Gaelic Symphony, premiered by the Boston Symphony in 1896, made her name at once. Her language is close to Brahms and Tchaikovsky, built on development and orchestration; her piano music is mostly character pieces with titles pointing to landscape, fairy tale and local colour. Record catalogues often list her under the surname Beach alone, which is worth remembering when searching.
 
@@ -80,4 +85,10 @@ Beach matters on two levels. She proved with a symphony that an American woman c
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["F4","A4","C5","F5","E5","C5","A4","F4","G4","B4","D5","G5"],"label":"Beach's sketch: one piece, one colour","label_en":"Beach's sketch: one piece, one colour","hint":"A piano stands in: hear the harmony change colour between two phrases. Each real Op.15 piece has its own picture and its own pedalling.","hint_en":"A piano stands in: hear the harmony change colour between two phrases. Each real Op.15 piece has its own picture and its own pedalling."}
 ```
+
+## Verification notes
+
+For Amy Beach, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:character-piece]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-000674, giantmidi-000682, giantmidi-000679, openscore-000866) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

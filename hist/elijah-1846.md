@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Elijah".
   - R. Larry Todd, Mendelssohn, A Life in Music (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Elijah%20Premieres · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,9 @@ updated: 2026-10-28
 
 这条转折属于 [[period:romantic]]；体裁见 [[glossary:oratorio]]，复调见 [[glossary:counterpoint]]，乐器见 [[instrument:trumpet]]。
 
+## 延伸核对
+
+《《以利亚》首演》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:oratorio]]、[[glossary:counterpoint]]展开；音色参照可对照[[instrument:trumpet]]。条目附带的 3 条曲库参照（pdmx-000760、pdmx-001324、pdmx-001766）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +80,10 @@ Begin with the prophet's recitative, the orchestra following the stresses of spe
 ## Read next
 
 This turn belongs to [[period:romantic]]; see [[glossary:oratorio]] and [[glossary:counterpoint]], and [[instrument:trumpet]].
+
+## Verification notes
+
+For Elijah Premieres, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:oratorio]], [[glossary:counterpoint]]; timbre references include [[instrument:trumpet]]. The 3 catalogue references (pdmx-000760, pdmx-001324, pdmx-001766) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

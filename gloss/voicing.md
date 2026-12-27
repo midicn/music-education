@@ -17,7 +17,8 @@ links:
   - "[[glossary:close-position]]"
 sources:
   - 和弦排列与声部安排，参 The New Grove Dictionary of Music and Musicians, "Voicing" 与 "Harmony"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Voicing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

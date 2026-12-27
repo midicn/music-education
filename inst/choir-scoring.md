@@ -32,8 +32,9 @@ instances:
   - chinafolk-004628 | 《锣鼓一打三不齐》 — 尝试给旋律配一个持续低音，比较单声部与两声部的区别；新增声部属于自己的改编。（仅限学习研究）
 sources:
   - "American Choral Directors Association — High School SATB Honor Choir Files. https://acda.org/conferences/honorchoirs/high-school-satb-honor-choir-files"
-  - "Robert Duff and Brandeis Chamber Singers — Chamber Singers Learning Module 2: Coro Spezzati (2020). https://scholarworks.brandeis.edu/esploro/outputs/activity/Chamber-Singers-Learning-Module-2-Coro/9924126024701921"
-updated: 2026-11-02
+  - "Robert Duff and Brandeis Chamber Singers — Chamber Singers Learning Module 2：Coro Spezzati (2020). https://scholarworks.brandeis.edu/esploro/outputs/activity/Chamber-Singers-Learning-Module-2-Coro/9924126024701921"
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Choir%20scoring · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

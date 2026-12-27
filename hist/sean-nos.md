@@ -21,7 +21,8 @@ instances:
 sources:
   - Tomás Ó Canainn, Traditional Music in Ireland（Routledge, 1978），用于核对无伴奏唱法与地方风格
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Sean-nós，用于交叉核对年代与曲目类型
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sean-N%C3%B3s · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ sean-nós 不是凯尔特背景音乐，它没有伴奏，也不靠乐器。它�
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["D4","E4","F4","G4","F4","E4","D4","C4"],"label":"无伴奏的装饰线条","hint":"想象一个嗓子在长音上加滑音，句子长短不齐"}
 ```
+
+## 延伸核对
+
+《爱尔兰老歌》延伸对照围绕[[glossary:ornaments]]展开；音色参照可对照[[instrument:voice]]、[[instrument:harp]]。条目附带的 3 条曲库参照（essen-001318、essen-001308、norbeck-000294）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ Sean-nós is not Celtic background music; it has no accompaniment and does not r
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["D4","E4","F4","G4","F4","E4","D4","C4"],"label":"无伴奏的装饰线条","hint":"想象一个嗓子在长音上加滑音，句子长短不齐"}
 ```
+
+## Verification notes
+
+For Sean-Nós, further reading centres on [[glossary:ornaments]]; timbre references include [[instrument:voice]], [[instrument:harp]]. The 3 catalogue references (essen-001318, essen-001308, norbeck-000294) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

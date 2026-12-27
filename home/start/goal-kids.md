@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用儿童音乐教育实践整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20with%20Kids%20at%20Home%20%E2%80%94%20Where%20to%20Start · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -59,7 +60,17 @@ updated: 2026-09-28
 - 想找一件「孩子的第一件乐器」：[[instrument:recorder|竖笛]] 和 [[instrument:ukulele|尤克里里]] 都是友好选项。
 - 节奏游戏怎么做：[[concept:rhythm-training|节奏训练方法]]。
 - 等孩子大一点，想听古典作品里的「儿童曲集」：儿童曲目一直是作曲家的传统。
-:::
+
+## 继续系统学习
+
+围绕「想给孩子做音乐启蒙，从哪开始」这个起步问题，下面按由浅入深列出课程；若想把“目标是让孩子把音乐和快乐连起来，不是提前学会”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 1 课 · 声音是什么](../../course/course-l01-sound/)
+- [第 22 课 · 弦乐](../../course/course-l22-strings/)
+- [第 25 课 · 打击乐](../../course/course-l25-percussion/)
+- [第 26 课 · 民族乐器](../../course/course-l26-folk/)
+
+
 
 ::: en
 The easiest way to get music education wrong is to treat it as "learning early". The real goal is different: **wire music together with fun, safety and company.** That connection lasts a lifetime.
@@ -95,4 +106,14 @@ One of the first musical ideas a child can grasp — high and low. Listen togeth
 - Looking for a "first instrument": the [[instrument:recorder|recorder]] and the [[instrument:ukulele|ukulele]] are friendly options.
 - How rhythm games work: [[concept:rhythm-training|Rhythm Training]].
 - When the child is older, look up the "children's albums" written by real composers — a lasting tradition.
-:::
+
+## Continue with the course
+
+For the starting question “Music with Kids at Home — Where to Start”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward The goal is to wire music to joy — not to learn early
+
+- [Lesson 1 · What Sound Is](../../course/course-l01-sound/)
+- [Lesson 22 · Strings](../../course/course-l22-strings/)
+- [Lesson 25 · Percussion](../../course/course-l25-percussion/)
+- [Lesson 26 · Folk Instruments](../../course/course-l26-folk/)
+
+

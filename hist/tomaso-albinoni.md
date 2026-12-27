@@ -22,7 +22,8 @@ instances:
 sources:
   - 阿尔比诺尼生平、威尼斯出版的作品集与歌剧目录，参 The New Grove Dictionary of Music and Musicians 的 Albinoni 条
   - 《g 小调慢板》1958 年由贾佐托整理出版的经过，参通行巴洛克协奏曲研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tomaso%20Albinoni · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Oboe","synth":"reed","phrase":["A4","G4","F4","E4","D4","C#4","D4","E4"],"label":"双簧管在弦乐上唱的一句","label_en":"One oboe phrase over the strings","hint":"借 Oboe 单线示意。真实的协奏曲里这句下面有弦乐与通奏低音，独奏只是浮在上面的一层。","hint_en":"A single Oboe line stands in. In the real concerto strings and continuo run underneath, and the solo merely floats on top."}
 ```
+
+## 延伸核对
+
+《托马索·阿尔比诺尼》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:continuo]]展开；音色参照可对照[[instrument:oboe]]。条目附带的 3 条曲库参照（pdmx-001114、pdmx-001608、pdmx-002168）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ His concertos put the oboe on the solo platform; such works were then published 
 ```audiolab
 {"type": "instrument", "gm": "Oboe", "synth": "reed", "phrase": ["A4", "G4", "F4", "E4", "D4", "C#4", "D4", "E4"], "label": "One oboe phrase over the strings", "label_en": "One oboe phrase over the strings", "hint": "借 Oboe 单线示意。真实的协奏曲里这句下面有弦乐与通奏低音，独奏只是浮在上面的一层。", "hint_en": "A single Oboe line stands in. In the real concerto strings and continuo run underneath, and the solo merely floats on top."}
 ```
+
+## Verification notes
+
+For Tomaso Albinoni, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:continuo]]; timbre references include [[instrument:oboe]]. The 3 catalogue references (pdmx-001114, pdmx-001608, pdmx-002168) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

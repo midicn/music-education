@@ -19,7 +19,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Xiao%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Shakuhachi","synth":"blown","phrase":["G3","A3","C4","D4","E4","D4","C4","A3","G3"],"label":"洞箫的竖吹与气声（尺八近似）","label_en":"Xiao breath and vertical blow, shakuhachi approximation","hint":"尺八与箫同为竖吹竹管，听气声与句尾的收；箫没有尺八那样强的吹气噪音，音量更小","hint_en":"The shakuhachi and the xiao are both vertical bamboo tubes; hear the breath and the closing phrase. The xiao has less breath noise and a smaller volume"}
 ```
+
+## 延伸核对
+
+《箫传统》音色参照可对照[[instrument:xiao]]。条目附带的 3 条曲库参照（essen-000460、essen-000473、chinafolk-008983）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -72,4 +77,10 @@ The xiao is often confused with the panpipe, or described as a vertical dizi. A 
 ```audiolab
 {"type":"instrument","gm":"Shakuhachi","synth":"blown","phrase":["G3","A3","C4","D4","E4","D4","C4","A3","G3"],"label":"Xiao breath and vertical blow, shakuhachi approximation","label_en":"Xiao breath and vertical blow, shakuhachi approximation","hint":"The shakuhachi and the xiao are both vertical bamboo tubes; hear the breath and the closing phrase. The xiao has less breath noise and a smaller volume","hint_en":"The shakuhachi and the xiao are both vertical bamboo tubes; hear the breath and the closing phrase. The xiao has less breath noise and a smaller volume"}
 ```
+
+## Verification notes
+
+For The Xiao Tradition, timbre references include [[instrument:xiao]]. The 3 catalogue references (essen-000460, essen-000473, chinafolk-008983) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

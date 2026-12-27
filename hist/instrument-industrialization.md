@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Instrument making".
   - Cyril Ehrlich, The Piano, A History (Clarendon Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Industrialisation%20of%20Instruments · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ## 相关
 
 乐器工业化属于[[period:romantic]]并延续到[[period:modern]]，最大受益者是[[instrument:piano]]，最响亮的名片是[[instrument:trumpet]]。
+
+## 延伸核对
+
+《乐器的工业化》时间坐标落在[[period:romantic]]、[[period:modern]]；音色参照可对照[[instrument:piano]]、[[instrument:trumpet]]。条目附带的 3 条曲库参照（pdmx-001046、pdmx-000156、giantmidi-006221）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Hear the roar of Liszt's First Piano Concerto, the brass unison of Sousa's Liber
 ## Related
 
 Instrument industrialisation belongs to [[period:romantic]] and continues into [[period:modern]]; its greatest beneficiary is the [[instrument:piano]], and its loudest calling card is the [[instrument:trumpet]].
+
+## Verification notes
+
+For The Industrialisation of Instruments, its time coordinate is [[period:romantic]], [[period:modern]]; timbre references include [[instrument:piano]], [[instrument:trumpet]]. The 3 catalogue references (pdmx-001046, pdmx-000156, giantmidi-006221) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

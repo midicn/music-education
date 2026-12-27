@@ -23,7 +23,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chinese%20Opera%20Genres · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 常见误解
 
 常见误解是把剧种等同于省份，或以为京剧可以代表全部戏曲。同一声腔常跨数省，一个省也可以有多种剧种；京剧只是皮黄腔的一支，昆曲、梆子、高腔各有自己的高峰。
+
+## 延伸核对
+
+《中国戏曲剧种》延伸对照围绕[[glossary:xiqu]]、[[glossary:shengqiang]]、[[glossary:banqiangti]]、[[glossary:qupai]]展开。条目附带的 4 条曲库参照（essen-000496、chinafolk-000758、chinafolk-007086、chinafolk-005551）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ Begin with Sichuan's Kangding Love Song, Guangdong's Rain Falls Hard, Shaanxi's 
 ## Common misunderstandings
 
 It is common to equate a genre with a province, or let Peking Opera stand for all xiqu. One vocal family can cross provinces, and one province can hold many genres; Peking Opera is one branch of pihuang, while Kunqu, bangzi and gaoqiang each have peaks.
+
+## Verification notes
+
+For Chinese Opera Genres, further reading centres on [[glossary:xiqu]], [[glossary:shengqiang]], [[glossary:banqiangti]], [[glossary:qupai]]. The 4 catalogue references (essen-000496, chinafolk-000758, chinafolk-007086, chinafolk-005551) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -37,7 +37,8 @@ sources:
  - **世界对照**：「同类乐器在世界多地独立出现：古希腊的潘笛 · 罗马尼亚的 nai · 中国的排箫 · 安第斯山的 siku 与 zampoña 等」（详见站内[[instrument:pan-flute|排箫（西洋木管）]]条目）依乐器史与民族音乐学
  - 「排箫音域约 **G3–G6**（视管数与形制而定）」依通行乐器资料
  - 「排箫属于八音中的**竹**」依通行资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Paixiao%20%28Chinese%20panpipes%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -307,6 +308,16 @@ updated: 2026-09-26
  最后一栏连起来看："多管"与"单管"的分岔，其实是"音高放在哪里"的分岔 ——
 排箫把音高放在"管"里（做十三根），笛箫把音高放在"指法"里（做六个孔）。
 而排箫选择了前者，于是它天生整齐，也天生不能滑音。
+
+## 练习与入门
+
+排箫是「每管一音、靠气流吹管口 edge」的吹管乐器，入门核心是「口风角度 + 各管切换 + 气息稳」。
+
+1. **口风角度是第一课。** 排箫发声靠气流吹过管口 edge，口风角度决定音高与音色。初学先练「虚吹」：找能让单根管响的稳定口风位置（嘴唇对准管口、角度约 30-45 度）。
+2. **各管切换要准。** 排箫每管一音，切换管位时头与乐器角度要跟着变（低音管角度大、高音管角度小）。初学先练相邻管的平稳切换，再练音阶。
+3. **气息稳是核心。** 排箫耗气适中但每管阻力不同，气息不稳音就虚。先练各管长音（音不抖、气不断），建立气息平稳感，再练乐句。
+4. **常见误区**：① 用力的吹——排箫靠口风角度不是靠猛吹，猛吹只会破音；② 切换管时头不动——角度不对音就偏高或偏低；③ 一上来就练快速乐句——要先练稳单管与相邻切换。
+5. **自测标准**：能找到稳定发音的口风角度；相邻管切换平稳、音准可靠；各管长音气稳音不抖。达到这三条，就可以练简单排箫曲与音阶了。
 
 ## 下一步
 
@@ -595,6 +606,27 @@ Three cues:
  Read the last column together: **the fork between "many tubes" and "one tube" is a fork about where pitch
 lives — the paixiao keeps pitch in the tubes (make thirteen); the flute keeps pitch in the fingers
 (make six holes).** The paixiao chose the tubes, and so it is born even — and born unable to glide.
+
+## Practice and getting started
+
+The paixiao is a wind instrument where "each tube is one note, sounded by blowing across the tube's edge";
+the beginner's core is "embouchure angle, tube switching and steady breath".
+
+1. **The embouchure angle is the first lesson.** The paixiao sounds by airflow across the tube's edge, and the
+   angle decides pitch and tone. Drill "breathing tone" first: find a stable embouchure position for a single
+   tube (lips aimed at the tube opening, angle about 30–45 degrees).
+2. **Switching tubes must be accurate.** Each tube is one note, so the head and instrument angle must change
+   with the tube (a larger angle for low tubes, smaller for high). Drill smooth switching between adjacent
+   tubes first, then scales.
+3. **Steady breath is the core.** The paixiao's air demand is moderate but each tube's resistance differs;
+   unsteady breath makes the tone airy. Drill long tones on each tube first (steady air, no wobble), then
+   phrases.
+4. **Common pitfalls**: (1) blowing hard — the paixiao relies on embouchure angle, not force, and forcing only
+   cracks the tone; (2) keeping the head still when switching tubes — a wrong angle makes the pitch go sharp
+   or flat; (3) jumping to fast passages at once — steady single tubes and adjacent switching come first.
+5. **Self-check**: you can find a stable speaking embouchure angle; adjacent tube switching is smooth and in
+   tune; long tones on each tube with steady air and no wobble. Meet these three and you can play simple
+   paixiao pieces and scales.
 
 ## Next
 

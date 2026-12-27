@@ -21,7 +21,8 @@ instances:
 sources:
   - 演出行业的通识性结构描述，不涉及具体票务数据与公司
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Live%20Business%20%E2%80%94%20Tickets%2C%20Venues%20and%20Tours · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

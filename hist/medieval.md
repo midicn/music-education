@@ -25,11 +25,21 @@ sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Medieval music".
   - Richard Hoppin, Medieval Music (Norton, 1978).
   - Richard Taruskin, The Oxford History of Western Music, vol. 1.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Medieval%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 中世纪常被叫作黑暗时代，但西方记谱、调式、复调与最早的具名作曲家都在这一千年里成形。教堂是主要雇主，音乐首先是一门祈祷的技术。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时代背景 | 西罗马崩溃后，修道院与主教座堂保存了文字和音乐。 |
+| 音乐特征 | 圣咏是单声部，没有固定拍子，旋律跟着拉丁文的重音起伏，调式靠终止音与音域辨认。 |
+| 体裁与形式 | 弥撒把垂怜经、荣耀经、信经、圣哉经、羔羊经组成一套；经文歌在圣咏固定旋律上叠加不同歌词，既是宗教作品也是技术展示。 |
+| 乐器与编制 | 人声居中心，教堂尽量不用器乐，因为器乐被认为缺少明确语义。 |
 
 ## 时代背景
 
@@ -152,6 +162,15 @@ updated: 2026-10-28
 
 ::: en
 The Middle Ages is called a dark age, yet the thousand years between Rome's fall and the Renaissance produced Western notation, modal theory, polyphony and the first named composers. The church was the main employer; music was first a technology of prayer.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| The world behind the music | After Rome collapsed, monasteries and cathedrals preserved books and music. |
+| What the music does | Chant is monophonic and has no fixed beat: the melody follows Latin stress, and mode is heard through the final and the range. |
+| Genres and forms | The Mass sets Kyrie, Gloria, Credo, Sanctus and Agnus Dei as a cycle. |
+| Instruments and forces | Voices are central. |
 
 ## The world behind the music
 

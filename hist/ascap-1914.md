@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "ASCAP"（Oxford University Press），用于核对其 1914 年成立与许可模式
   - Russell Sanjek, American Popular Music and Its Business, Vol. 3（Oxford University Press, 1988），用于核对早期许可与广播冲突
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=ASCAP%20and%20Performing%20Rights · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条线属于 [[period:modern]]，制度见 [[glossary:music-copyright]]、[[glossary:royalty]] 与 [[glossary:licensing]]。
+
+## 延伸核对
+
+《表演权组织的诞生》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:music-copyright]]、[[glossary:royalty]]、[[glossary:licensing]]展开。条目附带的 3 条曲库参照（giantmidi-004937、giantmidi-004934、giantmidi-004932）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Gershwin's Rialto Ripples Rag, from 1917, was a piano rag ready for any venue. I
 ## Read next
 
 The thread belongs to [[period:modern]]; see [[glossary:music-copyright]], [[glossary:royalty]] and [[glossary:licensing]].
+
+## Verification notes
+
+For ASCAP and Performing Rights, its time coordinate is [[period:modern]]; further reading centres on [[glossary:music-copyright]], [[glossary:royalty]], [[glossary:licensing]]. The 3 catalogue references (giantmidi-004937, giantmidi-004934, giantmidi-004932) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

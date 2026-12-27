@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 滩簧与苏滩条目核对，未引用
   - 《中国曲艺音乐集成》编辑委员会编，中国曲艺音乐集成（中国 ISBN 中心）— 曲牌与坐唱形式核对，未引用
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tanhuang · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-30
 ## 常见误解
 
 常见误解是把滩簧当作沪剧的旧名，或以为它只有一个剧种。滩簧是系统与阶段，沪剧、锡剧、甬剧都由它分出；各地的语音、主奏与剧目并不相同。滩簧各班社的剧目互通，同一出《荡湖船》在苏州与上海唱法并不相同。滩簧的坐唱不化装，却要求艺人一人分饰几角，声音一转人物就换。这种本事后来被各剧种继承。
+
+## 延伸核对
+
+《滩簧》延伸对照围绕[[glossary:qupai]]、[[glossary:banqiangti]]展开；音色参照可对照[[instrument:pipa]]。条目附带的 4 条曲库参照（chinafolk-005928、chinafolk-006090、chinafolk-008854、chinafolk-008756）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Begin with Jiangsu Danghuchuan, a back-bank comic piece, and hear one singer sep
 ## Common misunderstandings
 
 Tanhuang is often treated as an old name for huju, or as a single genre. It is a system and a stage, from which huju, xiju and yongju separated; speech, lead instruments and repertory differ from place to place.
+
+## Verification notes
+
+For Tanhuang, further reading centres on [[glossary:qupai]], [[glossary:banqiangti]]; timbre references include [[instrument:pipa]]. The 4 catalogue references (chinafolk-005928, chinafolk-006090, chinafolk-008854, chinafolk-008756) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

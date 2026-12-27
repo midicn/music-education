@@ -17,7 +17,8 @@ links:
   - "[[glossary:bass-trap]]"
 sources:
   - 房间声学与监听环境，参 Philip Newell, Recording Studio Design 与 Everest & Pohlmann, Master Handbook of Acoustics
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Room%20Treatment · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

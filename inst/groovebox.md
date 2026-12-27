@@ -30,9 +30,10 @@ sources:
  - **工作站 vs Groovebox（一母同胞的分工）** —— 「**groovebox 类似工作站。一般区别是：常省略键盘或只有简化键盘、设计为便携、通常有更多用户控制**」；「**工作站常面向录音室音乐家与作曲家，groovebox 更适合现场演奏者**」→ **对照 music-workstation 条**：**同一父母（音源+音序+控制），两个孩子的性格——哥哥进棚，弟弟上台**； **「但两种描述的机器都被用在舞台和录音室」**
  - **最初的嘲讽（与 TB-303 的身世互为镜像）** —— 「**圈内一些最初嘲笑这些乐器（尤其 MC-303）与领域的开放导致标准下降**」；「**现在它们普遍被接受为在这个形式里有合法位置**」→ **对照 TB-303（被专业乐手拒绝后被舞池收养）——**「**MC-303 恰好相反：被圈内嘲讽，靠「降低门槛」最终赢得合法性——两条路，同一个终点**」
  - **MPC 是隔壁（不是 groovebox，却服务同一市场）** —— 「**Akai MPC 系列本身不能归入 groovebox 类，但服务相似市场——装备大量采样功能，特别流行于 hip-hop**」； **对照 samplers 条的 SP-1200（hip-hop 的 12-bit 砂砾）**：**MPC60（1988）· MPC4000/5000 旗舰——**「**采样+音序+打击垫」的 hip-hop 母语机**（**与 groovebox 的边界：垫与旋钮的优先级不同**）
- - **谱系（词前与词后）** —— 「**EMS Synthi AKS（1972 · 触控板键盘+数字音序——最早的一台）· Firstman SQ-01（1980）· MC-202（1983）· Linn 9000（1984）· Studio 440（1986）· SP-12（1986）· MPC60（1988）· MC-303（1996）**」；「**Korg Electribe 家族 · Yamaha RM1x/RS7000 · Roland MC-505/808/909 · Elektron Machinedrum/Monomachine**」；「**今天 groovebox 常是成熟的制作中心**」依专题类资料
- - 「Groovebox 属**电鸣**（Electrophone · 音源+音序+控制面一体机 · 现场向）」依 Hornbostel–Sachs 分类
-updated: 2026-10-05
+ - https://www.yamaha.com/en/musical_instrument_guide/ · **谱系（词前与词后）** —— 「**EMS Synthi AKS（1972 · 触控板键盘+数字音序——最早的一台）· Firstman SQ-01（1980）· MC-202（1983）· Linn 9000（1984）· Studio 440（1986）· SP-12（1986）· MPC60（1988）· MC-303（1996）**」；「**Korg Electribe 家族 · Yamaha RM1x/RS7000 · Roland MC-505/808/909 · Elektron Machinedrum/Monomachine**」；「**今天 groovebox 常是成熟的制作中心**」依专题类资料
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Groovebox 属**电鸣**（Electrophone · 音源+音序+控制面一体机 · 现场向）」依 Hornbostel–Sachs 分类
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20groovebox · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

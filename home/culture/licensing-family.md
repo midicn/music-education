@@ -21,7 +21,8 @@ instances:
 sources:
   - 授权通道的通识性描述，不构成法律意见；具体授权请咨询专业机构
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Licensing%20Family%20%E2%80%94%20Know%20the%20Table%20Before%20Using%20Someone%27s%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

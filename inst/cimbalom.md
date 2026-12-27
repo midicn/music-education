@@ -31,7 +31,8 @@ sources:
   - 「1874 年由布达佩斯的 József Schunda 改造定型：加四条腿、加阻尼踏板、扩展到四个八度」依通行乐器史
   - 「阻尼踏板按下时抬起全部毡垫，使弦自由振动」属该乐器制动机制，依通行演奏资料
   - 音域数据依通行乐器词典与制琴资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Cimbalom · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -17,7 +17,8 @@ links:
   - "[[glossary:yuefu]]"
 sources:
   - 法曲的来源与唐宋用法，参《中国音乐词典》与 Grove "China"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Faqu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

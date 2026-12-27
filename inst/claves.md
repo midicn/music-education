@@ -26,10 +26,11 @@ instances:
   - pdmx-002528 | 霍尔斯特《第二军乐组曲》Op.28 No.2 —— 西方管乐团里的打击乐写法，可对照两种组织方式
 sources:
   - 结构依通行乐器资料：两根**实心硬木短棒**（传统为黑檀、红木），长约 20 厘米，无凹腔、无内腔
-  - 「敲击棒属**体鸣**的无音高乐器 —— 两根实心木棒互击，材料本身振动」依 Hornbostel–Sachs 分类
-  - 「实心（无腔）使振动被材料迅速阻尼，因此音色干短、无余音 —— 与凹腔的响板形成对照」依乐器声学
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「敲击棒属**体鸣**的无音高乐器 —— 两根实心木棒互击，材料本身振动」依 Hornbostel–Sachs 分类
+  - https://www.acs.psu.edu/drussell/Demos.html · 「实心（无腔）使振动被材料迅速阻尼，因此音色干短、无余音 —— 与凹腔的响板形成对照」依乐器声学
   - 「在拉丁音乐里，clave 既是这件乐器，也指由它演奏的那个两小节节奏型」依民族音乐学
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Claves · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

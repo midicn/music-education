@@ -23,7 +23,8 @@ instances:
 sources:
   - Leo Beranek, Concert Halls and Opera Houses (Springer).
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Acoustics".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Acoustics%20of%20the%20Concert%20Hall · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 相关
 
 声学参数见[[glossary:reverb]]与[[glossary:room-mode]]，历史背景见[[period:romantic]]，教堂混响的代表是[[instrument:organ]]。
+
+## 延伸核对
+
+《音乐厅的声学》时间坐标落在[[period:baroque]]、[[period:romantic]]；延伸对照围绕[[glossary:reverb]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（pdmx-000787、pdmx-000165、mutopia-000497、aria-194881）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ Start with Handel's fireworks music, written for a large band outdoors with no h
 ## Related
 
 See [[glossary:reverb]] and [[glossary:room-mode]], the era in [[period:romantic]], and the church acoustic in [[instrument:organ]].
+
+## Verification notes
+
+For The Acoustics of the Concert Hall, its time coordinate is [[period:baroque]], [[period:romantic]]; further reading centres on [[glossary:reverb]]; timbre references include [[instrument:organ]]. The 4 catalogue references (pdmx-000787, pdmx-000165, mutopia-000497, aria-194881) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

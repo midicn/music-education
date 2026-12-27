@@ -17,7 +17,8 @@ links:
   - "[[glossary:tonality]]"
 sources:
   - 五度圈的构造与调号关系，参 The New Grove Dictionary of Music and Musicians, "Circle of fifths"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Circle%20of%20Fifths · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

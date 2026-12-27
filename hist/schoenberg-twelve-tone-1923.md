@@ -21,7 +21,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Schoenberg".
   - Ethan Haimo, Schoenberg's Serial Odyssey (Oxford University Press, 1990).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Twelve-Tone%20Method%2C%201923 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于[[period:modern]]，连接[[glossary:chromaticism]]与[[glossary:counterpoint]]。
+
+## 延伸核对
+
+《十二音技法1923》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:chromaticism]]、[[glossary:counterpoint]]展开。条目附带的 3 条曲库参照（giantmidi-001029、giantmidi-001027、atepp-000115）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -78,4 +83,10 @@ Begin with the Suite, Op. 25, and notice how gavotte, musette and gigue are rewr
 ## Read next
 
 This turn belongs to [[period:modern]] and connects [[glossary:chromaticism]] and [[glossary:counterpoint]].
+
+## Verification notes
+
+For Twelve-Tone Method, 1923, its time coordinate is [[period:modern]]; further reading centres on [[glossary:chromaticism]], [[glossary:counterpoint]]. The 3 catalogue references (giantmidi-001029, giantmidi-001027, atepp-000115) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

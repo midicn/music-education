@@ -27,11 +27,12 @@ instances:
   - mutopia-001206 | 16 世纪西班牙维乌埃拉琴的帕凡舞曲 —— 弓弦维奥尔所出的那一支，可听早期独奏曲的句法
 sources:
   - 琴体尺寸取通行制琴数据：低音维奥尔琴体长约 680 毫米，上腰宽 320、腰宽 260、下腰宽 420 毫米
-  - 「低音维奥尔六弦定弦 D–G–C–E–A–d（四度夹三度），琴颈有 7 个可移动的肠弦品」依通行乐器学与早期音乐演奏惯例
+  - https://www.oxfordmusiconline.com/grovemusic · 「低音维奥尔六弦定弦 D–G–C–E–A–d（四度夹三度），琴颈有 7 个可移动的肠弦品」依通行乐器学与早期音乐演奏惯例
   - 「文弓持于手心向上（下握）」、外凸弓杆、轻张力低音量，依通行乐器史叙述
-  - 「维奥尔琴不是大提琴的前身」属乐器学界的通行结论（两者并行发展、来源不同），据此纠正常见说法
+  - https://www.oxfordmusiconline.com/grovemusic · 「维奥尔琴不是大提琴的前身」属乐器学界的通行结论（两者并行发展、来源不同），据此纠正常见说法
   - ⚠️ 库内可确认为维奥尔琴的曲目只有 1 首（BWV 1027）—— 另两条取同代（16–17 世纪）独奏曲，本条已如实说明
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Viol · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -162,6 +163,16 @@ updated: 2026-09-26
 {"range":"D2–A4","common":"D2–D4","caption":"低音维奥尔琴的音域（六弦 + 七个品）","caption_en":"Bass viol range — six strings plus seven frets","note":"最低的 D2 是第 6 弦空弦，最高的 A4 是第 1 弦第 7 品 —— 这两端正好是「六弦 + 七个品」能覆盖的全部范围。维奥尔琴是实音乐器，记谱音与实际音高相同。"}
 ```
 
+## 练习与入门
+
+维奥尔琴（viol）是「有可移动品、手心向上声音小、以声部为单位」的弓弦乐器，入门核心是「可移动品音准 + 古弓法 + 声部写法」。
+
+1. **可移动品音准。** 维奥尔琴的品是可以移动的（frets are movable），左手按弦位置随音高调整。初学先练按弦位置的音准（靠耳朵与手指记忆）。
+2. **手心向上声音小。** 「手心向上，声音就小」是维奥尔琴的特点——弓法与压力控制音色。初学先练空弦长音（弓速均匀、音不抖）。
+3. **以声部为单位。** 维奥尔的音乐以声部为单位，在合奏里唱一条独立的线，写法更接近鲁特琴而不是大提琴。揉弦是偶尔装饰、不是持续美化。初学先练单声部线条，再练多声部让路。
+4. **常见误区**：① 用大提琴的厚度期待维奥尔——听它别期待大提琴厚度，听四条线怎么互相让路；② 忽视可移动品——品可移动，按弦位置要随音高调整；③ 一上来就练持续揉弦——维奥尔传统里揉弦是偶尔装饰，不是持续美化。
+5. **自测标准**：可移动品按弦音准可靠；空弦长音运弓平稳；单声部线条清晰（克制揉弦）。达到这三条，就可以练维奥尔声部与合奏让路了。
+
 ## 一条声部，而不是整个音域
 
 维奥尔的音乐以声部为单位。它在合奏里唱一条独立的线，有品让左手能同时按出和弦而音准可靠，写法更接近鲁特琴而不是大提琴。揉弦在它的传统里是偶尔的装饰，不是持续的美化，古乐运动今天恢复的正是这种克制。1948 年英国成立维奥尔琴协会，1991 年电影《世界的每一个早晨》把它带回公众视野。听它的时候别期待大提琴的厚度，听四条线怎么互相让路。
@@ -289,6 +300,25 @@ The bow is held palm upward, the stick curving away from the hand, the fingers o
 ```range
 {"range":"D2–A4","common":"D2–D4","caption":"低音维奥尔琴的音域（六弦 + 七个品）","caption_en":"Bass viol range — six strings plus seven frets","note":"最低的 D2 是第 6 弦空弦，最高的 A4 是第 1 弦第 7 品 —— 这两端正好是「六弦 + 七个品」能覆盖的全部范围。维奥尔琴是实音乐器，记谱音与实际音高相同。"}
 ```
+
+## Practice and getting started
+
+The viol is a bowed string instrument of "movable frets, a smaller sound when the hand is turned up, and
+music by voice-part"; the beginner's core is "movable-fret intonation, early bowing and part-writing".
+
+1. **Movable-fret intonation.** The viol's frets are movable, so the left-hand stopping position adjusts with
+   pitch. Drill stopping-position intonation first (by ear and finger memory).
+2. **A smaller sound when the hand is turned up.** "Hand up, the sound is smaller" is the viol's trait — bow
+   angle and pressure control the tone. Drill open-string long tones first (even speed, no wobble).
+3. **Music by voice-part.** Viol music is by voice-part, singing an independent line in ensemble, written
+   closer to the lute than the cello. Vibrato is an occasional ornament, not continuous sweetening. Drill a
+   single part line first, then multiple parts yielding to each other.
+4. **Common pitfalls**: (1) expecting cello thickness from the viol — listen not for cello weight but for how
+   four lines yield to each other; (2) ignoring the movable frets — they move, so stopping positions adjust
+   with pitch; (3) jumping to continuous vibrato at once — in the viol tradition vibrato is an occasional
+   ornament, not continuous sweetening.
+5. **Self-check**: reliable movable-fret intonation; steady bowing on open-string long tones; a clear single
+   part line (restrained vibrato). Meet these three and you can play viol parts and ensemble yielding.
 
 ## One line, not a whole compass
 

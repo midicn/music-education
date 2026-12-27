@@ -23,7 +23,8 @@ instances:
 sources:
   - 方法性建议，综合通用吉他教学经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Starting%20Guitar%20%E2%80%94%20Which%20One%20First%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -54,7 +55,16 @@ updated: 2026-11-02
 ```
 
 演示播放 C–E–G 的三和弦，不表示吉他上唯一的按法。可到 [[instrument:classical-guitar|古典吉他]]、[[instrument:acoustic-guitar|钢弦木吉他]]与 [[concept:chord|和弦]]继续查阅。
-:::
+
+## 继续系统学习
+
+围绕「想学吉他，从哪把开始」这个起步问题，下面按由浅入深列出课程；若想把“先分清三兄弟（民谣/古典/电），再挑第一把”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 4 课 · 音程与音阶](../../course/course-l04-scale/)
+- [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
+- [第 22 课 · 弦乐](../../course/course-l22-strings/)
+
+
 
 ::: en
 Choose the sound you want to play, then check size, setup and intonation. Steel-string acoustic, classical and electric guitars all support systematic study; none is inherently the only serious starting point.
@@ -84,4 +94,13 @@ Tune first, work on a few clear notes, then learn chords or a short melody appro
 ```
 
 The example plays C–E–G, not the only possible guitar voicing. Continue with [[instrument:classical-guitar|Classical Guitar]], [[instrument:acoustic-guitar|Steel-string Acoustic Guitar]] and [[concept:chord|Chords]].
-:::
+
+## Continue with the course
+
+For the starting question “Starting Guitar — Which One First?”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Sort out the three siblings first — steel, nylon, electric — then pick
+
+- [Lesson 4 · Intervals and Scales](../../course/course-l04-scale/)
+- [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
+- [Lesson 22 · Strings](../../course/course-l22-strings/)
+
+

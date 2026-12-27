@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Maqam（Oxford University Press），用于核对马卡姆理论与年代
   - Habib Hassan Touma, The Music of the Arabs（Amadeus Press, 1996），用于核对音列、乐器与表演形态
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Arabic%20Maqam · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["D4","E4","F4","G#4","A4","G#4","F4","E4","D4"],"label":"增二度与四音列","label_en":"An augmented second inside a tetrachord","hint":"用尼龙弦吉他近似乌德琴，听增二度与回到主音的路，微分音无法在这里还原","hint_en":"A nylon-string guitar stands in for the oud; hear the augmented second and the path home, though microtones cannot be reproduced here"}
 ```
+
+## 延伸核对
+
+《阿拉伯马卡姆》延伸对照围绕[[glossary:mode]]展开；音色参照可对照[[instrument:oud]]、[[instrument:ney]]。条目附带的 4 条曲库参照（abcmisc-001488、abcmisc-001531、abcmisc-001534、abcmisc-001551）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Maqam is not one scale, since the same notes can become different maqams through
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["D4","E4","F4","G#4","A4","G#4","F4","E4","D4"],"label":"An augmented second inside a tetrachord","hint":"A nylon-string guitar stands in for the oud; hear the augmented second and the path home, though microtones cannot be reproduced here"}
 ```
+
+## Verification notes
+
+For Arabic Maqam, further reading centres on [[glossary:mode]]; timbre references include [[instrument:oud]], [[instrument:ney]]. The 4 catalogue references (abcmisc-001488, abcmisc-001531, abcmisc-001534, abcmisc-001551) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

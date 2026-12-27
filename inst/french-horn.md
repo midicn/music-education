@@ -32,8 +32,9 @@ sources:
   - 「F 调圆号是移调乐器，记谱比实音高纯五度」依通行配器资料
   - 「音域记谱 F♯2–C6（实音 B1–F5）」依通行配器资料
   - 「右手在喇叭口内靠手塞改变音色与音准，历史上曾用于改变音高」依乐器史与演奏通识
-  - 「管越长泛音列越密，音准容错越小 —— 这是圆号音准难的根本原因」依管乐器声学
-updated: 2026-11-02
+  - https://www.acs.psu.edu/drussell/Demos.html · 「管越长泛音列越密，音准容错越小 —— 这是圆号音准难的根本原因」依管乐器声学
+  - "https://en.wikipedia.org/wiki/Special:Search?search=French%20Horn · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -196,6 +197,16 @@ updated: 2026-11-02
   且在历史上承担过改变音高的功能（手塞音）。
 - "圆号朝后吹是设计失误。" 号口朝右后方是刻意的声学安排 ——
   让它的声音在乐队里形成独特的"远景"效果，也便于与木管融合。
+
+## 练习与入门
+
+圆号是「音准靠唇部与气息持续微调、技术要求极高」的铜管，入门核心是「口型稳定 + 气息控制 + 手塞」。
+
+1. **口型与含嘴。** 圆号号嘴是杯形且较深，嘴唇贴在杯口内、嘴角微收。圆号音准靠唇部张力与气息的持续微调，所以口型稳定性要求比小号更高。初学先练中音区长音，找到稳定口型。
+2. **气息控制是根本。** 圆号耗气大、气压要求高，气息不足音就虚且不准。先练各音区长音（音不抖、气不断），建立足够气息支撑，再练乐句。
+3. **手塞（hand-stopping）是独有技术。** 右手在喇叭口里开合改变音色与音高，完全塞住得到鼻音化的闷响（"stopped"）——这是圆号独有的效果。初学先练基本发音，手塞是进阶。
+4. **常见误区**：① 用嘴唇用力抿控制音高——圆号音准靠唇部张力与气息微调，抿嘴只会累且音不准；② 一上来就练手塞——手塞是进阶技术，要在基本发音与气息稳后才碰；③ 忽视气息支持——圆号费气，要练腹式呼吸建立支撑。
+5. **自测标准**：中音区长音口型稳定、音不抖；气息支撑够、音不虚；基本把位（自然号）音准可靠。达到这三条，就可以练简单圆号曲与把位音阶了。
 
 ## 下一步
 
@@ -364,8 +375,32 @@ that mouthpiece and body are separately selectable parts, a general freedom in b
   high register. A tuba's tube is longer, but its low register makes it more forgiving.
 - "The hand in the bell is a habit." It is a means of controlling colour and pitch, and historically
   a way of changing notes (hand-stopping).
-- "The bell pointing backwards is a design flaw." It is deliberate — it gives the horn its distinctive
+- "The bell pointing backwards is a design flaw." It is deliberate — it gives the horn i  ts distinctive
   "distance" in an orchestra and helps it blend with woodwinds.
+
+## Practice and getting started
+
+The French horn is a brass instrument where "intonation depends on continuous fine-tuning of lips and breath,
+with extremely high technical demands"; the beginner's core is "stable embouchure, breath control and
+hand-stopping".
+
+1. **Embouchure and mouthful.** The horn mouthpiece is cup-shaped and deep; rest the lips inside the cup with
+   corners drawn slightly. The horn's intonation depends on continuous fine-tuning of lip tension and breath,
+   so embouchure stability is demanded more than on the trumpet. Drill middle-register long tones first to
+   find a stable embouchure.
+2. **Breath control is the foundation.** The horn consumes much air at high pressure; thin breath makes the
+   tone airy and inaccurate. Drill long tones in each register first (steady air, no wobble) to build support,
+   then phrases.
+3. **Hand-stopping is a unique technique.** The right hand opens and closes inside the bell to change tone and
+   pitch; fully stopped it gives a nasal, muted sound ("stopped") — a horn-only effect. Drill basic tone first;
+   hand-stopping is advanced.
+4. **Common pitfalls**: (1) pressing the lips hard to control pitch — the horn's intonation comes from lip
+   tension and breath fine-tuning, and pursing only tires you and misses the note; (2) jumping to
+   hand-stopping at once — it is advanced and waits until basic tone and breath are steady; (3) ignoring
+   breath support — the horn is air-hungry, so drill belly breathing to build support.
+5. **Self-check**: stable embouchure on middle-register long tones with no wobble; enough breath support that
+   the tone is not airy; reliable intonation on basic (natural) positions. Meet these three and you can play
+   simple horn pieces and position scales.
 
 ## Next
 

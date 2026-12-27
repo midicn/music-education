@@ -22,7 +22,8 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与渡口核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Yellow%20River%20Boatmen%27s%20Songs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q q e e q q e e q q e e q","bpm":76,"label":"Heavy hauling pulse of a Yellow River work song","label_en":"Heavy hauling pulse of a Yellow River work song","hint":"每两拍一组，重音落在蹬腿与拉绳同时用力的位置","hint_en":"Each pair of beats lands on the moment the leg pushes and the rope bites"}
 ```
+
+## 延伸核对
+
+《黄河船夫号子》延伸对照围绕[[glossary:xintianyou]]、[[glossary:shange]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（essen-000818、chinafolk-007618、chinafolk-007623、chinafolk-007628）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ A common mistake is to treat The Yellow River Boatman's Song as a folk original 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q q e e q q e e q q e e q","bpm":76,"label":"Heavy hauling pulse of a Yellow River work song","label_en":"Heavy hauling pulse of a Yellow River work song","hint":"每两拍一组，重音落在蹬腿与拉绳同时用力的位置","hint_en":"Each pair of beats lands on the moment the leg pushes and the rope bites"}
 ```
+
+## Verification notes
+
+For Yellow River Boatmen's Songs, further reading centres on [[glossary:xintianyou]], [[glossary:shange]]; timbre references include [[instrument:voice]]. The 4 catalogue references (essen-000818, chinafolk-007618, chinafolk-007623, chinafolk-007628) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

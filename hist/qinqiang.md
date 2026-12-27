@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Qinqiang · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Shanai","synth":"reed","phrase":["D4","F4","G4","A4","C5","A4","G4","F4","D4"],"label":"苦音骨架（唢呐近似）","label_en":"Ku-mode frame, shanai approximation","hint":"听降低的七级音怎样拉出悲情，再想板胡与梆子怎样咬合","hint_en":"Hear how the lowered seventh darkens the line, then how banhu and bangzi lock together"}
 ```
+
+## 延伸核对
+
+《秦腔》延伸对照围绕[[glossary:banqiangti]]展开；音色参照可对照[[instrument:banhu]]、[[instrument:bangzi]]。条目附带的 3 条曲库参照（chinafolk-007077、chinafolk-007073、chinafolk-007805）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Qinqiang is often described as mere shouting, or its ku mode mistaken for faulty
 ```audiolab
 {"type":"instrument","gm":"Shanai","synth":"reed","phrase":["D4","F4","G4","A4","C5","A4","G4","F4","D4"],"label":"Ku-mode frame, shanai approximation","label_en":"Ku-mode frame, shanai approximation","hint":"Hear how the lowered seventh darkens the line, then how banhu and bangzi lock together","hint_en":"Hear how the lowered seventh darkens the line, then how banhu and bangzi lock together"}
 ```
+
+## Verification notes
+
+For Qinqiang, further reading centres on [[glossary:banqiangti]]; timbre references include [[instrument:banhu]], [[instrument:bangzi]]. The 3 catalogue references (chinafolk-007077, chinafolk-007073, chinafolk-007805) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

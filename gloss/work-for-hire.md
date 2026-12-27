@@ -17,7 +17,8 @@ links:
   - "[[glossary:licensing]]"
 sources:
   - 雇佣作品 doctrine 与法域差异，参通行版权教材；不构成法律意见
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Work%20for%20Hire · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

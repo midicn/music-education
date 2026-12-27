@@ -22,7 +22,8 @@ instances:
 sources:
   - Michael Dregni, Django, The Life and Music of a Gypsy Legend（Oxford University Press, 2004），用于核对巴黎场景与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Gypsy jazz，用于交叉核对风格与传播
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Gypsy%20Jazz · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["A3","C4","E4","A4","G#4","E4","F4","D4","C4","B3","A3"],"label":"快速琶音落到二四拍","label_en":"Fast arpeggios landing on two and four","hint":"听琶音冲上去再落下，想象节奏吉他在二四拍闷弦","hint_en":"Hear the arpeggio climb and fall, with a rhythm guitar chopping on two and four"}
 ```
+
+## 延伸核对
+
+《吉普赛爵士》时间坐标落在[[period:modern]]；音色参照可对照[[instrument:acoustic-guitar]]、[[instrument:violin]]。条目附带的 3 条曲库参照（groove-000622、pdmx-002606、abcmisc-000193）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Gypsy jazz is not traditional Roma folk music. It is a Parisian jazz style, thou
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Guitar (nylon)", "synth": "plucked", "phrase": ["A3", "C4", "E4", "A4", "G#4", "E4", "F4", "D4", "C4", "B3", "A3"], "label": "Fast arpeggios landing on two and four", "label_en": "Fast arpeggios landing on two and four", "hint": "听琶音冲上去再落下，想象节奏吉他在二四拍闷弦", "hint_en": "Hear the arpeggio climb and fall, with a rhythm guitar chopping on two and four"}
 ```
+
+## Verification notes
+
+For Gypsy Jazz, its time coordinate is [[period:modern]]; timbre references include [[instrument:acoustic-guitar]], [[instrument:violin]]. The 3 catalogue references (groove-000622, pdmx-002606, abcmisc-000193) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -27,10 +27,11 @@ instances:
 sources:
   - https://www.yamaha.com/en/musical_instrument_guide/pipeorgan/mechanism/
   - 结构依通行制琴资料：**手动风箱**送气，气流使**自由簧（free reed）**振动；右侧为旋律键（钢琴键式或按钮式），左侧为低音与和弦键
-  - 「手风琴属**气鸣**乐器（自由簧）」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「手风琴属**气鸣**乐器（自由簧）」依 Hornbostel–Sachs 分类
   - 「常见音域 F3–A6，视形制与键数而定」依通行乐器资料
-  - 「**风箱的推拉速度快慢直接改变气流强度，因此演奏者能实时控制音量** —— 并在推与拉之间做不同的音色处理」依乐器声学与演奏通识
-updated: 2026-11-03
+  - https://www.acs.psu.edu/drussell/Demos.html · 「**风箱的推拉速度快慢直接改变气流强度，因此演奏者能实时控制音量** —— 并在推与拉之间做不同的音色处理」依乐器声学与演奏通识
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Accordion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -221,6 +222,16 @@ updated: 2026-11-03
   音色可以从"单簧的干净"到"多簧的浓厚"，差别相当大。
 - "它只能演奏民间音乐。" 20 世纪以来有大量古典与当代作品为它写作，
   也有专门的国际比赛与独奏传统。
+
+## 练习与入门
+
+手风琴是「风箱控制是核心 + 左手同时供气与弹和声」的乐器，入门核心是「风箱平稳 + 左右手协调」。
+
+1. **背带与坐姿。** 手风琴靠背带固定在身上（左右手分别控制键盘/按钮与 bass 键），坐姿要稳、琴身贴胸。初学先调好背带长度，让双手都能舒适够到键。
+2. **风箱控制是核心技术。** 推拉的速度、力度与方向变化构成手风琴的整个动态语言。初学先练「平拉平推」（风箱走直线、声音均匀），建立风箱平稳感，再练乐句的呼吸式推拉。
+3. **右手键盘/按钮 + 左手 bass。** 两种键式：钢琴键式（右手像弹钢琴）与按钮式（更适合快速与远距离跳进）。左手同时供气与弹和声（这是协调难点），初学先练左手单音 bass 与和弦切换，右手简单旋律。
+4. **常见误区**：① 风箱只用手臂不控气息——风箱是手风琴的「肺」，要练气息平稳；② 左右手各练各的不合——手风琴是协调乐器，要分开练稳后再合；③ 一上来就练抖风箱—— bellows shake 是进阶技法，要在风箱稳后才碰。
+5. **自测标准**：风箱平拉平推声音均匀；左手 bass 与和弦切换流畅；右手简单旋律能与左手配合。达到这三条，就可以练简单手风琴曲了。
 
 ## 下一步
 
@@ -423,6 +434,28 @@ different things.**
   multi-reed chorus.
 - "It only plays folk music." Since the 20th century much classical and contemporary music has been written
   for it, with international competitions and a solo tradition.
+
+## Practice and getting started
+
+The accordion is an instrument where "bellows control is the core plus the left hand supplies air and plays
+harmony at once"; the beginner's core is "steady bellows plus two-hand coordination".
+
+1. **Straps and posture.** The accordion is fixed to the body by straps (the hands control the keyboard/buttons
+   and the bass buttons respectively); sit steadily with the body against the chest. Set the strap length
+   first so both hands reach the keys comfortably.
+2. **Bellows control is the core technique.** The speed, force and direction changes of the push and pull make
+   up the accordion's whole dynamic language. Drill "flat pull and push" first (bellows in a straight line,
+   even sound) to build a sense of steadiness, then breathing push-pull for phrases.
+3. **Right-hand keyboard/buttons plus left-hand bass.** Two key types: piano keyboard (right hand like piano)
+   and button (better for fast and wide leaps). The left hand supplies air and plays harmony at once (the
+   coordination difficulty); drill left-hand single bass notes and chord changes first, with simple right-hand
+   melody.
+4. **Common pitfalls**: (1) moving the bellows with the arm only and not controlling breath — the bellows is
+   the accordion's "lung" and needs steady-breath drilling; (2) drilling the two hands separately and never
+   joining — the accordion is a coordination instrument, so drill each steady before joining; (3) jumping to
+   bellows shake at once — bellows shake is advanced and waits until the bellows are steady.
+5. **Self-check**: even sound on flat pull and push; fluent left-hand bass and chord changes; a simple
+   right-hand melody that fits with the left. Meet these three and you can play simple accordion pieces.
 
 ## Next
 

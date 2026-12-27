@@ -23,7 +23,8 @@ instances:
 sources:
   - 里姆斯基-科萨科夫生平、圣彼得堡音乐学院教职与作品年表，参 The New Grove Dictionary of Music and Musicians, "Rimsky-Korsakov, Nikolai"
   - 俄罗斯民族乐派与配器教学的背景，参通行里姆斯基-科萨科夫研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Nikolai%20Rimsky-Korsakov · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["A4","B4","C5","B4","A4","G#4","A4","E4"],"label":"舍赫拉查德的小提琴：讲故事的声音","label_en":"Scheherazade's violin: the voice that tells the tale","hint":"借小提琴近似：听同一支旋律怎样在弦上转弯，半音与增二度带来异域感。真正的组曲还会让这支旋律在圆号、双簧管上换颜色。","hint_en":"A violin stands in: hear the melody turn on the string, with semitones and augmented seconds giving an exotic edge. The real suite passes the same tune to horn and oboe for new colours."}
 ```
+
+## 延伸核对
+
+《里姆斯基-科萨科夫》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:program-music]]、[[glossary:suite]]展开；音色参照可对照[[instrument:violin]]。条目附带的 4 条曲库参照（pdmx-000269、mutopia-001382、giantmidi-008583、mutopia-001378）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Rimsky-Korsakov's orchestration manual shaped generations of composers, and both
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["A4","B4","C5","B4","A4","G#4","A4","E4"],"label":"Scheherazade's violin: the voice that tells the tale","label_en":"Scheherazade's violin: the voice that tells the tale","hint":"A violin stands in: hear the melody turn on the string, with semitones and augmented seconds giving an exotic edge. The real suite passes the same tune to horn and oboe for new colours.","hint_en":"A violin stands in: hear the melody turn on the string, with semitones and augmented seconds giving an exotic edge. The real suite passes the same tune to horn and oboe for new colours."}
 ```
+
+## Verification notes
+
+For Nikolai Rimsky-Korsakov, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:program-music]], [[glossary:suite]]; timbre references include [[instrument:violin]]. The 4 catalogue references (pdmx-000269, mutopia-001382, giantmidi-008583, mutopia-001378) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

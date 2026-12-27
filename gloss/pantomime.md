@@ -16,7 +16,8 @@ links:
   - "[[glossary:incidental-music]]"
 sources:
   - 哑剧的芭蕾哑剧源流与英国圣诞童话剧支系，参 The New Grove Dictionary of Music and Musicians, "Pantomime"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pantomime · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

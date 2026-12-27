@@ -16,7 +16,8 @@ links:
   - "[[glossary:aria]]"
 sources:
   - 意大利喜歌剧的幕间剧起源、喜剧男低音与幕终重唱，参 The New Grove Dictionary of Music and Musicians, "Opera buffa"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Opera%20Buffa · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

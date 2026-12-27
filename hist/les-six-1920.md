@@ -21,7 +21,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Les Six".
   - Richard Taruskin, The Oxford History of Western Music.
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Les%20Six · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","A4","G4","E4","D4","C4"],"label":"轻快的巴黎语调","label_en":"A light Parisian accent","hint":"短句、清楚的和声与舞曲节奏，是六人团最直接的声音","hint_en":"Short phrases, clean harmony and dance rhythm are the group's plainest sound"}
 ```
+
+## 延伸核对
+
+《六人团》时间坐标落在[[period:modern]]；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-003869、giantmidi-002515、giantmidi-001079）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -78,4 +83,10 @@ See the modern period page, the neoclassicism entry, and the piano instrument pa
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","A4","G4","E4","D4","C4"],"label":"A light Parisian accent","label_en":"A light Parisian accent","hint":"Short phrases, clean harmony and dance rhythm are the group's plainest sound","hint_en":"Short phrases, clean harmony and dance rhythm are the group's plainest sound"}
 ```
+
+## Verification notes
+
+For Les Six, its time coordinate is [[period:modern]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-003869, giantmidi-002515, giantmidi-001079) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

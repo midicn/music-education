@@ -32,10 +32,11 @@ sources:
  - **古典曲目**：「**梅西亚en（Olivier Messiaen）**为它写下最重要的作品——《**图兰蒂拉利拉交响曲**》（Turangalîla-Symphonie, 1948），给了它**最著名的管弦乐角色**」；另有《**三首小型礼仪**》（Trois petites liturgies）； 「**Darius Milhaud · André Jolivet · Arthur Honegger** 也为它作曲」（Jolivet 写了**整部马特诺协奏曲**）； **Honegger 的话**：「这件乐器有力量、有说话的速度，**不是那些在乐队里阴沉竖着的烟囱管（低音巴松）可比的**」——他甚至认为它**可能取代低音巴松**
  - **电影与流行**：「Maurice Jarre 在《**阿拉伯的劳伦斯**》（1962）与《**疯狂的麦克斯：雷霆蛋**》的配乐里**用了三台马特诺琴**」，也在《**万世流芳**》与《**人鬼情未了**》里使用；**Elmer Bernstein** 把它当独奏乐器（《**我的左脚**》《**捉鬼敢死队**》等）； **Jonny Greenwood（Radiohead）** 常带着它巡演，把它介绍给年轻一代；**Daft Punk** 也多次使用依专题类资料
  - **教学 institutionalized（少见的待遇）**：「**巴黎音乐学院为它开设了正式班级，运行数十年**」；「演奏专家极少（全球音乐会级演奏者屈指可数），**Jeanne Loriod** 在 20 世纪为之奔走，**Jean Laurendeau**（加拿大）等制作者维持新旧乐器」依专题类资料
- - **历史节点**：「**1922 年取得专利，1928 年产出**」；「最初名为 **ondes musicales**（音乐波）」；「**1928 年 4 月 20 日于巴黎首次演示**；**第一部使用它的作品**是 Dimitri Levidis 的《Poème symphonique》（1928 年 12 月 23 日）」；「Martenot 家族继续改进设计数十年」；「像特雷门一样，它使用外差振荡器发声」依专题与百科类资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Ondes%20Martenot · **历史节点**：「**1922 年取得专利，1928 年产出**」；「最初名为 **ondes musicales**（音乐波）」；「**1928 年 4 月 20 日于巴黎首次演示**；**第一部使用它的作品**是 Dimitri Levidis 的《Poème symphonique》（1928 年 12 月 23 日）」；「Martenot 家族继续改进设计数十年」；「像特雷门一样，它使用外差振荡器发声」依专题与百科类资料
  - **与特雷门的分工（电子段内部对照）**：「两者的音色常被比作**人声与弦乐之间**；马特诺琴「**比特雷门更平滑温暖，更适合抒情与管弦用途**」→ **特雷门管「诡异与外星」，马特诺管「抒情与歌唱」——同一原理，两种性格**
- - 「马特诺琴属**电鸣**（Electrophone · 外差振荡器发声）」依 Hornbostel–Sachs 分类
-updated: 2026-10-04
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「马特诺琴属**电鸣**（Electrophone · 外差振荡器发声）」依 Hornbostel–Sachs 分类
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ondes%20Martenot · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

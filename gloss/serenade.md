@@ -16,7 +16,8 @@ links:
   - "[[glossary:string-quartet]]"
 sources:
   - 小夜曲的声乐与器乐两条传统，参 The New Grove Dictionary of Music and Musicians, "Serenade"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Serenade · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -22,7 +22,8 @@ instances:
 sources:
   - Kent Crowley, Surf Beat, Rock and Roll's Forgotten Revolution（Backbeat Books, 2011），用于核对南加州场景与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Surf Music，用于交叉核对风格与谱系
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Surf%20Rock · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":150,"cycles":4,"label":"均匀的十六分拨弦","label_en":"Even sixteenth-note picking","hint":"听每个音是否一样重，颤音拨弦靠的就是这种均匀","hint_en":"Listen for even weight on every note; tremolo picking depends on that steadiness"}
 ```
+
+## 延伸核对
+
+《冲浪摇滚》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:reverb]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 3 条曲库参照（groove-000811、groove-000506、giantmidi-000964）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -67,4 +72,10 @@ The common claim is that surf rock is all about surfing, when many instrumentals
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":150,"cycles":4,"label":"Even sixteenth-note picking","hint":"Listen for even weight on every note; tremolo picking depends on that steadiness"}
 ```
+
+## Verification notes
+
+For Surf Rock, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:reverb]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 3 catalogue references (groove-000811, groove-000506, giantmidi-000964) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

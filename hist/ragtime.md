@@ -22,7 +22,8 @@ instances:
 sources:
   - Edward A. Berlin, Ragtime, A Musical and Cultural History（University of California Press, 1980），用于核对年代与体裁特征
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Ragtime，用于核对人物与作品
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ragtime · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","A4","G4","E4","D4","C4"],"label":"拉格泰姆右手的切分骨架","label_en":"The syncopated skeleton of a ragtime right hand","hint":"先听旋律怎样绕开强拍，再想左手在强拍上落下的低音","hint_en":"Hear the melody avoid the strong beats, then imagine the bass landing on them"}
 ```
+
+## 延伸核对
+
+《拉格泰姆》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-009383、giantmidi-009402、giantmidi-009373、giantmidi-009397）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Ragtime is not improvised jazz; it is written piano music first. It does not bel
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","A4","G4","E4","D4","C4"],"label":"The syncopated skeleton of a ragtime right hand","hint":"Hear the melody avoid the strong beats, then imagine the bass landing on them"}
 ```
+
+## Verification notes
+
+For Ragtime, its time coordinate is [[period:modern]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-009383, giantmidi-009402, giantmidi-009373, giantmidi-009397) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

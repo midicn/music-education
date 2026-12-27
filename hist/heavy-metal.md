@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Heavy Metal（Oxford University Press），用于核对风格与年代
   - Robert Walser, Running with the Devil（Wesleyan University Press, 1993），用于核对金属的吉他、音色与亚文化
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Heavy%20Metal · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Distortion Guitar","synth":"plucked","phrase":["E3","E3","G3","E3","A3","E3","A#3","A3"],"label":"三全音与半音的 riff","label_en":"A riff built on tritones and semitones","hint":"借失真吉他音色，听三全音怎样把句子悬起来","hint_en":"A distorted guitar stands in; hear the tritone leave the phrase hanging"}
 ```
+
+## 延伸核对
+
+《重金属》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:timbre]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 4 条曲库参照（groove-000211、groove-000672、groove-000811、groove-000507）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Metal is not one fixed tempo, since doom can crawl and thrash can sprint. Nor on
 ```audiolab
 {"type":"instrument","gm":"Distortion Guitar","synth":"plucked","phrase":["E3","E3","G3","E3","A3","E3","A#3","A3"],"label":"A riff built on tritones and semitones","hint":"A distorted guitar stands in; hear the tritone leave the phrase hanging"}
 ```
+
+## Verification notes
+
+For Heavy Metal, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:timbre]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 4 catalogue references (groove-000211, groove-000672, groove-000811, groove-000507) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

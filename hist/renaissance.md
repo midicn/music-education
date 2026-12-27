@@ -25,11 +25,21 @@ sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Renaissance".
   - Allan Atlas, Renaissance Music (Norton, 1998).
   - Richard Taruskin, The Oxford History of Western Music, vol. 1.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Renaissance%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 文艺复兴不只是复古，而是欧洲重新分配知识、金钱与权力的过程。音乐上，作曲家开始有意识地塑造和声、模仿与歌词的关系，印刷术让作品走出宫廷，传到欧洲各地。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时代背景 | 15世纪的城市国家、宫廷与教廷构成赞助网络；美第奇家族、教皇礼拜堂与帝国宫廷竞相延揽歌手和作曲家。 |
+| 音乐特征 | 文艺复兴复调追求声部平等：每个声部都有旋律线，却在协和音程上汇合。 |
+| 体裁与形式 | 弥撒仍是最大型的宗教体裁，常以一首现成旋律作固定声部；经文歌把宗教文本与政治或纪念内容并置。 |
+| 乐器与编制 | 声乐仍居中心，但乐器组合已经制度化。 |
 
 ## 时代背景
 
@@ -125,6 +135,15 @@ updated: 2026-10-28
 
 ::: en
 The Renaissance was more than a revival. It reallocated knowledge, money and power, and music felt it: composers shaped harmony, imitation and word setting, while printing carried songs beyond the court.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| The world behind the music | City-states, courts and the papacy formed a patronage network; the Medici, papal chapel and imperial courts competed for singers and composers. |
+| What the music does | Renaissance polyphony seeks equal voices: each has its line, yet all meet on consonance. |
+| Genres and forms | The Mass remains the largest sacred genre, often built on a borrowed melody as cantus firmus; the motet sets sacred texts beside political or commemorative ones. |
+| Instruments and forces | Voices remain central, but instrumental ensembles are now organised. |
 
 ## The world behind the music
 

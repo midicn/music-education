@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Original Dixieland Jazz Band".
   - Ted Gioia, The History of Jazz (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20First%20Jazz%20Record · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,9 @@ updated: 2026-10-28
 
 这条转折属于 [[period:modern]]；节奏见 [[glossary:syncopation]]，乐器见 [[instrument:cornet]] 与 [[instrument:clarinet]]。
 
+## 延伸核对
+
+《首张爵士唱片》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:cornet]]、[[instrument:clarinet]]。条目附带的 3 条曲库参照（pdmx-001031、giantmidi-009373、giantmidi-009404）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,5 +80,10 @@ Begin with the Dixieland attributed to the band, where the melodic and syncopate
 ## Read next
 
 This turn belongs to [[period:modern]]; see [[glossary:syncopation]], and [[instrument:cornet]] and [[instrument:clarinet]].
+
+## Verification notes
+
+For The First Jazz Record, its time coordinate is [[period:modern]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:cornet]], [[instrument:clarinet]]. The 3 catalogue references (pdmx-001031, giantmidi-009373, giantmidi-009404) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

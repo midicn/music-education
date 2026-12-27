@@ -17,7 +17,8 @@ links:
   - "[[glossary:yueqin]]"
 sources:
   - 各语种乐器名与形制，参《中国音乐词典》（人民音乐出版社）及 The New Grove Dictionary of Music and Musicians, "Sanxian"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sanxian · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

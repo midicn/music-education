@@ -24,10 +24,20 @@ instances:
 sources:
   - 朱利安尼生平、维也纳宫廷职位与作品目录，参 The New Grove Dictionary of Music and Musicians, "Giuliani, Mauro"
   - 古典吉他从沙龙到音乐会的转变，参通行朱利安尼研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mauro%20Giuliani · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 生平一笔 | 毛罗·朱利安尼（1781–1829）生于那不勒斯附近的比谢列，1806 年前后到维也纳，很快成为城中炙手可热的吉他演奏家。 |
+| 他生活的城市 | 他属于古典主义晚期，吉他当时正从沙龙乐器变成音乐会乐器。 |
+| 听什么 | 先听右手的分配：Op.51 的练习曲让拇指、食指、中指各有任务，听低音与旋律怎样分开。 |
+| 代表作品 | - 18 首渐进练习曲 Op.51、24 首练习曲 - 三首吉他协奏曲 Op.30、Op.36、Op.70 - 《罗西尼娜》六首 Op.119–124、《蝴蝶》Op.50 |
+
 ## 生平一笔
 
 **毛罗·朱利安尼**（1781–1829）生于那不勒斯附近的比谢列，1806 年前后到维也纳，很快成为城中炙手可热的吉他演奏家。1814 年维也纳会议期间，他在各国使节面前演奏，并被任命为玛丽·路易丝皇后的宫廷演奏家。1819 年他回到意大利，最后定居那不勒斯，1829 年在那里去世。他的女儿埃米莉亚后来也成为吉他演奏家与作曲家。
@@ -53,9 +63,22 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E4","G4","B4","E5","D5","B4","G4","E4","A4","E4"],"label":"朱利安尼：拇指与手指各走各路","label_en":"Giuliani: thumb and fingers on separate paths","hint":"借古典吉他近似：听低音与高音分开，拇指的伴奏不要盖住旋律。真正的练习曲还会换弦、换把位。","hint_en":"A nylon-string guitar stands in: hear bass and treble separated, the thumb's accompaniment never covering the melody. The real studies also change strings and positions."}
 ```
+
+## 延伸核对
+
+《朱利安尼》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:concerto]]展开；音色参照可对照[[instrument:classical-guitar]]。条目附带的 5 条曲库参照（giantmidi-008149、giantmidi-008148、giantmidi-008156、giantmidi-008155、giantmidi-008153）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| A life in brief | Mauro Giuliani (1781–1829) was born in Bisceglie, near Naples, and arrived in Vienna around 1806, soon becoming one of the city's most sought-after guitarists. |
+| The city he worked in | He belongs to the late Classical period, when the guitar was moving from the salon into the concert hall. |
+| What to hear | Listen first for the division of the right hand: in Op. |
+| Key works | - 18 Progressive Studies Op. |
+
 ## A life in brief
 
 **Mauro Giuliani** (1781–1829) was born in Bisceglie, near Naples, and arrived in Vienna around 1806, soon becoming one of the city's most sought-after guitarists. During the Congress of Vienna in 1814 he played before the assembled diplomats and was appointed chamber virtuoso to Empress Marie Louise. He returned to Italy in 1819, settled finally in Naples, and died there in 1829. His daughter Emilia later became a guitarist and composer as well.
@@ -81,4 +104,10 @@ Giuliani carried the guitar into Vienna's concerts and courts and prepared the w
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Guitar (nylon)", "synth": "plucked", "phrase": ["E4", "G4", "B4", "E5", "D5", "B4", "G4", "E4", "A4", "E4"], "label": "Giuliani: thumb and fingers on separate paths", "label_en": "Giuliani: thumb and fingers on separate paths", "hint": "借古典吉他近似：听低音与高音分开，拇指的伴奏不要盖住旋律。真正的练习曲还会换弦、换把位。", "hint_en": "A nylon-string guitar stands in: hear bass and treble separated, the thumb's accompaniment never covering the melody. The real studies also change strings and positions."}
 ```
+
+## Verification notes
+
+For Mauro Giuliani, its time coordinate is [[period:classical]]; further reading centres on [[glossary:concerto]]; timbre references include [[instrument:classical-guitar]]. The 5 catalogue references (giantmidi-008149, giantmidi-008148, giantmidi-008156, giantmidi-008155, giantmidi-008153) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

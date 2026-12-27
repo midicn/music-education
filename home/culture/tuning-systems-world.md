@@ -43,8 +43,9 @@ sources:
   - "音阶体系"的具体音高比例在不同传统间差异很大，只述"存在多种体系"这一事实层面，不给出具体音分数据
 
   - 涉及的曲目均标注来源与许可档位，可在线试听
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Scales%20Around%20the%20World%20%E2%80%94%20Not%20Just%20Twelve-Tone%20Equal · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 
-updated: 2026-09-29
+updated: 2026-12-18
 
 ---
 

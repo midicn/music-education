@@ -26,11 +26,12 @@ instances:
   - pdmx-002065 | 为竖笛与长笛而作的协奏曲 —— 对照哨嘴驱动与嘴唇驱动两种边棱音
 sources:
   - 结构依通行乐器资料：若干根**一端封闭的管**按音高并排固定，每管一音，管口为开口端（吹奏端），无簧片、无键
-  - 「闭管只产生奇次泛音，因此音色偏暗、带气流声」依管乐器声学（与单簧管同属奇次泛音体系）
+  - https://www.acs.psu.edu/drussell/Demos.html · 「闭管只产生奇次泛音，因此音色偏暗、带气流声」依管乐器声学（与单簧管同属奇次泛音体系）
   - 「排箫音域约 G3–G6（视管数与形制而定）」依通行乐器资料
   - 「同类乐器在世界多地独立出现：古希腊的潘笛、罗马尼亚的 nai、中国的排箫、安第斯山的 siku 与 zampoña 等」依乐器史与民族音乐学
   - ⚠️ 库内没有标题可确认为排箫的曲目 —— 本条给出的是**同为无簧边棱音**的竖笛曲目作音色参照，音色由试听件负责
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pan%20Flute · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -251,6 +252,16 @@ updated: 2026-09-26
   想要亮的音色就得用开管（如长笛、竖笛）。
 - "中国的排箫是外来乐器。" 中国的排箫是独立发展的竹制乐器，
   属八音中的「竹」，先秦已有记载 —— 与古希腊的潘笛是并行传统。
+
+## 练习与入门
+
+排箫（pan-flute）是「移动乐器选音、滑音与甩音、循环呼吸」的吹管乐器，入门核心是「管口角度 + 移动选音 + 循环呼吸」。
+
+1. **移动乐器选音。** 排箫不按键，靠移动乐器对准不同的管选音——这是它与其他木管最根本的操作差别。初学先练「对准管口」的稳定性（头与乐器角度配合）。
+2. **气息角度控制音高。** 同一根管上靠嘴唇角度可微调约一个半音（与陶笛类似）。初学先练单管的稳定发音，再练角度微调。
+3. **循环呼吸是基本功。** 为做长线条，排箫演奏者普遍使用循环呼吸——这在民族演奏传统里是基本功。初学先练稳单音，再学循环呼吸。
+4. **常见误区**：① 用按键木管的方式找音——排箫靠移动乐器选音，不是按键；② 忽视循环呼吸——长线条需要它，是民族传统基本功；③ 一上来就练甩音滑音——滑音与甩音要在单管稳后才碰。
+5. **自测标准**：移动乐器对准管口稳定；单管发音干净、角度微调可控；能吹简单乐句（循环呼吸可后学）。达到这三条，就可以练简单排箫曲与民族风格乐句了。
 
 ## 下一步
 
@@ -493,6 +504,26 @@ simply be the inevitable answer to the same physical constraint.**
 - "The Chinese paixiao came from abroad." China's paixiao is an **independently developed bamboo
   instrument**, classed under 竹 in the eight categories and documented since pre-Qin times — a parallel
   tradition to the Greek syrinx.
+
+## Practice and getting started
+
+The pan-flute is a wind instrument of "moving the instrument to choose a note, slides and shakes, and circular
+breathing"; the beginner's core is "tube-opening angle, moving to select notes and circular breathing".
+
+1. **Moving the instrument to choose a note.** The pan-flute has no keys; it moves the instrument to aim at
+   different tubes — the most fundamental operational difference from other woodwinds. Drill the stability of
+   "aiming at the tube opening" first (head and instrument angle coordination).
+2. **Airflow angle controls pitch.** On one tube the lip angle can fine-tune by about a semitone (like the ocarina).
+   Drill stable single-tube tone first, then angle fine-tuning.
+3. **Circular breathing is a fundamental skill.** For long lines, pan-flute players commonly use circular
+   breathing — a fundamental skill in folk traditions. Drill steady single notes first, then learn circular
+   breathing.
+4. **Common pitfalls**: (1) finding notes like a keyed woodwind — the pan-flute moves the instrument to choose
+   a note, not presses keys; (2) ignoring circular breathing — long lines need it, a folk-tradition
+   fundamental; (3) jumping to shakes and slides at once — they wait until single tubes are steady.
+5. **Self-check**: stable instrument movement aimed at the tube opening; clean single-tube tone with
+   controllable angle fine-tuning; a simple phrase played (circular breathing can come later). Meet these
+   three and you can play simple pan-flute pieces and folk-style phrases.
 
 ## Next
 

@@ -19,11 +19,21 @@ instances:
 sources:
   - 郝舫《伤花怒放》与相关中国摇滚访谈，用于核对1986年演出与乐队年代
   - Grove Music Online, entry "China, People's Republic of".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chinese%20Rock%20in%201986 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 一件旧军装、一把失真吉他，加上一段西北腔的旋律，把一种新的说话方式带进了体育馆。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1986年5月9日，北京工人体育馆。 |
+| 发生了什么 | 1986年5月9日，北京工人体育馆举行百名歌星演唱会。 |
+| 改变了什么 | 流行音乐里出现了以个人姿态说话的声音，不再是晚会合唱或港台情歌的翻版。 |
+| 听这个转折 | 先听115 BPM的摇滚鼓型，反拍与底鼓错开，身体会先于旋律动起来。 |
 
 ## 时间与地点
 
@@ -48,10 +58,23 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Overdriven Guitar","synth":"plucked","phrase":["E2","E2","G2","A2","E2","D2","E2","G2","A2","C3","A2","G2"],"label":"五声化的失真动机","label_en":"A pentatonic distorted riff","hint":"听低音空五度与五声音阶怎样接在一起，再想它为什么听起来既土又新","hint_en":"Hear open fifths joined to a pentatonic scale, then why it sounds both local and new"}
 ```
+
+## 延伸核对
+
+《中国摇滚1986》的延伸阅读可从页首所列来源出发。条目附带的 3 条曲库参照（groove-000458、groove-000493、essen-000818）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 An old army jacket, a distorted guitar and a tune with a north-western accent carried a new way of speaking into a stadium.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | 9 May 1986, the Workers' Stadium in Beijing. |
+| What happened | The concert took place on 9 May 1986. |
+| What changed | Popular music acquired a voice that spoke as an individual, no longer a televised chorus or a copy of Hong Kong and Taiwan ballads. |
+| Listen for the turn | Begin with the 115 BPM rock pattern, where the backbeat and the kick drum pull apart and the body moves before the melody does. |
 
 ## Time and place
 
@@ -76,4 +99,10 @@ This turn connects 中国摇滚的路径, 中国流行音乐的起点 and 全球
 ```audiolab
 {"type": "instrument", "gm": "Overdriven Guitar", "synth": "plucked", "phrase": ["E2", "E2", "G2", "A2", "E2", "D2", "E2", "G2", "A2", "C3", "A2", "G2"], "label": "A pentatonic distorted riff", "label_en": "A pentatonic distorted riff", "hint": "听低音空五度与五声音阶怎样接在一起，再想它为什么听起来既土又新", "hint_en": "Hear open fifths joined to a pentatonic scale, then why it sounds both local and new"}
 ```
+
+## Verification notes
+
+For Chinese Rock in 1986, follow the sources listed at the top. The 3 catalogue references (groove-000458, groove-000493, essen-000818) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -20,9 +20,10 @@ instances:
   - m21-003007 | 十四世纪佛罗伦萨的《荣耀经》，音符形状把各声部的长短比例写得清楚
   - giantmidi-005183 | 马肖的尚松，音符同时记录音高与时值，世俗曲也能精确传抄
 sources:
-  - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Notation, III: Mensural notation".
+  - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Notation, III：Mensural notation".
   - Richard Taruskin, The Oxford History of Western Music (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mensural%20Notation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于[[period:medieval]]，与[[glossary:rhythm]]、[[glossary:meter]]和[[glossary:tuplet]]直接相关。
+
+## 延伸核对
+
+《有量记谱》时间坐标落在[[period:medieval]]；延伸对照围绕[[glossary:rhythm]]、[[glossary:meter]]、[[glossary:tuplet]]展开。条目附带的 3 条曲库参照（pdmx-000540、m21-003007、giantmidi-005183）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ In Machaut's Mass, hear how four voices offset one another inside a single grid.
 ## Read next
 
 This turn belongs to [[period:medieval]] and connects directly to [[glossary:rhythm]], [[glossary:meter]] and [[glossary:tuplet]].
+
+## Verification notes
+
+For Mensural Notation, its time coordinate is [[period:medieval]]; further reading centres on [[glossary:rhythm]], [[glossary:meter]], [[glossary:tuplet]]. The 3 catalogue references (pdmx-000540, m21-003007, giantmidi-005183) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

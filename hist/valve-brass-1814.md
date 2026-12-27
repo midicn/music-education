@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry Valve.
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Horn.
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Valves%20and%20the%20Chromatic%20Brass · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,9 @@ updated: 2026-10-30
 
 这条转折属于[[period:romantic]]，乐器见[[instrument:french-horn]]、[[instrument:trumpet]]与[[instrument:natural-trumpet]]。
 
+## 延伸核对
+
+《活塞与铜管的半音化》时间坐标落在[[period:romantic]]；音色参照可对照[[instrument:french-horn]]、[[instrument:trumpet]]。条目附带的 3 条曲库参照（pdmx-001380、musicnet-000244、pdmx-001842）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,5 +84,10 @@ Begin with Haydn's Trumpet Concerto, where the keyed trumpet can reach semitones
 ## Read next
 
 This turn belongs to [[period:romantic]]; see [[instrument:french-horn]], [[instrument:trumpet]] and [[instrument:natural-trumpet]].
+
+## Verification notes
+
+For Valves and the Chromatic Brass, its time coordinate is [[period:romantic]]; timbre references include [[instrument:french-horn]], [[instrument:trumpet]]. The 3 catalogue references (pdmx-001380, musicnet-000244, pdmx-001842) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

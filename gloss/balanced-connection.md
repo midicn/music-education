@@ -17,7 +17,8 @@ links:
   - "[[glossary:noise-floor]]"
 sources:
   - 平衡传输的原理与接口，参通行录音教材
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Balanced%20Connection · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

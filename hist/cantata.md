@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Cantata（Oxford University Press），用于核对意大利与德国两条源流
   - The Cambridge Companion to Bach, edited by John Butt（Cambridge University Press, 1997），用于核对巴赫康塔塔的礼拜语境
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Cantata · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["G4","A4","B4","A4","G4","E4","D4","E4","G4","A4","G4"],"label":"康塔塔的众赞歌线条","label_en":"A cantata chorale line","hint":"听四声部式的旋律，末句常由合唱收束","hint_en":"Hear a hymn-like line that the chorus would close"}
 ```
+
+## 延伸核对
+
+《康塔塔》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:cantata]]展开；音色参照可对照[[instrument:voice]]、[[instrument:organ]]。条目附带的 3 条曲库参照（pdmx-000042、pdmx-001408、m21-000037）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ A cantata is not an oratorio, being shorter and usually without full narrative. 
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["G4","A4","B4","A4","G4","E4","D4","E4","G4","A4","G4"],"label":"A cantata chorale line","label_en":"A cantata chorale line","hint":"Hear a hymn-like line that the chorus would close","hint_en":"Hear a hymn-like line that the chorus would close"}
 ```
+
+## Verification notes
+
+For Cantata, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:cantata]]; timbre references include [[instrument:voice]], [[instrument:organ]]. The 3 catalogue references (pdmx-000042, pdmx-001408, m21-000037) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

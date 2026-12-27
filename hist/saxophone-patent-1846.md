@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Saxophone".
   - Michael Segell, The Devil's Horn (Farrar, Straus and Giroux).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Saxophone%20Patent%20of%201846 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,9 @@ updated: 2026-10-28
 
 这条转折属于 [[period:romantic]]；乐器见 [[instrument:alto-saxophone]] 与 [[instrument:tenor-saxophone]]，术语见 [[glossary:saxophone]]。
 
+## 延伸核对
+
+《萨克斯管获得专利》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:saxophone]]展开；音色参照可对照[[instrument:alto-saxophone]]、[[instrument:tenor-saxophone]]。条目附带的 3 条曲库参照（pdmx-001172、giantmidi-006221、wikifonia-000374）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,5 +80,10 @@ The patent era left no recordings, so these three later works let you hear the v
 ## Read next
 
 This turn belongs to [[period:romantic]]; see [[instrument:alto-saxophone]] and [[instrument:tenor-saxophone]], and [[glossary:saxophone]].
+
+## Verification notes
+
+For The Saxophone Patent of 1846, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:saxophone]]; timbre references include [[instrument:alto-saxophone]], [[instrument:tenor-saxophone]]. The 3 catalogue references (pdmx-001172, giantmidi-006221, wikifonia-000374) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

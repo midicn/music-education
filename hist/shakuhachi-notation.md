@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Shakuhachi.
   - William P. Malm, Traditional Japanese Music and Musical Instruments (Kodansha).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Shakuhachi%20Notation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,9 @@ updated: 2026-10-30
 
 这条转折的乐器见[[instrument:shakuhachi]]，可对照[[glossary:jianzipu]]与[[glossary:gongchepu]]，时代背景见[[period:modern]]。
 
+## 延伸核对
+
+《尺八谱与吹奏记号》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:jianzipu]]、[[glossary:gongchepu]]展开；音色参照可对照[[instrument:shakuhachi]]。条目附带的 3 条曲库参照（essen-009677、mutopia-001704、giantmidi-007368）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,5 +84,10 @@ The catalogue has no shakuhachi recording, so three related pieces stand in for 
 ## Read next
 
 The instrument is [[instrument:shakuhachi]]; compare [[glossary:jianzipu]] and [[glossary:gongchepu]], with background in [[period:modern]].
+
+## Verification notes
+
+For Shakuhachi Notation, its time coordinate is [[period:modern]]; further reading centres on [[glossary:jianzipu]], [[glossary:gongchepu]]; timbre references include [[instrument:shakuhachi]]. The 3 catalogue references (essen-009677, mutopia-001704, giantmidi-007368) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

@@ -21,7 +21,8 @@ instances:
 sources:
   - David Toop, Ocean of Sound（Serpent's Tail, 1995），用于核对环境音乐、Eno 与 1990 年代电子乐的关系
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Ambient music，用于交叉核对年代与代表作品
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ambient · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ Brian Eno 定义了做法与聆听场景，Harold Budd 的钢琴把和声拖到�
 ```audiolab
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C3","G3","D4","A4","D4","G3"],"label":"缓慢移动的铺底","hint":"听长音之间怎样叠在一起，没有鼓，也没有明显的句子"}
 ```
+
+## 延伸核对
+
+《环境音乐》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:reverb]]、[[glossary:timbre]]展开。条目附带的 3 条曲库参照（oga-000031、oga-000305、pdmx-000373）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ Ambient is not thoughtless background sound; Eno's design asks for something tha
 ```audiolab
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C3","G3","D4","A4","D4","G3"],"label":"缓慢移动的铺底","hint":"听长音之间怎样叠在一起，没有鼓，也没有明显的句子"}
 ```
+
+## Verification notes
+
+For Ambient, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:reverb]], [[glossary:timbre]]. The 3 catalogue references (oga-000031, oga-000305, pdmx-000373) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

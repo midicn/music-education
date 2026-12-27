@@ -23,7 +23,8 @@ instances:
 sources:
   - 方法性建议，综合通用音乐创作教学实践整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Want%20to%20Write%20and%20Arrange%20Music%3F%20Start%20Here · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -74,7 +75,18 @@ updated: 2026-09-28
 - 给音乐装上动力：[[concept:rhythmic-pattern|节奏型]]。
 - 键盘是写作台：先认识 [[instrument:piano|钢琴]]。
 - 想做电子方向：[[genre:electronic|电子音乐]] 是下一站。
-:::
+
+## 继续系统学习
+
+围绕「想写歌、做编曲，从哪入手」这个起步问题，下面按由浅入深列出课程；若想把“先「完成一首很烂的小曲子」——完成比完美重要”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 7 课 · 音程深化：和弦](../../course/course-l07-chords/)
+- [第 11 课 · 织体](../../course/course-l11-texture/)
+- [第 29 课 · DAW 入门](../../course/course-l29-daw/)
+- [第 30 课 · 混音概念](../../course/course-l30-mixing/)
+- [第 32 课 · 毕业项目](../../course/course-l32-capstone/)
+
+
 
 ::: en
 People who want to make music fall into the same three pits: collecting gear, learning software, waiting for inspiration. The right first step is plainer —
@@ -124,4 +136,15 @@ The ability to make music grows inside the loop of finish, share, hear a reactio
 - Put drive into the music: [[concept:rhythmic-pattern|Rhythmic Patterns]].
 - A keyboard is your writing desk: meet the [[instrument:piano|piano]].
 - Heading electronic? [[genre:electronic|Electronic Music]] is your next station.
-:::
+
+## Continue with the course
+
+For the starting question “Want to Write and Arrange Music? Start Here”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Finish one small, imperfect piece first — done beats perfect
+
+- [Lesson 7 · Intervals Deeper: Chords](../../course/course-l07-chords/)
+- [Lesson 11 · Texture](../../course/course-l11-texture/)
+- [Lesson 29 · DAW Introduction](../../course/course-l29-daw/)
+- [Lesson 30 · Mixing Concepts](../../course/course-l30-mixing/)
+- [Lesson 32 · Capstone Project](../../course/course-l32-capstone/)
+
+

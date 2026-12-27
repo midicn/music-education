@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Notation".
   - Richard Taruskin, The Oxford History of Western Music, vol. 1 (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Three%20Thousand%20Years%20of%20Notation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 相关
 
 这条线穿过[[period:medieval]]与[[period:renaissance]]，术语见[[glossary:rhythm]]，乐器落到[[instrument:organ]]。
+
+## 延伸核对
+
+《记谱法三千年》时间坐标落在[[period:medieval]]、[[period:renaissance]]；延伸对照围绕[[glossary:rhythm]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（pdmx-000303、pdmx-000064、pdmx-000540、atepp-002766）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ Begin with a chant and hear memory working through contour and cadence. Then hea
 ## Related
 
 This line runs through [[period:medieval]] and [[period:renaissance]], with [[glossary:rhythm]] and [[instrument:organ]].
+
+## Verification notes
+
+For Three Thousand Years of Notation, its time coordinate is [[period:medieval]], [[period:renaissance]]; further reading centres on [[glossary:rhythm]]; timbre references include [[instrument:organ]]. The 4 catalogue references (pdmx-000303, pdmx-000064, pdmx-000540, atepp-002766) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

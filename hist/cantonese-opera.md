@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Cantonese%20Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["C5","D5","E5","G5","A5","G5","E5","D5","C5"],"label":"粤剧唱腔的骨架（提琴近似）","label_en":"Cantonese vocal frame, fiddle approximation","hint":"听五声走向与句尾下行，再想高胡怎样跟着人声走","hint_en":"Hear the pentatonic motion and falling endings, then how the gaohu follows the voice"}
 ```
+
+## 延伸核对
+
+《粤剧》延伸对照围绕[[glossary:banqiangti]]展开；音色参照可对照[[instrument:gaohu]]、[[instrument:bangzi]]。条目附带的 3 条曲库参照（chinafolk-000568、chinafolk-000572、chinafolk-000541）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Cantonese opera is often confused with Yue opera from Zhejiang, or reduced to ac
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["C5","D5","E5","G5","A5","G5","E5","D5","C5"],"label":"Cantonese vocal frame, fiddle approximation","label_en":"Cantonese vocal frame, fiddle approximation","hint":"Hear the pentatonic motion and falling endings, then how the gaohu follows the voice","hint_en":"Hear the pentatonic motion and falling endings, then how the gaohu follows the voice"}
 ```
+
+## Verification notes
+
+For Cantonese Opera, further reading centres on [[glossary:banqiangti]]; timbre references include [[instrument:gaohu]], [[instrument:bangzi]]. The 3 catalogue references (chinafolk-000568, chinafolk-000572, chinafolk-000541) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

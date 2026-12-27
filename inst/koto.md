@@ -20,9 +20,10 @@ instances:
   - oga-000102 | 《9037japoi3》—— 另一条 CC0 小品，筝承担主旋律、尺八在上方应答：听颗粒感与长音怎样分工（C1 · CC0；曲库无日本筝录音）
   - essen-009677 | 《Sakura》—— 单声部民谣，没有筝：听五声骨架与句尾，想柱与左手押弦会做什么（C1 · OPEN；曲库无日本筝录音）
 sources:
-  - 日本筝形制（十三弦 · 桐木 · 可移动柱 · 义甲）与平调子，参 Wikipedia 与 Grove 的 "Koto" 条目
-  - 生田流 / 山田流、宫城道雄与十七弦低音筝，参 Grove 与 Adriaansz, The Kumuita and Danmono Traditions
-updated: 2026-10-28
+  - https://www.oxfordmusiconline.com/grovemusic · 日本筝形制（十三弦 · 桐木 · 可移动柱 · 义甲）与平调子，参 Wikipedia 与 Grove 的 "Koto" 条目
+  - https://www.oxfordmusiconline.com/grovemusic · 生田流 / 山田流、宫城道雄与十七弦低音筝，参 Grove 与 Adriaansz, The Kumuita and Danmono Traditions
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20koto · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -26,10 +26,11 @@ instances:
   - pdmx-002528 | 霍尔斯特《第二军乐组曲》Op.28 No.2 —— 西方管乐团里的打击乐写法，可对照两种组织方式
 sources:
   - 结构依通行乐器资料：传统为**葫芦壳**（现代亦用木、塑料、金属），内装**干籽或细粒**，柄在下方
-  - 「砂槌属**体鸣**的无音高乐器 —— 外壳与内部颗粒的共同振动发声」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「砂槌属**体鸣**的无音高乐器 —— 外壳与内部颗粒的共同振动发声」依 Hornbostel–Sachs 分类
   - 「成对使用（一手一支），称 a-xe（左右）或 máraco（右手）与 máraca（左手）」依拉丁音乐传统
   - 「在拉丁节奏组里承担持续的"沙"层，与[[instrument:claves|敲击棒]]的"点"层互补」依通行编配认知
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Maracas · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

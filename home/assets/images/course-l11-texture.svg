@@ -1,0 +1,16 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="织体：主调与复调的声部关系对比">
+<text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#374151">织体 = 声部的关系</text>
+<text x="60" y="62" font-size="14" font-weight="700" fill="#374151">主调：一个主角（旋律 + 伴奏托底）</text>
+<path d="M60 120 C 160 90, 260 150, 380 100" fill="none" stroke="#FF7B9C" stroke-width="3"/>
+<text x="400" y="104" font-size="12" fill="#6B7280">主旋律</text>
+<path d="M60 140 L 380 140" fill="none" stroke="#7CC6FF" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="400" y="144" font-size="12" fill="#6B7280">和声伴奏</text>
+<text x="60" y="186" font-size="14" font-weight="700" fill="#374151">复调：多个主角（各自独立、互相模仿）</text>
+<path d="M60 230 C 160 200, 260 260, 380 220" fill="none" stroke="#FF7B9C" stroke-width="2.5"/>
+<path d="M60 240 C 160 270, 260 210, 380 250" fill="none" stroke="#7CC6FF" stroke-width="2.5"/>
+<path d="M60 250 C 160 220, 260 280, 380 235" fill="none" stroke="#7FD8BE" stroke-width="2.5"/>
+<text x="400" y="232" font-size="12" fill="#6B7280">声部 1 先说</text>
+<text x="400" y="252" font-size="12" fill="#6B7280">声部 2 跟着学</text>
+<text x="400" y="272" font-size="12" fill="#6B7280">声部 3 再学</text>
+<text x="60" y="292" font-size="12" fill="#6B7280">模仿 = 复调的灵魂：卡农最严（永远跟着学），赋格是复杂网络</text>
+</svg>

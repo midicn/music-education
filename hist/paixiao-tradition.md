@@ -20,7 +20,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Paixiao%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Pan Flute","synth":"blown","phrase":["C5","D5","E5","G5","A5","G5","E5","D5","C5"],"label":"排箫的一管一音（排箫）","label_en":"Paixiao, one pipe per note","hint":"每一管只给一个音，换音靠移动乐器；听管与管之间的气口，没有按孔滑音的余地","hint_en":"Each pipe gives one note and the player moves the instrument to change pitch; hear the breath between pipes, with no finger slides"}
 ```
+
+## 延伸核对
+
+《排箫传统》延伸对照围绕[[glossary:yayue]]展开；音色参照可对照[[instrument:paixiao]]。条目附带的 3 条曲库参照（essen-000247、essen-000260、chinafolk-000144）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -73,4 +78,10 @@ The paixiao is often confused with the dongxiao, or described as several xiao ti
 ```audiolab
 {"type":"instrument","gm":"Pan Flute","synth":"blown","phrase":["C5","D5","E5","G5","A5","G5","E5","D5","C5"],"label":"Paixiao, one pipe per note","label_en":"Paixiao, one pipe per note","hint":"Each pipe gives one note and the player moves the instrument to change pitch; hear the breath between pipes, with no finger slides","hint_en":"Each pipe gives one note and the player moves the instrument to change pitch; hear the breath between pipes, with no finger slides"}
 ```
+
+## Verification notes
+
+For The Paixiao Tradition, further reading centres on [[glossary:yayue]]; timbre references include [[instrument:paixiao]]. The 3 catalogue references (essen-000247, essen-000260, chinafolk-000144) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

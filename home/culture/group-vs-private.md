@@ -21,7 +21,8 @@ instances:
 sources:
   - 两种课型功能差异的通识性说明；具体课程安排与收费结构因机构而异，不作比较
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-29
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Group%20Lessons%20and%20One-to-One%20%E2%80%94%20Who%20Each%20Suits · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

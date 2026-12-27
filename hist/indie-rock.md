@@ -22,7 +22,8 @@ instances:
 sources:
   - Michael Azerrad, Our Band Could Be Your Life（Little, Brown, 2001），用于核对美国独立摇滚的场景与乐队
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Indie Rock，用于交叉核对风格定义与年代
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Indie%20Rock · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q q","bpm":104,"cycles":4,"label":"不抢人声的鼓型","label_en":"A drum pattern that leaves the voice alone","hint":"听军鼓怎样压低声量，把空间让给吉他","hint_en":"Hear the snare stay modest and leave room for the guitar"}
 ```
+
+## 延伸核对
+
+《独立摇滚》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:timbre]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 3 条曲库参照（groove-001116、groove-001117、groove-000919）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Indie rock is not necessarily non-commercial, since many indie bands sign to maj
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q q","bpm":104,"cycles":4,"label":"A drum pattern that leaves the voice alone","hint":"Hear the snare stay modest and leave room for the guitar"}
 ```
+
+## Verification notes
+
+For Indie Rock, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:timbre]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 3 catalogue references (groove-001116, groove-001117, groove-000919) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

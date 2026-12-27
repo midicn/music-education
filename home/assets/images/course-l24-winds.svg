@@ -1,0 +1,26 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="木管与铜管发声对比">
+<text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#374151">管乐：两套发声逻辑</text>
+<text x="60" y="60" font-size="14" font-weight="700" fill="#374151">木管：气流过边棱 / 振簧片</text>
+<rect x="60" y="72" width="150" height="40" rx="10" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="135" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">长笛（边棱）</text>
+<text x="135" y="106" text-anchor="middle" font-size="11" fill="#4B5563">清亮透明</text>
+<rect x="230" y="72" width="150" height="40" rx="10" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="305" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">单簧管（簧片）</text>
+<text x="305" y="106" text-anchor="middle" font-size="11" fill="#4B5563">圆润宽厚</text>
+<rect x="400" y="72" width="150" height="40" rx="10" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="475" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">萨克斯（铜管身）</text>
+<text x="475" y="106" text-anchor="middle" font-size="11" fill="#4B5563">仍是木管！</text>
+<text x="60" y="142" font-size="14" font-weight="700" fill="#374151">铜管：嘴唇振动 → 管身共振（音高 = 唇振频率 + 管长）</text>
+<rect x="60" y="154" width="150" height="40" rx="10" fill="#FFF3D6" stroke="#FFD166" stroke-width="2"/>
+<text x="135" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">小号（活塞）</text>
+<text x="135" y="188" text-anchor="middle" font-size="11" fill="#4B5563">明亮辉煌</text>
+<rect x="230" y="154" width="150" height="40" rx="10" fill="#FFF3D6" stroke="#FFD166" stroke-width="2"/>
+<text x="305" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">圆号</text>
+<text x="305" y="188" text-anchor="middle" font-size="11" fill="#4B5563">铜管的温情面</text>
+<rect x="400" y="154" width="150" height="40" rx="10" fill="#FFF3D6" stroke="#FFD166" stroke-width="2"/>
+<text x="475" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">长号（拉管）</text>
+<text x="475" y="188" text-anchor="middle" font-size="11" fill="#4B5563">管长决定音高</text>
+<text x="60" y="230" font-size="13" font-weight="700" fill="#374151">分类看发声源不看材质：萨克斯铜管制成但属木管（单簧片发声）</text>
+<text x="60" y="256" font-size="12" fill="#6B7280">听管乐抓三点：发声源（簧片 vs 唇振）· 音色 · 音区与力度</text>
+<text x="60" y="282" font-size="12" fill="#6B7280">误区：铜管不只是小号（圆号长号大号）· 嘴唇是振动源不是吹气口</text>
+</svg>

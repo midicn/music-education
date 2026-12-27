@@ -23,7 +23,8 @@ instances:
 sources:
   - 肖邦生平、巴黎时期与钢琴体裁，参 The New Grove Dictionary of Music and Musicians, "Chopin"
   - 叙事曲与夜曲的听点，参通行肖邦研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chopin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E4","G4","B4","E5","D5","B4","G4"],"label":"肖邦的夜曲：会呼吸的旋律","label_en":"Chopin's nocturne: a melody that breathes","hint":"借钢琴近似：听旋律的自由与左手的脉搏。肖邦的 rubato 有借有还；真正的夜曲还要听装饰音怎样像歌唱一样滑入。","hint_en":"A piano stands in: listen to the freedom of the melody against the pulse in the left hand. Chopin's rubato borrows and returns; a real nocturne also lets ornaments slide in like singing."}
 ```
+
+## 延伸核对
+
+《肖邦》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:rubato]]、[[glossary:mazurka]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-001114、atepp-001283、atepp-001286）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ After Chopin, the piano is no longer just an instrument but a composer's private
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E4","G4","B4","E5","D5","B4","G4"],"label":"Chopin's nocturne: a melody that breathes","label_en":"Chopin's nocturne: a melody that breathes","hint":"A piano stands in: listen to the freedom of the melody against the pulse in the left hand. Chopin's rubato borrows and returns; a real nocturne also lets ornaments slide in like singing.","hint_en":"A piano stands in: listen to the freedom of the melody against the pulse in the left hand. Chopin's rubato borrows and returns; a real nocturne also lets ornaments slide in like singing."}
 ```
+
+## Verification notes
+
+For Chopin, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:rubato]], [[glossary:mazurka]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-001114, atepp-001283, atepp-001286) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

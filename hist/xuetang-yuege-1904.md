@@ -19,7 +19,8 @@ instances:
   - essen-000336 | 陕北《远看黄河是一条线》，宽音域与自由节奏，说明乐歌为何另选曲调
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）.
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=School%20Songs%20of%201904 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["C4","E4","G4","C5","G4","E4","C4","D4","F4","A4","D5","A4","F4","D4"],"label":"齐唱的大调四句","label_en":"A four-phrase major-key unison song","hint":"听四句怎样两两成对、句尾落回主音，再想它和五声时调的句法差别","hint_en":"Hear the four phrases pair off and close on the tonic, then how it differs from pentatonic tunes"}
 ```
+
+## 延伸核对
+
+《学堂乐歌》音色参照可对照[[instrument:voice]]。条目附带的 3 条曲库参照（giantmidi-002858、essen-009701、essen-000336）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ This turn connects 音乐教育史, 中国音乐史分期, 中国流行音乐的
 ```audiolab
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["C4", "E4", "G4", "C5", "G4", "E4", "C4", "D4", "F4", "A4", "D5", "A4", "F4", "D4"], "label": "A four-phrase major-key unison song", "label_en": "A four-phrase major-key unison song", "hint": "听四句怎样两两成对、句尾落回主音，再想它和五声时调的句法差别", "hint_en": "Hear the four phrases pair off and close on the tonic, then how it differs from pentatonic tunes"}
 ```
+
+## Verification notes
+
+For School Songs of 1904, timbre references include [[instrument:voice]]. The 3 catalogue references (giantmidi-002858, essen-009701, essen-000336) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

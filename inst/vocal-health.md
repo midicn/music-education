@@ -31,7 +31,8 @@ sources:
   - "https://www.nidcd.nih.gov/health/taking-care-your-voice"
   - "https://www.nidcd.nih.gov/health/hoarseness"
   - "https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Vocal%20health%20and%20voice%20care · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

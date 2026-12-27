@@ -23,7 +23,8 @@ instances:
 sources:
   - 帕莱斯特里纳生平、罗马教堂职位与作品，参 The New Grove Dictionary of Music and Musicians, "Palestrina"
   - 文艺复兴复调与弥撒/经文歌的听点，参通行文艺复兴音乐研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Palestrina · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"blown","phrase":["D4","F4","A4","G4","F4","E4","D4"],"label":"帕莱斯特里纳：没有棱角的复调","label_en":"Palestrina: polyphony without edges","hint":"借合唱音色近似：听声部之间的平滑连接与不协和的短暂经过。真正的复调需要多条独立人声；这条单线只给出和声轮廓。","hint_en":"A choir sound stands in: listen to the smooth connections and brief dissonances. Real polyphony needs several independent voices; this single line only gives the harmonic outline."}
 ```
+
+## 延伸核对
+
+《帕莱斯特里纳》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:counterpoint]]、[[glossary:motet]]展开；音色参照可对照[[instrument:organ]]。条目附带的 3 条曲库参照（giantmidi-005077、giantmidi-005078、m21-000599）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ After Palestrina, the **"Palestrina style" became synonymous with church polypho
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"blown","phrase":["D4","F4","A4","G4","F4","E4","D4"],"label":"Palestrina: polyphony without edges","label_en":"Palestrina: polyphony without edges","hint":"A choir sound stands in: listen to the smooth connections and brief dissonances. Real polyphony needs several independent voices; this single line only gives the harmonic outline.","hint_en":"A choir sound stands in: listen to the smooth connections and brief dissonances. Real polyphony needs several independent voices; this single line only gives the harmonic outline."}
 ```
+
+## Verification notes
+
+For Palestrina, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:counterpoint]], [[glossary:motet]]; timbre references include [[instrument:organ]]. The 3 catalogue references (giantmidi-005077, giantmidi-005078, m21-000599) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

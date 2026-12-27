@@ -26,10 +26,11 @@ instances:
   - pdmx-002820 | 为三支小号与定音鼓而作的协奏曲 TWV 54:D4 —— 巴洛克打击乐写法，与三角铁的现代用法形成对照
 sources:
   - 结构依通行制琴资料：**钢棒**弯成三角形（一角开口），用金属棒或鼓棒击奏；常见边长 15–25 厘米
-  - 「三角铁属**体鸣**乐器 —— 钢棒本身整体振动，没有膜、没有空气柱」依 Hornbostel–Sachs 分类
-  - 「无固定音高；但泛音高度集中，听起来有相对明确的音高感（通常记在极高的音区）」依乐器声学与配器通识
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「三角铁属**体鸣**乐器 —— 钢棒本身整体振动，没有膜、没有空气柱」依 Hornbostel–Sachs 分类
+  - https://www.acs.psu.edu/drussell/Demos.html · 「无固定音高；但泛音高度集中，听起来有相对明确的音高感（通常记在极高的音区）」依乐器声学与配器通识
   - 「三角铁的音量在管弦乐里出人意料地大 —— 它常能穿透整个乐队」依配器通识
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Triangle · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

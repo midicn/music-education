@@ -23,7 +23,8 @@ instances:
 sources:
   - 夏庞蒂埃生平、吉斯府与圣礼拜堂职位及 H 编号，参 The New Grove Dictionary of Music and Musicians 的 Charpentier 条
   - 法国十七世纪宗教音乐与圣诞歌弥撒的传统，参通行法国巴洛克研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Marc-Antoine%20Charpentier · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["C4","C4","C4","G4","E4","C4","E4","G4"],"label":"典礼的前奏，号角式短句反复","label_en":"A ceremonial prelude, a fanfare figure repeated","hint":"借 Trumpet 示意《感恩赞》前奏的性格。真实段落由乐队演奏，短句反复并在不同音区呼应。","hint_en":"A Trumpet suggests the character of the Te Deum prelude. In the real movement the band plays the figure repeatedly and answers it in other registers."}
 ```
+
+## 延伸核对
+
+《马克-安托万·夏庞蒂埃》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:mass]]、[[glossary:oratorio]]展开。条目附带的 4 条曲库参照（pdmx-001295、pdmx-001578、pdmx-002874、pdmx-002119）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ He brought Italian practice into French sacred music in a systematic way, and Fr
 ```audiolab
 {"type": "instrument", "gm": "Trumpet", "synth": "brass", "phrase": ["C4", "C4", "C4", "G4", "E4", "C4", "E4", "G4"], "label": "A ceremonial prelude, a fanfare figure repeated", "label_en": "A ceremonial prelude, a fanfare figure repeated", "hint": "借 Trumpet 示意《感恩赞》前奏的性格。真实段落由乐队演奏，短句反复并在不同音区呼应。", "hint_en": "A Trumpet suggests the character of the Te Deum prelude. In the real movement the band plays the figure repeatedly and answers it in other registers."}
 ```
+
+## Verification notes
+
+For Marc-Antoine Charpentier, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:mass]], [[glossary:oratorio]]. The 4 catalogue references (pdmx-001295, pdmx-001578, pdmx-002874, pdmx-002119) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

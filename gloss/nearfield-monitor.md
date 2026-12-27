@@ -17,7 +17,8 @@ links:
   - "[[glossary:reference-monitor]]"
 sources:
   - 近场监听与摆位，参 Bob Katz, Mastering Audio 与 Philip Newell, Recording Studio Design
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Nearfield%20Monitor · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -16,7 +16,8 @@ links:
   - "[[glossary:octave]]"
 sources:
   - 实际音高的记谱含义与调音标准，参 The New Grove Dictionary of Music and Musicians, "Pitch"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Concert%20Pitch · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

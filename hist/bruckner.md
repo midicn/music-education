@@ -21,7 +21,8 @@ instances:
 sources:
   - 布鲁克纳生平、维也纳大学职位与 WAB 编号，参 The New Grove Dictionary of Music and Musicians, "Bruckner, Anton"
   - 布鲁克纳交响曲的版本与配器特征，参通行布鲁克纳研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Anton%20Bruckner · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["C3","G3","C4","E4","G4","E4","C4","G3"],"label":"布鲁克纳的和声块：像音栓逐层打开","label_en":"Bruckner's harmonic blocks: stops opening one by one","hint":"借管风琴近似：听和弦一层层加厚，低音却始终不动。真正的交响曲会用铜管与弦乐做同样的事。","hint_en":"An organ stands in: hear the chord thicken layer by layer while the bass stays put. The real symphonies do the same with brass and strings."}
 ```
+
+## 延伸核对
+
+《布鲁克纳》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:symphony]]展开；音色参照可对照[[instrument:organ]]。条目附带的 3 条曲库参照（mutopia-000558、giantmidi-000853、giantmidi-000864）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -78,4 +83,10 @@ Bruckner's symphonies became a touchstone for German and Austrian orchestras in 
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["C3","G3","C4","E4","G4","E4","C4","G3"],"label":"Bruckner's harmonic blocks: stops opening one by one","label_en":"Bruckner's harmonic blocks: stops opening one by one","hint":"An organ stands in: hear the chord thicken layer by layer while the bass stays put. The real symphonies do the same with brass and strings.","hint_en":"An organ stands in: hear the chord thicken layer by layer while the bass stays put. The real symphonies do the same with brass and strings."}
 ```
+
+## Verification notes
+
+For Anton Bruckner, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:symphony]]; timbre references include [[instrument:organ]]. The 3 catalogue references (mutopia-000558, giantmidi-000853, giantmidi-000864) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

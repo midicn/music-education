@@ -26,10 +26,11 @@ instances:
   - pdmx-001402 | G 大调竖笛奏鸣曲 —— 独奏乐器的写法，可作旋律语汇的参照
 sources:
   - 结构依通行乐器资料：一排**自由簧（free reed）**装在**气道板**上，由**呼吸**（吹与吸）驱动；标准形制为**十孔**（另有多种其他形制）
-  - 「口琴属**气鸣**乐器（自由簧）」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「口琴属**气鸣**乐器（自由簧）」依 Hornbostel–Sachs 分类
   - 「十孔口琴的音域约 C4–C7；**吹与吸各自对应不同的音**，因此一个孔可以得到两个音」依通行乐器资料
-  - 「**弯音（bending）**：靠口腔与气流改变簧片振动状态，使音高下降，可得半音 —— 这是口琴最独特的技术」依乐器声学与演奏通识
-updated: 2026-09-26
+  - https://www.acs.psu.edu/drussell/Demos.html · 「**弯音（bending）**：靠口腔与气流改变簧片振动状态，使音高下降，可得半音 —— 这是口琴最独特的技术」依乐器声学与演奏通识
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Harmonica · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -277,6 +278,16 @@ updated: 2026-09-26
   半音阶口琴进一步解决了这个问题。
 - "它与手风琴无关。" 两者同属自由簧一族，
   差别只在送气方式（呼吸 vs 手臂）。
+
+## 练习与入门
+
+口琴是「呼吸就是全部基础」的乐器——力度、时值、连断、音头全由呼吸控制，入门核心是「吹吸交替 + 单音清晰」。
+
+1. **含嘴与口型。** 口琴靠嘴唇包裹琴格发声，含嘴不要太大（太大杂音多）也不要太小（音发紧）。初学先练「单音」：用嘴对准一个孔、吹或吸得干净单一音，再练相邻孔的精确切换。
+2. **吹吸交替是旋律骨架。** 口琴排列是「吹吸交错」的，旋律在两组音之间穿梭。看谱时要确认该音是吹还是吸——初学先练中音区（C4-C5）的吹吸音阶，建立「看到音就知道吹还是吸」的反应。
+3. **弯音（bending）是签名但要晚点练。** 改变口腔与气流使音高下降是蓝调语言的核心，但要在基本吹吸稳了后才练，初学先把单音与音阶练清。
+4. **常见误区**：① 含嘴过大图省事——杂音多且音不准；② 一上来就练弯音超吹——招牌技法要在基本吹吸稳后才碰；③ 忽视呼吸支持——口琴虽小，但乐句长时气息不够音就断，要练腹式呼吸。
+5. **自测标准**：单音吹吸干净清晰；中音区吹吸音阶能吹匀；看谱能快速判断吹还是吸。达到这三条，就可以练简单口琴曲与入门蓝调了。
 
 ## 下一步
 
@@ -531,6 +542,28 @@ South** — the same phenomenon as the [[instrument:harmonium|harmonium]] taking
   harmonica solves it by design.
 - "It is unrelated to the accordion." Both are free-reed instruments, differing only in how the air is
   supplied (breath versus arm).
+
+## Practice and getting started
+
+The harmonica is an instrument where "breath is the whole foundation" — dynamics, duration, legato and attack
+are all controlled by breath, and the beginner's core is "alternating blow and draw plus a clean single note".
+
+1. **Mouth and embouchure.** The harmonica sounds through the lips sealing the holes; do not take too big a
+   mouthful (more noise) or too small (tight tone). Drill "single notes" first: aim the mouth at one hole and
+   blow or draw a clean single note, then practise precise switching between adjacent holes.
+2. **Blow-draw alternation is the melodic frame.** The harmonica's layout interleaves blow and draw, and the
+   melody shuttles between the two groups. Check on the score whether a note is blown or drawn — drill the
+   middle register (C4–C5) blow-draw scale first, building the reflex of "see the note, know blow or draw".
+3. **Bending is the signature but practise it later.** Lowering pitch by changing mouth and airflow is the
+   core of the blues language, but it waits until basic blow and draw are steady; a beginner should clean up
+   single notes and scales first.
+4. **Common pitfalls**: (1) taking a big mouthful to save trouble — more noise and inaccurate pitch;
+   (2) jumping to bending or overblow at once — signature tricks wait until basic blow and draw are steady;
+   (3) ignoring breath support — though small, the harmonica needs enough air for long phrases, so drill
+   belly breathing.
+5. **Self-check**: clean, clear single notes blow and draw; the middle-register blow-draw scale played evenly;
+   quick reading of blow or draw from the score. Meet these three and you can play simple harmonica tunes and
+   beginner blues.
 
 ## Next
 

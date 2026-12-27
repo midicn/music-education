@@ -23,7 +23,8 @@ instances:
 sources:
   - 希曼诺夫斯基生平、青年波兰团体与华沙音乐学院任期，参 The New Grove Dictionary of Music and Musicians 的 Szymanowski 条目
   - 《假面》《玛祖卡》与歌剧《罗杰王》的写作背景，参通行波兰音乐研究，实例说明由本站撰写
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Karol%20Szymanowski · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C#5","D#5","E5","F#5","G#5","A5","G#5","F#5","E5","D#5","C#5","G#4"],"label":"希曼诺夫斯基：流动的音型与持续低音","label_en":"Szymanowski: flowing figures over a held bass","hint":"借钢琴近似《浮雕》的织体，听上方快速音阶在同一条低音上换颜色。","hint_en":"A piano stands in for the texture of Metopes: hear a fast upper line change colour over one held bass note."}
 ```
+
+## 延伸核对
+
+《希曼诺夫斯基》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:mazurka]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-007273、giantmidi-007271、giantmidi-007272、giantmidi-007276）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ He is where modern Polish music begins. He turned folk song from quotation into 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C#5","D#5","E5","F#5","G#5","A5","G#5","F#5","E5","D#5","C#5","G#4"],"label":"Szymanowski: flowing figures over a held bass","label_en":"Szymanowski: flowing figures over a held bass","hint":"A piano stands in for the texture of Metopes: hear a fast upper line change colour over one held bass note.","hint_en":"A piano stands in for the texture of Metopes: hear a fast upper line change colour over one held bass note."}
 ```
+
+## Verification notes
+
+For Karol Szymanowski, its time coordinate is [[period:modern]]; further reading centres on [[glossary:mazurka]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-007273, giantmidi-007271, giantmidi-007272, giantmidi-007276) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

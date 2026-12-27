@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Klezmer（Oxford University Press），用于核对东欧源流与美国复兴
   - Walter Zev Feldman, Klezmer, Music, History, and Memory（Oxford University Press, 2016），用于核对乐队编制与曲目类型
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Klezmer · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Clarinet","synth":"reed","phrase":["D4","Eb4","F#4","G4","A4","Bb4","C#5","D5","C#5","Bb4","A4","G4"],"label":"克莱兹梅尔的弗里吉亚音阶","label_en":"A klezmer Phrygian scale","hint":"听降二级带来的增二度，像哭腔的转折","hint_en":"Hear the augmented second from the lowered second degree"}
 ```
+
+## 延伸核对
+
+《克莱兹梅尔》时间坐标落在[[period:traditional]]；延伸对照围绕[[glossary:mode]]展开；音色参照可对照[[instrument:clarinet]]、[[instrument:violin]]。条目附带的 4 条曲库参照（abcmisc-000002、abcmisc-000003、pdmx-002606、abcmisc-001404）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Klezmer is not all mournful, since wedding tunes matter just as much. It does no
 ```audiolab
 {"type":"instrument","gm":"Clarinet","synth":"reed","phrase":["D4","Eb4","F#4","G4","A4","Bb4","C#5","D5","C#5","Bb4","A4","G4"],"label":"A klezmer Phrygian scale","label_en":"A klezmer Phrygian scale","hint":"Hear the augmented second from the lowered second degree","hint_en":"Hear the augmented second from the lowered second degree"}
 ```
+
+## Verification notes
+
+For Klezmer, its time coordinate is [[period:traditional]]; further reading centres on [[glossary:mode]]; timbre references include [[instrument:clarinet]], [[instrument:violin]]. The 4 catalogue references (abcmisc-000002, abcmisc-000003, pdmx-002606, abcmisc-001404) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

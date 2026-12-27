@@ -23,7 +23,8 @@ instances:
 sources:
   - 布卢门菲尔德生平、圣彼得堡与基辅任教经历，参 The New Grove Dictionary of Music and Musicians 的 Blumenfeld 条目
   - 俄罗斯钢琴学派的传承与左手练习曲的教学用途，参通行俄派钢琴研究；实例说明由本站撰写
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Felix%20Blumenfeld · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G2","D3","B3","G4","F#4","D4","B3","G2"],"label":"布卢门菲尔德：一只手撑起三个层次","label_en":"Blumenfeld: one hand carrying three layers","hint":"借钢琴近似左手的写法，听低音、内声部与高音旋律怎样在同一个手掌里分开。真实练习曲没有第二只手帮忙，任何一层塌掉都听得出来。","hint_en":"A piano stands in for the left-hand writing: hear bass, inner voice and melody separated inside one hand. The real study has no second hand to help, so any collapsed layer is audible."}
 ```
+
+## 延伸核对
+
+《布卢门菲尔德》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:etude]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-003570、giantmidi-003577、giantmidi-003575、giantmidi-003580）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ His name survives in two places, the teaching lineage that leads to Horowitz and
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G2","D3","B3","G4","F#4","D4","B3","G2"],"label":"Blumenfeld: one hand carrying three layers","label_en":"Blumenfeld: one hand carrying three layers","hint":"A piano stands in for the left-hand writing: hear bass, inner voice and melody separated inside one hand. The real study has no second hand to help, so any collapsed layer is audible.","hint_en":"A piano stands in for the left-hand writing: hear bass, inner voice and melody separated inside one hand. The real study has no second hand to help, so any collapsed layer is audible."}
 ```
+
+## Verification notes
+
+For Felix Blumenfeld, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:etude]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-003570, giantmidi-003577, giantmidi-003575, giantmidi-003580) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

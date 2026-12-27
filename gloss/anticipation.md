@@ -17,7 +17,8 @@ links:
   - "[[glossary:suspension]]"
 sources:
   - 先现音与非和弦音分类，参 The New Grove Dictionary of Music and Musicians, "Non-chord tone"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Anticipation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

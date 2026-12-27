@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用音乐教育观察整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Most%20Common%20Myths%20About%20Learning%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -61,7 +62,16 @@ updated: 2026-09-28
 - 把"没天赋"换成训练：[[concept:ear-training|练耳的意义与方法]]。
 - 把手边的第一件东西用起来：[[instrument:ukulele|尤克里里]] 就是最好的"现在开始"。
 - 想逐条深读：入门引导里，每一条误区都有专门一篇。
-:::
+
+## 继续系统学习
+
+围绕「学音乐最常见的误区」这个起步问题，下面按由浅入深列出课程；若想把“十条流行的说法，十条清点——它们有一个共同的形状”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 1 课 · 声音是什么](../../course/course-l01-sound/)
+- [第 13 课 · 和声听辨练习](../../course/course-l13-earing/)
+- [第 27 课 · 音色听辨练习](../../course/course-l27-timbre/)
+
+
 
 ::: en
 Myths spread because they **look true**. Take them one at a time.
@@ -99,4 +109,13 @@ Variation form is music's clearest metaphor for growth — a single theme played
 - Replace "no talent" with training: [[concept:ear-training|Ear Training]].
 - Put the nearest thing to work: the [[instrument:ukulele|ukulele]] is a perfect "start now".
 - To read further: every myth here has its own page in this starter guide.
-:::
+
+## Continue with the course
+
+For the starting question “The Most Common Myths About Learning Music”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Ten popular claims, ten replies — and one shared shape behind them
+
+- [Lesson 1 · What Sound Is](../../course/course-l01-sound/)
+- [Lesson 13 · Harmonic Ear Training](../../course/course-l13-earing/)
+- [Lesson 27 · Timbre Ear Training](../../course/course-l27-timbre/)
+
+

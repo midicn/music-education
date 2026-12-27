@@ -23,7 +23,8 @@ instances:
 sources:
   - 方法性建议，综合通用古典音乐听赏导览整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Want%20to%20Understand%20Classical%20Music%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -76,7 +77,18 @@ updated: 2026-09-28
 - 沿着时间走：[[period:classical|古典主义时期]] 与 [[period:romantic|浪漫主义时期]] 的声音差别。
 - 从一个人深入：[[composer:beethoven|贝多芬]]——他把「期待与解决」推到了极限。
 - 想把结构听明白：从 [[concept:sonata-form|奏鸣曲式]] 开始。
-:::
+
+## 继续系统学习
+
+围绕「想听懂古典音乐，从哪开始」这个起步问题，下面按由浅入深列出课程；若想把“三段楼梯：先听氛围，再抓线索，后看结构”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 14 课 · 古希腊到中世纪](../../course/course-l14-medieval/)
+- [第 15 课 · 文艺复兴与巴洛克](../../course/course-l15-baroque/)
+- [第 16 课 · 古典主义](../../course/course-l16-classical/)
+- [第 17 课 · 浪漫主义](../../course/course-l17-romantic/)
+- [第 21 课 · 音乐会听赏练习](../../course/course-l21-concert/)
+
+
 
 ::: en
 First, clear up a misunderstanding: **classical music is not "too highbrow to understand"**. It was the popular music of its day — we simply lost the context it lived in.
@@ -128,4 +140,15 @@ Classical music's core magic is expectation and resolution — it makes you wait
 - Travel through time: the sound of the [[period:classical|Classical period]] versus the [[period:romantic|Romantic period]].
 - Go deep on one person: [[composer:beethoven|Beethoven]] pushed expectation and resolution to the edge.
 - To make structure audible: start from [[concept:sonata-form|Sonata Form]].
-:::
+
+## Continue with the course
+
+For the starting question “Want to Understand Classical Music?”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Three flights of stairs — atmosphere first, then clues, then structure
+
+- [Lesson 14 · Ancient Greece to the Middle Ages](../../course/course-l14-medieval/)
+- [Lesson 15 · Renaissance and Baroque](../../course/course-l15-baroque/)
+- [Lesson 16 · Classical Period](../../course/course-l16-classical/)
+- [Lesson 17 · Romantic Period](../../course/course-l17-romantic/)
+- [Lesson 21 · Concert Listening Practice](../../course/course-l21-concert/)
+
+

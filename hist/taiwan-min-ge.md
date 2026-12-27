@@ -23,7 +23,8 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与地域核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Folk%20Songs%20of%20Taiwan · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Shamisen","synth":"plucked","phrase":["D4","F4","G4","A4","G4","F4","D4"],"label":"恒春民谣的月琴语汇（三味线近似）","label_en":"Yueqin idiom of a Hengchun ballad (shamisen approximation)","hint":"听短小的前奏音型与每句末尾的落音，再想月琴的双弦与口语节奏。","hint_en":"Hear the short prelude figure and the fall at each phrase end, then imagine the yueqin's paired strings and speech-like timing."}
 ```
+
+## 延伸核对
+
+《中国台湾民歌》延伸对照围绕[[glossary:shange]]、[[glossary:qupai]]展开；音色参照可对照[[instrument:yueqin]]、[[instrument:erhu]]。条目附带的 4 条曲库参照（essen-000479、essen-000192、essen-000674、essen-000193）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ A common mistake is to treat the folk songs of Taiwan as Hokkien only. Hakka and
 ```audiolab
 {"type":"instrument","gm":"Shamisen","synth":"plucked","phrase":["D4","F4","G4","A4","G4","F4","D4"],"label":"Yueqin idiom of a Hengchun ballad (shamisen approximation)","label_en":"Yueqin idiom of a Hengchun ballad (shamisen approximation)","hint":"Hear the short prelude figure and the fall at each phrase end, then imagine the yueqin's paired strings and speech-like timing.","hint_en":"Hear the short prelude figure and the fall at each phrase end, then imagine the yueqin's paired strings and speech-like timing."}
 ```
+
+## Verification notes
+
+For Folk Songs of Taiwan, further reading centres on [[glossary:shange]], [[glossary:qupai]]; timbre references include [[instrument:yueqin]], [[instrument:erhu]]. The 4 catalogue references (essen-000479, essen-000192, essen-000674, essen-000193) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

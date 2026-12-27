@@ -22,11 +22,21 @@ instances:
 sources:
   - Grove Music Online, entry Hexachord.
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Guido of Arezzo.
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Hexachord%20System · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 六个音节没有改变任何一个音高，却让歌手在没有乐器的时候也能找到音。圭多把这套工具写进一本小册子，欧洲的唱名法从此有了一把共同的尺子。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 十一世纪二十年代末，意大利。 |
+| 发生了什么 | 圭多从赞美诗《Ut queant laxis》每句的起音取字，得到 ut、re、mi、fa、sol、la 六个音节。 |
+| 改变了什么 | 读谱不再必须依赖乐器。 |
+| 听这个转折 | 先听《Ut queant laxis》的管风琴曲，六句旋律的起音一级一级往上走，唱名就是从这条线上取下的。 |
 
 ## 时间与地点
 
@@ -52,10 +62,22 @@ updated: 2026-10-30
 
 这条转折属于[[period:medieval]]，术语见[[glossary:mode]]与[[glossary:interval]]。
 
+## 延伸核对
+
+《六声音阶体系》时间坐标落在[[period:medieval]]；延伸对照围绕[[glossary:mode]]、[[glossary:interval]]展开。条目附带的 4 条曲库参照（mutopia-001669、cyberhymnal-003925、pdmx-000875、pdmx-001598）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 Six syllables changed no pitch, yet they let a singer find notes without an instrument. Guido put the tool in a short treatise, and European solmization acquired a shared ruler.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Italy, late 1020s. |
+| What happened | Guido took the opening note of each line of the hymn Ut queant laxis and drew six syllables from them, ut, re, mi, fa, sol, la. |
+| What changed | Reading music no longer required an instrument. |
+| Listen for the turn | Begin with the organ verset on Ut queant laxis, where each phrase starts one step higher, the line from which the syllables were taken. |
 
 ## Time and place
 
@@ -80,5 +102,10 @@ Begin with the organ verset on Ut queant laxis, where each phrase starts one ste
 ## Related entries
 
 This turn belongs to [[period:medieval]]; see [[glossary:mode]] and [[glossary:interval]].
+
+## Verification notes
+
+For The Hexachord System, its time coordinate is [[period:medieval]]; further reading centres on [[glossary:mode]], [[glossary:interval]]. The 4 catalogue references (mutopia-001669, cyberhymnal-003925, pdmx-000875, pdmx-001598) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

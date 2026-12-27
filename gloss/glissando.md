@@ -17,7 +17,8 @@ links:
   - "[[instrument:trombone]]"
 sources:
   - glissando 与 portamento 的区别及不同乐器上的实现，参 The New Grove Dictionary of Music and Musicians, "Glissando" 与 "Portamento"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Glissando · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

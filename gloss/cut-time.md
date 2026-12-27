@@ -16,7 +16,8 @@ links:
   - "[[glossary:meter]]"
 sources:
   - Cut time 与 alla breve 的拍号关系，参 The New Grove Dictionary of Music and Musicians, "Alla breve"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Cut%20Time · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

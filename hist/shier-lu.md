@@ -22,7 +22,8 @@ instances:
 sources:
   - 《吕氏春秋·音律》与《管子·地员》— 三分损益生律记载核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Twelve%20Lu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["C4","C#4","D4","D#4","E4","F4","F#4","G4","G#4","A4","A#4","B4","C5"],"label":"十二律的半音格子（筝近似）","label_en":"The twelve lu as a chromatic grid, koto approximation","hint":"借筝弹出十二个半音，只是十二平均律的格子；三分损益得到的十二律并不等距，黄钟也可不落在 C。","hint_en":"A koto plays twelve semitones, but this is the equal-tempered grid. The sanfen sunyi series is not evenly spaced, and Huangzhong need not fall on C."}
 ```
+
+## 延伸核对
+
+《十二律》延伸对照围绕[[glossary:twelve-lu]]、[[glossary:xuangong]]、[[glossary:gongdiao]]展开；音色参照可对照[[instrument:bianzhong]]。条目附带的 3 条曲库参照（essen-009678、chinafolk-000320、giantmidi-003591）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ The usual error is to treat the twelve lu as twelve-tone equal temperament. The 
 ```audiolab
 {"type": "instrument", "gm": "Koto", "synth": "plucked", "phrase": ["C4", "C#4", "D4", "D#4", "E4", "F4", "F#4", "G4", "G#4", "A4", "A#4", "B4", "C5"], "label": "The twelve lu as a chromatic grid, koto approximation", "label_en": "The twelve lu as a chromatic grid, koto approximation", "hint": "A koto plays twelve semitones, but this is the equal-tempered grid. The sanfen sunyi series is not evenly spaced, and Huangzhong need not fall on C.", "hint_en": "A koto plays twelve semitones, but this is the equal-tempered grid. The sanfen sunyi series is not evenly spaced, and Huangzhong need not fall on C."}
 ```
+
+## Verification notes
+
+For The Twelve Lu, further reading centres on [[glossary:twelve-lu]], [[glossary:xuangong]], [[glossary:gongdiao]]; timbre references include [[instrument:bianzhong]]. The 3 catalogue references (essen-009678, chinafolk-000320, giantmidi-003591) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

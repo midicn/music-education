@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online, entry Boehm.
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Flute.
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Boehm%20Flute%20System · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,9 @@ updated: 2026-10-30
 
 这条转折属于[[period:romantic]]，乐器见[[instrument:flute]]与[[instrument:recorder]]。
 
+## 延伸核对
+
+《贝姆长笛体系》时间坐标落在[[period:romantic]]；音色参照可对照[[instrument:flute]]、[[instrument:recorder]]。条目附带的 3 条曲库参照（mutopia-001358、pdmx-000650、pdmx-000002）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,5 +83,10 @@ Begin with Quantz's Allegro, where a one-key flute in a remote key must rely on 
 ## Read next
 
 This turn belongs to [[period:romantic]]; see [[instrument:flute]] and [[instrument:recorder]].
+
+## Verification notes
+
+For The Boehm Flute System, its time coordinate is [[period:romantic]]; timbre references include [[instrument:flute]], [[instrument:recorder]]. The 3 catalogue references (mutopia-001358, pdmx-000650, pdmx-000002) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

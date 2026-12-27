@@ -16,7 +16,8 @@ links:
   - "[[glossary:360-deal]]"
 sources:
   - 唱片合约与厂牌职能，参通行音乐产业教材（Donald S. Passman, All You Need to Know About the Music Business）；不构成法律意见
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Record%20Label · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -28,6 +29,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** A company that signs artists, funds recordings and usually owns the masters.
+
+**Common confusion:** A record label is not necessarily the copyright owner: label, publisher, producer and performers may hold separate rights, and a contract does not automatically transfer all copyright.
+
 **A record label** signs artists, funds recordings and markets them. Its core asset is usually the **master**: contracts often assign the recording copyright to the label, while the artist earns an **artist royalty** on sales or streams. It is not a publisher — the label handles recordings, the publisher handles songs.
 
 **The usual mistake is to think a deal means the company pays for everything**: advances, recording and marketing costs are typically recovered from the artist's royalties, so little may arrive until recoupment. Label-services deals and 360 deals have changed master ownership and income scope. Ask who owns the master, what the rate is, and what the label actually does.

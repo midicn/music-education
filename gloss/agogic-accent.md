@@ -17,7 +17,8 @@ links:
   - "[[glossary:rhythm]]"
 sources:
   - 时值重音的概念，参 The New Grove Dictionary of Music and Musicians, "Accent" 与 "Agogic"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Agogic%20Accent · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

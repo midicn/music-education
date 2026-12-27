@@ -25,11 +25,12 @@ instances:
   - pdmx-002299 | 巴赫的管风琴三重奏鸣曲 —— 双手双脚弹出几条独立声部，恰好是便携版做不到的那件事
 sources:
   - 结构依通行乐器资料：**一排音管**（明显短于大管风琴）+ **小型键盘** + **由演奏者一手操作的风箱**；整体可抱在身前或挎在肩上，演奏者站立或行走
-  - 「便携管风琴属**气鸣**乐器」依 Hornbostel–Sachs 分类 —— 发声体是音管内的空气柱，与[[instrument:harmonium|簧风琴]]的**自由簧**不同
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「便携管风琴属**气鸣**乐器」依 Hornbostel–Sachs 分类 —— 发声体是音管内的空气柱，与[[instrument:harmonium|簧风琴]]的**自由簧**不同
   - 「音域约 C3–C6，视形制而不同；多数只有两到三个八度」依通行乐器资料
   - 「一只手必须持续打气，另一只手按键 → 供气量有限且随手动起伏」，以及「无法同时演奏多条独立声部」，依乐器结构与演奏通识
   - 「中世纪与文艺复兴时期用于游行 · 舞曲 · 独唱伴奏，常被画在天使或乐师手中」依乐器史与图像资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Portative%20Organ · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

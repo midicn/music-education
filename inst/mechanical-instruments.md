@@ -31,7 +31,8 @@ sources:
   - 「销钉或纸卷记录的是**在什么时刻动哪一根齿或哪一个键**（动作），不是声音本身」依机械乐器通识
   - 「自动钢琴的纸卷可以记录力度与速度，因此能重放一次具体的演奏」依纸卷自动钢琴的通行描述
   - 「20 世纪上半叶起被留声机与广播排挤出主流市场；其思路延续到后来的音序器与 MIDI」依乐器史
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mechanical%20Instruments · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

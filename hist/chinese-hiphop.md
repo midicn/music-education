@@ -21,7 +21,8 @@ instances:
 sources:
   - Noisey 纪录片《川渝陷阱》与中文说唱厂牌访谈，用于核对地下场景与人物年代
   - Grove Music Online 的 Hip-hop 与中国流行音乐相关条目，用于交叉核对术语
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Path%20of%20Chinese%20Hip-Hop · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 常见误解
 
 说唱不等于喊麦，前者靠 flow 与押韵，后者靠固定口号与重低音。中文声调与英文重音不同，直接套英文 flow 会听不出字义。中国嘻哈也不只有综艺之后才存在，2000 年代的地下 battle 已形成场景。方言说唱的声调正是最独特的材料。
+
+## 延伸核对
+
+《中国嘻哈的路径》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:cross-rhythm]]展开；音色参照可对照[[instrument:drum-kit]]。条目附带的 3 条曲库参照（groove-000005、groove-000725、essen-000253）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Find kick and snare first, then hear how the voice moves against the beat. Boom 
 ## Common misunderstandings
 
 Rap is not "hanmai": the former depends on flow and rhyme, the latter on fixed slogans and heavy bass. Chinese tone differs from English stress, so copying an English flow can obscure the words. Chinese hip-hop did not begin with television; underground battles had built a scene in the 2000s.
+
+## Verification notes
+
+For The Path of Chinese Hip-Hop, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:cross-rhythm]]; timbre references include [[instrument:drum-kit]]. The 3 catalogue references (groove-000005, groove-000725, essen-000253) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

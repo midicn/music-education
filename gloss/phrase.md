@@ -17,7 +17,8 @@ links:
   - "[[glossary:period]]"
 sources:
   - 乐句的定义、边界与句法功能，参 The New Grove Dictionary of Music and Musicians, "Phrase"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Phrase · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

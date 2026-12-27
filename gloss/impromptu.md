@@ -16,7 +16,8 @@ links:
   - "[[glossary:etude]]"
 sources:
   - 即兴曲在舒伯特、肖邦与福雷手中的形态，参 The New Grove Dictionary of Music and Musicians, "Impromptu"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Impromptu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

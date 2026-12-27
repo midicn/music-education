@@ -21,7 +21,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Japan（Oxford University Press），用于核对雅乐、三曲与近代邦乐
   - William P. Malm, Traditional Japanese Music and Musical Instruments（Kodansha, 2000），用于核对乐器、调式与流派
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Japanese%20Traditional%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["E4","F4","A4","B4","C5","B4","A4","F4","E4"],"label":"都节音阶的句子","label_en":"A miyako-bushi phrase","hint":"听半音与四度的交替，句尾不要急着回到主音","hint_en":"Hear semitones alternate with fourths, and the ending refusing to hurry home"}
 ```
+
+## 延伸核对
+
+《日本传统音乐》延伸对照围绕[[glossary:mode]]展开；音色参照可对照[[instrument:koto]]、[[instrument:shakuhachi]]。条目附带的 3 条曲库参照（essen-009677、mutopia-001704、giantmidi-000153）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ It is not only pentatonic, since folk and Ryukyu scales sit beside miyako-bushi 
 ```audiolab
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["E4","F4","A4","B4","C5","B4","A4","F4","E4"],"label":"A miyako-bushi phrase","hint":"Hear semitones alternate with fourths, and the ending refusing to hurry home"}
 ```
+
+## Verification notes
+
+For Japanese Traditional Music, further reading centres on [[glossary:mode]]; timbre references include [[instrument:koto]], [[instrument:shakuhachi]]. The 3 catalogue references (essen-009677, mutopia-001704, giantmidi-000153) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

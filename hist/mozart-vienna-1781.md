@@ -20,11 +20,21 @@ instances:
 sources:
   - Grove Music Online, entry "Mozart, Wolfgang Amadeus".
   - Maynard Solomon, Mozart, A Life (HarperCollins).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mozart%20Settles%20in%20Vienna · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 一个人离开宫廷，城市就成了他的雇主。1781年的维也纳把这件事变成了可以重复的职业模式。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1781年3月，维也纳。 |
+| 发生了什么 | 1781年6月，莫扎特与大主教的冲突升级，他递交辞呈，随后靠教钢琴、开音乐会、出版乐谱和接受委约生活。 |
+| 改变了什么 | 音乐家第一次以自由职业者的身份在城市里立足，收入来自学生、听众与出版商，而不是宫廷的年俸。 |
+| 听这个转折 | 先听《后宫诱逃》的序曲与咏叹调，土耳其鼓点与德语对白把歌剧从宫廷包厢推向市民剧场。 |
 
 ## 时间与地点
 
@@ -49,10 +59,23 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","B4","G4","E4","C4","F4","A4","C5","F5"],"label":"协奏曲主题的公开语气","label_en":"The public tone of a concerto theme","hint":"听主题怎样先由乐队说出、再由钢琴接过去，这是订票音乐会的对话方式","hint_en":"Hear the theme stated by the band and taken up by the piano, the dialogue of a subscription concert"}
 ```
+
+## 延伸核对
+
+《莫扎特落户维也纳》时间坐标落在[[period:classical]]。条目附带的 3 条曲库参照（pdmx-001991、musicnet-000272、pdmx-001091）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 When one man left a court, a city became his employer, and in 1781 Vienna turned that into a repeatable career.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Vienna, March 1781. |
+| What happened | In June 1781 the quarrel with the archbishop came to a head. |
+| What changed | For the first time a musician made a living in a city as a freelance, paid by pupils, audiences and publishers rather than by an annual court salary. |
+| Listen for the turn | Begin with the overture and arias of Die Entführung, where Turkish percussion and German dialogue push opera out of the court box and into the city theatre. |
 
 ## Time and place
 
@@ -77,4 +100,10 @@ This turn belongs to [[period:classical]] and connects 莫扎特, 从教堂乐�
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "E4", "G4", "C5", "B4", "G4", "E4", "C4", "F4", "A4", "C5", "F5"], "label": "The public tone of a concerto theme", "label_en": "The public tone of a concerto theme", "hint": "听主题怎样先由乐队说出、再由钢琴接过去，这是订票音乐会的对话方式", "hint_en": "Hear the theme stated by the band and taken up by the piano, the dialogue of a subscription concert"}
 ```
+
+## Verification notes
+
+For Mozart Settles in Vienna, its time coordinate is [[period:classical]]. The 3 catalogue references (pdmx-001991, musicnet-000272, pdmx-001091) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

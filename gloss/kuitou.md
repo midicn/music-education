@@ -16,7 +16,8 @@ links:
   - "[[glossary:yaoban]]"
 sources:
   - 哭头作为散板、摇板中哭腔收句的形态与用法，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Kuitou%20%28Crying%20Cadence%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

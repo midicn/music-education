@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 调式条目与民歌分析核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pentatonic%20Modes · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 常见误解
 
 常见误解是以为五声调式只有五个音，或以为它中国独有。五声是骨架，偏音可以加入；苏格兰、日本、非洲也有五声旋律。一首曲子也可以中途换主音。
+
+## 延伸核对
+
+《五声调式》延伸对照围绕[[glossary:gong-shang-jue-zhi-yu]]、[[glossary:diaomen]]、[[glossary:gongdiao]]展开。条目附带的 3 条曲库参照（essen-009701、essen-000285、essen-000232）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Find the final note of each phrase, then hear how the tonic is pressed again ins
 ## Common misunderstandings
 
 A common error is to think a pentatonic mode uses only five notes, or that it is uniquely Chinese. The five notes are a frame to which passing tones may be added; Scottish, Japanese and African music also use pentatonic lines. A piece may even change tonic midway.
+
+## Verification notes
+
+For Pentatonic Modes, further reading centres on [[glossary:gong-shang-jue-zhi-yu]], [[glossary:diaomen]], [[glossary:gongdiao]]. The 3 catalogue references (essen-009701, essen-000285, essen-000232) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -46,9 +46,10 @@ sources:
  - **历史（唐以前至清）**：「拍板于**魏晋时期从西北少数民族地区传入中原**」（其源头有资料追溯至上古「击壤」）；「唐代时称『拍板』，用于**散乐**，在音乐舞蹈中地位颇高，起控制节拍的重要作用……**唐玄宗时，梨园乐工黄幡绰善奏此板**」；「宋以后……用于**民间说唱 · 民间器乐 · 教坊大乐和马后乐**，以及**唱赚 · 诸宫调**等说唱艺术；元代用于**宫廷音乐和杂剧**；明 · 清时期用于宫廷和民间音乐」依通行乐器资料
  - **《旧唐书·音乐志》**：「拍板，**长阔如手，厚寸余，以韦连之，击以代抃**」（「抃」即拍手：**用它代替拍手**）；「拍板在唐代已列为**胡部之乐器**，**贞观乐舞图**也有拍板」；「**中唐敦煌乐伎则为四板**」；「五代前蜀王建墓石雕 · 《**韩熙载夜宴图**》为六板，而《**西方净土变**》则为五板」；「宋代**教坊**所用为六板」依唐代文献与敦煌 · 文物资料
  - **板数不一（这里的整理）**：中唐敦煌四板 · 南音五板 · 宋教坊与王建墓六板 · 古代九片制称「**大拍板**」· 今通行三块 —— 「**板片数量在历史上并不固定，因时代和使用场合而异**」依通行乐器资料
- - **HS 归类**：拍板在 Hornbostel–Sachs 分类中属 **111.12 互击板（Concussion plaques）** —— 分类表给这一格所举的例子直接写作 **paiban**；中文译本列「111.12 互击板（笏 · 板 · 拍板）」依 Hornbostel–Sachs 分类资料
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · **HS 归类**：拍板在 Hornbostel–Sachs 分类中属 **111.12 互击板（Concussion plaques）** —— 分类表给这一格所举的例子直接写作 **paiban**；中文译本列「111.12 互击板（笏 · 板 · 拍板）」依 Hornbostel–Sachs 分类资料
  - 「拍板属于八音中的**木**」依通行资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Paiban%20%28clappers%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -169,6 +170,16 @@ updated: 2026-09-26
 板眼只是第二级。往上是板式：慢板、原板、流水、二六、散板，各是一种；再往上是板腔体，三百多个剧种里大多数以它组织音乐，对称上下句为单位，靠板式变化铺成一出戏。
 
 器乐里，曲名直接用板计数。《八板》是六十八板，八个乐句每句八板，第五句后加四板。1814 年《弦索备考》的《十六板》是最早记录；《金蛇狂舞》《祖国歌》都出自这一族。
+
+## 练习与入门
+
+拍板（paiban）是「执拍击节、南音五块、击拍代抃」的中东/中国打击乐器，入门核心是「执拍姿势 + 击拍准确 + 与乐队配合」。
+
+1. **执拍姿势。** 南音的拍板是五块荔木，演唱者自己执拍：右手握两块、左手握三块，合击在每小节的拍上。初学先练正确的执拍姿势（左右手分工、合击位置）。
+2. **击拍准确。** 拍板的功能是「击拍」（击以代抃，抃是拍手），打在每小节的拍上。初学先练稳定击拍（节拍准、音头清）。
+3. **与乐队配合。** 南音「四管全」里拍板在中间，琵琶三弦在右、洞箫二弦在左。拍板是乐队的节奏骨架，初学先练跟乐队击拍配合。
+4. **常见误区**：① 用其他打击乐器的击法套拍板——它的任务是击拍，不是滚奏渐强；② 忽视左右手分工——南音拍板右手两块左手三块，分工要练；③ 一上来就追求板数变化——板数从来不是定值（三块到九片），功能只有一个击拍。
+5. **自测标准**：执拍姿势正确（左右手分工）；击拍节拍准、音头清；能跟乐队击拍配合。达到这三条，就可以承担南音拍板节奏任务了。
 
 ## 五块板里的唐朝
 
@@ -302,6 +313,27 @@ One board one eye is duple time, one board three eyes quadruple, board only the 
 Above ban-yan sits ban-shi, the named metres; above that ban-qiang-ti, how most of China's three hundred-odd opera genres are built — matched couplets, metre changing to carry a play.
 
 Instrumental titles simply count boards. Eight Boards has sixty-eight: eight phrases of eight with four extra. Its earliest record is the Sixteen Boards of 1814; Golden Snake Dance comes from the same family.
+
+## Practice and getting started
+
+The paiban is a Chinese/East Asian percussion instrument of "keeping beat, five boards in nanyin, beating as
+a substitute for clapping"; the beginner's core is "holding posture, accurate beating and working with the
+ensemble".
+
+1. **Holding posture.** The nanyin paiban is five lychee-wood boards held by the singer: two in the right hand,
+   three in the left, struck together on each bar's beat. Drill the correct holding posture (two-hand
+   division, striking position) first.
+2. **Accurate beating.** The paiban's function is "keeping beat" (struck as a substitute for clapping), on
+   each bar's beat. Drill steady beating (accurate tempo, clear attack) first.
+3. **Working with the ensemble.** In nanyin's "four pipes complete" the paiban is in the middle, pipa and
+   sanxian to the right, dizi and erxian to the left. The paiban is the ensemble's rhythmic frame; a beginner
+   should drill beating with the ensemble first.
+4. **Common pitfalls**: (1) using other percussion strokes — its task is beating, not rolls or dynamics;
+   (2) ignoring the two-hand division — the nanyin paiban has two boards right and three left, a division to
+   drill; (3) chasing board-count changes at once — the count was never fixed (three to nine boards), the
+   function is only beating.
+5. **Self-check**: a correct holding posture (two-hand division); accurate beating with a clear attack;
+   beating coordinated with the ensemble. Meet these three and you can take nanyin paiban rhythm tasks.
 
 ## A Tang dynasty inside five boards
 

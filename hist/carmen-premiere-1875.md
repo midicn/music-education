@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Carmen".
   - Susan McClary, Georges Bizet, Carmen (Cambridge University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Carmen%20Premieres%20in%20Paris · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,9 @@ updated: 2026-10-28
 
 这条转折属于 [[period:romantic]]；体裁见 [[glossary:opera]] 与 [[glossary:habanera]]，风格见 [[glossary:verismo]]。
 
+## 延伸核对
+
+《《卡门》首演》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]、[[glossary:habanera]]、[[glossary:verismo]]展开。条目附带的 3 条曲库参照（pdmx-000368、pdmx-000780、openscore-000378）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,5 +80,10 @@ Begin with a Carmen excerpt, where prelude and Habanera turn Spain into a postur
 ## Read next
 
 This turn belongs to [[period:romantic]]; see [[glossary:opera]] and [[glossary:habanera]], and [[glossary:verismo]].
+
+## Verification notes
+
+For Carmen Premieres in Paris, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]], [[glossary:habanera]], [[glossary:verismo]]. The 3 catalogue references (pdmx-000368, pdmx-000780, openscore-000378) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

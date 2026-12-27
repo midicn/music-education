@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用音乐学入门路径整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Want%20to%20Study%20Music%20Seriously%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -69,7 +70,17 @@ updated: 2026-09-28
 - 耳朵是研究的第一件仪器：[[concept:ear-training|练耳的意义与方法]]。
 - 一种「研究式演奏」的标本：[[instrument:guqin-notation|古琴的琴谱与减字谱]]——「打谱」至今仍是研究。
 - 中国民歌研究的一个入口：[[cn:shanbei-minge|陕北民歌]]。
-:::
+
+## 继续系统学习
+
+围绕「想研究音乐，从哪入手」这个起步问题，下面按由浅入深列出课程；若想把“从一个「能回答的小问题」开始——业余也能做研究”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 12 课 · 中国音乐元素](../../course/course-l12-chinese/)
+- [第 14 课 · 古希腊到中世纪](../../course/course-l14-medieval/)
+- [第 19 课 · 中国音乐史](../../course/course-l19-chinese-history/)
+- [第 20 课 · 听赏方法](../../course/course-l20-listening/)
+
+
 
 ::: en
 "Studying music" sounds like a professor's job. In fact it starts small: **turn what you are curious about into a question that can be answered.**
@@ -115,4 +126,14 @@ Different cultures pick different favourites out of twelve notes — the traditi
 - The ear is the first instrument of research: [[concept:ear-training|Ear Training]].
 - A specimen of research-as-performance: [[instrument:guqin-notation|Guqin scores and the jianzipu]] — "dapu" is still research today.
 - One entry into Chinese folk-song scholarship: [[cn:shanbei-minge|Northern Shaanxi Folk Songs]].
-:::
+
+## Continue with the course
+
+For the starting question “Want to Study Music Seriously?”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Start from one answerable question — serious study needs no university
+
+- [Lesson 12 · Chinese Musical Elements](../../course/course-l12-chinese/)
+- [Lesson 14 · Ancient Greece to the Middle Ages](../../course/course-l14-medieval/)
+- [Lesson 19 · History of Chinese Music](../../course/course-l19-chinese-history/)
+- [Lesson 20 · Listening Methods](../../course/course-l20-listening/)
+
+

@@ -16,7 +16,8 @@ links:
   - "[[instrument:handpan]]"
 sources:
   - 各语种乐器名与钢鼓的体鸣构造，参 The New Grove Dictionary of Music and Musicians, "Steel drum"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Steel%20Drum · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

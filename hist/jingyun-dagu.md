@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 曲种条目与板式核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Jingyun%20Dagu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 常见误解
 
 常见误解是把京韵大鼓当成京剧唱段或普通民歌。它有说有唱，以鼓板领奏，唱词是长篇叙事；也不是只靠嗓子，三弦与四胡的跟腔同样决定味道。
+
+## 延伸核对
+
+《京韵大鼓》延伸对照围绕[[glossary:banqiangti]]、[[glossary:banyan]]展开；音色参照可对照[[instrument:sanxian]]、[[instrument:shougu]]。条目附带的 3 条曲库参照（chinafolk-000133、chinafolk-000244、chinafolk-010302）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Hear how drum and clappers fix each phrase, then how the sanxian supports the vo
 ## Common misunderstandings
 
 It is often mistaken for a Peking opera aria or an ordinary folk song. It speaks as well as sings, leads with drum and clappers, and tells long stories. Nor is it only voice; the sanxian and sihu shape the flavour.
+
+## Verification notes
+
+For Jingyun Dagu, further reading centres on [[glossary:banqiangti]], [[glossary:banyan]]; timbre references include [[instrument:sanxian]], [[instrument:shougu]]. The 3 catalogue references (chinafolk-000133, chinafolk-000244, chinafolk-010302) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

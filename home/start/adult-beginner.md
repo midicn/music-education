@@ -23,7 +23,7 @@ sources:
   - https://www.rcmusic.com/learning/oscar-peterson-school-of-music/adult-programs
   - 方法性建议，综合通用成人音乐教学经验整理，不涉及外部数据引用
   - 涉及的旋律均标注来源与许可档位，可在线试听
-updated: 2026-11-03
+updated: 2026-12-17
 ---
 
 ::: zh
@@ -69,7 +69,16 @@ updated: 2026-11-03
 - 系统了解耳朵能练到什么程度：[[concept:ear-training|练耳的意义与方法]]。
 - 想要一件「上手快」的乐器：先认识 [[instrument:ukulele|尤克里里]] 或 [[instrument:classical-guitar|古典吉他]]。
 - 把练习排进生活的方法：[[concept:practice-method|练习方法]]。
-:::
+
+## 继续系统学习
+
+围绕「成年了，还能学音乐吗」这个起步问题，下面按由浅入深列出课程；若想把“按目标、时间和反馈安排入门练习，用小任务检查进步”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 1 课 · 声音是什么](../../course/course-l01-sound/)
+- [第 29 课 · DAW 入门](../../course/course-l29-daw/)
+- [第 32 课 · 毕业项目](../../course/course-l32-capstone/)
+
+
 
 ::: en
 Let us take the question apart first: "Can adults still learn music well?" — **the answer depends on what you mean by "well".**
@@ -114,4 +123,13 @@ That fused sound will become easier to recognise with practice — repeated prac
 - See how far the ear can be trained: [[concept:ear-training|Ear Training]].
 - Want a fast-start instrument? Meet the [[instrument:ukulele|ukulele]] or the [[instrument:classical-guitar|classical guitar]].
 - Fit practice into real life: [[concept:practice-method|How to Practise]].
-:::
+
+## Continue with the course
+
+For the starting question “Can Adults Still Learn Music?”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Plan practice around goals, available time and feedback, then assess progress with small tasks
+
+- [Lesson 1 · What Sound Is](../../course/course-l01-sound/)
+- [Lesson 29 · DAW Introduction](../../course/course-l29-daw/)
+- [Lesson 32 · Capstone Project](../../course/course-l32-capstone/)
+
+

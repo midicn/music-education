@@ -16,7 +16,8 @@ links:
   - "[[glossary:added-tone]]"
 sources:
   - 九和弦的构成与常见类型，参 The New Grove Dictionary of Music and Musicians, "Chord"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ninth%20Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

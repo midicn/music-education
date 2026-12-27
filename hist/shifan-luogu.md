@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Shifan%20Luogu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Taiko Drum","synth":"perc","phrase":["C3","C3","G3","C3","D3","G3","C3","C3"],"label":"十番锣鼓的鼓段骨架（太鼓近似）","label_en":"Drum-section skeleton of shifan luogu (taiko approximation)","hint":"听强拍与空隙的对比，再想大锣、小锣、钹怎样在鼓点之间插入。太鼓只有一种音色，给不出锣鼓的音色分层。","hint_en":"Hear the contrast of strong beats and gaps, then imagine gongs and cymbals cutting between the drum strokes. One taiko cannot give the layered colours of a gong-and-drum band."}
 ```
+
+## 延伸核对
+
+《十番锣鼓》延伸对照围绕[[glossary:banshi]]展开；音色参照可对照[[instrument:daluo]]、[[instrument:bangu]]。条目附带的 3 条曲库参照（essen-000218、essen-000421、essen-009707）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Shifan is often assumed to mean ten instruments, or to be nothing but gongs and 
 ```audiolab
 {"type":"instrument","gm":"Taiko Drum","synth":"perc","phrase":["C3","C3","G3","C3","D3","G3","C3","C3"],"label":"Drum-section skeleton of shifan luogu (taiko approximation)","label_en":"Drum-section skeleton of shifan luogu (taiko approximation)","hint":"Hear the contrast of strong beats and gaps, then imagine gongs and cymbals cutting between the drum strokes. One taiko cannot give the layered colours of a gong-and-drum band.","hint_en":"Hear the contrast of strong beats and gaps, then imagine gongs and cymbals cutting between the drum strokes. One taiko cannot give the layered colours of a gong-and-drum band."}
 ```
+
+## Verification notes
+
+For Shifan Luogu, further reading centres on [[glossary:banshi]]; timbre references include [[instrument:daluo]], [[instrument:bangu]]. The 3 catalogue references (essen-000218, essen-000421, essen-009707) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

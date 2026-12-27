@@ -23,7 +23,8 @@ instances:
 sources:
   - Pierre Schaeffer, À la recherche d'une musique concrète (Seuil, 1952)，用于核对1948年噪声练习曲与具体音乐概念
   - Grove Music Online 的 Musique concrète 条目，用于交叉核对录音室技术与音乐研究小组的沿革
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Musique%20Concr%C3%A8te%2C%201948 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:contemporary]]，乐器见 [[instrument:tape-music]]，方法见 [[glossary:sound-design]]，材料见 [[glossary:timbre]]。
+
+## 延伸核对
+
+《具体音乐1948》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:sound-design]]、[[glossary:timbre]]展开；音色参照可对照[[instrument:tape-music]]。条目附带的 3 条曲库参照（giantmidi-004831、giantmidi-005515、giantmidi-007411）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ The library holds no Schaeffer studies, so listen to the prehistory. Antheil's A
 ## Read next
 
 This turn belongs to [[period:contemporary]]; see [[instrument:tape-music]], [[glossary:sound-design]] and [[glossary:timbre]].
+
+## Verification notes
+
+For Musique Concrète, 1948, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:sound-design]], [[glossary:timbre]]; timbre references include [[instrument:tape-music]]. The 3 catalogue references (giantmidi-004831, giantmidi-005515, giantmidi-007411) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -17,7 +17,8 @@ links:
   - "[[glossary:compressor]]"
 sources:
   - 削波与真峰值，参 Bob Katz, Mastering Audio 与 Huber & Runstein, Modern Recording Techniques
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Clipping · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

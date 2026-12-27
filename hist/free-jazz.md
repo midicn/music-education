@@ -23,7 +23,8 @@ instances:
 sources:
   - Valerie Wilmer, As Serious as Your Life（Quartet Books, 1977），用于核对自由爵士场景与人物
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Free jazz（Oxford University Press），用于交叉核对年代与唱片
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Free%20Jazz · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Alto Sax","synth":"reed","phrase":["D4","A4","F5","C4","G#4","B4","Eb4","E5","C4","F#4"],"label":"没有主音的自由线条","label_en":"A free line without a tonic","hint":"听音程不断跳开，句子不回到一个家，音色本身成为结构","hint_en":"Hear the intervals leap away and the line refuse to come home, with timbre itself as structure"}
 ```
+
+## 延伸核对
+
+《自由爵士》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:timbre]]、[[glossary:chromaticism]]展开；音色参照可对照[[instrument:alto-saxophone]]。条目附带的 4 条曲库参照（groove-000479、groove-000087、aria-002806、aria-004865）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Free jazz is not untrained people playing at random; it demands acute listening,
 ```audiolab
 {"type":"instrument","gm":"Alto Sax","synth":"reed","phrase":["D4","A4","F5","C4","G#4","B4","Eb4","E5","C4","F#4"],"label":"A free line without a tonic","hint":"Hear the intervals leap away and the line refuse to come home, with timbre itself as structure"}
 ```
+
+## Verification notes
+
+For Free Jazz, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:timbre]], [[glossary:chromaticism]]; timbre references include [[instrument:alto-saxophone]]. The 4 catalogue references (groove-000479, groove-000087, aria-002806, aria-004865) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

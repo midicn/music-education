@@ -12,8 +12,8 @@ tags_en: [hub, data, repertoire]
 alias: [找曲子枢纽, 数据枢纽, 找音乐, find music hub]
 order: 306
 sources:
-  - 本页为导航页；许可档位与曲目数量以 midicn-lib 台账为准（v1.23 · 133,667 首 · 21 源）
-updated: 2026-11-02
+  - 本页为导航页，仅提供入口，不承诺完整收录或权利状态；使用前请核对原始来源。
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -26,11 +26,21 @@ sources:
   - Taruskin, Music in the Nineteenth Century（Oxford, 2010），用于核对年代、体裁与社会背景
   - Grove Music Online 的 Romanticism 与相关作曲家条目，用于交叉核对史实
   - midi-lib v1.23 catalog 的时期、乐器与许可字段，用于实例与选曲核验
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Romantic · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 1820 到 1900 年，欧洲音乐从“把形式写好”转向“把自我说出来”。这条路上既有钢琴边上的私语，也有歌剧院里的轰鸣；共同点是表达先于规则。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时代背景 | 拿破仑战争后，维也纳会议重建欧洲，铁路与城市把音乐会从宫廷带进公共大厅。 |
+| 音乐特征 | 旋律更长、更像人声，常用自由速度与不规则重音偏离节拍。 |
+| 体裁与形式 | 艺术歌曲把诗与钢琴合成整体，舒伯特《魔王》用一个人声切换四个角色。 |
+| 乐器与编制 | 现代instrument:piano／钢琴在 19 世纪定型：铸铁板、交叉弦、双擒纵机构与延音踏板让音量和持续音大增，钢琴成为家庭与音乐厅的中心。 |
 
 ## 时代背景
 
@@ -105,6 +115,15 @@ updated: 2026-10-28
 
 ::: en
 Between 1820 and 1900 European music moved from writing a form well to saying a self. It runs from a piano whisper to an opera-house roar; expression comes before rule.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| The historical setting | After the Napoleonic wars, the Congress of Vienna rebuilt Europe, and railways and cities carried concerts into public halls. |
+| What you hear | Melodies grow longer and more vocal, often pushing against the beat through rubato and irregular accents. |
+| Genres and forms | The Lied fuses poem and piano; Schubert's Erlkönig switches one voice among four characters. |
+| Instruments and forces | The modern instrument:piano／piano settles in the 1800s: cast-iron plate, overstringing, double escapement and sustain pedal increase volume and resonance, making the piano the centre… |
 
 ## The historical setting
 

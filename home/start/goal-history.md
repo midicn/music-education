@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用音乐史导览整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Want%20to%20Explore%20Music%20History%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -70,7 +71,19 @@ updated: 2026-09-28
 - 「古乐」怎么复原、怎么演奏：[[concept:historical-performance|历史演奏法]]。
 - 中国音乐史的实物起点之一：[[instrument:bianzhong|编钟]]——两千多年前的礼乐重器。
 - 想沿着时期来：从 [[period:medieval|中世纪]] 按顺序往下走。
-:::
+
+## 继续系统学习
+
+围绕「想了解音乐史，从哪开始」这个起步问题，下面按由浅入深列出课程；若想把“先用耳朵收集「时代指纹」，再让年份各就各位”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 14 课 · 古希腊到中世纪](../../course/course-l14-medieval/)
+- [第 17 课 · 浪漫主义](../../course/course-l17-romantic/)
+- [第 18 课 · 二十世纪至今](../../course/course-l18-modern/)
+- [第 19 课 · 中国音乐史](../../course/course-l19-chinese-history/)
+- [第 12 课 · 中国音乐元素](../../course/course-l12-chinese/)
+- [第 21 课 · 音乐会听赏练习](../../course/course-l21-concert/)
+
+
 
 ::: en
 Music history is not a table of dates. It is a detective series — **every era has its own accent, and once you can hear the difference, the dates find their places on their own.**
@@ -117,4 +130,16 @@ Medieval and Renaissance polyphony often built on the perfect fifth — the clea
 - How early music is revived and played: [[concept:historical-performance|Historical Performance Practice]].
 - One material starting point of Chinese music history: the [[instrument:bianzhong|bianzhong]] bells — ritual instruments two millennia old.
 - To go era by era: start from the [[period:medieval|Middle Ages]] and walk down.
-:::
+
+## Continue with the course
+
+For the starting question “Want to Explore Music History?”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Collect each era's earprint first — the dates will fall into place later
+
+- [Lesson 14 · Ancient Greece to the Middle Ages](../../course/course-l14-medieval/)
+- [Lesson 17 · Romantic Period](../../course/course-l17-romantic/)
+- [Lesson 18 · Twentieth Century to Now](../../course/course-l18-modern/)
+- [Lesson 19 · History of Chinese Music](../../course/course-l19-chinese-history/)
+- [Lesson 12 · Chinese Musical Elements](../../course/course-l12-chinese/)
+- [Lesson 21 · Concert Listening Practice](../../course/course-l21-concert/)
+
+

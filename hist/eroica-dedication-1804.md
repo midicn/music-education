@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online, entry "Symphony no. 3 (Eroica)".
   - Lewis Lockwood, Beethoven, The Music and the Life (W. W. Norton).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Eroica%20Without%20a%20Dedication · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["Eb4","G4","Bb4","Eb5","D5","Bb4","G4","Eb4","F4","Ab4","C5","F5"],"label":"英雄主题的分解和弦","label_en":"The Eroica theme in broken chords","hint":"听三和弦怎样被拆成一条向上的线，再想它为何能撑起一个长乐章","hint_en":"Hear the triad broken into an upward line, then why it can carry a long movement"}
 ```
+
+## 延伸核对
+
+《《英雄》划掉题献》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:symphony]]展开。条目附带的 3 条曲库参照（giantmidi-007826、pdmx-001768、atepp-004404）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -78,4 +83,10 @@ This turn belongs to [[period:classical]] and connects [[glossary:symphony]], �
 ```audiolab
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["Eb4", "G4", "Bb4", "Eb5", "D5", "Bb4", "G4", "Eb4", "F4", "Ab4", "C5", "F5"], "label": "The Eroica theme in broken chords", "label_en": "The Eroica theme in broken chords", "hint": "听三和弦怎样被拆成一条向上的线，再想它为何能撑起一个长乐章", "hint_en": "Hear the triad broken into an upward line, then why it can carry a long movement"}
 ```
+
+## Verification notes
+
+For The Eroica Without a Dedication, its time coordinate is [[period:classical]]; further reading centres on [[glossary:symphony]]. The 3 catalogue references (giantmidi-007826, pdmx-001768, atepp-004404) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

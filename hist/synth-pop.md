@@ -22,7 +22,8 @@ instances:
 sources:
   - Theo Cateforis, Are We Not New Wave（University of Michigan Press, 2011），用于核对合成器流行与新浪潮的交叠
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Synth-Pop，用于交叉核对风格与年代
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Synth-Pop · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ Human League 用极简合成器与男女对唱，Depeche Mode 把工业质感带
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":120,"cycles":4,"label":"鼓机的直线八分","label_en":"A drum machine's straight eighths","hint":"每一格都一样重，情绪交给合成器与叠录人声","hint_en":"Every step weighs the same; the feeling comes from synths and vocal layers"}
 ```
+
+## 延伸核对
+
+《合成器流行》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:timbre]]、[[glossary:synthesizer]]展开；音色参照可对照[[instrument:tr-808]]。条目附带的 3 条曲库参照（groove-000847、groove-000893、groove-001103）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Synth-pop is not inhuman, since voice and melody remain central. Nor is it one f
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":120,"cycles":4,"label":"A drum machine's straight eighths","hint":"Every step weighs the same; the feeling comes from synths and vocal layers"}
 ```
+
+## Verification notes
+
+For Synth-Pop, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:timbre]], [[glossary:synthesizer]]; timbre references include [[instrument:tr-808]]. The 3 catalogue references (groove-000847, groove-000893, groove-001103) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

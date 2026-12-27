@@ -27,10 +27,11 @@ instances:
   - pdmx-001470 | 复调幻想曲 —— 一件没有力度变化的乐器，要靠声部密度与音区分开层次
 sources:
   - 结构依通行制琴资料：**J 形折弯的整木管身**（先向下、再折回向上），顶端为**风帽**（帽内藏双簧哨片，帽顶只开一道吹缝），指孔直接开在管上与管下，末端为朝上的喇叭口
-  - 「克鲁姆管属**气鸣**乐器，双簧驱动，圆锥管，带风帽」依 Hornbostel–Sachs 分类 —— 与肖姆管同族
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「克鲁姆管属**气鸣**乐器，双簧驱动，圆锥管，带风帽」依 Hornbostel–Sachs 分类 —— 与肖姆管同族
   - 「不能超吹，单件音域约一个九度；实际成套制作（高音 · 中音 · 次中音 · 低音）」依通行乐器资料
-  - 「簧被封在帽内，唇不接触簧片，因此音量小、力度不可控、音色带「嗡」的鼻音」依乐器史与声学通识
-updated: 2026-09-26
+  - https://www.acs.psu.edu/drussell/Demos.html · 「簧被封在帽内，唇不接触簧片，因此音量小、力度不可控、音色带「嗡」的鼻音」依乐器史与声学通识
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Crumhorn · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

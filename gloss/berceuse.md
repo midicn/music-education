@@ -16,7 +16,8 @@ links:
   - "[[glossary:barcarolle]]"
 sources:
   - 摇篮曲的摇摆音型、肖邦与勃拉姆斯等作品，参 The New Grove Dictionary of Music and Musicians, "Berceuse"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Berceuse · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -17,10 +17,15 @@ links:
   - "[[glossary:cantata]]"
 sources:
   - 歌剧的诞生、宣叙调与咏叹调的分工，参 The New Grove Dictionary of Music and Musicians, "Opera"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+**30 秒版：** 用歌唱演完的戏剧，乐队在乐池里推着剧情走。
+
+**常见误解：** 歌剧不等于音乐剧：歌剧通常以声乐与管弦乐队贯穿推进，音乐剧更依赖对白、扩声与流行乐队编制。
+
 **歌剧（opera）** 是用**歌唱**演完的戏剧：剧情、对话、独白都唱出来，乐队在乐池里伴奏并推动情绪。它大约在 1600 年前后的佛罗伦萨成形，最初为了让歌词「被清楚地唱出来」，后来发展出宣叙调（推动剧情）与咏叹调（停下来抒情）的分工。
 
 歌剧不是「带唱的戏剧」这么简单：**音乐决定了戏剧的时间**——一句台词可以在咏叹调里被拉长成五分钟，也可以在一句宣叙调里匆匆带过。**判断歌剧，先看音乐怎样安排「说」与「唱」的比例。**
@@ -29,6 +34,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** Drama carried entirely by singing, with an orchestra pushing the plot from the pit.
+
+**Common confusion:** Opera is not musical theatre: opera normally unfolds through continuous singing with an orchestra, while musical theatre leans on dialogue, amplification and a band.
+
 **Opera** is drama carried by **singing**: plot, dialogue and soliloquy are sung, with an orchestra accompanying and pushing the emotion from the pit. It took shape around 1600 in Florence, at first so that the words could be "clearly sung", and later divided into recitative (moving the plot) and aria (stopping to reflect).
 
 Opera is not simply "a play with singing": **music decides the time of the drama** — a line can stretch into a five-minute aria or pass in a phrase of recitative. **To judge opera, first hear how the music proportions "speaking" and "singing".**

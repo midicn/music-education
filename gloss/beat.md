@@ -17,7 +17,8 @@ links:
   - "[[glossary:tempo]]"
 sources:
   - 拍作为脉冲单位与拍号、速度的关系，参 The New Grove Dictionary of Music and Musicians, "Beat" 与 "Metre"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Beat · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

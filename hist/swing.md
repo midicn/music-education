@@ -23,7 +23,8 @@ instances:
 sources:
   - Ted Gioia, The History of Jazz（Oxford University Press, 3rd ed., 2021），用于核对大乐队与摇摆年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Swing，用于交叉核对风格与人物
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Swing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Brass Section","synth":"brass","phrase":["C4","C4","Eb4","F4","F4","Eb4","C4","Bb3"],"label":"摇摆 riff 的骨架","label_en":"The skeleton of a swing riff","hint":"先记住这个短句，再对照实例听骑镲把八分音符拉成三连音","hint_en":"Learn the riff, then compare the ride cymbal pulling eighth notes into triplets"}
 ```
+
+## 延伸核对
+
+《摇摆乐》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:rhythm]]展开；音色参照可对照[[instrument:drum-kit]]、[[instrument:trumpet]]。条目附带的 4 条曲库参照（pdmx-002755、groove-000494、groove-000495、pdmx-001471）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Swing is not simply fast; a slow dance tune can swing. A big band is not automat
 ```audiolab
 {"type":"instrument","gm":"Brass Section","synth":"brass","phrase":["C4","C4","Eb4","F4","F4","Eb4","C4","Bb3"],"label":"The skeleton of a swing riff","hint":"Learn the riff, then compare the ride cymbal pulling eighth notes into triplets"}
 ```
+
+## Verification notes
+
+For Swing, its time coordinate is [[period:modern]]; further reading centres on [[glossary:rhythm]]; timbre references include [[instrument:drum-kit]], [[instrument:trumpet]]. The 4 catalogue references (pdmx-002755, groove-000494, groove-000495, pdmx-001471) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

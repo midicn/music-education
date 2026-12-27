@@ -23,7 +23,8 @@ instances:
 sources:
   - Ted Gioia, The History of Jazz（Oxford University Press, 3rd ed., 2021），用于核对迪克西兰与芝加哥年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Dixieland，用于交叉核对乐队与复兴运动
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Dixieland · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ Original Dixieland Jass Band 与 New Orleans Rhythm Kings 留下了最早的样�
 ```audiolab
 {"type":"instrument","gm":"Clarinet","synth":"reed","phrase":["C5","E5","G5","A5","G5","E5","D5","C5"],"label":"单簧管在上方加花","label_en":"Clarinet decorating above the lead","hint":"先听单簧管绕着小号主题走，再想长号在低处补空","hint_en":"Hear the clarinet winding around the cornet theme, then imagine a trombone filling below"}
 ```
+
+## 延伸核对
+
+《迪克西兰》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:counterpoint]]展开；音色参照可对照[[instrument:trombone]]、[[instrument:clarinet]]。条目附带的 4 条曲库参照（pdmx-001031、pdmx-000867、pdmx-000874、pdmx-000676）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Dixieland is not a separate black tradition; it is a commercial label for early 
 ```audiolab
 {"type":"instrument","gm":"Clarinet","synth":"reed","phrase":["C5","E5","G5","A5","G5","E5","D5","C5"],"label":"Clarinet decorating above the lead","hint":"Hear the clarinet winding around the cornet theme, then imagine a trombone filling below"}
 ```
+
+## Verification notes
+
+For Dixieland, its time coordinate is [[period:modern]]; further reading centres on [[glossary:counterpoint]]; timbre references include [[instrument:trombone]], [[instrument:clarinet]]. The 4 catalogue references (pdmx-001031, pdmx-000867, pdmx-000874, pdmx-000676) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

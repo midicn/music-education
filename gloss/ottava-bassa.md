@@ -16,7 +16,8 @@ links:
   - "[[glossary:ledger-line]]"
 sources:
   - 低八度记号的写法与历史用法，参 The New Grove Dictionary of Music and Musicians, "Octave"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ottava%20Bassa · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

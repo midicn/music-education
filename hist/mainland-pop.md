@@ -21,7 +21,8 @@ instances:
 sources:
   - 金兆钧《光天化日下的流行：亲历中国流行音乐》，用于核对内地流行乐的阶段与人物
   - Grove Music Online 的中国流行音乐相关条目，用于交叉核对年代与作品
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mainland%20Chinese%20Pop · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 常见误解
 
 内地流行不是 1986 年随摇滚开始的，1980 年代初的电视与盒带已培养听众。西北风也不是唯一主线，广州甜歌、晚会歌曲与校园民谣同时存在。翻唱不等于没有创作，模仿期正是编曲与歌手训练的积累。
+
+## 延伸核对
+
+《内地流行音乐脉络》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:mode]]展开；音色参照可对照[[instrument:polysynth]]。条目附带的 3 条曲库参照（essen-000285、essen-000496、groove-000006）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Hear the medium first: cassette compression, gala reverb, TV-theme strings. Then
 ## Common misunderstandings
 
 Mainland pop did not begin with rock in 1986; TV and cassettes had built an audience earlier. Northwest wind was not the only line: Guangzhou sweet pop, gala songs and campus folk coexisted. Covers do not mean no creation; the imitation years trained arrangers and singers.
+
+## Verification notes
+
+For Mainland Chinese Pop, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:mode]]; timbre references include [[instrument:polysynth]]. The 3 catalogue references (essen-000285, essen-000496, groove-000006) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

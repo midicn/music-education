@@ -23,7 +23,8 @@ instances:
 sources:
   - Edward Macan, Rocking the Classics（Oxford University Press, 1997），用于核对英美前卫摇滚的谱系
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Progressive Rock，用于交叉核对风格与年代
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Progressive%20Rock · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ King Crimson 把铜管与不协和音带进来，Yes 用对位与高音人声，
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q e e q","bpm":110,"cycles":4,"label":"被切碎的四拍","label_en":"A four-beat bar cut into uneven pieces","hint":"第三拍提前分成两个八分，听重音怎样移位","hint_en":"The third beat splits early; hear where the accent moves"}
 ```
+
+## 延伸核对
+
+《前卫摇滚》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:ostinato]]、[[glossary:synthesizer]]展开；音色参照可对照[[instrument:electric-guitar]]。条目附带的 4 条曲库参照（groove-000388、groove-000476、groove-000387、groove-000556）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Progressive rock is not a technique contest, since many passages grow from a sim
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q e e q","bpm":110,"cycles":4,"label":"A four-beat bar cut into uneven pieces","hint":"The third beat splits early; hear where the accent moves"}
 ```
+
+## Verification notes
+
+For Progressive Rock, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:ostinato]], [[glossary:synthesizer]]; timbre references include [[instrument:electric-guitar]]. The 4 catalogue references (groove-000388, groove-000476, groove-000387, groove-000556) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

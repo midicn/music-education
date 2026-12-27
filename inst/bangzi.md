@@ -41,7 +41,8 @@ sources:
  - 「**秦梆**用于秦腔伴奏，**呈椭圆形，长 20 厘米**」依通行乐器资料
  - 「**2008 年，梆子（同州梆子）被列入第二批国家级非物质文化遗产名录**」依非遗名录（⚠️ 列入的是**剧种**，不是乐器本身）
  - 「梆子属于八音中的**木**」依通行资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bangzi%20%28wooden%20clapper%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

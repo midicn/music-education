@@ -22,9 +22,10 @@ instances:
  - chinafolk-000056 | 《出离村庄》 —— 「出离」：奈伊笛的本体是一段九个节、八个节的**芦苇杆**，被截断、钻孔、削出锐边——**一件乐器的第一步是「离开泥土」**（C3 · 仅限学习研究）
  - chinafolk-000980 | 《风吹竹叶皮皮青》 —— 「皮皮青」：奈伊笛没有簧片也没有吹嘴，靠锐边被气流切开而发声——空管一响，芦苇壁自己唱起来；这是其他条目「空气当簧片」最古老的一例（C3 · 仅限学习研究）
 sources:
- - 奈伊笛史（Wikipedia Ney + en-academic 词条 + Grinnell College 乐器博物馆藏品说明 + Wikiwand 奈伊条目）—— **主线：它是被切下来的一根芦苇，在找回去的路**——「The ney was praised by Rumi in the 13th century as an instrument for elevating the human soul to the divine principle of love」； **鲁米的比喻：笛子与人的身体都是「需要生命的宽度才活过来的空心器物」**， 「the plaintive sound of the reed flute to 'longing to be reunited with the reed bed from which it came' being analogous to 'man's yearning for union with God'」—— **整部图鉴里最著名的一次「乐器被当作存在隐喻」**：不是「像笛子一样悲」，是**笛子本身在讲一件关于分离的事**（对照「乐器即隐喻」谱系：阿丁克拉鼓是「王的舌头」· talk box 的嘴是乐器 · 姆比拉是「祖先的声音」· **奈伊笛是一件被切下来之后一直在后悔的乐器**）。 **它的年龄是整部图鉴里最老的**：「depictions of ney players appearing in the wall paintings of the Egyptian pyramids and actual neys being found in the excavations at Ur —— the ney has been played continuously for 4,500–5,000 years, making it **one of the oldest musical instruments still in use**」； **乌尔（Ur）的 excavations 里出土过实物**—— **苏美尔城邦的废墟里挖出一根还在用的乐器——整部图鉴里唯一一件「考古现场与演奏现场是同一个现场」的乐器**（对照埙的考古：孔数是年表 · 姆比拉：竹→铁两次发明 —— **奈伊笛的考古：它还活着**）。 **它是横吹长笛的祖先**：「a forerunner of the modern flute」—— **其他条目「最古老的现代乐器之祖」：今天长笛家族的源头在两河流域的芦苇丛里**（对照乌德琴出口成鲁特琴 —— **一件向西方输出（乌德琴），一件从西方来（奈伊笛）**）。 **名字就是材料**：「Ney is an old Persian word for reed from the Arundo donax plant」—— **其他条目命名第九极：植物名**（材料名 oud 指木 · 抽象概念名 qanun 指规则 · **植物名 ney 指芦苇本身**）—— **笛子的名字是它被切下来的那种植物**（对照 djembe 的谚语名 · mbira 的祖先名 —— **奈伊笛连「是什么」都不说，只说「我原来是什么」**）。 **形制**：一段中空的芦苇（Arundo donax）· **九个节、八个节段**（Grinnell 藏品记为 nine segments articulated by eight nodes）· 钻出窄圆柱膛 · **一端削成锐边**（阿拉伯式无吹嘴，直接吹锐边；土耳其式自 11 世纪起装木/角/骨/象牙/塑料的斜口吹嘴 başpare）· 6 个前指孔 + 1 个背面拇指孔（波斯式 6 孔 · 阿拉伯与土耳其式 7 孔）· 波斯式长约 50–75cm； **每一孔约有半音到四分之三音的跨度，微分音靠「半掩孔 + 改变口型 + 改变吹奏角度与力度」取得**—— **与乌德琴、卡农琴的第三种微分音办法**（ **人手（乌德琴）· 杠杆（卡农琴）· 口型与角度（奈伊笛）——同一套马卡姆音阶，三种文明级的解法，第三种最古老**）。 **「七支笛一套」**：阿拉伯体系按调分 Rast（C，最长最低）· Dukah（D，最常用）· Busalik（E）· Jaharka（F）· Nawa（G）· Hussayni（A）· Ajam（B/B♭）； **演奏者通常持一整套装在盒里**（对照 auto-tune 的一整盘预设 —— **但这里的「一套」是七支不同调的实物**）。 **吹法**：斜向右下方，锐边抵在下唇；拇指与左手前三指分别盖拇指孔与上三孔。 **牧人与学者用不同的笛**：阿拉伯世界传统上在牧区用较短音高较高的笛，**学校与宗教场合用低音区的笛**，苏菲传统专研低音区；**土耳其人用更长的笛**—— **「低还是高」是场合的标志，不是音色的选择**（对照 vocal-production：气息与场合决定音色 · **奈伊笛：场合决定音高**）。 **Rumi 与 Mevlevi**：13 世纪的诗人鲁米（创立或代表旋转派 Mevlevi 苏菲教团）以笛为象征；**土耳其的 Mevlevi 仪式 samā' 中笛是主角**； **埃及其他苏菲兄弟会用更短的「kawala」，并与框鼓 bendir 同用**。 **一个纯手性分工的乐器**：**「Traditionally an instrument played only by males」——近代在土耳其才出现女性演奏者**（对照「谁被允许演奏」谱系：dunun 由男性演奏 · djembe 与 dunun 传统上只由男性 · shekere 由女性 —— **奈伊笛：曾经只有男性**）。 **一个曾被当作「人体延伸」写的乐器**：鲁米说笛子与人身都是「空心器物」—— **在中东的诗歌里，笛子的自述与人的自述是同一件事**。 **「簧管一词的误读」**：植物学名 Arundo donax 的中文/英译常被误作「簧」—— **一根芦苇被叫成「簧」，是因为它的英文 reed 一词兼指芦苇与簧片：整部图鉴里最典型的一次「一个英文词的两义，在翻译里撞了车**（对照「名与实」系列：dunun 西方伪名 · balafon 动作名 · ney 的 reed 既是芦苇也是簧）。 克格尔（kargı düdük）：土耳其的长芦苇笛，传说与亚历山大大帝有关；其声与突厥语族的两声部喉音唱法 kargyra 相似（旋律清晰、持续低音极弱）—— **一条「芦苇 → 双声喉唱」的技术暗线**。 **各地改名**：马格里布称 gasba / guesba；巴基斯坦信德省 narh、俾路支的 nel 承其名与吹法；罗马尼亚 nai 指的是横置排箫（另一件东西）—— **一个词在邻国指的是另一件乐器**。
+ - https://en.wikipedia.org/wiki/Special:Search?search=The%20ney · 奈伊笛史（Wikipedia Ney + en-academic 词条 + Grinnell College 乐器博物馆藏品说明 + Wikiwand 奈伊条目）—— **主线：它是被切下来的一根芦苇，在找回去的路**——「The ney was praised by Rumi in the 13th century as an instrument for elevating the human soul to the divine principle of love」； **鲁米的比喻：笛子与人的身体都是「需要生命的宽度才活过来的空心器物」**， 「the plaintive sound of the reed flute to 'longing to be reunited with the reed bed from which it came' being analogous to 'man's yearning for union with God'」—— **整部图鉴里最著名的一次「乐器被当作存在隐喻」**：不是「像笛子一样悲」，是**笛子本身在讲一件关于分离的事**（对照「乐器即隐喻」谱系：阿丁克拉鼓是「王的舌头」· talk box 的嘴是乐器 · 姆比拉是「祖先的声音」· **奈伊笛是一件被切下来之后一直在后悔的乐器**）。 **它的年龄是整部图鉴里最老的**：「depictions of ney players appearing in the wall paintings of the Egyptian pyramids and actual neys being found in the excavations at Ur —— the ney has been played continuously for 4,500–5,000 years, making it **one of the oldest musical instruments still in use**」； **乌尔（Ur）的 excavations 里出土过实物**—— **苏美尔城邦的废墟里挖出一根还在用的乐器——整部图鉴里唯一一件「考古现场与演奏现场是同一个现场」的乐器**（对照埙的考古：孔数是年表 · 姆比拉：竹→铁两次发明 —— **奈伊笛的考古：它还活着**）。 **它是横吹长笛的祖先**：「a forerunner of the modern flute」—— **其他条目「最古老的现代乐器之祖」：今天长笛家族的源头在两河流域的芦苇丛里**（对照乌德琴出口成鲁特琴 —— **一件向西方输出（乌德琴），一件从西方来（奈伊笛）**）。 **名字就是材料**：「Ney is an old Persian word for reed from the Arundo donax plant」—— **其他条目命名第九极：植物名**（材料名 oud 指木 · 抽象概念名 qanun 指规则 · **植物名 ney 指芦苇本身**）—— **笛子的名字是它被切下来的那种植物**（对照 djembe 的谚语名 · mbira 的祖先名 —— **奈伊笛连「是什么」都不说，只说「我原来是什么」**）。 **形制**：一段中空的芦苇（Arundo donax）· **九个节、八个节段**（Grinnell 藏品记为 nine segments articulated by eight nodes）· 钻出窄圆柱膛 · **一端削成锐边**（阿拉伯式无吹嘴，直接吹锐边；土耳其式自 11 世纪起装木/角/骨/象牙/塑料的斜口吹嘴 başpare）· 6 个前指孔 + 1 个背面拇指孔（波斯式 6 孔 · 阿拉伯与土耳其式 7 孔）· 波斯式长约 50–75cm； **每一孔约有半音到四分之三音的跨度，微分音靠「半掩孔 + 改变口型 + 改变吹奏角度与力度」取得**—— **与乌德琴、卡农琴的第三种微分音办法**（ **人手（乌德琴）· 杠杆（卡农琴）· 口型与角度（奈伊笛）——同一套马卡姆音阶，三种文明级的解法，第三种最古老**）。 **「七支笛一套」**：阿拉伯体系按调分 Rast（C，最长最低）· Dukah（D，最常用）· Busalik（E）· Jaharka（F）· Nawa（G）· Hussayni（A）· Ajam（B/B♭）； **演奏者通常持一整套装在盒里**（对照 auto-tune 的一整盘预设 —— **但这里的「一套」是七支不同调的实物**）。 **吹法**：斜向右下方，锐边抵在下唇；拇指与左手前三指分别盖拇指孔与上三孔。 **牧人与学者用不同的笛**：阿拉伯世界传统上在牧区用较短音高较高的笛，**学校与宗教场合用低音区的笛**，苏菲传统专研低音区；**土耳其人用更长的笛**—— **「低还是高」是场合的标志，不是音色的选择**（对照 vocal-production：气息与场合决定音色 · **奈伊笛：场合决定音高**）。 **Rumi 与 Mevlevi**：13 世纪的诗人鲁米（创立或代表旋转派 Mevlevi 苏菲教团）以笛为象征；**土耳其的 Mevlevi 仪式 samā' 中笛是主角**； **埃及其他苏菲兄弟会用更短的「kawala」，并与框鼓 bendir 同用**。 **一个纯手性分工的乐器**：**「Traditionally an instrument played only by males」——近代在土耳其才出现女性演奏者**（对照「谁被允许演奏」谱系：dunun 由男性演奏 · djembe 与 dunun 传统上只由男性 · shekere 由女性 —— **奈伊笛：曾经只有男性**）。 **一个曾被当作「人体延伸」写的乐器**：鲁米说笛子与人身都是「空心器物」—— **在中东的诗歌里，笛子的自述与人的自述是同一件事**。 **「簧管一词的误读」**：植物学名 Arundo donax 的中文/英译常被误作「簧」—— **一根芦苇被叫成「簧」，是因为它的英文 reed 一词兼指芦苇与簧片：整部图鉴里最典型的一次「一个英文词的两义，在翻译里撞了车**（对照「名与实」系列：dunun 西方伪名 · balafon 动作名 · ney 的 reed 既是芦苇也是簧）。 克格尔（kargı düdük）：土耳其的长芦苇笛，传说与亚历山大大帝有关；其声与突厥语族的两声部喉音唱法 kargyra 相似（旋律清晰、持续低音极弱）—— **一条「芦苇 → 双声喉唱」的技术暗线**。 **各地改名**：马格里布称 gasba / guesba；巴基斯坦信德省 narh、俾路支的 nel 承其名与吹法；罗马尼亚 nai 指的是横置排箫（另一件东西）—— **一个词在邻国指的是另一件乐器**。
  - 对照线 ——**oud（乌德琴）**： **同一套马卡姆音阶，两件中东乐器的微分音路径相反**——乌德琴用**手指**在无品板上找位置，奈伊笛用**口型与吹奏角度**在锐边上游刃， **一根手指的差别，划出两件乐器的性格**；**qanun（卡农琴）**： **第三种解法（机械杠杆）**——**人手 / 口型 / 杠杆：整部图鉴里最干净的一次「同一问题三种技术」**；**flute（西洋长笛）**： **奈伊笛是横吹长笛的祖先——今天长笛家族的源头在两河流域的芦苇丛**；**pan-flute（排箫）**： **「nai」这个词在罗马尼亚指的是排笛——**一件东方竖笛，在邻国变成了另一种形制的名字**；**voice（人声）**： **鲁米说笛身与人身都是「需要生命宽度的空心器物」—— **笛子的自述与人的自述，在中东诗歌里是同一件事**。
-updated: 2026-10-21
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20ney · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,16 @@ updated: 2026-10-21
 每孔只跨半音到四分之三音，微分音靠三件事一起做：半掩孔、改口型、改管子与嘴的角度和力气。乌德琴用手指在无品板上找音，卡农琴用杠杆，奈伊用嘴和气息。同一套马卡姆，三种解法，这一种最古老，也最靠身体。
 
 阿拉伯体系按调分七支：Rast、Dukah、Busalik、Jaharka、Nawa、Hussayni、Ajam。演奏者通常提着一整盒。
+
+## 练习与入门
+
+ Ney 笛是「无吹嘴、靠气流吹斜面、场合决定音区」的中东竖笛，入门核心是「口风角度 + 气息稳 + 场合音区认知」。
+
+1. **口风角度是第一课。** Ney 无吹嘴，靠嘴唇对准笛端斜面吹气发声，口风角度决定音高与音色。初学先练「虚吹」找稳定发音位置。
+2. **气息稳是核心。** Ney 耗气大、音色空灵，气息不稳音就虚且不准。先练各音区长音（音不抖、气不断），建立气息支撑。
+3. **场合决定音区。** 高低不是音色偏好，是场合：牧区用较高笛、学校宗教用低音区、苏菲传统专研最低段。初学先认清自己学的音区传统。
+4. **常见误区**：① 用有吹嘴笛子（长笛）的口风套 Ney——它无吹嘴，全靠斜面气流；② 忽视场合音区——Ney 音区随场合而变，要先认清传统；③ 一上来就练 maqam 装饰——maqam 是规则体系，要在基本发音稳后才碰。
+5. **自测标准**：能找到稳定发音的口风角度；各音区长音气稳音不抖；认清音区传统。达到这三条，就可以练简单 Ney 曲与 maqam 框架了。
 
 ## 低音属于哪种场合
 
@@ -141,6 +152,27 @@ Players are painted on the walls of Egyptian pyramids, and actual ney were dug o
 A hollow stalk of nine segments, bored narrow and bevelled at one end. The Arabic form has no mouthpiece and is blown at the edge; the Turkish form has carried an oblique başpare since the eleventh century. Six finger holes in front, one behind, and a Persian ney about fifty to seventy-five centimetres long.
 
 Each hole spans a semitone to three quarter tones. Microtones come from partly covering a hole, reshaping the mouth, changing the angle and force of the pipe. The oud finds them with a finger, the qanun with a lever, the ney with breath. One maqam system, three answers. The Arabic set divides into seven pipes, from Rast to Ajam, carried as a whole case.
+
+## Practice and getting started
+
+The ney is a Middle Eastern end-blown flute of "no mouthpiece, blowing across a bevel, and the occasion
+deciding the register"; the beginner's core is "embouchure angle, steady breath and register awareness".
+
+1. **The embouchure angle is the first lesson.** The ney has no mouthpiece; it sounds by aiming the lips across
+   the end bevel, and the angle decides pitch and tone. Drill "breathing tone" first to find a stable speaking
+   position.
+2. **Steady breath is the core.** The ney consumes much air with an airy tone; unsteady breath makes it thin
+   and inaccurate. Drill long tones in each register first (steady air, no wobble) to build support.
+3. **The occasion decides the register.** High or low is not a tone preference but an occasion: pastures use a
+   higher flute, schools and religion the low register, the Sufi tradition the lowest. Know the register
+   tradition you are learning first.
+4. **Common pitfalls**: (1) using a mouthpiece flute's embouchure (like the flute) — the ney has none and
+   relies entirely on bevel airflow; (2) ignoring the register occasion — the ney's register varies by
+   occasion, so know the tradition first; (3) jumping to maqam ornamentation at once — the maqam is a rule
+   system and waits until basic tone is steady.
+5. **Self-check**: you can find a stable speaking embouchure angle; long tones in each register with steady
+   air and no wobble; a known register tradition. Meet these three and you can play simple ney pieces and
+   maqam frameworks.
 
 ## Low or high belongs to the occasion
 

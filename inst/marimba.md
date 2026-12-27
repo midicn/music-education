@@ -27,10 +27,11 @@ instances:
 sources:
   - "https://www.yamaha.com/en/musical_instrument_guide/marimba/"
   - 结构依通行制琴资料：**木质条**（比木琴更软更厚）按音高排列，下方各有**共鸣管**（低音区常达一米以上，部分形制用弯管）；用软头或中硬头琴槌击奏
-  - 「马林巴属**体鸣**的有音高乐器」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「马林巴属**体鸣**的有音高乐器」依 Hornbostel–Sachs 分类
   - 「常见音域 C2–C7（视琴的组数，常见 4 组至 5 组半）」依通行乐器资料
   - 「四槌技术使其能演奏和声与复调，因此成为独奏乐器」依通行演奏惯例
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Marimba · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -205,6 +206,16 @@ updated: 2026-11-02
 - "它只是管弦乐里的装饰音色。" 它在爵士与室内乐里是常规的和声乐器，
   在当代音乐里是重要的独奏乐器。
 - "所有马林巴音域都一样。" 从四组到五组半不等，音域差别很大。
+
+## 练习与入门
+
+马林巴是「四槌技术 + 止音是关键」的打击乐，入门核心是「双手独立 + 止音控制」，滚奏与换槌是进阶。
+
+1. **持槌与手型。** 马林巴槌分软硬（木槌/软槌），初学用中硬槌。持槌靠手指与手腕控制，手型自然弯曲、不要握死。先练单手单槌的基本敲击（音头干净、余音可控）。
+2. **止音是关键技术。** 马林巴余音长，要用槌或手主动停止不需要的音——这是马林巴最重要的技术。初学先练「敲完即止」：槌头敲弦后立刻轻触止音，建立止音反射。
+3. **双手独立与四槌。** 四槌技术是独奏基础（两支槌多用于合奏与节奏型）。初学先练双手交替单音（左右手独立、节奏均匀），再练简单双槌滚奏。
+4. **常见误区**：① 只练敲不练止音——马林巴余音长，不止音就糊成一片；② 双手求同不求独立——四槌技术要双手独立，求同只会限制表现力；③ 一上来就练多槌滚奏——滚奏要在双手独立与止音稳后才碰。
+5. **自测标准**：单手单槌敲击音头干净；止音反射建立（敲完即止）；双手交替单音节奏均匀。达到这三条，就可以练简单马林巴曲与入门独奏了。
 
 ## 下一步
 
@@ -393,6 +404,28 @@ and Japanese modernisation. Today's five-octave marimba is the last stage of tha
 - "It is an orchestral garnish." It is a regular harmonic instrument in jazz and chamber music and an
   important solo instrument in contemporary music.
 - "All marimbas have the same range." From four to five and a half octaves, the range varies widely.
+
+## Practice and getting started
+
+The marimba is a percussion instrument of "four-mallet technique plus muting as the key"; the beginner's core
+is "two-hand independence plus muting control", with rolls and mallet changes as the advanced steps.
+
+1. **Holding the mallets and hand shape.** Marimba mallets come in hard and soft (wood or yarn); start on
+   medium-hard. Control the mallet with fingers and wrist, hand naturally curved, not gripped tight. Drill
+   basic single-mallet striking first (clean attack, controllable decay).
+2. **Muting is the key technique.** The marimba's decay is long, so unneeded notes must be stopped actively
+   with mallet or hand — this is its most important technique. Drill "stop right after striking" first: touch
+   the bar lightly to mute immediately after the stroke, building the muting reflex.
+3. **Two-hand independence and four mallets.** Four-mallet technique is the solo foundation (two mallets are
+   more common in ensemble and rhythm). Drill alternating single notes between hands first (independent, even
+   rhythm), then simple two-mallet rolls.
+4. **Common pitfalls**: (1) drilling only strikes and not muting — the marimba's long decay turns un-muted
+   notes into mush; (2) seeking sameness rather than independence between hands — four-mallet technique wants
+   two independent hands, and sameness only limits expression; (3) jumping to multi-mallet rolls at once —
+   rolls wait until two-hand independence and muting are steady.
+5. **Self-check**: clean attack on single-mallet strikes; a muting reflex built (stop right after striking);
+   even alternating single notes between hands. Meet these three and you can play simple marimba pieces and
+   beginner solos.
 
 ## Next
 

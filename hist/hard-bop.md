@@ -22,7 +22,8 @@ instances:
 sources:
   - David H. Rosenthal, Hard Bop（Oxford University Press, 1992），用于核对纽约场景与唱片
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Hard bop，用于交叉核对风格与人物
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hard%20Bop · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["C4","Eb4","F4","G4","Bb4","G4","F4","Eb4","C4"],"label":"布鲁斯味的硬波普主题","label_en":"A hard-bop head with a blues accent","hint":"听短句落在蓝调音上，句尾不绕远，像说话一样收住","hint_en":"Hear the phrase land on blue notes and close plainly, like speech rather than a run"}
 ```
+
+## 延伸核对
+
+《硬波普》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:seventh-chord]]展开；音色参照可对照[[instrument:trumpet]]、[[instrument:tenor-saxophone]]。条目附带的 3 条曲库参照（groove-000058、groove-000419、pdmx-001889）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Hard bop is not louder bebop. Gospel accents, blues forms and simpler themes are
 ```audiolab
 {"type": "instrument", "gm": "Trumpet", "synth": "brass", "phrase": ["C4", "Eb4", "F4", "G4", "Bb4", "G4", "F4", "Eb4", "C4"], "label": "A hard-bop head with a blues accent", "label_en": "A hard-bop head with a blues accent", "hint": "听短句落在蓝调音上，句尾不绕远，像说话一样收住", "hint_en": "Hear the phrase land on blue notes and close plainly, like speech rather than a run"}
 ```
+
+## Verification notes
+
+For Hard Bop, its time coordinate is [[period:modern]]; further reading centres on [[glossary:seventh-chord]]; timbre references include [[instrument:trumpet]], [[instrument:tenor-saxophone]]. The 3 catalogue references (groove-000058, groove-000419, pdmx-001889) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

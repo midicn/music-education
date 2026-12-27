@@ -18,7 +18,8 @@ instances:
 sources:
   - 本页为听辨练习的流程说明；具体训练法依据通用听觉训练原则
   - 实例均标注来源与许可档位，可在线试听
-updated: 2026-10-03
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Interval%20Identification%20%E2%80%94%20Hear%20It%2C%20Then%20Name%20It · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -21,7 +21,8 @@ instances:
 sources:
   - World Intellectual Property Organization, Berne Convention for the Protection of Literary and Artistic Works（1886 年文本及历次修订），用于核对原则与保护期
   - Grove Music Online, entry "Copyright"（Oxford University Press），用于核对音乐作品纳入保护的过程
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Berne%20Convention · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条线属于 [[period:romantic]]，制度见 [[glossary:music-copyright]] 与 [[glossary:royalty]]。
+
+## 延伸核对
+
+《伯尔尼公约》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:music-copyright]]、[[glossary:royalty]]展开。条目附带的 3 条曲库参照（mutopia-001630、mutopia-001809、pdmx-002450）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ The Blue Danube, a waltz from 1867, circulated through Europe and the Americas s
 ## Read next
 
 The thread belongs to [[period:romantic]]; see [[glossary:music-copyright]] and [[glossary:royalty]].
+
+## Verification notes
+
+For The Berne Convention, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:music-copyright]], [[glossary:royalty]]. The 3 catalogue references (mutopia-001630, mutopia-001809, pdmx-002450) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

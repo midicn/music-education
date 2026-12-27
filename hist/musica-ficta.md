@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online, entry Musica ficta.
   - Margaret Bent, Counterpoint, Composition, and Musica Ficta (Routledge).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Musica%20Ficta · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,9 @@ updated: 2026-10-30
 
 这条转折横跨[[period:medieval]]与[[period:renaissance]]，术语见[[glossary:accidental]]。
 
+## 延伸核对
+
+《假音乐与临时半音》时间坐标落在[[period:renaissance]]、[[period:medieval]]；延伸对照围绕[[glossary:accidental]]展开。条目附带的 3 条曲库参照（pdmx-000483、giantmidi-006696、giantmidi-005077）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,5 +83,10 @@ Begin with Josquin's Mille regretz, where the semitone pushing into each cadence
 ## Read next
 
 This turn spans [[period:medieval]] and [[period:renaissance]]; see [[glossary:accidental]].
+
+## Verification notes
+
+For Musica Ficta, its time coordinate is [[period:renaissance]], [[period:medieval]]; further reading centres on [[glossary:accidental]]. The 3 catalogue references (pdmx-000483, giantmidi-006696, giantmidi-005077) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

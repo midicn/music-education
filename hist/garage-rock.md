@@ -22,7 +22,8 @@ instances:
 sources:
   - Lenny Kaye, Nuggets, Original Artyfacts from the First Psychedelic Era（Elektra, 1972），用于核对曲目与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Garage Rock，用于交叉核对风格特征
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Garage%20Rock · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ Kingsmen 的“Louie Louie”成为标准曲，Sonics 的“The Witch”把音�
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":128,"cycles":4,"label":"不停歇的八分推进","label_en":"Eighths that never stop","hint":"从第一拍就全速，段落之间不留过渡","hint_en":"Full speed from the first beat, with no transition between sections"}
 ```
+
+## 延伸核对
+
+《车库摇滚》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:timbre]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 3 条曲库参照（groove-000310、groove-000532、groove-000507）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -67,4 +72,10 @@ The usual claim is that garage bands could not play, when most deliberately redu
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":128,"cycles":4,"label":"Eighths that never stop","hint":"Full speed from the first beat, with no transition between sections"}
 ```
+
+## Verification notes
+
+For Garage Rock, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:timbre]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 3 catalogue references (groove-000310, groove-000532, groove-000507) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

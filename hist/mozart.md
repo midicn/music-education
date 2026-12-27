@@ -23,7 +23,8 @@ instances:
 sources:
   - 莫扎特生平、作品与歌剧成就，参 The New Grove Dictionary of Music and Musicians, "Mozart"
   - 钢琴作品 K. 475 与 K. 540 的体裁与听点，参通行莫扎特研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=W.%20A.%20Mozart · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["D4","F4","A4","D5","A4","F4","D4"],"label":"莫扎特的钢琴：透明、会说话的句子","label_en":"Mozart's piano: transparent, speaking phrases","hint":"借钢琴近似：听音头之后的余响与句尾的收束。莫扎特的句法像说话，注意每个乐句在哪里「呼吸」。","hint_en":"A piano stands in: listen to the ring after the attack and the close of each phrase. Mozart's phrasing is speech-like — hear where each phrase breathes."}
 ```
+
+## 延伸核对
+
+《莫扎特》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:sonata-form]]、[[glossary:opera]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-006620、atepp-006622、atepp-006627）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ After Mozart, the "Classical style" is almost measured by him: Haydn's late work
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["D4","F4","A4","D5","A4","F4","D4"],"label":"Mozart's piano: transparent, speaking phrases","label_en":"Mozart's piano: transparent, speaking phrases","hint":"A piano stands in: listen to the ring after the attack and the close of each phrase. Mozart's phrasing is speech-like — hear where each phrase breathes.","hint_en":"A piano stands in: listen to the ring after the attack and the close of each phrase. Mozart's phrasing is speech-like — hear where each phrase breathes."}
 ```
+
+## Verification notes
+
+For W. A. Mozart, its time coordinate is [[period:classical]]; further reading centres on [[glossary:sonata-form]], [[glossary:opera]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-006620, atepp-006622, atepp-006627) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

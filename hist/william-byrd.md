@@ -23,7 +23,8 @@ instances:
 sources:
   - 伯德生平、林肯与皇家礼拜堂职位、作品目录，参 The New Grove Dictionary of Music and Musicians 的 Byrd 条
   - 英国宗教改革前后的拉丁与英文曲目，参通行都铎音乐研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=William%20Byrd · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["C4","E4","G4","B4","A4","G4","F4","E4"],"label":"维吉纳琴的帕凡：和弦与装饰的分工","label_en":"A virginal pavan: chords below, ornament above","hint":"借 Harpsichord 近似维吉纳琴。真实曲子里左手是慢速和弦，右手在同一和声上反复加花，这里只给出骨架。","hint_en":"A Harpsichord stands in for the virginal. In the real piece the left hand holds slow chords while the right ornaments the same harmony; this is only the frame."}
 ```
+
+## 延伸核对
+
+《威廉·伯德》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:motet]]展开；音色参照可对照[[instrument:harpsichord]]。条目附带的 4 条曲库参照（pdmx-001505、pdmx-001268、pdmx-002312、giantmidi-010504）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ Byrd is the technical source of English polyphony. Gibbons, Tomkins and later Pu
 ```audiolab
 {"type": "instrument", "gm": "Harpsichord", "synth": "plucked", "phrase": ["C4", "E4", "G4", "B4", "A4", "G4", "F4", "E4"], "label": "A virginal pavan: chords below, ornament above", "label_en": "A virginal pavan: chords below, ornament above", "hint": "借 Harpsichord 近似维吉纳琴。真实曲子里左手是慢速和弦，右手在同一和声上反复加花，这里只给出骨架。", "hint_en": "A Harpsichord stands in for the virginal. In the real piece the left hand holds slow chords while the right ornaments the same harmony; this is only the frame."}
 ```
+
+## Verification notes
+
+For William Byrd, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:motet]]; timbre references include [[instrument:harpsichord]]. The 4 catalogue references (pdmx-001505, pdmx-001268, pdmx-002312, giantmidi-010504) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Mendelssohn, Felix".
   - Grove Music Online 的 Bach Revival 条目，用于核对柏林首演与后续巴赫协会的建立
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Bach%20Revival%20of%201829 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于[[period:romantic]]，连接[[glossary:oratorio]]、[[glossary:counterpoint]]与[[instrument:voice]]。
+
+## 延伸核对
+
+《巴赫复兴1829》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:oratorio]]、[[glossary:counterpoint]]展开；音色参照可对照[[instrument:voice]]。条目附带的 3 条曲库参照（pdmx-002474、pdmx-002487、aria-008464）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Begin with the alto aria Erbarme dich, where the melody runs as a long line over
 ## Read next
 
 This turn belongs to [[period:romantic]] and connects [[glossary:oratorio]], [[glossary:counterpoint]] and [[instrument:voice]].
+
+## Verification notes
+
+For The Bach Revival of 1829, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:oratorio]], [[glossary:counterpoint]]; timbre references include [[instrument:voice]]. The 3 catalogue references (pdmx-002474, pdmx-002487, aria-008464) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

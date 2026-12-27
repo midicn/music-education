@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 板式条目与用法核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sanban%2C%20Free%20Time · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 常见误解
 
 常见误解是把散板当成没有节奏或随意处理。它只是不划均分拍，句法仍严格；也不是只用于悲情，叙事、写景、开场都用得上。
+
+## 延伸核对
+
+《散板》延伸对照围绕[[glossary:sanban]]、[[glossary:banyan]]、[[glossary:banshi]]展开。条目附带的 3 条曲库参照（essen-000285、essen-008822、essen-000232）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Listen for where the breath breaks and where each phrase lands. Sanban is not ra
 ## Common misunderstandings
 
 Sanban is often taken as music without rhythm, or as arbitrary handling. It merely avoids an even beat; the phrasing remains strict. Nor is it reserved for sadness; narration, landscape and openings all use it.
+
+## Verification notes
+
+For Sanban, Free Time, further reading centres on [[glossary:sanban]], [[glossary:banyan]], [[glossary:banshi]]. The 3 catalogue references (essen-000285, essen-008822, essen-000232) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

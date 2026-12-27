@@ -17,7 +17,8 @@ links:
   - "[[glossary:arco]]"
 sources:
   - pizzicato 的演奏方式与记谱，参 The New Grove Dictionary of Music and Musicians, "Pizzicato"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pizzicato · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

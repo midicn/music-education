@@ -21,11 +21,21 @@ instances:
 sources:
   - Grove Music Online, entry "Beethoven, Ludwig van".
   - Maynard Solomon, Beethoven (Schirmer Books).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Heiligenstadt%20Testament · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 一封没有寄出的信，让 1802 年成为贝多芬生平与作品之间的一个接缝。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1802年10月6日，维也纳郊外的海利根施塔特。 |
+| 发生了什么 | 贝多芬从1798年前后开始察觉听力下降。 |
+| 改变了什么 | 作曲家的内心生活第一次以文件的形式与作品并排放置。 |
+| 听这个转折 | 先听《第二交响曲》首乐章，D大调的明亮与突然的重音并置，像一个人努力维持体面。 |
 
 ## 时间与地点
 
@@ -50,10 +60,23 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["D4","E4","F#4","G4","A4","Bb4","A4","G4","F#4","E4","D4"],"label":"第二交响曲的明亮开头","label_en":"The bright opening of the Second Symphony","hint":"听大调的音阶上行怎样被一个降号音打断，再想那种明亮有多勉强","hint_en":"Hear the major scale broken by one flat note, then how forced the brightness sounds"}
 ```
+
+## 延伸核对
+
+《海利根施塔特遗书》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:sonata-form]]展开。条目附带的 3 条曲库参照（pdmx-001283、atepp-003984、musicnet-000110）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 A letter that was never sent makes 1802 the seam between Beethoven's life and his works.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | 6 October 1802, Heiligenstadt, then a village outside Vienna. |
+| What happened | Beethoven had noticed his hearing failing from around 1798. |
+| What changed | For the first time a composer's inner life sat beside his works as a document. |
+| Listen for the turn | Begin with the first movement of the Second Symphony, where D major brightness sits beside sudden accents, like someone holding himself together. |
 
 ## Time and place
 
@@ -78,4 +101,10 @@ This turn belongs to [[period:classical]] and connects 贝多芬 and [[glossary:
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["D4", "E4", "F#4", "G4", "A4", "Bb4", "A4", "G4", "F#4", "E4", "D4"], "label": "The bright opening of the Second Symphony", "label_en": "The bright opening of the Second Symphony", "hint": "听大调的音阶上行怎样被一个降号音打断，再想那种明亮有多勉强", "hint_en": "Hear the major scale broken by one flat note, then how forced the brightness sounds"}
 ```
+
+## Verification notes
+
+For The Heiligenstadt Testament, its time coordinate is [[period:classical]]; further reading centres on [[glossary:sonata-form]]. The 3 catalogue references (pdmx-001283, atepp-003984, musicnet-000110) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

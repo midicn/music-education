@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Chorale.
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2 (Oxford University Press, 2005).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chorale · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["G3","G3","A3","G3","C4","B3","A3","G3"],"label":"会众齐唱的众赞歌","label_en":"A congregation singing a chorale","hint":"听一字一音、句尾收住，四个声部像一堵墙一起移动","hint_en":"Hear one note per syllable, a firm close, and four parts moving like a wall"}
 ```
+
+## 延伸核对
+
+《众赞歌》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:counterpoint]]、[[glossary:cadence]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（mutopia-000439、mutopia-000438、pdmx-002743、cyberhymnal-001176）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ A chorale is not a translation of Latin chant, since its melody and rhythm were 
 ```audiolab
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["G3", "G3", "A3", "G3", "C4", "B3", "A3", "G3"], "label": "A congregation singing a chorale", "label_en": "A congregation singing a chorale", "hint": "听一字一音、句尾收住，四个声部像一堵墙一起移动", "hint_en": "Hear one note per syllable, a firm close, and four parts moving like a wall"}
 ```
+
+## Verification notes
+
+For Chorale, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:counterpoint]], [[glossary:cadence]]; timbre references include [[instrument:organ]]. The 4 catalogue references (mutopia-000439, mutopia-000438, pdmx-002743, cyberhymnal-001176) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

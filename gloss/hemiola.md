@@ -16,7 +16,8 @@ links:
   - "[[glossary:cadence]]"
 sources:
   - 定义、记谱与终止用法参 The New Grove Dictionary of Music and Musicians, "Hemiola"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hemiola · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

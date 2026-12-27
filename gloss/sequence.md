@@ -16,7 +16,8 @@ links:
   - "[[glossary:modulation]]"
 sources:
   - 定义、类型与和声模进参 The New Grove Dictionary of Music and Musicians, "Sequence"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sequence · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

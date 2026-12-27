@@ -16,7 +16,8 @@ links:
   - "[[glossary:daw]]"
 sources:
   - 位深、量化噪声与每比特 6 dB 动态范围的通行表述，参 Modern Recording Techniques（Huber & Runstein）与 The New Grove Dictionary of Music and Musicians, "Sound recording"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bit%20Depth · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -30,6 +31,10 @@ CD 的 16 位理论动态范围是 96 dB；24 位是 144 dB，超过大多数录
 :::
 
 ::: en
+**30-second version:** How many bits represent each sample, and therefore the theoretical dynamic range.
+
+**Common confusion:** Bit depth is not sample rate: bit depth sets quantisation precision and dynamic range, while sample rate sets the highest representable frequency.
+
 **Bit depth** is the number of binary bits used for each sample. More bits give finer amplitude steps, a lower quantization noise floor and a wider theoretical dynamic range; the rule of thumb is 6 dB more range for each added bit.
 
 CD audio at 16 bits has a theoretical dynamic range of 96 dB. At 24 bits it is 144 dB, beyond the noise floor of most recording rooms, which leaves headroom for recording levels and later processing. Bit depth does not set the frequency ceiling; that is the job of sample rate.

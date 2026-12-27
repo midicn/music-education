@@ -21,7 +21,8 @@ instances:
 sources:
   - 三种教学法取向的通识性介绍；各体系的完整教学大纲与流派内部差异不在这里展开
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-29
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Three%20Teaching%20Methods%20%E2%80%94%20Dalcroze%2C%20Orff%2C%20Kod%C3%A1ly · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

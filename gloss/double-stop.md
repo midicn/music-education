@@ -17,7 +17,8 @@ links:
   - "[[glossary:pizzicato]]"
 sources:
   - double-stop 的奏法与常见难点，参 The New Grove Dictionary of Music and Musicians, "Double stop"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Double-stop · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -17,7 +17,8 @@ links:
   - "[[glossary:spacing]]"
 sources:
   - 开放排列与密集排列的对比，参 The New Grove Dictionary of Music and Musicians, "Voicing"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Open%20Position · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

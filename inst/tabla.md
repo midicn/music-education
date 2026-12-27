@@ -20,10 +20,11 @@ instances:
   - groove-000010 | 放克鼓组循环 —— 两件鼓的现代镜像：低音鼓守拍、军鼓答话；塔布拉鼓把同一分工做成两只手、两只鼓（C1 · CC-BY-4.0）
   - giantmidi-004946 | 《A Night in India》—— 西方钢琴曲对印度的想象：听旋律怎样被装饰、低音怎样持续，再想塔布拉鼓在这套语法里承担什么（C1 · CC-BY-4.0）
 sources:
-  - 塔布拉鼓的成对形制、dayan 与 bayan 的分工、syahi 结构与 bols 体系，参 Wikipedia "Tabla" 与 The New Grove Dictionary of Music and Musicians "Tabla" 条目；两派源流（阿米尔·胡斯劳传说与 18 世纪成形说）并录，正文标明传说性质
-  - 六大学派（Delhi · Ajrada · Lucknow · Farrukhabad · Banaras · Punjab）与 theka / lehara 的用法，参 Grove "Tabla" 与 Bor, The Raga Guide 导论
+  - https://www.oxfordmusiconline.com/grovemusic · 塔布拉鼓的成对形制、dayan 与 bayan 的分工、syahi 结构与 bols 体系，参 Wikipedia "Tabla" 与 The New Grove Dictionary of Music and Musicians "Tabla" 条目；两派源流（阿米尔·胡斯劳传说与 18 世纪成形说）并录，正文标明传说性质
+  - https://www.oxfordmusiconline.com/grovemusic · 六大学派（Delhi · Ajrada · Lucknow · Farrukhabad · Banaras · Punjab）与 theka / lehara 的用法，参 Grove "Tabla" 与 Bor, The Raga Guide 导论
   - 曲库无塔布拉鼓录音，实例取 C1 的印度旋律与鼓组循环作参照，逐条在 why 里写明取材角度
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20tabla · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -165,6 +166,17 @@ dayan 定到 Sa——不是固定的 C 或 A，而是这一场演出选择的主
 {"type":"instrument","gm":"Melodic Tom","synth":"perc","phrase":["C3","G3","C4","G3","C3","G3"],"label":"两只鼓在说话：低—高—低","label_en":"Two drums talking: low, high, low","hint":"通用音色表里没有塔布拉鼓，这里借 Melodic Tom 近似：低音代表 bayan 的 ge，高音代表 dayan 的 na / tin，交替听两只鼓的分工。真实的塔布拉鼓还有三样这条试听件给不了：一、dayan 定到 Sa 的准确音高（Melodic Tom 是平均律）；二、bayan 脚跟压皮造成的连续下滑；三、bols 的音节——鼓手先念后打，念出来的节奏和打出来的是同一句话。","hint_en":"The General MIDI table has no tabla, so a Melodic Tom stands in: the low note is the bayan's ge, the high notes are the dayan's na and tin, and the alternation shows the division of labour. Three things the sample cannot give you: the dayan tuned precisely to Sa (the tom is equal-tempered), the continuous downward glide of the bayan under the heel, and the bols themselves — the player says the rhythm first, and what is spoken and what is played are the same sentence."}
 ```
 
+## 练习与入门
+
+塔布拉鼓是「bols 口传、dayan 定音、bayan 滑音」的南亚打击乐，入门核心是「先会说再会打 + 双手分工」。
+
+1. **先会说（padhant）。** 塔布拉的记谱是口传的 bols（na/tin/ge/dha 等音节），初学先跟着老师或录音**念**这些音节，建立节奏感，再上手打。「先会说，才会打」是塔布拉的核心学法。
+2. **dayan（右手）定音。** 右手 dayan 是木制小鼓、定音到主音 Sa，击中央得「tin」（余音长）、扣边得「na」（短促）。初学先练右手基本击法（na/tin），手指起落要干净。
+3. **bayan（左手）滑音。** 左手 bayan 是铜制壶形鼓，脚跟压皮可滑音（ge/dha）。初学先练左手开放低音（ge），再学脚跟压皮滑音。
+4. **常见误区**：① 只练打不念 bols——塔布拉的节奏靠口传，不念就丢失了节奏骨架；② 双手求同不求分工——dayan 定音、bayan 滑音职能不同，不能混；③ 一上来就练完整 theka——theka（伴奏循环）要在基本击法稳后才拼。
+5. **自测标准**：能念准基本 bols（na/tin/ge/dha）；右手 na/tin 击法干净；左手 ge 开放低音稳。达到这三条，就可以跟简单 theka 循环练习了。
+
+
 :::
 
 ::: en
@@ -300,4 +312,25 @@ The story that Amir Khusrau invented the tabla is the most repeated legend but l
 ```audiolab
 {"type":"instrument","gm":"Melodic Tom","synth":"perc","phrase":["C3","G3","C4","G3","C3","G3"],"label":"两只鼓在说话：低—高—低","label_en":"Two drums talking: low, high, low","hint":"通用音色表里没有塔布拉鼓，这里借 Melodic Tom 近似：低音代表 bayan 的 ge，高音代表 dayan 的 na / tin，交替听两只鼓的分工。真实的塔布拉鼓还有三样这条试听件给不了：一、dayan 定到 Sa 的准确音高（Melodic Tom 是平均律）；二、bayan 脚跟压皮造成的连续下滑；三、bols 的音节——鼓手先念后打，念出来的节奏和打出来的是同一句话。","hint_en":"The General MIDI table has no tabla, so a Melodic Tom stands in: the low note is the bayan's ge, the high notes are the dayan's na and tin, and the alternation shows the division of labour. Three things the sample cannot give you: the dayan tuned precisely to Sa (the tom is equal-tempered), the continuous downward glide of the bayan under the heel, and the bols themselves — the player says the rhythm first, and what is spoken and what is played are the same sentence."}
 ```
+## Practice and getting started
+
+The tabla is a South Asian percussion instrument of "spoken bols, a tuned dayan and a sliding bayan"; the
+beginner's core is "learn to say it before playing it, plus the division of labour between the hands".
+
+1. **Say it first (padhant).** Tabla notation is the spoken bols (syllables such as na, tin, ge and dha); a
+   beginner first **says** these syllables with a teacher or recording to build a sense of rhythm, then picks
+   up the drums. "Say it before you play it" is the tabla's core way of learning.
+2. **The dayan (right hand) is tuned.** The right-hand dayan is a small wooden drum tuned to the tonic Sa;
+   striking its centre gives "tin" (long decay) and the rim gives "na" (short). Drill the right hand's basic
+   strokes (na and tin) first, with clean finger action.
+3. **The bayan (left hand) slides.** The left-hand bayan is a copper kettle drum whose pitch slides under the
+   heel (ge and dha). Drill the left hand's open bass (ge) first, then the heel slide.
+4. **Common pitfalls**: (1) drilling only strokes without saying the bols — tabla rhythm is transmitted
+   orally, and not saying them loses the rhythmic frame; (2) seeking sameness rather than a division of
+   labour — the dayan is tuned and the bayan slides, with different roles that must not be mixed; (3) jumping
+   to a full theka at once — the theka (accompaniment cycle) waits until the basic strokes are steady.
+5. **Self-check**: you can say the basic bols (na, tin, ge, dha) accurately; clean right-hand na and tin
+   strokes; a steady left-hand open bass on ge. Meet these three and you can follow simple theka cycles.
+
+
 :::

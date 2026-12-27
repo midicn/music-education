@@ -13,7 +13,8 @@ alias: [乐队排练, 排练录音, band rehearsal]
 order: 10
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
-updated: 2026-10-31
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Band%20Rehearsal%20and%20Stems · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -42,7 +43,18 @@ updated: 2026-10-31
 - 每首歌都有一条完整参考，时长与结构能听清主歌、副歌、solo。
 - 分轨命名含歌曲、乐器与日期，全部同起点、同采样率、同长度。
 - 排练后 24 小时内发出文件与改动清单，下一次排练前有人确认收到。
-:::
+
+## 衔接系统课程
+
+要把「乐队排练与分轨」这件事真正做成，建议顺着下面的课程把“排练的产物不是"感觉对了"，是能带走的分轨与清单”背后的基础补齐；每课都有讲解、图示、练习与验收。
+
+- [第 11 课 · 织体](../course/course-l11-texture/)
+- [第 28 课 · 录音基础](../course/course-l28-recording/)
+- [第 29 课 · DAW 入门](../course/course-l29-daw/)
+- [第 30 课 · 混音概念](../course/course-l30-mixing/)
+- [第 32 课 · 毕业项目](../course/course-l32-capstone/)
+
+
 
 ::: en
 The usual way a rehearsal is wasted: everyone remembers "yesterday's take was better" and nobody recorded it. **A rehearsal that was not captured did not happen.**
@@ -70,4 +82,15 @@ The output of one session: a complete reference recording per song, a list of wh
 - Every song has one complete reference where verse, chorus and solo are audible.
 - Stem names carry song, instrument and date; all share start point, sample rate and length.
 - Files and the change list go out within 24 hours, and someone confirms receipt before the next rehearsal.
-:::
+
+## Where this connects in the course
+
+To build the foundations behind “Band Rehearsal and Stems”, work through the matching lessons below in order; each includes explanations, diagrams, practice and acceptance checks — focus: A rehearsal should produce files and a list, not just a good feeling
+
+- [Lesson 11 · Texture](../course/course-l11-texture/)
+- [Lesson 28 · Recording Basics](../course/course-l28-recording/)
+- [Lesson 29 · DAW Introduction](../course/course-l29-daw/)
+- [Lesson 30 · Mixing Concepts](../course/course-l30-mixing/)
+- [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
+
+

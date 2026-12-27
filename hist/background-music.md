@@ -22,11 +22,21 @@ instances:
 sources:
   - Grove Music Online 的 Background music 与 Satie 条目，用于核对家具音乐的概念
   - Joseph Lanza, Elevator Music（St. Martin's Press），用于核对缪扎克与公共空间配乐
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Background%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 1917 年，萨蒂提出“家具音乐”，第一次明确要求音乐不要被认真听。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1917 与 1920 年，巴黎。 |
+| 发生了什么 | 萨蒂的想法是让音乐像壁纸与椅子一样，填补空间的空白，不要求注意力。 |
+| 改变了什么 | 听觉分成两种模式，专注的听与环境中的听。 |
+| 听这个转折 | 先听《裸体歌舞》第一首，速度慢，和声几乎不变，没有需要记住的主题发展。 |
 
 ## 时间与地点
 
@@ -51,10 +61,23 @@ updated: 2026-10-30
 ## 相关条目
 
 这条转折属于 [[period:modern]]，音色与空间感见 [[glossary:timbre]]，广播把音乐送进日常，萨蒂的早期风格见 [[period:impressionist]]。
+
+## 延伸核对
+
+《背景音乐》时间坐标落在[[period:modern]]、[[period:impressionist]]；延伸对照围绕[[glossary:timbre]]展开。条目附带的 3 条曲库参照（pdmx-000373、giantmidi-003264、giantmidi-003313）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 In 1917 Satie proposed furniture music, the first explicit request that music not be listened to seriously.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Paris, 1917 and 1920. |
+| What happened | Satie's idea was that music should fill a space like wallpaper or a chair, without asking for attention. |
+| What changed | Listening split into two modes, attentive and ambient. |
+| Listen for the turn | Begin with Gymnopédie No. |
 
 ## Time and place
 
@@ -79,4 +102,10 @@ Begin with Gymnopédie No. 1, slow, its harmony almost unchanging, with no thema
 ## Related entries
 
 The turn belongs to [[period:modern]], with colour and space at [[glossary:timbre]], radio carrying music into daily life, and Satie's early manner at [[period:impressionist]].
+
+## Verification notes
+
+For Background Music, its time coordinate is [[period:modern]], [[period:impressionist]]; further reading centres on [[glossary:timbre]]. The 3 catalogue references (pdmx-000373, giantmidi-003264, giantmidi-003313) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

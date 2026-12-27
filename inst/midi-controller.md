@@ -27,7 +27,7 @@ sources:
   - "https://midi.org/what-musicians-artists-need-to-know-about-midi-2-0"
   - "https://midi.org/specs"
  - **主线：乐器第一次只剩「控制」（本页最该记住的一条）** —— 「**1990 年代，随着声音模块与软件合成器的普及，键盘演化为**不含发声引擎**的专用控制器——优先便携与兼容**」→ **在 MIDI 控制器之前，「演奏」与「发声」从没分开过——这件乐器证明：按下的键可以只是「消息」，声音可以住在别处**（ **这是「控制与发声分离」的终极一步——电压控制条把控制变成信号，MIDI 把信号变成通用语**）
- - **MIDI 的双父（Kakehashi 与 Smith）** —— 「**Roland 总裁 Ikutaro Kakehashi 觉得缺乏标准化在限制电子音乐行业的成长**——1981 年 6 月向 Oberheim 的 Tom Oberheim 提议开发标准（觉得 Oberheim 系统太笨重），**又对 Sequential Circuits 总裁 Dave Smith 谈一个更简单便宜的替代**」；「**Smith 与 Sequential 工程师 Chet Wood 写出统一接口文档 Universal Synthesizer Interface，1981 年 10 月在 AES 展会发表**」；「**标准由 Roland · Yamaha · Korg · Kawai · Sequential 的代表讨论修改**」
+ - https://www.yamaha.com/en/musical_instrument_guide/ · **MIDI 的双父（Kakehashi 与 Smith）** —— 「**Roland 总裁 Ikutaro Kakehashi 觉得缺乏标准化在限制电子音乐行业的成长**——1981 年 6 月向 Oberheim 的 Tom Oberheim 提议开发标准（觉得 Oberheim 系统太笨重），**又对 Sequential Circuits 总裁 Dave Smith 谈一个更简单便宜的替代**」；「**Smith 与 Sequential 工程师 Chet Wood 写出统一接口文档 Universal Synthesizer Interface，1981 年 10 月在 AES 展会发表**」；「**标准由 Roland · Yamaha · Korg · Kawai · Sequential 的代表讨论修改**」
  - **名字的诞生（UMI → MIDI）** —— 「**Kakehashi 喜欢叫它 Universal Musical Interface（UMI），发音 you-me——但 Smith 觉得这有点 corny（土）；不过他喜欢用 instrument 而不是 synthesizer，提议 Musical Instrument Digital Interface（MIDI）**」→ **一个名字的两个坚持：一个要「Universal」，一个要「Instrument」——最后「Musical Instrument」留在了每个 MIDI 文件的名字里**
  - **1983 NAMM：两台对手琴的第一次对话** —— 「**1983 年冬季 NAMM 展会上，Smith 演示了 Prophet-600 与 Roland JP-6 之间的 MIDI 连接**」→ **两台对手公司的琴第一次互相「听懂」**——**对照 1V/oct 的标准之争（voltage-control 条）：这次不是谁的标准赢，而是大家共建一个**
  - **MIDI 1.0 的近四十年（万年桥）** —— 「**原版 MIDI 1.0 协议在 2020 年 MIDI 2.0 引入前保持 viable 近四十年——音乐史上少有技术标准有如此普及的采用与持久的影响**」； **「Kakehashi 与 Smith 于 2013 年获 Technical Grammy Awards」**—— **对照 Telharmonium（技术被时代杀死）：MIDI 是技术「活得比公司久」的案例**（Sequential 1987 破产，MIDI 永生）
@@ -35,8 +35,9 @@ sources:
  - **USB MIDI（1999）：另一座桥** —— 「**1999 年 USB-IF 与 MMA 合作引入 USB MIDI——把 MIDI 传输嵌入 USB Audio Device Class，免去专用串行接口**」→ 「**2000 年代平价 MIDI 控制器崛起——如 2002 年的 M-Audio Keystation 49e**」；「**Akai MPK Mini 低于 $200——专业级特性对初学者与爱好者可及**」
  - **MIDI 2.0（2019/2020）** —— 「**MIDI 2.0 增强了双向通信与表现力，同时支持便携无线型号**」—— **双向：MIDI 1.0 是「我发你收」，MIDI 2.0 的设备可以互相「介绍自己」**
  - **意大利的独奏传奇（Baglioni 1986）** —— 「**在意大利，MIDI 因 1986 年 Claudio Baglioni 的体育场巡演而获得特别知名度——艺术家以创新方式利用这项技术独自在舞台上表演，没有乐队也没有伴奏**」—— **一个人 + 一套 MIDI = 一支乐队：控制与发声分离的最早大规模舞台证明**
- - 「MIDI 控制器属**电鸣**系统的控制端（本身不发声——**HS 分类之外的「元乐器」**）」依 Hornbostel–Sachs 分类
-updated: 2026-11-02
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「MIDI 控制器属**电鸣**系统的控制端（本身不发声——**HS 分类之外的「元乐器」**）」依 Hornbostel–Sachs 分类
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20MIDI%20controller · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

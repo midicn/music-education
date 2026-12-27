@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Etude（Oxford University Press），用于核对体裁源流
   - The Cambridge Companion to Chopin, edited by Jim Samson（Cambridge University Press, 1992），用于核对肖邦练习曲的年代
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Etude · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","D4","E4","F4","G4","A4","B4","C5","B4","A4","G4","F4","E4","D4"],"label":"练习曲的固定音型","label_en":"An etude's recurring figure","hint":"听同一个音型反复上行，像练习曲把难点循环","hint_en":"Hear one figure climb and repeat, the difficulty cycling"}
 ```
+
+## 延伸核对
+
+《练习曲》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:etude]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（pdmx-000263、giantmidi-004549、atepp-000005、pdmx-002600）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ An etude is not dry repetition, since a good one has harmony and mood. It is not
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","D4","E4","F4","G4","A4","B4","C5","B4","A4","G4","F4","E4","D4"],"label":"An etude's recurring figure","label_en":"An etude's recurring figure","hint":"Hear one figure climb and repeat, the difficulty cycling","hint_en":"Hear one figure climb and repeat, the difficulty cycling"}
 ```
+
+## Verification notes
+
+For Etude, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:etude]]; timbre references include [[instrument:piano]]. The 4 catalogue references (pdmx-000263, giantmidi-004549, atepp-000005, pdmx-002600) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

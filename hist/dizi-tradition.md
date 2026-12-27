@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Dizi%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ## 常见误解
 
 常见误解是把笛子当成西方长笛的中国版，或以为笛膜只是装饰。笛膜参与发声，松紧直接改变音色；梆笛与曲笛也不是同一种笛子的大小号，而是南北乐种养出来的两种声音。笛子既能独奏，也是戏曲与合奏的骨架。
+
+## 延伸核对
+
+《笛子传统》延伸对照围绕[[glossary:qupai]]、[[glossary:banqiangti]]展开；音色参照可对照[[instrument:dizi]]、[[instrument:xiao]]。条目附带的 3 条曲库参照（essen-000024、essen-009701、chinafolk-002819）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Hear the membrane's sandy edge, then the grain of tonguing and the roundness of 
 ## Common misunderstandings
 
 The dizi is often treated as a Chinese version of the Western flute, or the membrane as mere decoration. The membrane is part of sound production, and its tension changes the timbre directly. Bangdi and qudi are not one instrument in two sizes but two voices bred by northern and southern repertories.
+
+## Verification notes
+
+For The Dizi Tradition, further reading centres on [[glossary:qupai]], [[glossary:banqiangti]]; timbre references include [[instrument:dizi]], [[instrument:xiao]]. The 3 catalogue references (essen-000024, essen-009701, chinafolk-002819) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

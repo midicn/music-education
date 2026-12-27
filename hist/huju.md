@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 剧种与曲牌条目核对，未引用
   - 《中国戏曲音乐集成》编辑委员会编，中国戏曲音乐集成（中国 ISBN 中心）— 唱腔与伴奏核对，未引用
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Shanghai%20Huju · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ## 常见误解
 
 常见误解是沪剧古老，或把它当成上海版越剧。沪剧只有百余年，由滩簧说唱改成戏曲，不演武戏，不用锣鼓；越剧来自浙江，语音与唱腔都不是一回事。另一误解是沪剧只演时装戏，滩簧时期的老戏其实一直在演。它的唱词很少用典，家常话直接入唱，人物一开口就像在弄堂里说话。这也是沪剧适合演现代题材的底子，唱起来不隔，也不摆架子。
+
+## 延伸核对
+
+《沪剧》延伸对照围绕[[glossary:banqiangti]]、[[glossary:qupai]]展开；音色参照可对照[[instrument:erhu]]。条目附带的 3 条曲库参照（chinafolk-008853、chinafolk-008868、chinafolk-008888）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Begin with Shanghai Zizhu diao, a Jiangnan shidiao used by huju as a tuneful int
 ## Common misunderstandings
 
 Huju is often imagined as old, or as Shanghai's answer to Yueju. It is barely a century old, converted from tanhuang storytelling into opera, with no martial plays and no gong-and-drum band. Yueju comes from Zhejiang, with different speech and different tunes.
+
+## Verification notes
+
+For Shanghai Huju, further reading centres on [[glossary:banqiangti]], [[glossary:qupai]]; timbre references include [[instrument:erhu]]. The 3 catalogue references (chinafolk-008853, chinafolk-008868, chinafolk-008888) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

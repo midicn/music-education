@@ -24,7 +24,8 @@ instances:
 sources:
   - Grove Music Online 的 Band 条目，用于核对职业管乐团与苏萨乐队的活动
   - Richard Franko Goldman, The Wind Band（Allyn and Bacon），用于核对管乐团编制与曲目
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Wind%20Band%20and%20the%20March · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ## 接着读
 
 这条转折属于 [[period:modern]]，体裁见 [[glossary:march]]，管乐团的代表音色见 [[instrument:cornet]] 与 [[instrument:sousaphone]]。
+
+## 延伸核对
+
+《管乐团与进行曲》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:march]]展开；音色参照可对照[[instrument:cornet]]、[[instrument:sousaphone]]。条目附带的 4 条曲库参照（mutopia-001619、mutopia-001621、mutopia-001614、mutopia-001615）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ Begin with The Stars and Stripes Forever, its trio first stating the tune in the
 ## Read next
 
 The turn belongs to [[period:modern]], with the genre at [[glossary:march]] and the band's colours at [[instrument:cornet]] and [[instrument:sousaphone]].
+
+## Verification notes
+
+For The Wind Band and the March, its time coordinate is [[period:modern]]; further reading centres on [[glossary:march]]; timbre references include [[instrument:cornet]], [[instrument:sousaphone]]. The 4 catalogue references (mutopia-001619, mutopia-001621, mutopia-001614, mutopia-001615) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

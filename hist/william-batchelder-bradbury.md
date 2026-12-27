@@ -23,7 +23,8 @@ instances:
 sources:
   - 布拉德伯里生平、纽约教学与歌本出版，参 The New Grove Dictionary of Music and Musicians, "Bradbury, William Batchelder"
   - 十九世纪美国主日学歌曲与儿童赞美诗，参通行布拉德伯里研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=William%20Batchelder%20Bradbury · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["E4","E4","G4","G4","F4","F4","E4","D4","D4","E4","G4","E4"],"label":"布拉德伯里：孩子能记住的旋律","label_en":"Bradbury: a tune a child can remember","hint":"借人声合唱近似：听旋律级进为主、重复多，句尾落在主音。真正的歌曲还要让全班在副歌上合进来。","hint_en":"Choir Aahs stands in: hear stepwise motion, much repetition and a close on the tonic. The real song lets a whole class join on the chorus."}
 ```
+
+## 延伸核对
+
+《布拉德伯里》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:harmony]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（pdmx-000372、cyberhymnal-005120、cyberhymnal-005988、cyberhymnal-004792）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Bradbury's songbooks and tunes entered countless churches and homes, and "Jesus 
 ```audiolab
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["E4", "E4", "G4", "G4", "F4", "F4", "E4", "D4", "D4", "E4", "G4", "E4"], "label": "Bradbury: a tune a child can remember", "label_en": "Bradbury: a tune a child can remember", "hint": "借人声合唱近似：听旋律级进为主、重复多，句尾落在主音。真正的歌曲还要让全班在副歌上合进来。", "hint_en": "Choir Aahs stands in: hear stepwise motion, much repetition and a close on the tonic. The real song lets a whole class join on the chorus."}
 ```
+
+## Verification notes
+
+For William Batchelder Bradbury, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:harmony]]; timbre references include [[instrument:voice]]. The 4 catalogue references (pdmx-000372, cyberhymnal-005120, cyberhymnal-005988, cyberhymnal-004792) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

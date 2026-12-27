@@ -16,7 +16,8 @@ links:
   - "[[glossary:cadence]]"
 sources:
   - 定义与分析用法参 The New Grove Dictionary of Music and Musicians, "Harmonic rhythm"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Harmonic%20Rhythm · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

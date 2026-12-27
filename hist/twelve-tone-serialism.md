@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Twelve-note music.
   - Paul Griffiths, Modern Music and After, 3rd ed. (Oxford University Press, 2010).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Twelve-Tone%20and%20Serial%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","C#4","E4","F4","G#4","A4","B4","D5"],"label":"音列的短句","label_en":"A twelve-note phrase","hint":"听每个音只出现一次，没有主音，句尾也不回到开始的和弦","hint_en":"Hear each pitch once, with no tonic and no return to the opening chord"}
 ```
+
+## 延伸核对
+
+《十二音与序列》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:interval]]、[[glossary:counterpoint]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-001029、giantmidi-001027、giantmidi-000930）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Twelve-tone music is not random, since the order of the row is strictly controll
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "C#4", "E4", "F4", "G#4", "A4", "B4", "D5"], "label": "A twelve-note phrase", "label_en": "A twelve-note phrase", "hint": "听每个音只出现一次，没有主音，句尾也不回到开始的和弦", "hint_en": "Hear each pitch once, with no tonic and no return to the opening chord"}
 ```
+
+## Verification notes
+
+For Twelve-Tone and Serial Music, its time coordinate is [[period:modern]]; further reading centres on [[glossary:interval]], [[glossary:counterpoint]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-001029, giantmidi-001027, giantmidi-000930) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

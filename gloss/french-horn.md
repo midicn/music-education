@@ -17,7 +17,8 @@ links:
   - "[[glossary:tuba]]"
 sources:
   - 各语种乐器名与圆号的德国改良史，参 The New Grove Dictionary of Music and Musicians, "Horn"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=French%20Horn · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

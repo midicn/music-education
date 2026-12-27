@@ -22,7 +22,8 @@ instances:
 sources:
   - 亨德尔生平、伦敦歌剧与清唱剧事业，参 The New Grove Dictionary of Music and Musicians 的 Handel 条目
   - 聆听提示依据《弥赛亚》《塞尔斯》与键盘组曲的通行分析，实例说明由本站撰写
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Handel · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["D4","F#4","A4","D5","C#5","A4","F#4","D4"],"label":"亨德尔：键盘组曲的法国序曲气质","label_en":"Handel: French-overture dash in a keyboard suite","hint":"借大键琴近似：先听附点节奏的推进，再听分解和弦如何把和声摊开。真正的管弦乐序曲还有双簧管与弦乐的对照。","hint_en":"A harpsichord stands in: hear the dotted rhythm push forward, then the broken chords spreading the harmony. A real orchestral overture adds oboes against strings."}
 ```
+
+## 延伸核对
+
+《亨德尔》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:oratorio]]、[[glossary:opera-seria]]展开；音色参照可对照[[instrument:harpsichord]]。条目附带的 3 条曲库参照（pdmx-001661、atepp-001842、pdmx-001435）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ He turned oratorio into a public ritual of the English-speaking world and kept I
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["D4","F#4","A4","D5","C#5","A4","F#4","D4"],"label":"Handel: French-overture dash in a keyboard suite","label_en":"Handel: French-overture dash in a keyboard suite","hint":"A harpsichord stands in: hear the dotted rhythm push forward, then the broken chords spreading the harmony. A real orchestral overture adds oboes against strings.","hint_en":"A harpsichord stands in: hear the dotted rhythm push forward, then the broken chords spreading the harmony. A real orchestral overture adds oboes against strings."}
 ```
+
+## Verification notes
+
+For Handel, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:oratorio]], [[glossary:opera-seria]]; timbre references include [[instrument:harpsichord]]. The 3 catalogue references (pdmx-001661, atepp-001842, pdmx-001435) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -17,7 +17,8 @@ links:
   - "[[concept:form]]"
 sources:
   - 室内乐「一人一声部、无指挥」的定义与弦乐四重奏传统，参 The New Grove Dictionary of Music and Musicians, "Chamber music"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chamber%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -16,7 +16,8 @@ links:
   - "[[glossary:concert-pitch]]"
 sources:
   - 移调乐器的记谱惯例与常见调性，参 The New Grove Dictionary of Music and Musicians, "Transposing instruments"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Transposing%20Instrument · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

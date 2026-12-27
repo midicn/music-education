@@ -17,7 +17,8 @@ links:
   - "[[concept:pitch]]"
 sources:
   - MIDI 的消息结构、通道与 7 位数值范围，参 MIDI 1.0 Specification（MMA, 1996）与 The New Grove Dictionary of Music and Musicians, "MIDI"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=MIDI%20Protocol · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -31,6 +32,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** A 1983 performance-control protocol that carries instructions, not sound.
+
+**Common confusion:** MIDI is not audio: it records performance events such as pitch, velocity and duration, while sound is produced by a sound generator or instrument.
+
 **MIDI** is a control protocol agreed in 1983 by several electronic-instrument makers. It carries performance instructions such as note on and off, velocity, controllers, program changes and clock, but no audio waveform. The sound you hear is produced by the receiving synthesizer or sampler.
 
 One MIDI connection can carry 16 channels, and most message values are 7-bit, from 0 to 127. Devices use the channel number to decide which messages to answer. A sequencer records these messages and sends them back to a sound source on playback; pitch, velocity and controllers each have their own encoding.

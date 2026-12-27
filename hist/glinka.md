@@ -22,7 +22,8 @@ instances:
 sources:
   - 格林卡生平、两部歌剧的首演与作品，参 The New Grove Dictionary of Music and Musicians, "Glinka, Mikhail"
   - 俄罗斯民族乐派的形成与五人团，参通行格林卡研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mikhail%20Glinka · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D4","E4","F4","G4","A4","G4","F4","E4"],"label":"格林卡：民歌怎样变成管弦乐","label_en":"Glinka: how a folk tune becomes an orchestra","hint":"借弦乐近似：听一句简单的民歌曲调被重复时，每次都加进新的声部与力度。真正的管弦乐会换乐器、换音区，把同一句话说出不同的颜色。","hint_en":"A string ensemble stands in: hear a plain folk phrase return with new parts and weight each time. The real orchestra changes instruments and registers, giving the same sentence different colours."}
 ```
+
+## 延伸核对
+
+《格林卡》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]、[[glossary:overture]]展开。条目附带的 4 条曲库参照（pdmx-002285、giantmidi-008267、giantmidi-008252、pdmx-000966）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Glinka proved that Russia could have its own opera and its own orchestral speech
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D4","E4","F4","G4","A4","G4","F4","E4"],"label":"Glinka: how a folk tune becomes an orchestra","label_en":"Glinka: how a folk tune becomes an orchestra","hint":"A string ensemble stands in: hear a plain folk phrase return with new parts and weight each time. The real orchestra changes instruments and registers, giving the same sentence different colours.","hint_en":"A string ensemble stands in: hear a plain folk phrase return with new parts and weight each time. The real orchestra changes instruments and registers, giving the same sentence different colours."}
 ```
+
+## Verification notes
+
+For Mikhail Glinka, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]], [[glossary:overture]]. The 4 catalogue references (pdmx-002285, giantmidi-008267, giantmidi-008252, pdmx-000966) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

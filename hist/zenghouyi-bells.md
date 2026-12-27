@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Zeng%20Houyi%20Bells%20and%20Pre-Qin%20Tuning · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 常被误会的地方
 
 常见说法是编钟只能奏五声，或它只是礼器。铭文与测音显示它具备十二律与旋宫能力，也确为祭祀与宴享中的乐器；现存旋律多用五声，不等于乐器受五声限制。
+
+## 延伸核对
+
+《曾侯乙编钟与先秦音律》延伸对照围绕[[glossary:twelve-lu]]、[[glossary:sanfen-sunyi]]展开；音色参照可对照[[instrument:bianzhong]]、[[instrument:bianqing]]。条目附带的 3 条曲库参照（essen-000298、chinafolk-006708、chinafolk-001543）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Begin with the tubular-bell imitation: hear each strike's attack and long decay,
 ## What is often mistaken
 
 A common claim is that the bells play only five notes, or that they were merely ritual objects. The inscriptions and measurements show twelve-lü tuning and modal rotation, and the set was used in sacrifice and banquets. Surviving tunes favour pentatonic writing; that does not limit the instrument.
+
+## Verification notes
+
+For The Zeng Houyi Bells and Pre-Qin Tuning, further reading centres on [[glossary:twelve-lu]], [[glossary:sanfen-sunyi]]; timbre references include [[instrument:bianzhong]], [[instrument:bianqing]]. The 3 catalogue references (essen-000298, chinafolk-006708, chinafolk-001543) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

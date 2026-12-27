@@ -23,7 +23,8 @@ instances:
 sources:
   - 蒙特威尔第生平、曼图亚与威尼斯时期、牧歌与歌剧，参 The New Grove Dictionary of Music and Musicians, "Monteverdi"
   - 牧歌第三卷与 seconda pratica 的听点，参通行蒙特威尔第研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Monteverdi · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"blown","phrase":["D4","F4","A4","C5","A4","F4","D4"],"label":"蒙特威尔第：歌词在前面，音乐跟着走","label_en":"Monteverdi: the words lead, the music follows","hint":"借合唱音色近似：听不协和音与停顿怎样贴住歌词。蒙特威尔第的「第二实践」让音乐为歌词服务，而不是相反。","hint_en":"A choir sound stands in: listen to how dissonance and pauses attach to the words. Monteverdi's seconda pratica makes music serve the text, not the reverse."}
 ```
+
+## 延伸核对
+
+《蒙特威尔第》时间坐标落在[[period:renaissance]]、[[period:baroque]]；延伸对照围绕[[glossary:madrigal]]、[[glossary:opera]]展开。条目附带的 3 条曲库参照（m21-000487、m21-000489、m21-000490）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ After Monteverdi, opera became one of the central genres of Western music; his s
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"blown","phrase":["D4","F4","A4","C5","A4","F4","D4"],"label":"Monteverdi: the words lead, the music follows","label_en":"Monteverdi: the words lead, the music follows","hint":"A choir sound stands in: listen to how dissonance and pauses attach to the words. Monteverdi's seconda pratica makes music serve the text, not the reverse.","hint_en":"A choir sound stands in: listen to how dissonance and pauses attach to the words. Monteverdi's seconda pratica makes music serve the text, not the reverse."}
 ```
+
+## Verification notes
+
+For Monteverdi, its time coordinate is [[period:renaissance]], [[period:baroque]]; further reading centres on [[glossary:madrigal]], [[glossary:opera]]. The 3 catalogue references (m21-000487, m21-000489, m21-000490) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

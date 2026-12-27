@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Xi%27an%20Drum%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Taiko Drum","synth":"perc","phrase":["D3","D3","A3","D3","E3","D3","A3","D3"],"label":"坐乐的鼓点骨架（太鼓近似）","label_en":"Seated-suite drum frame, taiko approximation","hint":"听领奏鼓的加花与停顿，再想笛和笙怎样在空隙里进入","hint_en":"Hear the lead drum's fills and pauses, then how dizi and sheng enter the gaps"}
 ```
+
+## 延伸核对
+
+《西安鼓乐》延伸对照围绕[[glossary:qupai]]展开；音色参照可对照[[instrument:guanzi]]、[[instrument:bangu]]。条目附带的 3 条曲库参照（chinafolk-007024、chinafolk-007805、chinafolk-007651）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Xi'an drum music is often called surviving Tang sound, or mistaken for percussio
 ```audiolab
 {"type":"instrument","gm":"Taiko Drum","synth":"perc","phrase":["D3","D3","A3","D3","E3","D3","A3","D3"],"label":"Seated-suite drum frame, taiko approximation","label_en":"Seated-suite drum frame, taiko approximation","hint":"Hear the lead drum's fills and pauses, then how dizi and sheng enter the gaps","hint_en":"Hear the lead drum's fills and pauses, then how dizi and sheng enter the gaps"}
 ```
+
+## Verification notes
+
+For Xi'an Drum Music, further reading centres on [[glossary:qupai]]; timbre references include [[instrument:guanzi]], [[instrument:bangu]]. The 3 catalogue references (chinafolk-007024, chinafolk-007805, chinafolk-007651) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

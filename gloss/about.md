@@ -11,9 +11,11 @@ tags: [本站说明]
 tags_en: [about]
 alias: [关于, 说明, 词典说明, about, glossary]
 order: 99
-updated: 2026-11-02
+updated: 2026-12-18
 sources:
   - 本站自订说明，据实描述这里的内容范围与编写约定
+  - "https://en.wikipedia.org/wiki/Special:Search?search=About%20the%20Glossary · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+
 ---
 
 ::: zh

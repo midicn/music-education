@@ -21,7 +21,8 @@ instances:
 sources:
   - Karen Collins, Game Sound (MIT Press).
   - Grove Music Online, entry "Video game music".
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Games · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-11-02
 ## 接着读
 
 游戏音乐属于[[period:contemporary]]，音序思维见[[instrument:sequencer]]，芯片音色落到[[instrument:software-synth]]。
+
+## 延伸核对
+
+《音乐与游戏》时间坐标落在[[period:contemporary]]；音色参照可对照[[instrument:sequencer]]、[[instrument:software-synth]]。条目附带的 3 条曲库参照（pdmx-002155、oga-000014、oga-000327）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Hear whether Korobeiniki returns to its opening at the end of the loop. Hear whe
 ## Read next
 
 Game music belongs to [[period:contemporary]]. Sequenced thinking is explained under [[instrument:sequencer]], and chip timbre under [[instrument:software-synth]].
+
+## Verification notes
+
+For Music and Games, its time coordinate is [[period:contemporary]]; timbre references include [[instrument:sequencer]], [[instrument:software-synth]]. The 3 catalogue references (pdmx-002155, oga-000014, oga-000327) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

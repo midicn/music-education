@@ -23,7 +23,8 @@ instances:
 sources:
   - 科雷利生平、罗马赞助关系与 Op.6 的出版，参 The New Grove Dictionary of Music and Musicians, "Corelli, Arcangelo"
   - 巴洛克三重奏鸣曲与大协奏曲的体裁背景，参通行科雷利研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Arcangelo%20Corelli · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["D4","F4","A4","D5","C5","A4","F4","D4"],"label":"科雷利：独奏与全奏的对话","label_en":"Corelli: solo group answering the tutti","hint":"借小提琴近似：听一句独奏之后，同样的句子由更厚的音响回一次。真正的协奏曲里，这种回答由整支乐队完成。","hint_en":"A violin stands in: hear a solo phrase answered by a thicker repeat. In the real concertos that answer comes from the whole orchestra."}
 ```
+
+## 延伸核对
+
+《科雷利》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:concerto-grosso]]、[[glossary:sonata]]展开；音色参照可对照[[instrument:violin]]。条目附带的 4 条曲库参照（pdmx-000625、pdmx-000582、pdmx-002838、pdmx-002854）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Corelli's pupils and admirers carried this manner across Europe; Vivaldi, Handel
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["D4","F4","A4","D5","C5","A4","F4","D4"],"label":"Corelli: solo group answering the tutti","label_en":"Corelli: solo group answering the tutti","hint":"A violin stands in: hear a solo phrase answered by a thicker repeat. In the real concertos that answer comes from the whole orchestra.","hint_en":"A violin stands in: hear a solo phrase answered by a thicker repeat. In the real concertos that answer comes from the whole orchestra."}
 ```
+
+## Verification notes
+
+For Arcangelo Corelli, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:concerto-grosso]], [[glossary:sonata]]; timbre references include [[instrument:violin]]. The 4 catalogue references (pdmx-000625, pdmx-000582, pdmx-002838, pdmx-002854) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

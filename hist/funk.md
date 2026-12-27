@@ -23,7 +23,8 @@ instances:
 sources:
   - Rickey Vincent, Funk：The Music, the People, and the Rhythm of the One（St. Martin's Press, 1996），用于核对放克的代表人物与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Funk，用于交叉核对风格特征与谱系
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Funk · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e s e e s e e q","bpm":96,"cycles":4,"label":"一拍的切分骨架","label_en":"The syncopated skeleton of one beat","hint":"先数四拍，再听重音怎样避开拍点","hint_en":"Count four, then hear the accents avoid the beat"}
 ```
+
+## 延伸核对
+
+《放克》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 4 条曲库参照（groove-001079、groove-001058、groove-000275、groove-000011）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Funk need not be slow; fast funk is just as tight. Nor is it loose repetition, s
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e s e e s e e q","bpm":96,"cycles":4,"label":"The syncopated skeleton of one beat","hint":"Count four, then hear the accents avoid the beat"}
 ```
+
+## Verification notes
+
+For Funk, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 4 catalogue references (groove-001079, groove-001058, groove-000275, groove-000011) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

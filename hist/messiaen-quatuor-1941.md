@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Quatuor pour la fin du temps".
   - Nigel Simeone, Olivier Messiaen, A Musical Biography (Yale University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Quartet%20for%20the%20End%20of%20Time · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,9 @@ updated: 2026-10-28
 
 这条转折属于 [[period:modern]]；调式见 [[glossary:mode]]，乐器见 [[instrument:clarinet]] 与 [[instrument:cello]]。
 
+## 延伸核对
+
+《《时间终结四重奏》首演》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:mode]]展开；音色参照可对照[[instrument:clarinet]]、[[instrument:cello]]。条目附带的 3 条曲库参照（pdmx-002504、atepp-000118、giantmidi-001392）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,5 +80,10 @@ Begin with the fifth movement, where cello and piano stretch time. Then Webern's
 ## Read next
 
 This turn belongs to [[period:modern]]; see [[glossary:mode]], and [[instrument:clarinet]] and [[instrument:cello]].
+
+## Verification notes
+
+For Quartet for the End of Time, its time coordinate is [[period:modern]]; further reading centres on [[glossary:mode]]; timbre references include [[instrument:clarinet]], [[instrument:cello]]. The 3 catalogue references (pdmx-002504, atepp-000118, giantmidi-001392) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

@@ -17,7 +17,8 @@ links:
   - "[[glossary:nearfield-monitor]]"
 sources:
   - 低频吸收与房间模式，参 Everest & Pohlmann, Master Handbook of Acoustics
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bass%20Trap · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

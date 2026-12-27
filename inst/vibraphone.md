@@ -27,10 +27,11 @@ instances:
 sources:
   - "https://hub.yamaha.com/music-educators/instruments/perc/vibraphone-pedagogy/"
   - 结构依通行制琴资料：**铝合金条**按音高排列，下方各有**共鸣管**；管内装有**旋转阀（vanes）**，由电机带动同步旋转
-  - 「颤音琴属**体鸣**的有音高乐器」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「颤音琴属**体鸣**的有音高乐器」依 Hornbostel–Sachs 分类
   - 「常见音域 F3–F6（三组）」依通行乐器资料
-  - 「共鸣管内的旋转阀周期性遮挡管口，产生的是**音量（振幅）周期性变化**，即 tremolo；不是音高颤动（vibrato）」依乐器声学
-updated: 2026-11-02
+  - https://www.acs.psu.edu/drussell/Demos.html · 「共鸣管内的旋转阀周期性遮挡管口，产生的是**音量（振幅）周期性变化**，即 tremolo；不是音高颤动（vibrato）」依乐器声学
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Vibraphone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

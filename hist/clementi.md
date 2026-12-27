@@ -23,7 +23,8 @@ instances:
 sources:
   - 克莱门蒂生平、伦敦乐谱出版与钢琴制造事业，参 The New Grove Dictionary of Music and Musicians, "Clementi, Muzio"
   - 古典时期钢琴奏鸣曲与练习曲体裁的背景，参通行克莱门蒂研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Muzio%20Clementi · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","G4","E4","C4","G3"],"label":"克莱门蒂的小奏鸣曲：清楚的织体","label_en":"Clementi's sonatina: clear textures","hint":"借钢琴近似：听右手音阶与左手伴奏各走各的路，强弱变化要像坡道而不是台阶。真正的奏鸣曲还要听乐句怎样收尾。","hint_en":"A piano stands in: hear the right-hand scale and left-hand accompaniment keep their own paths, with dynamics as a slope rather than stairs. The real sonatas also show how phrases close."}
 ```
+
+## 延伸核对
+
+《克莱门蒂》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:sonata]]、[[glossary:etude]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-008414、giantmidi-008418、giantmidi-008420、giantmidi-008419）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Clementi's studies and sonatas shaped nineteenth-century piano teaching; Field a
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","G4","E4","C4","G3"],"label":"Clementi's sonatina: clear textures","label_en":"Clementi's sonatina: clear textures","hint":"A piano stands in: hear the right-hand scale and left-hand accompaniment keep their own paths, with dynamics as a slope rather than stairs. The real sonatas also show how phrases close.","hint_en":"A piano stands in: hear the right-hand scale and left-hand accompaniment keep their own paths, with dynamics as a slope rather than stairs. The real sonatas also show how phrases close."}
 ```
+
+## Verification notes
+
+For Muzio Clementi, its time coordinate is [[period:classical]]; further reading centres on [[glossary:sonata]], [[glossary:etude]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-008414, giantmidi-008418, giantmidi-008420, giantmidi-008419) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

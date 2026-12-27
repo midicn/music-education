@@ -17,7 +17,8 @@ links:
   - "[[glossary:octave]]"
 sources:
   - 变音记号的记号含义、生效范围与调号的关系，参 The New Grove Dictionary of Music and Musicians, "Accidental"
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Accidental · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

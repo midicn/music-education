@@ -17,7 +17,8 @@ links:
   - "[[glossary:string-quartet]]"
 sources:
   - 谐谑曲的曲式位置与贝多芬以来的用法，参 The New Grove Dictionary of Music and Musicians, "Scherzo"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Scherzo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

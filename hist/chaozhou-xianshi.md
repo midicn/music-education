@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chaozhou%20Xianshi · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D4","F4","G4","A4","B4","A4","G4","F4"],"label":"潮州二弦的滑音与重三六（提琴近似）","label_en":"Chaozhou erxian slides and altered third (fiddle approximation)","hint":"听 si 与 fa 的游移和句尾的滑音，再想二弦与筝怎样错开加花。提琴给不出潮州二弦的椰壳音色与催的加速。","hint_en":"Hear the unstable si and fa and the slides at phrase ends, then imagine the erxian and zheng ornamenting apart. A fiddle cannot give the coconut-shell tone or the accelerando of cui."}
 ```
+
+## 延伸核对
+
+《潮州弦诗》延伸对照围绕[[glossary:banshi]]、[[glossary:diaomen]]展开；音色参照可对照[[instrument:zheng]]、[[instrument:pipa]]。条目附带的 3 条曲库参照（essen-000688、chinafolk-001244、essen-001063）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Xianshi is often read as poetry, or Chaozhou music is equated with Chaozhou oper
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D4","F4","G4","A4","B4","A4","G4","F4"],"label":"Chaozhou erxian slides and altered third (fiddle approximation)","label_en":"Chaozhou erxian slides and altered third (fiddle approximation)","hint":"Hear the unstable si and fa and the slides at phrase ends, then imagine the erxian and zheng ornamenting apart. A fiddle cannot give the coconut-shell tone or the accelerando of cui.","hint_en":"Hear the unstable si and fa and the slides at phrase ends, then imagine the erxian and zheng ornamenting apart. A fiddle cannot give the coconut-shell tone or the accelerando of cui."}
 ```
+
+## Verification notes
+
+For Chaozhou Xianshi, further reading centres on [[glossary:banshi]], [[glossary:diaomen]]; timbre references include [[instrument:zheng]], [[instrument:pipa]]. The 3 catalogue references (essen-000688, chinafolk-001244, essen-001063) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

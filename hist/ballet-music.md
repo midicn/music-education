@@ -21,7 +21,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Ballet（Oxford University Press），用于核对芭蕾音乐的分期
   - The Cambridge Companion to Ballet, edited by Marion Kant（Cambridge University Press, 2007），用于核对浪漫芭蕾与俄罗斯芭蕾
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ballet%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D4","F#4","A4","D5","C#5","A4","F#4","D4","E4","G4","B4","E5"],"label":"芭蕾场景的圆舞曲轮廓","label_en":"A ballet waltz outline","hint":"听三拍子的旋转感与弦乐的连奏","hint_en":"Hear the three-beat swirl and the strings' legato"}
 ```
+
+## 延伸核对
+
+《芭蕾音乐》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:ballet-music]]展开；音色参照可对照[[instrument:harp]]。条目附带的 3 条曲库参照（pdmx-000027、pdmx-000203、pdmx-000446）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ Ballet music is not mere background, since it often supplies the structure of th
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D4","F#4","A4","D5","C#5","A4","F#4","D4","E4","G4","B4","E5"],"label":"A ballet waltz outline","label_en":"A ballet waltz outline","hint":"Hear the three-beat swirl and the strings' legato","hint_en":"Hear the three-beat swirl and the strings' legato"}
 ```
+
+## Verification notes
+
+For Ballet Music, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:ballet-music]]; timbre references include [[instrument:harp]]. The 3 catalogue references (pdmx-000027, pdmx-000203, pdmx-000446) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Psychedelic Rock（Oxford University Press），用于核对年代与风格特征
   - Barney Hoskyns, Waiting for the Sun（Viking, 1996），用于核对洛杉矶与旧金山场景
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Psychedelic%20Rock · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Drawbar Organ","synth":"blown","phrase":["E3","B3","E4","F#4","G4","F#4","E4","B3"],"label":"持续音上的调式句子","label_en":"A modal line over a drone","hint":"听长音如何不解决，四度跳进把空间撑开","hint_en":"Hear the long notes refuse to resolve, while fourths open the space"}
 ```
+
+## 延伸核对
+
+《迷幻摇滚》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:timbre]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:hammond-organ]]。条目附带的 3 条曲库参照（groove-000476、groove-000510、groove-000672）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Psychedelic does not mean drugs, nor a pile of effects. Many records remain tigh
 ```audiolab
 {"type":"instrument","gm":"Drawbar Organ","synth":"blown","phrase":["E3","B3","E4","F#4","G4","F#4","E4","B3"],"label":"A modal line over a drone","hint":"Hear the long notes refuse to resolve while fourths open the space"}
 ```
+
+## Verification notes
+
+For Psychedelic Rock, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:timbre]]; timbre references include [[instrument:electric-guitar]], [[instrument:hammond-organ]]. The 3 catalogue references (groove-000476, groove-000510, groove-000672) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

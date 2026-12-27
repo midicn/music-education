@@ -16,7 +16,8 @@ links:
   - "[[glossary:aria]]"
 sources:
   - 通谱体的定义、与分节歌的对照及歌曲用法，参 The New Grove Dictionary of Music and Musicians, "Through-composed"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Through-Composed · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

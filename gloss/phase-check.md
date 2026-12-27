@@ -17,7 +17,8 @@ links:
   - "[[glossary:headphone-mix]]"
 sources:
   - 多麦克风相位与单声道校验，参 Huber & Runstein, Modern Recording Techniques 与 Bobby Owsinski, The Mixing Engineer's Handbook
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Phase%20Check · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -16,7 +16,8 @@ links:
   - "[[glossary:octave]]"
 sources:
   - ossia 小谱表的用途与写法，参 The New Grove Dictionary of Music and Musicians, "Ossia"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ossia · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

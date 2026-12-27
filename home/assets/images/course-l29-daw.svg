@@ -1,0 +1,20 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="DAW 多轨工程：音轨 MIDI 轨总线与基本编辑">
+<text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#374151">DAW：录音+编辑+混音一体工作室</text>
+<text x="60" y="58" font-size="14" font-weight="700" fill="#374151">工程结构：多轨分层（每层独立处理再合成）</text>
+<rect x="60" y="70" width="420" height="30" rx="6" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="2"/>
+<text x="80" y="90" font-size="12" font-weight="700" fill="#1F2937">音轨：主唱（音频）</text>
+<rect x="60" y="106" width="420" height="30" rx="6" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="2"/>
+<text x="80" y="126" font-size="12" font-weight="700" fill="#1F2937">音轨：鼓 / 贝斯（音频）</text>
+<rect x="60" y="142" width="420" height="30" rx="6" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="80" y="162" font-size="12" font-weight="700" fill="#1F2937">MIDI 轨：和声垫（音符数据 → 虚拟乐器）</text>
+<rect x="60" y="178" width="420" height="30" rx="6" fill="#FFF3D6" stroke="#FFD166" stroke-width="2"/>
+<text x="80" y="198" font-size="12" font-weight="700" fill="#1F2937">总线 bus：多轨汇一路处理 → 混音输出</text>
+<text x="520" y="90" font-size="13" font-weight="700" fill="#374151">基本编辑（90% 操作）</text>
+<text x="520" y="114" font-size="12" fill="#6B7280">切割 · 移动 · 复制/删除</text>
+<text x="520" y="134" font-size="12" fill="#6B7280">音量 · 声像（每轨电平与左右）</text>
+<text x="520" y="168" font-size="13" font-weight="700" fill="#374151">常见 DAW</text>
+<text x="520" y="192" font-size="12" fill="#6B7280">Ableton Live / FL（电子）</text>
+<text x="520" y="212" font-size="12" fill="#6B7280">Logic（作曲）· Pro Tools（录音）</text>
+<text x="380" y="250" text-anchor="middle" font-size="13" fill="#6B7280">听成品想"它是怎么搭的"：几轨？主唱/和声/鼓/贝斯怎么分层？→ 培养制作耳朵</text>
+<text x="380" y="276" text-anchor="middle" font-size="12" fill="#6B7280">误区：追软件不换（精通一个比换五个强）· 工程不整理 · 编辑过度（音乐是流动不是拼接）</text>
+</svg>

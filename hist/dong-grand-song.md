@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Dong%20Grand%20Song · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["A3","C4","E4","D4","C4","A3","G3","A3"],"label":"侗族大歌的高低两声部（合唱近似）","label_en":"High and low parts of a Dong grand song (choir approximation)","hint":"听持续低音与上方旋律的错开，再想歌头怎样领入。合成合唱是齐整的，给不出两声部自由交错与侗语咬字。","hint_en":"Hear the sustained lower note against the moving upper line, then imagine the lead singer entering. A synth choir is even; it cannot give the free interlocking or the Dong words."}
 ```
+
+## 延伸核对
+
+《侗族大歌》延伸对照围绕[[glossary:mode]]、[[glossary:scale]]、[[glossary:ornaments]]展开。条目附带的 3 条曲库参照（essen-000279、essen-000493、essen-000232）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Grand song is often read as simply loud singing, or taken for monophonic folk so
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["A3","C4","E4","D4","C4","A3","G3","A3"],"label":"High and low parts of a Dong grand song (choir approximation)","label_en":"High and low parts of a Dong grand song (choir approximation)","hint":"Hear the sustained lower note against the moving upper line, then imagine the lead singer entering. A synth choir is even; it cannot give the free interlocking or the Dong words.","hint_en":"Hear the sustained lower note against the moving upper line, then imagine the lead singer entering. A synth choir is even; it cannot give the free interlocking or the Dong words."}
 ```
+
+## Verification notes
+
+For Dong Grand Song, further reading centres on [[glossary:mode]], [[glossary:scale]], [[glossary:ornaments]]. The 3 catalogue references (essen-000279, essen-000493, essen-000232) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

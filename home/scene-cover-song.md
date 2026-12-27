@@ -13,7 +13,8 @@ alias: [翻唱, 翻唱一首歌, cover song]
 order: 4
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
-updated: 2026-10-31
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Covering%20a%20Song · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -42,7 +43,16 @@ updated: 2026-10-31
 - 单声道检查不塌陷，人声与伴奏无相位抵消。
 - 响度约 −14 LUFS，真峰值不高于 −1 dBTP。
 - 发布页标注原作者、词曲信息与许可类型，能一句话说清这一版改了什么。
-:::
+
+## 衔接系统课程
+
+要把「翻唱一首歌」这件事真正做成，建议顺着下面的课程把“翻唱要清的权、要改的编曲和不能照抄的响度”背后的基础补齐；每课都有讲解、图示、练习与验收。
+
+- [第 7 课 · 音程深化：和弦](../course/course-l07-chords/)
+- [第 30 课 · 混音概念](../course/course-l30-mixing/)
+- [第 32 课 · 毕业项目](../course/course-l32-capstone/)
+
+
 
 ::: en
 A cover is not a re-recording of the original. **You are delivering your version**, and legally you must separate two things: the song belongs to someone else, this recording belongs to you.
@@ -70,4 +80,13 @@ A releasable recording — vocal, backing, mix — plus notes naming the writers
 - A mono check does not collapse, and vocal and backing do not cancel each other.
 - Loudness around −14 LUFS with true peak no higher than −1 dBTP.
 - The release page credits writers and licence type, and one sentence says what this version changed.
-:::
+
+## Where this connects in the course
+
+To build the foundations behind “Covering a Song”, work through the matching lessons below in order; each includes explanations, diagrams, practice and acceptance checks — focus: The rights to clear, the arrangement to change and the loudness not to copy
+
+- [Lesson 7 · Intervals Deeper: Chords](../course/course-l07-chords/)
+- [Lesson 30 · Mixing Concepts](../course/course-l30-mixing/)
+- [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
+
+

@@ -32,8 +32,9 @@ sources:
  - **Sly Stone：鼓机第一次上冠军榜** —— 「Maestro Rhythm King MRK-2 被 Sly Stone 著名使用——1971 年经典 There's a Riot Goin' On——包含冠军单曲 Family Affair——第一首带鼓机音轨的冠军单曲」；「**它仍是类似节拍器的设备，被限制在 Fox Trot 与 Samba 等老派 pattern 里**」—— **「Sly Stone 能从 Rhythm King 里榨出那么多创造力」——工具的限制从来拦不住人**
  - **发明人互评（两大宗师的耳朵）** —— **J.J. Cale 对 Rhythm Ace**：「**An old Japanese drum box that went bomp-chink, bomp-chink.（一台老日本鼓盒，砰-叮、砰-叮）**」； **Roger Linn 对 TR-808**：「**It sounded like crickets.（听起来像蟋蟀）**」—— **对照 808 条（LinnDrum 立场「录来的真实」）**：**发明人互评都是「贬」——但两个「贬」都被舞池翻案**
  - **一句话总结** —— 「**Human creativity often thrives on technological flaws.**（人的创造力常在技术缺陷上繁荣）」——**六步长路的总纲**：**Rhythmicon 的「失败」· Sideman 的「土气」· Rhythm King 的「限制」· 808 的「假」——每一步的缺陷都是下一步的燃料**
- - 「节奏机属**电鸣**（Electrophone · 预置/可编程节奏发生器）」依 Hornbostel–Sachs 分类
-updated: 2026-10-15
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「节奏机属**电鸣**（Electrophone · 预置/可编程节奏发生器）」依 Hornbostel–Sachs 分类
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20rhythm%20machine%2C%20evolved · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

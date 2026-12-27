@@ -16,10 +16,15 @@ links:
   - "[[glossary:tone-poem]]"
 sources:
   - 序曲从法国歌剧序曲到音乐会序曲的演变，参 The New Grove Dictionary of Music and Musicians, "Overture"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Overture · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+**30 秒版：** 歌剧或戏剧开演前的器乐，也能独立成篇。
+
+**常见误解：** 序曲不等于歌剧专属：序曲可以是歌剧、戏剧的开场，也可以是独立演奏的音乐会序曲。
+
 **序曲（overture）** 是歌剧、戏剧或芭蕾开演前演奏的器乐，作用是把观众带进剧场、预告音乐素材。十七世纪法国歌剧的序曲分慢—快—慢三段，后来意大利序曲改为快—慢—快，成为交响曲的前身之一。
 
 十九世纪，序曲脱离舞台独立：贝多芬《莱奥诺拉》、门德尔松《仲夏夜之梦》与柏辽兹的戏剧序曲可在音乐会单独演出。单乐章、带标题的音乐会序曲，又直接通向交响诗。
@@ -28,6 +33,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** The instrumental opening to an opera or play — which can also stand alone.
+
+**Common confusion:** An overture is not exclusive to opera: it can open an opera or play, or stand alone as a concert overture.
+
 **An overture** is the instrumental music played before an opera, play or ballet, drawing the audience into the theatre and previewing musical material. The seventeenth-century French overture fell into slow-fast-slow sections; the Italian overture later became fast-slow-fast and helped shape the symphony.
 
 In the nineteenth century the overture left the stage: Beethoven's Leonora, Mendelssohn's A Midsummer Night's Dream and Berlioz's dramatic overtures could be played in concert on their own. The one-movement, titled concert overture leads directly toward the symphonic poem.

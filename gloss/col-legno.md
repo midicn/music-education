@@ -17,7 +17,8 @@ links:
   - "[[glossary:tremolo]]"
 sources:
   - col legno 的两种奏法与音色，参 The New Grove Dictionary of Music and Musicians, "Col legno"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Col%20legno · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

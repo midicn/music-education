@@ -17,7 +17,8 @@ links:
   - "[[glossary:non-chord-tone]]"
 sources:
   - 挂留音的准备—挂留—解决三阶段，参 The New Grove Dictionary of Music and Musicians, "Suspension"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Preparation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

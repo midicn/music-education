@@ -30,10 +30,11 @@ sources:
   - 「音域由大字组 C 到小字三组 d，共四个八度加一个大二度」依中央音乐学院试用教材 —— 即 C2–D6
   - 「正调定弦一至七弦为 C · D · F · G · A · c · d」依通行资料 —— 即 C2 · D2 · F2 · G2 · A2 · C3 · D3
   - 「散音七个 · 泛音九十一个 · 按音一百四十七个（各家统计口径略有出入）；同一音高可在不同弦、不同徽位用三种方法奏出」依通行资料
-  - 「徽位即弦的等分点（七徽为 1/2、五徽为 1/3、四徽为 1/4 …），轻触等分点即得泛音」依声学通识与古琴徽位定义
+  - https://www.acs.psu.edu/drussell/Demos.html · 「徽位即弦的等分点（七徽为 1/2、五徽为 1/3、四徽为 1/4 …），轻触等分点即得泛音」依声学通识与古琴徽位定义
   - 「初为五弦，汉代定制为七弦；减字谱为中唐曹柔所创，只记指法弦徽、不记节奏」依乐器史
   - 「古琴属于八音中的**丝**（以蚕丝为弦）；二十世纪中期起多用钢丝尼龙弦」依通行资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Guqin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -241,6 +242,16 @@ updated: 2026-09-26
 - "八音说古琴是丝，所以只能用丝弦。" 八音按材料分类，描述的是它诞生时的材料。
   今天多用钢丝尼龙弦 —— 归属成了沿用的名义，这不影响八音作为一个体系的历史价值。
 - "古琴只能独奏。" 有琴歌（自弹自唱）传统，也常与箫合奏；独奏只是最常见的形式。
+
+## 练习与入门
+
+想上手古琴，顺序和大多数乐器相反——先把耳朵和姿势立住，再谈手指。
+
+1. **先练三籁的分辨，再练弹。** 古琴一件乐器有三种声音（散·按·泛），入门第一件事不是弹出曲子，而是能闭眼听出"这一下是空弦、是按弦、还是泛音"。分辨不出三籁，弹出来的也只是噪音。
+2. **坐姿与手型是地基。** 琴横置于桌上、身体居中，右手放松拨弦（义甲或指肉向内向下），左手按弦时指尖立起、用指腹而非指甲。手型错了，后面所有技法都会被带偏。
+3. **从散音与七徽泛音起步。** 七条空弦（正调 C2·D2·F2·G2·A2·C3·D3）先弹熟，再练轻触七徽（1/2 处）取泛音——这是最容易成功的泛音，能帮你建立"轻触即得清音"的手感。
+4. **常见误区**：① 把古琴当古筝弹（找柱、用力扫）——古琴无柱、音量小，发力方式完全不同；② 左手按得太死——按音要能滑动（走音·吟猱），死死按住就丢了古琴最有味道的部分；③ 一上来就追快曲——琴曲节拍偏慢，慢练线条比赶速度重要得多。
+5. **自测标准**：能在同一根弦上分别奏出散音、按音、泛音三种声音并听出差别；能用七徽泛音稳定取得清亮音；弹一段慢速散音组合时手腕手臂是松的。达到这三条，就可以开始接触简单的减字谱小曲了。
 
 ## 下一步
 
@@ -467,6 +478,29 @@ asks "what vibrates"** — the same objects, two entirely different maps.
   diminish the historical value of the system.
 - "The guqin is solo only." There is a qinge tradition of singing while playing, and it often plays with
   the xiao; solo is merely the most common setting.
+
+## Practice and getting started
+
+To take up the guqin, the order is the reverse of most instruments — settle the ear and the posture first,
+then talk about the fingers.
+
+1. **Learn to tell the three colours before you learn to play.** One instrument has three sounds (open,
+   stopped, harmonic); the first task is not a tune but closing your eyes and hearing "that was an open
+   string, a stopped note, or a harmonic". Without the three colours you are only making noise.
+2. **Posture and hand shape are the foundation.** The qin lies flat on a table with the body centred; the
+   right hand plucks loosely (nail or flesh, inward and downward), the left hand rises on its fingertips and
+   presses with the pad rather than the nail. Get the shape wrong and every later technique goes astray.
+3. **Start from open strings and the seventh-stud harmonic.** Learn the seven open strings first (standard
+   tuning C2·D2·F2·G2·A2·C3·D3), then lightly touch the seventh stud (the 1/2 point) for a harmonic — the
+   easiest harmonic to land, and it builds the feel of "touch lightly, get a clear tone".
+4. **Common pitfalls**: (1) playing it like a guzheng — hunting for bridges and strumming hard; the guqin has
+   no bridges and a small voice, so the attack is entirely different; (2) pressing the left hand too hard —
+   stopped notes must be able to slide (zouyin, yinrou), and pressing dead loses the most flavoursome part
+   of the guqin; (3) chasing fast pieces too soon — guqin music moves slowly, and slow lines matter far more
+   than speed.
+5. **Self-check**: on one string you can sound open, stopped and harmonic and hear the difference; you can
+   take a clean, bright tone from the seventh-stud harmonic reliably; your wrist and arm stay loose through a
+   slow run of open strings. Meet these three and you are ready for simple jianzipu pieces.
 
 ## Next
 

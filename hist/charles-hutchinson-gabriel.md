@@ -22,10 +22,20 @@ instances:
 sources:
   - 加布里埃尔生平、编集与福音诗歌作品，参 The New Grove Dictionary of Music and Musicians, "Gabriel, Charles Hutchinson"
   - 二十世纪初美国福音诗歌与唱诗班运动，参通行美国宗教音乐研究；实例为管风琴改编，说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Charles%20H.%20Gabriel · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 生平一笔 | 查尔斯·哈钦森·加布里埃尔（1856–1932）生于爱荷华州威尔顿，基本靠自学，年轻时在各地教唱歌、在教会弹管风琴，后来到芝加哥定居，为多家出版社编赞美诗集，也大量写曲。 |
+| 他生活的城市 | 二十世纪初的美国福音诗歌，已经从布道会走进唱诗班、主日学与家庭。 |
+| 听什么 | 先听主歌与副歌的性格差。 |
+| 代表作品 | - 歌曲：《His Eye Is on the Sparrow》《In Lovingkindness Jesus Came》《Brighten the Corner Where You Are》《Since Jesus … |
+
 ## 生平一笔
 
 **查尔斯·哈钦森·加布里埃尔**（1856–1932）生于爱荷华州威尔顿，基本靠自学，年轻时在各地教唱歌、在教会弹管风琴，后来到芝加哥定居，为多家出版社编赞美诗集，也大量写曲。他长期在教会唱诗班任指挥，熟悉现场需要什么。《His Eye Is on the Sparrow》（1905）、《In Lovingkindness Jesus Came》（1905）、《Brighten the Corner Where You Are》（1913）与《Since Jesus Came into My Heart》（1914）让他成为那个时代最常被唱到的福音诗歌作者之一。
@@ -51,9 +61,22 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["E4","E4","G4","A4","G4","E4","D4"],"label":"Verse turns into a refrain","label_en":"Verse turns into a refrain","hint":"Organ stands in. The verse walks; the refrain lifts.","hint_en":"Organ stands in. The verse walks; the refrain lifts."}
 ```
+
+## 延伸核对
+
+《查尔斯·加布里埃尔》时间坐标落在[[period:modern]]；音色参照可对照[[instrument:organ]]、[[instrument:voice]]。条目附带的 3 条曲库参照（cyberhymnal-000274、cyberhymnal-000183、cyberhymnal-001791）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| A life in brief | Charles Hutchinson Gabriel (1856–1932) was born in Wilton, Iowa, and was largely self-taught. |
+| The city he worked in | By the early twentieth century the American gospel song had moved from the revival meeting into choirs, Sunday schools and homes. |
+| What to hear | Hear first the difference in character between verse and refrain. |
+| Key works | - Songs: His Eye Is on the Sparrow, In Lovingkindness Jesus Came, Brighten the Corner Where You Are, Since Jesus Came into My Heart - Editions: several Sunday-school and gospel hymnals -… |
+
 ## A life in brief
 
 **Charles Hutchinson Gabriel** (1856–1932) was born in Wilton, Iowa, and was largely self-taught. As a young man he taught singing schools and played organ in churches, then settled in Chicago, where he edited hymnals for several publishers and wrote a great deal of music. His Eye Is on the Sparrow (1905), In Lovingkindness Jesus Came (1905), Brighten the Corner Where You Are (1913) and Since Jesus Came into My Heart (1914) made him one of the most sung gospel-song writers of his era.
@@ -79,4 +102,10 @@ Gabriel's songs reached twentieth-century American ears through songbooks, choir
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["E4","E4","G4","A4","G4","E4","D4"],"label":"Verse turns into a refrain","label_en":"Verse turns into a refrain","hint":"Organ stands in. The verse walks; the refrain lifts.","hint_en":"Organ stands in. The verse walks; the refrain lifts."}
 ```
+
+## Verification notes
+
+For Charles H. Gabriel, its time coordinate is [[period:modern]]; timbre references include [[instrument:organ]], [[instrument:voice]]. The 3 catalogue references (cyberhymnal-000274, cyberhymnal-000183, cyberhymnal-001791) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

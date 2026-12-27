@@ -11,7 +11,10 @@ tags: [能力, 乐器]
 tags_en: [level, instrument]
 alias: [会一点乐器, 学过琴, 半途, play a little]
 order: 2
-updated: 2026-10-30
+sources:
+  - 本页为路径导航，链接目标为已发布条目（2026-12-01 核对）
+  - "https://en.wikipedia.org/wiki/Special:Search?search=You%20Play%20a%20Little · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -38,6 +41,16 @@ updated: 2026-10-30
 - 拿到新谱，先读节奏再读音，不靠听录音找位置。
 - 能听出一段旋律里的大跳落在哪一句。
 - 两周内把一首曲子弹到不断、能停、能重来。
+
+## 学完能做什么
+
+- 拿到新谱先读节奏再读音高，不依赖录音找音；能听出大跳落在哪个乐句。
+- 两周内完整弹下一首曲子，并能在任意位置停住、重新接上。
+- 把曲目里的和弦、调性与曲式讲清楚，手上的声音和耳朵里的判断对得上。
+
+## 预计课时与课程入口
+
+大约 6–8 周，每周 3–4 小时。先过[课程总目录](../course/course-index/)第 1–6 课补读谱，再用第 7–13 课把曲目里的和弦、调性与听辨接上；选琴问题查[按目标选乐器](../start/goal-instrument/)。
 :::
 
 ::: en
@@ -64,4 +77,14 @@ Secondary dominants and augmented sixths, orchestration, mixing and mastering, A
 - With a new score you read rhythm first, then pitch, without hunting for the recording.
 - You can hear which phrase a large leap lands in.
 - Within two weeks a piece plays through without stopping, and you can stop and restart it at will.
+
+## What you can do afterwards
+
+- Read rhythm before pitch in a new score, without hunting for a recording; hear which phrase a large leap lands in.
+- Play a piece through within two weeks, and stop or restart at any point on demand.
+- Explain the chords, key and form of your pieces so that what your hands play matches what your ears judge.
+
+## Estimated time and course entry
+
+About 6–8 weeks at 3–4 hours a week. Use lessons 1–6 in the [course catalogue](../course/course-index/) for reading, then lessons 7–13 to connect chords, key and ear training; for choosing an instrument see [goal: instrument](../start/goal-instrument/).
 :::

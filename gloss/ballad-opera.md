@@ -16,7 +16,8 @@ links:
   - "[[glossary:operetta]]"
 sources:
   - 谣曲歌剧的《乞丐歌剧》开端、借曲填词与政治讽刺，参 The New Grove Dictionary of Music and Musicians, "Ballad opera"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ballad%20Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

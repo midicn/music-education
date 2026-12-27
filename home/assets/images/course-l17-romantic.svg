@@ -1,0 +1,18 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="浪漫主义：情感扩张、标题音乐、民族色彩">
+<text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#374151">浪漫主义（1820-1900）：情感为中心</text>
+<text x="60" y="60" font-size="14" font-weight="700" fill="#374151">贝多芬转折：古典均衡 → 情感扩张</text>
+<path d="M60 110 L 200 110" stroke="#7CC6FF" stroke-width="2"/>
+<text x="130" y="100" text-anchor="middle" font-size="11" fill="#6B7280">早期守古典</text>
+<path d="M200 110 C 260 110, 300 60, 380 55" stroke="#FF7B9C" stroke-width="3" fill="none"/>
+<text x="300" y="80" text-anchor="middle" font-size="11" fill="#6B7280">中期破格</text>
+<text x="400" y="60" font-size="12" fill="#6B7280">更强对比 · 更长展开 · 更强烈情感</text>
+<text x="400" y="80" font-size="12" fill="#6B7280">《英雄》《命运》：交响曲从宫廷娱乐变精神宣言</text>
+<text x="60" y="126" font-size="14" font-weight="700" fill="#374151">标题音乐：音乐讲非音乐的故事</text>
+<rect x="60" y="138" width="300" height="36" rx="8" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="2"/>
+<text x="210" y="161" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">李斯特交响诗 · 柏辽兹《幻想交响曲》</text>
+<rect x="380" y="138" width="300" height="36" rx="8" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="530" y="161" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">固定乐思讲爱情幻想 · 音乐走向叙事</text>
+<text x="60" y="204" font-size="14" font-weight="700" fill="#374151">民族色彩：民歌音调 + 古典织体</text>
+<text x="60" y="228" font-size="12" fill="#6B7280">斯美塔那/德沃夏克（捷克）· 格里格（挪威）· 柴可夫斯基（俄国）</text>
+<text x="60" y="262" font-size="13" font-weight="700" fill="#374151">听浪漫抓三点：情感对比强 · 和声色彩丰富 · 体裁个人化</text>
+</svg>

@@ -21,7 +21,8 @@ instances:
 sources:
   - 采样相关权利结构的通识介绍与实务方向，不引用具体案例判决，不构成法律意见
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sampling%20and%20Transformation%20%E2%80%94%20Moving%20Sound%20Itself · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

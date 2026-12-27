@@ -21,11 +21,21 @@ instances:
 sources:
   - Grove Music Online, entry "Lully, Jean-Baptiste".
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Overture".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Lully%20and%20the%20French%20Overture · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 序曲原本只是让观众坐下、让演员准备好的过场，吕利把它变成了法国歌剧最容易被记住的部分。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1670年，巴黎与尚博尔。 |
+| 发生了什么 | 吕利生于佛罗伦萨，少年时到法国，1661年入籍。 |
+| 改变了什么 | 序曲从戏前的过场变成可以独立传播的曲式。 |
+| 听这个转折 | 先听《贵人迷》的序曲，附点节奏让每个音像被拉长又突然松手。 |
 
 ## 时间与地点
 
@@ -50,10 +60,23 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["G3","G3","D4","D4","G4","F#4","G4","A4","B4","C5","D5","B4","G4"],"label":"附点节奏的法国序曲","label_en":"A French overture in dotted rhythm","hint":"听长音之后短促的接音，再想它怎样让一支乐队听起来像在列队","hint_en":"Hear the long notes answered by short ones, then how it makes a band sound like a procession"}
 ```
+
+## 延伸核对
+
+《吕利的法国序曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:overture]]展开。条目附带的 3 条曲库参照（pdmx-001051、mutopia-001150、pdmx-002314）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 An overture once existed to seat the audience and prepare the stage. Lully made it the most memorable part of French opera.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Paris and Chambord, 1670. |
+| What happened | Lully was born in Florence, came to France as a boy and was naturalised in 1661. |
+| What changed | The overture became a form that could travel on its own. |
+| Listen for the turn | Begin with the overture to Le Bourgeois gentilhomme, where the dotted figures stretch each note and release it sharply. |
 
 ## Time and place
 
@@ -78,4 +101,10 @@ This turn belongs to [[period:baroque]] and connects 吕利, [[glossary:overture
 ```audiolab
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["G3", "G3", "D4", "D4", "G4", "F#4", "G4", "A4", "B4", "C5", "D5", "B4", "G4"], "label": "A French overture in dotted rhythm", "label_en": "A French overture in dotted rhythm", "hint": "听长音之后短促的接音，再想它怎样让一支乐队听起来像在列队", "hint_en": "Hear the long notes answered by short ones, then how it makes a band sound like a procession"}
 ```
+
+## Verification notes
+
+For Lully and the French Overture, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:overture]]. The 3 catalogue references (pdmx-001051, mutopia-001150, pdmx-002314) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

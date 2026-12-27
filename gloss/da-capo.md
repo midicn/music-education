@@ -17,7 +17,8 @@ links:
   - "[[glossary:suite]]"
 sources:
   - da capo 及其 al fine / al coda 变体，参 The New Grove Dictionary of Music and Musicians, "Da capo"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Da%20Capo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

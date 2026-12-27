@@ -18,7 +18,8 @@ instances:
 sources:
   - 这一条为调式对比练习的说明；调式结构依据通用乐理记法（以自然大调音阶为骨架换主音）
   - 实例均标注来源与许可档位，可在线试听；练习用的合成音由浏览器实时生成，非录音
-updated: 2026-10-03
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Modes%20%E2%80%94%20One%20Frame%2C%20Seven%20Home%20Bases · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

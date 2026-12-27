@@ -18,7 +18,8 @@ instances:
 sources:
   - 这一条为五度圈交互演示的说明；五度圈关系依据通用乐理记法
   - 实例均标注来源与许可档位，可在线试听
-updated: 2026-10-03
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Circle%20of%20Fifths%20%E2%80%94%20A%20Map%20of%20Twelve%20Keys · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

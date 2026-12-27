@@ -17,7 +17,8 @@ links:
   - "[[glossary:ornaments]]"
 sources:
   - 波音的两种方向与记谱，参 The New Grove Dictionary of Music and Musicians, "Mordent"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mordent · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

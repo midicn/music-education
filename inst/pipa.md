@@ -27,7 +27,7 @@ instances:
   - chinafolk-005788 | 《昭君》 —— 与琵琶名曲《昭君出塞》**同一题材**（**C3 · 仅限学习研究**）
 sources:
   - 形制依通行乐器资料：梨形音箱 · 曲项琴头 · 四弦 · 六相二十四品；现代常用**六相二十四品或二十五品**，也有一相三十品等形制
-  - 「琵琶属**弦鸣**乐器（拨弦）」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「琵琶属**弦鸣**乐器（拨弦）」依 Hornbostel–Sachs 分类
   - 「常用定弦由缠弦到子弦为 A · d · e · a」依通行资料 —— 即 A2 · D3 · E3 · A3
   - 「六相二十四品的音域为 A–e³」依通行资料 —— 即 A2–E6，近四个八度
   - 「传统四相十二品（或十三品）在第七品与第十一品产生**中立音**（偏高的 4 与偏高的 7），因此传统琵琶**只能演奏 D 调乐曲、不能自由转调**」依琵琶形制改良研究
@@ -35,7 +35,8 @@ sources:
   - 「早期琵琶横抱、以拨子演奏；后丝弦取代动物皮弦，弦更柔软而有弹性，使**指弹**成为可能，并催生了轮指等琵琶特有技法」依琵琶形制改良研究
   - 「『琵』『琶』二字依《释名》为两种弹法（推手前曰琵、引手却曰琶），汉唐时『琵琶』是一类抱弹乐器的通称」依通行文献
   - 「琵琶属于八音中的**丝**」依通行资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pipa · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -257,6 +258,16 @@ updated: 2026-09-26
    让一件"颗粒性"乐器获得长线条的能力。
 - "八音说它是丝，所以钢丝弦不对。" 与[[instrument:guqin|古琴]]、[[instrument:erhu|二胡]]同一个道理：
    八音描述的是它诞生时的材料。
+
+## 练习与入门
+
+琵琶是「右手技法极丰富」的弹拨乐器，入门难点在右手分工细（弹挑勾抹剔滚轮摇）与左手吟揉推拉，义甲佩戴是前提。
+
+1. **戴好义甲、坐正姿势。** 现代琵琶用义甲（假甲）缠在右手大食中指、左手用真甲或指肉。琴竖抱于两腿之间，左手自由在琴身上移动。义甲角度与缠法影响音色，初学要缠牢。
+2. **右手基本指法先行。** 弹、挑、勾、抹是骨架，先把单音弹匀、颗粒清楚（琵琶颗粒感极强是它的标志）。轮指（五指依次弹同一弦把点变成线）是招牌技法，要在单音稳了才练。
+3. **左手吟揉推拉做韵味。** 有品不等于不能滑——左手可以推弦改变张力做滑音，吟、揉、推、挽润饰曲调。初学先练「推」：按住某品轻推琴弦使音升高，找到音高落点。
+4. **常见误区**：① 用吉他或尤克里里的方式弹琵琶——琵琶右手分工细得多，不能套用；② 轮指求快不求匀——轮指讲究五指均匀，快而不匀反而乱；③ 忽视义甲——义甲松了或角度不对，音色会发木且伤指。
+5. **自测标准**：义甲佩戴牢固、手型正确；右手弹挑勾抹均匀颗粒清楚；左手能推弦做可控滑音。达到这三条，就可以练简单文套曲（如《夕阳箫鼓》前半）了。
 
 ## 下一步
 
@@ -492,6 +503,30 @@ language (lunzhi: points become lines) → and back to material (steel strings, 
   the ability to sustain.
 - "The bayin says silk, so steel strings are wrong." As with the [[instrument:guqin|guqin]] and
   [[instrument:erhu|erhu]]: the bayin describes the material of its own time.
+
+## Practice and getting started
+
+The pipa is a plucked instrument with "extremely rich right-hand technique"; the beginner's difficulty is the
+fine right-hand division (tan, tiao, gou, mo, ti, gun, lun, yao) and the left-hand yin, rou, tui and wan, with
+fitting the picks as a precondition.
+
+1. **Fit the picks and sit square.** The modern pipa uses false picks taped to the right thumb, index and
+   middle, with the left hand using real nails or flesh. The instrument is held upright between the thighs and
+   the left hand moves freely along the body. The pick angle and winding affect the tone, so wind them firmly
+   at first.
+2. **Basic right-hand strokes first.** Tan, tiao, gou and mo are the frame; even out single notes with a clear
+   attack (the pipa's strong graininess is its signature). Lun zhi (five fingers striking one string in turn
+   to turn dots into a line) is the signature technique, and waits until single notes are steady.
+3. **Left-hand yin, rou, tui and wan for flavour.** Fretted does not mean no sliding — the left hand can push
+   the string to change tension for slides, and yin, rou, tui and wan ornament the tune. Start with the push:
+   hold a fret and press the string lightly to raise the pitch, finding the landing note.
+4. **Common pitfalls**: (1) playing the pipa like a guitar or ukulele — the right-hand division is far finer
+   and cannot be copied over; (2) rushing lun zhi for speed over evenness — lun wants five even fingers, and
+   fast-but-uneven is messy; (3) ignoring the picks — loose picks or a wrong angle turn the tone woody and hurt
+   the fingers.
+5. **Self-check**: picks fitted firmly with correct hand shape; even tan, tiao, gou and mo with a clear
+   attack; a controllable slide from pushing the string. Meet these three and you can play the first half of a
+   simple wen suite (such as *Xiangyang Xiaogu*).
 
 ## Next
 

@@ -31,10 +31,11 @@ instances:
 sources:
   - https://www.yamaha.com/en/musical_instrument_guide/acoustic_guitar/
   - 琴体尺寸取通行制琴数据：琴体长 508 毫米（Dreadnought 体型）、上腰宽 300、腰宽 273、下腰宽 400 毫米，弦长 645 毫米
-  - 定弦 E–A–D–G–B–E 与「记谱比实音高一个八度」属通行乐器学常识
+  - https://www.oxfordmusiconline.com/grovemusic · 定弦 E–A–D–G–B–E 与「记谱比实音高一个八度」属通行乐器学常识
   - X 形音梁为钢弦吉他常用结构（19 世纪中叶起由 C. F. Martin 体系确立），扇形音梁为尼龙弦常用结构，依通行制琴史与工艺叙述
   - ⚠️ 库内没有标题或作曲家可确认指向「民谣吉他」的曲目 —— 本条给出的 5 首是**吉他族**曲目（同族可对照），音色由试听件负责
-updated: 2026-11-03
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Acoustic%20Guitar · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -276,6 +277,16 @@ updated: 2026-11-03
   记谱比实音高一个八度。看音域图的两行就清楚。
 - "弦断了随便换一根就行。" → 钢弦有规格（粗细、材质、缠法），
   混用会让张力失衡，面板受力不均。整套换是常规做法。
+
+## 练习与入门
+
+民谣吉他（钢弦）是弹唱入门最普遍的乐器，右手拨片扫弦是核心，左手大横按是第一道坎。
+
+1. **右手拨片扫弦先行。** 拨片扫弦（strumming）是弹唱的核心技术：手腕带动、上下往复，上扫与下扫的音量比例和扫弦范围决定伴奏「形状」。初学先用空弦练手腕均匀摆动，再带到和弦上。
+2. **左手从开放和弦起步。** G-C-D-Em 几个开放和弦是弹唱的骨架，先练和弦转换的流畅度（眼睛看手型、耳朵听是否响全）。再学大横按（barre）——一根手指按住多根弦，钢弦上这是体力活，要逐步加力。
+3. **指弹与混合拨弦是进阶。** 放下拨片用拇指管低音、食中指无名指管高音是指弹（fingerstyle）；握着拨片用中指无名指补音是混合拨弦（hybrid picking，乡村与布鲁斯常用）。初学先把扫弦练稳再碰这些。
+4. **常见误区**：① 大横按用蛮力——靠拇指位置与手臂角度省力，不是手指硬压；② 扫弦只用手臂不转手腕——手腕带动才均匀灵活；③ 一上来就练指弹——扫弦是弹唱地基，指弹是另一套右手体系。
+5. **自测标准**：右手扫弦上下均匀、节奏稳；左手两三个开放和弦转换流畅；能边扫弦边唱简单旋律。达到这三条，就可以弹唱入门歌曲了。
 
 ## 下一步
 
@@ -524,6 +535,27 @@ electric instruments — and the most frequently heard instrument in 20th-centur
   instrument, notated an octave above sounding pitch.
 - "When a string breaks, replace just that one." Steel strings have specs — gauge, material,
   winding. Mixing them unbalances tension across the top. Replacing the set is standard practice.
+
+## Practice and getting started
+
+The steel-string acoustic guitar is the most common entry instrument for singing accompaniment; right-hand
+pick strumming is the core, and the left-hand barre chord is the first hurdle.
+
+1. **Right-hand pick strumming first.** Strumming is the core of singing accompaniment: the wrist drives, up
+   and down, and the ratio of upstroke to downstroke plus the range swept shapes the accompaniment. Drill an
+   even wrist swing on open strings first, then carry it to chords.
+2. **Left hand starts from open chords.** G-C-D-Em are the frame of accompaniment; drill smooth chord changes
+   first (eyes on the shapes, ears checking that all strings ring). Then learn the barre — one finger across
+   several strings, which on steel strings is a strength task, so add force gradually.
+3. **Fingerstyle and hybrid picking are advanced.** Drop the pick and let the thumb handle the bass strings
+   with index/middle/ring on the treble for fingerstyle; keep the pick and add middle/ring for hybrid picking
+   (common in country and blues). Drill strumming steady before touching these.
+4. **Common pitfalls**: (1) brute-forcing the barre — rely on thumb position and arm angle to save effort, not
+   raw finger pressure; (2) strumming with the arm only and not the wrist — the wrist drive is what stays even
+   and agile; (3) jumping to fingerstyle at once — strumming is the foundation of accompaniment, and
+   fingerstyle is a whole other right-hand system.
+5. **Self-check**: even up-and-down strumming with a steady rhythm; two or three open chords changed smoothly;
+   strumming and singing a simple melody together. Meet these three and you can accompany beginner songs.
 
 ## Next
 

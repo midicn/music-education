@@ -22,7 +22,8 @@ instances:
 sources:
   - Philip Auslander, Performing Glam Rock（University of Michigan Press, 2006），用于核对华丽摇滚的舞台与性别表演
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Glam Rock，用于交叉核对风格与年代
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Glam%20Rock · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q e e q","bpm":112,"cycles":4,"label":"集体跺步","label_en":"A crowd stomp","hint":"强拍落到地上，弱拍留给人声与拍手","hint_en":"The strong beats hit the floor; the weak ones belong to voices and claps"}
 ```
+
+## 延伸核对
+
+《华丽摇滚》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:beat]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:voice]]。条目附带的 3 条曲库参照（groove-001069、groove-000506、groove-000694）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Glam is not only costume, since the songs still return to short choruses and str
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q e e q","bpm":112,"cycles":4,"label":"A crowd stomp","hint":"The strong beats hit the floor; the weak ones belong to voices and claps"}
 ```
+
+## Verification notes
+
+For Glam Rock, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:beat]]; timbre references include [[instrument:electric-guitar]], [[instrument:voice]]. The 3 catalogue references (groove-001069, groove-000506, groove-000694) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

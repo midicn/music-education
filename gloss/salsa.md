@@ -17,7 +17,8 @@ links:
   - "[[glossary:clave]]"
 sources:
   - 萨尔萨的音乐构成与 clave 节奏，参 The New Grove Dictionary of Music and Musicians, "Salsa"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Salsa · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

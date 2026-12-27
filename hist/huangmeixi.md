@@ -23,7 +23,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 剧种与年代核对，未引用
   - 《中国戏曲音乐集成》编辑委员会编，中国戏曲音乐集成（中国 ISBN 中心）— 板式与唱腔核对，未引用
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Huangmei%20Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D4","E4","G4","A4","C5","A4","G4"],"label":"黄梅戏平词的托腔（高胡近似）","label_en":"Huangmei pingci accompaniment (gaohu approximation)","hint":"听高胡跟腔时的滑音与句尾，再想安庆方言的吐字。","hint_en":"Hear the gaohu shadow the voice with slides and phrase endings, then imagine Anqing diction."}
 ```
+
+## 延伸核对
+
+《黄梅戏》延伸对照围绕[[glossary:banqiangti]]、[[glossary:shengqiang]]展开；音色参照可对照[[instrument:erhu]]、[[instrument:bangu]]。条目附带的 4 条曲库参照（essen-000454、essen-000126、essen-000216、essen-000568）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ A common mistake is to identify Huangmei opera with the tea-picking opera of Hua
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D4","E4","G4","A4","C5","A4","G4"],"label":"Huangmei pingci accompaniment (gaohu approximation)","label_en":"Huangmei pingci accompaniment (gaohu approximation)","hint":"Hear the gaohu shadow the voice with slides and phrase endings, then imagine Anqing diction.","hint_en":"Hear the gaohu shadow the voice with slides and phrase endings, then imagine Anqing diction."}
 ```
+
+## Verification notes
+
+For Huangmei Opera, further reading centres on [[glossary:banqiangti]], [[glossary:shengqiang]]; timbre references include [[instrument:erhu]], [[instrument:bangu]]. The 4 catalogue references (essen-000454, essen-000126, essen-000216, essen-000568) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -34,8 +34,9 @@ sources:
  - **一路换人（流传史的一句话总结）** —— 「**当一群乐手放下它，下一群就捡起——穿过实验与前卫摇滚、摇滚、流行、德国摇滚、迪斯科、新浪潮、嘻哈、techno、trance 与其他流派**」；「**很少有电子乐器能像这台合成器一样，舒服地滑进乐手的音色库**」依博物馆策展人语
  - **2016 复产（30 年后）** —— 「**2016 年 Moog 宣布 Minimoog Model D 全速复产——超过 30 年后**；每月少量；**$3,749**」；「**保留原始电路板布局与通孔设计，军规精密电阻与定制重制晶体管**」；新增「**Fatar 键床（力度+触后）· 专用模拟 LFO · CV 输出（pitch/gate/velocity/aftertouch）· 基础 MIDI · mixer overload 改装**（输出自动回授进外部音频输入——**即时过驱**）」依专题类资料
  - **市场的一课（Moog 的商业判断力）** —— 「Moog 意识到模块化对普通音乐家太复杂太昂贵，**如果通过传统音乐零售商销售可能会失败**」；「与工程师 **Jim Scott · Bill Hemsath · Chad Hunt** 合作设计**压缩、便携、经济实惠且易用的合成器**；三个原型后，**1970 年夏推出 Minimoog Model D**」；「所有模块连接**出厂硬接线**、模块类型与数目固定——**大幅简化制造、极大削减成本**」；「**截止 1981 年全世界售出 13,000 台**」； **尽管大获成功，「Minimoog 也不足以治愈 Moog 的财务困境——1971 年 Bob 把公司卖给了竞争对手经销商」**（ **造出传奇与公司活下去，是两件事**）
- - 「Minimoog 属**电鸣**（Electrophone · 电子振荡 + 电压控制 · 预接线硬线合成器）」依 Hornbostel–Sachs 分类
-updated: 2026-10-04
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Minimoog 属**电鸣**（Electrophone · 电子振荡 + 电压控制 · 预接线硬线合成器）」依 Hornbostel–Sachs 分类
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Minimoog · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

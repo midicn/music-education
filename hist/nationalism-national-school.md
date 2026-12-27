@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Nationalism".
   - Benedict Anderson, Imagined Communities (Verso).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Nationalism%20and%20the%20National%20School · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ## 相关
 
 民族乐派属于[[period:romantic]]，舞曲见[[glossary:mazurka]]与[[glossary:polonaise]]，最常见的载体是[[instrument:piano]]。
+
+## 延伸核对
+
+《民族主义与民族乐派》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:mazurka]]、[[glossary:polonaise]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（atepp-001516、atepp-000367、pdmx-001888、giantmidi-008251）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Hear the steps and sighs of Chopin's polonaise, the rhythm of Grieg's Norwegian 
 ## Related
 
 The national school belongs to [[period:romantic]], its dances are [[glossary:mazurka]] and [[glossary:polonaise]], and its usual vehicle is the [[instrument:piano]].
+
+## Verification notes
+
+For Nationalism and the National School, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:mazurka]], [[glossary:polonaise]]; timbre references include [[instrument:piano]]. The 4 catalogue references (atepp-001516, atepp-000367, pdmx-001888, giantmidi-008251) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

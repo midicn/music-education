@@ -20,9 +20,10 @@ instances:
   - norbeck-003460 | 《Huayno de la roca》—— 瓦伊诺是查朗戈的核心歌舞类型；这条传统曲调给出它伴奏的节奏与句法，曲库无查朗戈录音（C1 · OPEN）
   - norbeck-003462 | 《Tema de huayno》—— 另一条瓦伊诺主题，可对照同一类旋律的短小反复结构，曲库无查朗戈录音（C1 · OPEN）
 sources:
-  - 形制、五组双弦、321.321-5 分类与 18 世纪成形说，参 Wikipedia "Charango" 与 Hornbostel–Sachs；发明地传说已标明
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 形制、五组双弦、321.321-5 分类与 18 世纪成形说，参 Wikipedia "Charango" 与 Hornbostel–Sachs；发明地传说已标明
   - 定弦 G4–C5–E5–A4–E5、第三组八度对弦与 12–14 品，参通行乐器资料；木制背板替代犰狳壳，参制琴业与动物福利讨论
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20charango · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

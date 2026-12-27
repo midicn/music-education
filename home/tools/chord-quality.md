@@ -18,7 +18,8 @@ instances:
 sources:
   - 这一条为三和弦性质对比练习的说明；和弦构成依据通用乐理记法
   - 实例均标注来源与许可档位，可在线试听；练习用的合成音由浏览器实时生成，非录音
-updated: 2026-10-03
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Three%20Chord%20Qualities%20%E2%80%94%20Major%2C%20Minor%2C%20Diminished · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

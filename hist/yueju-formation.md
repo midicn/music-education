@@ -23,7 +23,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Formation%20of%20Yue%20Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 常见误解
 
 常见误解是越剧即绍兴戏，或以为它一直由女子演出。越剧源于嵊州，曾称绍兴文戏，与绍剧不同；早期为男班，1923年女子科班兴起后才转为女子越剧。
+
+## 延伸核对
+
+《越剧的形成》延伸对照围绕[[glossary:yueju]]、[[glossary:banqiangti]]、[[glossary:shengqiang]]展开；音色参照可对照[[instrument:erhu]]。条目附带的 4 条曲库参照（essen-000160、chinafolk-004936、chinafolk-008667、chinafolk-008853）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ Start with the Jiangsu narrative song Shanbo Thinks of Yingtai, which shares the
 ## Common misunderstandings
 
 Yue Opera is often confused with Shao Opera, or assumed to have always been all-female. It began in Shengzhou, was once called Shaoxing wenxi, and differs from Shao Opera; early troupes were male, and only after the 1923 women's classes did the all-female style dominate.
+
+## Verification notes
+
+For The Formation of Yue Opera, further reading centres on [[glossary:yueju]], [[glossary:banqiangti]], [[glossary:shengqiang]]; timbre references include [[instrument:erhu]]. The 4 catalogue references (essen-000160, chinafolk-004936, chinafolk-008667, chinafolk-008853) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

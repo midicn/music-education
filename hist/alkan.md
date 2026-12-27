@@ -23,10 +23,20 @@ instances:
 sources:
   - 阿尔坎生平、巴黎音乐学院经历与作品编号，参 The New Grove Dictionary of Music and Musicians, "Alkan, Charles-Valentin"
   - 钢琴独奏交响化的写法与 Op.39 的结构，参通行阿尔坎研究；实例 why 为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Charles-Valentin%20Alkan · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 出身与师承 | 夏尔-瓦朗坦·阿尔坎（1813–1888）生于巴黎，六岁进入巴黎音乐学院，少年时代与肖邦、李斯特、乔治·桑来往密切。 |
+| 时代与位置 | 阿尔坎与肖邦、李斯特同属一代，却走了一条相反的路。 |
+| 先听什么 | 先听低音。 |
+| 作品与写法 | - 钢琴独奏，《十二首小调练习曲》Op.39、《四代人生》大奏鸣曲 Op.33 - 小品集，《素描》Op.63、《二十五首前奏曲》Op.31、《歌唱集》Op.65 - 其他，《小托卡塔》Op.75、《葬礼进行曲》Op.2… |
+
 ## 出身与师承
 
 **夏尔-瓦朗坦·阿尔坎**（1813–1888）生于巴黎，六岁进入巴黎音乐学院，少年时代与肖邦、李斯特、乔治·桑来往密切。他的本姓是 Morhange，后来改用父亲的名字 Alkan 作姓氏。1840 年代他一度退出公开演奏，此后长期靠教学与写作生活，作品几乎全部写给钢琴。
@@ -52,9 +62,22 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C2","G2","C3","E3","G3","C4","G3","E3","C3","G2"],"label":"阿尔坎的低音——一架钢琴撑起乐队","label_en":"Alkan's bass: one piano carrying an orchestra","hint":"借钢琴低音区近似，听和弦底部的重量与上方的层次。真正的 Op.39 还要求左手独立成线，这条短句只示范音区。","hint_en":"A piano's low register stands in: hear the weight at the bottom of the chord and the layers above. The real Op.39 asks the left hand to be an independent line; this short phrase only shows the register."}
 ```
+
+## 延伸核对
+
+《阿尔坎》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:etude]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-001994、giantmidi-002012、giantmidi-002009、giantmidi-002035）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Training and teachers | Charles-Valentin Alkan (1813–1888) was born in Paris and entered the Paris Conservatoire at the age of six. |
+| His place | Alkan belonged to the generation of Chopin and Liszt but took the opposite road. |
+| Where to start | Listen first for the bass. |
+| Works and craft | - Solo piano: Twelve Studies in Minor Keys Op.39; Grande Sonate "Les Quatre Âges" Op.33 - Sets: Esquisses Op.63; 25 Préludes Op.31; Chants Op.65 - Other: Toccatina Op.75; Marche funèbre… |
+
 ## Training and teachers
 
 **Charles-Valentin Alkan** (1813–1888) was born in Paris and entered the Paris Conservatoire at the age of six. As a young man he moved among Chopin, Liszt and George Sand. His family name was Morhange, and he took his father's first name, Alkan, as his own. In the 1840s he withdrew from public performance, lived largely by teaching and writing, and composed almost exclusively for the piano. The outside world heard little of him for decades.
@@ -80,4 +103,10 @@ Alkan's reputation was modest in his lifetime, and Busoni and later pianists bro
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C2","G2","C3","E3","G3","C4","G3","E3","C3","G2"],"label":"Alkan's bass: one piano carrying an orchestra","label_en":"Alkan's bass: one piano carrying an orchestra","hint":"A piano's low register stands in: hear the weight at the bottom of the chord and the layers above. The real Op.39 asks the left hand to be an independent line; this short phrase only shows the register.","hint_en":"A piano's low register stands in: hear the weight at the bottom of the chord and the layers above. The real Op.39 asks the left hand to be an independent line; this short phrase only shows the register."}
 ```
+
+## Verification notes
+
+For Charles-Valentin Alkan, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:etude]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-001994, giantmidi-002012, giantmidi-002009, giantmidi-002035) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

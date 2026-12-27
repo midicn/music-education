@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 曲目与流行地核对，未引用
   - 《中国戏曲音乐集成》编辑委员会编，中国戏曲音乐集成（中国 ISBN 中心）— 唱腔与伴奏核对，未引用
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Errentai · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-30
 ## 常见误解
 
 常见误解是把二人台当成二人转的别名，或以为它只是民歌对唱。二人台有行当、身段与完整小戏，唱的是陕晋内蒙古交界的一套曲牌；二人转在东北，唱腔与语言都不同。二人台也不等于内蒙古的漫瀚调。打坐腔只是坐唱阶段，化装演出是后来的事，两者常被混为一谈。
+
+## 延伸核对
+
+《二人台》延伸对照围绕[[glossary:qupai]]、[[glossary:banqiangti]]展开；音色参照可对照[[instrument:dizi]]。条目附带的 4 条曲库参照（chinafolk-007237、chinafolk-007332、chinafolk-007463、chinafolk-007323）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Begin with Shaanxi Zou Xikou, hearing how four-line stanzas push the story and w
 ## Common misunderstandings
 
 Errentai is often mistaken for another name for errenzhuan, or for mere antiphonal folk song. It has role types, movement and complete small plays, singing a set of tunes from the Shaanxi-Shanxi-Inner Mongolia border; errenzhuan belongs to the northeast with different tunes and speech. It is also not the Mongolian manhan diao.
+
+## Verification notes
+
+For Errentai, further reading centres on [[glossary:qupai]], [[glossary:banqiangti]]; timbre references include [[instrument:dizi]]. The 4 catalogue references (chinafolk-007237, chinafolk-007332, chinafolk-007463, chinafolk-007323) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

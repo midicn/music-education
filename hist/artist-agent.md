@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online 的 Impresario 与 Concert management 条目，用于核对经纪业务与巡演组织
   - Joseph Horowitz, Understanding Toscanini（Knopf），用于核对二十世纪经纪公司与乐团管理
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Artist%27s%20Agent · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-30
 ## 接着读
 
 这条转折属于 [[period:romantic]]，演奏风格见 [[glossary:bravura]] 与 [[glossary:rhapsody]]，明星化的起点是十九世纪的演奏家崇拜。
+
+## 延伸核对
+
+《经纪人与巡演》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:bravura]]、[[glossary:rhapsody]]展开。条目附带的 3 条曲库参照（giantmidi-004085、pdmx-000660、atepp-005662）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Begin with Liszt's Hungarian Rhapsody No. 2, the slow section striking a pose, t
 ## Read next
 
 The turn belongs to [[period:romantic]], with playing style at [[glossary:bravura]] and [[glossary:rhapsody]], and stardom beginning with the nineteenth-century cult of the virtuoso.
+
+## Verification notes
+
+For The Artist's Agent, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:bravura]], [[glossary:rhapsody]]. The 3 catalogue references (giantmidi-004085, pdmx-000660, atepp-005662) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

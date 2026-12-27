@@ -21,7 +21,8 @@ instances:
 sources:
   - 《周礼·春官》大司乐条 — 乐舞与职官记载核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Yayue%2C%20Court%20Ritual%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Tubular Bells","synth":"metal","phrase":["C4","C4","G3","A3","C4","D4","C4","A3","G3","C4"],"label":"雅乐的钟磬骨架（管钟近似）","label_en":"The bell-and-chime frame of yayue, tubular bells approximation","hint":"管钟只给金属余响；真实雅乐靠编钟编磬、笙管与排箫，一字一音，速度极慢。","hint_en":"Tubular bells give only a metal ring. Real yayue relies on bells and lithophones, sheng, guan and panpipes, one note per syllable and very slow."}
 ```
+
+## 延伸核对
+
+《雅乐》延伸对照围绕[[glossary:yayue]]展开；音色参照可对照[[instrument:bianzhong]]、[[instrument:bianqing]]。条目附带的 3 条曲库参照（chinafolk-001543、chinafolk-003730、giantmidi-003591）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ The common mistake is to take yayue for the whole of ancient Chinese music, or t
 ```audiolab
 {"type": "instrument", "gm": "Tubular Bells", "synth": "metal", "phrase": ["C4", "C4", "G3", "A3", "C4", "D4", "C4", "A3", "G3", "C4"], "label": "The bell-and-chime frame of yayue, tubular bells approximation", "label_en": "The bell-and-chime frame of yayue, tubular bells approximation", "hint": "Tubular bells give only a metal ring. Real yayue relies on bells and lithophones, sheng, guan and panpipes, one note per syllable and very slow.", "hint_en": "Tubular bells give only a metal ring. Real yayue relies on bells and lithophones, sheng, guan and panpipes, one note per syllable and very slow."}
 ```
+
+## Verification notes
+
+For Yayue, Court Ritual Music, further reading centres on [[glossary:yayue]]; timbre references include [[instrument:bianzhong]], [[instrument:bianqing]]. The 3 catalogue references (chinafolk-001543, chinafolk-003730, giantmidi-003591) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

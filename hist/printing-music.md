@@ -22,11 +22,21 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Printing and publishing of music".
   - Richard Taruskin, The Oxford History of Western Music (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Printed%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 1501年，威尼斯印刷商佩特鲁奇把九十六首法文尚松排成一本四声部歌集。音乐从此可以像书一样被复制、定价、携带和收藏。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1501年，威尼斯。 |
+| 发生了什么 | 佩特鲁奇用三次印刷分别印上谱线、音符和歌词，工序繁复但成品清晰。 |
+| 改变了什么 | 音乐从手抄本进入商品世界。 |
+| 听这个转折 | 先听若斯坎的《Mille regretz》，一首被反复印刷的尚松；再听《El grillo》的谐谑，最后听《武装的人弥撒》的复调结构。 |
 
 ## 时间与地点
 
@@ -51,10 +61,23 @@ updated: 2026-10-28
 ## 相关条目
 
 这条转折属于[[period:renaissance]]，与[[glossary:mass]]、[[glossary:motet]]和[[instrument:lute]]相连。
+
+## 延伸核对
+
+《印刷乐谱》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:mass]]、[[glossary:motet]]展开；音色参照可对照[[instrument:lute]]。条目附带的 3 条曲库参照（pdmx-002670、pdmx-000655、pdmx-002041）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 In 1501 the Venetian printer Ottaviano Petrucci set ninety-six French chansons as a four-voice songbook. Music could now be copied, priced, carried and collected like a book.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Venice, 1501. |
+| What happened | Petrucci printed staff lines, notes and text in three passes, a slow process with a clear result. |
+| What changed | Music moved from manuscript into the world of goods. |
+| Listen for the turn | Begin with Josquin's Mille regretz, a chanson reprinted again and again; then hear the joke of El grillo, and finally the polyphonic frame of the Missa l'homme armé. |
 
 ## Time and place
 
@@ -79,4 +102,10 @@ Begin with Josquin's Mille regretz, a chanson reprinted again and again; then he
 ## Related entries
 
 This turn belongs to [[period:renaissance]] and connects [[glossary:mass]], [[glossary:motet]] and [[instrument:lute]].
+
+## Verification notes
+
+For Printed Music, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:mass]], [[glossary:motet]]; timbre references include [[instrument:lute]]. The 3 catalogue references (pdmx-002670, pdmx-000655, pdmx-002041) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

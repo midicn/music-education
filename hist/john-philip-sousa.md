@@ -22,7 +22,8 @@ instances:
 sources:
   - 苏萨生平、海军陆战队乐队任期与作品目录，参 The New Grove Dictionary of Music and Musicians, "Sousa, John Philip"
   - 美国进行曲的曲式与管乐队编制，参通行管乐研究；实例为钢琴改编谱，说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=John%20Philip%20Sousa · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Brass Section","synth":"brass","phrase":["C4","C4","G4","C5","G4","E4","G4","C5"],"label":"A march trio in brass","label_en":"A march trio in brass","hint":"Brass stands in for the band. Listen for the short repeated notes that push the phrase forward.","hint_en":"Brass stands in for the band. Listen for the short repeated notes that push the phrase forward."}
 ```
+
+## 延伸核对
+
+《约翰·菲利普·苏萨》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:march]]展开；音色参照可对照[[instrument:trumpet]]。条目附带的 3 条曲库参照（mutopia-001619、mutopia-001618、mutopia-001621）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Sousa's band was one of the first popular-music touring enterprises of the twent
 ```audiolab
 {"type":"instrument","gm":"Brass Section","synth":"brass","phrase":["C4","C4","G4","C5","G4","E4","G4","C5"],"label":"A march trio in brass","label_en":"A march trio in brass","hint":"Brass stands in for the band. Listen for the short repeated notes that push the phrase forward.","hint_en":"Brass stands in for the band. Listen for the short repeated notes that push the phrase forward."}
 ```
+
+## Verification notes
+
+For John Philip Sousa, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:march]]; timbre references include [[instrument:trumpet]]. The 3 catalogue references (mutopia-001619, mutopia-001618, mutopia-001621) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

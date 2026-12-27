@@ -21,7 +21,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Guido of Arezzo".
   - Richard Taruskin, The Oxford History of Western Music (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Guido%27s%20Hand · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于[[period:medieval]]，也解释了[[glossary:clef]]与[[glossary:scale]]的来历。
+
+## 延伸核对
+
+《圭多手》时间坐标落在[[period:medieval]]；延伸对照围绕[[glossary:clef]]、[[glossary:scale]]展开。条目附带的 3 条曲库参照（pdmx-000875、pdmx-000064、pdmx-001598）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -78,4 +83,10 @@ Begin with Hildegard's monophonic chant, a single line moving within an octave. 
 ## Read next
 
 This turn belongs to [[period:medieval]] and explains the origins of [[glossary:clef]] and [[glossary:scale]].
+
+## Verification notes
+
+For Guido's Hand, its time coordinate is [[period:medieval]]; further reading centres on [[glossary:clef]], [[glossary:scale]]. The 3 catalogue references (pdmx-000875, pdmx-000064, pdmx-001598) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

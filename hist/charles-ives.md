@@ -22,7 +22,8 @@ instances:
 sources:
   - 艾夫斯生平、保险业职业与作品年表，参 The New Grove Dictionary of Music and Musicians, "Ives, Charles"
   - 《康科德奏鸣曲》的标题与文字说明，参艾夫斯《Essays Before a Sonata》；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Charles%20Ives · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","B4","F#5","D#5","A4"],"label":"A hymn buried under wrong notes","label_en":"A hymn buried under wrong notes","hint":"A piano stands in for the town band. The tune stays simple; the notes around it refuse to agree.","hint_en":"A piano stands in for the town band. The tune stays simple; the notes around it refuse to agree."}
 ```
+
+## 延伸核对
+
+《查尔斯·艾夫斯》时间坐标落在[[period:modern]]、[[period:contemporary]]；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-001834、giantmidi-001837、giantmidi-001835）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ Ives was rarely performed in his lifetime and was rediscovered only in the 1940s
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","B4","F#5","D#5","A4"],"label":"A hymn buried under wrong notes","label_en":"A hymn buried under wrong notes","hint":"A piano stands in for the town band. The tune stays simple; the notes around it refuse to agree.","hint_en":"A piano stands in for the town band. The tune stays simple; the notes around it refuse to agree."}
 ```
+
+## Verification notes
+
+For Charles Ives, its time coordinate is [[period:modern]], [[period:contemporary]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-001834, giantmidi-001837, giantmidi-001835) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

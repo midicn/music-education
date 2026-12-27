@@ -28,9 +28,10 @@ sources:
   - 结构依通行制琴资料：木质（或树脂）管身，分族成套，带**哨嘴（风道）**，指孔无键（或极少键）；中音竖笛全长约 48 厘米
   - 「竖笛为 C 调或 F 调乐器，记谱即实音，不移调」依通行配器资料
   - 「中音竖笛（F 调）音域约 F4–G6」依通行配器资料
-  - 「气流由哨嘴的固定通道导向棱边发声 —— 属边棱音，但激振方式与长笛不同」依 Hornbostel–Sachs 分类与管乐器声学
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「气流由哨嘴的固定通道导向棱边发声 —— 属边棱音，但激振方式与长笛不同」依 Hornbostel–Sachs 分类与管乐器声学
   - 「竖笛在巴洛克时期是标准独奏乐器，18 世纪后衰落，20 世纪由古乐运动与音乐教育复兴」依乐器史
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Recorder · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -209,6 +210,16 @@ updated: 2026-09-26
   指法逻辑跨型号通用，是文艺复兴与巴洛克合奏音乐的常用编制。
 - "吹得越用力越好。" 竖笛的响应太灵敏，用力过猛会直接"跳"到高泛音 ——
   控制音量靠气流的稳，不是靠气流的多。
+
+## 练习与入门
+
+竖笛是「响应灵敏、半音靠半孔」的木管，入门核心是「气息稳 + 半孔与叉指指法」，吐音是主要发音控制手段。
+
+1. **含嘴与口型。** 竖笛吹嘴是方形或椭圆形，含嘴不要太大（太大漏气）、也不要太小（音发紧）。初学先练「虚吹」：找能让竖笛响的稳定口型与气流角度。
+2. **气息稳是核心。** 竖笛响应太灵敏，用力过猛会直接「跳」到高泛音——控制音量靠气流的稳，不是靠气流的多。先练各音区（低/中/高）长音（音不抖、气不断），建立气息平稳感。
+3. **半孔与叉指指法。** 竖笛没有键系，半音主要靠「按住某个孔的一半」（半孔）；高音区的一些音靠「中间漏一个孔」（叉指），音色会略闷。初学先练基本音阶指法，再练半孔与叉指。
+4. **常见误区**：① 用力吹图响——竖笛响应灵敏，用力过猛直接跳高泛音，要练气息稳；② 忽视半孔——半音靠半孔，不按半孔音阶就不全；③ 一上来就练装饰音——巴洛克装饰音要按当时惯例即兴加花，要在基本音阶稳后才碰。
+5. **自测标准**：能找到稳定发音的口型；各音区长音气稳音不抖；基本音阶指法干净、半孔音准。达到这三条，就可以练简单竖笛曲与巴洛克小曲了。
 
 ## 下一步
 
@@ -400,8 +411,31 @@ obtaining a stable note the simplest way possible. They all pay the same price: 
   pitch, but the page always shows the real sound.
 - "There is only one recorder." It is a family of sizes (garklein to bass) with shared fingering
   logic, and a standard consort in Renaissance and Baroque ensemble music.
-- "Blow harder and it is better." A recorder is so responsive that excess air jumps to a higher partial —
+- "Blow harder and it is better." A recorder is so responsive that excess air   jumps to a higher partial —
   volume comes from steadiness, not from more air.
+
+## Practice and getting started
+
+The recorder is a woodwind that is "very responsive, with semitones via half-holing"; the
+beginner's core is "steady breath plus half-hole and forked fingerings", with tonguing as the main attack
+control.
+
+1. **Mouthful and embouchure.** The recorder mouthpiece is square or oval; do not take too big a mouthful (air
+   leaks) or too small (tight tone). Drill "breathing tone" first: find a stable embouchure and airflow angle
+   that makes the recorder speak.
+2. **Steady breath is the core.** The recorder is very responsive; blowing too hard makes it jump straight to
+   a higher partial — volume comes from the steadiness of the airflow, not from more air. Drill long tones in
+   each register (low, middle, high) first (steady air, no wobble) to build a sense of stability.
+3. **Half-hole and forked fingerings.** The recorder has no keywork, so semitones come mainly from "holding
+   half of a hole" (half-holing); some high-register notes come from "leaving one middle hole open" (forked
+   fingering), with a slightly muted tone. Drill basic scale fingerings first, then half-holes and forks.
+4. **Common pitfalls**: (1) blowing hard for volume — the recorder is responsive and forcing jumps to a higher
+   partial, so drill steady breath; (2) ignoring half-holes — semitones need them, and without them the scale
+   is incomplete; (3) jumping to ornamentation at once — Baroque ornaments are improvised by period convention
+   and wait until basic scales are steady.
+5. **Self-check**: you can find a stable speaking embouchure; steady, unshaky long tones in each register;
+   clean basic scale fingerings with accurate half-holes. Meet these three and you can play simple recorder
+   pieces and Baroque miniatures.
 
 ## Next
 

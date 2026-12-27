@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Sonata form".
   - Richard Taruskin, The Oxford History of Western Music (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Mature%20Sonata%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于[[period:classical]]，连接[[glossary:sonata-form]]、[[glossary:sonata]]与[[glossary:modulation]]。
+
+## 延伸核对
+
+《奏鸣曲式成熟》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:sonata-form]]、[[glossary:sonata]]、[[glossary:modulation]]展开。条目附带的 3 条曲库参照（atepp-000431、pdmx-002196、atepp-004296）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Begin with the first movement of Haydn's Hob. XVI:52 and the tonal contrast betw
 ## Read next
 
 This turn belongs to [[period:classical]] and connects [[glossary:sonata-form]], [[glossary:sonata]] and [[glossary:modulation]].
+
+## Verification notes
+
+For The Mature Sonata Form, its time coordinate is [[period:classical]]; further reading centres on [[glossary:sonata-form]], [[glossary:sonata]], [[glossary:modulation]]. The 3 catalogue references (atepp-000431, pdmx-002196, atepp-004296) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

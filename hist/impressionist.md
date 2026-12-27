@@ -26,11 +26,21 @@ sources:
   - Taruskin, Music in the Early Twentieth Century（Oxford, 2010），用于核对巴黎语境与作品年代
   - Grove Music Online 的 Impressionism 与 Debussy、Ravel、Satie 条目，用于交叉核对
   - midi-lib v1.23 catalog 的时期与许可字段，用于实例核验
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Impressionist · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 1890 到 1920 年，巴黎把音乐的重心从“讲完一个故事”挪到“留下一种气味”。和声不再急着回家，音色本身成了结构。所谓“印象派”是后来贴上的标签，德彪西并不喜欢它，拉威尔与萨蒂也各走各路。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时代背景 | 第三共和国下的巴黎是欧洲的艺术市场：沙龙、画廊、出版社与剧院密集，音乐学院仍教传统和声。 |
+| 音乐特征 | 和弦可以只为颜色存在：九和弦、十一和弦、加六和弦与平行进行不再必须解决。 |
+| 体裁与形式 | 钢琴前奏曲、练习曲、阿拉伯风格曲、组曲与性格小品是核心，德彪西《版画集》里的《塔》用五声与加美兰式音响；拉威尔《夜之幽灵》把钢琴技巧推到极限。 |
+| 乐器与编制 | 钢琴是实验室：延音踏板混合泛音，弱音踏板改变音色，演奏者用半踏与分层触键制造雾状音响。 |
 
 ## 时代背景
 
@@ -110,6 +120,15 @@ updated: 2026-10-28
 
 ::: en
 The years 1890–1920 moved the centre of gravity in Paris from finishing a story to leaving a scent. Harmony stops rushing home; timbre itself becomes structure. Impressionism is a later label: Debussy disliked it, and Ravel and Satie were moving elsewhere.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| The historical setting | Paris under the Third Republic was Europe's art market: salons, galleries, publishers and theatres clustered together, while the Conservatoire still taught traditional harmony. |
+| What you hear | Chords can exist for colour alone: ninths, elevenths, added sixths and parallel motion no longer have to resolve. |
+| Genres and forms | Piano preludes, études, arabesques, suites and character pieces are central; Pagodes from Debussy's Estampes uses pentatonic and gamelan-like sonority, while Ravel's Gaspard de la nuit… |
+| Instruments and forces | The piano is the laboratory: the sustain pedal blends overtones, the soft pedal changes colour, and half-pedalling and layered touch produce haze. |
 
 ## The historical setting
 

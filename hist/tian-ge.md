@@ -22,7 +22,8 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与稻作区核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Rice-Field%20Work%20Songs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"h q q h q q h q q h q q","bpm":66,"label":"Water-lifting pulse of a rice-field song","label_en":"Water-lifting pulse of a rice-field song","hint":"每小节四拍，重音像脚踩水车的一下一顿，长句就架在这个律动上","hint_en":"Four beats to the bar, accented like each step on the water wheel, with the long phrase riding above it"}
 ```
+
+## 延伸核对
+
+《田歌》延伸对照围绕[[glossary:shange]]、[[glossary:gong-shang-jue-zhi-yu]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（essen-001004、chinafolk-008705、chinafolk-008533、chinafolk-005489）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ A common mistake is to file field songs under mountain songs. Mountain songs bel
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"h q q h q q h q q h q q","bpm":66,"label":"Water-lifting pulse of a rice-field song","label_en":"Water-lifting pulse of a rice-field song","hint":"每小节四拍，重音像脚踩水车的一下一顿，长句就架在这个律动上","hint_en":"Four beats to the bar, accented like each step on the water wheel, with the long phrase riding above it"}
 ```
+
+## Verification notes
+
+For Rice-Field Work Songs, further reading centres on [[glossary:shange]], [[glossary:gong-shang-jue-zhi-yu]]; timbre references include [[instrument:voice]]. The 4 catalogue references (essen-001004, chinafolk-008705, chinafolk-008533, chinafolk-005489) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

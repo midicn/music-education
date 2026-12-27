@@ -21,7 +21,8 @@ instances:
 sources:
   - 中国互联网络信息中心《中国互联网络发展状况统计报告》，用于核对短视频用户与平台年代
   - 抖音、快手与腾讯音乐公开发布的年度音乐报告，用于核对短视频传播与榜单现象
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chinese%20Pop%20in%20the%20Short-Video%20Era · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 常见误解
 
 短不等于粗制滥造，十五秒的钩子需要精确的旋律与混音；也不等于只写副歌，完整专辑仍在做。算法不是唯一裁判，现场、影视与粉丝社群仍能改写一首歌的命运。把短视频歌曲一律当成低俗，会忽略它的制作效率。
+
+## 延伸核对
+
+《短视频时代的华语音乐》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:daw]]展开；音色参照可对照[[instrument:polysynth]]。条目附带的 3 条曲库参照（groove-000725、groove-000847、groove-001103）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Count when the chorus arrives, then hear whether the loop changes. A 100 BPM rap
 ## Common misunderstandings
 
 Short does not mean sloppy: a 15-second hook needs precise melody and mixing. Nor is every song only a chorus; albums are still made. Algorithms are not the only judge, since live shows, film and fan communities can change a song's fate. Dismissing the format as vulgar misses its efficiency.
+
+## Verification notes
+
+For Chinese Pop in the Short-Video Era, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:daw]]; timbre references include [[instrument:polysynth]]. The 3 catalogue references (groove-000725, groove-000847, groove-001103) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

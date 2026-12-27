@@ -22,7 +22,8 @@ instances:
 sources:
   - 塔尔贝格生平、日内瓦出身与欧洲巡演，参 The New Grove Dictionary of Music and Musicians, "Thalberg, Sigismond"
   - 十九世纪歌剧幻想曲与炫技风格的背景，参通行塔尔贝格研究；实例 why 为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sigismond%20Thalberg · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","G4","C5","E4","G4","C5","D4","A4","D5","F4","A4","D5"],"label":"塔尔贝格的中声部——拇指怎样被听见","label_en":"Thalberg's middle voice: making the thumb heard","hint":"借钢琴近似，听重复的和弦里中间那条线。真正的「三只手」效果要求拇指持续唱旋律，其余手指绕它转动。","hint_en":"A piano stands in: hear the middle line inside repeated chords. The real three-hand effect keeps the thumb singing while the other fingers turn around it."}
 ```
+
+## 延伸核对
+
+《塔尔贝格》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:bravura]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（pdmx-000660、pdmx-002747、pdmx-000568）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Thalberg's fame matched Liszt's in his lifetime and faded quickly after his deat
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","G4","C5","E4","G4","C5","D4","A4","D5","F4","A4","D5"],"label":"Thalberg's middle voice: making the thumb heard","label_en":"Thalberg's middle voice: making the thumb heard","hint":"A piano stands in: hear the middle line inside repeated chords. The real three-hand effect keeps the thumb singing while the other fingers turn around it.","hint_en":"A piano stands in: hear the middle line inside repeated chords. The real three-hand effect keeps the thumb singing while the other fingers turn around it."}
 ```
+
+## Verification notes
+
+For Sigismond Thalberg, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:bravura]]; timbre references include [[instrument:piano]]. The 3 catalogue references (pdmx-000660, pdmx-002747, pdmx-000568) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Tango（Oxford University Press），用于核对布宜诺斯艾利斯的年代与人物
   - Robert Farris Thompson, Tango, The Art History of Love（Pantheon Books, 2005），用于核对舞蹈与音乐的关系
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tango · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Tango Accordion","synth":"reed","phrase":["D4","F4","A4","G4","F4","E4","D4","C#4","D4","F4","E4","D4"],"label":"探戈的切分旋律","label_en":"A tango syncopated line","hint":"听三加三加二的重音，句尾常突然收住","hint_en":"Hear the 3+3+2 accents and the sudden stop at the phrase end"}
 ```
+
+## 延伸核对
+
+《探戈》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:tango]]展开；音色参照可对照[[instrument:bandoneon]]、[[instrument:violin]]。条目附带的 4 条曲库参照（pdmx-000087、pdmx-000206、pdmx-000107、pdmx-002158）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Tango is not Spanish flamenco, whose rhythm and instruments differ. It is not on
 ```audiolab
 {"type":"instrument","gm":"Tango Accordion","synth":"reed","phrase":["D4","F4","A4","G4","F4","E4","D4","C#4","D4","F4","E4","D4"],"label":"A tango syncopated line","label_en":"A tango syncopated line","hint":"Hear the 3+3+2 accents and the sudden stop at the phrase end","hint_en":"Hear the 3+3+2 accents and the sudden stop at the phrase end"}
 ```
+
+## Verification notes
+
+For Tango, its time coordinate is [[period:modern]]; further reading centres on [[glossary:tango]]; timbre references include [[instrument:bandoneon]], [[instrument:violin]]. The 4 catalogue references (pdmx-000087, pdmx-000206, pdmx-000107, pdmx-002158) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -23,7 +23,8 @@ instances:
 sources:
   - 帕姆格伦生平、赫尔辛基与北美任教经历，参 The New Grove Dictionary of Music and Musicians 的 Palmgren 条目
   - 芬兰钢琴小品与二十四首前奏曲的体裁背景，参通行北欧钢琴音乐研究；实例说明由本站撰写
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Selim%20Palmgren · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E4","G4","B4","D5","C#5","A4","F#4","E4"],"label":"帕姆格伦：一小片北方的光","label_en":"Palmgren: a small patch of northern light","hint":"借钢琴近似他的抒情小品，听旋律在上、琶音在下，和声在句尾换一次颜色。真正的《夜曲》会用踏板把泛音留住。","hint_en":"A piano stands in for his lyrical pieces: melody above, arpeggios below, one change of harmonic colour at the phrase end. The real Nocturnes hold the overtones with the pedal."}
 ```
+
+## 延伸核对
+
+《帕姆格伦》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:character-piece]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-009416、giantmidi-009431、giantmidi-009432、giantmidi-009427）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Palmgren never entered the central story of modernism, but he gave Finnish piano
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E4","G4","B4","D5","C#5","A4","F#4","E4"],"label":"Palmgren: a small patch of northern light","label_en":"Palmgren: a small patch of northern light","hint":"A piano stands in for his lyrical pieces: melody above, arpeggios below, one change of harmonic colour at the phrase end. The real Nocturnes hold the overtones with the pedal.","hint_en":"A piano stands in for his lyrical pieces: melody above, arpeggios below, one change of harmonic colour at the phrase end. The real Nocturnes hold the overtones with the pedal."}
 ```
+
+## Verification notes
+
+For Selim Palmgren, its time coordinate is [[period:modern]]; further reading centres on [[glossary:character-piece]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-009416, giantmidi-009431, giantmidi-009432, giantmidi-009427) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

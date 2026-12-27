@@ -23,7 +23,8 @@ instances:
 sources:
   - 无伴奏合唱（a cappella）史 —— 意大利语「in the style of the chapel」；「The term a cappella was originally intended to differentiate between Renaissance polyphonic and Baroque concertato musical styles. In the 19th century, a renewed interest in Renaissance polyphony, coupled with an ignorance of the fact that vocal parts were often doubled by instrumentalists, led to the term coming to mean unaccompanied vocal music」——其他条目「名与实」谱系里又一例：**一个词的流行不是因为理解，而是因为误解**（文艺复兴复调其实常被乐器加倍——「Recent evidence has shown that some of the early pieces by Palestrina, such as those written for the Sistine Chapel, were intended to be accompanied by an organ doubling for some or all of the voices」——连「无伴奏大本营」西斯廷都不曾是纯人声）；复调源头 9 世纪 organum → 14–16 世纪 Franco-Flemish 顶峰（Du Fay · Ockeghem · Josquin）→ 16 世纪后被康塔塔取代；希腊东正教完全无伴奏（Bishop Kallistos Ware —「In the Orthodox Church today, as in the early Church, singing is unaccompanied and instrumental music is not found」，源于对 Psalm 150 的严格解读）；世俗化谱系 — spirituals（奴隶社区既无乐器也用不起）→ barbershop 四重唱（close harmony + ringing overtones）→ doo-wop（The Platters · The Flamingos，nonsense syllables + vocal bass）→ gospel quartets（Dixie Hummingbirds）→ collegiate（Whiffenpoofs 1909 耶鲁首创）→ Swingle Singers（把巴洛克器乐改人声）· The King's Singers · Pentatonix（vocal percussion）· The Sing-Off · ICCA；20 世纪成为学术学科（vocal arranging 课程）；技术特征 — vocal percussion（beatboxing 用嘴造鼓）· close harmony（barbershop/doo-wop 的标志）· scat（爵士人声拟器乐）
   - 主线的两半 —— 「误会的诞生」（19 世纪把风格读成配置）+「无伴奏的真相」（人声独扛旋律/和声/节奏三职——对照其他条目：Telharmonium 想把乐队送上电线，无伴奏合唱把电线拔了——一个「全部电气化」，一个「全部肉身化」）；呼应 voice 条「先有歌唱后有语言」——无伴奏是人声的出厂设置，乐器才是后来加的外设
-updated: 2026-10-21
+  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20cappella%20singing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -97,6 +98,19 @@ updated: 2026-10-21
 
 ### HS 分类
 
+## 近亲与听例对照
+
+《无伴奏合唱》的主体部分已经把形制、发声与听赏展开；这一段只把文中涉及的近亲条目和曲库试听放回可核对的位置。它们不是额外的风格结论，而是帮助读者分清：哪些特征来自这件乐器本身的结构，哪些来自演奏场合或录音选择。
+
+把[[instrument:voice|人声]]与本条并看：肺提供气流，声带产生有声音源，声道塑造元音与音色。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
+
+把[[instrument:choir-scoring|合唱编制]]与本条并看：从SATB到分部与双合唱，按音区、声部线条、人数和空间安排合唱。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
+
+把[[instrument:bel-canto|美声]]与本条并看：意大利声乐传统与歌剧风格，重视连贯、均匀、灵活以及歌词表达。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
+
+条目卡片的曲库编号为 chinafolk-000179、chinafolk-000244、chinafolk-000750；这些是用于试听与核对的样本编号，不是对作品归属或完整演奏传统的判断。听时先核对音色与音区，再回到正文的形制说明，避免让一段样本替整件乐器下定义。
+
+若正文、链接条目与试听样本出现不一致，以正文的限定和所列来源为准；本站的对照段落只负责把关系摆清，不补写没有来源的年份、尺寸或演奏结论。
 :::
 
 ::: en
@@ -169,4 +183,18 @@ They do not need the word, and they do not need the instruments. The whole band 
 
 
 ### HS class
+
+## Relatives and listening examples
+
+The main sections on A cappella singing already cover construction, sound production and listening. This short note only puts the related entries and catalogue examples into checkable positions. They are not extra verdicts about style; they help separate features that follow from the instrument's own construction from choices made by performers or recording practice.
+
+Set [[instrument:voice|The human voice]] beside this entry: Airflow powers vocal-fold vibration, while the vocal tract shapes vowels and timbre. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
+
+Set [[instrument:choir-scoring|Choir scoring]] beside this entry: Arrange choral registers, lines, numbers and placement, from SATB to divisi and double choir. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
+
+Set [[instrument:bel-canto|Bel canto]] beside this entry: An Italian vocal tradition and operatic style emphasising connected tone, evenness, agility and textual expression. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
+
+The catalogue IDs on the entry card are sample references for listening and checking, not a judgement about attribution or a complete performance tradition. Check timbre and register first, then return to the construction notes in the text rather than letting one clip define the whole instrument.
+
+Where the article, linked entries and listening samples disagree, follow the qualifications and sources in the article; these cross-reference notes only clarify relations and add no unsourced date, measurement or performance verdict.
 :::

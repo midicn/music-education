@@ -17,7 +17,8 @@ links:
   - "[[glossary:tonality]]"
 sources:
   - 教会调式与大小调的关系为通行乐理（参 The New Grove Dictionary of Music and Musicians, "Mode"）；raga 与 maqam 的规则性见 Grove 相应条目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mode · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -31,6 +32,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** A set of pitches gathered around a centre, shaping the colour and direction of the music.
+
+**Common confusion:** Mode is not tonality: a mode describes how scale degrees are organised, while tonality concerns a stable centre around a tonic.
+
 **A mode** is a set of pitches plus a centre plus a set of rules for using them. A mere collection of notes is not enough: C major and A natural minor use the same notes, but put the centre on C or on A and the music's gravity points elsewhere.
 
 The Western church modes (Dorian, Phrygian, Lydian and the rest) are seven arrangements beyond major and minor. India's raga and the Arab maqam are often translated as "mode" too, but they also govern ascending and descending lines, ornament and mood — closer to a grammar than to a scale.

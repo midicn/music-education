@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用演奏记忆研究常识整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Memorising%20Music%20%E2%80%94%20Build%20More%20Than%20One%20Index · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -75,7 +76,16 @@ updated: 2026-09-28
 - 背谱的方法细节：[[concept:memorization|背谱]]。
 - 上台前最该管理的东西：[[concept:performance-anxiety|演奏紧张]]。
 - 从键盘开始练「网」：[[instrument:piano|钢琴]] 的曲目最适合做记忆实验。
-:::
+
+## 继续系统学习
+
+围绕「背谱与记忆：给音乐建多条索引」这个起步问题，下面按由浅入深列出课程；若想把“只靠肌肉记忆的背谱，一紧张就断——给它多条线索”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 3 课 · 节奏与拍子](../../course/course-l03-rhythm/)
+- [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
+- [第 20 课 · 听赏方法](../../course/course-l20-listening/)
+
+
 
 ::: en
 "I knew it cold, then it fell apart on stage." Such accidents share one root: **you had only one memory thread, and it is the most brittle one — muscle memory.**
@@ -127,4 +137,13 @@ The anchors of a memory net are often striking intervals — the octave, for ins
 - Method details: [[concept:memorization|Memorisation]].
 - What to manage before a performance: [[concept:performance-anxiety|Performance Anxiety]].
 - Building the net at the keyboard: the [[instrument:piano|piano]]'s repertoire makes the best memory lab.
-:::
+
+## Continue with the course
+
+For the starting question “Memorising Music — Build More Than One Index”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Muscle memory alone collapses under nerves — give the music more than one thread
+
+- [Lesson 3 · Rhythm and Metre](../../course/course-l03-rhythm/)
+- [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
+- [Lesson 20 · Listening Methods](../../course/course-l20-listening/)
+
+

@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Microtonal music".
   - Paul Griffiths, Modern Music and After (Oxford University Press, 3rd ed.).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Microtones · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ## 相关
 
 音程的刻度见[[glossary:interval]]，音阶的边界见[[glossary:scale]]，这条线从[[period:modern]]伸进[[period:contemporary]]，也在[[instrument:violin]]的滑音里留下痕迹。
+
+## 延伸核对
+
+《微分音》时间坐标落在[[period:modern]]、[[period:contemporary]]；延伸对照围绕[[glossary:interval]]、[[glossary:scale]]展开。条目附带的 4 条曲库参照（aria-042537、aria-052347、aria-002273、aria-117667）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Start with Hába's quarter-tone piano pieces: a layer remains between two neighb
 ## Related
 
 The scale of intervals is [[glossary:interval]], the edge of the scale [[glossary:scale]]; the line runs from [[period:modern]] into [[period:contemporary]] and leaves a trace in the [[instrument:violin]]'s slides.
+
+## Verification notes
+
+For Microtones, its time coordinate is [[period:modern]], [[period:contemporary]]; further reading centres on [[glossary:interval]], [[glossary:scale]]. The 4 catalogue references (aria-042537, aria-052347, aria-002273, aria-117667) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

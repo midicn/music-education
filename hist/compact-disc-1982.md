@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online, entry "Compact disc"（Oxford University Press），用于核对 1982 年上市与 44.1 千赫采样
   - Sony and Philips, Compact Disc Digital Audio System Description（1980），用于核对盘片规格与容量
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Compact%20Disc · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ CD 用红外激光读取聚碳酸酯盘上的坑点，数字采样为 44.1 千�
 ## 接着读
 
 这条转折属于 [[period:contemporary]]，重版曲目多为 [[period:romantic]] 的长篇作品，产业见 [[glossary:record-label]]。
+
+## 延伸核对
+
+《激光唱片上市》时间坐标落在[[period:contemporary]]、[[period:romantic]]；延伸对照围绕[[glossary:record-label]]展开。条目附带的 3 条曲库参照（atepp-000529、atepp-000898、atepp-003110）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Liszt's B minor Sonata runs over thirty minutes, and the CD removed the mid-work
 ## Read next
 
 The turn belongs to [[period:contemporary]]; the reissued works are mostly [[period:romantic]], and the industry side is the [[glossary:record-label]].
+
+## Verification notes
+
+For The Compact Disc, its time coordinate is [[period:contemporary]], [[period:romantic]]; further reading centres on [[glossary:record-label]]. The 3 catalogue references (atepp-000529, atepp-000898, atepp-003110) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

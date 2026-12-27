@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 哈尼族民歌与多声部条目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hani%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Pan Flute","synth":"blown","phrase":["A4","C5","D5","E5","D5","C5","A4","G4"],"label":"Transplanting-song answer, pan flute approximation","label_en":"Transplanting-song answer, pan flute approximation","hint":"Hear the falling phrase end and the breath between phrases, then imagine the bawu's metal reed and the steps in the paddy. The pan flute only gives a pipe-like legato.","hint_en":"Hear the falling phrase end and the breath between phrases, then imagine the bawu's metal reed and the steps in the paddy. The pan flute only gives a pipe-like legato."}
 ```
+
+## 延伸核对
+
+《哈尼族音乐》音色参照可对照[[instrument:bawu]]、[[instrument:kouxian]]。条目附带的 4 条曲库参照（essen-008777、essen-000032、chinafolk-003944、chinafolk-001366）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Hani music is often reduced to a few shouts in the terraces, or polyphony is ass
 ```audiolab
 {"type":"instrument","gm":"Pan Flute","synth":"blown","phrase":["A4","C5","D5","E5","D5","C5","A4","G4"],"label":"Transplanting-song answer, pan flute approximation","label_en":"Transplanting-song answer, pan flute approximation","hint":"Hear the falling phrase end and the breath between phrases, then imagine the bawu's metal reed and the steps in the paddy. The pan flute only gives a pipe-like legato.","hint_en":"Hear the falling phrase end and the breath between phrases, then imagine the bawu's metal reed and the steps in the paddy. The pan flute only gives a pipe-like legato."}
 ```
+
+## Verification notes
+
+For Hani Music, timbre references include [[instrument:bawu]], [[instrument:kouxian]]. The 4 catalogue references (essen-008777, essen-000032, chinafolk-003944, chinafolk-001366) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

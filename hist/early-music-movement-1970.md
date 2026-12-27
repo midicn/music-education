@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online, entry "Early music" and "Performance practice".
   - Richard Taruskin, Text and Act (Oxford University Press).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Early%20Music%20Movement · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["D4","F#4","A4","D5","C#5","A4","F#4","D4","G4","B4","D5","G5"],"label":"大键琴的拨弦颗粒","label_en":"The plucked grain of a harpsichord","hint":"听每个音起头的噪声与迅速衰减，再想它为何不适合长线条的浪漫句法","hint_en":"Hear the attack noise and quick decay, then why it resists long romantic phrasing"}
 ```
+
+## 延伸核对
+
+《古乐运动》时间坐标落在[[period:baroque]]；音色参照可对照[[instrument:harpsichord]]。条目附带的 3 条曲库参照（pdmx-000531、pdmx-002065、m21-000487）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -78,4 +83,10 @@ This turn belongs to [[period:baroque]] and connects 聆听的历史, [[instrume
 ```audiolab
 {"type": "instrument", "gm": "Harpsichord", "synth": "plucked", "phrase": ["D4", "F#4", "A4", "D5", "C#5", "A4", "F#4", "D4", "G4", "B4", "D5", "G5"], "label": "The plucked grain of a harpsichord", "label_en": "The plucked grain of a harpsichord", "hint": "听每个音起头的噪声与迅速衰减，再想它为何不适合长线条的浪漫句法", "hint_en": "Hear the attack noise and quick decay, then why it resists long romantic phrasing"}
 ```
+
+## Verification notes
+
+For The Early Music Movement, its time coordinate is [[period:baroque]]; timbre references include [[instrument:harpsichord]]. The 3 catalogue references (pdmx-000531, pdmx-002065, m21-000487) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Concerto".
   - Charles Rosen, The Classical Style.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Piano%20Concerto · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E3","E3","E3","G3","B3","E4","D4","B3","C4","E4","G4","C5","B4","G4","E4","C4"],"label":"独奏进入与乐队呼应","label_en":"Solo entry and orchestral answer","hint":"前段像全奏的厚重和弦，后段变轻，想象钢琴接过去","hint_en":"Heavy tutti chords first, then a lighter line as the piano takes over"}
 ```
+
+## 延伸核对
+
+《钢琴协奏曲》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:concerto]]、[[glossary:sonata-form]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（pdmx-000300、pdmx-001091、pdmx-001269、pdmx-000976）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Cadenzas are not always improvised; many are written out. A piano concerto need 
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["E3", "E3", "E3", "G3", "B3", "E4", "D4", "B3", "C4", "E4", "G4", "C5", "B4", "G4", "E4", "C4"], "label": "Solo entry and orchestral answer", "label_en": "Solo entry and orchestral answer", "hint": "前段像全奏的厚重和弦，后段变轻，想象钢琴接过去", "hint_en": "Heavy tutti chords first, then a lighter line as the piano takes over"}
 ```
+
+## Verification notes
+
+For Piano Concerto, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:concerto]], [[glossary:sonata-form]]; timbre references include [[instrument:piano]]. The 4 catalogue references (pdmx-000300, pdmx-001091, pdmx-001269, pdmx-000976) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

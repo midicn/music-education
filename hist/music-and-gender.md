@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Gender and music 与 Breeches role 条目，用于核对歌剧中的性别表演
   - 苏珊·麦克拉里，《Feminine Endings》一书对音乐与性别表征的分析，用于核对女性角色的叙事套路
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Gender · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-11-02
 ## 接着读
 
 性别表演依赖 [[glossary:opera]] 的戏剧框架，[[period:romantic]] 塑造了女主角的牺牲套路，[[instrument:piano]] 的改编曲则把舞台带进客厅。
+
+## 延伸核对
+
+《性别与音乐》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-006953、giantmidi-009848、pdmx-000338）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Hear whether coloratura is displayed as ornament, whether the bass presses down 
 ## Read next
 
 Gender performance depends on the dramatic frame of [[glossary:opera]]; [[period:romantic]] shaped the heroine's sacrifice, and piano reductions on the [[instrument:piano]] carried the stage into the parlor.
+
+## Verification notes
+
+For Music and Gender, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-006953, giantmidi-009848, pdmx-000338) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -22,11 +22,21 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Recording".
   - Peter Copeland, Manual of Analogue Sound Restoration Techniques (British Library, 2008).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Magnetic%20Tape%2C%201935 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 1935年，德国 AEG 把第一台可实用的磁带录音机推到柏林广播展上。声音变成塑料带上的一层磁粉，可以剪开、接回、叠录。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1935年，柏林。 |
+| 发生了什么 | 磁带把录音变成可编辑的介质。 |
+| 改变了什么 | 录音从记录变成创作。 |
+| 听这个转折 | 库中没有1935年的磁带录音，也没有具体音乐原作。 |
 
 ## 时间与地点
 
@@ -51,10 +61,23 @@ updated: 2026-10-28
 ## 相关条目
 
 这条转折横跨[[period:modern]]与[[period:contemporary]]，连接[[instrument:tape-music]]与[[glossary:sampler]]。
+
+## 延伸核对
+
+《磁带录音1935》时间坐标落在[[period:modern]]、[[period:contemporary]]；延伸对照围绕[[glossary:sampler]]展开；音色参照可对照[[instrument:tape-music]]。条目附带的 3 条曲库参照（atepp-002442、pdmx-002350、pdmx-000816）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 In 1935 AEG showed the first practical magnetic tape recorder at the Berlin radio exhibition. Sound became magnetic particles on plastic tape, ready to be cut, joined and stacked.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Berlin, 1935. |
+| What happened | Tape made recording editable. |
+| What changed | Recording became composition. |
+| Listen for the turn | The library holds no 1935 tape recording or tape-music original. |
 
 ## Time and place
 
@@ -79,4 +102,10 @@ The library holds no 1935 tape recording or tape-music original. Begin with the 
 ## Related entries
 
 This turn spans [[period:modern]] and [[period:contemporary]] and connects [[instrument:tape-music]] and [[glossary:sampler]].
+
+## Verification notes
+
+For Magnetic Tape, 1935, its time coordinate is [[period:modern]], [[period:contemporary]]; further reading centres on [[glossary:sampler]]; timbre references include [[instrument:tape-music]]. The 3 catalogue references (atepp-002442, pdmx-002350, pdmx-000816) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

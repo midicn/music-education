@@ -21,7 +21,8 @@ instances:
 sources:
   - 音乐与自传体记忆、怀旧效应的研究为心理学常见观察；只描述机制方向不引具体统计
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Memory%20%E2%80%94%20Why%20Old%20Songs%20Carry%20Old%20Summers · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

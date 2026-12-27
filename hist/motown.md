@@ -22,7 +22,8 @@ instances:
 sources:
   - Gerald Posner, Motown, Music, Money, Sex and Power（Random House, 2002），用于核对底特律厂牌与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Motown，用于交叉核对声响特征
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Motown · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ Supremes、Four Tops、Temptations、Miracles 定义了演唱与编舞的组合�
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q","bpm":120,"cycles":4,"label":"四拍舞曲的底","label_en":"The floor of a four-beat dance","hint":"每一拍都落地，铃鼓与拍手把二四拍顶出来","hint_en":"Every beat lands, while tambourine and claps push two and four"}
 ```
+
+## 延伸核对
+
+《摩城》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:voice]]、[[instrument:double-bass]]。条目附带的 3 条曲库参照（groove-000801、groove-000853、cyberhymnal-000261）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -67,4 +72,10 @@ The common claim is that Motown had one sound, when late-1960s psychedelic soul 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q","bpm":120,"cycles":4,"label":"The floor of a four-beat dance","hint":"Every beat lands, while tambourine and claps push two and four"}
 ```
+
+## Verification notes
+
+For Motown, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:voice]], [[instrument:double-bass]]. The 3 catalogue references (groove-000801, groove-000853, cyberhymnal-000261) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

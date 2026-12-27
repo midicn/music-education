@@ -32,9 +32,10 @@ sources:
   - 结构依通行制琴资料：全长约 62 厘米，木质圆锥管，直接吹奏双簧哨片（不插吹嘴），法国体系键系
   - 「双簧管为 C 调乐器，记谱即实音」依通行配器资料
   - 「音域 B♭3–A6」依通行配器资料（高音可延伸至 C7，属特殊技法）
-  - 「圆柱管只产生奇次泛音、圆锥管产生全部泛音，因此单簧管超吹得十二度而双簧管超吹得八度」依管乐器声学
+  - https://www.acs.psu.edu/drussell/Demos.html · 「圆柱管只产生奇次泛音、圆锥管产生全部泛音，因此单簧管超吹得十二度而双簧管超吹得八度」依管乐器声学
   - 「管弦乐团以双簧管的 A 作为全团定音标准」依通行乐团惯例
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Oboe · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -208,6 +209,16 @@ updated: 2026-11-02
 - 哨片会明显影响响应与音准。演奏者可以自制、修整或购买哨片；其他簧管也有哨片选择与调整。
 - 循环呼吸不是双簧管族独有的技法，也并非巴洛克作品普遍要求。
 - 双簧管低音区响应较敏感，弱奏、音准和哨片控制都需要训练。
+
+## 练习与入门
+
+双簧管是「耗气少但气压高、哨片控制要求严」的木管，入门核心是「哨片 + 口型 + 高气压下的气息控制」。
+
+1. **哨片是第一关。** 双簧管哨片比单簧管小、开口窄，可从芦竹自制或买成品调整。哨片太硬吹不动、太软音发虚，初学买成品中硬哨片起步，逐步学会挑选与修整。
+2. **口型与含嘴。** 双簧管哨片直接含在唇间（不用吹嘴），嘴角微收、靠嘴唇肌肉控制哨片振动。口型太松音散、太紧音硬。初学先练中音区长音，找到稳定口型。
+3. **高气压下的气息控制。** 双簧管耗气很少但气压很高（哨片开口窄），容易让人「气憋着出不来」——这是初学者最初的不适来源。先练缓吹（慢而稳的气流），建立气压耐受，再练乐句。
+4. **常见误区**：① 用蛮气吹——双簧管靠气压控制不是靠气量，猛吹只会让音失控；② 忽视哨片——哨片差异极大，买来的不一定适合你，要试多种；③ 一上来就练循环呼吸——进阶技法要在基本发音与音阶稳后才碰。
+5. **自测标准**：能用合适哨片吹稳中音区长音；口型稳定不靠牙；缓吹时气流稳、音不虚。达到这三条，就可以练双簧管音阶与简单旋律了。
 
 ## 下一步
 
@@ -391,6 +402,28 @@ Using the oboe’s A is an established orchestral convention, and its focused to
 - Reeds strongly affect response and pitch. Players may make, adjust or buy them; other reed instruments also involve reed selection and adjustment.
 - Circular breathing is not exclusive to double reeds and is not a general requirement of Baroque repertoire.
 - Low oboe notes require care with response, soft dynamics, pitch and reed control.
+
+## Practice and getting started
+
+The oboe is a woodwind that "consumes little air but at high pressure, with strict reed control"; the
+beginner's core is "reed, embouchure and breath control under high pressure".
+
+1. **The reed is the first gate.** The oboe reed is smaller than a clarinet's with a narrow opening; it can be
+   made from cane or adjusted from a factory reed. Too hard and it won't sound, too soft and the tone is airy;
+   start on a factory medium-hard reed and learn to select and shape gradually.
+2. **Embouchure and mouthful.** The oboe reed is held directly between the lips (no mouthpiece), corners drawn
+   in, with lip muscles controlling the reed's vibration. Too loose and the tone scatters, too tight and it is
+   hard. Drill middle-register long tones first to find a stable embouchure.
+3. **Breath control under high pressure.** The oboe consumes little air but at high pressure (narrow reed
+   opening), which easily makes beginners feel "air held back" — the first discomfort. Drill slow blowing
+   (gentle, steady airflow) first to build pressure tolerance, then phrases.
+4. **Common pitfalls**: (1) blowing with brute force — the oboe relies on pressure control, not air volume, and
+   forcing only loses control of the tone; (2) ignoring the reed — reeds vary enormously and a bought one may
+   not suit you, so try several; (3) jumping to circular breathing at once — advanced technique waits until
+   basic tone and scales are steady.
+5. **Self-check**: steady middle-register long tones on a suitable reed; a stable embouchure that does not
+   rely on the teeth; steady airflow with an unairy tone on slow blows. Meet these three and you can drill
+   oboe scales and simple melodies.
 
 ## Next
 

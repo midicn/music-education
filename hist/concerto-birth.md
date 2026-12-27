@@ -22,11 +22,21 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Concerto".
   - Richard Taruskin, The Oxford History of Western Music (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Birth%20of%20the%20Concerto · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 一件乐器对着整个乐队说话，乐队再把话接回去。协奏曲把这种对抗与应答写成一种体裁，让巴洛克的器乐第一次有了舞台上的主角。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 约1680至1710年，意大利。 |
+| 发生了什么 | 协奏曲最初指多个声部一起竞奏，后来分成两类。 |
+| 改变了什么 | 器乐不再只是声乐的影子，协奏曲成为公共音乐会的核心曲目。 |
+| 听这个转折 | 先听科雷利的大协奏曲，独奏组与全奏组的强弱对比；再听维瓦尔第《春》，独奏小提琴模仿鸟鸣；最后听巴赫《第五勃兰登堡》，羽管键琴的长段独奏把伴奏者变成主角。 |
 
 ## 时间与地点
 
@@ -51,10 +61,23 @@ updated: 2026-10-28
 ## 相关条目
 
 这条转折属于[[period:baroque]]，连接[[glossary:concerto]]、[[glossary:concerto-grosso]]与[[instrument:violin]]。
+
+## 延伸核对
+
+《协奏曲的诞生》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:concerto]]、[[glossary:concerto-grosso]]展开；音色参照可对照[[instrument:violin]]。条目附带的 3 条曲库参照（pdmx-000625、pdmx-000922、pdmx-000531）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 One instrument speaks to the orchestra, and the orchestra answers. The concerto turned that exchange into a genre and gave Baroque instrumental music a protagonist on stage.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Italy, roughly 1680–1710. |
+| What happened | Concerto first meant several voices competing together, then split into two types. |
+| What changed | Instrumental music stopped being a shadow of vocal music, and the concerto became a core item in public concerts. |
+| Listen for the turn | Begin with Corelli's concerto grosso and the dynamic contrast between the solo group and the full band; then Vivaldi's Spring, where the solo violin imitates birds; finally Bach's… |
 
 ## Time and place
 
@@ -79,4 +102,10 @@ Begin with Corelli's concerto grosso and the dynamic contrast between the solo g
 ## Related entries
 
 This turn belongs to [[period:baroque]] and connects [[glossary:concerto]], [[glossary:concerto-grosso]] and [[instrument:violin]].
+
+## Verification notes
+
+For The Birth of the Concerto, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:concerto]], [[glossary:concerto-grosso]]; timbre references include [[instrument:violin]]. The 3 catalogue references (pdmx-000625, pdmx-000922, pdmx-000531) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

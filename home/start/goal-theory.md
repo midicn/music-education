@@ -23,7 +23,8 @@ instances:
 sources:
   - 方法性建议，综合通用乐理教学顺序整理，不涉及外部数据引用
   - 涉及的旋律均标注来源与许可档位，可在线试听
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Want%20to%20Learn%20Music%20Theory%3F%20Start%20Here · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,7 +54,18 @@ updated: 2026-11-02
 读完概念后，试着写出一个自己的例子，并解释它满足了哪些条件。学大三和弦，可从 C–E–G 开始，再改成 F–A–C；若只会背“大三度加小三度”，还需要把距离落实到音名或谱面。
 
 继续阅读 [[concept:pitch|音高]]、[[concept:major-scale|大调音阶]]与 [[concept:chord|和弦]]，或从主站[学音乐](../../learn/)按目标选择路径。
-:::
+
+## 继续系统学习
+
+围绕「想学乐理，从哪开始」这个起步问题，下面按由浅入深列出课程；若想把“围绕正在听、弹或写的音乐，认识音高、节奏、和弦与段落”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 2 课 · 五线谱与谱号](../../course/course-l02-staff/)
+- [第 4 课 · 音程与音阶](../../course/course-l04-scale/)
+- [第 7 课 · 音程深化：和弦](../../course/course-l07-chords/)
+- [第 8 课 · 调与调号](../../course/course-l08-key/)
+- [第 9 课 · 和声进行](../../course/course-l09-harmony/)
+
+
 
 ::: en
 Study theory alongside music you listen to, play or write. Choose a short passage, then decide whether the immediate question concerns pitch, rhythm, chords or form. Every learner need not finish the same sequence first.
@@ -82,4 +94,15 @@ In Pachelbel's Canon in D, for example, first recognise the bass cycle and then 
 Write an example of your own and explain its conditions. For a major triad, move from C–E–G to F–A–C and identify the intervals. Remembering “a major third plus a minor third” still needs to be connected to pitches or notation.
 
 Continue with [[concept:pitch|Pitch]], [[concept:major-scale|Major Scale]] and [[concept:chord|Chords]], or use [Learn music](../../learn/) to choose a route by goal.
-:::
+
+## Continue with the course
+
+For the starting question “Want to Learn Music Theory? Start Here”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Study pitch, rhythm, chords and sections through music you hear, play or write
+
+- [Lesson 2 · The Staff and the Clef](../../course/course-l02-staff/)
+- [Lesson 4 · Intervals and Scales](../../course/course-l04-scale/)
+- [Lesson 7 · Intervals Deeper: Chords](../../course/course-l07-chords/)
+- [Lesson 8 · Keys and Key Signatures](../../course/course-l08-key/)
+- [Lesson 9 · Harmonic Progression](../../course/course-l09-harmony/)
+
+

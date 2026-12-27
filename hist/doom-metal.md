@@ -22,7 +22,8 @@ instances:
 sources:
   - Garry Sharpe-Young, Metal, The Definitive Guide（Jawbone Press, 2007），用于核对伯明翰场景与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Heavy Metal，用于交叉核对风格边界
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Doom%20Metal · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ Black Sabbath 的 Tony Iommi 用降调与三全音写下模板，Ozzy Osbourne �
 ```audiolab
 {"type":"instrument","gm":"Distortion Guitar","synth":"plucked","phrase":["E2","E2","F2","E2","Bb2","Bb2","A2","E2"],"label":"三全音的低音反复","label_en":"A low tritone circling back","hint":"听 E 与降 B 之间的距离，再回到主音","hint_en":"Hear the distance between E and B flat before the return to the root"}
 ```
+
+## 延伸核对
+
+《末日金属》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:timbre]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 3 条曲库参照（groove-000457、groove-000687、cyberhymnal-000192）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -67,4 +72,10 @@ The common claim is that Black Sabbath called themselves doom, when the label wa
 ```audiolab
 {"type":"instrument","gm":"Distortion Guitar","synth":"plucked","phrase":["E2","E2","F2","E2","Bb2","Bb2","A2","E2"],"label":"A low tritone circling back","hint":"Hear the distance between E and B flat before the return to the root"}
 ```
+
+## Verification notes
+
+For Doom Metal, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:timbre]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 3 catalogue references (groove-000457, groove-000687, cyberhymnal-000192) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -28,13 +28,14 @@ sources:
  - **内置合唱（chorus）：一只振荡器的「增肥术」** —— 「**Juno-106 用内置合唱把单振荡器的声音增肥到戏剧性的效果**」；「经典单音合成器用两只或三只振荡器造出更肥的声音——**Juno-106 每声部只有一只 DCO**」； **「内置合唱效果增肥了单振荡器的声音，开启了可能是有史以来最著名、最被追逐的合唱的传承**」→ **对照 Moog（三振荡器的厚度）**：**Juno 用「效果」替代了「第二只振荡器」——更便宜，却长出了自己独一无二的签名**；「Take On Me」「Sweet Dreams Are Made Of This」的明星角色
  - **三兄弟时间线（一路走一路加）** —— 「**Juno-6（1982-05）**：六声部 · **无 MIDI 无存储** · 但有 DCO 与合唱」→「**Juno-60（1982-09）**：加 **56 个 patch 存储** + **DCB 接口**（**Roland Digital Control Bus——MIDI 的前身**）」→「**Juno-106（1984）**：加 **MIDI + 128 patch**，arpeggiator 换成 portamento」→ **「DCB 是 MIDI 的直接前身」**——**先有自家的方言，才有统一的语言**（与 voltage-control 条的 1V/oct 胜出同构）
  - **竞争逼出改进（Korg Polysix）** —— 「**Roland 在 Juno-6 上输掉了市场份额，对手是 Korg Polysix**」；「**Polysix 有外部控制与 patch memory，而 Juno-6 没有——这些功能被迅速加入 Juno-6 的设计**（声音与架构两版之间没有显著变化），然后以 Juno-60 之名发布」→ **对照 Prophet-10 砍半：**「**改进常常不是发明的，是被竞争对手逼出来的**」
- - **名字与价格（民主化的一步）** —— 「**Juno 系列 1982 年作为 Roland Jupiter 旗舰系列的精简分支登场——以罗马天空之神的妻子命名**」；「**它们是第一批卖到 2000 美元以下的复音合成器**」→ **对照 Prophet-5（$3,995）**：**「民主化」不是口号，是价签**（**Yamaha CS-80 更贵——Prophet 已算便宜，Juno 更进一步**）
+ - https://www.yamaha.com/en/musical_instrument_guide/ · **名字与价格（民主化的一步）** —— 「**Juno 系列 1982 年作为 Roland Jupiter 旗舰系列的精简分支登场——以罗马天空之神的妻子命名**」；「**它们是第一批卖到 2000 美元以下的复音合成器**」→ **对照 Prophet-5（$3,995）**：**「民主化」不是口号，是价签**（**Yamaha CS-80 更贵——Prophet 已算便宜，Juno 更进一步**）
  - **Juno-60 vs 106 音色之争（与 Prophet 三版之争同族）** —— 「**有人说 Juno-106 更圆熟、更温暖、更深，Juno-60 更冲、更有力——只是观点**」；「**Juno-60 有把包络调制到振荡器脉冲的能力，音色更『punchy』**」—— **对照 Prophet-5 的「Rev1/2 vs Rev3」之争：**「**同一家族的兄弟音色之争，从来不是为了分高下，是为了让每个人找到自己的那一台**」
  - **用户谱系** —— 「**Take On Me（a-ha）与 Sweet Dreams Are Made Of This（Eurythmics）的主演角色**」；「**从 new age 先驱 Enya 到 deep house 传奇 Larry Heard**」；「**仍被 Oneohtrix Point Never 与 Tame Impala 使用——特别追求复音怀旧**」依专题类资料
  - **HS-60 与 Alpha Juno（家族支线）** —— 「Juno-106 还有个更便宜的化身 **HS-60——带内置扬声器的 hobbyist 版**」；「**1986 Alpha Juno 换成薄膜按键 + Alpha Dial**（编程更费劲，可配 PG-300 程序器恢复滑杆控制）」；「Alpha Juno 2 加**外部存储卡槽**与**力度/触后**」；「**声音不如初代暖，但在 jungle、rave、hardcore 音乐的语境里仍常见**」
  - **复刻（2019 JU-06A / JUNO-X）** —— 「**2019 JU-06A：结合 60 与 106 之长**——106 的高通滤波、60 的包络可控 PWM、两者独特的滤波行为，面板即切」；「**忠实于复古 JUNO 的还有那传奇合唱的旋涡声——连可爱的（幸好可调的）噪声都忠实重制**」；「**JUNO-X：三台 Juno 合一** + ZEN-Core 引擎 + Super Saw 增强」—— **连噪声都被复刻：**「**不完美到被复刻的程度，就不再是缺陷而是身份**」
- - 「Juno 系列属**电鸣**（Electrophone · DCO 数字控制振荡 + 模拟滤波放大——**混合架构**）」依 Hornbostel–Sachs 分类
-updated: 2026-10-04
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Juno 系列属**电鸣**（Electrophone · DCO 数字控制振荡 + 模拟滤波放大——**混合架构**）」依 Hornbostel–Sachs 分类
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Roland%20Juno%20series · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

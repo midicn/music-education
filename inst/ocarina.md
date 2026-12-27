@@ -25,11 +25,12 @@ instances:
   - giantmidi-000507 | C 小调竖笛协奏曲 —— 同类激振的独奏写法
 sources:
   - 结构依通行制琴资料：多为陶制（也有塑料、木、金属），呈**闭腔**形状，带哨嘴风道与若干指孔；无键
-  - 「陶笛属闭腔气鸣乐器，音高由腔体容积与开孔总面积决定，而非有效管长」依 Hornbostel–Sachs 分类与管乐器声学
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「陶笛属闭腔气鸣乐器，音高由腔体容积与开孔总面积决定，而非有效管长」依 Hornbostel–Sachs 分类与管乐器声学
   - 「十二孔陶笛（中音 C 调）音域约 A4–F6」依通行乐器资料；不同型号差异较大
   - 「19 世纪意大利由 Donati 等人改良定型为现代陶笛；同类闭腔乐器在世界多地古已有之」依乐器史
   - ⚠️ 库内没有标题可确认为陶笛的曲目 —— 本条给出的是**同为哨嘴驱动的竖笛**曲目作音色参照，音色由试听件负责
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ocarina · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -196,6 +197,16 @@ updated: 2026-09-26
   闭腔限制了它可变化的空间。
 - "中国的埙就是陶笛。" 两者都是闭腔陶制吹奏乐器，属同类思路，
   但形制、指法与历史传统各自独立 —— 相似不等于同源（见中国乐器部分）。
+
+## 练习与入门
+
+陶笛（ocarina）是「指法密集、半孔滑音、俯吹 bending」的闭管吹奏乐器，入门核心是「持握 + 指法 + 气息角度」。
+
+1. **持握方式。** 十二孔陶笛常用双手十指按孔，持握姿势与竖笛差别很大。初学先调好持握姿势（双手十指自然按孔）。
+2. **指法密集。** 因为音孔少、音域窄，跨音域常靠交叉指法与气息配合。初学先练基本指法（从低音区开始），建立指法记忆。
+3. **半孔与俯吹。** 用手指在孔上滑入滑出得滑音（陶笛上很常用）；俯吹（bending）靠改变吹气角度压低音高约一个半音。初学先练基本发音，再练滑音与俯吹。
+4. **常见误区**：① 用竖笛的持握弹陶笛——十二孔陶笛要双手十指；② 忽视气息角度——音高靠气息角度配合，不只靠指法；③ 一上来就练俯吹滑音——要在基本发音稳后才碰。
+5. **自测标准**：持握姿势稳定；基本指法干净（含交叉指法）；能吹简单旋律（俯吹滑音可后学）。达到这三条，就可以练简单陶笛曲了。
 
 ## 下一步
 
@@ -375,6 +386,25 @@ odd harmonics). "Closed" does not mean the same thing for the two.
 - "The Chinese xun is an ocarina." Both are closed ceramic wind instruments and share the same idea,
   but their forms, fingerings and traditions are independent — resemblance is not common origin (see
   Chinese instruments).
+
+## Practice and getting started
+
+The ocarina is a closed-pipe wind instrument of "dense fingerings, half-hole slides and bending"; the
+beginner's core is "holding, fingerings and breath angle".
+
+1. **Holding.** The twelve-hole ocarina is often held with all ten fingers on the holes, a posture very
+   different from the recorder. Set the holding posture first (all ten fingers on the holes naturally).
+2. **Dense fingerings.** With few holes and a narrow range, crossing registers often relies on cross-fingerings
+   and breath coordination. Drill basic fingerings (from the low register) first to build finger memory.
+3. **Half-holes and bending.** Sliding a finger in and out of a hole gives a slide (common on the ocarina);
+   bending lowers the pitch about a semitone by changing the blow angle. Drill basic tone first, then slides
+   and bending.
+4. **Common pitfalls**: (1) holding it like a recorder — the twelve-hole ocarina wants all ten fingers; (2)
+   ignoring the breath angle — pitch relies on breath-angle coordination, not only fingerings; (3) jumping to bending
+   and slides at once — they wait until basic tone is steady.
+5. **Self-check**: a stable holding posture; clean basic fingerings (including cross-fingerings); a simple
+   melody played (bending and slides can come later). Meet these three and you can play simple ocarina
+   pieces.
 
 ## Next
 

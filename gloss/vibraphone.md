@@ -17,7 +17,8 @@ links:
   - "[[glossary:xylophone]]"
 sources:
   - 各语种乐器名与 vibraphone 的构词，参 The New Grove Dictionary of Music and Musicians, "Vibraphone"；译名依通行音乐术语词典
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Vibraphone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

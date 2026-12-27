@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Divertimento, 用于核对编制与场合
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2, 用于核对十八世纪社交音乐的语境
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Divertimento · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"French Horn","synth":"brass","phrase":["C4","E4","G4","C5","G4","E4","C4","G3"],"label":"圆号在社交合奏里的号角句","label_en":"A horn call inside social ensemble music","hint":"听圆号只吹整句和声支点，旋律交给弦乐或双簧管","hint_en":"Hear the horn hold whole phrases of harmonic support while the tune belongs to strings or oboe"}
 ```
+
+## 延伸核对
+
+《嬉游曲》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:divertimento]]展开；音色参照可对照[[instrument:french-horn]]。条目附带的 4 条曲库参照（mutopia-001299、pdmx-002699、giantmidi-006897、giantmidi-000995）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ A divertimento is not necessarily unserious, since Mozart wrote intricate counte
 ```audiolab
 {"type": "instrument", "gm": "French Horn", "synth": "brass", "phrase": ["C4", "E4", "G4", "C5", "G4", "E4", "C4", "G3"], "label": "A horn call inside social ensemble music", "label_en": "A horn call inside social ensemble music", "hint": "听圆号只吹整句和声支点，旋律交给弦乐或双簧管", "hint_en": "Hear the horn hold whole phrases of harmonic support while the tune belongs to strings or oboe"}
 ```
+
+## Verification notes
+
+For Divertimento, its time coordinate is [[period:classical]]; further reading centres on [[glossary:divertimento]]; timbre references include [[instrument:french-horn]]. The 4 catalogue references (mutopia-001299, pdmx-002699, giantmidi-006897, giantmidi-000995) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

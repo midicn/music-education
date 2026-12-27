@@ -23,7 +23,8 @@ instances:
 sources:
   - 普雷托里乌斯生平、沃尔芬比特尔宫廷职位与著作，参 The New Grove Dictionary of Music and Musicians 的 Praetorius 条
   - 《音乐大全》1614 至 1620 年三卷与《锡安之歌》九卷，参通行德国宗教音乐研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Michael%20Praetorius · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Recorder","synth":"blown","phrase":["F4","F4","G4","A4","G4","F4","E4","F4"],"label":"圣诞圣咏的骨架，四声部里最高的一条","label_en":"A Christmas chorale frame, the top of four parts","hint":"借 Recorder 示意高声部。真实的编配里旋律常被拉长，下面三个声部同时唱出和声，这里只有旋律。","hint_en":"A Recorder stands in for the top part. In the real setting the melody is often stretched out while three lower voices sound the harmony; here you hear the tune alone."}
 ```
+
+## 延伸核对
+
+《米夏埃尔·普雷托里乌斯》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:counterpoint]]展开；音色参照可对照[[instrument:crumhorn]]。条目附带的 4 条曲库参照（giantmidi-008222、mutopia-000053、pdmx-001248、pdmx-001817）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ His arrangements widened the Lutheran chorale from unison congregational song in
 ```audiolab
 {"type": "instrument", "gm": "Recorder", "synth": "blown", "phrase": ["F4", "F4", "G4", "A4", "G4", "F4", "E4", "F4"], "label": "A Christmas chorale frame, the top of four parts", "label_en": "A Christmas chorale frame, the top of four parts", "hint": "借 Recorder 示意高声部。真实的编配里旋律常被拉长，下面三个声部同时唱出和声，这里只有旋律。", "hint_en": "A Recorder stands in for the top part. In the real setting the melody is often stretched out while three lower voices sound the harmony; here you hear the tune alone."}
 ```
+
+## Verification notes
+
+For Michael Praetorius, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:counterpoint]]; timbre references include [[instrument:crumhorn]]. The 4 catalogue references (giantmidi-008222, mutopia-000053, pdmx-001248, pdmx-001817) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

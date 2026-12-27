@@ -22,7 +22,8 @@ instances:
 sources:
   - 珀塞尔生平、威斯敏斯特教堂职位与作品编号，参 The New Grove Dictionary of Music and Musicians, "Purcell, Henry"
   - 《狄多与埃涅阿斯》与半歌剧的体裁背景，参通行珀塞尔研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Henry%20Purcell · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["G3","F#3","F3","E3","D3","C3","B2","A2"],"label":"珀塞尔的固定低音：一段路反复走","label_en":"Purcell's ground bass: one path, walked again and again","hint":"借大键琴近似：听低音每次回到起点，上面的声部却越走越远。真正的《狄多哀歌》还有人声，低音只是地基。","hint_en":"A harpsichord stands in: hear the bass return to its starting point while the line above travels further. The real Dido lament adds a voice; the bass is only the foundation."}
 ```
+
+## 延伸核对
+
+《珀塞尔》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:anthem]]展开；音色参照可对照[[instrument:organ]]、[[instrument:harpsichord]]。条目附带的 3 条曲库参照（pdmx-000862、mutopia-001357、pdmx-002789）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ After Purcell, English opera fell mostly silent until the twentieth century redi
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["G3","F#3","F3","E3","D3","C3","B2","A2"],"label":"Purcell's ground bass: one path, walked again and again","label_en":"Purcell's ground bass: one path, walked again and again","hint":"A harpsichord stands in: hear the bass return to its starting point while the line above travels further. The real Dido lament adds a voice; the bass is only the foundation.","hint_en":"A harpsichord stands in: hear the bass return to its starting point while the line above travels further. The real Dido lament adds a voice; the bass is only the foundation."}
 ```
+
+## Verification notes
+
+For Henry Purcell, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:anthem]]; timbre references include [[instrument:organ]], [[instrument:harpsichord]]. The 3 catalogue references (pdmx-000862, mutopia-001357, pdmx-002789) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

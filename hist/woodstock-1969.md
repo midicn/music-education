@@ -23,11 +23,21 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Woodstock".
   - Michael Lang, The Road to Woodstock (Ecco, 2009).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Woodstock%2C%201969 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 1969年8月，四十多万人涌进纽约州伯塞尔的农场。原定几万人的场地被冲垮，雨水与泥泞把三天演出变成一代人的集体记忆。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1969年8月15日至18日，纽约州伯塞尔附近的亚斯格农场。 |
+| 发生了什么 | 三十二组艺人轮番上台，包括琼·贝兹、桑塔纳与吉米·亨德里克斯。 |
+| 改变了什么 | 摇滚从俱乐部与体育馆升级为大规模户外仪式，音乐节成为产业。 |
+| 听这个转折 | 库中没有伍德斯托克的现场录音，也没有摇滚乐队的可用版本；以下四首是当日曲目或相关曲调的其他录音。 |
 
 ## 时间与地点
 
@@ -52,10 +62,23 @@ updated: 2026-10-28
 ## 相关条目
 
 这条转折属于[[period:contemporary]]，连接[[glossary:electric-guitar]]、[[instrument:electric-guitar]]与[[instrument:popular-voice]]。
+
+## 延伸核对
+
+《伍德斯托克1969》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:electric-guitar]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:popular-voice]]。条目附带的 4 条曲库参照（pdmx-000816、wikifonia-000347、pdmx-001144、pdmx-000442）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 In August 1969 over 400,000 people crowded onto a farm in Bethel, New York. A site planned for a few tens of thousands was overrun, and rain and mud turned three days into a collective memory.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | 15 to 18 August 1969, Max Yasgur's farm near Bethel. |
+| What happened | Thirty-two acts appeared, among them Joan Baez, Santana and Jimi Hendrix. |
+| What changed | Rock moved from clubs to a mass outdoor ritual, and the festival became an industry. |
+| Listen for the turn | The library holds no Woodstock recordings and no rock-band versions; these four are other recordings of festival songs. |
 
 ## Time and place
 
@@ -80,4 +103,10 @@ The library holds no Woodstock recordings and no rock-band versions; these four 
 ## Related entries
 
 This turn belongs to [[period:contemporary]] and connects [[glossary:electric-guitar]], [[instrument:electric-guitar]] and [[instrument:popular-voice]].
+
+## Verification notes
+
+For Woodstock, 1969, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:electric-guitar]]; timbre references include [[instrument:electric-guitar]], [[instrument:popular-voice]]. The 4 catalogue references (pdmx-000816, wikifonia-000347, pdmx-001144, pdmx-000442) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

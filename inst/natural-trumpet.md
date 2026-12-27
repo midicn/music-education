@@ -26,11 +26,12 @@ instances:
   - pdmx-002313 | 海顿 降 E 大调小号协奏曲 Hob.VIIe:1 —— 为**有键小号**而作，正好处在自然小号与活塞小号之间
 sources:
   - 结构依通行制琴资料：无活塞阀门，管身展开约 2.2 米（比现代降 B 小号长约一半），管径较细，喇叭口较小
-  - 「自然小号只能吹出泛音列上的音，音高由唇部张力与气息选择泛音」依管乐器声学
+  - https://www.acs.psu.edu/drussell/Demos.html · 「自然小号只能吹出泛音列上的音，音高由唇部张力与气息选择泛音」依管乐器声学
   - 「巴洛克时期的高音技巧称 clarino，可上探至泛音列第 12 次以上」依乐器史与巴洛克演奏传统
   - 「19 世纪被活塞小号取代，20 世纪随古乐运动复兴」依乐器史
   - ⚠️ 库内没有标题可确认为自然小号的曲目 —— 本条给出的是**巴洛克小号曲目**（现代小号演奏）作对照，音色由试听件负责
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Natural%20Trumpet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -217,6 +218,16 @@ updated: 2026-09-26
   一件用键开孔补齐半音的过渡乐器。
 - "它已经灭绝了。" 20 世纪古乐运动让它完全复活，
   今天有一批专职的巴洛克小号演奏者。
+
+## 练习与入门
+
+自然小号是「无按键、音高全由嘴唇振动状态决定」的巴洛克铜管，入门核心是「纯唇部控制 + 泛音列」。
+
+1. **一切靠唇部张力与气息。** 自然小号无按键，音高完全由嘴唇振动状态决定——演奏是纯唇部控制的技术。初学先练中音区长音，找到稳定口型与唇部张力。
+2. **泛音列是音源。** 自然小号只能吹泛音列上的音（无按键改变管长），初学先练低音泛音（1-2-3），再练高音跳进。
+3. **克拉里诺与普林齐帕莱两种风格。** 前者在高音区吹旋律（clarino），后者在中低音区吹号角式长音与节奏型（principale）。初学先练 principale 风格。
+4. **常见误区**：① 用现代小号指法想法吹——自然小号无按键，音高全靠唇部；② 一上来就吹克拉里诺高音——clarino 极难，要先练稳 principale；③ 忽视变调管——巴洛克乐手常备多套 crook 换调，单支自然小号调性固定。
+5. **自测标准**：中音区长音唇部控制稳定；低音泛音（1-3）能吹清；principale 风格节奏型稳。达到这三条，就可以练简单巴洛克小号声部了。
 
 ## 下一步
 
@@ -415,6 +426,26 @@ different register. Haydn's famous concerto was written for it, not for the natu
   instrument using keys over holes.
 - "It is extinct." The 20th-century early-music movement revived it completely, and there are now
   dedicated performers.
+
+## Practice and getting started
+
+The natural trumpet is a Baroque brass instrument with "no valves, pitch decided entirely by lip vibration
+state"; the beginner's core is "pure lip control and the harmonic series".
+
+1. **Everything relies on lip tension and breath.** The natural trumpet has no valves; pitch is decided entirely by lip
+   vibration state, so playing is a pure lip-control technique. Drill middle-register long tones first to find
+   a stable embouchure and lip tension.
+2. **The harmonic series is the source.** The natural trumpet can only sound notes on the harmonic series (no
+   valves to change tube length); drill low harmonics (1–2–3) first, then high leaps.
+3. **Two styles: clarino and principale.** The former plays melody in the high register (clarino), the latter
+   horn-like long tones and rhythm in the middle-low register (principale). A beginner should drill
+   principale first.
+4. **Common pitfalls**: (1) thinking in modern trumpet fingerings — the natural trumpet has no valves, and
+   pitch is all lip-work; (2) jumping to clarino high notes at once — clarino is extremely hard, so steady
+   principale first; (3) ignoring crooks — Baroque players kept several crooks for changing key, and a single
+   natural trumpet has a fixed key.
+5. **Self-check**: stable lip control on middle-register long tones; low harmonics (1–3) produced clearly;
+   steady principale rhythm patterns. Meet these three and you can play simple Baroque trumpet parts.
 
 ## Next
 

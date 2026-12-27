@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Requiem 与 Funeral music 条目，用于核对安魂弥撒与葬礼音乐的体裁史
   - The Cambridge History of Nineteenth-Century Music（Cambridge University Press，2002），用于核对19世纪公共悼念与音乐的关系
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Death · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-11-02
 ## 接着读
 
 [[glossary:requiem]] 提供仪式框架，[[period:classical]] 的公共葬礼把它带出教堂，[[instrument:organ]] 则把哀悼留在石墙里。
+
+## 延伸核对
+
+《死亡与音乐》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:requiem]]展开；音色参照可对照[[instrument:organ]]。条目附带的 3 条曲库参照（pdmx-000183、atepp-005365、giantmidi-002117）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ When comparing a funeral march with a requiem setting, begin with purpose and sc
 ## Read next
 
 [[glossary:requiem]] supplies the ritual frame; the public funerals of [[period:classical]] carried it outside the church, and the [[instrument:organ]] kept mourning inside stone walls.
+
+## Verification notes
+
+For Music and Death, its time coordinate is [[period:classical]]; further reading centres on [[glossary:requiem]]; timbre references include [[instrument:organ]]. The 3 catalogue references (pdmx-000183, atepp-005365, giantmidi-002117) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -22,7 +22,8 @@ instances:
 sources:
   - 圣-桑生平、玛德莱娜教堂任职与法国民族音乐协会，参 The New Grove Dictionary of Music and Musicians 的 Saint-Saëns 条目
   - 管弦乐与协奏曲的听点参通行作品分析，实例说明由本站撰写
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Saint-Sa%C3%ABns · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["G3","D4","B4","G4","F#4","D4","B3","G3"],"label":"圣-桑：大提琴先唱，乐队后到","label_en":"Saint-Saëns: the cello sings first, the orchestra follows","hint":"借大提琴近似：听独奏把主题完整唱完，再想象乐队用同一材料回应。圣-桑的句子很整齐，但和声转弯处总有一下意外。","hint_en":"A cello stands in: hear the solo state the whole theme before the orchestra answers with the same material. Saint-Saëns keeps his phrases neat, but the harmonic turns always bring a small surprise."}
 ```
+
+## 延伸核对
+
+《圣-桑》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:tone-poem]]展开；音色参照可对照[[instrument:organ]]、[[instrument:cello]]。条目附带的 3 条曲库参照（pdmx-000160、pdmx-001271、pdmx-001980）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ He proved that a French composer could master the large Austro-German forms whil
 ```audiolab
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["G3","D4","B4","G4","F#4","D4","B3","G3"],"label":"Saint-Saëns: the cello sings first, the orchestra follows","label_en":"Saint-Saëns: the cello sings first, the orchestra follows","hint":"A cello stands in: hear the solo state the whole theme before the orchestra answers with the same material. Saint-Saëns keeps his phrases neat, but the harmonic turns always bring a small surprise.","hint_en":"A cello stands in: hear the solo state the whole theme before the orchestra answers with the same material. Saint-Saëns keeps his phrases neat, but the harmonic turns always bring a small surprise."}
 ```
+
+## Verification notes
+
+For Saint-Saëns, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:tone-poem]]; timbre references include [[instrument:organ]], [[instrument:cello]]. The 3 catalogue references (pdmx-000160, pdmx-001271, pdmx-001980) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

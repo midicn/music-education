@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用网络资源鉴别经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Choosing%20Online%20Music%20Resources · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -67,7 +68,16 @@ updated: 2026-09-28
 - 用耳朵检验一切资源：[[concept:ear-training|练耳的意义与方法]]。
 - 用方法消化一切资源：[[concept:practice-method|练习方法]]。
 - 从一个信得过的起点开始：[[instrument:piano|钢琴]]。
-:::
+
+## 继续系统学习
+
+围绕「在线资源怎么挑」这个起步问题，下面按由浅入深列出课程；若想把“三把筛子：来源可核、结构完整、能留下来”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 18 课 · 二十世纪至今](../../course/course-l18-modern/)
+- [第 20 课 · 听赏方法](../../course/course-l20-listening/)
+- [第 31 课 · 用 AI 辅助](../../course/course-l31-ai/)
+
+
 
 ::: en
 Online music resources reach choice paralysis: video tutorials, score libraries, Q&A communities, open courses, datasets. **The problem was never scarcity — it is judging, in thirty seconds, whether a resource deserves your investment.**
@@ -111,4 +121,13 @@ Music has its structures too — the "ii–V–I" ending, the most common full s
 - Test every resource with your ears: [[concept:ear-training|Ear Training]].
 - Digest every resource with method: [[concept:practice-method|How to Practise]].
 - Start from something trustworthy: the [[instrument:piano|piano]].
-:::
+
+## Continue with the course
+
+For the starting question “Choosing Online Music Resources”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Three sieves — verifiable source, complete structure, built to last
+
+- [Lesson 18 · Twentieth Century to Now](../../course/course-l18-modern/)
+- [Lesson 20 · Listening Methods](../../course/course-l20-listening/)
+- [Lesson 31 · Working with AI](../../course/course-l31-ai/)
+
+

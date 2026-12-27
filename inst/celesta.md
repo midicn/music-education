@@ -28,10 +28,11 @@ sources:
   - "https://www.yamaha.com/en/musical_instrument_guide/marimba/"
   - "https://www.yamaha.com/en/musical_instrument_guide/celesta/play/"
   - 结构依通行制琴资料：外形如小型立式钢琴，**键盘**通过击槌机构敲击一排**钢片**；钢片下方有木质共鸣箱
-  - 「钢片琴属**体鸣**的有音高乐器 —— 振动体是钢片；键盘只是触发机构」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「钢片琴属**体鸣**的有音高乐器 —— 振动体是钢片；键盘只是触发机构」依 Hornbostel–Sachs 分类
   - 「常见音域 C3–C8（五组）」依通行乐器资料
   - 「1886 年由法国乐器制造者 Auguste Mustel 定型」依乐器史
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Celesta · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

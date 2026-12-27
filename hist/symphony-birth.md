@@ -21,7 +21,8 @@ instances:
 sources:
   - Taruskin, Music in the Eighteenth Century（Oxford, 2005），用于核对交响曲早期形态与曼海姆乐队
   - Grove Music Online 的 Symphony 与 Stamitz 条目，用于交叉核对年代与体裁细节
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Birth%20of%20the%20Symphony · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:classical]]，关键词见 [[glossary:symphony]] 与 [[glossary:sonata-form]]。
+
+## 延伸核对
+
+《交响曲的诞生》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:symphony]]、[[glossary:sonata-form]]展开。条目附带的 3 条曲库参照（pdmx-000622、pdmx-002233、pdmx-001715）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Begin with Haydn's early Symphony No. 2, small in forces and still courtly in to
 ## Read next
 
 This turn belongs to [[period:classical]]; see [[glossary:symphony]] and [[glossary:sonata-form]].
+
+## Verification notes
+
+For Birth of the Symphony, its time coordinate is [[period:classical]]; further reading centres on [[glossary:symphony]], [[glossary:sonata-form]]. The 3 catalogue references (pdmx-000622, pdmx-002233, pdmx-001715) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

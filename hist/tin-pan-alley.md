@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Tin Pan Alley（Oxford University Press），用于核对出版街与年代
   - David A. Jasen, Tin Pan Alley, An Encyclopedia of the Golden Age of American Song（Routledge, 2003），用于核对歌曲作者与曲目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tin%20Pan%20Alley · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G4","B4","D5","B4","G4","A4","B4","A4","G4","E4","D4","G4"],"label":"歌曲开头的钢琴骨架","label_en":"A song's piano frame","hint":"听右手给旋律、左手补和声，句尾回到主音","hint_en":"Hear the right hand carry melody and the left fill harmony, returning home at the end"}
 ```
+
+## 延伸核对
+
+《锡盘巷》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-004939、giantmidi-004940、giantmidi-004932、giantmidi-005814）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Tin Pan Alley is a publishing and writing system, not a musical style. It also p
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G4","B4","D5","B4","G4","A4","B4","A4","G4","E4","D4","G4"],"label":"A song's piano frame","hint":"Hear the right hand carry melody and the left fill harmony, returning home at the end"}
 ```
+
+## Verification notes
+
+For Tin Pan Alley, its time coordinate is [[period:modern]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-004939, giantmidi-004940, giantmidi-004932, giantmidi-005814) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

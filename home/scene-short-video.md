@@ -13,7 +13,8 @@ alias: [短视频配乐, 短视频背景音乐, short video music]
 order: 7
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
-updated: 2026-10-31
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20for%20Short%20Video · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -42,7 +43,17 @@ updated: 2026-10-31
 - 前 2 秒内出现可辨识的钩子或明确节奏型。
 - 循环点无爆音，首尾电平差不超过 0.5 dB。
 - 响度约 −14 LUFS，真峰值 ≤ −1 dBTP，手机外放人声仍清楚。
-:::
+
+## 衔接系统课程
+
+要把「短视频背景乐」这件事真正做成，建议顺着下面的课程把“前两秒决定有没有人留下，结尾决定有没有人重看”背后的基础补齐；每课都有讲解、图示、练习与验收。
+
+- [第 1 课 · 声音是什么](../course/course-l01-sound/)
+- [第 28 课 · 录音基础](../course/course-l28-recording/)
+- [第 30 课 · 混音概念](../course/course-l30-mixing/)
+- [第 32 课 · 毕业项目](../course/course-l32-capstone/)
+
+
 
 ::: en
 Short video gives music no time to set up. One thumb movement and your intro is gone.
@@ -70,4 +81,14 @@ Fifteen to sixty seconds that can sit under speech or picture, **with a hook in 
 - A recognisable hook or clear rhythmic figure appears within the first two seconds.
 - The loop point has no click, and start and end levels differ by no more than 0.5 dB.
 - Around −14 LUFS, true peak ≤ −1 dBTP, and speech stays clear on a phone speaker.
-:::
+
+## Where this connects in the course
+
+To build the foundations behind “Music for Short Video”, work through the matching lessons below in order; each includes explanations, diagrams, practice and acceptance checks — focus: The first two seconds decide whether they stay; the ending decides whether they replay
+
+- [Lesson 1 · What Sound Is](../course/course-l01-sound/)
+- [Lesson 28 · Recording Basics](../course/course-l28-recording/)
+- [Lesson 30 · Mixing Concepts](../course/course-l30-mixing/)
+- [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
+
+

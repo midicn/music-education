@@ -23,7 +23,8 @@ instances:
 sources:
   - Ted Gioia, The History of Jazz（Oxford University Press, 3rd ed., 2021），用于核对新奥尔良年代与人物
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry New Orleans，用于交叉核对乐队与录音
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=New%20Orleans%20Jazz · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["G4","Bb4","C5","Eb5","C5","Bb4","G4","F4"],"label":"前台小号的主题","label_en":"The front-line cornet theme","hint":"想象单簧管加花、长号滑奏，三支管同时说话","hint_en":"Imagine a clarinet decorating above and a trombone sliding below, three horns speaking at once"}
 ```
+
+## 延伸核对
+
+《新奥尔良爵士》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:trumpet]]、[[instrument:clarinet]]。条目附带的 4 条曲库参照（pdmx-001031、pdmx-000867、pdmx-000676、pdmx-001889）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Jazz did not begin in 1917; black bands had played for years without entering a 
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["G4","Bb4","C5","Eb5","C5","Bb4","G4","F4"],"label":"The front-line cornet theme","hint":"Imagine a clarinet decorating above and a trombone sliding below, three horns speaking at once"}
 ```
+
+## Verification notes
+
+For New Orleans Jazz, its time coordinate is [[period:modern]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:trumpet]], [[instrument:clarinet]]. The 4 catalogue references (pdmx-001031, pdmx-000867, pdmx-000676, pdmx-001889) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -22,9 +22,10 @@ instances:
  - chinafolk-000957 | 《山歌出口就成腔》 —— 「成腔」：乌德琴是马卡姆（maqam）体系的载体——「腔」不是唱出来的效果，而是一套带微分音的调式规则；唱腔与琴腔用的是同一套音阶（C3 · 仅限学习研究）
  - chinafolk-004738 | 《一根丝线牵过河》 —— 「一根丝线」：乌德琴的弦是肠衣或尼龙，拨片（risha）古时用鹰羽制成——一根丝线牵过河，说的正是琴弦上那个「不量化」的音高（C3 · 仅限学习研究）
 sources:
- - 乌德琴史（Wikipedia Oud + Britannica Oud + worldinstruments 乐器数据库 + UNESCO 非遗名录 01867 + 11 世纪 Ibn al-Haytham 与 9 世纪 al-Kindi 的记述）—— **主线：名字是木头**：「Its name, from Arabic ʿūd (wood), refers to its aloe wood belly, in contrast to the skin bellies of earlier lutes」—— **其他条目命名第七极：材料名**（谚语名 djembe · 译音名 bili · 误会名 a cappella · 祖先名 mbira · 贬低原词 kora/jali · 西方伪名 djun djun · 动作名 balafon · **材料名 oud**）—— **一件乐器的名字来自它身上的一块木头，而这块木头正是它与前代（皮腹琴）分界的地方——名字记录的是一次技术替换**（对照「换身」谱系：TB-303 的电路 · 808 的元器件 · 电提琴的琴身消失 · **乌德琴从皮腹换成木腹**）。 **欧陆后裔链**：「the Arabic al-ʿūd entered French as le luth, and thence English as lute」—— **乌德琴 → 鲁特琴（lute）→ 维韦拉（vihuela）→ 吉他**； **整部图鉴里最庞大的一次「乐器出口」：一件中东乐器成了整个西方弦乐家族的祖先**（对照「乐器影响世界」谱系：约德尔造出 nostalgia 一词 · 班卓琴绕地球回非洲 · **乌德琴出口成整个西方古典弦乐的祖宗**）。 **无品 = 能唱半个音**：「no frets and a smaller neck」是它与西方鲁特琴的「根本差别」； **无品不是省略，是能力**——「in Arabic and Turkish music, both of which use micro-tonal intervals (maqam and makam) that lie between the notes of the Western chromatic scale」—— **整把琴为微分音而设计**：左手指腹在无品指板上按出的位置可以落在两个半音之间，**这是其他条目「音准不是刻度而是位置」的极端标本**（对照马特诺电压控制：音高是连续量 · auto-tune：音高被量化到刻度 · **乌德琴：音高由手指的物理位置连续给出**）。 **最早的一次「用手指量尺寸」**：9 世纪哲学家 al-Kindi 在《Risāla fī-l-Luḥūn wa-n-Nagham》里给出乌德琴的完整尺寸记述——全长三十六个「关节指」= 三个 ashbār，宽十五指，深七指半，琴桥后留六指，**弦长三十指，琴颈十指，琴体二十指**， **每个数字都是「手指」——因为制琴师的手就是尺子**（ **整部图鉴里最古老的一次「人体测量学」：一件乐器的规格以手指为单位写下来，比「米」早了一千年**）。 **琴体是一只被劈开的圆**：「that the back (soundbox) be well rounded and its thinning (kharṭ) done towards the neck, as if it had been a round body drawn with a compass which was cut in two in order to extract two ʿūds」—— **「用圆规画一个圆，然后把它劈成两半」——这是弦乐箱体的几何起点，也是其他条目所有「碗形共鸣腔」家族的共同祖先**（对照巴拉风的葫芦腔 · 马林巴的共鸣管 · **乌德琴的多片木肋拼碗**）。 **形制**：梨形深琴体 · **碗形背由多片硬木薄肋（胡桃 · 桃花心木 · 紫檀 · 枫）边对边胶合** · 面板多用云杉或雪松并镂出圆形音孔与木制音花（rose）· 短颈无品 · **弦轴箱后折**（弦轴设在轴箱两侧，增加弦在琴枕处的张力，是它的视觉签名）· 11 弦（5 组双弦 + 1 根单低音）；HS 321.321-6（复合弦鸣 · 拨弦 · 与 sitar、欧洲鲁特琴同科）—— **HS 编号完全相同这件事，本身就是一条历史证据**。 **两大学派**：**阿拉伯式**（更重、更深、更响）与**土耳其式**（更轻、更亮、定音高一个全音）。 **拨片叫 risha**：传统以鹰羽制成，今用塑料或角质。 **前史**：前伊斯兰的波斯 · 阿拉伯 · 美索不达米亚弦乐器只有三弦、小琴体、无弦轴；伊斯兰时代琴体加大、加第四弦、并加上弦轴箱（buntuk）—— **「加一个弦轴箱」是一次结构性的解放**（对照「加一个小零件改变一整族乐器」：808 的 out-of-spec 晶体管 · 巴拉风的葫芦膜 · **乌德琴的弦轴箱**）。 **barbat 是它的直系前身**（7 世纪波斯已见）；**古乐器有四个名字**：bamm · maṭlaṭ · maṭnā · zīr（按音高从低到高），9 世纪加第五弦 ḥād（"sharp"）以凑满两个八度—— **「一套以音高命名的弦」，是整部图鉴里最早的乐器「谱表」之一**（对照 bianzhong-tuning 钟读律制 · 埙读音程 · **乌德琴的弦名就是音名**）。 **maqam 与札尔**：**中世纪理论家讨论乌德琴上的品格与 maqāmāt 的音程关系**；「Surviving pictures of the oud show no frets, but it is possible that both fretted and fretless types were used」—— **「品格存不存在」是文献与图像各说各话的一个悬案**：**实物无品格，理论家却在讨论它的品格**（ **整部图鉴里最典型的一次「理论跑在实物前面」**）。 **Ziryab**（9 世纪，波斯歌手）把乌德琴带入安达卢西亚并改造其形制与调弦—— **一个歌手改造了一件乐器，然后乐器改写了整个西方音乐**（对照「演奏者即发明者」谱系：Talk box 的三种争名 · Ziryab 的 Ziryab 式新调式（曾被称作「Ziryab's mode」）—— **今天在伊朗与叙利亚以 UNESCO 非遗的名义被保护（2022 年第 17 届 · 编号 01867）**）。 **三幕迁移**：美索不达米亚（长颈鲁特琴）→ 伊斯兰黄金时代（al-ʿūd 成为文明核心乐器，al-Kindi 与 al-Farabi 用它写理论）→ 欧洲（经安达卢西亚与十字军东征，13 世纪欧洲鲁特琴成形，欧洲工匠**加上品格**以配合西方音阶）—— **「加品格」是这次出口的关键动作**—— 东方保留无品，西方发展有品——同一种琴分道扬镳（ **其他条目「同一源头的两种命运」标本：两个新奥尔良 · 两种新奥尔良的爵士 · 一只琴分成东西两半**）。 **最古老的一把**：现存最古老的乌德琴被认为藏在布鲁塞乐器博物馆。 **代表演奏家**：Farid al-Atrash · Munir Bashir · Riad al-Sunbati · Anouar Brahem · Naseer Shamma · Marcel Khalife · Dhafer Youssef。
+ - https://en.wikipedia.org/wiki/Special:Search?search=The%20oud · 乌德琴史（Wikipedia Oud + Britannica Oud + worldinstruments 乐器数据库 + UNESCO 非遗名录 01867 + 11 世纪 Ibn al-Haytham 与 9 世纪 al-Kindi 的记述）—— **主线：名字是木头**：「Its name, from Arabic ʿūd (wood), refers to its aloe wood belly, in contrast to the skin bellies of earlier lutes」—— **其他条目命名第七极：材料名**（谚语名 djembe · 译音名 bili · 误会名 a cappella · 祖先名 mbira · 贬低原词 kora/jali · 西方伪名 djun djun · 动作名 balafon · **材料名 oud**）—— **一件乐器的名字来自它身上的一块木头，而这块木头正是它与前代（皮腹琴）分界的地方——名字记录的是一次技术替换**（对照「换身」谱系：TB-303 的电路 · 808 的元器件 · 电提琴的琴身消失 · **乌德琴从皮腹换成木腹**）。 **欧陆后裔链**：「the Arabic al-ʿūd entered French as le luth, and thence English as lute」—— **乌德琴 → 鲁特琴（lute）→ 维韦拉（vihuela）→ 吉他**； **整部图鉴里最庞大的一次「乐器出口」：一件中东乐器成了整个西方弦乐家族的祖先**（对照「乐器影响世界」谱系：约德尔造出 nostalgia 一词 · 班卓琴绕地球回非洲 · **乌德琴出口成整个西方古典弦乐的祖宗**）。 **无品 = 能唱半个音**：「no frets and a smaller neck」是它与西方鲁特琴的「根本差别」； **无品不是省略，是能力**——「in Arabic and Turkish music, both of which use micro-tonal intervals (maqam and makam) that lie between the notes of the Western chromatic scale」—— **整把琴为微分音而设计**：左手指腹在无品指板上按出的位置可以落在两个半音之间，**这是其他条目「音准不是刻度而是位置」的极端标本**（对照马特诺电压控制：音高是连续量 · auto-tune：音高被量化到刻度 · **乌德琴：音高由手指的物理位置连续给出**）。 **最早的一次「用手指量尺寸」**：9 世纪哲学家 al-Kindi 在《Risāla fī-l-Luḥūn wa-n-Nagham》里给出乌德琴的完整尺寸记述——全长三十六个「关节指」= 三个 ashbār，宽十五指，深七指半，琴桥后留六指，**弦长三十指，琴颈十指，琴体二十指**， **每个数字都是「手指」——因为制琴师的手就是尺子**（ **整部图鉴里最古老的一次「人体测量学」：一件乐器的规格以手指为单位写下来，比「米」早了一千年**）。 **琴体是一只被劈开的圆**：「that the back (soundbox) be well rounded and its thinning (kharṭ) done towards the neck, as if it had been a round body drawn with a compass which was cut in two in order to extract two ʿūds」—— **「用圆规画一个圆，然后把它劈成两半」——这是弦乐箱体的几何起点，也是其他条目所有「碗形共鸣腔」家族的共同祖先**（对照巴拉风的葫芦腔 · 马林巴的共鸣管 · **乌德琴的多片木肋拼碗**）。 **形制**：梨形深琴体 · **碗形背由多片硬木薄肋（胡桃 · 桃花心木 · 紫檀 · 枫）边对边胶合** · 面板多用云杉或雪松并镂出圆形音孔与木制音花（rose）· 短颈无品 · **弦轴箱后折**（弦轴设在轴箱两侧，增加弦在琴枕处的张力，是它的视觉签名）· 11 弦（5 组双弦 + 1 根单低音）；HS 321.321-6（复合弦鸣 · 拨弦 · 与 sitar、欧洲鲁特琴同科）—— **HS 编号完全相同这件事，本身就是一条历史证据**。 **两大学派**：**阿拉伯式**（更重、更深、更响）与**土耳其式**（更轻、更亮、定音高一个全音）。 **拨片叫 risha**：传统以鹰羽制成，今用塑料或角质。 **前史**：前伊斯兰的波斯 · 阿拉伯 · 美索不达米亚弦乐器只有三弦、小琴体、无弦轴；伊斯兰时代琴体加大、加第四弦、并加上弦轴箱（buntuk）—— **「加一个弦轴箱」是一次结构性的解放**（对照「加一个小零件改变一整族乐器」：808 的 out-of-spec 晶体管 · 巴拉风的葫芦膜 · **乌德琴的弦轴箱**）。 **barbat 是它的直系前身**（7 世纪波斯已见）；**古乐器有四个名字**：bamm · maṭlaṭ · maṭnā · zīr（按音高从低到高），9 世纪加第五弦 ḥād（"sharp"）以凑满两个八度—— **「一套以音高命名的弦」，是整部图鉴里最早的乐器「谱表」之一**（对照 bianzhong-tuning 钟读律制 · 埙读音程 · **乌德琴的弦名就是音名**）。 **maqam 与札尔**：**中世纪理论家讨论乌德琴上的品格与 maqāmāt 的音程关系**；「Surviving pictures of the oud show no frets, but it is possible that both fretted and fretless types were used」—— **「品格存不存在」是文献与图像各说各话的一个悬案**：**实物无品格，理论家却在讨论它的品格**（ **整部图鉴里最典型的一次「理论跑在实物前面」**）。 **Ziryab**（9 世纪，波斯歌手）把乌德琴带入安达卢西亚并改造其形制与调弦—— **一个歌手改造了一件乐器，然后乐器改写了整个西方音乐**（对照「演奏者即发明者」谱系：Talk box 的三种争名 · Ziryab 的 Ziryab 式新调式（曾被称作「Ziryab's mode」）—— **今天在伊朗与叙利亚以 UNESCO 非遗的名义被保护（2022 年第 17 届 · 编号 01867）**）。 **三幕迁移**：美索不达米亚（长颈鲁特琴）→ 伊斯兰黄金时代（al-ʿūd 成为文明核心乐器，al-Kindi 与 al-Farabi 用它写理论）→ 欧洲（经安达卢西亚与十字军东征，13 世纪欧洲鲁特琴成形，欧洲工匠**加上品格**以配合西方音阶）—— **「加品格」是这次出口的关键动作**—— 东方保留无品，西方发展有品——同一种琴分道扬镳（ **其他条目「同一源头的两种命运」标本：两个新奥尔良 · 两种新奥尔良的爵士 · 一只琴分成东西两半**）。 **最古老的一把**：现存最古老的乌德琴被认为藏在布鲁塞乐器博物馆。 **代表演奏家**：Farid al-Atrash · Munir Bashir · Riad al-Sunbati · Anouar Brahem · Naseer Shamma · Marcel Khalife · Dhafer Youssef。
  - 对照线 ——**lute（鲁特琴）**： **乌德琴的直系欧洲后裔——加了品格，改了弦数，从「唱微分音」变成「唱西方音阶」**（对照「出口后的变种」：talk box 的美式欧式之争 · **乌德琴加品格 = 一次功能性的分家**）；**mandolin（曼陀林）**：同样是「出口后变声」的鲁特琴亲戚；**guqin**： **中国七弦琴的「无品 + 音准由指腹决定」与乌德琴同构**—— **两种古老大弦乐器的共同技术前提：无品**（ **其他条目「无品两大阵营」：东方（古琴 · 乌德琴）以指腹定位，西方（鲁特琴 · 吉他）以品格定位——一根手指代替了一排金属丝**）；**dutar / dombra / tanbur**： **中亚与西亚的鲁特琴族兄弟**（对照 dunun 三兄弟 · kora 一人分身 —— **「同族命名学」在欧亚大陆上的另一组样本**）；**santur**： **另一种「弓弦变体」——波斯桑图尔与中国的扬琴是同源近亲，弓代替了拨**（对照「同族两种激发方式」：弦鸣弓 vs 拨 vs 击）。
-updated: 2026-10-21
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20oud · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -116,6 +117,16 @@ updated: 2026-10-21
  <text x="320" y="350" text-anchor="middle" font-size="10" fill="#6E6A64">整部图鉴里最古老的一次人体测量学：规格以手指为单位写下，比用「米」早了一千年</text>
 </svg>
 ```
+
+## 练习与入门
+
+乌德琴（oud）是「无品、手指即音准、右手拨弦」的中东弹拨乐器，入门核心是「无品音准 + 右手拨弦 + 调弦」。
+
+1. **无品音准是第一课。** 乌德琴无品，音全凭耳朵与手指记忆（「手指就是音准」）。初学先练空弦听辨，建立各弦音高感，再练按音位置。
+2. **右手拨弦。** 乌德琴右手用指甲或拨片拨弦（传统不用义甲），音色靠拨弦角度与位置。初学先练基本拨弦（各弦单音），再练扫弦。
+3. **调弦要先认清。** 乌德琴弦名即音名（bamm、maṭlaṭ、maṭnā、zīr 等），调弦随乐种与地区而变。初学先认清自己学的调弦法。
+4. **常见误区**：① 用有品弹拨乐器（吉他）的按弦方式套乌德琴——它无品，音准靠耳朵；② 忽视调弦差异——乌德琴调弦随地区而变，要先认清；③ 一上来就练 maqam 装饰——maqam 是规则体系，要在基本按音稳后才碰。
+5. **自测标准**：空弦音高听辨可靠；基本拨弦各弦单音干净；认清调弦并能按出常用音。达到这三条，就可以练简单乌德琴曲与 maqam 框架了。
 
 ## 从巴格达到安达卢西亚
 
@@ -220,6 +231,26 @@ The soundboard has a round hole under a carved rose; the pegbox folds sharply ba
  <text x="320" y="350" text-anchor="middle" font-size="10" fill="#6E6A64">the oldest anthropometry on the site: dimensions in fingers, a millennium before metres</text>
 </svg>
 ```
+
+## Practice and getting started
+
+The oud is a Middle Eastern plucked instrument that is "fretless, with the finger as intonation and the right
+hand plucking"; the beginner's core is "fretless intonation, right-hand plucking and tuning".
+
+1. **Fretless intonation is the first lesson.** The oud has no frets, so pitch depends entirely on ear and
+   finger memory ("the finger is the intonation"). Drill open-string listening first to build a sense of each
+   string's pitch, then stopping positions.
+2. **Right-hand plucking.** The oud's right hand plucks with nail or plectrum (traditionally no false nails),
+   with tone from plucking angle and position. Drill basic plucking (single notes on each string) first, then
+   strumming.
+3. **Know the tuning first.** The oud's string names are the note names (bamm, maṭlaṭ, maṭnā, zīr etc.), and
+   tuning varies by genre and region. Know the tuning you are learning first.
+4. **Common pitfalls**: (1) using a fretted plucked instrument's stopping (like guitar) — it is fretless, and
+   intonation is by ear; (2) ignoring tuning differences — oud tuning varies by region, so know yours first;
+   (3) jumping to maqam ornamentation at once — the maqam is a rule system and waits until basic stopping is
+   steady.
+5. **Self-check**: reliable open-string pitch listening; clean basic plucking on each string; a known tuning
+   with common notes stopped. Meet these three and you can play simple oud pieces and maqam frameworks.
 
 ## From Baghdad to Andalusia
 

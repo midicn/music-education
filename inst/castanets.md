@@ -26,10 +26,11 @@ instances:
   - pdmx-000510 | Drake's Drum —— 标题指向打击乐的曲目，可作时代语汇的参照
 sources:
   - 结构依通行乐器资料：多由**硬木**（传统为黑檀、红木）制成，呈**贝壳形凹腔**；两片用绳穿连，握于掌心与拇指之间
-  - 「响板属**体鸣**乐器，无固定音高 —— 两片木壳互击，材料本身振动」依 Hornbostel–Sachs 分类
-  - 「凹腔形状使其发声清脆而有穿透力，与实心的敲击棒音色明显不同」依乐器声学
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「响板属**体鸣**乐器，无固定音高 —— 两片木壳互击，材料本身振动」依 Hornbostel–Sachs 分类
+  - https://www.acs.psu.edu/drussell/Demos.html · 「凹腔形状使其发声清脆而有穿透力，与实心的敲击棒音色明显不同」依乐器声学
   - 「西班牙传统中常成对使用（一手一对），并有专门的滚奏技法（carretilla）」依西班牙音乐传统
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Castanets · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

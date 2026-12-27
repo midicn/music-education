@@ -26,11 +26,12 @@ instances:
   - pdmx-002820 | 为三支小号与定音鼓而作的协奏曲 TWV 54:D4 —— 巴洛克打击乐的写法，与大鼓的现代用法形成对照
 sources:
   - 结构依通行制琴资料：大型圆筒鼓身，**两面蒙皮**，无响弦；管弦乐用单槌（或双槌）击奏，鼓身通常竖立或斜挂
-  - 「大鼓属**膜鸣**乐器，无固定音高」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「大鼓属**膜鸣**乐器，无固定音高」依 Hornbostel–Sachs 分类
   - 「管弦乐用大鼓与爵士鼓组的底鼓是同一原理的两种形态 —— 前者竖立、单槌击；后者横放、脚踏」依乐器制作与演奏通识
   - 「管弦乐里的大鼓鼓面直径常达 80 厘米以上」依通行制琴规格
   - 「**鼓面越大 → 基频越低**（张力不变时，膜的振动频率与直径成反比），余音也越难控制」依膜振动原理
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bass%20Drum · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

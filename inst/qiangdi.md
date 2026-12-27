@@ -33,7 +33,8 @@ sources:
  - **曲目与非遗**：「常演奏的曲目有《**折柳词**》《**思念曲**》（又作思想曲）《**莎郎曲**》（二十世纪三十年代新增 · 含十多支短小曲调）等」；「有**十余首古老的曲牌**，乐曲内容相当广泛，主要是传达羌族人的**思念向往之情**」；「**2006 年 5 月 20 日，羌笛演奏及制作技艺经国务院批准列入第一批国家级非物质文化遗产名录**」；「由于羌族**没有文字**，其历史文化除了世代口传心授外，**羌笛也成为交流 · 传承民族文化的一种重要渠道**」依阿坝州资料与报刊资料
  - ⚠️ **术语口径**：有资料记为「单簧」·「自由簧」或「双管双簧」—— 分歧点在"算每管之簧还是算两管之簧"；这一条按可验证的实物描述：**每管一枚竹簧 · 两管同时发声**依资料整理
  - 「羌笛属于八音中的**竹**」依通行资料
-updated: 2026-09-27
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Qiang%20flute · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -269,6 +270,16 @@ updated: 2026-09-27
 而最美的那个来自苗族：「姐妹箫」。
 两支并排、同声、又不完全一样的管子 —— 他们管它叫两姐妹。
 （这组「名字史」因此写下第 ⑰ 条：同物异名 —— 名字里写着"他们各自看见了什么"。）
+
+## 练习与入门
+
+腔笛是「边棱音驱动、靠口风角度」的吹管乐器，入门核心是「口风稳定 + 指法 + 气息控制」。
+
+1. **口风是第一课。** 腔笛发声靠气流吹过吹孔 edge，口风角度决定音高与音色。初学先练「虚吹」找稳定发音位置。
+2. **指法从基本音阶开始。** 先练全按与开孔的基本指法（低音区），建立指法记忆，再练音阶与半孔。
+3. **气息稳是核心。** 先练各音区（低/中/高）长音（音不抖、气不断），建立气息平稳感，再练乐句。
+4. **常见误区**：① 用力的吹——靠口风角度不是靠猛吹；② 忽视半孔——半音靠半孔，不按就不全；③ 一上来就练快速乐句——要先练稳单音与音阶。
+5. **自测标准**：能找到稳定发音的口风位置；基本音阶指法干净；各音区长音气稳音不抖。达到这三条，就可以练简单腔笛曲了。
 
 ## 下一步
 
@@ -518,6 +529,22 @@ Three cues:
 and the loveliest name comes from the Guizhou Miao: "sister flutes."
 Two pipes side by side, sounding together, never quite identical — they called them two sisters.
 (Names-history item ⑰: same object, many names — each name says what that people saw.)
+
+## Practice and getting started
+
+The qiangdi is a wind instrument driven by an air jet, sounding through embouchure angle; the beginner's core
+is "a stable embouchure, fingerings and breath control".
+
+1. **The embouchure is the first lesson.** The qiangdi sounds by airflow across the blow hole's edge, and the
+   angle decides pitch and tone. Drill "breathing tone" first to find a stable speaking position.
+2. **Start fingerings from the basic scale.** Drill the basic fingerings (fully closed and open holes, low
+   register) first to build finger memory, then scales and half-holes.
+3. **Steady breath is the core.** Drill long tones in each register (low, middle, high) first (steady air, no
+   wobble), then phrases.
+4. **Common pitfalls**: (1) blowing hard — it relies on embouchure angle, not force; (2) ignoring half-holes —
+   semitones need them; (3) jumping to fast passages at once — steady single notes and scales come first.
+5. **Self-check**: you can find a stable speaking embouchure; clean basic scale fingerings; long tones in each
+   register with steady air and no wobble. Meet these three and you can play simple qiangdi pieces.
 
 ## Next
 

@@ -27,11 +27,21 @@ sources:
   - Taruskin, Music in the Early Twentieth Century（Oxford, 2010），用于核对 1900–1945 的流派与作品年代
   - Grove Music Online 的 Atonality、Twelve-note music、Neoclassicism 条目，用于交叉核对
   - midi-lib v1.23 catalog 的时期与许可字段，用于实例核验
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Modern · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 1900 到 1945 年，音乐不再共享一套语法。勋伯格拆掉主音，斯特拉文斯基拆掉节拍，拉威尔与欣德米特则把旧形式擦干净再用。三条路互相争论，却共同把“调性”从唯一答案变成一种选择。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时代背景 | 两次世界大战、俄国革命、魏玛共和国与法西斯上台重画了欧洲地图，也把作曲家推向流亡与政治。 |
+| 音乐特征 | 无调性放弃主音与功能和声，勋伯格从 1908 年起写出自由无调性作品；1920 年代他又用十二音音列组织全部半音。 |
+| 体裁与形式 | 芭蕾成为实验室：斯特拉文斯基《春之祭》《火鸟》把俄罗斯题材与断裂节奏推上舞台。 |
+| 乐器与编制 | 管弦乐变成打击乐机器：更多鼓、木鱼、钟与钢琴被放进乐队，斯特拉文斯基常把乐器按音色分组而不是按弦乐组铺底。 |
 
 ## 时代背景
 
@@ -116,6 +126,15 @@ updated: 2026-10-28
 
 ::: en
 Between 1900 and 1945 music stopped sharing a single grammar. Schoenberg removed the tonic, Stravinsky removed the barline, and Ravel and Hindemith polished old forms for new use. Three roads argued, yet together they turned tonality from the only answer into one option.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| The historical setting | Two world wars, the Russian Revolution, the Weimar Republic and fascism redrew Europe and pushed composers into exile and politics. |
+| What you hear | Atonality gives up the tonic and functional harmony; Schoenberg wrote free atonal works from 1908, then organised twelve semitones into rows in the 1920s. |
+| Genres and forms | Ballet becomes a laboratory: Stravinsky's Firebird and The Rite put Russian subjects and fractured rhythm on stage. |
+| Instruments and forces | The orchestra becomes a percussion machine: more drums, woodblocks, bells and piano enter, and Stravinsky groups instruments by colour rather than laying strings underneath. |
 
 ## The historical setting
 

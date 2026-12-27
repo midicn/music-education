@@ -17,7 +17,8 @@ links:
   - "[[glossary:dynamics]]"
 sources:
   - 拍号上下数字的含义与单拍子/复拍子的分组为通行乐理（参 The New Grove Dictionary of Music and Musicians, "Metre"）
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Time%20Signature · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

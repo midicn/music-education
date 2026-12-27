@@ -22,7 +22,8 @@ instances:
 sources:
   - 斯卡拉蒂生平、西班牙宫廷职位与 K 编号，参 The New Grove Dictionary of Music and Musicians, "Scarlatti, Domenico"
   - 键盘奏鸣曲的体裁与演奏特征，参通行斯卡拉蒂研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Domenico%20Scarlatti · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["D4","D4","A4","F#4","D4","A3","D4","F#4"],"label":"斯卡拉蒂的琴键舞蹈：重音会突然挪位","label_en":"Scarlatti's keyboard dance: the accent keeps slipping","hint":"借大键琴近似：听重复音与跳进，重音不在你以为的那一拍。真正的奏鸣曲还有双手交叠，声音会突然换位置。","hint_en":"A harpsichord stands in: hear the repeated notes and leaps, with the accent away from the beat you expect. In the real sonata the hands also cross, and the sound suddenly changes place."}
 ```
+
+## 延伸核对
+
+《斯卡拉蒂》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:sonata]]、[[glossary:ornaments]]展开；音色参照可对照[[instrument:harpsichord]]。条目附带的 3 条曲库参照（atepp-000295、atepp-000299、atepp-000303）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Scarlatti's sonatas were rediscovered by Liszt and Chopin in the nineteenth cent
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["D4","D4","A4","F#4","D4","A3","D4","F#4"],"label":"Scarlatti's keyboard dance: the accent keeps slipping","label_en":"Scarlatti's keyboard dance: the accent keeps slipping","hint":"A harpsichord stands in: hear the repeated notes and leaps, with the accent away from the beat you expect. In the real sonata the hands also cross, and the sound suddenly changes place.","hint_en":"A harpsichord stands in: hear the repeated notes and leaps, with the accent away from the beat you expect. In the real sonata the hands also cross, and the sound suddenly changes place."}
 ```
+
+## Verification notes
+
+For Domenico Scarlatti, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:sonata]], [[glossary:ornaments]]; timbre references include [[instrument:harpsichord]]. The 3 catalogue references (atepp-000295, atepp-000299, atepp-000303) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

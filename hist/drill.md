@@ -21,7 +21,8 @@ instances:
 sources:
   - The Cambridge Companion to Hip-Hop, edited by Justin A. Williams（Cambridge University Press, 2015），用于核对芝加哥与伦敦说唱场景
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Hip Hop，用于交叉核对低音与鼓组特征
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Drill · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ drill 不是英国独有的，它先在芝加哥成形。它也不完全等于 t
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":140,"cycles":4,"label":"密集踩镲与半速军鼓","hint":"军鼓落在三拍，踩镲不停，低音在下面滑"}
 ```
+
+## 延伸核对
+
+《德里尔》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:tr-808]]。条目附带的 3 条曲库参照（groove-000870、groove-000972、groove-000611）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ Drill is not only British, since it formed in Chicago first. Nor is it simply tr
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":140,"cycles":4,"label":"密集踩镲与半速军鼓","hint":"军鼓落在三拍，踩镲不停，低音在下面滑"}
 ```
+
+## Verification notes
+
+For Drill, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:tr-808]]. The 3 catalogue references (groove-000870, groove-000972, groove-000611) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

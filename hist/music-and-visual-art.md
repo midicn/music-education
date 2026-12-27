@@ -22,7 +22,8 @@ instances:
 sources:
   - Simon Shaw-Miller, Visible Deeds of Music (Yale University Press).
   - Grove Music Online, entry "Painting and music".
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Visual%20Art · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-11-02
 ## 接着读
 
 音乐与图像横跨[[period:romantic]]与[[period:impressionist]]，标题音乐见[[glossary:tone-poem]]，钢琴是[[instrument:piano]]。
+
+## 延伸核对
+
+《音乐与视觉艺术》时间坐标落在[[period:romantic]]、[[period:impressionist]]；延伸对照围绕[[glossary:tone-poem]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-005546、atepp-005697、atepp-000127）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Hear whether the Promenade melody sounds like footsteps. Hear whether the sectio
 ## Read next
 
 Music and image cross [[period:romantic]] and [[period:impressionist]]. Programme music is explained under [[glossary:tone-poem]], and the piano under [[instrument:piano]].
+
+## Verification notes
+
+For Music and Visual Art, its time coordinate is [[period:romantic]], [[period:impressionist]]; further reading centres on [[glossary:tone-poem]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-005546, atepp-005697, atepp-000127) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -22,7 +22,8 @@ instances:
 sources:
   - James H. Johnson, Listening in Paris (University of California Press).
   - Grove Music Online, entry "Audiences".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20History%20of%20Listening · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 聆听习惯横跨[[period:classical]]与[[period:modern]]，音乐厅空间属于[[period:romantic]]，私人聆听落到[[instrument:piano]]。
+
+## 延伸核对
+
+《聆听的历史》时间坐标落在[[period:classical]]、[[period:modern]]、[[period:romantic]]；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（pdmx-001129、atepp-002441、pdmx-000031）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Begin with the opening of Beethoven's Fifth and notice how the motive makes you 
 ## Read next
 
 Listening habits cross [[period:classical]] and [[period:modern]]. The concert hall belongs to [[period:romantic]], and private listening lands on the [[instrument:piano]].
+
+## Verification notes
+
+For A History of Listening, its time coordinate is [[period:classical]], [[period:modern]], [[period:romantic]]; timbre references include [[instrument:piano]]. The 3 catalogue references (pdmx-001129, atepp-002441, pdmx-000031) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

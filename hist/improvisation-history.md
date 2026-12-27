@@ -22,7 +22,8 @@ instances:
 sources:
   - Paul Berliner, Thinking in Jazz (University of Chicago Press).
   - Grove Music Online, entry "Improvisation".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Tradition%20of%20Improvisation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 即兴横跨[[period:baroque]]与[[period:modern]]，华彩属于[[glossary:concerto]]，自由速度见[[glossary:rubato]]，键盘传统落到[[instrument:piano]]。
+
+## 延伸核对
+
+《即兴的传统》时间坐标落在[[period:baroque]]、[[period:modern]]；延伸对照围绕[[glossary:concerto]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-002773、atepp-001261、giantmidi-006448）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Hear whether the prelude tests a key. Hear whether the right hand of the Fantais
 ## Read next
 
 Improvisation crosses [[period:baroque]] and [[period:modern]]. The cadenza belongs to the [[glossary:concerto]], freedom of speed to [[glossary:rubato]], and the keyboard tradition to the [[instrument:piano]].
+
+## Verification notes
+
+For The Tradition of Improvisation, its time coordinate is [[period:baroque]], [[period:modern]]; further reading centres on [[glossary:concerto]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-002773, atepp-001261, giantmidi-006448) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

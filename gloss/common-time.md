@@ -16,7 +16,8 @@ links:
   - "[[glossary:alla-breve]]"
 sources:
   - Common time 的 C 记号来源与 4/4 含义，参 The New Grove Dictionary of Music and Musicians, "Time signature"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Common%20Time · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -21,7 +21,8 @@ instances:
 sources:
   - 1948 年 LP 问世与 2000 年代下载/流媒体兴起为产业史通行分期
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Album%20Era%20%E2%80%94%20How%20It%20Began%20and%20How%20It%20Faded · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

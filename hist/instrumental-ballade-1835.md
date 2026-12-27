@@ -24,7 +24,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Ballade".
   - Jim Samson, Chopin (Oxford University Press, 1996).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Ballade%20Without%20Words · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ## 接着读
 
 这条转折属于[[period:romantic]]，体裁见[[glossary:ballade]]，与[[glossary:character-piece]]相邻，也属于[[glossary:program-music]]的讨论。
+
+## 延伸核对
+
+《叙事曲脱离文字》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:ballade]]、[[glossary:character-piece]]、[[glossary:program-music]]展开。条目附带的 4 条曲库参照（atepp-001114、atepp-001148、atepp-001162、atepp-001174）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ Begin with the opening and coda of the First, one melody turning from soft to fi
 ## Read next
 
 This turn belongs to [[period:romantic]]; the genre is at [[glossary:ballade]], next to [[glossary:character-piece]] and part of the argument about [[glossary:program-music]].
+
+## Verification notes
+
+For The Ballade Without Words, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:ballade]], [[glossary:character-piece]], [[glossary:program-music]]. The 4 catalogue references (atepp-001114, atepp-001148, atepp-001162, atepp-001174) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

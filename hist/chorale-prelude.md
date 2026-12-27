@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Chorale Prelude, 用于核对体裁类型划分
   - Peter Williams, The Organ Music of J. S. Bach, 用于核对巴赫众赞歌前奏曲的写法分类
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chorale%20Prelude · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["G3","G3","A3","B3","C4","B3","A3","G3"],"label":"众赞歌旋律被长音托住","label_en":"The hymn tune held out in long notes","hint":"听高音的长音就是会众要唱的旋律，下面几条线只是包住它","hint_en":"Hear the long notes on top as the tune the congregation sings, with the other lines merely wrapping it"}
 ```
+
+## 延伸核对
+
+《众赞歌前奏曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:counterpoint]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（pdmx-000808、mutopia-000437、mutopia-000241、mutopia-000246）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ A chorale prelude is not improvised accompaniment, since most are written works 
 ```audiolab
 {"type": "instrument", "gm": "Church Organ", "synth": "blown", "phrase": ["G3", "G3", "A3", "B3", "C4", "B3", "A3", "G3"], "label": "The hymn tune held out in long notes", "label_en": "The hymn tune held out in long notes", "hint": "听高音的长音就是会众要唱的旋律，下面几条线只是包住它", "hint_en": "Hear the long notes on top as the tune the congregation sings, with the other lines merely wrapping it"}
 ```
+
+## Verification notes
+
+For Chorale Prelude, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:counterpoint]]; timbre references include [[instrument:organ]]. The 4 catalogue references (pdmx-000808, mutopia-000437, mutopia-000241, mutopia-000246) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

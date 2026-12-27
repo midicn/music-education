@@ -17,7 +17,8 @@ links:
   - "[[glossary:interval]]"
 sources:
   - 旋律的轮廓、级进跳进与记忆性，参 The New Grove Dictionary of Music and Musicians, "Melody"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Melody · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

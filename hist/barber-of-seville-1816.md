@@ -22,11 +22,21 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Il barbiere di Siviglia".
   - Grove Music Online 的 Rossini 条目，用于核对 1816 年罗马首演与后续演出
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Barber%20of%20Seville%20Premieres · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 1816年罗马，一部喜歌剧在嘘声中开场，第二晚却翻了身。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1816年2月20日，罗马阿根廷剧院。 |
+| 发生了什么 | 首演当晚，支持帕伊谢洛旧版《理发师》的观众在场内起哄，舞台上又接连出现走音、断弦和演员绊倒。 |
+| 改变了什么 | 喜歌剧在罗西尼手里变成精密的重唱机器。 |
+| 听这个转折 | 先听序曲，注意轻快的主题怎样一次次回来。 |
 
 ## 时间与地点
 
@@ -51,10 +61,23 @@ updated: 2026-10-28
 ## 相关条目
 
 这条转折属于[[period:romantic]]，连接[[glossary:opera-buffa]]、[[glossary:coloratura]]与[[glossary:aria]]。
+
+## 延伸核对
+
+《塞维利亚理发师首演》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera-buffa]]、[[glossary:coloratura]]、[[glossary:aria]]展开。条目附带的 3 条曲库参照（pdmx-001177、pdmx-002563、pdmx-001603）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 In Rome in 1816 a comic opera opened to hisses and won the same public over the next night.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | 20 February 1816, Teatro Argentina, Rome. |
+| What happened | On the first night supporters of Paisiello's older Barber hissed, and the stage offered a run of accidents. |
+| What changed | Rossini turned opera buffa into a precise ensemble machine. |
+| Listen for the turn | Begin with the overture and notice how its light theme keeps returning. |
 
 ## Time and place
 
@@ -79,4 +102,10 @@ Begin with the overture and notice how its light theme keeps returning. Then hea
 ## Related entries
 
 This turn belongs to [[period:romantic]] and connects [[glossary:opera-buffa]], [[glossary:coloratura]] and [[glossary:aria]].
+
+## Verification notes
+
+For The Barber of Seville Premieres, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera-buffa]], [[glossary:coloratura]], [[glossary:aria]]. The 3 catalogue references (pdmx-001177, pdmx-002563, pdmx-001603) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

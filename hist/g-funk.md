@@ -21,7 +21,8 @@ instances:
 sources:
   - Jeff Chang, Can't Stop Won't Stop（St. Martin's Press, 2005），用于核对洛杉矶说唱与 1990 年代初场景
   - The Cambridge Companion to Hip-Hop, edited by Justin A. Williams（Cambridge University Press, 2015），用于交叉核对采样来源与制作手法
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=G-Funk · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ G 放克不等于所有西岸说唱，洛杉矶当时也有大量不这样做的
 ```audiolab
 {"type":"instrument","gm":"Lead 2 (sawtooth)","synth":"bowed","phrase":["G4","Bb4","C5","Bb4","G4","F4","G4"],"label":"尖细的滑音主音","hint":"音与音之间滑过去，像口哨，不像钢琴"}
 ```
+
+## 延伸核对
+
+《G 放克》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:portamento]]展开；音色参照可对照[[instrument:talk-box]]。条目附带的 3 条曲库参照（groove-000010、groove-001052、groove-000004）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ G-funk is not all West Coast rap, since Los Angeles produced plenty of records t
 ```audiolab
 {"type":"instrument","gm":"Lead 2 (sawtooth)","synth":"bowed","phrase":["G4","Bb4","C5","Bb4","G4","F4","G4"],"label":"尖细的滑音主音","hint":"音与音之间滑过去，像口哨，不像钢琴"}
 ```
+
+## Verification notes
+
+For G-Funk, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:portamento]]; timbre references include [[instrument:talk-box]]. The 3 catalogue references (groove-000010, groove-001052, groove-000004) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

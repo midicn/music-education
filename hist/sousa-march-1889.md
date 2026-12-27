@@ -24,7 +24,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Sousa".
   - Paul E. Bierley, The Works of John Philip Sousa (Integrity Press, 1984).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Sousa%20March · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ## 接着读
 
 这条转折属于[[period:romantic]]，形式见[[glossary:march]]，旋律常由[[instrument:cornet]]领，步伐由[[instrument:snare-drum]]钉住。
+
+## 延伸核对
+
+《苏萨进行曲》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:march]]展开；音色参照可对照[[instrument:cornet]]、[[instrument:snare-drum]]。条目附带的 4 条曲库参照（mutopia-001616、mutopia-001612、mutopia-001614、mutopia-001615）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ Begin with The Gladiator, its three strains and break strain clear as a textbook
 ## Read next
 
 This turn belongs to [[period:romantic]]; the form is at [[glossary:march]], the tune often led by the [[instrument:cornet]] and the step fixed by the [[instrument:snare-drum]].
+
+## Verification notes
+
+For The Sousa March, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:march]]; timbre references include [[instrument:cornet]], [[instrument:snare-drum]]. The 4 catalogue references (mutopia-001616, mutopia-001612, mutopia-001614, mutopia-001615) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -17,7 +17,8 @@ links:
   - "[[glossary:loudness-war]]"
 sources:
   - 最大化器与限制器的区别，参通行母带教材
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Maximizer · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

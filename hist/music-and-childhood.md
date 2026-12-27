@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Lullaby 与 Children's music 条目，用于核对摇篮曲与儿童音乐的功能
   - 汉弗莱·卡彭特，《Secret Gardens》（Allen and Unwin，1985），用于核对19世纪童年观念与儿童文学
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Childhood · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 童年音乐常借 [[glossary:character-piece]] 的标题，[[period:romantic]] 把它变成回忆，[[instrument:piano]] 则让儿童坐在琴凳上。
+
+## 延伸核对
+
+《童年与音乐》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:character-piece]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（essen-000505、atepp-005817、giantmidi-002159）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Hear whether the melody keeps falling, whether the accompaniment rocks like a ha
 ## Read next
 
 Childhood music often borrows the titles of [[glossary:character-piece]]; [[period:romantic]] turned it into memory, and the [[instrument:piano]] placed the child on the bench.
+
+## Verification notes
+
+For Music and Childhood, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:character-piece]]; timbre references include [[instrument:piano]]. The 3 catalogue references (essen-000505, atepp-005817, giantmidi-002159) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

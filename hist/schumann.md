@@ -22,7 +22,8 @@ instances:
 sources:
   - 舒曼生平、大卫同盟与 1840 年歌曲创作，参 The New Grove Dictionary of Music and Musicians 的 Schumann 条目
   - 钢琴小品与《诗人之恋》的听点参通行作品分析，实例说明由本站撰写
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Schumann · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A4","C5","E5","D5","C5","B4","A4","E4"],"label":"舒曼：一个小片段里的两种自我","label_en":"Schumann: two selves inside one fragment","hint":"借钢琴近似：先听上行的疑问，再听它没有解决就转开。舒曼常让音乐在半句话处换语气，像同一个人突然改变了主意。","hint_en":"A piano stands in: hear the rising question, then its refusal to resolve before turning away. Schumann often changes tone mid-sentence, as if the same person suddenly changed his mind."}
 ```
+
+## 延伸核对
+
+《舒曼》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:lied]]、[[glossary:character-piece]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-005697、atepp-005794、aria-052086）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ He made the fragment a serious form and brought criticism into composition. Brah
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A4","C5","E5","D5","C5","B4","A4","E4"],"label":"Schumann: two selves inside one fragment","label_en":"Schumann: two selves inside one fragment","hint":"A piano stands in: hear the rising question, then its refusal to resolve before turning away. Schumann often changes tone mid-sentence, as if the same person suddenly changed his mind.","hint_en":"A piano stands in: hear the rising question, then its refusal to resolve before turning away. Schumann often changes tone mid-sentence, as if the same person suddenly changed his mind."}
 ```
+
+## Verification notes
+
+For Schumann, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:lied]], [[glossary:character-piece]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-005697, atepp-005794, aria-052086) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

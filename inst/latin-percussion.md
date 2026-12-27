@@ -29,7 +29,8 @@ sources:
   - 「拉丁打击组属**膜鸣 + 体鸣的组合**；与爵士鼓组的差别在于**多人各持一件**而非一人四肢操作」依通行认知
   - 「**clave** 在拉丁音乐里兼指两件乐器（敲击棒）与一种两小节的节奏型 —— 后者是整个乐队的时间参照」依民族音乐学
   - 「clave 节奏型有 son 与 rumba 两种基本形态」依通行拉丁音乐理论
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Latin%20Percussion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

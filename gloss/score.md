@@ -16,7 +16,8 @@ links:
   - "[[glossary:short-score]]"
 sources:
   - 总谱的构成与读法，参 The New Grove Dictionary of Music and Musicians, "Score"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Score · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

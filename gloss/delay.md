@@ -17,7 +17,8 @@ links:
   - "[[glossary:automation]]"
 sources:
   - 延迟的效果类型与参数，参通行录音教材（Huber & Runstein, Modern Recording Techniques）
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Delay · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

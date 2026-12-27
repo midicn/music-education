@@ -23,7 +23,8 @@ instances:
 sources:
   - 普罗科菲耶夫生平、十月革命后的欧美岁月与回国，参 The New Grove Dictionary of Music and Musicians 的 Prokofiev 条目
   - 钢琴奏鸣曲与芭蕾组曲的听点参通行作品分析，实例说明由本站撰写
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Prokofiev · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G4","G#4","G4","C5","B4","G4","Eb4","D4"],"label":"普罗科菲耶夫：敲击性的进行曲","label_en":"Prokofiev: a percussive march","hint":"借钢琴近似：听重复音像脚步，半音邻居把旋律拧歪。普罗科菲耶夫的幽默常来自“本该解决却不解决”，而不是速度本身。","hint_en":"A piano stands in: hear repeated notes as footsteps and a chromatic neighbour twisting the tune. Prokofiev's humour comes from the resolution that never arrives, not from speed alone."}
 ```
+
+## 延伸核对
+
+《普罗科菲耶夫》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:ballet-music]]、[[glossary:sonata-form]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（atepp-006283、atepp-006333、atepp-006335、atepp-006361）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ He gave ballet, film and children's music a modernist edge and made irony a legi
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G4","G#4","G4","C5","B4","G4","Eb4","D4"],"label":"Prokofiev: a percussive march","label_en":"Prokofiev: a percussive march","hint":"A piano stands in: hear repeated notes as footsteps and a chromatic neighbour twisting the tune. Prokofiev's humour comes from the resolution that never arrives, not from speed alone.","hint_en":"A piano stands in: hear repeated notes as footsteps and a chromatic neighbour twisting the tune. Prokofiev's humour comes from the resolution that never arrives, not from speed alone."}
 ```
+
+## Verification notes
+
+For Prokofiev, its time coordinate is [[period:modern]]; further reading centres on [[glossary:ballet-music]], [[glossary:sonata-form]]; timbre references include [[instrument:piano]]. The 4 catalogue references (atepp-006283, atepp-006333, atepp-006335, atepp-006361) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

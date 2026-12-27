@@ -21,7 +21,8 @@ instances:
 sources:
   - 学校音乐教育内容的通识性讨论；不针对任何国家课程标准作评价
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-29
+  - "https://en.wikipedia.org/wiki/Special:Search?search=What%20School%20Music%20Lessons%20Actually%20Teach · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

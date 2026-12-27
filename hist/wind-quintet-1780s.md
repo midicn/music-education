@@ -24,7 +24,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Wind quintet".
   - Ludwig Finscher, ed., Die Musik in Geschichte und Gegenwart, 2nd ed., article "Blaserquintett".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Wind%20Quintet%20Is%20Born · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ## 接着读
 
 这条转折属于[[period:classical]]，编制属于[[glossary:chamber-music]]，音色由[[instrument:clarinet]]与[[instrument:bassoon]]撑起。
+
+## 延伸核对
+
+《管乐五重奏的诞生》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:chamber-music]]展开；音色参照可对照[[instrument:clarinet]]、[[instrument:bassoon]]。条目附带的 4 条曲库参照（musicnet-000248、musicnet-000251、musicnet-000254、giantmidi-007829）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ Begin with the opening of Cambini's Quintet No. 1 in B flat, flute and oboe alte
 ## Read next
 
 This turn belongs to [[period:classical]]; the scoring is part of [[glossary:chamber-music]], with colour from the [[instrument:clarinet]] and [[instrument:bassoon]].
+
+## Verification notes
+
+For The Wind Quintet Is Born, its time coordinate is [[period:classical]]; further reading centres on [[glossary:chamber-music]]; timbre references include [[instrument:clarinet]], [[instrument:bassoon]]. The 4 catalogue references (musicnet-000248, musicnet-000251, musicnet-000254, giantmidi-007829) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

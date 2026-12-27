@@ -19,7 +19,8 @@ instances:
 sources:
   - 音乐对认知任务的影响研究结论分歧很大（任务类型、歌词、个体差异均起作用）；按「较一致的观察 / 仍有争议」分级描述，不引具体研究数字
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Background%20Music%20%E2%80%94%20Working%20With%20Music%20On · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

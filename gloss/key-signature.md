@@ -17,7 +17,8 @@ links:
   - "[[glossary:circle-of-fifths]]"
 sources:
   - 调号的记谱规则与关系大小调的共享，参 The New Grove Dictionary of Music and Musicians, "Key signature"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Key%20Signature · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

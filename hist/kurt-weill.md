@@ -22,10 +22,20 @@ instances:
 sources:
   - 魏尔生平、魏玛时期合作与百老汇作品，参 The New Grove Dictionary of Music and Musicians, "Weill, Kurt"
   - 《三分钱歌剧》与百老汇音乐剧的语境，参通行音乐戏剧研究；实例为无乐器标注的改编谱，说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Kurt%20Weill · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 出身与师承 | 库尔特·魏尔（1900–1950）生于德国德绍，在柏林跟洪佩尔丁克与布索尼学习作曲。 |
+| 时代与位置 | 魏尔在两个世界之间工作。 |
+| 先听什么 | 先听轻描淡写的残酷。 |
+| 作品与写法 | - 舞台：《三分钱歌剧》《马哈哥尼城的兴衰》《Street Scene》《Knickerbocker Holiday》 - 歌曲：《Mack the Knife》《Youkali》《September Song》 - 其… |
+
 ## 出身与师承
 
 **库尔特·魏尔**（1900–1950）生于德国德绍，在柏林跟洪佩尔丁克与布索尼学习作曲。1920 年代他与剧作家布莱希特合作《三分钱歌剧》（1928）与《马哈哥尼城的兴衰》，用爵士节奏、通俗旋律与尖锐歌词写城市底层的讽刺剧。1933 年他离开德国，先到巴黎，1935 年迁居美国，此后为百老汇写《Knickerbocker Holiday》（1938）、《Lady in the Dark》（1941）与《Street Scene》（1947），1950 年在纽约去世。他的音乐在纳粹上台后被归入“堕落艺术”，这也是他离开欧洲的原因之一。
@@ -51,9 +61,22 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Muted Trumpet","synth":"brass","phrase":["C4","C4","Eb4","F4","F4","Eb4","C4"],"label":"A casual tune over chromatic harmony","label_en":"A casual tune over chromatic harmony","hint":"Muted trumpet stands in. The melody hardly moves; the harmony does the work.","hint_en":"Muted trumpet stands in. The melody hardly moves; the harmony does the work."}
 ```
+
+## 延伸核对
+
+《库尔特·魏尔》时间坐标落在[[period:modern]]、[[period:contemporary]]；音色参照可对照[[instrument:voice]]。条目附带的 3 条曲库参照（pdmx-000551、pdmx-002219、pdmx-000545）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Training and teachers | Kurt Weill (1900–1950) was born in Dessau, Germany, and studied composition in Berlin with Humperdinck and Busoni. |
+| His place | Weill worked between two worlds. |
+| Where to start | Hear first cruelty played cool. |
+| Works and craft | - Stage: The Threepenny Opera, Mahagonny, Street Scene, Knickerbocker Holiday - Songs: Mack the Knife, Youkali, September Song - Other: Violin Concerto, Second Symphony |
+
 ## Training and teachers
 
 **Kurt Weill** (1900–1950) was born in Dessau, Germany, and studied composition in Berlin with Humperdinck and Busoni. In the 1920s he worked with the playwright Bertolt Brecht on The Threepenny Opera (1928) and Rise and Fall of the City of Mahagonny, satires of city life scored with jazz rhythm, popular melody and sharp lyrics. He left Germany in 1933, spent time in Paris, moved to the United States in 1935, and wrote for Broadway: Knickerbocker Holiday (1938), Lady in the Dark (1941) and Street Scene (1947). He died in New York in 1950.
@@ -79,4 +102,10 @@ Mack the Knife became a jazz standard through Louis Armstrong and Bobby Darin, a
 ```audiolab
 {"type":"instrument","gm":"Muted Trumpet","synth":"brass","phrase":["C4","C4","Eb4","F4","F4","Eb4","C4"],"label":"A casual tune over chromatic harmony","label_en":"A casual tune over chromatic harmony","hint":"Muted trumpet stands in. The melody hardly moves; the harmony does the work.","hint_en":"Muted trumpet stands in. The melody hardly moves; the harmony does the work."}
 ```
+
+## Verification notes
+
+For Kurt Weill, its time coordinate is [[period:modern]], [[period:contemporary]]; timbre references include [[instrument:voice]]. The 3 catalogue references (pdmx-000551, pdmx-002219, pdmx-000545) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

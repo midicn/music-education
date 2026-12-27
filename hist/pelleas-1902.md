@@ -22,10 +22,20 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Pelléas et Mélisande".
   - Grove Music Online 的 Debussy 条目，用于核对 1902 年喜歌剧院首演与象征主义背景
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pell%C3%A9as%20et%20M%C3%A9lisande%20Premieres · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1902年4月30日，巴黎喜歌剧院。 |
+| 发生了什么 | 全剧五幕，人声多在狭窄音域里念唱，旋律随法语语调起伏，很少重复成型的曲调。 |
+| 改变了什么 | 法国歌剧摆脱了瓦格纳式的宏大神话与无穷旋律。 |
+| 听这个转折 | 先听佩利亚斯的宣叙，注意它怎样避开高音和终止式。 |
+
 ## 时间与地点
 
 1902年4月30日，巴黎喜歌剧院。安德烈·梅萨热指挥，玛丽·加登饰演梅丽桑德。脚本几乎逐字取自梅特林克的象征主义戏剧。梅特林克本人反对这个制作，首演前后闹得满城风雨。
@@ -49,9 +59,22 @@ updated: 2026-10-28
 ## 相关条目
 
 这条转折属于[[period:impressionist]]，连接[[glossary:opera]]、[[glossary:timbre]]与[[instrument:flute]]。
+
+## 延伸核对
+
+《佩利亚斯首演》时间坐标落在[[period:impressionist]]；延伸对照围绕[[glossary:opera]]、[[glossary:timbre]]展开；音色参照可对照[[instrument:flute]]。条目附带的 3 条曲库参照（pdmx-002122、atepp-000127、atepp-000147）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | 30 April 1902, Opéra-Comique, Paris. |
+| What happened | The opera has five acts. |
+| What changed | French opera escaped Wagnerian myth and endless melody. |
+| Listen for the turn | Begin with Pelléas's declamation and notice how it avoids high notes and full cadences. |
+
 ## Time and place
 
 30 April 1902, Opéra-Comique, Paris. André Messager conducted and Mary Garden sang Mélisande. The libretto follows Maeterlinck's symbolist play almost word for word. Maeterlinck opposed the production, and the quarrel became public.
@@ -75,4 +98,10 @@ Begin with Pelléas's declamation and notice how it avoids high notes and full c
 ## Related entries
 
 This turn belongs to [[period:impressionist]] and connects [[glossary:opera]], [[glossary:timbre]] and [[instrument:flute]].
+
+## Verification notes
+
+For Pelléas et Mélisande Premieres, its time coordinate is [[period:impressionist]]; further reading centres on [[glossary:opera]], [[glossary:timbre]]; timbre references include [[instrument:flute]]. The 3 catalogue references (pdmx-002122, atepp-000127, atepp-000147) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -21,11 +21,21 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Camerata" and "Caccini".
   - Richard Taruskin, The Oxford History of Western Music.
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Florentine%20Camerata · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 十六世纪末的佛罗伦萨，一群贵族、诗人和音乐家定期聚会，讨论怎样让音乐像古希腊戏剧那样直接打动听众。他们的结论是：复调把词句缠住了，要让一条旋律清楚地唱出来。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1570 年代起，佛罗伦萨的巴尔迪伯爵府上聚集了文琴佐·伽利莱、卡契尼、佩里等人，后来转到科尔西府。 |
+| 发生了什么 | 他们研究古希腊音乐理论，认为古代戏剧是歌唱的，而且旋律跟随语言的重音与语气。 |
+| 改变了什么 | 复调不再是表达戏剧的唯一方式。 |
+| 听这个转折 | 在卡契尼的单声歌曲里听旋律怎样贴着词的重音走，伴奏只做支撑。 |
 
 ## 时间与地点
 
@@ -50,10 +60,23 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E4","F4","G4","A4","G4","F4","E4","D4"],"label":"一条旋律加伴奏","label_en":"One line over accompaniment","hint":"词句在前，伴奏在后，这是卡梅拉塔要的效果","hint_en":"Words in front, accompaniment behind, which is what the camerata wanted"}
 ```
+
+## 延伸核对
+
+《佛罗伦萨卡梅拉塔》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:madrigal]]展开。条目附带的 3 条曲库参照（pdmx-002261、pdmx-000158、m21-000487）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 In late sixteenth-century Florence a circle of nobles, poets and musicians met regularly to ask how music could move listeners the way Greek drama supposedly had. Their answer was that polyphony tangled the words, so a single line had to sing them clearly.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | From the 1570s the group gathered at Count Bardi's palace, including Vincenzo Galilei, Caccini and Peri, later moving to Corsi's house. |
+| What happened | They studied ancient Greek theory and concluded that drama had been sung, with melody following the stress and accent of speech. |
+| What changed | Polyphony stopped being the only way to carry drama. |
+| Listen for the turn | In Caccini's solo songs, hear the melody follow the stress of the words while the accompaniment only supports. |
 
 ## Time and place
 
@@ -78,4 +101,10 @@ See the Renaissance and Baroque period pages, the monody and madrigal entries, a
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E4","F4","G4","A4","G4","F4","E4","D4"],"label":"One line over accompaniment","label_en":"One line over accompaniment","hint":"Words in front, accompaniment behind, which is what the camerata wanted","hint_en":"Words in front, accompaniment behind, which is what the camerata wanted"}
 ```
+
+## Verification notes
+
+For The Florentine Camerata, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:madrigal]]. The 3 catalogue references (pdmx-002261, pdmx-000158, m21-000487) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Formation%20of%20Yu%20Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 常见误解
 
 常见误解是豫剧只有高亢一路，或以为它是1949年后才有的新剧种。豫西调低沉浑厚，与豫东调形成对照；豫剧由河南梆子长期发展而来，20世纪中叶才统一称豫剧。
+
+## 延伸核对
+
+《豫剧的形成》延伸对照围绕[[glossary:yuju]]、[[glossary:banqiangti]]展开；音色参照可对照[[instrument:bangzi]]、[[instrument:banhu]]。条目附带的 3 条曲库参照（chinafolk-004508、chinafolk-004108、chinafolk-004628）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Begin with Henan's Dry-Boat Tune, Thirteen Months of Lantern Embroidery and A Ro
 ## Common misunderstandings
 
 A common mistake is to hear Yu Opera as only high and loud, or to think it was invented after 1949. The western style is low and dark against the eastern; the genre grew from Henan bangzi over centuries and only took the name Yu Opera in the modern period.
+
+## Verification notes
+
+For The Formation of Yu Opera, further reading centres on [[glossary:yuju]], [[glossary:banqiangti]]; timbre references include [[instrument:bangzi]], [[instrument:banhu]]. The 3 catalogue references (chinafolk-004508, chinafolk-004108, chinafolk-004628) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

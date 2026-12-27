@@ -22,7 +22,8 @@ instances:
 sources:
   - 埃尔加生平、伍斯特出身与作品编号，参 The New Grove Dictionary of Music and Musicians, "Elgar, Edward"
   - 《谜语变奏曲》与英国音乐复兴的背景，参通行埃尔加研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Edward%20Elgar · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["G3","D4","E4","G4","F#4","E4","D4","B3"],"label":"埃尔加的高贵：旋律向上但不急促","label_en":"Elgar's nobilmente: rising without hurry","hint":"借弦乐近似：听旋律级进上行，重音宽而不砸。真正的《谜语变奏曲》第十四变奏还有更厚的和声在下面。","hint_en":"A string ensemble stands in: hear the stepwise rise, the accent broad rather than struck. The real Nimrod has a much thicker harmony underneath."}
 ```
+
+## 延伸核对
+
+《埃尔加》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:theme-variations]]、[[glossary:march]]展开；音色参照可对照[[instrument:cello]]。条目附带的 3 条曲库参照（pdmx-001845、pdmx-002713、pdmx-002839）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ After Elgar, composers such as Vaughan Williams and Holst continued to build an 
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["G3","D4","E4","G4","F#4","E4","D4","B3"],"label":"Elgar's nobilmente: rising without hurry","label_en":"Elgar's nobilmente: rising without hurry","hint":"A string ensemble stands in: hear the stepwise rise, the accent broad rather than struck. The real Nimrod has a much thicker harmony underneath.","hint_en":"A string ensemble stands in: hear the stepwise rise, the accent broad rather than struck. The real Nimrod has a much thicker harmony underneath."}
 ```
+
+## Verification notes
+
+For Edward Elgar, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:theme-variations]], [[glossary:march]]; timbre references include [[instrument:cello]]. The 3 catalogue references (pdmx-001845, pdmx-002713, pdmx-002839) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

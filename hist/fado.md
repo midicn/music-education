@@ -21,7 +21,8 @@ instances:
 sources:
   - Paul Vernon, A History of the Portuguese Fado（Ashgate, 1998），用于核对里斯本街区、Severa 与 20 世纪传播
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Fado，用于交叉核对乐器与曲目类型
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Fado · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ Maria Severa 是早期传说，Alfredo Marceneiro 把演唱的节制与幽默带
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["A4","G4","F4","E4","D4","C4","B3","A3"],"label":"下行的法多旋律","hint":"听句尾怎样一级一级落下，再停住"}
 ```
+
+## 延伸核对
+
+《法多》时间坐标落在[[period:romantic]]；音色参照可对照[[instrument:acoustic-guitar]]、[[instrument:voice]]。条目附带的 3 条曲库参照（pdmx-000598、pdmx-001565、pdmx-001052）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ Fado is not Spanish flamenco; instruments, modes and vocal delivery all differ. 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["A4","G4","F4","E4","D4","C4","B3","A3"],"label":"下行的法多旋律","hint":"听句尾怎样一级一级落下，再停住"}
 ```
+
+## Verification notes
+
+For Fado, its time coordinate is [[period:romantic]]; timbre references include [[instrument:acoustic-guitar]], [[instrument:voice]]. The 3 catalogue references (pdmx-000598, pdmx-001565, pdmx-001052) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

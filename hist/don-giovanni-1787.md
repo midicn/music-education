@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Don Giovanni".
   - Grove Music Online 的 Mozart 与 Da Ponte 条目，用于核对布拉格首演与委约经过
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Don%20Giovanni%20Premieres%20in%20Prague · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于[[period:classical]]，连接[[glossary:opera]]、[[glossary:aria]]与[[glossary:overture]]。
+
+## 延伸核对
+
+《唐璜首演布拉格》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:opera]]、[[glossary:aria]]、[[glossary:overture]]展开。条目附带的 3 条曲库参照（pdmx-001382、pdmx-001879、pdmx-002229）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -79,4 +84,10 @@ Begin with the overture's heavy chords. Then hear the duet with Zerlina: the lig
 ## Read next
 
 This turn belongs to [[period:classical]] and connects [[glossary:opera]], [[glossary:aria]] and [[glossary:overture]].
+
+## Verification notes
+
+For Don Giovanni Premieres in Prague, its time coordinate is [[period:classical]]; further reading centres on [[glossary:opera]], [[glossary:aria]], [[glossary:overture]]. The 3 catalogue references (pdmx-001382, pdmx-001879, pdmx-002229) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

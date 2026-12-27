@@ -23,7 +23,8 @@ instances:
 sources:
   - 方法性建议，综合通用器乐教学经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Want%20to%20Learn%20an%20Instrument%3F%20Your%20First%20Move · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -74,7 +75,18 @@ updated: 2026-09-28
 - 三件常见乐器的第一印象：[[instrument:piano|钢琴]]、[[instrument:classical-guitar|古典吉他]]、[[instrument:violin|小提琴]]。
 - 选定之后怎么练：[[concept:practice-method|练习方法]]。
 - 别忘了「买什么」的另一半——预算怎么分配、二手怎么挑，在后面的入门引导里都会讲到。
-:::
+
+## 继续系统学习
+
+围绕「想学一门乐器，怎么迈第一步」这个起步问题，下面按由浅入深列出课程；若想把“用目标倒推选乐器，用「试用」代替想象”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 22 课 · 弦乐](../../course/course-l22-strings/)
+- [第 23 课 · 键盘](../../course/course-l23-keys/)
+- [第 24 课 · 木管铜管](../../course/course-l24-winds/)
+- [第 25 课 · 打击乐](../../course/course-l25-percussion/)
+- [第 26 课 · 民族乐器](../../course/course-l26-folk/)
+
+
 
 ::: en
 Choosing an instrument is like trying on shoes: spec sheets — price, difficulty, volume — narrow the field, but the decision needs you walking two steps in them.
@@ -124,4 +136,15 @@ One difference between instruments is how much of the high-to-low span they cove
 - First impressions of three common instruments: [[instrument:piano|piano]], [[instrument:classical-guitar|classical guitar]], [[instrument:violin|violin]].
 - Once chosen, how to practise: [[concept:practice-method|How to Practise]].
 - The other half of "what to buy" — budgets and second-hand shopping — comes later in this guide.
-:::
+
+## Continue with the course
+
+For the starting question “Want to Learn an Instrument? Your First Move”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Choose backwards from your goal — and test instruments instead of imagining them
+
+- [Lesson 22 · Strings](../../course/course-l22-strings/)
+- [Lesson 23 · Keyboards](../../course/course-l23-keys/)
+- [Lesson 24 · Winds and Brass](../../course/course-l24-winds/)
+- [Lesson 25 · Percussion](../../course/course-l25-percussion/)
+- [Lesson 26 · Folk Instruments](../../course/course-l26-folk/)
+
+

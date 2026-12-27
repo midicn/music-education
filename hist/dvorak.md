@@ -23,7 +23,8 @@ instances:
 sources:
   - 德沃夏克生平、波希米亚与美国时期、作品，参 The New Grove Dictionary of Music and Musicians, "Dvořák"
   - 《第十弦乐四重奏》的听点，参通行德沃夏克研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Dvo%C5%99%C3%A1k · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","E4","D4","B3","G3"],"label":"德沃夏克：能跳舞的古典形式","label_en":"Dvořák: Classical form you can dance to","hint":"借钢琴近似：听民间舞曲的节奏与古典四重奏的句法怎样叠在一起。真正的版本是弦乐四重奏。","hint_en":"A piano stands in: listen to folk-dance rhythm and Classical quartet phrasing overlapping. The real version is a string quartet."}
 ```
+
+## 延伸核对
+
+《德沃夏克》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:string-quartet]]、[[glossary:symphony]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（musicnet-000257、musicnet-000258、musicnet-000259）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ After Dvořák, nationalism proved that folk material could enter the strictest 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","E4","D4","B3","G3"],"label":"Dvořák: Classical form you can dance to","label_en":"Dvořák: Classical form you can dance to","hint":"A piano stands in: listen to folk-dance rhythm and Classical quartet phrasing overlapping. The real version is a string quartet.","hint_en":"A piano stands in: listen to folk-dance rhythm and Classical quartet phrasing overlapping. The real version is a string quartet."}
 ```
+
+## Verification notes
+
+For Dvořák, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:string-quartet]], [[glossary:symphony]]; timbre references include [[instrument:piano]]. The 3 catalogue references (musicnet-000257, musicnet-000258, musicnet-000259) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

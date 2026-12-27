@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online, entry "Neume".
   - Willi Apel, Gregorian Chant (Indiana University Press, 1958).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Birth%20of%20Neume%20Notation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,9 @@ updated: 2026-10-28
 
 这条转折属于 [[period:medieval]]；记谱术语见 [[glossary:clef]]，人声见 [[instrument:voice-types]]。
 
+## 延伸核对
+
+《纽姆记谱法诞生》时间坐标落在[[period:medieval]]；延伸对照围绕[[glossary:clef]]展开；音色参照可对照[[instrument:voice-types]]。条目附带的 3 条曲库参照（pdmx-000303、pdmx-002271、pdmx-000875）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,5 +79,10 @@ Begin with the opening of Asperges me, where one syllable stretches into several
 ## Read next
 
 This turn belongs to [[period:medieval]]; see [[glossary:clef]] and [[instrument:voice-types]].
+
+## Verification notes
+
+For The Birth of Neume Notation, its time coordinate is [[period:medieval]]; further reading centres on [[glossary:clef]]; timbre references include [[instrument:voice-types]]. The 3 catalogue references (pdmx-000303, pdmx-002271, pdmx-000875) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

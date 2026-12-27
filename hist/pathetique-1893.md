@@ -23,7 +23,8 @@ instances:
 sources:
   - Grove Music Online, entry "Symphony No. 6".
   - David Brown, Tchaikovsky, The Final Years (W. W. Norton).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Path%C3%A9tique%20Premieres · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +52,9 @@ updated: 2026-10-28
 
 这条转折属于 [[period:romantic]]；体裁见 [[glossary:symphony]] 与 [[glossary:patetico]]，乐器见 [[instrument:french-horn]]。
 
+## 延伸核对
+
+《《悲怆交响曲》首演》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:symphony]]、[[glossary:patetico]]展开；音色参照可对照[[instrument:french-horn]]。条目附带的 4 条曲库参照（pdmx-000855、pdmx-001816、pdmx-000020、pdmx-002457）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -77,4 +81,10 @@ Begin with the first movement's introduction, the bassoon sighing while strings 
 ## Read next
 
 This turn belongs to [[period:romantic]]; see [[glossary:symphony]] and [[glossary:patetico]], and [[instrument:french-horn]].
+
+## Verification notes
+
+For Pathétique Premieres, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:symphony]], [[glossary:patetico]]; timbre references include [[instrument:french-horn]]. The 4 catalogue references (pdmx-000855, pdmx-001816, pdmx-000020, pdmx-002457) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

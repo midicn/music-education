@@ -17,7 +17,8 @@ links:
   - "[[glossary:hurdy-gurdy]]"
 sources:
   - 各语种乐器名与风笛构造，参 The New Grove Dictionary of Music and Musicians, "Bagpipe"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bagpipe · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

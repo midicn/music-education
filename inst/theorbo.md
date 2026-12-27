@@ -27,11 +27,12 @@ instances:
   - pdmx-002314 | 吕利的《斯卡拉穆什恰空》—— 整个乐队的变化都架在反复低音上，17 世纪编制的实际用法
 sources:
   - 结构依通行乐器资料：**琴体 + 两段颈**；指板只覆盖第一段，第二段延伸出去并在末端装**第二个弦栓箱**，专门挂**延长的低音弦**（只弹空弦）
-  - 「西奥伯琴属**弦鸣**乐器」依 Hornbostel–Sachs 分类；常见形制约 **14 根单弦**（6 根按弦 + 8 根延长低音弦），不同形制更多
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「西奥伯琴属**弦鸣**乐器」依 Hornbostel–Sachs 分类；常见形制约 **14 根单弦**（6 根按弦 + 8 根延长低音弦），不同形制更多
   - 「音域约 E2–A4，视形制与调弦而定」依通行乐器资料
   - 「① ② 两个弦组被调低一个八度，形成**回归式定弦**；通行解释是颈加长后，同样张力下细弦按原音高会断」依乐器史与制琴通识
   - 「17 世纪通奏低音的主要拨弦乐器之一，与羽管键琴 · 管风琴 · 低音维奥尔同组」依乐器史
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Theorbo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -237,6 +238,16 @@ updated: 2026-09-26
   代价是最上面两个弦组的音域被让了出去。
 - "它和拉凯特管没关系。" 同一个原理的两种实现：
   一个加长振动体，一个折叠振动体。
+
+## 练习与入门
+
+theorbo（鲁特琴家族）是「加长低音弦、右手跨距离、通奏低音读数字」的巴洛克弹拨乐器，入门核心是「右手跨距 + 低音固定 + 读数字低音」。
+
+1. **右手要跨很长的距离。** 低音弦在琴体对面的远端（延长的振动体），右手要在「按弦段」和「延长段」之间来回，技巧上与普通鲁特琴差别很大。初学先练右手跨距的移动。
+2. **低音是一组固定的音。** 左手只管按弦段，延长的低音弦够不到也按不了——它们的选择只有「弹」或「不弹」。初学先练低音弦的弹与不弹判断。
+3. **通奏低音靠读数字。** 低音线上标着数字（如 6、4、7），演奏者要据此即兴填充和声。初学先练基本数字低音的读法与填充。
+4. **常见误区**：① 用普通鲁特琴的右手位置弹 theorbo——它要跨很长距离；② 忽视数字低音——通奏低音靠读数字即兴，不练就不会；③ 一上来就练复杂填充——数字低音填充要在基本读法稳后才加。
+5. **自测标准**：右手跨距移动稳；低音弦弹与不弹判断准；基本数字低音能读能填。达到这三条，就可以练巴洛克通奏低音与 theorbo 曲了。
 
 ## 下一步
 
@@ -449,6 +460,26 @@ labour.**
   the top two courses.
 - "It has nothing to do with the racket." Two realisations of one principle: **lengthen the vibrating body,
   or fold it.**
+
+## Practice and getting started
+
+The theorbo (of the lute family) is a Baroque plucked instrument with "extended bass strings, a right hand
+crossing a long distance, and figured-bass reading"; the beginner's core is "right-hand reach, fixed bass notes
+and reading figured bass".
+
+1. **The right hand crosses a long distance.** The bass strings lie at the far end of the extended vibrating
+   body, so the right hand moves between the "stopped section" and the "extended section", differing greatly
+   from the ordinary lute. Drill the right hand's reaching movement first.
+2. **The bass is a set of fixed notes.** The left hand only stops the stopped section; the extended bass
+   strings cannot be reached or stopped, so their only choice is "played" or "not played". Drill judging
+   whether to play the bass strings first.
+3. **Figured bass by reading numbers.** Numbers (6, 4, 7 etc.) are marked on the bass line, and the player
+   fills in harmony accordingly. Drill reading and filling basic figured bass first.
+4. **Common pitfalls**: (1) using ordinary lute right-hand positions — the theorbo crosses a long distance;
+   (2) ignoring figured bass — continuo relies on reading numbers, and without drilling you cannot do it;
+   (3) jumping to complex filling at once — figured-bass filling waits until basic reading is steady.
+5. **Self-check**: steady right-hand reaching; accurate judgment of playing or not playing the bass strings;
+   basic figured bass read and filled. Meet these three and you can play Baroque continuo and theorbo pieces.
 
 ## Next
 

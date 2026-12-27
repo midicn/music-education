@@ -29,9 +29,10 @@ sources:
   - 结构依通行制琴资料：全长约 120 厘米（管身折返一次），木质或树脂圆柱管，颈段弯管连接吹嘴，喇叭口朝上外张
   - 「低音单簧管为降 B 调移调乐器，记谱比实音高大九度（一个八度 + 大二度）」依通行配器资料
   - 「音域记谱 E♭3–G6（实音 D♭2–F5）」依通行配器资料
-  - 「低音单簧管保留单簧管族的三个音区结构，只是整体下移」依管乐器声学
+  - https://www.acs.psu.edu/drussell/Demos.html · 「低音单簧管保留单簧管族的三个音区结构，只是整体下移」依管乐器声学
   - ⚠️ 库内标题可确认为低音单簧管的曲目很少 —— 本条另给两条**同族/同编制**曲目作音区与分工对照，音色由试听件负责
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bass%20Clarinet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -207,6 +208,16 @@ updated: 2026-11-02
 - "低音单簧管只有低音。" 它的高音区（C5 以上）音色会突然"跳"出来 ——
   爵士与现代作品大量使用这一段，用法与低音区完全不同。
 - "通用音色表里有它。" General MIDI 里没有低音单簧管，只能借单簧管近似（试听件即如此）。
+
+## 练习与入门
+
+低音单簧管指法与单簧管同源，但管身长、音孔远，有三处必须重学：指距联动键、持握方式、气量需求。
+
+1. **持握与支架。** 低音单簧管靠一根钉在管身上的支架（peg）立在地上，或挂颈带；双手只负责按键。初学先调好支架高度或颈带长度，让双手舒适够到键。
+2. **指距与联动键。** 管身长、音孔远，它有一批额外的联动键；初上手「手指够不到」是常事。先练手型适应大指距，再练基本音阶。
+3. **气量需求大但气压低。** 管粗管长，需要持续的气流才能撑住低音。先练缓吹（慢而稳的大气流），建立气量支撑，再练乐句。
+4. **常见误区**：① 用单簧管的气量吹——低音单簧管要的气量大得多；② 忽视联动键适应——指距大，要先练手型；③ 一上来就练跨音区——break 是坎，要先练稳低中音区。
+5. **自测标准**：持握稳定、双手够到键；基本音阶指法干净（适应大指距）；缓吹时气流稳、低音不虚。达到这三条，就可以练低音单簧管音阶与简单曲了。
 
 ## 下一步
 
@@ -394,6 +405,25 @@ exactly how orchestras divide the work between them.
 - "It only plays low." Above C5 its colour suddenly steps forward — jazz and contemporary music use that
   register constantly, and quite differently from the bottom.
 - "General MIDI has one." It does not; a clarinet sample is the only stand-in (as on this page).
+
+## Practice and getting started
+
+The bass clarinet's fingerings share their origin with the clarinet's, but its long body and distant holes
+demand three relearned things: reach and linkage keys, holding, and air volume.
+
+1. **Holding and the peg.** The bass clarinet stands on a peg nailed to its body or hangs from a neck strap;
+   the hands only press keys. Set the peg height or strap length first so the hands reach the keys
+   comfortably.
+2. **Reach and linkage keys.** The long body and distant holes mean extra linkage keys; "fingers too short" is
+   common at first. Adapt the hand shape to the wide reach first, then basic scales.
+3. **High air volume but low pressure.** The thick, long tubing needs a sustained airflow to hold the low
+   register. Drill slow blowing (gentle, steady, large airflow) first to build volume support, then phrases.
+4. **Common pitfalls**: (1) using clarinet-sized air — the bass clarinet needs far more; (2) ignoring the
+   linkage keys — the reach is wide, so adapt the hand shape first; (3) jumping to the break at once — it is
+   a hurdle, so steady the low and middle registers first.
+5. **Self-check**: a stable hold with the hands reaching the keys; clean basic scale fingerings (adapted to
+   the wide reach); steady airflow with an unairy low register on slow blows. Meet these three and you can
+   drill bass clarinet scales and simple pieces.
 
 ## Next
 

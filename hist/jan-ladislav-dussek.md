@@ -24,7 +24,8 @@ instances:
 sources:
   - 杜塞克生平、伦敦出版事业与作品编号，参 The New Grove Dictionary of Music and Musicians, "Dussek, Jan Ladislav"
   - 古典钢琴奏鸣曲与标题音乐早期形态，参通行杜塞克研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Jan%20Ladislav%20Dussek · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","B4","A4","G4","F4","E4","D4","C4"],"label":"杜塞克：让琴键唱起来","label_en":"Dussek: making the keys sing","hint":"借钢琴近似：听旋律音被连成一条线，低音在下面走自己的路。真正的奏鸣曲里还有更远的转调与更突然的停顿。","hint_en":"A piano stands in: hear the melody notes joined into one line while the bass walks its own path. The real sonatas add farther modulations and more abrupt stops."}
 ```
+
+## 延伸核对
+
+《杜塞克》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:sonata-form]]展开；音色参照可对照[[instrument:piano]]。条目附带的 5 条曲库参照（giantmidi-006001、giantmidi-006002、giantmidi-006006、giantmidi-006012、giantmidi-006000）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ Dussek's singing touch shaped later pianists, and his sonatas gave Beethoven's g
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "E4", "G4", "C5", "B4", "A4", "G4", "F4", "E4", "D4", "C4"], "label": "Dussek: making the keys sing", "label_en": "Dussek: making the keys sing", "hint": "借钢琴近似：听旋律音被连成一条线，低音在下面走自己的路。真正的奏鸣曲里还有更远的转调与更突然的停顿。", "hint_en": "A piano stands in: hear the melody notes joined into one line while the bass walks its own path. The real sonatas add farther modulations and more abrupt stops."}
 ```
+
+## Verification notes
+
+For Jan Ladislav Dussek, its time coordinate is [[period:classical]]; further reading centres on [[glossary:sonata-form]]; timbre references include [[instrument:piano]]. The 5 catalogue references (giantmidi-006001, giantmidi-006002, giantmidi-006006, giantmidi-006012, giantmidi-006000) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -23,7 +23,8 @@ instances:
 sources:
   - 宫廷/教会赞助到公共音乐会与出版市场的转变，参 The New Grove Dictionary of Music and Musicians, "Patronage" 与 "Concert"
   - 海顿、莫扎特、贝多芬的职业处境，参通行音乐社会史；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Patronage · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -54,6 +55,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","G3","B3","D4"],"label":"从宫廷到市场：同一件乐器的两种语气","label_en":"From court to market: two manners on one instrument","hint":"借钢琴近似：先听前三个音的稳定（宫廷/职务），再听后三个音的方向（市场/作品）。制度变了，音乐的语气也变。","hint_en":"A piano stands in: hear the stability of the first three notes (court/post), then the direction of the next three (market/work). Change the institution and the manner changes."}
 ```
+
+## 延伸核对
+
+《赞助制度》时间坐标落在[[period:classical]]、[[period:romantic]]；延伸对照围绕[[glossary:opus]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-006889、atepp-006622、atepp-003121）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -84,4 +89,10 @@ Patronage is tied to the rise of the [[glossary:opus]], the public concerts of [
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","G3","B3","D4"],"label":"From court to market: two manners on one instrument","label_en":"From court to market: two manners on one instrument","hint":"A piano stands in: hear the stability of the first three notes (court/post), then the direction of the next three (market/work). Change the institution and the manner changes.","hint_en":"A piano stands in: hear the stability of the first three notes (court/post), then the direction of the next three (market/work). Change the institution and the manner changes."}
 ```
+
+## Verification notes
+
+For Patronage, its time coordinate is [[period:classical]], [[period:romantic]]; further reading centres on [[glossary:opus]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-006889, atepp-006622, atepp-003121) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

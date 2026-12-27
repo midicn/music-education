@@ -23,7 +23,8 @@ instances:
 sources:
   - 布克斯特胡德生平、吕贝克圣母教堂职位与 BuxWV 编号，参 The New Grove Dictionary of Music and Musicians, "Buxtehude, Dieterich"
   - 北德管风琴学派与巴赫 1705 年吕贝克之行，参通行布克斯特胡德研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Dieterich%20Buxtehude · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["D3","A3","D4","F4","E4","D4","A3","D3"],"label":"布克斯特胡德：固定低音上的建筑","label_en":"Buxtehude: building over a ground bass","hint":"借管风琴近似：低音主题重复四次，每次高音都换一种走法。真正的帕萨卡利亚还要加上脚键盘，低音会更沉。","hint_en":"An organ stands in: the bass theme repeats four times while the upper voice changes its path each time. The real passacaglia adds pedals, and the floor of the sound drops lower."}
 ```
+
+## 延伸核对
+
+《布克斯特胡德》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:passacaglia]]、[[glossary:cantata]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（pdmx-000951、mutopia-000583、mutopia-000579、giantmidi-002536）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ His pupils and listeners carried the North German manner onward; Bach's chorale 
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["D3","A3","D4","F4","E4","D4","A3","D3"],"label":"Buxtehude: building over a ground bass","label_en":"Buxtehude: building over a ground bass","hint":"An organ stands in: the bass theme repeats four times while the upper voice changes its path each time. The real passacaglia adds pedals, and the floor of the sound drops lower.","hint_en":"An organ stands in: the bass theme repeats four times while the upper voice changes its path each time. The real passacaglia adds pedals, and the floor of the sound drops lower."}
 ```
+
+## Verification notes
+
+For Dieterich Buxtehude, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:passacaglia]], [[glossary:cantata]]; timbre references include [[instrument:organ]]. The 4 catalogue references (pdmx-000951, mutopia-000583, mutopia-000579, giantmidi-002536) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

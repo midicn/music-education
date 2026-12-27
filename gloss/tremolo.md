@@ -17,7 +17,8 @@ links:
   - "[[instrument:violin]]"
 sources:
   - tremolo 的两种形态与记谱，参 The New Grove Dictionary of Music and Musicians, "Tremolo"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tremolo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

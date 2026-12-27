@@ -16,7 +16,8 @@ links:
   - "[[glossary:vaudeville]]"
 sources:
   - 巴黎时事歌舞剧的段子结构、齐格飞富丽秀与百老汇，参 The New Grove Dictionary of Music and Musicians, "Revue"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Revue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -28,10 +28,11 @@ sources:
   - "https://www.vsl.co.at/academy/percussion/timpani"
   - "https://www.yamaha.com/en/musical_instrument_guide/timpani/mechanism/mechanism002.html"
   - 结构依通行制琴资料：铜制半球形鼓身，鼓皮蒙在顶端，靠**踏板**（或手柄、螺杆）改变鼓皮张力以调音；配软头定音鼓槌
-  - 「定音鼓属**膜鸣**乐器 —— 鼓皮本身是振源，鼓身起共鸣作用」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「定音鼓属**膜鸣**乐器 —— 鼓皮本身是振源，鼓身起共鸣作用」依 Hornbostel–Sachs 分类
   - 「单支定音鼓音域约一个六度；常见一套四支合起来约 D2–A3」依通行配器资料
   - 「管弦乐里通常配二至四支，现代作品可更多」依通行配器惯例
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Timpani · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -199,6 +200,17 @@ updated: 2026-11-02
 - "一套定音鼓音域很宽。" 单支鼓只有约一个六度；总音域靠多支鼓各覆盖一段拼出来。
 - "打鼓不需要技巧。" 定音鼓的止音、换槌、滚奏与踏板控制都是专门技术，
   音准（踏板定位）也要求听辨能力。
+
+## 练习与入门
+
+定音鼓（timpani）是「踏板调音、双手各一槌、止音控余响」的打击乐器，入门核心是「踏板调音 + 滚奏 + 止音」。
+
+1. **踏板调音。** 现代定音鼓靠踏板连续改变音高，音准（踏板定位）要求听辨能力。初学先练踏板定位（靠耳朵找音高），这是定音鼓的核心技能。
+2. **双手各一槌。** 通常双手各一槌，可同时击两支鼓；鼓再多也不会自动变成同时敲三四音。初学先练单手单槌的基本击奏。
+3. **止音控余响。** 止音用手触膜控制余响，换音前也要考虑旧音是否仍在响。初学先练止音（触膜控余响），这是换音清晰的关键。
+4. **滚奏由交替击奏维持。** 滚奏（roll）由交替击奏维持声音，触点和速度随鼓径、音高与力度调整；踏板滑音可在鼓皮发声后连续改变音高。初学先练慢速滚奏。
+5. **常见误区**：① 忽视踏板调音——音准靠耳朵，不练踏板就找不到音高；② 不止音——余响不控就糊成一片；③ 一上来就练快速滚奏——滚奏要在基本击奏与止音稳后才练。
+6. **自测标准**：踏板定位靠耳朵准；单手单槌击奏音头干净；止音清楚、滚奏能维持。达到这三条，就可以练定音鼓声部与滚奏了。
 
 ## 下一步
 
@@ -383,6 +395,28 @@ playing the theme's rhythm — highly unusual for 1824.
   several drums.
 - "Drumming needs no technique." Damping, mallet choice, rolls and pedal tuning are specialist skills,
   and tuning by pedal demands a good ear.
+
+## Practice and getting started
+
+The timpani is a percussion instrument of "pedal tuning, one mallet per hand and muting to control decay";
+the beginner's core is "pedal tuning, rolls and muting".
+
+1. **Pedal tuning.** Modern timpani change pitch continuously by pedal, and intonation (pedal placement)
+   demands a good ear. Drill pedal placement (finding pitch by ear) first — this is the timpani's core skill.
+2. **One mallet per hand.** Usually one mallet per hand, able to strike two drums at once; more drums do not
+   automatically mean three or four notes at one instant. Drill basic single-hand, single-mallet striking
+   first.
+3. **Muting to control decay.** Muting uses the hand on the head to control resonance, and before a change you
+   must consider whether the old note still sounds. Drill muting (hand on the head) first — it is the key to
+   clear changes.
+4. **Rolls sustained by alternating strokes.** A roll is sustained by alternating strokes, with stroke and
+   speed adjusted to drum diameter, pitch and dynamics; a pedal glide can change pitch continuously after the
+   head sounds. Drill slow rolls first.
+5. **Common pitfalls**: (1) ignoring pedal tuning — intonation is by ear, and without drilling you cannot find
+   pitch; (2) not muting — uncontrolled resonance turns to mush; (3) jumping to fast rolls at once — rolls wait
+   until basic striking and muting are steady.
+6. **Self-check**: accurate pedal placement by ear; clean attacks on single-hand striking; clear muting and a
+   sustained roll. Meet these three and you can play timpani parts and rolls.
 
 ## Next
 

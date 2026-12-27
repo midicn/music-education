@@ -24,7 +24,8 @@ instances:
 sources:
   - 古利特生平、阿尔托纳与哥本哈根经历，参 The New Grove Dictionary of Music and Musicians, "Gurlitt, Cornelius"
   - 十九世纪儿童钢琴教材与教学小曲，参通行古利特研究；实例说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Cornelius%20Gurlitt · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["D4","F4","A4","D5","C5","A4","B4","G4","A4","D4"],"label":"古利特：一首小曲一个画面","label_en":"Gurlitt: one short piece, one picture","hint":"借钢琴近似：听同一段音型换个调、换个断奏，画面就变了。真正的儿童曲还会用标题把这种变化说清楚。","hint_en":"A piano stands in: hear the same figure change key or articulation and the picture changes. The real children's pieces use titles to make that change explicit."}
 ```
+
+## 延伸核对
+
+《古利特》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:etude]]展开；音色参照可对照[[instrument:piano]]。条目附带的 5 条曲库参照（giantmidi-002269、giantmidi-002262、giantmidi-002261、giantmidi-002277、giantmidi-002275）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +86,10 @@ His books let beginners meet key, phrasing and style in short pieces, and gave t
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["D4", "F4", "A4", "D5", "C5", "A4", "B4", "G4", "A4", "D4"], "label": "Gurlitt: one short piece, one picture", "label_en": "Gurlitt: one short piece, one picture", "hint": "借钢琴近似：听同一段音型换个调、换个断奏，画面就变了。真正的儿童曲还会用标题把这种变化说清楚。", "hint_en": "A piano stands in: hear the same figure change key or articulation and the picture changes. The real children's pieces use titles to make that change explicit."}
 ```
+
+## Verification notes
+
+For Cornelius Gurlitt, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:etude]]; timbre references include [[instrument:piano]]. The 5 catalogue references (giantmidi-002269, giantmidi-002262, giantmidi-002261, giantmidi-002277, giantmidi-002275) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

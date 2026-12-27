@@ -16,7 +16,8 @@ links:
   - "[[glossary:polar-pattern]]"
 sources:
   - 麦克风类型与录音基础，参 Huber & Runstein, Modern Recording Techniques 与 Bartlett, Practical Recording Techniques
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Microphone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

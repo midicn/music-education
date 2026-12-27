@@ -22,7 +22,8 @@ instances:
 sources:
   - Theo Cateforis, Are We Not New Wave? Modern Pop at the Turn of the 1980s（University of Michigan Press, 2011），用于核对术语与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry New Wave，用于交叉核对风格边界
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=New%20Wave · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ Blondie 的 Debbie Harry 把流行形象与朋克背景结合，Talking Heads �
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":150,"cycles":4,"label":"干净的四拍推进","label_en":"A clean four-beat push","hint":"每拍都清楚，鼓和贝斯把舞曲的底子撑住","hint_en":"Every beat is clear, drums and bass holding the dance floor"}
 ```
+
+## 延伸核对
+
+《新浪潮》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:beat]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:voice]]。条目附带的 3 条曲库参照（groove-000812、groove-000481、groove-000843）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -67,4 +72,10 @@ The common claim is that new wave means synth-pop, when the term began as a syno
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":150,"cycles":4,"label":"A clean four-beat push","hint":"Every beat is clear, drums and bass holding the dance floor"}
 ```
+
+## Verification notes
+
+For New Wave, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:beat]]; timbre references include [[instrument:electric-guitar]], [[instrument:voice]]. The 3 catalogue references (groove-000812, groove-000481, groove-000843) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

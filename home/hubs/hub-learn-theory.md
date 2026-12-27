@@ -13,7 +13,8 @@ alias: [乐理枢纽, 理论枢纽, 乐理学习, theory hub]
 order: 302
 sources:
   - 本页为导航页，内容为据实整理；状态说明以各站实际条目数为准（2026-10-03 实测）
-updated: "2026-11-03"
+  - "https://en.wikipedia.org/wiki/Special:Search?search=I%20Want%20to%20Understand%20Music%20Theory · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

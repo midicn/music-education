@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Prelude".
   - Jim Samson, The Music of Chopin.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Prelude · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","E4","G4","C5","E5","D4","F4","A4","D5","G3","B3","D4","G4"],"label":"一种音型走完全曲","label_en":"One figuration carries the piece","hint":"音型不断重复，和声在下面慢慢移动","hint_en":"The figure repeats while the harmony shifts underneath"}
 ```
+
+## 延伸核对
+
+《前奏曲》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:prelude]]、[[glossary:tonality]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（atepp-002770、atepp-001601、atepp-006545、giantmidi-007717）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ A prelude is not always an introduction; after Chopin most stand alone. Nor is i
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "E4", "G4", "C5", "E4", "G4", "C5", "E5", "D4", "F4", "A4", "D5", "G3", "B3", "D4", "G4"], "label": "One figuration carries the piece", "label_en": "One figuration carries the piece", "hint": "音型不断重复，和声在下面慢慢移动", "hint_en": "The figure repeats while the harmony shifts underneath"}
 ```
+
+## Verification notes
+
+For Prelude, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:prelude]], [[glossary:tonality]]; timbre references include [[instrument:piano]]. The 4 catalogue references (atepp-002770, atepp-001601, atepp-006545, giantmidi-007717) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

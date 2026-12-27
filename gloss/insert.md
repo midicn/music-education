@@ -16,7 +16,8 @@ links:
   - "[[glossary:plugin]]"
 sources:
   - 插入与发送的区别及插入顺序，参 Huber & Runstein, Modern Recording Techniques 与 Bobby Owsinski, The Mixing Engineer's Handbook
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Insert · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

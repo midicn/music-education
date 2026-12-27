@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 分类与曲目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chinese%20Folk%20Song · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["C4","D4","E4","G4","A4","G4","E4","D4","C4"],"label":"五声骨架：C 宫系统的旋律","label_en":"Pentatonic frame: a melody in C gong","hint":"听五个音怎样绕开半音，句尾落在主音上","hint_en":"Hear how the five notes avoid semitones and cadence on the final"}
 ```
+
+## 延伸核对
+
+《中国民歌》延伸对照围绕[[glossary:shange]]、[[glossary:gong-shang-jue-zhi-yu]]、[[glossary:qupai]]展开；音色参照可对照[[instrument:dizi]]。条目附带的 3 条曲库参照（essen-009701、essen-000285、essen-000818）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ A common mistake is to treat folk song as a fixed ancient repertory. Songs trave
 ```audiolab
 {"type": "instrument", "gm": "Flute", "synth": "blown", "phrase": ["C4", "D4", "E4", "G4", "A4", "G4", "E4", "D4", "C4"], "label": "Pentatonic frame: a melody in C gong", "label_en": "Pentatonic frame: a melody in C gong", "hint": "听五个音怎样绕开半音，句尾落在主音上", "hint_en": "Hear how the five notes avoid semitones and cadence on the final"}
 ```
+
+## Verification notes
+
+For Chinese Folk Song, further reading centres on [[glossary:shange]], [[glossary:gong-shang-jue-zhi-yu]], [[glossary:qupai]]; timbre references include [[instrument:dizi]]. The 3 catalogue references (essen-009701, essen-000285, essen-000818) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

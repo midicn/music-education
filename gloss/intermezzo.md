@@ -17,7 +17,8 @@ links:
   - "[[glossary:nocturne]]"
 sources:
   - 间奏曲的两种用法（歌剧幕间 / 独立钢琴曲），参 The New Grove Dictionary of Music and Musicians, "Intermezzo"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Intermezzo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

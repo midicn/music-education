@@ -25,7 +25,8 @@ instances:
 sources:
   - "https://www.nidcd.nih.gov/health/taking-care-your-voice"
   - "https://onlinelibrary.wiley.com/doi/abs/10.1002/j.1538-7305.1972.tb02651.x"
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=How%20the%20voice%20works · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

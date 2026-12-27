@@ -1,0 +1,26 @@
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="和弦叠置：三和弦与七和弦的三度堆叠结构">
+<text x="380" y="30" text-anchor="middle" font-size="17" font-weight="800" fill="#374151">和弦 = 按三度叠置的音组</text>
+<text x="170" y="60" text-anchor="middle" font-size="15" font-weight="700" fill="#374151">三和弦（3 个音）</text>
+<rect x="120" y="200" width="100" height="34" rx="8" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="2"/>
+<text x="170" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2937">五音</text>
+<rect x="120" y="156" width="100" height="34" rx="8" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="170" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2937">三音</text>
+<rect x="120" y="112" width="100" height="34" rx="8" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="2"/>
+<text x="170" y="134" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2937">根音</text>
+<text x="250" y="134" font-size="12" fill="#6B7280">根音决定和弦性质</text>
+<text x="250" y="178" font-size="12" fill="#6B7280">三音定"大/小"</text>
+<text x="250" y="222" font-size="12" fill="#6B7280">五音定"增/减"</text>
+<text x="560" y="60" text-anchor="middle" font-size="15" font-weight="700" fill="#374151">七和弦（4 个音）</text>
+<rect x="510" y="200" width="100" height="34" rx="8" fill="#FFF3D6" stroke="#FFD166" stroke-width="2"/>
+<text x="560" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2937">七音</text>
+<rect x="510" y="156" width="100" height="34" rx="8" fill="#E3F1FF" stroke="#7CC6FF" stroke-width="2"/>
+<text x="560" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2937">五音</text>
+<rect x="510" y="112" width="100" height="34" rx="8" fill="#E6F9F1" stroke="#7FD8BE" stroke-width="2"/>
+<text x="560" y="134" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2937">三音</text>
+<rect x="510" y="68" width="100" height="34" rx="8" fill="#FFE4EC" stroke="#FF7B9C" stroke-width="2"/>
+<text x="560" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2937">根音</text>
+<text x="640" y="90" font-size="12" fill="#6B7280">七音产生紧张感</text>
+<text x="640" y="134" font-size="12" fill="#6B7280">属七和弦强烈想解决</text>
+<text x="380" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#374151">转位 = 最低音不是根音（不改性质，只改稳定感）</text>
+<text x="380" y="290" text-anchor="middle" font-size="12" fill="#6B7280">原位稳 · 第一转位想动 · 第二转位更想动</text>
+</svg>

@@ -16,7 +16,8 @@ links:
   - "[[glossary:key]]"
 sources:
   - 定义与借用和弦的用法参 The New Grove Dictionary of Music and Musicians, "Modal mixture"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Modal%20Mixture · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

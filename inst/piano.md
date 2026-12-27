@@ -26,10 +26,11 @@ instances:
   - pdmx-000062 | 管乐五重奏（长笛 · 双簧管 · 单簧管 · 圆号 · 巴松）—— 无钢琴的编制，可作对照
 sources:
   - 结构依通行制琴资料：**键盘**经**击弦机**驱动包毡木槌击弦；每音由**一至三根弦**构成，弦的振动经**音板**放大；**制音器**在离键时止音，右踏板可整体解除
-  - 「钢琴属**弦鸣**乐器 —— 振源是弦；键盘只是操作界面」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「钢琴属**弦鸣**乐器 —— 振源是弦；键盘只是操作界面」依 Hornbostel–Sachs 分类
   - 「标准音域 A0–C8（88 键）」依通行制琴规格
-  - 「击弦机使音量与音色随触键力度变化 —— 这是它与大键琴最根本的区别」依乐器史与乐器声学
-updated: 2026-09-26
+  - https://www.acs.psu.edu/drussell/Demos.html · 「击弦机使音量与音色随触键力度变化 —— 这是它与大键琴最根本的区别」依乐器史与乐器声学
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Piano · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

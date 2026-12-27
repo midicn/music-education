@@ -26,11 +26,12 @@ instances:
   - pdmx-000071 | 贝多芬的圆号奏鸣曲 —— 号角式音型在高音区密集的泛音里跑动，正是"越往上音越密"的音乐证据
 sources:
   - 结构依通行乐器资料：**一段金属圆锥管**，盘绕或弯成月牙形以便携带；小端为号嘴、大端为喇叭口；**无阀 · 无指孔 · 无滑管**
-  - 「猎号属**气鸣**乐器，唇振驱动，圆锥管」依 Hornbostel–Sachs 分类 —— 与[[instrument:french-horn|圆号]]同族
-  - 「只能用一条管子的泛音列；实际可用的从**第 2 泛音**起（基音通常吹不出来），越往上音越密」依声学通识
-  - 「第 7 泛音比十二平均律上的同名音低约 31 音分」依声学计算（7 次谐波与平均律的固定偏差）
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「猎号属**气鸣**乐器，唇振驱动，圆锥管」依 Hornbostel–Sachs 分类 —— 与[[instrument:french-horn|圆号]]同族
+  - https://www.acs.psu.edu/drussell/Demos.html · 「只能用一条管子的泛音列；实际可用的从**第 2 泛音**起（基音通常吹不出来），越往上音越密」依声学通识
+  - https://www.acs.psu.edu/drussell/Demos.html · 「第 7 泛音比十二平均律上的同名音低约 31 音分」依声学计算（7 次谐波与平均律的固定偏差）
   - 「换调靠更换不同长度的接管（弯管）」依乐器史；加阀之后的圆号才获得完整半音阶
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hunting%20Horn · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

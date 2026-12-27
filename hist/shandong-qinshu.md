@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 曲种条目与流派核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Shandong%20Qinshu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 常见误解
 
 常见误解是把琴书当成山东快书或普通小调。它坐唱、分角、以扬琴领奏，唱的是长篇故事；也不是只说不唱，唱段占了大半。
+
+## 延伸核对
+
+《山东琴书》延伸对照围绕[[glossary:qupai]]、[[glossary:banqiangti]]展开；音色参照可对照[[instrument:yangqin]]、[[instrument:sanxian]]。条目附带的 3 条曲库参照（essen-000098、essen-001186、essen-001196）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Hear how the yangqin hammers fill the gaps in the vocal line, then how the zhuig
 ## Common misunderstandings
 
 Qinshu is often confused with Shandong kuaishu, a rapid comic patter, or with ordinary folk tunes. It is sung sitting, with roles divided and the yangqin leading, and it tells long stories. Nor is it mostly speech; sung passages take up most of the evening.
+
+## Verification notes
+
+For Shandong Qinshu, further reading centres on [[glossary:qupai]], [[glossary:banqiangti]]; timbre references include [[instrument:yangqin]], [[instrument:sanxian]]. The 3 catalogue references (essen-000098, essen-001186, essen-001196) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 快板与数来宝条目核对，未引用
   - 《中国曲艺音乐集成》编辑委员会编，中国曲艺音乐集成（中国 ISBN 中心）— 板式与竹板打法核对，未引用
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Kuaiban · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ## 常见误解
 
 常见误解是把快板当成相声的一部分，或以为快板只是顺口溜。快板是独立的韵诵曲种，有板式与书目；快板书是有完整故事的加长形式，与短段快板不是一回事。它也不靠旋律，靠的是字与板。快板也可以坐着打，但站唱最见腿脚与眼神；段子多为短篇，讽刺与表扬都直接。快板的段子往往一事一议，开头几句交代，结尾几句点题，中间靠排比与夸张撑住，所以它既能讽刺也能表扬，看场合换词。
+
+## 延伸核对
+
+《快板》延伸对照围绕[[glossary:banyan]]展开；音色参照可对照[[instrument:paiban]]、[[instrument:woodblock]]。条目附带的 3 条曲库参照（chinafolk-000116、chinafolk-005862、chinafolk-008898）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Begin with Beijing Rao kouling, a tongue-twister display, hearing how syllables 
 ## Common misunderstandings
 
 Kuaiban is often folded into xiangsheng, or dismissed as doggerel. It is an independent rhymed-speech genre with its own attacks and repertory; kuaibanshu is the long plotted form, not the same as short kuaiban. It does not rely on melody but on words and boards.
+
+## Verification notes
+
+For Kuaiban, further reading centres on [[glossary:banyan]]; timbre references include [[instrument:paiban]], [[instrument:woodblock]]. The 3 catalogue references (chinafolk-000116, chinafolk-005862, chinafolk-008898) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

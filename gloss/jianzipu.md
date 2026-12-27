@@ -16,7 +16,8 @@ links:
   - "[[glossary:dapu]]"
 sources:
   - 减字谱的构成、曹柔旧说与记指法不记节奏的特点，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Jianzipu%20%28Qin%20Tablature%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

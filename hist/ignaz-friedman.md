@@ -23,7 +23,8 @@ instances:
 sources:
   - 弗里德曼生平、莱比锡与维也纳学习经历，参 The New Grove Dictionary of Music and Musicians 的 Friedman 条目
   - 波兰舞曲体裁与弗里德曼钢琴作品的出版情况，参通行二十世纪钢琴演奏史研究；实例说明由本站撰写
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ignaz%20Friedman · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","F#4","A4","C5","B4","G4"],"label":"弗里德曼：玛祖卡的跛脚步伐","label_en":"Friedman: the limping step of a mazurka","hint":"借钢琴近似玛祖卡的织体，听低音先落、和弦后跟，重音不在第一拍。真正的 Op.85 还会用自由速度把每一句拉长一点。","hint_en":"A piano stands in for the mazurka texture: bass lands first, chord follows, and the accent is not on beat one. The real Op.85 also stretches each phrase with rubato."}
 ```
+
+## 延伸核对
+
+《弗里德曼》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:mazurka]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-005757、giantmidi-005763、giantmidi-005769、giantmidi-005759）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Friedman is remembered today mainly as a performer, and his recordings of Chopin
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","F#4","A4","C5","B4","G4"],"label":"Friedman: the limping step of a mazurka","label_en":"Friedman: the limping step of a mazurka","hint":"A piano stands in for the mazurka texture: bass lands first, chord follows, and the accent is not on beat one. The real Op.85 also stretches each phrase with rubato.","hint_en":"A piano stands in for the mazurka texture: bass lands first, chord follows, and the accent is not on beat one. The real Op.85 also stretches each phrase with rubato."}
 ```
+
+## Verification notes
+
+For Ignaz Friedman, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:mazurka]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-005757, giantmidi-005763, giantmidi-005769, giantmidi-005759) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

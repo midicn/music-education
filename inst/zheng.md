@@ -27,7 +27,7 @@ instances:
   - chinafolk-001090 | 《锣鼓打来闹连连》 —— 热闹场合：筝的音量比古琴大得多，天生适合合奏与舞台（**C3 · 仅限学习研究**）
 sources:
   - 形制依通行乐器资料：**长方形木质音箱**（面板有弧度 · 桐木），弦两端搭在山口上；**一弦设一柱**，**琴码（雁柱）可自由移动，移柱应律**；现代最常用 **21 弦**
-  - 「筝属**弦鸣**乐器（拨弦）」依 Hornbostel–Sachs 分类
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「筝属**弦鸣**乐器（拨弦）」依 Hornbostel–Sachs 分类
   - 「**按五声音阶排列定弦**；**fa 与 si 两音是在 mi 与 la 两弦上通过按弦发出**」依通行资料 —— 这一特色称为「**以韵补声**」
   - 「音域：13 弦为 A–d² · 16 弦为 A–a² · **21 弦为 D–d³**（即 D2–D6，四个八度）· 25 弦为 A¹–g³ 或 D–b³」依通行资料
   - 「弦数演变：最早五弦（一说二十五弦）→ 秦汉十二弦 → 唐宋十二 · 十三弦 → 明清十四 · 十五 · 十六弦 → 现代二十一弦，乐团合奏亦用二十五 · 二十六弦」依通行资料
@@ -35,7 +35,8 @@ sources:
   - 「演奏多戴**义甲**（玳瑁 · 尼龙 · 塑料制），以胶带固定于第一指节；也有流派不戴」依通行资料
   - 「按地域风格分五大流派：陕西 · 河南 · 山东 · 浙江 · 客家（另有潮州筝 · 福建筝等）」依通行资料
   - 「筝属于八音中的**丝**」依通行资料
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Zheng · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -247,6 +248,16 @@ updated: 2026-09-26
    也有完整的独奏传统与流派体系。
 - "八音说它是丝，所以只能用丝弦。" 与[[instrument:guqin|古琴]]同理：
    八音记的是它诞生时的材料；现代用尼龙钢丝弦，音量与稳定性都更好。
+
+## 练习与入门
+
+古筝是入门门槛相对友好的中国乐器，但「友好」不等于「随便弹」——右手义甲和左手按弦是两道必须跨过的坎。
+
+1. **先戴好义甲、坐正。** 义甲用胶带缠在右手大指、食指、中指的第一指节，角度略向内；琴放平、琴码对齐身体，右手在右侧弹弦、左手在左侧按弦。手型塌了，托劈抹挑都使不上劲。
+2. **右手基本指法先行。** 大指托（外弹）、食中指挑抹（内弹）是骨架，先把「托—抹」的交替练匀，再学劈、勾。摇指（拇指 rapid 劈托连弹把点连成线）是古筝标志技法，但要在单音稳定后才练，否则只会乱。
+3. **左手按弦是灵魂。** 在琴码左侧按弦可升高音高，做出滑音、揉弦、颤音——古筝的韵味全在左手。初学先练「按滑音」：弹某弦同时左手轻按使其上滑，找到音高落点。
+4. **常见误区**：① 只练右手不管左手——那样弹出来是「响」而不是「有韵」；② 义甲缠太厚或角度外翻——音色会发木；③ 一上来就刮奏整串弦——应先练好单音与按滑，再学刮奏（撮、刮）。
+5. **自测标准**：右手托抹交替均匀、颗粒清楚；左手能按出可控的滑音与揉弦；弹一段慢速旋律时左右手配合不打架。达到这三条，就可以练《渔舟唱晚》一类入门曲的前半段了。
 
 ## 下一步
 
@@ -475,6 +486,30 @@ lives.**
   Sui nine-part, Tang ten-part ensembles), and it has a full solo tradition and schools.
 - "The bayin says silk, so only silk strings will do." As with the guqin: **the bayin records the material of its
   own time**; nylon-wound steel is now standard, louder and more stable.
+
+## Practice and getting started
+
+The guzheng is one of the more approachable Chinese instruments, but "approachable" does not mean "play it
+anyhow" — the right-hand picks and the left-hand pressing are two hurdles you must clear.
+
+1. **Fit the picks and sit square first.** Tape the picks onto the first joint of the right thumb, index and
+   middle fingers, angled slightly inward; set the instrument flat with the bridges aligned to your body, the
+   right hand plucking on the right and the left pressing on the left. Let the hand collapse and tuo, pi, mo
+   and tiao all lose their power.
+2. **The basic right-hand strokes come first.** The thumb's tuo (outward pluck) and the index/middle's mo
+   (inward pluck) are the frame; even out the tuo–mo alternation before learning pi and gou. Yao zhi (rapid
+   repeated pi-tuo with the thumb to turn dots into a line) is the guzheng's signature, but only after single
+   notes are steady — otherwise it is just noise.
+3. **The left hand is the soul.** Pressing the string to the left of a bridge raises the pitch and gives
+   slides, vibrato and trills — all the flavour of the guzheng lives in the left hand. Start with the
+   pressing slide: pluck a string while the left hand presses lightly to slide it up, and find the landing
+   pitch.
+4. **Common pitfalls**: (1) training only the right hand — that is "loud", not "flavoured"; (2) winding the
+   pick too thick or angled outward — the tone turns woody; (3) sweeping whole strings at once — nail single
+   notes and pressing slides first, then learn cu and gua (the sweep).
+5. **Self-check**: tuo and mo alternate evenly with clear attack; the left hand produces a controllable slide
+   and vibrato; a slow melody keeps the two hands from fighting. Meet these three and you can start the first
+   half of a beginner piece such as *Fishing Boat at Dusk*.
 
 ## Next
 

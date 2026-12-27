@@ -16,7 +16,8 @@ links:
   - "[[glossary:col-legno]]"
 sources:
   - snap pizzicato 的奏法与记谱，参 The New Grove Dictionary of Music and Musicians, "Pizzicato"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Snap%20pizzicato · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

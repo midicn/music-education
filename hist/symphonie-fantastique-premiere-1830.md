@@ -21,11 +21,21 @@ instances:
 sources:
   - Grove Music Online, entry "Berlioz, Hector".
   - David Cairns, Berlioz, The Making of an Artist (Allen Lane).
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Symphonie%20fantastique%20Premiere · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
 一份节目单被交给听众，交响曲从此可以开口讲一个具体的故事，而且讲的是作曲者自己。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1830年12月5日，巴黎音乐学院音乐厅。 |
+| 发生了什么 | 作品有五个乐章，附一份用第一人称写的节目单。 |
+| 改变了什么 | 标题音乐从给音乐配解说，变成用形式讲故事。 |
+| 听这个转折 | 曲库没有《幻想交响曲》的录音，这里用同一位作曲家的三首作品建立坐标。 |
 
 ## 时间与地点
 
@@ -50,10 +60,23 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["C4","D4","Eb4","G4","F4","Eb4","D4","C4","Ab3","G3","F3","Eb3"],"label":"固定乐思的第一次出现","label_en":"The first appearance of the idee fixe","hint":"听这条旋律怎样在句尾转向小调，再想它后面每次出现会变成什么性格","hint_en":"Hear the phrase turn minor at its close, then imagine what character it takes later"}
 ```
+
+## 延伸核对
+
+《《幻想交响曲》首演》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:program-music]]展开。条目附带的 3 条曲库参照（pdmx-000580、openscore-000022、openscore-000007）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 A programme was handed to the audience, and the symphony could now tell a specific story, one about its own composer.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | 5 December 1830, the hall of the Paris Conservatoire. |
+| What happened | The work has five movements and came with a first-person programme. |
+| What changed | Programme music stopped being music with an explanation attached and became a way of telling a story through form. |
+| Listen for the turn | The library holds no recording of the Symphonie fantastique, so these three works by the same composer set the coordinates. |
 
 ## Time and place
 
@@ -78,4 +101,10 @@ This turn belongs to [[period:romantic]] and connects 柏辽兹, [[glossary:prog
 ```audiolab
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["C4", "D4", "Eb4", "G4", "F4", "Eb4", "D4", "C4", "Ab3", "G3", "F3", "Eb3"], "label": "The first appearance of the idee fixe", "label_en": "The first appearance of the idee fixe", "hint": "听这条旋律怎样在句尾转向小调，再想它后面每次出现会变成什么性格", "hint_en": "Hear the phrase turn minor at its close, then imagine what character it takes later"}
 ```
+
+## Verification notes
+
+For The Symphonie fantastique Premiere, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:program-music]]. The 3 catalogue references (pdmx-000580, openscore-000022, openscore-000007) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -23,7 +23,8 @@ instances:
 sources:
   - Hector Berlioz, Le Chef d'orchestre (1855)，用于核对指挥理论与排练观念
   - Grove Music Online 的 Conducting 条目，用于核对指挥棒及施波尔、门德尔松的实践
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Rise%20of%20the%20Conductor · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:romantic]]，总谱见 [[glossary:score]]，速度见 [[glossary:tempo]]，排练见 [[glossary:rehearsal-mark]]。
+
+## 延伸核对
+
+《指挥角色的形成》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:score]]、[[glossary:tempo]]、[[glossary:rehearsal-mark]]展开。条目附带的 3 条曲库参照（pdmx-001201、pdmx-000580、pdmx-000799）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ Mendelssohn's Hebrides Overture turns the sea into the rise and fall of a theme,
 ## Read next
 
 This turn belongs to [[period:romantic]]; see [[glossary:score]], [[glossary:tempo]] and [[glossary:rehearsal-mark]].
+
+## Verification notes
+
+For The Rise of the Conductor, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:score]], [[glossary:tempo]], [[glossary:rehearsal-mark]]. The 3 catalogue references (pdmx-001201, pdmx-000580, pdmx-000799) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

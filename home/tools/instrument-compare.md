@@ -18,7 +18,8 @@ instances:
 sources:
   - 这一条为音色对比的演示说明；所用合成音色模型依据这套合成器的注册列表
   - 实例均标注来源与许可档位，可在线试听
-updated: 2026-10-03
+  - "https://en.wikipedia.org/wiki/Special:Search?search=One%20Melody%2C%20Several%20Timbres%20%E2%80%94%20Changing%20Sound%20or%20Changing%20Music%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

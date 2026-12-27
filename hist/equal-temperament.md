@@ -25,11 +25,20 @@ sources:
   - Richard Taruskin, The Oxford History of Western Music (Oxford University Press).
   - https://www.bachfestleipzig.de/sites/default/files/files/BA_2025_184.pdf
   - https://www.musikland-sachsenanhalt.de/beitraege/bach-johann-sebastian-1685-1750-in-koethen/
-updated: 2026-11-03
+updated: 2026-12-18
 ---
 
 ::: zh
 把八度切成十二个相等的半音，听上去是数学决定，实际上让所有调都能在同一件乐器上自由出现。巴赫用两卷《平均律》把这件事变成可听的日常。
+
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 十八世纪欧洲。 |
+| 发生了什么 | 十二平均律把八度按2的十二次方根分成十二份，每个半音频率比相同。 |
+| 改变了什么 | 严格十二平均律让各调的对应音程比例一致，便于在固定音高乐器上转调与作等音转换。 |
+| 听这个转折 | 先听C大调前奏曲，再听升C大调、升F大调和降A大调的赋格。 |
 
 ## 时间与地点
 
@@ -54,10 +63,23 @@ updated: 2026-11-03
 ## 相关条目
 
 这条转折属于[[period:baroque]]，连接[[glossary:tonality]]、[[glossary:key-signature]]与[[instrument:harpsichord]]。
+
+## 延伸核对
+
+《平均律》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:tonality]]、[[glossary:key-signature]]展开；音色参照可对照[[instrument:harpsichord]]。条目附带的 4 条曲库参照（atepp-001997、atepp-001953、atepp-001974、atepp-001935）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
 Dividing the octave into twelve equal semitones sounds mathematical. In practice it let every key appear freely on one instrument, and Bach made the change audible in two books of preludes and fugues.
+
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | Eighteenth-century Europe. |
+| What happened | Equal temperament divides the octave by the twelfth root of two, so every semitone has the same ratio. |
+| What changed | Strict equal temperament gives corresponding intervals the same ratios in each key, facilitating modulation and enharmonic exchange on fixed-pitch instruments. |
+| Listen for the turn | Begin with the C major prelude, then hear the fugues in C sharp major, F sharp major and A flat major. |
 
 ## Time and place
 
@@ -82,4 +104,10 @@ Begin with the C major prelude, then hear the fugues in C sharp major, F sharp m
 ## Related entries
 
 This turn belongs to [[period:baroque]] and connects [[glossary:tonality]], [[glossary:key-signature]] and [[instrument:harpsichord]].
+
+## Verification notes
+
+For Equal Temperament, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:tonality]], [[glossary:key-signature]]; timbre references include [[instrument:harpsichord]]. The 4 catalogue references (atepp-001997, atepp-001953, atepp-001974, atepp-001935) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

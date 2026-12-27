@@ -16,7 +16,8 @@ links:
   - "[[glossary:energico]]"
 sources:
   - marcato 的奏法含义与词源，参 The New Grove Dictionary of Music and Musicians, "Marcato"
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Marcato · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

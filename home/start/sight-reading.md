@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用视奏教学经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=How%20to%20Practise%20Sight-Reading · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -66,7 +67,16 @@ updated: 2026-09-28
 - 视奏的方法细节：[[concept:sight-reading|视奏]]。
 - 读谱的另一半——时值怎么读：[[concept:note-values|音符时值]]。
 - 在键盘上开始每天 5 分钟：[[instrument:piano|钢琴]] 的布局先认熟。
-:::
+
+## 继续系统学习
+
+围绕「视奏怎么练」这个起步问题，下面按由浅入深列出课程；若想把“三个习惯：眼睛领头、节奏优先、每天一小段新材料”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 2 课 · 五线谱与谱号](../../course/course-l02-staff/)
+- [第 5 课 · 简谱与首调](../../course/course-l05-jianpu/)
+- [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
+
+
 
 ::: en
 Sight-reading — **performing a score the first time you see it** — is often treated as a talent. It is a set of teachable skills that most players never take apart.
@@ -109,4 +119,13 @@ Beginner sight-reading melodies mostly look like this — steps with gentle rise
 - Method details: [[concept:sight-reading|Sight-Reading]].
 - The other half of reading — durations: [[concept:note-values|Note Values]].
 - Five minutes a day at the keyboard: learn the [[instrument:piano|piano]] layout first.
-:::
+
+## Continue with the course
+
+For the starting question “How to Practise Sight-Reading”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Three habits — eyes ahead, rhythm first, a little new material daily
+
+- [Lesson 2 · The Staff and the Clef](../../course/course-l02-staff/)
+- [Lesson 5 · Jianpu and Movable Do](../../course/course-l05-jianpu/)
+- [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
+
+

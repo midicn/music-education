@@ -17,7 +17,8 @@ links:
   - "[[glossary:patchbay]]"
 sources:
   - 监听控制器的功能，参通行录音教材
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Monitor%20Controller · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

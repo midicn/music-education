@@ -17,7 +17,8 @@ links:
   - "[[glossary:mixdown]]"
 sources:
   - 监听与听音环境，参 Huber & Runstein, Modern Recording Techniques 与 Bobby Owsinski, The Mixing Engineer's Handbook
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Monitoring · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -29,6 +30,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** Building a trustworthy system and room for judging sound, not for flattering playback.
+
+**Common confusion:** Monitoring is not about sounding flattering: it aims for accuracy and neutrality that expose problems, whereas coloured speakers can hide mix flaws.
+
 **Monitoring** is building a trustworthy reference in the workspace: hearing what a mix contains on a familiar, calibrated speaker or headphone system, not whether it flatters. Monitors and room together shape what reaches the ears, so changing the system changes the baseline.
 
 Start with one main pair, calibrated against reference tracks, then cross-check on headphones and a small speaker. Keep levels moderate; long loud sessions tire the ear and blur low-end judgement. The common view is that monitoring is not about the biggest bass but about lying least.

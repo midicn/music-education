@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Opera seria".
   - Richard Taruskin, The Oxford History of Western Music, vol. 2.
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Opera%20Seria · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["G4","G4","A4","B4","C5","B4","A4","G4","D5","C5","B4","A4","G4"],"label":"返始咏叹调的主题","label_en":"A da capo aria theme","hint":"前半段平铺，后半段音区抬高再回到开头，想象歌手在回归时加花","hint_en":"The first half lies still, the second climbs and returns; imagine the singer ornamenting the return"}
 ```
+
+## 延伸核对
+
+《正歌剧》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:opera-seria]]、[[glossary:aria]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（pdmx-000078、pdmx-001748、pdmx-000126、pdmx-000244）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Opera seria is not all Baroque opera, nor is it merely static. Castrato roles we
 ```audiolab
 {"type": "instrument", "gm": "Harpsichord", "synth": "plucked", "phrase": ["G4", "G4", "A4", "B4", "C5", "B4", "A4", "G4", "D5", "C5", "B4", "A4", "G4"], "label": "A da capo aria theme", "label_en": "A da capo aria theme", "hint": "前半段平铺，后半段音区抬高再回到开头，想象歌手在回归时加花", "hint_en": "The first half lies still, the second climbs and returns; imagine the singer ornamenting the return"}
 ```
+
+## Verification notes
+
+For Opera Seria, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:opera-seria]], [[glossary:aria]]; timbre references include [[instrument:voice]]. The 4 catalogue references (pdmx-000078, pdmx-001748, pdmx-000126, pdmx-000244) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -26,10 +26,11 @@ instances:
   - norbeck-001125 | Yakety Sax —— 流行音乐里打击乐与节奏组的配合，可作场景对照
 sources:
   - 结构依通行制琴资料：木质或塑料**圆形框架**，一面蒙皮（单面框鼓）；框架侧壁开槽，嵌**一圈小金属钹片（jingles）**
-  - 「铃鼓主体属**膜鸣**（框架鼓），同时其钹片属**体鸣** —— 一件乐器同时包含两类振动体」依 Hornbostel–Sachs 分类与乐器声学
+  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「铃鼓主体属**膜鸣**（框架鼓），同时其钹片属**体鸣** —— 一件乐器同时包含两类振动体」依 Hornbostel–Sachs 分类与乐器声学
   - 「无固定音高」依分类
   - 「两种基本用法：摇动（钹片发声）与击打鼓面（膜发声）」依通行打击乐惯例
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Tambourine · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

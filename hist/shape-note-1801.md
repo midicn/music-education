@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online, entry "Shape-note hymnody"（Oxford University Press），用于核对 1801 年《简易教师》与四形体系
   - Dorothy D. Horn, Sing to Me of Heaven（University Press of Florida, 1970），用于核对南方歌唱传统
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Shape-Note%20Singing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条线索穿过 [[period:classical]] 与 [[period:romantic]]，人声见 [[instrument:voice]]。
+
+## 延伸核对
+
+《形状音符的歌唱》时间坐标落在[[period:classical]]、[[period:romantic]]；音色参照可对照[[instrument:voice]]。条目附带的 3 条曲库参照（cyberhymnal-011065、cyberhymnal-004708、cyberhymnal-006735）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ What Wondrous Love, from Southern Harmony of 1835, is pentatonic with open harmo
 ## Read next
 
 The thread runs through [[period:classical]] and [[period:romantic]]; the voice is the [[instrument:voice]].
+
+## Verification notes
+
+For Shape-Note Singing, its time coordinate is [[period:classical]], [[period:romantic]]; timbre references include [[instrument:voice]]. The 3 catalogue references (cyberhymnal-011065, cyberhymnal-004708, cyberhymnal-006735) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

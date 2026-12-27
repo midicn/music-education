@@ -11,7 +11,10 @@ tags: [路径, 配乐]
 tags_en: [path, scoring]
 alias: [配乐, 影视配乐, 游戏音乐, film scoring path, game audio]
 order: 4
-updated: 2026-10-30
+sources:
+  - 本页为路径导航，链接目标为已发布条目（2026-12-01 核对）
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Scoring%20for%20Video%20or%20Games · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +48,16 @@ updated: 2026-10-30
 1. 先写完三分钟再对画面。配乐的长度由画面决定。
 2. 每个镜头都换音乐。换得太勤，观众什么都记不住。
 3. 只交一个立体声。分轨命名与响度同样是交付内容。
+
+## 学完能做什么
+
+- 按画面长度和情绪曲线写出一条完整 cue，能同步关键画面点。
+- 交付分层 stem、规范命名与合规响度，能按导演或客户意见改一版而不推翻结构。
+- 在写之前先定画面时间表，避免用堆音色掩盖结构问题。
+
+## 预计课时与课程入口
+
+大约 4–6 周，每周 4–6 小时。读[课程总目录](../course/course-index/)第 10–13、20 与 28–32 课，交付规范查[修复、混音与交付](../path-finish/)，案例可看[工具与场景](../tools/)。
 :::
 
 ::: en
@@ -78,4 +91,14 @@ Verse-chorus songwriting, mastering and loudness polishing, AI generation detail
 1. Writing three minutes first, then fitting picture. Picture decides length.
 2. New music for every shot. Change that often and the audience remembers nothing.
 3. Delivering one stereo file. Stem naming and loudness are part of delivery too.
+
+## What you can do afterwards
+
+- Write a complete cue to picture length and emotional curve, hitting key sync points.
+- Deliver layered stems with clean naming and compliant loudness, and revise one version without tearing down the structure.
+- Set a picture timing map before writing instead of hiding structural problems under more timbres.
+
+## Estimated time and course entry
+
+About 4–6 weeks at 4–6 hours a week. Take lessons 10–13, 20 and 28–32 in the [course catalogue](../course/course-index/); check [repair, mix and deliver](../path-finish/) for delivery specs and browse [tools and scenarios](../tools/) for cases.
 :::

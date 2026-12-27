@@ -20,7 +20,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Zhonghu%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Viola","synth":"bowed","phrase":["G3","A3","C4","D4","E4","D4","C4","A3","G3"],"label":"中胡的中音（中提琴近似）","label_en":"Zhonghu middle voice, viola approximation","hint":"中胡比二胡低五度，像中提琴在弦乐四重奏里的位置；听它填在二胡与低音之间的那条线","hint_en":"A fifth below the erhu, the zhonghu sits where a viola sits in a quartet; hear the line it fills between the erhu and the bass"}
 ```
+
+## 延伸核对
+
+《中胡传统》音色参照可对照[[instrument:zhonghu]]、[[instrument:erhu]]。条目附带的 3 条曲库参照（essen-000269、essen-000591、chinafolk-008496）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -73,4 +78,10 @@ The zhonghu is often taken for a bass erhu, or for an ancient instrument. It is 
 ```audiolab
 {"type":"instrument","gm":"Viola","synth":"bowed","phrase":["G3","A3","C4","D4","E4","D4","C4","A3","G3"],"label":"Zhonghu middle voice, viola approximation","label_en":"Zhonghu middle voice, viola approximation","hint":"A fifth below the erhu, the zhonghu sits where a viola sits in a quartet; hear the line it fills between the erhu and the bass","hint_en":"A fifth below the erhu, the zhonghu sits where a viola sits in a quartet; hear the line it fills between the erhu and the bass"}
 ```
+
+## Verification notes
+
+For The Zhonghu Tradition, timbre references include [[instrument:zhonghu]], [[instrument:erhu]]. The 3 catalogue references (essen-000269, essen-000591, chinafolk-008496) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

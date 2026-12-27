@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 剧种与板式条目核对，未引用
   - 《中国戏曲音乐集成》编辑委员会编，中国戏曲音乐集成（中国 ISBN 中心）— 唱腔与主奏乐器核对，未引用
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Wuxi%20Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-30
 ## 常见误解
 
 常见误解是把锡剧当成无锡小调演唱，或以为它与沪剧是同一个剧种。锡剧是滩簧系统的戏曲，有行当、板式和整本戏；沪剧在上海成形，主奏与唱腔各有一套。锡剧也不等于苏州评弹。锡剧的念白夹用苏白与无锡话，听懂念白才听得清唱词的落点。锡剧的折子多从家庭伦理取材，唱到委屈处不喊，只用一句拖腔带过。这种节制是它与滩簧其他分支的分野，也是它长期留在乡镇草台的原因。
+
+## 延伸核对
+
+《锡剧》延伸对照围绕[[glossary:banqiangti]]、[[glossary:qupai]]展开；音色参照可对照[[instrument:erhu]]。条目附带的 3 条曲库参照（chinafolk-005540、chinafolk-005553、chinafolk-005644）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Start with Jiangsu Wuxi jing, a song about the town rather than an aria, but sha
 ## Common misunderstandings
 
 People often take xiju for Wuxi folk-song singing, or for the same genre as huju. Xiju is a tanhuang-derived opera with role types, ban forms and full-length plays; huju took shape in Shanghai with its own lead instrument and tunes. Xiju is also not Suzhou pingtan.
+
+## Verification notes
+
+For Wuxi Opera, further reading centres on [[glossary:banqiangti]], [[glossary:qupai]]; timbre references include [[instrument:erhu]]. The 3 catalogue references (chinafolk-005540, chinafolk-005553, chinafolk-005644) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

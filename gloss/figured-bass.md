@@ -16,7 +16,8 @@ links:
   - "[[glossary:continuo]]"
 sources:
   - 数字低音的数字含义与实现惯例，参 The New Grove Dictionary of Music and Musicians, "Figured bass"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Figured%20Bass · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

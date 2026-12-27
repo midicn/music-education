@@ -22,7 +22,8 @@ instances:
 sources:
   - 成人音乐学习特点的通识性讨论；不针对具体课程或教材作评价
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-29
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Adult%20Music%20Education%20%E2%80%94%20A%20Completely%20Different%20Design · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

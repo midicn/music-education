@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online, entry "Braille notation"（Oxford University Press），用于核对 1829 年巴黎印本与符号结构
   - Bettye Krolick, How to Read Braille Music（Opus Technologies, 1998），用于核对读谱顺序与记写规则
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Braille%20Music%20Notation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条线属于 [[period:romantic]]，乐器见 [[instrument:organ]] 与 [[instrument:piano]]。
+
+## 延伸核对
+
+《盲文乐谱问世》时间坐标落在[[period:romantic]]；音色参照可对照[[instrument:organ]]、[[instrument:piano]]。条目附带的 3 条曲库参照（mutopia-000437、pdmx-000974、cyberhymnal-002438）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Bach's chorale prelude on Wer nur den lieben Gott lässt walten is clear in four
 ## Read next
 
 The thread belongs to [[period:romantic]]; see the [[instrument:organ]] and the [[instrument:piano]].
+
+## Verification notes
+
+For Braille Music Notation, its time coordinate is [[period:romantic]]; timbre references include [[instrument:organ]], [[instrument:piano]]. The 3 catalogue references (mutopia-000437, pdmx-000974, cyberhymnal-002438) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

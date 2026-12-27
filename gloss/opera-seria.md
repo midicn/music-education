@@ -16,7 +16,8 @@ links:
   - "[[glossary:aria]]"
 sources:
   - 正歌剧的三幕程式、退场咏叹调与阉人歌手，参 The New Grove Dictionary of Music and Musicians, "Opera seria"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Opera%20Seria · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

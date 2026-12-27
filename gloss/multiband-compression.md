@@ -16,7 +16,8 @@ links:
   - "[[glossary:dynamic-eq]]"
 sources:
   - 多段压缩的原理与分频，参 Bob Katz, Mastering Audio 与 Bobby Owsinski, The Mixing Engineer's Handbook
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Multiband%20Compression · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

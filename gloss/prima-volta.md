@@ -16,7 +16,8 @@ links:
   - "[[glossary:dal-segno]]"
 sources:
   - 第一结尾与反复记号的配合，参 The New Grove Dictionary of Music and Musicians, "Repeat"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Prima%20Volta · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

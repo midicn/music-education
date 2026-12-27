@@ -16,7 +16,8 @@ links:
   - "[[glossary:phase-check]]"
 sources:
   - 同点立体声对，参 Huber & Runstein, Modern Recording Techniques 与 Bartlett, Practical Recording Techniques
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=XY%20Pair · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

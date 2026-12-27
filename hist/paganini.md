@@ -23,7 +23,8 @@ instances:
 sources:
   - 帕格尼尼生平、1828 年起的欧洲巡演与作品编号，参 The New Grove Dictionary of Music and Musicians, "Paganini, Niccolò"
   - 《二十四首随想曲》的技术背景与后世改编，参通行帕格尼尼研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Niccol%C3%B2%20Paganini · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["A4","A4","A4","E5","A4","C5","A4","E4"],"label":"帕格尼尼：重复音里的弦上火花","label_en":"Paganini: repeated notes and sparks on the string","hint":"借小提琴近似：听同一个音被弓反复激发，靠换弦与重音做出层次。真正的随想曲还会加入双音、泛音与左手拨弦。","hint_en":"A violin stands in: hear one note struck again and again by the bow, gaining shape from string changes and accents. The real caprices add double stops, harmonics and left-hand pizzicato."}
 ```
+
+## 延伸核对
+
+《帕格尼尼》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:capriccio]]、[[glossary:etude]]展开；音色参照可对照[[instrument:violin]]。条目附带的 4 条曲库参照（pdmx-000047、mutopia-001334、pdmx-002878、giantmidi-008480）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ Liszt, Schumann, Brahms and Rachmaninoff all took themes from him, and his techn
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["A4","A4","A4","E5","A4","C5","A4","E4"],"label":"Paganini: repeated notes and sparks on the string","label_en":"Paganini: repeated notes and sparks on the string","hint":"A violin stands in: hear one note struck again and again by the bow, gaining shape from string changes and accents. The real caprices add double stops, harmonics and left-hand pizzicato.","hint_en":"A violin stands in: hear one note struck again and again by the bow, gaining shape from string changes and accents. The real caprices add double stops, harmonics and left-hand pizzicato."}
 ```
+
+## Verification notes
+
+For Niccolò Paganini, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:capriccio]], [[glossary:etude]]; timbre references include [[instrument:violin]]. The 4 catalogue references (pdmx-000047, mutopia-001334, pdmx-002878, giantmidi-008480) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

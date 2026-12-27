@@ -23,7 +23,8 @@ instances:
 sources:
   - 舒伯特生平、艺术歌曲与器乐作品，参 The New Grove Dictionary of Music and Musicians, "Schubert"
   - 《音乐瞬间》D.780 与《即兴曲》Op.90 的听点，参通行舒伯特研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Franz%20Schubert · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A3","C4","E4","A4","G4","E4","C4"],"label":"舒伯特的歌：钢琴也会说话","label_en":"Schubert's song: the piano speaks too","hint":"借钢琴近似：听旋律的呼吸与和声的转向。舒伯特的句子常像没说完的话，注意句尾怎样被和声接住。","hint_en":"A piano stands in: listen to the breath of the melody and the turn of the harmony. Schubert's phrases often sound unfinished — hear how the harmony catches their endings."}
 ```
+
+## 延伸核对
+
+《舒伯特》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:lied]]、[[glossary:modulation]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-000611、atepp-000614、atepp-000543）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ After Schubert, the art song became the core genre for private feeling; Schumann
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A3","C4","E4","A4","G4","E4","C4"],"label":"Schubert's song: the piano speaks too","label_en":"Schubert's song: the piano speaks too","hint":"A piano stands in: listen to the breath of the melody and the turn of the harmony. Schubert's phrases often sound unfinished — hear how the harmony catches their endings.","hint_en":"A piano stands in: listen to the breath of the melody and the turn of the harmony. Schubert's phrases often sound unfinished — hear how the harmony catches their endings."}
 ```
+
+## Verification notes
+
+For Franz Schubert, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:lied]], [[glossary:modulation]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-000611, atepp-000614, atepp-000543) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

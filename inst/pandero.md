@@ -31,9 +31,10 @@ sources:
  - **构造细节**：「木制或钢制鼓框 · **山羊皮**（或合成尼龙）鼓面 · 框边小钹可用**黄铜 / 铬 / 锌板 / 钛**」；「**深框**与更精致的小钹」是它区别于西方铃鼓的形制要点；常见尺寸「**10 至 12 英寸**」；现代型制「框边装**五对金属小钹**」依专题类资料
  - **非传统用法**：「**Stanton Moore** 等艺术家非传统地把潘德罗**调低音、发出像落地桶鼓带钹片的声音**，装上架子并整合进现代鼓组」；「**Sule Greg Wilson** 在卡罗来纳巧克力滴乐队获格莱美专辑《Genuine Negro Jig》里，把它与一只可调的**博德兰鼓**（也装架）**当一对用刷子演奏**，做出鼓组效果」依专题类资料
  - **代表演奏家**：「**Paulinho Da Costa · Airto Moreira · Marcos Suzano · Cyro Baptista · Carlinhos Pandeiro de Ouro**」；当代国际可见的大家「**Marcos Suzano 与 Bernardo Aguiar**」；巴西国内的参考人物「**Jorginho do Pandeiro 与 Celsinho Silva**」依专题类资料
- - 「潘德罗属**膜鸣**（Membranophone · 单面框鼓），框边小钹令它兼有**体鸣**成分——与铃鼓同为「一件乐器跨两个打击分类」」依 Hornbostel–Sachs 分类
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「潘德罗属**膜鸣**（Membranophone · 单面框鼓），框边小钹令它兼有**体鸣**成分——与铃鼓同为「一件乐器跨两个打击分类」」依 Hornbostel–Sachs 分类
  - 「**无固定音高**」依分类 —— 鼓面张力可调，演奏者**在高低音色间选择**而非奏出确定音阶，故不生成音域图
-updated: 2026-10-04
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Pandeiro · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -151,6 +152,16 @@ Sule Greg Wilson（卡罗来纳巧克力滴乐队，格莱美专辑《Genuine Ne
 「把它与一只可调的博德兰鼓（也装架）当一对用刷子演奏，做出鼓组效果」。
 
  一件来自 13 世纪伊比利亚的框鼓，在 21 世纪的鼓组里找到新座位。
+
+## 练习与入门
+
+潘德罗（pandero）是「横持、四类击法交替、鼓面声音为主」的巴西框鼓，入门核心是「四类击法 + 横持 + 节奏完整」。
+
+1. **横持是区别于铃鼓的第一条。** 潘德罗横持（铃鼓竖持）、鼓面张力可调、鼓面声音是主角、可拆卸鼓皮、小钹更干更少延音。初学先练正确的横持姿势。
+2. **四类击法交替。** 拇指、指尖、掌根、手掌四类交替，一面鼓凑成完整节奏；还有摇动与指搓「锉」声。初学先练单一击法（如拇指），再练两类交替，最后凑完整节奏。
+3. **拇指滚奏。** 拇指滚奏与铃鼓共有，是潘德罗的常用技法。初学先练基本击法，再练拇指滚奏。
+4. **常见误区**：① 用铃鼓的竖持方式弹潘德罗——它要横持；② 只练一种击法——潘德罗要四类击法交替才成完整节奏；③ 一上来就练复杂节奏——要先练稳单一击法与两类交替。
+5. **自测标准**：横持姿势正确；单一击法清楚（拇指/指尖/掌根/手掌）；两类击法能交替。达到这三条，就可以练潘德罗完整节奏与巴西音乐伴奏了。
 
 ## 小结：三句记住潘德罗
 
@@ -343,6 +354,26 @@ Sule Greg Wilson（Carolina Chocolate Drops, the Grammy-winning《Genuine Negro 
 「把它与一只可调的博德兰鼓（也装架）当一对用刷子演奏，做出鼓组效果」.
 
  **A frame drum from 13th-century Iberia found a new seat in a 21st-century drum kit.**
+
+## Practice and getting started
+
+The pandeiro is a Brazilian frame drum of "held sideways, four stroke types alternating and the head as the
+lead"; the beginner's core is "four stroke types, sideways holding and a complete rhythm".
+
+1. **Holding sideways is the first difference from the tambourine.** The pandeiro is held sideways (the
+   tambourine upright), its head tension adjustable, the head sound leading, the head removable and the small
+   cymbals drier with less decay. Drill the correct sideways holding posture first.
+2. **Four stroke types alternating.** Thumb, fingertip, heel of hand and palm alternate to make a complete
+   rhythm on one drum; there is also shaking and finger-rubbed "file" sound. Drill a single stroke type first
+   (like the thumb), then two types alternating, and finally a complete rhythm.
+3. **Thumb roll.** The thumb roll is shared with the tambourine and is a common pandeiro technique. Drill
+   basic strokes first, then the thumb roll.
+4. **Common pitfalls**: (1) holding it upright like a tambourine — the pandeiro wants sideways; (2) drilling
+   only one stroke type — the pandeiro needs four alternating for a complete rhythm; (3) jumping to complex
+   rhythms at once — steady single strokes and two-type alternation first.
+5. **Self-check**: a correct sideways hold; a clear single stroke type (thumb, fingertip, heel, palm); two
+   stroke types alternating. Meet these three and you can play complete pandeiro rhythms and Brazilian music
+   accompaniment.
 
 ## Recap: three sentences on the pandeiro
 

@@ -17,7 +17,8 @@ links:
   - "[[glossary:suspension]]"
 sources:
   - 和声不协和的功能与解决，参 The New Grove Dictionary of Music and Musicians, "Dissonance"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Harmonic%20Dissonance · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

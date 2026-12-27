@@ -23,7 +23,8 @@ instances:
 sources:
   - 斯特拉文斯基生平、三个创作阶段与作品，参 The New Grove Dictionary of Music and Musicians, "Stravinsky"
   - 钢琴作品 Op. 7、Les cinq doigts、Piano-Rag-Music 的听点，参通行斯特拉文斯基研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Stravinsky · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +54,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","C4","D#4","C4","F#4","C4","G4"],"label":"斯特拉文斯基：重音不在你以为的地方","label_en":"Stravinsky: the accent is not where you think","hint":"借钢琴近似：听重复音型里的重音错位。斯特拉文斯基的节奏不是「快」，而是「不按预期分组」。","hint_en":"A piano stands in: listen to displaced accents inside a repeated figure. Stravinsky's rhythm is not about speed but about grouping against expectation."}
 ```
+
+## 延伸核对
+
+《斯特拉文斯基》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:polyrhythm]]、[[glossary:ostinato]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-005792、giantmidi-005793、giantmidi-005794）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -82,4 +87,10 @@ After Stravinsky, rhythm is no longer subordinate to melody but a primary struct
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","C4","D#4","C4","F#4","C4","G4"],"label":"Stravinsky: the accent is not where you think","label_en":"Stravinsky: the accent is not where you think","hint":"A piano stands in: listen to displaced accents inside a repeated figure. Stravinsky's rhythm is not about speed but about grouping against expectation.","hint_en":"A piano stands in: listen to displaced accents inside a repeated figure. Stravinsky's rhythm is not about speed but about grouping against expectation."}
 ```
+
+## Verification notes
+
+For Stravinsky, its time coordinate is [[period:modern]]; further reading centres on [[glossary:polyrhythm]], [[glossary:ostinato]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-005792, giantmidi-005793, giantmidi-005794) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

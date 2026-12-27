@@ -27,10 +27,11 @@ instances:
   - norbeck-000003 | 另一份爱尔兰曲集里的里尔舞曲，可与上面几条对照同一类织体
 sources:
   - 琴体尺寸取通行制琴数据：女高音（soprano）型号琴体长 240 毫米、上腰宽 145、腰宽 110、下腰宽 175 毫米，弦长 350 毫米
-  - 「女高音/中音/次中音三型的定弦为 G–C–E–A 且第 1 弦为高音 G（复入式定弦）；上低音型为 D–G–B–E」属通行乐器学常识
+  - https://www.oxfordmusiconline.com/grovemusic · 「女高音/中音/次中音三型的定弦为 G–C–E–A 且第 1 弦为高音 G（复入式定弦）；上低音型为 D–G–B–E」属通行乐器学常识
   - 起源自 19 世纪葡萄牙马德拉群岛的 braguinha，1879 年由移民带到夏威夷，依通行乐器史叙述
   - ⚠️ 库内没有标题或作曲家可确认指向尤克里里的曲目 —— 本条给出的 5 首是**单声部传统舞曲**（尤克里里最典型的用途是给这类旋律配和弦），音色由试听件负责
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Ukulele · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -278,6 +279,16 @@ updated: 2026-09-25
   但复入式定弦让和弦的色彩变化更敏感（少一根低音，和声的音色差别更容易听出来）。
 - "上低音型号只是大一号。" → 定弦改成了 D–G–B–E（与吉他第 4–1 弦相同），
   音响与和弦逻辑都变了，是另一件乐器。
+
+## 练习与入门
+
+尤克里里是「最容易入门的弹拨乐器之一」——四弦、品距小、音域与人声重合，但它不是小吉他，和弦逻辑独立。
+
+1. **右手扫弦先行。** 尤克里里右手比吉他简单：拇指与食指交替扫弦，或食指下扫、拇指上扫。四根弦扫弦幅度小、节奏型却可以很密，初学先用空弦练手腕均匀摆动，再带到和弦上。
+2. **左手和弦不能搬吉他表。** 尤克里里是复入式定弦（第 4 弦 G4 比邻居高），一个「看起来像吉他和弦」的指型在尤克里里上音响不同。初学先练 C-Am-F-G 几个开放和弦的转换，别直接套吉他 chord chart。
+3. **指腹拨弦与闷音是常用手段。** 尤克里里常用指腹拨弦（音色更圆更软），手掌侧轻搭弦做「切音」节奏在流行伴奏里极常用。初学先把扫弦与开放和弦练稳再碰这些。
+4. **常见误区**：① 用吉他调弦与和弦表直接套——复入式定弦让音响与和弦逻辑都变；② 扫弦只用手臂不转手腕——四弦幅度小，手腕带动才灵活；③ 一上来就追速弹——尤克里里音域不到两个八度，适合弹节奏型与弹唱，不适合器乐独奏曲。
+5. **自测标准**：右手扫弦上下均匀、节奏稳；左手两三个开放和弦转换流畅；能边扫弦边唱简单旋律。达到这三条，就可以弹唱入门歌曲了。
 
 ## 下一步
 
@@ -531,6 +542,27 @@ harmony knowledge required is no less than a guitar's.
   harmonies is easier to hear.
 - "The baritone is just a bigger one." Its tuning changes to D–G–B–E (a guitar's 4th–1st strings),
   which changes both the sound and the chord logic. It is a different instrument.
+
+## Practice and getting started
+
+The ukulele is "one of the easiest plucked instruments to start" — four strings, narrow fret spacing and a
+register that overlaps the human voice, but it is not a small guitar and its chord logic is independent.
+
+1. **Right-hand strumming first.** The ukulele's right hand is simpler than the guitar's: thumb and index
+   alternate, or index down and thumb up. With four strings the strum is small but the rhythm can be dense;
+   drill an even wrist swing on open strings first, then carry it to chords.
+2. **Left-hand chords cannot copy guitar charts.** The ukulele is re-entrant tuned (the 4th string G4 is
+   higher than its neighbour), so a shape that "looks like a guitar chord" sounds different. Learn a few open
+   chords (C-Am-F-G) and their changes first; do not copy a guitar chord chart straight over.
+3. **Finger-picking and muting are common tools.** The ukulele often picks with the finger pads (rounder,
+   softer tone), and lightly resting the palm edge on the strings makes the "chuck" rhythm common in pop
+   accompaniment. Drill strumming and open chords steady before touching these.
+4. **Common pitfalls**: (1) copying guitar tuning and chord charts — re-entrant tuning changes both the sound
+   and the chord logic; (2) strumming with the arm only and not the wrist — four strings means a small span,
+   and the wrist drive is what stays agile; (3) chasing fast playing at once — the ukulele's range is under
+   two octaves, suited to rhythm and singing accompaniment, not instrumental solos.
+5. **Self-check**: even up-and-down strumming with a steady rhythm; two or three open chords changed smoothly;
+   strumming and singing a simple melody together. Meet these three and you can accompany beginner songs.
 
 ## Next
 

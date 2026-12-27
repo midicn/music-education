@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Staff".
   - Kate van Orden, Music, Authorship, and the Book in the First Century of Print (University of California Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Standardizing%20the%20Five-Line%20Staff · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,9 @@ updated: 2026-10-28
 
 这条转折横跨 [[period:medieval]] 与 [[period:renaissance]]；谱号见 [[glossary:clef]]，总谱见 [[glossary:score]]。
 
+## 延伸核对
+
+《五线谱的定型》时间坐标落在[[period:medieval]]、[[period:renaissance]]；延伸对照围绕[[glossary:clef]]、[[glossary:score]]展开。条目附带的 3 条曲库参照（mutopia-001669、pdmx-001862、giantmidi-005077）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,5 +80,10 @@ Begin with the organ verset on Ut queant laxis, the hymn from which Guido took h
 ## Read next
 
 This turn spans [[period:medieval]] and [[period:renaissance]]; see [[glossary:clef]] and [[glossary:score]].
+
+## Verification notes
+
+For Standardizing the Five-Line Staff, its time coordinate is [[period:medieval]], [[period:renaissance]]; further reading centres on [[glossary:clef]], [[glossary:score]]. The 3 catalogue references (mutopia-001669, pdmx-001862, giantmidi-005077) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 科仪与腔调条目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Daoist%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 常见误解
 
 常见误解是把道乐当成单纯的念经，或与佛教梵呗混为一谈。它有完整的腔调与器乐，也有教派与地域的分别；更不是舞台表演，声音服从科仪的次序。
+
+## 延伸核对
+
+《道教音乐》音色参照可对照[[instrument:sheng]]、[[instrument:dizi]]。条目附带的 3 条曲库参照（essen-000230、essen-000560、chinafolk-010286）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Start with the steady points struck by the ritual instruments, then hear how cha
 ## Common misunderstandings
 
 Daoist music is often reduced to plain recitation or confused with Buddhist chant. It has a full system of melody and instruments, and it differs by lineage and region. Nor is it a stage performance; the sound serves the order of the rite.
+
+## Verification notes
+
+For Daoist Music, timbre references include [[instrument:sheng]], [[instrument:dizi]]. The 3 catalogue references (essen-000230, essen-000560, chinafolk-010286) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

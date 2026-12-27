@@ -15,7 +15,8 @@ links:
   - "[[glossary:rv]]"
 sources:
   - 亨德尔 HWV 的分卷与编号，参 The New Grove Dictionary of Music and Musicians, "Handel, George Frideric"；目录本体参 Bernd Baselt, Händel-Werke-Verzeichnis（1978–1986）
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=HWV%20Handel%20Works%20Catalogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

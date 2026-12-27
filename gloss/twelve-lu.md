@@ -16,7 +16,8 @@ links:
   - "[[glossary:gongdiao]]"
 sources:
   - 十二律的律名、六律六吕与黄钟基准，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Twelve%20L%C3%BC · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

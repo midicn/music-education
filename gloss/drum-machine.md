@@ -17,7 +17,8 @@ links:
   - "[[instrument:groovebox]]"
 sources:
   - 各语种乐器名依通行音乐术语词典（参 The New Grove Dictionary of Music and Musicians, "Drum machine"）
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Drum%20Machine · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

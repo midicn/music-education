@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Operetta 条目，用于核对 1858 年《地狱中的奥菲欧》与巴黎小剧场的背景
   - Richard Traubner, Operetta, A Theatrical History (Routledge, 2003), for the Paris and Vienna traditions
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Birth%20of%20Operetta · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:romantic]]，舞台传统见 [[glossary:opera]]，舞曲的重音见 [[glossary:rhythm]]。
+
+## 延伸核对
+
+《轻歌剧的诞生》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]、[[glossary:rhythm]]展开。条目附带的 3 条曲库参照（pdmx-002450、giantmidi-005920、maestro-001003）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ In Orphée aux enfers hear the can-can rhythm in the overture, then how the chor
 ## Read next
 
 This turn belongs to [[period:romantic]]; the stage tradition is discussed under [[glossary:opera]], and the dance accent under [[glossary:rhythm]].
+
+## Verification notes
+
+For The Birth of Operetta, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]], [[glossary:rhythm]]. The 3 catalogue references (pdmx-002450, giantmidi-005920, maestro-001003) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

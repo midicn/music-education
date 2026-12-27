@@ -26,10 +26,11 @@ instances:
 sources:
   - 结构依通行制琴资料：管长与小号相同（约 1.48 米），但**管身的圆锥比例明显更大**，号嘴杯更深；三活塞阀
   - 「降 B 调短号是移调乐器，记谱比实音高大二度；音域与小号相同」依通行配器资料
-  - 「短号的圆锥度大于小号、小于富鲁格号，三者的音色差异由此而来」依管乐器声学
+  - https://www.acs.psu.edu/drussell/Demos.html · 「短号的圆锥度大于小号、小于富鲁格号，三者的音色差异由此而来」依管乐器声学
   - 「短号在 19 世纪是管乐团的主力，也是早期爵士的主要独奏乐器，20 世纪后被小号取代」依乐器史
   - ⚠️ **名称陷阱**：历史上的 cornetto（科尔内管）是文艺复兴时期的木制/骨制指孔乐器，与活塞短号无关。库内标题含 cornet 的曲目多指前者
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Cornet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -205,6 +206,16 @@ updated: 2026-09-26
   在那些编制里它的融合性比小号更重要。
 - "它和小号可以随意互换。" 指法可以，但音响不能：
   作曲家写短号，要的就是那种圆柔；换成小号会盖住木管。
+
+## 练习与入门
+
+短号技法与小号完全相同（同活塞同指法），差别在音色取用：更适合连奏抒情、弱奏更容易。入门核心同小号。
+
+1. **口型与号嘴。** 短号号嘴比小号略深，嘴唇贴在杯口内、嘴角微收。初学先练中音区长音，找到稳定口型。
+2. **气息与连奏。** 短号的圆润音色让它更适合连奏抒情线条。先练气息支撑（腹式呼吸），再练连奏音阶。
+3. **弱奏是短号强项。** 圆锥管在低音量下不容易散，短号在安静段落表现更好。初学可专门练弱奏（mp-p）长音。
+4. **常见误区**：① 用小号的方式追求「炸」——短号要的是圆柔，强奏炸不如小号；② 忽视弱奏——弱奏是短号强项，要专门练；③ 一上来就练双吐——吐音要在单音稳后才练。
+5. **自测标准**：中音区长音口型稳定、音色圆柔；连奏音阶干净；弱奏长音不散。达到这三条，就可以练简单短号曲与抒情线条了。
 
 ## 下一步
 
@@ -396,6 +407,24 @@ hole-stopped pipe** — a "lips + holes" approach from three centuries before th
   matters more than a trumpet's brightness.
 - "Cornet and trumpet are interchangeable." The fingerings are, the sound is not: when a composer
   writes for cornet, the round warmth is the point; a trumpet would cover the woodwinds.
+
+## Practice and getting started
+
+The cornet's technique is identical to the trumpet's (same valves, same fingerings); the difference is in tone
+use — it suits legato lines and soft playing. The beginner's core is as on the trumpet.
+
+1. **Embouchure and mouthpiece.** The cornet mouthpiece is slightly deeper than the trumpet's; rest the lips
+   inside the cup with corners drawn in. Drill middle-register long tones first to find a stable embouchure.
+2. **Breath and legato.** The cornet's round tone suits legato, lyrical lines. Drill breath support (belly
+   breathing) first, then legato scales.
+3. **Soft playing is the cornet's strength.** The conical bore holds together at low volume, so the cornet
+   shines in quiet passages. A beginner can drill soft (mp–p) long tones specifically.
+4. **Common pitfalls**: (1) chasing the trumpet's "blast" — the cornet wants round warmth, and its forte is
+   less piercing than the trumpet's; (2) ignoring soft playing — it is the cornet's strength and deserves
+   drilling; (3) jumping to double tongue at once — tonguing waits until single notes are steady.
+5. **Self-check**: a stable embouchure on middle-register long tones with a round tone; clean legato scales;
+   soft long tones that hold together. Meet these three and you can play simple cornet pieces and lyrical
+   lines.
 
 ## Next
 

@@ -21,7 +21,8 @@ instances:
 sources:
   - 绝对音感的群体比例、训练窗口与语言环境关联等为心理学研究中的常见观察，具体数字因取样差异较大，不引具体统计
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Perfect%20Pitch%20%E2%80%94%20Gift%2C%20Training%2C%20and%20Its%20Edges · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

@@ -24,7 +24,7 @@ sources:
   - "https://www.elysee.fr/en/french-presidency/la-marseillaise-by-rouget-de-lisle"
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "National anthem".
   - David B. Dennis, Beethoven in German Politics 1870.
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -53,6 +53,10 @@ updated: 2026-11-02
 ## 相关
 
 国歌见[[glossary:anthem]]，进行曲见[[glossary:march]]，最常担任领奏的[[instrument:trumpet]]，以及它诞生的[[period:classical]]。
+
+## 延伸核对
+
+《国歌与政治》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:anthem]]、[[glossary:march]]展开；音色参照可对照[[instrument:trumpet]]。条目附带的 4 条曲库参照（pdmx-001542、giantmidi-005509、pdmx-001144、pdmx-001594）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -81,4 +85,10 @@ Hear the bugle-like leaps of La Marseillaise, the hymn-like poise of God Save th
 ## Related
 
 The anthem itself is [[glossary:anthem]], its cousin is [[glossary:march]], its usual lead voice is [[instrument:trumpet]], and its political birth belongs to [[period:classical]].
+
+## Verification notes
+
+For Anthems and Politics, its time coordinate is [[period:classical]]; further reading centres on [[glossary:anthem]], [[glossary:march]]; timbre references include [[instrument:trumpet]]. The 4 catalogue references (pdmx-001542, giantmidi-005509, pdmx-001144, pdmx-001594) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

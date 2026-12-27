@@ -21,7 +21,8 @@ instances:
 sources:
   - 1501 年威尼斯 Ottaviano Petrucci 印刷《Harmonice Musices Odhecaton》属音乐出版史公认节点
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20Short%20History%20of%20Music%20Publishing%20%E2%80%94%20Business%20on%20Paper · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

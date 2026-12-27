@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Virtuosity".
   - Dana Gooley, The Virtuoso Liszt (Cambridge University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Birth%20of%20the%20Virtuoso · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ## 相关
 
 这条线属于[[period:romantic]]，术语是[[glossary:bravura]]，主角乐器是[[instrument:violin]]与[[instrument:piano]]，制度基础是公共音乐会。
+
+## 延伸核对
+
+《演奏家的诞生》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:bravura]]展开；音色参照可对照[[instrument:violin]]、[[instrument:piano]]。条目附带的 4 条曲库参照（mutopia-001334、pdmx-000047、giantmidi-004068、giantmidi-004085）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ In Paganini's caprices, hear ricochet, double stops and harmonics. In Liszt's Pa
 ## Related
 
 The line belongs to [[period:romantic]], its keyword [[glossary:bravura]], its two leads the [[instrument:violin]] and [[instrument:piano]], and its stage the public concert.
+
+## Verification notes
+
+For The Birth of the Virtuoso, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:bravura]]; timbre references include [[instrument:violin]], [[instrument:piano]]. The 4 catalogue references (mutopia-001334, pdmx-000047, giantmidi-004068, giantmidi-004085) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

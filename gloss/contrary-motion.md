@@ -17,7 +17,8 @@ links:
   - "[[glossary:voice-leading]]"
 sources:
   - 声部进行方向与独立性的关系，参 The New Grove Dictionary of Music and Musicians, "Voice leading"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Contrary%20Motion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

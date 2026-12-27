@@ -23,7 +23,8 @@ instances:
 sources:
   - 德彪西生平、和声语言与钢琴作品，参 The New Grove Dictionary of Music and Musicians, "Debussy"
   - 《十二首练习曲》CD 143 的听点，参通行德彪西研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Debussy · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","D4","E4","F#4","G#4","A#4","C5"],"label":"德彪西的颜色：全音阶不再回家","label_en":"Debussy's colour: a whole-tone scale that does not go home","hint":"借钢琴近似：听全音阶的对称与悬浮感。德彪西的和声常常不解决，注意它怎样让时间「停住」而不失去流动。","hint_en":"A piano stands in: listen to the symmetry and suspension of the whole-tone scale. Debussy's harmony often refuses to resolve — hear how time stops without losing motion."}
 ```
+
+## 延伸核对
+
+《德彪西》时间坐标落在[[period:impressionist]]；延伸对照围绕[[glossary:scale]]、[[glossary:timbre]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-000121、atepp-000124、atepp-000122）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ After Debussy, harmony is no longer only function but also colour; his timbral t
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","D4","E4","F#4","G#4","A#4","C5"],"label":"Debussy's colour: a whole-tone scale that does not go home","label_en":"Debussy's colour: a whole-tone scale that does not go home","hint":"A piano stands in: listen to the symmetry and suspension of the whole-tone scale. Debussy's harmony often refuses to resolve — hear how time stops without losing motion.","hint_en":"A piano stands in: listen to the symmetry and suspension of the whole-tone scale. Debussy's harmony often refuses to resolve — hear how time stops without losing motion."}
 ```
+
+## Verification notes
+
+For Debussy, its time coordinate is [[period:impressionist]]; further reading centres on [[glossary:scale]], [[glossary:timbre]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-000121, atepp-000124, atepp-000122) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

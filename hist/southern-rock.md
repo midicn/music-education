@@ -22,7 +22,8 @@ instances:
 sources:
   - Scott B. Bomar, Southbound, An Illustrated History of Southern Rock（Backbeat Books, 2014），用于核对杰克逊维尔与梅肯场景
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Southern Rock，用于交叉核对风格与谱系
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Southern%20Rock · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ Duane Allman 的滑棒吉他与 Gregg Allman 的键盘和嗓音是模板，Dicke
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q q","bpm":100,"cycles":4,"label":"布吉的推进","label_en":"A boogie push","hint":"每拍后半拍提前落，贝斯与底鼓一起把人往前推","hint_en":"The second half of each beat lands early, bass and kick pushing forward together"}
 ```
+
+## 延伸核对
+
+《南方摇滚》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:beat]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:hammond-organ]]。条目附带的 3 条曲库参照（groove-000592、groove-000627、groove-000521）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -67,4 +72,10 @@ The common claim is that southern rock equals the Confederate flag and conservat
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q q","bpm":100,"cycles":4,"label":"A boogie push","hint":"The second half of each beat lands early, bass and kick pushing forward together"}
 ```
+
+## Verification notes
+
+For Southern Rock, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:beat]]; timbre references include [[instrument:electric-guitar]], [[instrument:hammond-organ]]. The 3 catalogue references (groove-000592, groove-000627, groove-000521) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

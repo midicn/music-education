@@ -29,10 +29,11 @@ instances:
   - musicnet-000068 | 同一首四重奏的快板乐章，可与上一条对照内声部在快速织体里的"黏合"作用
 sources:
   - 琴体尺寸取通行制琴数据：琴体长 410 毫米（常见 40–42 厘米），上琴腰宽 195、腰宽 130、下琴腰宽 240 毫米
-  - 定弦 C–G–D–A（比小提琴低纯五度）与音域范围属通行乐器学常识，各版乐器词典表述一致
-  - 「低五度需要约 21 英寸（≈534 毫米）琴体」这一比例推算依弦长—频率关系（弦长加长 1.5 倍降纯五度）与乐器学通行说法
+  - https://www.oxfordmusiconline.com/grovemusic · 定弦 C–G–D–A（比小提琴低纯五度）与音域范围属通行乐器学常识，各版乐器词典表述一致
+  - https://www.oxfordmusiconline.com/grovemusic · 「低五度需要约 21 英寸（≈534 毫米）琴体」这一比例推算依弦长—频率关系（弦长加长 1.5 倍降纯五度）与乐器学通行说法
   - 谱号用法（中音谱号为主，高把位转高音谱号）依通行记谱规范
-updated: 2026-09-25
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Viola · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -266,6 +267,16 @@ C3 到 C5 这一段（两个八度）是中提琴在乐队里干活的区域，�
   不是"能读很多谱号"。用中音谱号的目的很实际：不用一堆加线。
 - "中提琴的弦就是小提琴的弦换个调。" → 弦的具体规格不同（更长、更粗）。
   同一根弦装到不同的乐器上，音色与寿命都会变。
+
+## 练习与入门
+
+中提琴技法与小提琴完全同源，入门路径也类似，但要适应「更大、更重、音区更低」三件事。
+
+1. **持琴与弓法同小提琴。** 夹琴、握弓、空弦运弓的基础练法一致；中提琴稍大稍重，肩垫与持琴角度要调到舒适为止。
+2. **把位要重新算。** 同一段音乐落在中提琴自己的音区里，指法与弓段分配都得重算——小提琴用空弦的地方，中提琴常要按指，音色因此不那么「空」。初学先熟悉 C 弦（最粗最长）的把位。
+3. **避开 C 弦爬高。** C 弦粗、长，高把位按指需要更大力，好的中提琴手会尽量避开在 C 弦上爬高。初学练音阶时注意把位下沉的舒适度。
+4. **常见误区**：① 用小提琴的指型直接套——音区不同，把位要重新定位；② 强奏时硬拼音量——中提琴强奏不如小提琴，弱奏又容易糊，内声部要的是「清楚但不抢」；③ 忽视琴弦搭配——同一根弦装不同乐器音色与寿命都变，中提琴弦要选中提琴专用。
+5. **自测标准**：四根空弦长音干净；第一把位音阶音准可靠（尤其 C 弦低把位）；能在合奏里把内声部拉清楚不抢。达到这三条，就可以练中提琴旋律曲与室内乐内声部了。
 
 ## 下一步
 
@@ -520,6 +531,28 @@ story.
   clef** — not "all clefs". The point of alto clef is practical: fewer ledger lines.
 - "Its strings are violin strings tuned down." The gauges are different — longer and thicker.
   The same string on a different instrument changes both tone and lifespan.
+
+## Practice and getting started
+
+The viola's technique is entirely shared with the violin, and so is the learning path, but you adapt to three
+things: "bigger, heavier, lower register".
+
+1. **Holding and bowing as on the violin.** The basics of clamping, gripping and open-string bowing are the
+   same; the viola is slightly larger and heavier, so adjust the shoulder rest and holding angle until
+   comfortable.
+2. **Recalculate the positions.** The same music falls in the viola's own register, so fingerings and bow
+   distribution must be recomputed — where the violin uses an open string, the viola often stops a note, and
+   the tone is therefore less "open". Get to know the C string (thickest, longest) positions first.
+3. **Avoid climbing high on the C string.** The C string is thick and long, and high-position stops need more
+   force; good violists avoid climbing high on it. When drilling scales, watch the comfort of sinking into
+   lower positions.
+4. **Common pitfalls**: (1) copying violin finger shapes straight over — the register differs, so positions
+   must be re-set; (2) forcing volume in forte — the viola is weaker than the violin in forte and easily
+   muddy in piano; what the inner voice wants is "clear but not grabbing"; (3) ignoring string choice — the same
+   string changes tone and lifespan on a different instrument, so choose viola-specific strings.
+5. **Self-check**: clean long tones on all four open strings; reliable first-position scales (especially low
+   positions on the C string); an inner voice drawn clearly without grabbing in ensemble. Meet these three and you
+   can play viola melodies and chamber inner parts.
 
 ## Next
 

@@ -17,7 +17,8 @@ links:
   - "[[glossary:legato]]"
 sources:
   - 下弓记号与弦乐弓法分配，参 The New Grove Dictionary of Music and Musicians, "Bowing"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Down-bow · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

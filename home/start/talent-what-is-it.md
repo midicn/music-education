@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用音乐认知常识整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=What%20Is%20%22Musical%20Talent%22%2C%20Really%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -63,7 +64,16 @@ updated: 2026-09-28
 - 把第 2 条练起来：[[concept:ear-training|练耳的意义与方法]]。
 - 音程听辨的具体方法：[[concept:interval-hearing|音程听辨（调内）]]。
 - 找一件乐器把训练串起来：[[instrument:piano|钢琴]]。
-:::
+
+## 继续系统学习
+
+围绕「「音乐天赋」到底是什么」这个起步问题，下面按由浅入深列出课程；若想把“把词拆开：它其实指五种不同的东西，各自命运不同”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 1 课 · 声音是什么](../../course/course-l01-sound/)
+- [第 13 课 · 和声听辨练习](../../course/course-l13-earing/)
+- [第 27 课 · 音色听辨练习](../../course/course-l27-timbre/)
+
+
 
 ::: en
 The last question was "do I have talent". This one goes deeper: **when people say "talent", what are they actually talking about?**
@@ -103,4 +113,13 @@ Here is an interval — hearing the relation between two notes is exactly the fu
 - Start training item 2: [[concept:ear-training|Ear Training]].
 - The method for hearing intervals: [[concept:interval-hearing|Hearing Intervals in Context]].
 - An instrument to tie the training together: the [[instrument:piano|piano]].
-:::
+
+## Continue with the course
+
+For the starting question “What Is "Musical Talent", Really?”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Unpack the word — it names five different things, each with its own fate
+
+- [Lesson 1 · What Sound Is](../../course/course-l01-sound/)
+- [Lesson 13 · Harmonic Ear Training](../../course/course-l13-earing/)
+- [Lesson 27 · Timbre Ear Training](../../course/course-l27-timbre/)
+
+

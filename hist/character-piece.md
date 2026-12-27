@@ -22,7 +22,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Character piece（Oxford University Press），用于核对术语与范围
   - Nineteenth-Century Piano Music, edited by R. Larry Todd（Routledge, 2004），用于核对浪漫主义钢琴小品的曲目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Character%20Piece · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E4","G4","B4","A4","G4","E4","D4","E4","G4","A4","B4","C5"],"label":"一首小品的单一性格","label_en":"One mood in a miniature","hint":"听短句反复，伴奏把同一情绪托住","hint_en":"Hear short phrases return while the accompaniment holds the mood"}
 ```
+
+## 延伸核对
+
+《特性小品》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:character-piece]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（atepp-005795、atepp-000330、atepp-001283、atepp-000401）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ A character piece is not necessarily simple, and short is not easy. A title is n
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E4","G4","B4","A4","G4","E4","D4","E4","G4","A4","B4","C5"],"label":"One mood in a miniature","label_en":"One mood in a miniature","hint":"Hear short phrases return while the accompaniment holds the mood","hint_en":"Hear short phrases return while the accompaniment holds the mood"}
 ```
+
+## Verification notes
+
+For Character Piece, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:character-piece]]; timbre references include [[instrument:piano]]. The 4 catalogue references (atepp-005795, atepp-000330, atepp-001283, atepp-000401) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

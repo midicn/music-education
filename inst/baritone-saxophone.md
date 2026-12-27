@@ -31,7 +31,8 @@ sources:
   - 「音域记谱 B♭3–F♯6（实音 D♭2–A♭4）」依通行配器资料
   - 「是萨克斯族里音最低的常规成员（低音萨克斯 Bass Saxophone 罕见）」依通行配器惯例
   - ⚠️ 库内没有标题可确认为上低音萨克斯的曲目 —— 本条给出的是**同族其他支**的曲目作音区对照，音色由试听件负责
-updated: 2026-09-26
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Baritone%20Saxophone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -213,6 +214,16 @@ updated: 2026-09-26
   这是全族指法通用的原理，本条的第二张图就是它的说明。
 - "它和低音单簧管可以互相替代。" 音区相近，但管形不同（圆锥 vs 圆柱）：
   上低音萨克斯的低音更"粗而有棱角"，低音单簧管更"柔而绵密"。
+
+## 练习与入门
+
+上低音萨克斯技法与次中音萨克斯同源，差别在物理负担：需要极大气量、体量最重、咆哮（growl）最有效果。
+
+1. **持握与支撑。** 上低音萨克斯体量最重，多数演奏者使用落地支架或加宽背带；独奏时兼顾演奏与支撑是本支难点。初学先用落地支架练稳。
+2. **气量要求极大。** 管最粗最长，维持低音需要持续而充沛的气流。先练腹式呼吸建立大量支撑，再练长音。
+3. **咆哮（growl）是特色。** 管径粗、喉咙振动传播充分，放克与灵魂乐的低音萨克斯 riff 常带这种粗糙感。这是进阶技法，要在基本发音稳后才碰。
+4. **常见误区**：① 用次中音的气量吹——上低音要的气量大得多；② 忽视支撑——上低音最重，要用支架或加宽背带；③ 一上来就练咆哮——growl 是进阶，要在基本发音稳后才碰。
+5. **自测标准**：持握稳定（支架或背带）、低音长音稳；气量支撑够、音不虚；基本音阶吹匀。达到这三条，就可以练上低音萨克斯低音线条与简单 riff 了。
 
 ## 下一步
 
@@ -412,6 +423,24 @@ Four rules advancing together — the signature of one design scaled up.
 - "It can substitute for a bass clarinet." Similar register, different bore (conical versus
   cylindrical): the baritone's low end is coarser and more angular, the bass clarinet's suppler and
   close-grained.
+
+## Practice and getting started
+
+The baritone saxophone's technique shares its origin with the tenor's; the difference is in physical load — an
+enormous air demand, the heaviest bulk, and the most effective growl.
+
+1. **Holding and support.** The baritone is the heaviest; most players use a floor stand or a wide strap, and
+   balancing playing with support in solo is this branch's difficulty. A beginner should settle on a floor
+   stand first.
+2. **The air demand is enormous.** The thickest, longest tubing needs a sustained, ample airflow to hold the
+   low register. Drill belly breathing for large support first, then long tones.
+3. **Growl is the signature.** The wide bore transmits throat vibration fully, so funk and soul bass-sax riffs
+   often carry this roughness. It is advanced and waits until basic tone is steady.
+4. **Common pitfalls**: (1) using tenor-sized air — the baritone needs far more; (2) ignoring support — the
+   baritone is the heaviest, so use a stand or wide strap; (3) jumping to growl at once — it is advanced and
+   waits until basic tone is steady.
+5. **Self-check**: a stable hold (stand or strap) with steady low long tones; enough breath support that the
+   tone is not airy; even basic scales. Meet these three and you can play baritone low lines and simple riffs.
 
 ## Next
 

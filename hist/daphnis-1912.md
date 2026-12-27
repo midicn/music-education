@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Daphnis et Chloé".
   - Deborah Mawer, Ravel Studies (Cambridge University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Daphnis%20et%20Chlo%C3%A9%20Premieres · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,9 @@ updated: 2026-10-28
 
 这条转折属于 [[period:impressionist]]；体裁见 [[glossary:ballet-music]] 与 [[glossary:timbre]]，乐器见 [[instrument:flute]]。
 
+## 延伸核对
+
+《《达芙妮与克罗埃》首演》时间坐标落在[[period:impressionist]]；延伸对照围绕[[glossary:ballet-music]]、[[glossary:timbre]]展开；音色参照可对照[[instrument:flute]]。条目附带的 3 条曲库参照（pdmx-001138、pdmx-000139、pdmx-002665）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +80,10 @@ Begin with dawn, flute and strings starting quietly as colour thickens layer by 
 ## Read next
 
 This turn belongs to [[period:impressionist]]; see [[glossary:ballet-music]] and [[glossary:timbre]], and [[instrument:flute]].
+
+## Verification notes
+
+For Daphnis et Chloé Premieres, its time coordinate is [[period:impressionist]]; further reading centres on [[glossary:ballet-music]], [[glossary:timbre]]; timbre references include [[instrument:flute]]. The 3 catalogue references (pdmx-001138, pdmx-000139, pdmx-002665) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

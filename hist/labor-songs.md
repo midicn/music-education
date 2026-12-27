@@ -23,7 +23,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 分类与曲目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Chinese%20Work%20Songs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Taiko Drum","synth":"perc","phrase":["C3","C3","G3","C3"],"label":"号子的重音：一领一合","label_en":"Work-song accents: leader and group","hint":"听每一下重音落在动作的哪一拍","hint_en":"Hear which beat of the action each accent marks"}
 ```
+
+## 延伸核对
+
+《劳动号子》延伸对照围绕[[glossary:banyan]]、[[glossary:shange]]展开；音色参照可对照[[instrument:gong]]、[[instrument:bangu]]。条目附带的 4 条曲库参照（essen-000818、essen-000407、essen-000421、chinafolk-009512）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ A common mistake is to hear work songs as nothing but hey-ho syllables. Vocables
 ```audiolab
 {"type": "instrument", "gm": "Taiko Drum", "synth": "perc", "phrase": ["C3", "C3", "G3", "C3"], "label": "Work-song accents: leader and group", "label_en": "Work-song accents: leader and group", "hint": "听每一下重音落在动作的哪一拍", "hint_en": "Hear which beat of the action each accent marks"}
 ```
+
+## Verification notes
+
+For Chinese Work Songs, further reading centres on [[glossary:banyan]], [[glossary:shange]]; timbre references include [[instrument:gong]], [[instrument:bangu]]. The 4 catalogue references (essen-000818, essen-000407, essen-000421, chinafolk-009512) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

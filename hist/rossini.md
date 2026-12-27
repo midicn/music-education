@@ -23,7 +23,8 @@ instances:
 sources:
   - 罗西尼生平、巴黎时期与歌剧年表，参 The New Grove Dictionary of Music and Musicians, "Rossini, Gioachino"
   - 美声唱法与意大利歌剧体裁的背景，参通行罗西尼研究；实例 why 为本站听辨提示
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Gioachino%20Rossini · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["C4","C4","D4","D4","E4","E4","F4","G4"],"label":"罗西尼式渐强：同一句话越说越响","label_en":"The Rossini crescendo: one phrase growing louder","hint":"借弦乐合奏近似：听同一音型反复，音量与配器一层层加上去。真正的歌剧还会让人声加入，把渐强推到合唱。","hint_en":"A string ensemble stands in: hear one figure repeat while volume and scoring are added layer by layer. The real opera brings in voices and pushes the crescendo into the chorus."}
 ```
+
+## 延伸核对
+
+《罗西尼》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]、[[glossary:aria]]、[[glossary:overture]]展开。条目附带的 4 条曲库参照（pdmx-001603、pdmx-002511、openscore-000043、mutopia-001389）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Rossini set the vocal standard for nineteenth-century Italian opera and helped m
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["C4","C4","D4","D4","E4","E4","F4","G4"],"label":"The Rossini crescendo: one phrase growing louder","label_en":"The Rossini crescendo: one phrase growing louder","hint":"A string ensemble stands in: hear one figure repeat while volume and scoring are added layer by layer. The real opera brings in voices and pushes the crescendo into the chorus.","hint_en":"A string ensemble stands in: hear one figure repeat while volume and scoring are added layer by layer. The real opera brings in voices and pushes the crescendo into the chorus."}
 ```
+
+## Verification notes
+
+For Gioachino Rossini, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]], [[glossary:aria]], [[glossary:overture]]. The 4 catalogue references (pdmx-001603, pdmx-002511, openscore-000043, mutopia-001389) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

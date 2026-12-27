@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用音乐软件生态观察整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Choosing%20Music%20Software · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -66,7 +67,16 @@ updated: 2026-09-28
 - 制作软件里的核心材料之一：[[concept:chord|和弦]]。
 - 另一块材料：[[concept:rhythmic-pattern|节奏型]]。
 - 想先认识「最原始的鼓机」：[[instrument:drum-kit|爵士鼓组]] 是电子节奏的参照系。
-:::
+
+## 继续系统学习
+
+围绕「音乐软件怎么选」这个起步问题，下面按由浅入深列出课程；若想把“先按目的分三类（记谱/制作/练习），每类只留一件主力”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 2 课 · 五线谱与谱号](../../course/course-l02-staff/)
+- [第 29 课 · DAW 入门](../../course/course-l29-daw/)
+- [第 31 课 · 用 AI 辅助](../../course/course-l31-ai/)
+
+
 
 ::: en
 Music software hides one counter-intuitive truth: **most people's problem is not "can't find a good one" but "runs five at once".** When the purpose is unclear, switching apps becomes the only action — and every switch restarts you from zero.
@@ -109,4 +119,13 @@ Whatever the software, beginners do the same first thing — click out a chord a
 - Music production's core material: [[concept:chord|Chords]].
 - The other block: [[concept:rhythmic-pattern|Rhythmic Patterns]].
 - Meet the drum machine's ancestor: the [[instrument:drum-kit|drum kit]] is the reference point for electronic rhythm.
-:::
+
+## Continue with the course
+
+For the starting question “Choosing Music Software”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Sort by purpose — notation, production, practice — then keep one of each
+
+- [Lesson 2 · The Staff and the Clef](../../course/course-l02-staff/)
+- [Lesson 29 · DAW Introduction](../../course/course-l29-daw/)
+- [Lesson 31 · Working with AI](../../course/course-l31-ai/)
+
+

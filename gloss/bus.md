@@ -17,7 +17,8 @@ links:
   - "[[glossary:automation]]"
 sources:
   - 总线与编组的路由概念，参通行录音教材（Huber & Runstein, Modern Recording Techniques）
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Bus · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -29,6 +30,10 @@ updated: 2026-10-28
 :::
 
 ::: en
+**30-second version:** A channel where several signals are summed for shared processing.
+
+**Common confusion:** A bus is not an ordinary track: a track carries material, while a bus sums several signals for shared processing or routing.
+
 **A bus** is a channel where **several signals are summed**: drums, bass and vocals can each be sent to their own bus for shared EQ, compression or level control. It can be a **group bus** (drums, vocals) or an **effects send bus** (reverb, delay).
 
 It differs from a track: a track carries one sound, a bus carries the sum of a group. The usual mistake is to treat a bus as "one more track" — the point is shared processing and overall control; compressing the bus compresses every sound in that group at once.

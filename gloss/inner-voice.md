@@ -17,7 +17,8 @@ links:
   - "[[glossary:voice-crossing]]"
 sources:
   - 内声部在四声部织体中的功能，参 The New Grove Dictionary of Music and Musicians, "Texture" 与 "Voice leading"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Inner%20Voice · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

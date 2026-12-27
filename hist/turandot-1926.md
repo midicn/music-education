@@ -22,10 +22,20 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Turandot".
   - Grove Music Online 的 Puccini 条目，用于核对 1926 年斯卡拉首演与阿尔法诺续写
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Turandot%20Premieres · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 时间与地点 | 1926年4月25日，米兰斯卡拉歌剧院。 |
+| 发生了什么 | 故事发生在想象中的中国宫廷，图兰朵用三道谜语招亲，答不出的人被处死。 |
+| 改变了什么 | 意大利大歌剧在《图兰朵》里走到尽头，也把异域奇观推到极致。 |
+| 听这个转折 | 先听柳儿的咏叹调，旋律简单，乐队退后，人声像在室内说话。 |
+
 ## 时间与地点
 
 1926年4月25日，米兰斯卡拉歌剧院。普契尼1924年去世，留下未完成的第三幕二重奏。弗兰科·阿尔法诺根据草稿续写，托斯卡尼尼在首演中只演到普契尼搁笔处，第二天才演出完整版。
@@ -49,9 +59,22 @@ updated: 2026-10-28
 ## 相关条目
 
 这条转折属于[[period:modern]]，连接[[glossary:opera]]、[[glossary:aria]]与[[instrument:gong]]。
+
+## 延伸核对
+
+《图兰朵首演》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:opera]]、[[glossary:aria]]展开；音色参照可对照[[instrument:gong]]。条目附带的 3 条曲库参照（pdmx-002386、pdmx-000302、pdmx-002484）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Time and place | 25 April 1926, Teatro alla Scala, Milan. |
+| What happened | The story takes place in an imagined Chinese court, where Turandot sets three riddles and failed suitors die. |
+| What changed | Italian grand opera reached its end in Turandot and pushed exotic spectacle to an extreme. |
+| Listen for the turn | Begin with Liù's aria, where the melody is simple and the voice seems to speak indoors. |
+
 ## Time and place
 
 25 April 1926, Teatro alla Scala, Milan. Puccini died in 1924, leaving the final duet incomplete. Alfano completed it from the sketches. Toscanini stopped where Puccini did; the complete version came the next evening.
@@ -75,4 +98,10 @@ Begin with Liù's aria, where the melody is simple and the voice seems to speak 
 ## Related entries
 
 This turn belongs to [[period:modern]] and connects [[glossary:opera]], [[glossary:aria]] and [[instrument:gong]].
+
+## Verification notes
+
+For Turandot Premieres, its time coordinate is [[period:modern]]; further reading centres on [[glossary:opera]], [[glossary:aria]]; timbre references include [[instrument:gong]]. The 3 catalogue references (pdmx-002386, pdmx-000302, pdmx-002484) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

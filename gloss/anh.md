@@ -15,7 +15,8 @@ links:
   - "[[glossary:bwv-anh]]"
 sources:
   - 德奥作品目录中 Anhang 的用法，参 The New Grove Dictionary of Music and Musicians, "Bach, Johann Sebastian" 与 "Buxtehude, Dieterich"；目录本体分别参 BWV 与 BuxWV
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Anh.%20Appendix%20Numbers · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

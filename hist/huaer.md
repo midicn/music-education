@@ -21,7 +21,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hua%27er · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["C4","G4","A4","C5","A4","G4","E4","D4"],"label":"花儿的高腔与句尾下滑（人声近似）","label_en":"Hua'er high register and falling cadence (vocal approximation)","hint":"听高音的冲劲与句尾的下坠，再想真声转假声的瞬间。合成人声给不出方言咬字与自由延长。","hint_en":"Hear the surge into the high note and the fall at the phrase end, then imagine the switch to falsetto. A synth voice cannot give the dialect or the free holding of notes."}
 ```
+
+## 延伸核对
+
+《花儿》延伸对照围绕[[glossary:sanban]]、[[glossary:ornaments]]、[[glossary:mode]]展开。条目附带的 3 条曲库参照（essen-000436、essen-000432、essen-000437）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Hua'er is often taken as a song about flowers, or only about love. Its subjects 
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["C4","G4","A4","C5","A4","G4","E4","D4"],"label":"Hua'er high register and falling cadence (vocal approximation)","label_en":"Hua'er high register and falling cadence (vocal approximation)","hint":"Hear the surge into the high note and the fall at the phrase end, then imagine the switch to falsetto. A synth voice cannot give the dialect or the free holding of notes.","hint_en":"Hear the surge into the high note and the fall at the phrase end, then imagine the switch to falsetto. A synth voice cannot give the dialect or the free holding of notes."}
 ```
+
+## Verification notes
+
+For Hua'er, further reading centres on [[glossary:sanban]], [[glossary:ornaments]], [[glossary:mode]]. The 3 catalogue references (essen-000436, essen-000432, essen-000437) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

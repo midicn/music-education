@@ -16,7 +16,8 @@ links:
   - "[[glossary:program-music]]"
 sources:
   - 主题变形的定义、与变奏的区别及浪漫派用法，参 The New Grove Dictionary of Music and Musicians, "Thematic transformation"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Thematic%20Transformation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

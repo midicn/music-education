@@ -13,7 +13,8 @@ alias: [采样, 采样再创作, sample flip]
 order: 11
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
-updated: 2026-10-31
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Sample%20Flip · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -42,7 +43,16 @@ updated: 2026-10-31
 - 每个采样都能写明来源与许可状态，无法确认的片段不上发行版。
 - 切片处无爆音，变调后共振峰与音色不塌，单声道检查不抵消。
 - 采样不独占整首伴奏，作品里能听出你自己演奏或编排的部分。
-:::
+
+## 衔接系统课程
+
+要把「采样再创作」这件事真正做成，建议顺着下面的课程把“先问清权，再问改多少，最后才问好不好听”背后的基础补齐；每课都有讲解、图示、练习与验收。
+
+- [第 29 课 · DAW 入门](../course/course-l29-daw/)
+- [第 30 课 · 混音概念](../course/course-l30-mixing/)
+- [第 32 课 · 毕业项目](../course/course-l32-capstone/)
+
+
 
 ::: en
 Whether a sample-based track can be released depends less on how hard you flipped it than on how many rights you cleared. **A file you can download is not a file you can use.**
@@ -70,4 +80,13 @@ A new work built on someone else's recording, plus a sample sheet: source, lengt
 - Every sample has a stated source and licence status; anything unconfirmed stays off the release.
 - Chops have no clicks, pitch shifts keep formants intact, and a mono check does not cancel.
 - The sample does not own the whole backing; your own playing or arrangement is audible.
-:::
+
+## Where this connects in the course
+
+To build the foundations behind “Sample Flip”, work through the matching lessons below in order; each includes explanations, diagrams, practice and acceptance checks — focus: Clear the rights first, then decide how much to change, then judge the sound
+
+- [Lesson 29 · DAW Introduction](../course/course-l29-daw/)
+- [Lesson 30 · Mixing Concepts](../course/course-l30-mixing/)
+- [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
+
+

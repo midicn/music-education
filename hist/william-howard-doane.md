@@ -22,10 +22,20 @@ instances:
 sources:
   - 多恩生平、辛辛那提事业与赞美诗曲调，参 The New Grove Dictionary of Music and Musicians, "Doane, William Howard"
   - 十九世纪美国福音诗歌与克罗斯比的合作，参通行美国宗教音乐研究；实例为声乐或管风琴改编，说明为本站听辨提示
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=William%20Howard%20Doane · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+## 一眼看懂
+
+| 维度 | 要点 |
+|---|---|
+| 出身与师承 | 威廉·霍华德·多恩（1832–1915）生于康涅狄格州普雷斯顿，成年后定居辛辛那提，经营木工机械厂，是一位成功的工业家。 |
+| 时代与位置 | 多恩的写作年代正是美国福音诗歌的黄金期：主日学、帐篷布道会与城市教会都需要大量新歌，曲调要简单、副歌要好记、歌词要直接。 |
+| 先听什么 | 先听副歌的第一句。 |
+| 作品与写法 | - 曲调：《To God Be the Glory》《Pass Me Not, O Gentle Savior》《More Love to Thee》《Rescue the Perishing》 - 其他：《Safe i… |
+
 ## 出身与师承
 
 **威廉·霍华德·多恩**（1832–1915）生于康涅狄格州普雷斯顿，成年后定居辛辛那提，经营木工机械厂，是一位成功的工业家。他同时也是教会的主日学校长、唱诗班组织者与业余作曲家，一生写下数百首赞美诗曲调，其中许多由范妮·克罗斯比作词，如《To God Be the Glory》《Pass Me Not, O Gentle Savior》《Safe in the Arms of Jesus》。他还出资支持教会学校，晚年把大量精力放在宗教音乐出版上。
@@ -51,9 +61,22 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["C4","E4","G4","C5","G4","E4","D4","C4"],"label":"A refrain that opens upward","label_en":"A refrain that opens upward","hint":"Organ stands in. The refrain climbs, the verse stays low.","hint_en":"Organ stands in. The refrain climbs, the verse stays low."}
 ```
+
+## 延伸核对
+
+《威廉·霍华德·多恩》时间坐标落在[[period:romantic]]；音色参照可对照[[instrument:organ]]、[[instrument:voice]]。条目附带的 3 条曲库参照（mutopia-000772、cyberhymnal-007317、mutopia-000771）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
+## At a glance
+
+| Aspect | Key point |
+|---|---|
+| Training and teachers | William Howard Doane (1832–1915) was born in Preston, Connecticut, and settled in Cincinnati, where he ran a woodworking machinery business and became a successful industrialist. |
+| His place | Doane wrote in the golden age of the American gospel song, when Sunday schools, revivals and city churches needed new songs: simple tunes, memorable refrains, direct words. |
+| Where to start | Hear first the opening of the refrain. |
+| Works and craft | - Tunes: To God Be the Glory, Pass Me Not, O Gentle Savior, More Love to Thee, Rescue the Perishing - Others: Safe in the Arms of Jesus, Near the Cross - Editions: Sunday-school and… |
+
 ## Training and teachers
 
 **William Howard Doane** (1832–1915) was born in Preston, Connecticut, and settled in Cincinnati, where he ran a woodworking machinery business and became a successful industrialist. He was also a Sunday-school superintendent, choir organiser and amateur composer who wrote hundreds of hymn tunes, many of them set to words by Fanny Crosby, including To God Be the Glory, Pass Me Not, O Gentle Savior and Safe in the Arms of Jesus. He gave money to church schools and later devoted much energy to religious music publishing.
@@ -79,4 +102,10 @@ Doane's tunes entered American church life through Crosby's words and hymnal dis
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["C4","E4","G4","C5","G4","E4","D4","C4"],"label":"A refrain that opens upward","label_en":"A refrain that opens upward","hint":"Organ stands in. The refrain climbs, the verse stays low.","hint_en":"Organ stands in. The refrain climbs, the verse stays low."}
 ```
+
+## Verification notes
+
+For William Howard Doane, its time coordinate is [[period:romantic]]; timbre references include [[instrument:organ]], [[instrument:voice]]. The 3 catalogue references (mutopia-000772, cyberhymnal-007317, mutopia-000771) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

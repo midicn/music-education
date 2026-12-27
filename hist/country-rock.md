@@ -22,7 +22,8 @@ instances:
 sources:
   - John Einarson, Desperados（Cooper Square Press, 2001），用于核对乡村摇滚的洛杉矶起源
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Country Rock，用于交叉核对风格与人物
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Country%20Rock · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ Gram Parsons 把乡村的真诚带进摇滚，飞鸟乐队用十二弦吉他与�
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q q","bpm":114,"cycles":4,"label":"列车般的二四拍","label_en":"A train-like two and four","hint":"军鼓像铁轨接缝，贝斯在强拍上推着走","hint_en":"The snare clicks like rail joints while the bass pushes on strong beats"}
 ```
+
+## 延伸核对
+
+《乡村摇滚》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:beat]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:acoustic-guitar]]。条目附带的 3 条曲库参照（groove-000298、groove-000300、groove-000295）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Country rock is not country with distortion; the point is the division of roles 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q q","bpm":114,"cycles":4,"label":"A train-like two and four","hint":"The snare clicks like rail joints while the bass pushes on strong beats"}
 ```
+
+## Verification notes
+
+For Country Rock, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:beat]]; timbre references include [[instrument:electric-guitar]], [[instrument:acoustic-guitar]]. The 3 catalogue references (groove-000298, groove-000300, groove-000295) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -16,7 +16,8 @@ links:
   - "[[glossary:master-rights]]"
 sources:
   - 发行协议的渠道、抽成与版权归属，参通行音乐产业教材（Donald S. Passman, All You Need to Know About the Music Business）；不构成法律意见
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Distribution%20Deal · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

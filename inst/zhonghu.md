@@ -23,16 +23,17 @@ instances:
  - chinafolk-006151 | 《江南春》 —— 「**江南**」：来源明列中胡用于「**江南丝竹** · 广东音乐等器乐」—— 这条歌名里就是一整个江南的春天（**C3 · 仅限学习研究**）
  - chinafolk-003898 | 《牧羊歌》 —— 「**牧羊**」：中胡协奏曲《**苏武**》写的是苏武牧羊的故事 —— 这条民歌里也有一只羊要放（**C3 · 仅限学习研究**）
 sources:
- - **为"加强中音部"而生（核心）**：「解放前后，我国一些民族乐队**为加强中音部表现力**而在二胡基础上创制了中胡」；「中胡作为民族乐队中广泛使用的乐器，用于合奏 · 伴奏和独奏。其音色**丰满 · 宽厚**，在民族乐队中是重要的中音乐器，**常担负中音声部的演奏**」；「中胡起到**连接高音与低音声部 · 使乐队声音丰满的承上启下作用**」；「以**弥补高低音之间的空隙**，使整个乐队声音丰满」；「在乐队中，中胡主要起**衬托**作用，以调整音色和加强音量」依百科与高校资料
- - **创制年份（多说并列）**：「**20 世纪 20 年代初**在二胡的基础上创制而成」；「约于 **1950 年代**在二胡基础上改革制成，结构与二胡相同」； 另有具体人物说：「早在 **20 世纪 30 年代**……中国著名民族乐器**制作师周荣庭**（1907—1975）……**为加强中音部音乐的表现力，他在二胡的基础上研制而成中音拉弦乐器——今日的中胡**」；另有「中胡亦于 **20 世纪 30 年代**由**京胡**改良发展而来……在戏曲伴奏中逐渐成为与京胡 · 二胡并列的重要弦乐器」；同期「上海**大同乐会**创制了一种中音拉弦乐器——**弓胡**（仿古代乐器『提琴』的形制 · 悬弦拉奏），**未能流传下来**」依百科资料
- - **结构（与二胡同构 · 各部件更大）**：「结构与二胡相同，形制稍大。**琴杆长 86 厘米**，琴头多雕**龙头或呈弯月形**。**琴筒较大，多为圆形，长 15 · 前口外径 10.5 厘米，蒙蟒皮，后口置音窗**，也有**前八方后圆筒**或**扩音筒**中胡」；「琴弦比二胡弦粗，音色浑厚」；「20 世纪 70 年代改革制成**扁圆形 · 扁八方形琴筒**中胡」； 「以前的中胡**仅适于合奏 · 伴奏**，（改革）制成的**扩音筒中胡**（放长琴筒，**后口制成喇叭形**）才使中胡成为**一件能够独奏的乐器**」依百科与高校资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhonghu · **为"加强中音部"而生（核心）**：「解放前后，我国一些民族乐队**为加强中音部表现力**而在二胡基础上创制了中胡」；「中胡作为民族乐队中广泛使用的乐器，用于合奏 · 伴奏和独奏。其音色**丰满 · 宽厚**，在民族乐队中是重要的中音乐器，**常担负中音声部的演奏**」；「中胡起到**连接高音与低音声部 · 使乐队声音丰满的承上启下作用**」；「以**弥补高低音之间的空隙**，使整个乐队声音丰满」；「在乐队中，中胡主要起**衬托**作用，以调整音色和加强音量」依百科与高校资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhonghu · **创制年份（多说并列）**：「**20 世纪 20 年代初**在二胡的基础上创制而成」；「约于 **1950 年代**在二胡基础上改革制成，结构与二胡相同」； 另有具体人物说：「早在 **20 世纪 30 年代**……中国著名民族乐器**制作师周荣庭**（1907—1975）……**为加强中音部音乐的表现力，他在二胡的基础上研制而成中音拉弦乐器——今日的中胡**」；另有「中胡亦于 **20 世纪 30 年代**由**京胡**改良发展而来……在戏曲伴奏中逐渐成为与京胡 · 二胡并列的重要弦乐器」；同期「上海**大同乐会**创制了一种中音拉弦乐器——**弓胡**（仿古代乐器『提琴』的形制 · 悬弦拉奏），**未能流传下来**」依百科资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhonghu · **结构（与二胡同构 · 各部件更大）**：「结构与二胡相同，形制稍大。**琴杆长 86 厘米**，琴头多雕**龙头或呈弯月形**。**琴筒较大，多为圆形，长 15 · 前口外径 10.5 厘米，蒙蟒皮，后口置音窗**，也有**前八方后圆筒**或**扩音筒**中胡」；「琴弦比二胡弦粗，音色浑厚」；「20 世纪 70 年代改革制成**扁圆形 · 扁八方形琴筒**中胡」； 「以前的中胡**仅适于合奏 · 伴奏**，（改革）制成的**扩音筒中胡**（放长琴筒，**后口制成喇叭形**）才使中胡成为**一件能够独奏的乐器**」依百科与高校资料
  - **定弦与音域**：「定弦**比二胡低四或五度**，常定 **g · d¹ 或 a · e¹**，也有**定弦低八度**的。**音域两个八度以上**」；「张钢丝弦，琴弓长 75 厘米」；「音域约有两个八度，音色变化与二胡基本相同」依高校与洪啸资料
- - **它的性格（来源的诚实描述）**：「它仍属于**灵敏性较弱的乐器**，最善于演奏一些**抒展 · 辽阔的歌唱性旋律**，**和声长音**与**不很复杂的音型**，**较少演奏快速的华彩性旋律**」；「所有二胡上的演奏技巧都适宜中胡演奏」依百科资料
- - **用途与作品**：「用于**江南丝竹 · 广东音乐**等器乐和乐队合奏或**越剧**伴奏，也用于独奏」；「较著名的中胡**独奏曲有《草原上》**（由**刘明源**作曲于 **1956 年**）·《**苏武**》等」；「中胡**协奏曲则有《苏武》**（刘洙曲）」；「自 20 世纪 30 年代，中胡在**戏曲伴奏**中逐渐发展成为重要弦乐器」；⚠️「**专业院校普遍未设立中胡专业，中胡独奏作品数量有限**」依百科与高校资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhonghu · **它的性格（来源的诚实描述）**：「它仍属于**灵敏性较弱的乐器**，最善于演奏一些**抒展 · 辽阔的歌唱性旋律**，**和声长音**与**不很复杂的音型**，**较少演奏快速的华彩性旋律**」；「所有二胡上的演奏技巧都适宜中胡演奏」依百科资料
+ - https://en.wikipedia.org/wiki/Special:Search?search=Zhonghu · **用途与作品**：「用于**江南丝竹 · 广东音乐**等器乐和乐队合奏或**越剧**伴奏，也用于独奏」；「较著名的中胡**独奏曲有《草原上》**（由**刘明源**作曲于 **1956 年**）·《**苏武**》等」；「中胡**协奏曲则有《苏武》**（刘洙曲）」；「自 20 世纪 30 年代，中胡在**戏曲伴奏**中逐渐发展成为重要弦乐器」；⚠️「**专业院校普遍未设立中胡专业，中胡独奏作品数量有限**」依百科与高校资料
  - **低音部至今没补上（对照）**：「20 世纪 50 年代以来，研制改革出的低音拉弦乐器有：**大胡 · 低胡系列；革胡 · 低音革胡系列；大马头琴 · 低音马头琴系列；拉阮 · 低音拉阮系列**等等。**由于改革出的民族低音拉弦乐器在性能上还存在一定的缺陷**，所以，**现今绝大多数民族管弦乐队采用西洋大提琴 · 低音提琴**作为低音拉弦乐器」依高校资料
  - **近亲对照（京二胡）**：「京二胡是为了**在融合京胡在京剧乐队中的音色**而制成的一种**比京胡大，比二胡小**的拉弦乐器。音色也介于京胡和二胡之间，木制，蒙蛇皮。一般也用于京剧伴奏，**很少独奏**」依高校资料
  - 「中胡属于八音中的**丝**」依通行资料
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Zhonghu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -231,6 +232,16 @@ updated: 2026-09-28
 | [[instrument:jinghu\|京胡]] | 最高 · 竹制 | 对照：京剧的领奏，音量高亢穿透 |
 | **京二胡** | 京胡与二胡之间 | 又一个"补音色"的例子：「比京胡大，比二胡小」，也很少独奏 |
 | **低音诸试** | 低音 | **大胡 · 低胡 · 革胡 · 低音革胡 · 大马头琴 · 拉阮**…… 至今多数乐队用**西洋大提琴 · 低音提琴** |
+
+## 练习与入门
+
+中胡是「二胡家族的中音成员、定弦比二胡同调低四度或五度」的拉弦乐器，入门核心是「运弓平稳 + 中音区音准」。
+
+1. **定弦与中音定位。** 中胡定弦通常比二胡同调低四度或五度，是中音成员。初学先认清自己的定弦，建立中音区的音高感。
+2. **运弓平稳。** 中胡琴筒比二胡大、音量相对厚，运弓要平稳才能出好音。先练空弦长音（弓速均匀、音不抖）。
+3. **左手按弦音准。** 无指板、音高连续，初学先练第一把位音阶，建立把位感。中胡的中音区是它的核心音区。
+4. **常见误区**：① 用二胡的把位感直接套中胡——定弦不同，把位要重新定位；② 忽视中音区特点——中胡是中音成员，不是二胡的替代；③ 一上来就追求音量——中胡要的是中音的醇厚，不是响。
+5. **自测标准**：定弦认清、中音区音高感可靠；空弦长音运弓平稳；第一把位音阶音准。达到这三条，就可以练中胡中音声部与简单曲了。
 
 ## 下一步
 
@@ -440,6 +451,24 @@ Three cues:
 | [[instrument:jinghu\|Jinghu]] | highest · bamboo | contrast: Peking opera's lead, high and piercing |
 | **Jing erhu** | between jinghu and erhu | another "colour patch": very rarely a soloist |
 | **Bass attempts** | bass | **dahu · dihu · gehu · bass gehu · big morin khuur · laruan**… most orchestras still use the **Western cello and double bass** |
+
+## Practice and getting started
+
+The zhonghu is the middle-register member of the erhu family, "tuned a fourth or fifth below the erhu in the
+same key"; the beginner's core is "steady bowing and middle-register intonation".
+
+1. **Tuning and middle-register role.** The zhonghu is usually tuned a fourth or fifth below the erhu in the
+   same key, as the middle voice. Know your tuning first and build a sense of middle-register pitch.
+2. **Steady bowing.** The zhonghu's body is larger than the erhu's and its volume relatively thicker, so steady
+   bowing is needed for a good tone. Drill open-string long tones first (even speed, no wobble).
+3. **Left-hand intonation.** With no fingerboard the pitch is continuous; drill first-position scales first to
+   build a sense of position. The middle register is the zhonghu's core.
+4. **Common pitfalls**: (1) copying erhu positions — the tuning differs, so positions must be re-set;
+   (2) ignoring the middle-register character — the zhonghu is the middle voice, not an erhu substitute;
+   (3) chasing volume at once — the zhonghu wants the middle register's mellowness, not loudness.
+5. **Self-check**: a known tuning with a reliable middle-register pitch sense; steady bowing on open-string
+   long tones; accurate first-position scales. Meet these three and you can play zhonghu middle voices and
+   simple pieces.
 
 ## Next
 

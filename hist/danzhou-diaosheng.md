@@ -22,7 +22,8 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与儋州方言核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Danzhou%20Diaosheng · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"2/4","pattern":"q q q q q q q q","bpm":108,"label":"Line-dance pulse of Danzhou diaosheng","label_en":"Line-dance pulse of Danzhou diaosheng","hint":"二拍子，每两拍一步，脚步与手臂的摆动就是歌的节拍","hint_en":"Duple time, one step every two beats; the feet and linked arms set the pulse"}
 ```
+
+## 延伸核对
+
+《儋州调声》延伸对照围绕[[glossary:shange]]、[[glossary:gong-shang-jue-zhi-yu]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（chinafolk-001750、chinafolk-001807、chinafolk-001842、chinafolk-001975）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ A common mistake is to take diaosheng for Li folk song. Diaosheng is sung in Dan
 ```audiolab
 {"type":"rhythm","sig":"2/4","pattern":"q q q q q q q q","bpm":108,"label":"Line-dance pulse of Danzhou diaosheng","label_en":"Line-dance pulse of Danzhou diaosheng","hint":"二拍子，每两拍一步，脚步与手臂的摆动就是歌的节拍","hint_en":"Duple time, one step every two beats; the feet and linked arms set the pulse"}
 ```
+
+## Verification notes
+
+For Danzhou Diaosheng, further reading centres on [[glossary:shange]], [[glossary:gong-shang-jue-zhi-yu]]; timbre references include [[instrument:voice]]. The 4 catalogue references (chinafolk-001750, chinafolk-001807, chinafolk-001842, chinafolk-001975) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

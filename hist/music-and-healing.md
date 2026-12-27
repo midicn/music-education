@@ -22,7 +22,8 @@ instances:
 sources:
   - Peregrine Horden, Music as Medicine (Ashgate).
   - Grove Music Online, entry "Music therapy".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Healing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 疗愈横跨[[period:medieval]]与[[period:contemporary]]，慢速术语见[[glossary:adagio]]，人声载体是[[instrument:voice]]。
+
+## 延伸核对
+
+《音乐与疗愈》时间坐标落在[[period:medieval]]、[[period:contemporary]]；延伸对照围绕[[glossary:adagio]]展开；音色参照可对照[[instrument:voice]]。条目附带的 3 条曲库参照（pdmx-000070、giantmidi-005138、pdmx-000875）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Hear how the Adagio rises and falls. Hear whether the Tarantella pulse keeps spe
 ## Read next
 
 Healing crosses [[period:medieval]] and [[period:contemporary]]. The slow tempo is explained under [[glossary:adagio]], and the human medium is the [[instrument:voice]].
+
+## Verification notes
+
+For Music and Healing, its time coordinate is [[period:medieval]], [[period:contemporary]]; further reading centres on [[glossary:adagio]]; timbre references include [[instrument:voice]]. The 3 catalogue references (pdmx-000070, giantmidi-005138, pdmx-000875) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

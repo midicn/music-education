@@ -23,7 +23,8 @@ instances:
 sources:
   - Grove Music Online 的 Gospel hymn 条目，用于核对桑基与慕迪的布道会出版
   - Sandra Sizer, Gospel Hymns and Social Religion（Temple University Press），用于核对歌本与城市复兴运动
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Gospel%20Song · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ## 接着读
 
 这条转折属于 [[period:romantic]]，曲式见 [[glossary:strophic-form]]，乐器见 [[instrument:harmonium]]，更早的集体歌唱传统是形状音符。
+
+## 延伸核对
+
+《福音诗歌》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:strophic-form]]展开；音色参照可对照[[instrument:harmonium]]。条目附带的 4 条曲库参照（cyberhymnal-000001、cyberhymnal-000158、cyberhymnal-000422、cyberhymnal-000491）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Begin with The Ninety and Nine, a solo narrative with the organ supplying only a
 ## Read next
 
 The turn belongs to [[period:romantic]], with the form at [[glossary:strophic-form]], the instrument at [[instrument:harmonium]], and an earlier tradition of collective singing in shape notes.
+
+## Verification notes
+
+For The Gospel Song, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:strophic-form]]; timbre references include [[instrument:harmonium]]. The 4 catalogue references (cyberhymnal-000001, cyberhymnal-000158, cyberhymnal-000422, cyberhymnal-000491) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

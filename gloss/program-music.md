@@ -16,10 +16,15 @@ links:
   - "[[glossary:symphony]]"
 sources:
   - 标题音乐的观念、代表作品与绝对音乐之争，参 The New Grove Dictionary of Music and Musicians, "Programme music"
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Program%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
+**30 秒版：** 用音乐讲音乐之外的故事，标题只是入口。
+
+**常见误解：** 标题音乐不等于有歌词的音乐：标题音乐多为器乐，用标题或文字说明引导听众联想，歌词是声乐文本。
+
 **标题音乐（program music）** 是附有文字标题、说明或情节的器乐作品，音乐按标题所指的景物、人物或故事展开。柏辽兹《幻想交响曲》用固定乐思贯穿五个乐章，李斯特把单乐章的标题交响诗推到中心。
 
 它与绝对音乐相对：后者只按音乐自身的结构成立。但标题不是说明书，而是听者的路标；同一首作品，有人跟着情节听，有人只听见主题变形与和声走向，两者都成立。
@@ -28,6 +33,10 @@ updated: 2026-11-02
 :::
 
 ::: en
+**30-second version:** Instrumental music that follows a story or image outside music — the title is only the door.
+
+**Common confusion:** Programme music is not music with lyrics: it is usually instrumental and uses a title or note to guide associations; lyrics belong to vocal texts.
+
 **Program music** is instrumental music issued with a title, a written note or a plot, its course shaped by the places, characters or events the title names. Berlioz's Symphonie fantastique runs a fixed idea through five movements, and Liszt placed the one-movement programmatic symphony at the centre of the repertory.
 
 It stands against absolute music, which is held together by musical structure alone. Yet a programme is not an instruction sheet but a signpost: one listener follows the story, another hears only thematic transformation and harmonic direction, and both readings hold.

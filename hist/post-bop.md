@@ -22,7 +22,8 @@ instances:
 sources:
   - Keith Waters, The Studio Recordings of the Miles Davis Quintet 1965-68（Oxford University Press, 2011），用于核对曲目与手法
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Post-bop，用于交叉核对术语与年代
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Post-Bop · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -46,6 +47,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q q","bpm":128,"cycles":4,"label":"不锁骑镲的中速织体","label_en":"A medium tempo without a fixed ride pattern","hint":"跟着数四拍，听重音在不同拍位上移动","hint_en":"Count four and hear the accents shift from beat to beat"}
 ```
+
+## 延伸核对
+
+《后波普》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:timbre]]展开；音色参照可对照[[instrument:drum-kit]]、[[instrument:piano]]。条目附带的 3 条曲库参照（groove-000281、groove-000479、groove-000480）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -69,4 +74,10 @@ Post-bop is not everything after bebop, or free jazz and fusion would be swallow
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q e e q q", "bpm": 128, "cycles": 4, "label": "A medium tempo without a fixed ride pattern", "label_en": "A medium tempo without a fixed ride pattern", "hint": "跟着数四拍，听重音在不同拍位上移动", "hint_en": "Count four and hear the accents shift from beat to beat"}
 ```
+
+## Verification notes
+
+For Post-Bop, its time coordinate is [[period:modern]]; further reading centres on [[glossary:timbre]]; timbre references include [[instrument:drum-kit]], [[instrument:piano]]. The 3 catalogue references (groove-000281, groove-000479, groove-000480) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -17,7 +17,8 @@ links:
   - "[[glossary:tempo]]"
 sources:
   - gioioso 的表情含义，参 The New Grove Dictionary of Music and Musicians, "Expression"
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Gioioso · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

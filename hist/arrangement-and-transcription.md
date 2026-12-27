@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online, entry "Arrangement".
   - Lydia Goehr, The Imaginary Museum of Musical Works (Oxford University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Arrangement%20and%20Transcription · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 改编横跨[[period:romantic]]与[[period:modern]]，总谱概念见[[glossary:score]]，键盘载体是[[instrument:piano]]。
+
+## 延伸核对
+
+《改编与移植》时间坐标落在[[period:romantic]]、[[period:modern]]；延伸对照围绕[[glossary:score]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-005546、pdmx-001821、giantmidi-007549）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Hear whether the Promenade melody stands out more clearly on piano or in the orc
 ## Read next
 
 Arrangement crosses [[period:romantic]] and [[period:modern]]. The idea of a score is explained under [[glossary:score]], and the keyboard medium is the [[instrument:piano]].
+
+## Verification notes
+
+For Arrangement and Transcription, its time coordinate is [[period:romantic]], [[period:modern]]; further reading centres on [[glossary:score]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-005546, pdmx-001821, giantmidi-007549) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

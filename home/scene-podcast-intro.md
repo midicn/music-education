@@ -13,7 +13,8 @@ alias: [播客片头音乐, 节目片头, podcast theme]
 order: 2
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
-updated: 2026-10-31
+  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20Podcast%20Intro · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -42,7 +43,17 @@ updated: 2026-10-31
 - 时长正好 15.0 或 30.0 秒，结尾无混响尾巴压住第一句话。
 - 片头与口播响度差不超过 2 LU，整体约 −16 LUFS（播客常见目标）。
 - 交付 48 kHz / 24-bit WAV 与一条 MP3 试听版，文件名含期数与版本。
-:::
+
+## 衔接系统课程
+
+要把「播客片头」这件事真正做成，建议顺着下面的课程把“片头不是一首歌，是每期都要重复一次的门”背后的基础补齐；每课都有讲解、图示、练习与验收。
+
+- [第 1 课 · 声音是什么](../course/course-l01-sound/)
+- [第 28 课 · 录音基础](../course/course-l28-recording/)
+- [第 30 课 · 混音概念](../course/course-l30-mixing/)
+- [第 32 课 · 毕业项目](../course/course-l32-capstone/)
+
+
 
 ::: en
 An intro is heard dozens of times, so the question is not "is it good" but "is it tolerable on the fiftieth listen".
@@ -70,4 +81,14 @@ A 15- or 30-second theme that plays before the host speaks, **with a clean entry
 - Exactly 15.0 or 30.0 seconds, with no reverb tail covering the first sentence.
 - Intro and speech within 2 LU of each other, overall around −16 LUFS, a common podcast target.
 - Deliver 48 kHz / 24-bit WAV plus an MP3 audition, filename carrying episode number and version.
-:::
+
+## Where this connects in the course
+
+To build the foundations behind “A Podcast Intro”, work through the matching lessons below in order; each includes explanations, diagrams, practice and acceptance checks — focus: An intro is not a song but a door opened once per episode
+
+- [Lesson 1 · What Sound Is](../course/course-l01-sound/)
+- [Lesson 28 · Recording Basics](../course/course-l28-recording/)
+- [Lesson 30 · Mixing Concepts](../course/course-l30-mixing/)
+- [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
+
+

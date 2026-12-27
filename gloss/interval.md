@@ -17,7 +17,8 @@ links:
   - "[[glossary:chord]]"
 sources:
   - 度数首尾俱计、音数按半音计，为通行乐理定义（参 The New Grove Dictionary of Music and Musicians, "Interval"）
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Interval · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

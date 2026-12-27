@@ -22,7 +22,8 @@ instances:
 sources:
   - Steven Blush, American Hardcore, A Tribal History（Feral House, 2001），用于核对洛杉矶与华盛顿场景
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Hardcore，用于交叉核对风格与谱系
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Hardcore%20Punk · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ Black Flag 的 Greg Ginn 用不协和的独奏与独立发行建立模板，Mino
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":180,"cycles":4,"label":"全速的十六分","label_en":"Sixteenths at full speed","hint":"每一拍都塞满，军鼓与踩镲不留空隙","hint_en":"Every beat is packed, with no gap between snare and hi-hat"}
 ```
+
+## 延伸核对
+
+《硬核朋克》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:tempo]]展开；音色参照可对照[[instrument:drum-kit]]、[[instrument:electric-guitar]]。条目附带的 3 条曲库参照（groove-000339、groove-000309、groove-000695）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -67,4 +72,10 @@ The common claim is that hardcore is just faster punk, when it also built a sepa
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":180,"cycles":4,"label":"Sixteenths at full speed","hint":"Every beat is packed, with no gap between snare and hi-hat"}
 ```
+
+## Verification notes
+
+For Hardcore Punk, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:tempo]]; timbre references include [[instrument:drum-kit]], [[instrument:electric-guitar]]. The 3 catalogue references (groove-000339, groove-000309, groove-000695) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

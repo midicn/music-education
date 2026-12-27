@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Folk music".
   - Philip V. Bohlman, The Study of Folk Music in the Modern World (Temple University Press).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Folk%20Song%20Collection · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ## 相关
 
 采集运动属于[[period:romantic]]与[[period:modern]]，田野旋律常落到[[instrument:violin]]，调式见[[glossary:mode]]。
+
+## 延伸核对
+
+《民歌采集运动》时间坐标落在[[period:romantic]]、[[period:modern]]；延伸对照围绕[[glossary:mode]]展开；音色参照可对照[[instrument:violin]]。条目附带的 4 条曲库参照（mutopia-000453、giantmidi-002964、pdmx-000256、giantmidi-008873）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ Hear the beat of Bartók's Romanian dance, Grieg's piano setting of a Norwegian 
 ## Related
 
 The collecting movement belongs to [[period:romantic]] and [[period:modern]]; its melodies often pass to the [[instrument:violin]], and its scales are discussed under [[glossary:mode]].
+
+## Verification notes
+
+For The Folk Song Collection, its time coordinate is [[period:romantic]], [[period:modern]]; further reading centres on [[glossary:mode]]; timbre references include [[instrument:violin]]. The 4 catalogue references (mutopia-000453, giantmidi-002964, pdmx-000256, giantmidi-008873) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

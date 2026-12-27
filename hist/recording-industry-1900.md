@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Recording".
   - Frederick Gaisberg, The Music Goes Round (Macmillan, 1942).
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Record%20Industry%2C%201900 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于[[period:modern]]，连接[[glossary:record-label]]、[[glossary:royalty]]与[[glossary:mechanical-license]]。
+
+## 延伸核对
+
+《唱片工业1900》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:record-label]]、[[glossary:royalty]]、[[glossary:mechanical-license]]展开。条目附带的 4 条曲库参照（openscore-000025、pdmx-001711、m21-000481、pdmx-001697）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ The library holds no original discs, only MIDI realisations. Begin with Caruso's
 ## Read next
 
 This turn belongs to [[period:modern]] and connects [[glossary:record-label]], [[glossary:royalty]] and [[glossary:mechanical-license]].
+
+## Verification notes
+
+For The Record Industry, 1900, its time coordinate is [[period:modern]]; further reading centres on [[glossary:record-label]], [[glossary:royalty]], [[glossary:mechanical-license]]. The 4 catalogue references (openscore-000025, pdmx-001711, m21-000481, pdmx-001697) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

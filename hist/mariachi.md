@@ -21,7 +21,8 @@ instances:
 sources:
   - Daniel Sheehy, Mariachi Music in America（Oxford University Press, 2006），用于核对编制、移民与演出场景
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Mariachi，用于交叉核对起源地与年代
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Mariachi · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +46,10 @@ Mariachi Vargas de Tecalitlán 从 19 世纪末的乐队发展成标准编制，
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["C5","E5","G5","A5","G5","E5","C5","E5"],"label":"小号的三度旋律","hint":"想象两支小号同时吹，中间隔着三度"}
 ```
+
+## 延伸核对
+
+《马里亚奇》音色参照可对照[[instrument:trumpet]]、[[instrument:violin]]。条目附带的 3 条曲库参照（wikifonia-000216、wikifonia-000385、nottingham-000993）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -68,4 +73,10 @@ Mariachi is not a song genre but a line-up and a repertoire. It did not originat
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["C5","E5","G5","A5","G5","E5","C5","E5"],"label":"小号的三度旋律","hint":"想象两支小号同时吹，中间隔着三度"}
 ```
+
+## Verification notes
+
+For Mariachi, timbre references include [[instrument:trumpet]], [[instrument:violin]]. The 3 catalogue references (wikifonia-000216, wikifonia-000385, nottingham-000993) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

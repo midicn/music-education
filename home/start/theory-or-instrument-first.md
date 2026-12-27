@@ -22,7 +22,8 @@ instances:
 sources:
   - 方法性建议，综合通用教学实践整理，不涉及外部数据引用
   - 涉及的旋律均标注来源与许可档位，可在线试听
-updated: 2026-09-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Theory%20First%20or%20Instrument%20First%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -69,7 +70,16 @@ updated: 2026-09-28
 - 从最基础的概念开始：[[concept:pitch|音高]] 讲清「一个音」到底是什么。
 - 「哆来咪」的排列规则：[[concept:major-scale|大调音阶]]。
 - 想在键盘上把这些摸一遍：先认识 [[instrument:piano|钢琴]] 的键盘布局。
-:::
+
+## 继续系统学习
+
+围绕「先学乐理，还是先练琴」这个起步问题，下面按由浅入深列出课程；若想把“它们不是排队关系——是互相解锁的关系”真正练会，可从第一节开始，每课都配练习与自测。
+
+- [第 2 课 · 五线谱与谱号](../../course/course-l02-staff/)
+- [第 4 课 · 音程与音阶](../../course/course-l04-scale/)
+- [第 22 课 · 弦乐](../../course/course-l22-strings/)
+
+
 
 ::: en
 The question hides an assumption: that theory and instrument are a queue — finish one, then start the next. **They are not a queue. They are a loop.**
@@ -115,4 +125,13 @@ Here is a C major triad. Do not worry about its name yet — just keep the impre
 - Start from the most basic idea: [[concept:pitch|Pitch]] explains what a single note really is.
 - The rule behind "do re mi": [[concept:major-scale|Major Scale]].
 - To touch all of this on a keyboard: meet the [[instrument:piano|piano]] layout first.
-:::
+
+## Continue with the course
+
+For the starting question “Theory First or Instrument First?”, the lessons below build the foundations in order; each includes practice and a self-check, so begin with the first step toward Not a queue but a loop — each one unlocks the other
+
+- [Lesson 2 · The Staff and the Clef](../../course/course-l02-staff/)
+- [Lesson 4 · Intervals and Scales](../../course/course-l04-scale/)
+- [Lesson 22 · Strings](../../course/course-l22-strings/)
+
+

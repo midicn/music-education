@@ -23,7 +23,7 @@ sources:
   - Grove Music Online, entry "Pianoforte".
   - Stewart Pollens, The Early Pianoforte (Cambridge University Press).
   - https://www.metmuseum.org/essays/the-piano-the-pianofortes-of-bartolomeo-cristofori-1655-1731
-updated: 2026-11-03
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -51,6 +51,9 @@ updated: 2026-11-03
 
 它连接 [[period:baroque]] 与 [[period:classical]]；前身见 [[instrument:clavichord]]，琴的家族见 [[instrument:piano]]。
 
+## 延伸核对
+
+《钢琴的发明》时间坐标落在[[period:baroque]]、[[period:classical]]；音色参照可对照[[instrument:piano]]、[[instrument:clavichord]]。条目附带的 3 条曲库参照（giantmidi-001637、atepp-006652、atepp-000431）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -77,5 +80,10 @@ Begin with C. P. E. Bach's keyboard sonata, poised between clavichord and early 
 ## Read next
 
 This turn moves from [[period:baroque]] into [[period:classical]]; see [[instrument:piano]] and [[instrument:clavichord]].
+
+## Verification notes
+
+For The Invention of the Pianoforte, its time coordinate is [[period:baroque]], [[period:classical]]; timbre references include [[instrument:piano]], [[instrument:clavichord]]. The 3 catalogue references (giantmidi-001637, atepp-006652, atepp-000431) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
 
 :::

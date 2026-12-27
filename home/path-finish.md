@@ -11,7 +11,10 @@ tags: [路径, 制作]
 tags_en: [path, production]
 alias: [混音, 母带, 交付, mixing, mastering, delivery]
 order: 6
-updated: 2026-10-30
+sources:
+  - 本页为路径导航，链接目标为已发布条目（2026-12-01 核对）
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Repair%2C%20Mix%20and%20Deliver · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -45,6 +48,16 @@ updated: 2026-10-30
 1. 先挂母带插件。母带救不了混音里的频率打架。
 2. 每轨都加 EQ 和压缩。动得越多，越听不出问题在哪。
 3. 只在耳机上判断，或者把响度当成质量。换三套系统再决定。
+
+## 学完能做什么
+
+- 独立走完修复—平衡—母带—分轨的流程，在三套系统上核对响度与兼容性。
+- 按平台或客户规范一次交付，并附上分轨命名和检查清单。
+- 判断问题该在混音里修、重录还是重编，不再一上来就挂母带插件。
+
+## 预计课时与课程入口
+
+大约 6–8 周，每周 4–6 小时。读[课程总目录](../course/course-index/)第 28–32 课（录音、DAW、混音、AI、毕业项目），并用[写一首歌](../path-write/)提供可混音的素材。
 :::
 
 ::: en
@@ -78,4 +91,14 @@ Composition, arrangement and orchestration; AI generation and prompting; studio 
 1. Reaching for a mastering plug-in first. Mastering cannot fix frequencies fighting in the mix.
 2. EQ and compression on every track. The more you move, the less you can hear what is wrong.
 3. Judging only on headphones, or treating loudness as quality. Check on three systems before deciding.
+
+## What you can do afterwards
+
+- Run a repair, balance, master and stem workflow on your own, checking loudness and compatibility on three systems.
+- Deliver once against platform or client specs with named stems and a checklist.
+- Decide whether a problem belongs in the mix, a retake or the arrangement instead of reaching for a mastering plug-in first.
+
+## Estimated time and course entry
+
+About 6–8 weeks at 4–6 hours a week. Take lessons 28–32 in the [course catalogue](../course/course-index/) (recording, DAW, mixing, AI, capstone) and use [write a song](../path-write/) to supply material for mixing.
 :::

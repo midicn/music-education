@@ -22,7 +22,8 @@ instances:
 sources:
   - Pekka Gronow and Ilpo Saunio, An International History of the Recording Industry (Cassell).
   - Grove Music Online, entry "Record industry".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20Century%20of%20the%20Record%20Industry · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 唱片工业横跨[[period:modern]]与[[period:contemporary]]，组织方式见[[glossary:record-label]]，最早的载体回到[[instrument:piano]]。
+
+## 延伸核对
+
+《唱片工业百年》时间坐标落在[[period:modern]]、[[period:contemporary]]；延伸对照围绕[[glossary:record-label]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-009383、pdmx-002895、atepp-002446）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Hear whether Mattinata's phrases fit one disc side. Hear how Maple Leaf Rag repe
 ## Read next
 
 The industry crosses [[period:modern]] and [[period:contemporary]]. Its organisation is described under [[glossary:record-label]], and its earliest medium returns to the [[instrument:piano]].
+
+## Verification notes
+
+For A Century of the Record Industry, its time coordinate is [[period:modern]], [[period:contemporary]]; further reading centres on [[glossary:record-label]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-009383, pdmx-002895, atepp-002446) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

@@ -23,7 +23,8 @@ instances:
 sources:
   - Alan Walker, Franz Liszt — The Virtuoso Years 1811–1847 (Knopf, 1983)，用于核对1840年独奏会与巡演曲目
   - Grove Music Online 的 Recital 条目，用于核对 recital 一词在伦敦的用法
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Piano%20Recital%20Is%20Born · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,6 +51,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:romantic]]，关键词见 [[glossary:bravura]]，乐器见 [[instrument:piano]]，曲目类型见 [[glossary:character-piece]]。
+
+## 延伸核对
+
+《钢琴独奏会诞生》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:bravura]]、[[glossary:character-piece]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-004151、giantmidi-004155、atepp-000529）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -76,4 +81,10 @@ Begin with the Réminiscences de Don Juan, where Liszt turns Mozart's opera into
 ## Read next
 
 This turn belongs to [[period:romantic]]; see [[glossary:bravura]], [[instrument:piano]] and [[glossary:character-piece]].
+
+## Verification notes
+
+For The Piano Recital Is Born, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:bravura]], [[glossary:character-piece]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-004151, giantmidi-004155, atepp-000529) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

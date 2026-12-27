@@ -16,7 +16,8 @@ links:
   - "[[glossary:mid-side]]"
 sources:
   - 近同点立体声制式，参 Huber & Runstein, Modern Recording Techniques 与 Bartlett, Practical Recording Techniques
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=ORTF%20Stereo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

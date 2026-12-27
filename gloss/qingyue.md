@@ -16,7 +16,8 @@ links:
   - "[[glossary:xianghe-ge]]"
 sources:
   - 清乐的名实、清商三调与隋唐清商伎，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Qingyue%20%28Qing%20Music%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh

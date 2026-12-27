@@ -21,7 +21,8 @@ instances:
 sources:
   - Grove Music Online 的 Long-playing record 条目，用于核对 1948 年哥伦比亚唱片公司的 LP 发布与转速
   - Michael Chanan, Repeated Takes (Verso, 1995), for the album form and listening habits
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Long-Playing%20Record · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -48,6 +49,10 @@ updated: 2026-10-28
 ## 接着读
 
 这条转折属于 [[period:contemporary]]，录音的音色见 [[glossary:timbre]]，钢琴独奏是早期 LP 的畅销门类 [[instrument:piano]]。
+
+## 延伸核对
+
+《密纹唱片问世》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:timbre]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（pdmx-002679、pdmx-000450、pdmx-000799）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -74,4 +79,10 @@ Mozart's Requiem runs about forty-three minutes, enough to feel the edge of a di
 ## Read next
 
 This turn belongs to [[period:contemporary]]; see [[glossary:timbre]] for recorded sound, and solo piano was an early LP bestseller [[instrument:piano]].
+
+## Verification notes
+
+For The Long-Playing Record, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:timbre]]; timbre references include [[instrument:piano]]. The 3 catalogue references (pdmx-002679, pdmx-000450, pdmx-000799) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

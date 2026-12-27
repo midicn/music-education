@@ -23,7 +23,8 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Palestrina" and "Council of Trent".
   - Richard Taruskin, The Oxford History of Western Music.
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Council%20of%20Trent%20and%20Church%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -52,6 +53,10 @@ updated: 2026-10-30
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["D4","F4","A4","D5","C5","A4","F4","D4"],"label":"清楚的复调","label_en":"Polyphony you can follow","hint":"每个声部都在唱，但词句仍然听得出来","hint_en":"Every voice sings, yet the words still come through"}
 ```
+
+## 延伸核对
+
+《特伦托会议与教堂音乐》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:counterpoint]]、[[glossary:mass]]、[[glossary:motet]]展开。条目附带的 3 条曲库参照（m21-000599、m21-000601、m21-000604）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -80,4 +85,10 @@ See the Renaissance period page, the glossary entries on the Mass and the motet,
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["D4","F4","A4","D5","C5","A4","F4","D4"],"label":"Polyphony you can follow","label_en":"Polyphony you can follow","hint":"Every voice sings, yet the words still come through","hint_en":"Every voice sings, yet the words still come through"}
 ```
+
+## Verification notes
+
+For The Council of Trent and Church Music, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:counterpoint]], [[glossary:mass]], [[glossary:motet]]. The 3 catalogue references (m21-000599, m21-000601, m21-000604) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

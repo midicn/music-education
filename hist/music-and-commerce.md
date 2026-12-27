@@ -22,7 +22,8 @@ instances:
 sources:
   - Timothy D. Taylor, The Sounds of Capitalism (University of Chicago Press).
   - Grove Music Online, entry "Advertising and music".
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Commerce · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 商业音乐横跨[[period:modern]]与[[period:contemporary]]，出版机制见[[glossary:music-publisher]]，钢琴是[[instrument:piano]]。
+
+## 延伸核对
+
+《音乐与商业》时间坐标落在[[period:modern]]、[[period:contemporary]]；延伸对照围绕[[glossary:music-publisher]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-009383、giantmidi-009402、thesession-001602）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Hear whether the syncopation of Maple Leaf Rag invites repeated play. Hear wheth
 ## Read next
 
 Commercial music crosses [[period:modern]] and [[period:contemporary]]. Publishing is explained under [[glossary:music-publisher]], and the piano under [[instrument:piano]].
+
+## Verification notes
+
+For Music and Commerce, its time coordinate is [[period:modern]], [[period:contemporary]]; further reading centres on [[glossary:music-publisher]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-009383, giantmidi-009402, thesession-001602) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

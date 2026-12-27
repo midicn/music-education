@@ -22,7 +22,8 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-11-02
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Jiangnan%20Sizhu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-11-02
 ```audiolab
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["D4","E4","G4","A4","C5","A4","G4","E4","D4"],"label":"江南旋律骨架（笛）","label_en":"Jiangnan melodic frame, flute","hint":"听五声音阶的级进与句尾落音，再想二胡、琵琶怎样加花","hint_en":"Hear the pentatonic steps and phrase endings, then imagine the erhu and pipa ornaments"}
 ```
+
+## 延伸核对
+
+《江南丝竹》延伸对照围绕[[glossary:texture]]展开；音色参照可对照[[instrument:dizi]]、[[instrument:erhu]]。条目附带的 3 条曲库参照（giantmidi-003222、chinafolk-005553、chinafolk-005551）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ A common mistake is to treat Jiangnan sizhu as easy listening, or as merely soft
 ```audiolab
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["D4","E4","G4","A4","C5","A4","G4","E4","D4"],"label":"Jiangnan melodic frame, flute","label_en":"Jiangnan melodic frame, flute","hint":"Hear the pentatonic steps and phrase endings, then imagine the erhu and pipa ornaments","hint_en":"Hear the pentatonic steps and phrase endings, then imagine the erhu and pipa ornaments"}
 ```
+
+## Verification notes
+
+For Jiangnan Sizhu, further reading centres on [[glossary:texture]]; timbre references include [[instrument:dizi]], [[instrument:erhu]]. The 3 catalogue references (giantmidi-003222, chinafolk-005553, chinafolk-005551) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

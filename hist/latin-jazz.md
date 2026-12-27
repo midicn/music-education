@@ -23,7 +23,8 @@ instances:
 sources:
   - John Storm Roberts, Latin Jazz（Schirmer Books, 1999），用于核对古巴与纽约场景
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Latin jazz（Oxford University Press），用于交叉核对人物与年代
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Latin%20Jazz · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -47,6 +48,10 @@ Machito 与 Mario Bauzá 建立纽约古巴爵士的编制，Dizzy Gillespie 与
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["C4","E4","G4","A4","G4","E4","D4","C4","A3","G3"],"label":"落在 clave 上的铜管句","label_en":"A horn phrase landing on the clave","hint":"听乐句的重音落在五击循环上，句尾留白给打击乐","hint_en":"Hear the accents land on the five-stroke cycle, leaving space for the percussion"}
 ```
+
+## 延伸核对
+
+《拉丁爵士》时间坐标落在[[period:modern]]、[[period:contemporary]]；延伸对照围绕[[glossary:clave]]展开；音色参照可对照[[instrument:latin-percussion]]。条目附带的 4 条曲库参照（groove-000185、groove-000666、pdmx-000345、aria-006760）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -70,4 +75,10 @@ Latin jazz is not salsa: salsa is mainly dance and song, while Latin jazz stress
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["C4","E4","G4","A4","G4","E4","D4","C4","A3","G3"],"label":"A horn phrase landing on the clave","hint":"Hear the accents land on the five-stroke cycle, leaving space for the percussion"}
 ```
+
+## Verification notes
+
+For Latin Jazz, its time coordinate is [[period:modern]], [[period:contemporary]]; further reading centres on [[glossary:clave]]; timbre references include [[instrument:latin-percussion]]. The 4 catalogue references (groove-000185, groove-000666, pdmx-000345, aria-006760) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

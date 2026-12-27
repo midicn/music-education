@@ -22,7 +22,8 @@ instances:
 sources:
   - Grove Music Online 的 National anthem 条目，用于核对英美国歌的旋律来源与采用年代
   - BBC Music Magazine 的国歌专题，用于核对印度与乌克兰国歌的创作与禁令
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=National%20Anthem · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -49,6 +50,10 @@ updated: 2026-10-28
 ## 接着读
 
 国歌是 [[glossary:anthem]] 的现代形态，国家仪式与 [[period:modern]] 的广播技术一起把它变成日常声音，铜管 [[instrument:trumpet]] 是它最常见的面孔。
+
+## 延伸核对
+
+《国歌》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:anthem]]展开；音色参照可对照[[instrument:trumpet]]。条目附带的 4 条曲库参照（pdmx-001144、giantmidi-005509、pdmx-000440、pdmx-000430）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -75,4 +80,10 @@ Listen to the opening fanfare, the stress of the words, and whether the ending r
 ## Read next
 
 The anthem is the modern form of [[glossary:anthem]]; state ritual and [[period:modern]] broadcasting made it an everyday sound, with [[instrument:trumpet]] as its most familiar face.
+
+## Verification notes
+
+For National Anthem, its time coordinate is [[period:modern]]; further reading centres on [[glossary:anthem]]; timbre references include [[instrument:trumpet]]. The 4 catalogue references (pdmx-001144, giantmidi-005509, pdmx-000440, pdmx-000430) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
+
+
 :::

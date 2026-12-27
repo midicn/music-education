@@ -16,7 +16,8 @@ links:
   - "[[glossary:additive-rhythm]]"
 sources:
   - 定义与节拍层级参 The New Grove Dictionary of Music and Musicians, "Rhythm"
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Divisive%20Rhythm · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
