@@ -31,6 +31,18 @@ source_level: B
 
 <ul class="kb-list" data-search-results aria-live="polite"></ul>
 
+## 问答式检索（本地 RAG · Beta）
+
+用一句完整的问题检索 7 个知识站的正文，系统抽取最相关的原文句子并列出依据条目。索引与检索都在浏览器本地完成，**不调用在线大模型或云 API**；回答只是原文摘录，不是生成式结论，请以引用链接为准。
+
+<form class="v3-quiz" id="rag-form">
+  <label class="v3-opt" for="rag-q"><input id="rag-q" type="search" name="rag_q" aria-label="输入问题" placeholder="例如：为什么八度听起来像同一个音？" autocomplete="off" style="flex:1;border:0;background:transparent;color:inherit;font:inherit;padding:.4rem"></label>
+  <p><button class="v6-btn primary" id="rag-btn" type="submit">回答</button></p>
+</form>
+
+<div id="rag-out" aria-live="polite"></div>
+
+
 ## 检索不到时
 
 - 换更短的关键词，或换成英文别名（如 `counterpoint`）。
@@ -47,6 +59,10 @@ Type a word to search titles, summaries and aliases across the seven knowledge s
 </form>
 
 <ul class="kb-list" data-search-results aria-live="polite"></ul>
+
+## Question search (local RAG · Beta)
+
+The question box above also runs a local extractive search over the full text of the seven knowledge sites and quotes the best-matching passage with source links. The index and search run entirely in the browser; no online LLM or cloud API is called, and the quoted passage is not a generated conclusion.
 
 ## When nothing matches
 
