@@ -36,6 +36,7 @@ updated: 2026-12-18
 |---|---|
 | [音频与音乐制作](https://prod.midicn.com/) | DAW、MIDI、录音、编曲、混音与交付 |
 | [AI 做音乐](https://ai.midicn.com/) | 生成流程、提示词、结果评估与制作衔接 |
+| [AI 音乐工坊](https://studio.midicn.com/) | 220 个主题、同题多模型对比试听、可下载素材、示范管线与在线工作台 |
 
 ## 曲目与音色
 
@@ -76,6 +77,7 @@ Choose a destination for the task at hand. The home site's [Learn music](../../l
 |---|---|
 | [Audio and production](https://prod.midicn.com/en/) | DAWs, MIDI, recording, arranging, mixing and delivery |
 | [AI music](https://ai.midicn.com/en/) | Generation workflows, prompts, evaluation and production |
+| [AI Music Studio](https://studio.midicn.com/) | 220 themes, same-brief multi-model comparisons, downloadable assets, pipelines and an online workbench |
 
 ## Tracks and sounds
 

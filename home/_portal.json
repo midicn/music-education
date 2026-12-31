@@ -1,4 +1,39 @@
 {
+  "spotlight": {
+    "id": "ai-music",
+    "title": "AI 音乐双主场：先在学院学会，再到工坊做出来",
+    "title_en": "AI music, two front doors: learn it in the academy, make it in the studio",
+    "sub": "AI 音乐是 midicn 的主打方向。一个站讲清楚原理、模型、课程与许可，另一个站直接把主题、素材、管线和在线工具交到你手里。",
+    "sub_en": "AI music is midicn's flagship direction. One site explains the principles, models, courses and licences; the other hands you themes, assets, pipelines and an online workbench.",
+    "cards": [
+      {
+        "href": "https://ai.midicn.com/studio/",
+        "accent": "#cb7993",
+        "icon": "学",
+        "kicker": "AI 做音乐 · 学院",
+        "kicker_en": "AI Music Academy",
+        "title": "学 AI 音乐：从看懂到做对",
+        "title_en": "Learn AI music: understand it, then get it right",
+        "desc": "AI 音乐工坊专栏：4 个本地模型图鉴与许可解读、8 节从选路到成片的入门课、5 条示范管线原理、同题实测与故障修复。",
+        "desc_en": "The AI Music Studio column: four local model profiles and licence notes, an eight-lesson course from choosing a route to finishing a track, pipeline principles, same-brief tests and fixes.",
+        "cta": "进入 AI 学院",
+        "cta_en": "Enter the academy"
+      },
+      {
+        "href": "https://studio.midicn.com/",
+        "accent": "#c96f8f",
+        "icon": "做",
+        "kicker": "AI 音乐工坊 · 工具",
+        "kicker_en": "AI Music Studio · Workbench",
+        "title": "做 AI 音乐：从主题到成品",
+        "title_en": "Make AI music: from a theme to a finished piece",
+        "desc": "220 个主题库、多模型同题对比、36 首 batch-01 试听与开放素材、5 条示范管线、在线工作台与本地部署指导。",
+        "desc_en": "A 220-theme library, same-brief model comparisons, 36 batch-01 tracks to audition and reuse, five demonstration pipelines, an online workbench and local deployment guidance.",
+        "cta": "打开 AI 工坊",
+        "cta_en": "Open the studio"
+      }
+    ]
+  },
   "needs": [
     {
       "icon": "听",
