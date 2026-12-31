@@ -58,7 +58,11 @@ source_level: B
 - [第 30 课 · 混音概念](../course/course-l30-mixing/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
 
+## 交付前自检
 
+- 是否每首歌都有统一采样率、同起点、命名清楚的分轨与参考立体声？
+- 是否把排练改动写成清单，并明确下一次排练前由谁确认？
+- 是否检查了监听、耳机分配与录音电平，避免只靠现场感觉判断？
 
 ::: en
 The usual way a rehearsal is wasted: everyone remembers "yesterday's take was better" and nobody recorded it. **A rehearsal that was not captured did not happen.**

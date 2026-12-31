@@ -57,7 +57,11 @@ source_level: B
 - [第 30 课 · 混音概念](../course/course-l30-mixing/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
 
+## 交付前自检
 
+- 是否核对发行平台要求的音频规格、封面尺寸、元数据与 ISRC？
+- 是否确认翻唱、采样与伴奏的授权范围，并保留许可凭证？
+- 是否在发行前用不同设备试听母带，并保留最终上传版本与回执？
 
 ::: en
 Independent releases rarely fail on the music. They fail on rights and file specs: an uncleared sample, a wrong delivery format or a misspelled credit, discovered only after the track is taken down.

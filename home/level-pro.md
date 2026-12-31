@@ -55,6 +55,15 @@ source_level: B
 ## 预计课时与课程入口
 
 按项目滚动，建议 6–8 周完成一轮复盘。重点读[课程总目录](../course/course-index/)第 28–32 课，把[修复、混音与交付](../path-finish/)与[工具档案](../tools/)当作项目手册随时查。
+
+## 常见误区
+
+一是把“作品完成”直接等同于“专业交付”：客户是否拿到可打开的工程、分轨、说明与授权文件，往往比混音是否炫技更早决定项目能否验收。二是把设备升级当作能力升级：房间声学、监听校准和素材管理没有稳定之前，更贵的设备只会放大原有判断偏差。三是缺少时间与范围边界：无限修改会吞掉利润，也会让版本关系失控。
+
+更稳妥的做法是把每次交付拆成确认点：需求、样稿、修改轮次、终稿与归档。每个确认点都留下书面记录，既能保护合作关系，也能让下一单复用流程。
+
+在报价与排期表里预留审听、修改与归档时间，并明确每一轮反馈的截止点；这样既能减少无限返工，也能让客户知道下一步会收到什么。
+
 :::
 
 ::: en
@@ -91,4 +100,9 @@ Beginner mindset and talent debates, systematic revision of basic theory, trying
 ## Estimated time and course entry
 
 Project-paced; plan one 6–8 week review cycle. Focus on lessons 28–32 in the [course catalogue](../course/course-index/) and use [repair, mix and deliver](../path-finish/) plus [tools](../tools/) as reference manuals.
+
+## Common misconceptions
+
+First, a finished piece is not a professional delivery: whether the client receives openable projects, stems, notes and licensing paperwork often decides acceptance before mix polish does. Second, gear upgrades are not skill upgrades; until room acoustics, monitoring calibration and asset management are stable, expensive equipment only amplifies existing judgement errors. Third, unbounded scope and revision rounds consume margin and scramble versions. Split each job into written checkpoints — brief, sample, revision rounds, final and archive — and leave time for review and handover in the quote.
+
 :::

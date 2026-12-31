@@ -58,7 +58,13 @@ source_level: B
 - [第 21 课 · 音乐会听赏练习](../course/course-l21-concert/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
 
+## 交付前自检
 
+- 是否把本课目标写成学生可观察的动作或听辨结果，而不是“理解某概念”？
+- 是否准备一段短示范、一次练习与一个可核对的自评标准？
+- 是否照顾不同起点的学生，并留出可课后复习的音频或讲义？
+
+每次课后留一个可回家完成的小任务，下一次用同一标准检查。
 
 ::: en
 The easiest mistake in teaching music is treating "I can play" as "I can teach". The real start is working out what the student wants, at what pace, and how you will know they have learned it.

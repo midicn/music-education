@@ -64,7 +64,13 @@ source_level: B
 - [第 3 课 · 节奏与拍子](../../course/course-l03-rhythm/)
 - [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
 
+## 一页执行清单
 
+- 选一段 15–30 秒的短材料，标出拍点与最难的三个位置。
+- 每天用慢速完成一次完整演奏，并录下一遍用于次日对照。
+- 一周后只比较同一段落的可完成度与稳定度，不用“练了多久”替代结果。
+
+若连续几天都卡在同一处，先减小片段、降低速度或拆开左右手，而不是从头反复重来。
 
 ::: en
 Choose a small, finishable goal: recognising sections in a short piece, playing a melody, or writing eight bars in software. Different goals call for different knowledge and practice.

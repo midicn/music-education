@@ -52,6 +52,9 @@ source_level: B
 </form>
 
 第三题不改变推荐结果，只提醒你按自己的排期读：每周一小时的清单，不要照抄每周十小时的。
+
+站内对照：[学习路径](../paths/index/)、[拆歌实验室](../labs/index/)、[课程总目录](../course/course-index/)。
+
 :::
 
 ::: en

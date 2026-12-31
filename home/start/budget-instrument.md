@@ -67,7 +67,13 @@ source_level: B
 - [第 24 课 · 木管铜管](../../course/course-l24-winds/)
 - [第 25 课 · 打击乐](../../course/course-l25-percussion/)
 
+## 一页执行清单
 
+- 先列出必须满足的三项条件（音域、音量、携带或录音需求），再看型号。
+- 到店或借琴试奏时带上熟悉的曲目与节拍器，重点检查手感、音准稳定性和维修成本。
+- 二手交易保留聊天记录、序列号与验货凭证；涉及保修时先确认是否可转移。
+
+把预算分成乐器、必要配件与后续维护三份，避免把全部预算压在一件需要昂贵维修的设备上。
 
 ::: en
 Budget for the conditions needed to practise, not just the instrument's sticker price. List what you already have, what must be added and the recurring costs before comparing purchase, rental or borrowing.

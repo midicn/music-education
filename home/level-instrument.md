@@ -55,6 +55,15 @@ source_level: B
 ## 预计课时与课程入口
 
 大约 6–8 周，每周 3–4 小时。先过[课程总目录](../course/course-index/)第 1–6 课补读谱，再用第 7–13 课把曲目里的和弦、调性与听辨接上；选琴问题查[按目标选乐器](../start/goal-instrument/)。
+
+## 常见误区
+
+一是把“会弹一首曲子”当成已经掌握乐器：曲目能背下来，只说明某条动作链暂时跑通，换调、换速度或换一段陌生旋律时仍可能卡住。二是把练习时间当成进度：半小时全在重复已经熟练的段落，往往不如十分钟集中处理两个难点。三是忽略听觉反馈：不录音、不对照节拍器，就容易把紧张、拖拍或音量不稳听成“感觉不错”。
+
+更可靠的判断来自可复现的小测：隔天再奏同一段、换一个起点进入、把速度降一档再升回来、录下来与参考对照。能稳定复现，才算真正进入下一步。
+
+每次进入新阶段前，不妨用同一段陌生谱例做一次小测：能否在慢速下稳定读谱、打拍并奏完，再逐步提速；把结果写进练习记录，比凭“今天手感不错”更能判断下一步该加什么。
+
 :::
 
 ::: en
@@ -91,4 +100,9 @@ Secondary dominants and augmented sixths, orchestration, mixing and mastering, A
 ## Estimated time and course entry
 
 About 6–8 weeks at 3–4 hours a week. Use lessons 1–6 in the [course catalogue](../course/course-index/) for reading, then lessons 7–13 to connect chords, key and ear training; for choosing an instrument see [goal: instrument](../start/goal-instrument/).
+
+## Common misconceptions
+
+First, being able to play one piece is not the same as having mastered the instrument: a memorised routine can still fail under a new key, tempo or unfamiliar melody. Second, practice time is not progress: half an hour repeating a fluent passage is usually worth less than ten focused minutes on two hard spots. Third, ignoring listening feedback hides tension, dragging and uneven tone; a small reproducible test — return the next day, start from a different point, drop and restore tempo, or record against a reference — is a more reliable gate.
+
 :::

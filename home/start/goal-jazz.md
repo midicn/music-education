@@ -68,7 +68,13 @@ source_level: B
 - [第 18 课 · 二十世纪至今](../../course/course-l18-modern/)
 - [第 20 课 · 听赏方法](../../course/course-l20-listening/)
 
+## 一页执行清单
 
+- 先选一首标准曲的主旋律与和声框架，不急着背复杂即兴句。
+- 每周固定练习一个调式的音阶与对应和弦，录下并标出脱离拍点的位置。
+- 用慢速伴奏轨或节拍器检验四拍感，再把学到的句式移到另一个调上验证。
+
+爵士学习依赖听与奏的循环：听录音记结构、在乐器上验证、再回到录音比较差异，三者缺一不可。
 
 ::: en
 Begin with a recording that has a recognisable theme and a manageable ensemble. Follow melody, bass and drums separately, then listen to the group again. One part at a time is easier to describe than every chord at once.

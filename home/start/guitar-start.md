@@ -67,7 +67,13 @@ source_level: B
 - [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
 - [第 22 课 · 弦乐](../../course/course-l22-strings/)
 
+## 一页执行清单
 
+- 先确认琴颈手感、弦距与音准，再开始按弦练习，避免用错误姿势硬扛疼痛。
+- 每天只练一个和弦转换或一个节奏型，录音检查是否有闷音与抢拍。
+- 两周后用一段简单弹唱或分解和弦检验成果，并记下下一步要解决的转换。
+
+初学吉他最常见的瓶颈是左手紧张与节奏不稳；慢练时保持放松、用节拍器分段，比一次练很久更有效。
 
 ::: en
 Choose the sound you want to play, then check size, setup and intonation. Steel-string acoustic, classical and electric guitars all support systematic study; none is inherently the only serious starting point.

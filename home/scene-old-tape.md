@@ -56,7 +56,11 @@ source_level: B
 - [第 30 课 · 混音概念](../course/course-l30-mixing/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
 
+## 交付前自检
 
+- 是否先检查磁带或旧载体的霉变、折断与设备磁头状态，再上机播放？
+- 是否以最高可行采样率与安全电平备份原始转录，并保留未处理副本？
+- 是否记录降噪、均衡与修复步骤，方便区分原始声音和处理结果？
 
 ::: en
 Hiss, wow and dropouts on an old tape are physical facts, not software bugs. **The harder you clean, the more of the original you lose**, so the skill here is knowing where to stop.

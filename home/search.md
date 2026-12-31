@@ -48,6 +48,9 @@ source_level: B
 - 换更短的关键词，或换成英文别名（如 `counterpoint`）。
 - 词典站按术语组织，概念类问题优先在那里找。
 - 工具与模型档案在「音频与音乐制作」和「AI 做音乐」两站。
+
+站内对照：[学习路径](../paths/index/)、[拆歌实验室](../labs/index/)、[AI 音乐工坊(https://ai.midicn.com/studio/)。
+
 :::
 
 ::: en

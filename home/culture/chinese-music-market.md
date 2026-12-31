@@ -64,6 +64,9 @@ source_level: B
 - 五声背后的乐学体系：[[concept:chinese-pentatonic|中国五声调式]]。
 - 中国的乐器与声音：[[instrument:guqin|古琴]]。
 - 当代语境下的中国音乐：[[period:contemporary|当代]]。
+
+把视线从平台榜单移回现场与地方电台，也能看到另一条市场脉络：票房、音乐节、乐器培训与地方演出共同支撑着长尾创作者。
+
 :::
 
 ::: en

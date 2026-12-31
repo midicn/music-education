@@ -54,6 +54,17 @@ source_level: B
 
 - [[concept:timbre|音色]]
 - [现场扩声](../live-sound/)
+
+## 现场听辨的三个问题
+
+听一场音乐会时，可以只选三个可复核的问题：后排能否听清弦乐弱奏时的弓擦细节，铜管强奏时低频是否糊成一片，以及舞台后方与观众席中区的混响感是否一致。把座位、编制和曲目记下来，比凭“金厅”“音乐厅”的形容词判断更可靠。
+
+厅堂的混响时间会随频率、满座率和舞台布置变化；同一厅堂在空场、满场与扩声演出时也可能呈现不同的声音。把建筑名称当成音质保证，或把录音里的空间感直接归给音乐厅，都会越过证据能支持的范围。
+
+在同一厅堂里比较不同座位时，还要把演出编制、观众人数与扩声开关一起记录，才能把座位差异与节目差异分开；若只交换了座位而其他条件不同，听到的变化不能全部归给厅堂。
+
+记录时把空场与满座、扩声开关和测量位置写在同一张表上，才能区分厅堂本身与使用状态带来的变化，也能为下一次选座和演出安排留下可复核的依据。
+
 :::
 
 ::: en
@@ -77,4 +88,9 @@ A MIDI synthesizer does not contain the original hall's impulse response and can
 
 - [[concept:timbre|Timbre]]
 - [Live sound reinforcement](../live-sound/)
+
+## Three questions for listening in the hall
+
+Pick only three checkable questions: whether back-row listeners can hear bow detail in soft strings, whether brass tuttis turn the low end to mud, and whether reverberation feels consistent between the rear stalls and the centre. Write down seat, ensemble and programme; recording the seat, occupancy, amplification state and measurement position in one table separates the hall itself from how it is being used.
+
 :::

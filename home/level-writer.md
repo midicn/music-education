@@ -55,6 +55,15 @@ source_level: B
 ## 预计课时与课程入口
 
 大约 8–10 周，每周 4–6 小时。读[课程总目录](../course/course-index/)第 7–13 课（和声、曲式、织体、听辨）与第 28–32 课（录音、DAW、混音、AI、毕业项目），并配合[修复、混音与交付](../path-finish/)。
+
+## 常见误区
+
+一是把“有灵感”当成唯一开工条件：真正可交付的写作往往依赖固定的采集、草稿与修改流程，灵感只是在流程中更快出现。二是只写不验证：旋律是否适合人声、歌词重音是否落在强拍、段落是否给编曲留出空间，都需要用唱、弹或简单小样核对。三是把修改当成失败：来自合作者或听众的具体反馈，是定位问题的材料；没有反馈时，也要给自己设定可检查的验收标准。
+
+写作者最值得积累的资产不是零散片段，而是可复用的提示词、结构模板、合作者名单和作品档案。
+
+若条件允许，把每周的草稿用固定格式归档：一句核心动机、一段歌词或主题、一个参考录音与下一步修改；几周后回看，就能分辨哪些方法真正提高了完成度。
+
 :::
 
 ::: en
@@ -91,4 +100,9 @@ The mastering chain and multiband compression, film scoring workflow, AI licensi
 ## Estimated time and course entry
 
 About 8–10 weeks at 4–6 hours a week. Take lessons 7–13 in the [course catalogue](../course/course-index/) (harmony, form, texture, ear training) plus lessons 28–32 (recording, DAW, mixing, AI, capstone), together with [repair, mix and deliver](../path-finish/).
+
+## Common misconceptions
+
+First, waiting for inspiration is not a delivery process: reliable writing depends on regular capture, drafting and revision, with inspiration arriving faster inside that routine. Second, writing without testing fails: sing or play the melody to check vocal range, lyric stress and space for arrangement. Third, revision is not failure: specific feedback locates problems, and when none arrives you still need checkable acceptance criteria. Archive each week's draft with one core motif, one lyric or theme, one reference and the next edit.
+
 :::

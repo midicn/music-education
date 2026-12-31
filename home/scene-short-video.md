@@ -57,7 +57,11 @@ source_level: B
 - [第 30 课 · 混音概念](../course/course-l30-mixing/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
 
+## 交付前自检
 
+- 是否把音乐重音与画面切点对齐，并检查竖屏安全区内没有关键信息？
+- 是否确认平台曲库授权与商用范围，避免误用仅限个人使用的音乐？
+- 是否在手机外放与耳机下各看一遍，检查人声对白是否被配乐盖住？
 
 ::: en
 Short video gives music no time to set up. One thumb movement and your intro is gone.

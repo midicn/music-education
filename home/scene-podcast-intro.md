@@ -57,7 +57,11 @@ source_level: B
 - [第 30 课 · 混音概念](../course/course-l30-mixing/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
 
+## 交付前自检
 
+- 是否先写好 15–30 秒口播稿并在计时下试读，删掉不必要的从句？
+- 是否统一人声响度与片头音乐电平，避免音乐盖过第一句话？
+- 是否导出适合平台的响度与格式，并检查手机扬声器回放？
 
 ::: en
 An intro is heard dozens of times, so the question is not "is it good" but "is it tolerable on the fiftieth listen".

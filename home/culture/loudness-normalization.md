@@ -57,6 +57,17 @@ MIDI 记录音符、力度和控制事件，不是原演出录音。本站的 MI
 
 - [[concept:dynamics|力度与动态]]
 - [话筒与录音入口](../microphone-basics/)
+
+## 一个可复核的对照步骤
+
+先在原始文件上测一次节目响度与真峰值，再分别用两种归一设置导出副本；播放在同一设备、同一音量档，交替听弱段、鼓点与高潮。若某份副本听起来更“有力”，先检查它是否只是整体更响，再判断动态与音色是否真的改变。
+
+对创作者来说，更稳妥的做法是保留一版动态完整、峰值合规的母带，再按目标平台另行导出；不要把流媒体自动归一造成的音量下降，当成母带压缩不足或过度的证据。
+
+节目响度按整段或规定时间窗积分，短暂峰值不会单独决定它；因此看表时要同时核对时间范围与是否启用真峰值门限。若两份文件的测量条件不同，先统一工具与窗口，再比较数值；把“某平台显示更响”直接等同于音质更好，也忽略了编码与回放链路的影响。
+
+测量前还要确认文件的声道数、采样率与是否经过有损编码；不同条件会让读数出现偏差，先统一口径再下结论。
+
 :::
 
 ::: en
@@ -80,4 +91,9 @@ MIDI events are not the original audio recording. This site's MIDI playback cann
 
 - [[concept:dynamics|Dynamics]]
 - [Microphone basics](../microphone-basics/)
+
+## A reproducible comparison procedure
+
+Measure programme loudness and true peak on the original first, then export copies under two normalisation settings and alternate between quiet passages, drum hits and climaxes at the same playback level. Programme loudness integrates over a whole programme or a specified window, so short peaks do not decide it alone: check the time window and whether a true-peak gate is active. Confirm channel count, sample rate and lossy encoding before comparing readings.
+
 :::

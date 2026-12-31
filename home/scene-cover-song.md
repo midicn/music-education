@@ -56,7 +56,13 @@ source_level: B
 - [第 30 课 · 混音概念](../course/course-l30-mixing/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
 
+## 交付前自检
 
+- 是否确认原曲的著作权、录音版权与平台翻唱授权要求？
+- 是否给原唱与编曲来源留下署名和链接，并按平台规则标注？
+- 是否检查人声音高、节奏与伴奏速度，避免只凭单声道手机外放判断？
+
+发布前还要确认平台翻唱规则与版权归属，避免因署名或授权不全而被下架。
 
 ::: en
 A cover is not a re-recording of the original. **You are delivering your version**, and legally you must separate two things: the song belongs to someone else, this recording belongs to you.

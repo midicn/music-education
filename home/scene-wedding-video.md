@@ -57,7 +57,11 @@ source_level: B
 - [第 30 课 · 混音概念](../course/course-l30-mixing/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
 
+## 交付前自检
 
+- 是否确认仪式音乐与现场扩声的衔接，避免视频配乐与现场情绪冲突？
+- 是否按时间轴标出关键画面与音乐重音，预留片头片尾与字幕空间？
+- 是否核对现场录音授权与肖像使用同意，并准备无损备份？
 
 ::: en
 In a wedding film, a score that steals the scene ruins half the edit. This path goes picture first, music second, voices last.

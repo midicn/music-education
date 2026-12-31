@@ -55,6 +55,17 @@ source_level: B
 ## 预计课时与课程入口
 
 大约 3–4 周，每周 2–3 小时。从[课程总目录](../course/course-index/)的前 6 课（声音、五线谱、节奏、音阶、简谱、读谱）开始，配合[新手入门](../start/)按自己的处境选读。
+
+## 常见误区
+
+一是先买设备再找方向：器材不能替代稳定的练习安排，初学阶段用现有乐器或借来的琴先验证兴趣，通常更划算。二是把术语表从头背起：离开声音去记概念，很容易变成字面记忆；先听、再查、再用一句话复述，效果更稳。三是拿别人的进度当标尺：每个人的起点、可支配时间和目标不同，按周记录自己的可完成动作，比追赶教程进度更有用。
+
+如果暂时听不出差别，不必急着报读更高级的课程；把一段短音频反复听、写下具体听到的内容，再对照讲解，通常会比继续增加新名词更快突破。
+
+对初学者来说，能坚持两周的短练习表比宏大的年度计划更有用：把听、奏、读谱各安排一小段，并在一周结束时用同一段材料回测，确认自己确实能独立完成。
+
+按周回看这份记录，就能看见自己真正卡住的位置。
+
 :::
 
 ::: en
@@ -91,4 +102,9 @@ Harmony and voice leading, orchestration, mixing and mastering, AI tool selectio
 ## Estimated time and course entry
 
 About 3–4 weeks at 2–3 hours a week. Start with lessons 1–6 in the [course catalogue](../course/course-index/) (sound, staff, rhythm, scales, jianpu, sight-reading), alongside the [beginner guides](../start/).
+
+## Common misconceptions
+
+First, buying gear before finding a direction rarely works; validate interest with what you already have or can borrow. Second, memorising a glossary from the first page disconnects words from sound: listen first, look it up, then restate it in one sentence. Third, other learners' pace is not your yardstick; record weekly actions you can complete. A short practice sheet you can sustain for two weeks beats an ambitious annual plan — test it at week's end on the same material.
+
 :::

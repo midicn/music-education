@@ -58,7 +58,11 @@ source_level: B
 - [第 25 课 · 打击乐](../course/course-l25-percussion/)
 - [第 26 课 · 民族乐器](../course/course-l26-folk/)
 
+## 交付前自检
 
+- 是否先确认预算、使用场所和维修成本，再决定买新琴还是借琴试学？
+- 是否在店里或向琴主试奏，检查音准、手感与各音区是否均匀？
+- 是否把配件、教材与调音工具计入预算，并保留购买凭证？
 
 ::: en
 The biggest waste in choosing a child's instrument is not overspending — it is **buying something the child will not touch**. No deliverable here, just one decision.
