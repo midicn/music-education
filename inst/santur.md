@@ -32,8 +32,11 @@ sources:
   - 「低音组用铜或青铜缠弦，中高音组用钢弦」「用两根轻木槌 mezrab 敲击，槌头可覆毡或棉」依通行资料
   - 定音以 C 与 G 为基准、可移动的桥用于取得波斯古典音乐的四分之一音，依通行演奏传统
   - ⚠️ 库内没有可确认为桑图尔的曲目 —— 本条给出的是**同族（板箱弦乐器）**曲目，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Santur · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -180,6 +183,9 @@ Habib Hasan Touma 认为巴比伦石刻上那件横放、用棍敲的弦乐器�
 
 HS 分类：弦鸣（Chordophone）· 击弦 · 板箱共鸣，无颈无指板 · 八音：不适用，周代八音是中国乐器的体系，桑图尔不在其中。
 
+## 相关条目
+
+进一步对照：[[concept:interval]]、[[concept:scale]]、[[concept:register]]、[[concept:timbre]]、[[concept:harmonic-series]]、[[instrument:cimbalom]]、[[instrument:classical-guitar]]、[[instrument:harp]]。
 :::
 
 ::: en
@@ -325,4 +331,7 @@ Habib Hasan Touma argued that the instrument on Babylonian reliefs, held flat an
 
 HS class: Chordophone · struck · box resonator, no neck or fingerboard · Bayin: not applicable, the eight categories are a Chinese system.
 
+## Related entries
+
+See also: [[concept:interval]], [[concept:scale]], [[concept:register]], [[concept:timbre]], [[concept:harmonic-series]], [[instrument:cimbalom]], [[instrument:classical-guitar]], [[instrument:harp]].
 :::

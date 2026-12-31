@@ -16,8 +16,11 @@ links:
   - "[[glossary:meter]]"
 sources:
   - alla breve 的历史用法与拍号含义，参 The New Grove Dictionary of Music and Musicians, "Alla breve"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Alla%20Breve · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 历史上它和文艺复兴、巴洛克复调的联系很深：合唱团按 breve 打拍，音乐因此获得更宽的气息。**同一个 4/4 写成 alla breve，听感会更「大」**，因为重音从四拍缩成两拍。
 
 常见误解：把 alla breve 只当成速度术语。它首先规定拍的单位，速度加快只是常见结果。
+
+## 相关条目
+
+进一步对照：[[glossary:cut-time]]、[[glossary:common-time]]、[[glossary:meter]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Historically it is tied to Renaissance and Baroque polyphony, where choirs beat the breve and the music gained a broader breath. **The same 4/4 written alla breve feels "larger"**, because the accents shrink from four beats to two.
 
 A common mistake is to treat alla breve as only a tempo term. It first fixes the beat unit; a quicker pace is merely a frequent consequence.
+
+## Related entries
+
+See also: [[glossary:cut-time]], [[glossary:common-time]], [[glossary:meter]].
 :::

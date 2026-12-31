@@ -16,8 +16,11 @@ links:
   - "[[glossary:thirteenth-chord]]"
 sources:
   - 延伸和弦的叠置与省略实践，参 The New Grove Dictionary of Music and Musicians, "Chord"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Extended%20Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 实际演奏很少把音弹满。低音区容易浑浊，五音甚至根音常被省略，九音以上的色彩音却要保留；省略不等于不存在，耳朵仍按完整叠置来听。
 
 它和加音和弦的分界在七音：延伸和弦默认包含七音，加音和弦则跳过七音，把九音或六音直接贴在三和弦上。判断时先看七音在不在，而不是只看有没有九音。
+
+## 相关条目
+
+进一步对照：[[glossary:seventh-chord]]、[[glossary:ninth-chord]]、[[glossary:thirteenth-chord]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ An extended chord keeps stacking thirds above a seventh chord, adding a ninth, e
 Players rarely sound every note. The low register turns muddy, so the fifth and even the root are often dropped while the upper colour notes remain. Omission does not erase them; the ear still hears a full stack.
 
 The line between extended and added-tone chords is the seventh. An extension normally includes it; an added tone skips it and places a ninth or sixth directly on a triad. Listen for the seventh, not merely for a ninth.
+
+## Related entries
+
+See also: [[glossary:seventh-chord]], [[glossary:ninth-chord]], [[glossary:thirteenth-chord]].
 :::

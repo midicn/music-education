@@ -23,8 +23,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Oratorio".
   - Richard Taruskin, The Oxford History of Western Music, vol. 2.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Oratorio · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -57,6 +60,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《清唱剧》时间坐标落在[[period:baroque]]、[[period:romantic]]；延伸对照围绕[[glossary:oratorio]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（pdmx-000172、pdmx-002807、mutopia-000998、pdmx-001324）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《清唱剧》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：不布景的宗教戏剧，合唱与独唱在音乐厅里讲圣经故事。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+把《清唱剧》放回[[period:baroque|巴洛克音乐]]：通奏低音、大小调与戏剧性表达，如何催生歌剧、协奏曲与赋格。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+时间坐标先摆正：[[period:romantic|浪漫主义]]——1820–1900：个性、钢琴与艺术歌曲把音乐推向表达。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
+
+术语层面要分清[[glossary:oratorio|清唱剧]]：有叙事、无舞台的大型声乐戏剧，合唱地位突出。回到《清唱剧》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+[[instrument:voice|人声]]提供了一条可核对的音色坐标——肺提供气流，声带产生有声音源，声道塑造元音与音色。拿这条描述去听《清唱剧》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Oratorio"”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+读《清唱剧》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -90,5 +113,23 @@ Oratorio is not religious opera, since it usually has no scenery, costume or act
 
 For Oratorio, its time coordinate is [[period:baroque]], [[period:romantic]]; further reading centres on [[glossary:oratorio]]; timbre references include [[instrument:voice]]. The 4 catalogue references (pdmx-000172, pdmx-002807, mutopia-000998, pdmx-001324) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Oratorio can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: Sacred drama without staging, where chorus and soloists tell the story in concert. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:baroque|Baroque Music]] — Basso continuo, major-minor tonality and dramatic expression gave birth to opera, the concerto and the fugue. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+Set the time coordinate first: [[period:romantic|Romantic]] — 1820–1900: individuality, piano literature and the art song pushed music toward personal expression. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+At the level of terms, keep [[glossary:oratorio|Oratorio]] distinct: A large vocal drama with narrative but no staging, in which the chorus carries unusual weight. Find one concrete occurrence in Oratorio, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+To hear the instrumental colour of Oratorio concretely, compare [[instrument:voice|The human voice]]: Airflow powers vocal-fold vibration, while the vocal tract shapes vowels and timbre. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+Returning to Oratorio, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

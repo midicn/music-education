@@ -24,8 +24,11 @@ instances:
 sources:
   - 延伸和弦 = 在七和弦上继续叠三度（九、十一、十三度），属和声学通则
   - 高叠和弦常在排列中省略五音（有时省略其他音）以避免音程冲突，为通行和声学表述
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ninth%2C%20Eleventh%20and%20Thirteenth%20Chords · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

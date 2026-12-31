@@ -16,8 +16,11 @@ links:
   - "[[glossary:stereo-technique]]"
 sources:
   - 指向性与离轴响应，参 Huber & Runstein, Modern Recording Techniques 与 Bartlett, Practical Recording Techniques
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Polar%20Pattern · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 指向性随频率变化，厂商标称的图形通常是若干频率的叠加。离轴声音往往先失去高频，所以合唱、鼓组与立体声摆位中，角度会改变音色而不只是音量。心形与 8 字形在近距离还有近场效应，低频随距离增加而衰减。
 
 常见误解是把指向性当成一个固定数值。实际拾音要同时看频率、距离与房间反射，单看背面的抑制数字容易误判。
+
+## 相关条目
+
+进一步对照：[[glossary:microphone]]、[[glossary:condenser-microphone]]、[[glossary:stereo-technique]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ A **polar pattern** describes how sensitive a microphone is to sound arriving fr
 The pattern changes with frequency, and the published drawing usually overlays several frequencies. Off-axis sound often loses high frequencies first, so angle alters timbre, not just level, in choirs, drum setups and stereo placement. Cardioid and figure-8 also show proximity effect, boosting low end as the source moves closer.
 
 The usual mistake is reading a pattern as one fixed number. Real capture depends on frequency, distance and room reflections; a single rear-rejection figure can mislead.
+
+## Related entries
+
+See also: [[glossary:microphone]], [[glossary:condenser-microphone]], [[glossary:stereo-technique]].
 :::

@@ -25,8 +25,11 @@ instances:
 sources:
   - 音阶为"按一定音程结构排列的音高集合"，属乐理通则
   - 音阶可由 12 个半音中择取若干音构成、并可移调，为通行表述
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Scale · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

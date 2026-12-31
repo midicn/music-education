@@ -21,8 +21,11 @@ instances:
 sources:
   - 练习研究常见结论的通识性转述；不引用具体研究编号与统计数字，读者若需结论出处请查原始文献
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=What%20Practice%20Research%20Actually%20Says · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

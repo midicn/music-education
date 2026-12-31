@@ -43,8 +43,11 @@ sources:
  - **名称消歧**：汉文资料中「手鼓」一词所指并不总是一致 —— 本站[[instrument:tambourine|铃鼓]]条目已将「手鼓」标为误称；维吾尔族另有一种装小钹的小型手鼓（资料称「纳格曼达卜」，意为「歌唱用的手鼓」，与西洋铃鼓形制相近）；本页写的是最典型的一件：无钹 · 无柄 · 框内挂铁环的维吾尔达卜依通行乐器资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · **HS 归类**：单面框鼓在 Hornbostel–Sachs 修订版中为 **211.31（无柄框鼓）→ 211.311（单面框鼓）**，该格所举示例正是铃鼓 —— 达卜为单面框鼓，与铃鼓同格依 Hornbostel–Sachs 分类修订版（MIMO 版本）
  - 「达卜属于八音中的革」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Hand%20drum%20%28dap%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -162,6 +165,9 @@ updated: 2026-12-18
 
 HS 分类：膜鸣（Membranophone）· 单面框鼓（211.311）· 敲击 · 无固定音高 · 八音：革，以兽皮蒙面。
 
+## 相关条目
+
+进一步对照：[[concept:timbre]]、[[concept:rhythm]]、[[concept:articulation]]、[[instrument:tambourine]]、[[instrument:bangu]]、[[instrument:daluo]]、[[instrument:tonggu]]、[[instrument:xiangjiagu]]。
 :::
 
 ::: en
@@ -279,4 +285,7 @@ Dunhuang's Northern Wei murals already show it; it enters China with Western-Reg
 
 HS class: Membranophone · single-skin frame drum (211.311) · struck · no definite pitch · Bayin: leather, a hide drumhead.
 
+## Related entries
+
+See also: [[concept:timbre]], [[concept:rhythm]], [[concept:articulation]], [[instrument:tambourine]], [[instrument:bangu]], [[instrument:daluo]], [[instrument:tonggu]], [[instrument:xiangjiagu]].
 :::

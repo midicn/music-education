@@ -30,8 +30,11 @@ sources:
   - 「16 世纪末起源于法国，用于教堂音乐的低音声部」依乐器史
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「蛇形号是唇鸣驱动 + 指孔取音的混合体 —— 驱动方式属铜管，取音方式属木管」依 Hornbostel–Sachs 分类
   - ⚠️ 库内标题可确认为蛇形号的曲目极少 —— 本条另给两条作时代与编制对照，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Serpent · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

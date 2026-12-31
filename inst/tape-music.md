@@ -35,8 +35,11 @@ sources:
  - **Mellotron 的预言** —— 「**1948-04-23，他设想可以造一种乐器：通过一组预录事件提供管弦乐器的声音——Mellotron 最终实现了这个预言**」（ **采样器的祖先在 1948 年就被「预告」了**；与 hammond-organ/ondes-martenot 同期）
  - **发明人的晚年自白（其他条目少见的自我否定）** —— 「**『遗憾的是，我用了四十年才得出结论：Do-Re-Mi 之外没有路。我自认为是北方挣扎求路的探险者，但我没有找到路。没有路。路在我们身后。』**——Pierre Schaeffer，1995 年去世」→ ** pioneers 的最后一句常常不是总结成就，而是承认边界**（对照 he 音轮风琴创始人 Laurens Hammond 的「形状在发明之初就找到了」——两种截然相反的晚年）
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「磁带机与磁带音乐属**电鸣**（Electrophone · 声音以电-磁方式存储与还原；HS 将媒体播放类归入 electrophone/media）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tape%20music%20machines · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -125,6 +128,9 @@ updated: 2026-12-18
 
 1995 年，Schaeffer 去世前承认，他用了四十年才明白 Do-Re-Mi 之外没有路。他没找到的那条路，后来被采样器和嘻哈走成了大街。
 
+## 相关条目
+
+进一步对照：[[instrument:theremin]]、[[instrument:hammond-organ]]、[[instrument:ondes-martenot]]、[[instrument:electric-guitar]]、[[concept:timbre]]、[[concept:articulation]]。
 :::
 
 ::: en
@@ -212,4 +218,8 @@ Paris worked with recorded sound; Cologne worked with signals from oscillators. 
 ```
 
 In 1995, shortly before his death, Schaeffer admitted it had taken him forty years to conclude that there was no road beyond Do-Re-Mi. The road he could not find was later walked into a highway by samplers and hip-hop.
+
+## Related entries
+
+See also: [[instrument:theremin]], [[instrument:hammond-organ]], [[instrument:ondes-martenot]], [[instrument:electric-guitar]], [[concept:timbre]], [[concept:articulation]].
 :::

@@ -33,8 +33,11 @@ sources:
   - 「音域 C4–D7」依通行配器资料（标准音域 C4–C7，高音可延伸至 D7，低音加键可下探至 B3）
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「长笛属气鸣乐器、不发声体不是簧片而是被吹口边缘切开的气流」依 Hornbostel–Sachs 分类
   - ⚠️ 库内标题可确认为长笛的曲目有 105 条 —— 本条取其中许可最宽、文献地位最具代表性者
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Flute · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

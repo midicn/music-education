@@ -38,8 +38,11 @@ sources:
   - 「早期琴杆短 · 琴筒小，蒙蟒皮或蛇皮，张丝弦，**用软弓拉奏**（称软弓胡琴）；19 世纪后出现硬弓；20 世纪上半叶形成今日形制；20 世纪 50 年代开始使用钢丝弦」依通行资料
   - 「20 世纪五六十年代以前，京剧界一直沿用『胡琴』的称呼，此后**为区别于其他剧种**才正式称『京胡』」依通行资料
   - 「京胡属于八音中的**丝**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Jinghu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -148,6 +151,9 @@ updated: 2026-12-18
 | **所属族** | 中国 · 拉弦（胡琴族 · 京剧主奏） |
 | **八音** | **丝** —— 传统以蚕丝为弦（20 世纪 50 年代起用钢丝弦，归属沿用传统说法） |
 
+## 相关条目
+
+进一步对照：[[concept:timbre]]、[[concept:register]]、[[concept:articulation]]、[[instrument:erhu]]、[[instrument:banhu]]、[[instrument:sanxian]]、[[instrument:ruan]]、[[instrument:guqin]]、[[instrument:pipa]]。
 :::
 
 ::: en
@@ -255,4 +261,8 @@ Its accompanying craft shows best in **playing high under a low phrase and low u
 | Sub-type | bamboo (neck and body both) · tiny body (about 11.4 cm long, rear opening about 4.3 cm) · snakeskin on the front · open at the back · tuned in fifths · hair threaded between the strings |
 | **Family** | Chinese · bowed (huqin family, Peking-opera lead) |
 | **Bayin** | **silk (丝)** — silk strings traditionally (steel since the 1950s; the name is retained) |
+
+## Related entries
+
+See also: [[concept:timbre]], [[concept:register]], [[concept:articulation]], [[instrument:erhu]], [[instrument:banhu]], [[instrument:sanxian]], [[instrument:ruan]], [[instrument:guqin]], [[instrument:pipa]].
 :::

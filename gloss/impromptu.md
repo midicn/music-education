@@ -16,8 +16,11 @@ links:
   - "[[glossary:etude]]"
 sources:
   - 即兴曲在舒伯特、肖邦与福雷手中的形态，参 The New Grove Dictionary of Music and Musicians, "Impromptu"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Impromptu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它常用三部性或自由连缀的结构，中段转入对比调，再回到开头的乐思；肖邦《幻想即兴曲》则以快速流动的伴奏托住一条宽广的旋律。
 
 听即兴曲，留意「自由」怎样被组织起来：伴奏音型往往从头保持一个动作，旋律在其上呼吸、加速、收束。**即兴是语气，不是结构上的放任。**
+
+## 相关条目
+
+进一步对照：[[glossary:fantasia]]、[[glossary:character-piece]]、[[glossary:etude]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It often uses ternary or freely joined sections, the middle moving to a contrasting key before the opening idea returns; Chopin's Fantaisie-Impromptu sets a broad melody over rapid, flowing accompaniment.
 
 Listen for how the freedom is organised: the accompaniment usually keeps one motion throughout while the melody breathes, quickens and closes above it. **Improvisation is a tone of voice, not a licence to abandon form.**
+
+## Related entries
+
+See also: [[glossary:fantasia]], [[glossary:character-piece]], [[glossary:etude]].
 :::

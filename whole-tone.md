@@ -25,6 +25,10 @@ sources:
   - 全音音阶由六个全音构成、八度被等分为六份，属乐理通则
   - 全音音阶在印象派（尤其德彪西）中的使用，为音乐史通行记载
 updated: 2026-11-02
+reviewed_on: 2026-11-02
+next_review: 2027-05-01
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -90,6 +94,10 @@ updated: 2026-11-02
 - 「它可以当普通音阶用」 → 它缺少调性所需的不等距结构，因此难以承载属—主关系，通常作色彩用。
 - 「它是德彪西发明的」 → 更早已有理论记载与零星使用；德彪西使其成为标志性语汇。
 - 「没有半音就意味着协和」 → 恰恰相反。全音音阶里的增四度关系随处可见，张力反而持续存在。
+
+## 相关条目
+
+进一步对照：[[concept:scale]]、[[concept:octatonic]]、[[concept:consonance]]、[[concept:perfect-interval]]。
 :::
 
 ::: en
@@ -155,4 +163,8 @@ First hear the six equal ascending steps; then repeat them over a sustained C an
 - "It can serve as an ordinary scale." It lacks the unequal structure tonality needs, so dominant-to-tonic relations are hard to build; it is usually a colouring device.
 - "Debussy invented it." Earlier theory and scattered use exist; Debussy made it a signature vocabulary.
 - "No semitones means no tension." The opposite: tritone relationships are everywhere in it, so tension is constant.
+
+## Related entries
+
+See also: [[concept:scale]], [[concept:octatonic]], [[concept:consonance]], [[concept:perfect-interval]].
 :::

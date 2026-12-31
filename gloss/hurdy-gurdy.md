@@ -17,8 +17,11 @@ links:
   - "[[instrument:accordion]]"
 sources:
   - 各语种乐器名与手摇琴的构造，参 The New Grove Dictionary of Music and Musicians, "Hurdy-gurdy"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Hurdy-gurdy · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

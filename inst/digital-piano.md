@@ -33,8 +33,11 @@ sources:
   - https://www.yamaha.com/en/musical_instrument_guide/ · **hybrid 钢琴与静音钢琴（两条反向的路）** —— 「**hybrid pianos：blending the physical mechanisms of acoustic pianos with advanced sound sampling——Kawai 旗舰 hybrid 高达 $55,000**」；「**Silent pianos：真钢的击弦机 + 静音练习（hammer bar 止住琴槌不击弦 + 耳机）**」；「**Yamaha Disklavier / Bösendorfer CEUS：用电磁螺线管与 MIDI 取代机械纸卷的自动钢琴**」→ **一条路是「电子的往真做」，另一条是「真的往电子加」——两条路在中间相遇**
   - **中国节点（2001）** —— 「**2001 年高校扩招，电钢琴进入专业音乐教室，推动教学普及**」；「**2015 年前后智能电钢爆发，适配网课、集体课、家庭练琴**」——**数码钢琴的「教学普及」在中国有明确的时间节点**
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「数字钢琴属**电鸣**（Electrophone · PCM 采样回放 + 共鸣建模）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20digital%20piano · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -116,6 +119,9 @@ Fender Rhodes 用音叉，温暖、边缘发糊，爵士融合与 R&B 的键盘�
 
 2001 年之后，电钢琴成批进了高校音乐教室；2015 年前后，能连网课的智能电钢进了家庭。一台不用调音的钢琴，先改变教室，再改变客厅。
 
+## 相关条目
+
+进一步对照：[[instrument:dx7-fm]]、[[instrument:piano]]、[[instrument:hammond-organ]]、[[instrument:samplers]]、[[concept:timbre]]、[[concept:pitch]]。
 :::
 
 ::: en
@@ -196,4 +202,8 @@ Three lines then advanced together: sound went from one sample to many velocity 
 One road makes the electronic real: a hybrid piano puts an actual hammer action inside a digital instrument, and Kawai's flagship sells for fifty-five thousand dollars. The other adds electronics to the real: a silent piano keeps the acoustic action and stops the hammers with a bar, so you practise on headphones. They meet in the middle — acoustic touch, electronic quiet.
 
 After 2001, electric pianos arrived in Chinese music classrooms; around 2015, smart pianos that connect to online lessons reached homes. A piano that never needs tuning changed the classroom first, then the living room.
+
+## Related entries
+
+See also: [[instrument:dx7-fm]], [[instrument:piano]], [[instrument:hammond-organ]], [[instrument:samplers]], [[concept:timbre]], [[concept:pitch]].
 :::

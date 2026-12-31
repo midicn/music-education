@@ -22,8 +22,11 @@ instances:
 sources:
   - https://www.oxfordmusiconline.com/grovemusic · 太鼓的类属、nagado-daiko 与 shime-daiko 的皮钉与绳调、能乐与歌舞伎用法，参 Wikipedia "Taiko" 与 Grove "Taiko"；天岩户神话在正文标明为神话
   - https://www.oxfordmusiconline.com/grovemusic · 组太鼓与 Daihachi Oguchi、鬼太鼓座、鼓童的沿革，参 Grove "Taiko" 与团体公开资料；曲库无太鼓录音，实例取 C1 日本旋律作参照
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20taiko · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

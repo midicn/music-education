@@ -38,8 +38,11 @@ sources:
   - **《考工记》**：「**凫氏为钟**，两栾谓之铣，铣间谓之于，于上谓之鼓，鼓上谓之钲，钲上谓之舞，舞上谓之甬，甬上谓之衡……于上之攠谓之隧」（钟的各部名称）；「**薄厚之所震动，清浊之所由出**」；「钟已厚则石，已薄则播」（太厚则声闷，太薄则声散）；「**钟大而短，则其声疾而短闻；钟小而长，则其声舒而远闻**」；「为遂，**六分其厚，以其一为之深而圜之**」（隧的做法）；「**金有六齐：六分其金而锡居一，谓之钟鼎之齐**」（钟鼎的合金配方；各家对『六齐』的解读不完全一致）依《周礼 · 考工记》
   - **认识史**：「音乐考古学家**冯光生**对『一钟双音』现象做了研究……将其发展分为『**原生双音**』『**铸生双音**』『**铸调双音**』三个阶段，分别属于**自然存在 · 有意获取 · 精确调制**；他认为曾侯乙编钟的双音技术属第三阶段的**巅峰**时期，几乎达到技术的极限」；「以前西方有人认为，中国直到战国晚期受西方影响才有了相对音高的概念，**这一说法不攻自破**」；「**1978 年 8 月 1 日**，历史上第一场曾侯乙编钟原件演奏音乐会举行」；「1979 年起 7 家单位联合研究，**1984 年 7 月复制成功**」依研究资料与媒体报道
   - 「编钟属于八音中的**金**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bianzhong%20%E2%80%94%20tuning%20and%20the%20two-tone%20bell · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -163,6 +166,9 @@ updated: 2026-12-18
 
 三层钟的音色也不一样：上层钮钟清亮，中层甬钟圆润，下层大钟深沉——一套钟里住着几个音区的性格。
 
+## 相关条目
+
+进一步对照：[[concept:pitch]]、[[concept:interval]]、[[concept:scale]]、[[concept:chinese-pentatonic]]、[[instrument:bianzhong]]、[[instrument:bianqing]]、[[instrument:yunluo]]。
 :::
 
 ::: en
@@ -278,4 +284,8 @@ Listen for the pair: centre first, side second.
 ```
 
 Three tiers, three characters: upper bells bright, middle bells round, lower bells deep.
+
+## Related entries
+
+See also: [[concept:pitch]], [[concept:interval]], [[concept:scale]], [[concept:chinese-pentatonic]], [[instrument:bianzhong]], [[instrument:bianqing]], [[instrument:yunluo]].
 :::

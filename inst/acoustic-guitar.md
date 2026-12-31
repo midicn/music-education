@@ -34,8 +34,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 定弦 E–A–D–G–B–E 与「记谱比实音高一个八度」属通行乐器学常识
   - X 形音梁为钢弦吉他常用结构（19 世纪中叶起由 C. F. Martin 体系确立），扇形音梁为尼龙弦常用结构，依通行制琴史与工艺叙述
   - ⚠️ 库内没有标题或作曲家可确认指向「民谣吉他」的曲目 —— 本条给出的 5 首是**吉他族**曲目（同族可对照），音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Acoustic%20Guitar · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -17,8 +17,11 @@ links:
   - "[[glossary:diffusion]]"
 sources:
   - 吸声材料与频率特性，参 Everest & Pohlmann, Master Handbook of Acoustics
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Absorption · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -27,6 +30,10 @@ updated: 2026-12-18
 实际布置多在第一反射点、天花与墙角：太薄的海绵只吃掉高频，会让声音发闷、低频比例反而上升。吸声面积与位置比材料品牌重要，左右墙尽量对称。
 
 常见误解是把吸声当隔音。吸声管的是房间内部的声音，邻居听到多少取决于墙体质量与隔声结构，两者不是一回事。
+
+## 相关条目
+
+进一步对照：[[glossary:room-treatment]]、[[glossary:bass-trap]]、[[glossary:diffusion]]。
 :::
 
 ::: en
@@ -35,4 +42,8 @@ updated: 2026-12-18
 Placement usually targets first reflection points, the ceiling and corners. Thin foam removes only the top end, leaving a dull sound with proportionally more bass. Total area and position matter more than the brand, and left and right walls should stay symmetrical.
 
 The usual mistake is confusing absorption with soundproofing. Absorption governs sound inside the room; how much neighbours hear depends on wall mass and isolation construction.
+
+## Related entries
+
+See also: [[glossary:room-treatment]], [[glossary:bass-trap]], [[glossary:diffusion]].
 :::

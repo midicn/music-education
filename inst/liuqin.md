@@ -33,8 +33,11 @@ sources:
  - **规格**：「形似琵琶而略小，**通体长约 65 公分**」；「一般為 **24 品位**，亦有增加到 **28 品位**，按半音排列」；构造含「琴头 · 琴轴 · 面板 · 音窗 · 山口 · 琴品 · 琴码 · 微调 · 琴托」；代表作品有《**春到沂河**》《幸福渠》《木棉花开》等依辞书与地方资料
  - 「现柳琴已发展到东南亚各国 · 港澳台地区及世界上所有的华人地区。各大音乐院校及师范院校也都开设了柳琴专业」依地方资料
  - 「柳琴属于八音中的**丝**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Liuqin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -154,6 +157,9 @@ updated: 2026-12-18
 | **所属族** | 中国 · 弹拨（原为**柳琴戏 · 泗州戏**伴奏；今为民族乐队**高音弹拨**） |
 | **八音** | **丝** |
 
+## 相关条目
+
+进一步对照：[[concept:pitch]]、[[instrument:pipa]]、[[instrument:yueqin]]、[[instrument:ruan]]、[[instrument:dizi]]。
 :::
 
 ::: en
@@ -272,4 +278,8 @@ The third is the plainest: it was made to earn a living. The rebuild of 1958 bel
 | Sub-type | willow-leaf (small pear-shaped) box · willow back (rosewood after reform) · four strings (two traditionally) · 24–29 frets (chromatic) · triangular plectrum (a finger-cap traditionally) · tuning g · d¹ · g¹ · d² |
 | **Family** | Chinese · plucked (once an accompaniment for **Liuqin and Sizhou opera**; now the orchestra's **treble plucker**) |
 | **Bayin** | **silk (丝)** |
+
+## Related entries
+
+See also: [[concept:pitch]], [[instrument:pipa]], [[instrument:yueqin]], [[instrument:ruan]], [[instrument:dizi]].
 :::

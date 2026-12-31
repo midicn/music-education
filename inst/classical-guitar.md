@@ -33,8 +33,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 定弦 E–A–D–G–B–E（除三度外均为四度）与「记谱比实音高一个八度」属通行乐器学常识
   - 扇形音梁（fan bracing）为尼龙弦吉他常用结构、X 形音梁为钢弦吉他常用结构，依通行制琴工艺叙述
   - 音域数据依通行乐谱与乐器词典
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Classical%20Guitar · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

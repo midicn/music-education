@@ -23,8 +23,11 @@ instances:
 sources:
   - Neil V. Rosenberg, Bluegrass 研究专著（University of Illinois Press, 1985），用于核对 1945 年大奥普里编制与第一代乐手
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Bluegrass，用于交叉核对曲目与和声特征
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bluegrass · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -52,6 +55,30 @@ Bill Monroe 定义了曲目与编制，Earl Scruggs 的三指滚奏成为班卓�
 ## 延伸核对
 
 《蓝草》时间坐标落在[[period:modern]]；音色参照可对照[[instrument:banjo]]、[[instrument:mandolin]]。条目附带的 4 条曲库参照（thesession-007621、thesession-000009、norbeck-001606、groove-000287）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 交叉核对与延伸阅读
+
+核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:modern]]、[[instrument:banjo]]、[[instrument:mandolin]]、[[instrument:acoustic-guitar]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+
+## 听辨对照与版本说明
+
+理解《蓝草》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：1940 年代从乡村音乐分出的全原声乐队音乐，班卓、提琴与高亢的合唱歌声。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+时间坐标先摆正：[[period:modern|现代]]——1900–1945：调性被拆开，节奏与形式重新发明。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
+
+要把《蓝草》里的器乐色彩听具体，可以对照[[instrument:banjo|班卓琴]]：圆形琴体上绷着一张膜的拨弦乐器，第五弦是短的高音持续弦。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
+
+要把《蓝草》里的器乐色彩听具体，可以对照[[instrument:mandolin|曼陀林]]：四组复弦、定弦与小提琴完全相同，用拨片演奏，颤音是它的招牌。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
+
+[[instrument:acoustic-guitar|民谣吉他]]提供了一条可核对的音色坐标——以六弦钢弦木吉他为例，认识琴体、定弦、记谱与演奏方式。拿这条描述去听《蓝草》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+条目附带的 4 条曲库实例先要读清身份：它们是节奏型或片段，不是某个乐队的历史录音，也不是整首作品的替代。用它们核对速度、重音位置与留白，再把同一套耳朵带回本流派自己的唱片；示例只说明律动骨架，不替风格划定全部边界。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+回看《蓝草》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -81,4 +108,27 @@ Bluegrass is not country music with a banjo added; line-up, solo method and harm
 For Bluegrass, its time coordinate is [[period:modern]]; timbre references include [[instrument:banjo]], [[instrument:mandolin]]. The 4 catalogue references (thesession-007621, thesession-000009, norbeck-001606, groove-000287) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
 
+## Cross-check and further reading
+
+When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:modern]], [[instrument:banjo]], [[instrument:mandolin]], [[instrument:acoustic-guitar]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
+
+## Listening cross-references and version notes
+
+The article on Bluegrass already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
+
+One sentence fixes the subject: All-acoustic band music that split from country in the 1940s, with banjo, fiddle and high harmony singing. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:modern|Modern]] — 1900–1945: tonality was taken apart, and rhythm and form were reinvented. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+To hear the instrumental colour of Bluegrass concretely, compare [[instrument:banjo|Banjo]]: A plucked instrument whose resonator is a membrane stretched over a circular rim, with a short high drone string. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+At the level of instruments, start with [[instrument:mandolin|Mandolin]]: Four doubled courses tuned exactly like a violin, played with a pick — tremolo is its signature. Placed inside the forces of Bluegrass, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+To hear the instrumental colour of Bluegrass concretely, compare [[instrument:acoustic-guitar|Acoustic Guitar]]: Explore the body, tuning, notation and playing techniques of the six-string steel-string acoustic guitar. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+The 4 catalogue examples attached to this entry need one caveat first: they are rhythmic patterns or fragments, not historical recordings by a band and not replacements for whole works. Use them to check tempo, accent placement and spacing, then take the same ears back to the genre's own records; an example shows a rhythmic frame, not the whole boundary of a style.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+When reading Bluegrass, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

@@ -26,8 +26,11 @@ sources:
   - Habib Hassan Touma, The Music of the Arabs, Hal Leonard.
   - The Garland Encyclopedia of World Music, Volume 6：The Middle East, Routledge.
   - The Metropolitan Museum of Art, "The Arts of Islam" collection, essays on music and instruments.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20of%20the%20Islamic%20Golden%20Age · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 ## 中国对照
 
 唐代长安聚集大量胡乐，琵琶、箜篌与筚篥经由丝路传入，与伊斯兰世界的乌德、奈伊共享同源的乐器家族。中国把外来曲调纳入教坊与燕乐二十八调，伊斯兰世界则发展出马卡姆与节奏型：一个重编曲与制度，一个重调式框架与即兴，两条路都把外来音响变成了自己的语言。
+
+## 相关条目
+
+进一步对照：[[period:medieval]]、[[instrument:oud]]、[[instrument:ney]]、[[glossary:mode]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ First hear the colour of the augmented second, the most recognisable mark of maq
 ## China, at the same time
 
 Tang Chang'an hosted many "foreign" musicians; pipa, konghou and bili came along the Silk Road and share instrument families with the oud and ney. China folded imported tunes into the Imperial Music Bureau and the twenty-eight modes of banquet music, while the Islamic world developed maqam and rhythmic cycles: one emphasised arrangement and institutions, the other modal frames and improvisation. Both turned imported sound into a local language.
+
+## Related entries
+
+See also: [[period:medieval]], [[instrument:oud]], [[instrument:ney]], [[glossary:mode]].
 :::

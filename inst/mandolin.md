@@ -31,8 +31,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 「四组复弦、定弦 G–D–A–E 与小提琴完全相同」属通行乐器学常识
   - 曼陀林出自 17–18 世纪的意大利 mandolino 一族、维瓦尔第与贝多芬都为其写过作品、20 世纪在美国蓝草音乐中成为核心乐器，依通行乐器史叙述
   - 音域数据依通行乐谱与乐器词典
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Mandolin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -16,8 +16,11 @@ links:
   - "[[glossary:lufs]]"
 sources:
   - 侧链压缩的检测路径与常见用法，参 Bobby Owsinski, The Mixing Engineer's Handbook 与通行混音教材
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sidechain · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

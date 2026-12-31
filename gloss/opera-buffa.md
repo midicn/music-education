@@ -16,8 +16,11 @@ links:
   - "[[glossary:aria]]"
 sources:
   - 意大利喜歌剧的幕间剧起源、喜剧男低音与幕终重唱，参 The New Grove Dictionary of Music and Musicians, "Opera buffa"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Opera%20Buffa · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它的剧情靠重唱滚动，尤其一幕末尾的大型合奏，让误会、追逐与和解层层叠加；莫扎特《费加罗的婚礼》《唐璜》把这种写法推到高峰，罗西尼《塞维利亚的理发师》延续了它。
 
 辨析：喜歌剧与正歌剧相对，却不是「所有好笑的歌剧」；它多数仍用干宣叙调，而非德语或法语剧的口语对白。中文「喜歌剧」也常泛指法国的 opéra comique，读到时要看语境。
+
+## 相关条目
+
+进一步对照：[[glossary:opera]]、[[glossary:opera-seria]]、[[glossary:aria]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Its plots roll forward through ensembles, above all the long act-finale where misunderstandings, pursuits and reconciliations pile up; Mozart's Figaro and Don Giovanni bring this to a peak, and Rossini's Barber of Seville carries it on.
 
 **It is not simply "opera that is funny"**: it stands opposite opera seria, yet most of it still uses dry recitative rather than the spoken dialogue of German or French comic theatre. The Chinese term can also mean French opéra comique, so context matters.
+
+## Related entries
+
+See also: [[glossary:opera]], [[glossary:opera-seria]], [[glossary:aria]].
 :::

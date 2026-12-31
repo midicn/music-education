@@ -16,8 +16,11 @@ links:
   - "[[glossary:waltz]]"
 sources:
   - 船歌的威尼斯渊源、六拍子摇橹音型与肖邦、奥芬巴赫等作品，参 The New Grove Dictionary of Music and Musicians, "Barcarolle"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Barcarolle · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 肖邦《升F大调船歌》把这种律动写成长大的音乐会作品，中段有华丽装饰；奥芬巴赫《霍夫曼的故事》中的船歌则让二重唱随波起伏。门德尔松、福雷也写过船歌。
 
 听船歌，先抓住左手反复的摇橹音型，再看旋律怎样在水面延长、收束。**它不等于所有六拍子小品**——真正决定体裁的，是持续均匀的推进与歌唱性的旋律。
+
+## 相关条目
+
+进一步对照：[[glossary:nocturne]]、[[glossary:character-piece]]、[[glossary:waltz]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Chopin's Barcarolle in F sharp major turns that motion into a large concert work, with ornate decoration in the middle; the barcarolle in Offenbach's Les contes d'Hoffmann lets a duet ride the swell. Mendelssohn and Fauré also wrote barcarolles.
 
 To listen, follow the left hand's repeated rowing figure, then notice how the melody stretches and closes over the water. **It is not simply any piece in 6/8** — what defines the genre is steady propulsion and a singing line.
+
+## Related entries
+
+See also: [[glossary:nocturne]], [[glossary:character-piece]], [[glossary:waltz]].
 :::

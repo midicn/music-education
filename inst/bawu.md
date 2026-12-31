@@ -33,8 +33,11 @@ sources:
   - 簧片归类：按簧管三分法（单簧 / 双簧 / **自由簧**），巴乌与**笙**同列**自由簧**；「**巴乌的簧片虽为硬质铜簧，由于做得很薄和舌端渐窄，振动受空气柱影响，兼具软簧性质。笙的铜簧也很薄，须与空气柱耦合振动。这两种乐器均为世所鲜见的特例**」；「**自体簧**的簧舌是从座板或管体本身割出，如巴乌 · 中国笙」依乐器分类资料
   - ⚠️ **术语口径**：部分资料将巴乌写作「**单簧**气鸣乐器」—— 此处「单簧」指**一管一枚簧片**；按乐器分类的簧管三分法，它与笙同列**自由簧**依分类资料
   - 「巴乌属于八音中的**竹** —— 以竹管制成」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bawu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -182,6 +185,9 @@ updated: 2026-12-18
 | **所属族** | 中国 · 吹管（**彝 · 哈尼 · 傣 · 佤 · 布朗 · 苗**等民族；云南红河 · 文山 · 西双版纳等地） |
 | **八音** | **竹** —— 以竹管制成 |
 
+## 相关条目
+
+进一步对照：[[instrument:hulusi]]、[[instrument:sheng]]、[[instrument:paixiao]]、[[instrument:dizi]]、[[instrument:xiao]]。
 :::
 
 ::: en
@@ -335,4 +341,8 @@ You can hear it in film scores now; the weeping under the tone comes from a very
 | Sub-type | single pipe (about 26–28 cm) · triangular bronze reed set into one side near the top node · 8 finger holes · closed top · open bottom · short-thin vertical, thick-long transverse |
 | **Family** | Chinese · wind (**Yi · Hani · Dai · Wa · Bulang · Miao** peoples; Honghe, Wenshan, Xishuangbanna, Yunnan) |
 | **Bayin** | **bamboo (竹)** — made of a bamboo pipe |
+
+## Related entries
+
+See also: [[instrument:hulusi]], [[instrument:sheng]], [[instrument:paixiao]], [[instrument:dizi]], [[instrument:xiao]].
 :::

@@ -24,8 +24,11 @@ instances:
 sources:
   - 拍子重音的层次（如四拍子"强—弱—次强—弱"、三拍子"强—弱—弱"）属乐理通则
   - 重音周期是切分与重音移位得以成立的前提，为通行乐理表述
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Metric%20Accent · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

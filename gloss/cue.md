@@ -16,8 +16,11 @@ links:
   - "[[glossary:rehearsal-mark]]"
 sources:
   - 分谱中提示乐句的写法，参 The New Grove Dictionary of Music and Musicians, "Cue"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Cue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 提示常取自旋律声部或前一小节的进入句，并标出原乐器；它只供辨认，不要求本声部演奏，字号与正式音符有明显区别。
 
 提示不是装饰。改写配器或删减段落后，提示也要跟着改，否则演奏者会按错误线索进入；它与排练记号一起，构成分谱的定位系统。
+
+## 相关条目
+
+进一步对照：[[glossary:part]]、[[glossary:score]]、[[glossary:rehearsal-mark]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Cues are often taken from the melody or from the phrase just before the entry, and the source instrument is named. They are for recognition only, not for performance, and their smaller size keeps them distinct from real notes.
 
 A cue is not decoration. When scoring is changed or bars are cut, the cues must change too, or the player will follow a false lead. Together with rehearsal marks they form the locating system of a part.
+
+## Related entries
+
+See also: [[glossary:part]], [[glossary:score]], [[glossary:rehearsal-mark]].
 :::

@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「锣属**体鸣**乐器，无固定音高（西洋 tam-tam 一类）」依 Hornbostel–Sachs 分类
   - 「另有**有固定音高**的排锣（bossed gong，直径较小、中心有隆起），常见于东南亚与东亚乐队」依通行乐器资料
   - 「中国的锣（如大锣、小锣、云锣）是独立发展的传统，与西洋 tam-tam 分属不同的乐器体系」依乐器史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Gong · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -26,8 +26,11 @@ sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Baroque".
   - Claude Palisca, Baroque Music (Prentice Hall, 3rd ed.).
   - Richard Taruskin, The Oxford History of Western Music, vol. 2.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Baroque%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -138,6 +141,10 @@ updated: 2026-12-18
 ## 中国对照
 
 明末清初，中国戏曲进入繁盛期。昆曲在文人圈中精雕细琢，弋阳腔、梆子等声腔在地方流行；琵琶、古琴与宫廷雅乐各有传承。欧洲此时把和声与低音写成体系，中国则把声腔与板式写成体系。
+
+## 相关条目
+
+进一步对照：[[period:renaissance]]、[[period:classical]]、[[glossary:concerto]]、[[instrument:harpsichord]]。
 :::
 
 ::: en
@@ -248,4 +255,8 @@ Follow the bass: continuo motion decides where the music is going. Then hear the
 ## China, at the same time
 
 In the late Ming and early Qing, Chinese opera flourished. Kunqu was polished in literati circles, while Yiyang and bangzi styles spread locally; pipa, qin and court ritual music each continued their own line. Europe was systematising harmony and bass, China was systematising vocal style and metre.
+
+## Related entries
+
+See also: [[period:renaissance]], [[period:classical]], [[glossary:concerto]], [[instrument:harpsichord]].
 :::

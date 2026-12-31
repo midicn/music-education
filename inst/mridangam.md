@@ -23,8 +23,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 姆里丹甘鼓的双面桶形、右头定主音、左头以负重与掌压产生低音、solkattu 口传音节，参 Wikipedia "Mridangam" 与 The New Grove Dictionary of Music and Musicians "Mridangam" 条目
   - https://www.oxfordmusiconline.com/grovemusic · adi tala 等周期与 tani avartanam 的用法，参 Grove "Mridangam" 与 Carnatic 音乐通行教材
   - 曲库无姆里丹甘鼓录音，实例取 C1 的印度旋律与鼓组循环作参照，逐条在 why 里写明取材角度
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20mridangam · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -138,6 +141,9 @@ Carnatic 的节奏以 tala（周期）组织：一个循环有固定的拍数与
 {"type":"instrument","gm":"Taiko Drum","synth":"perc","phrase":["C3","G2","C3","C4","G2","C3"],"label":"两个头：右头说话，左头压底","label_en":"Two heads: the right talks, the left holds the floor","hint":"通用音色表里没有姆里丹甘鼓，这里借 Taiko Drum 近似：高音代表右头（ta / dhi），低音代表左头（nam），交替听两个鼓头的分工。真实的姆里丹甘鼓还有三样这条试听件给不了：一、右头定到 Sa 的准确音高；二、左头掌压造成的连续低音滑落；三、solkattu 的音节——鼓手先说后打。","hint_en":"The General MIDI table has no mridangam, so a Taiko Drum stands in: the high note is the right head (ta, dhi), the low note the left (nam), and the alternation shows the division between them. Three things the sample cannot give you: the right head tuned precisely to Sa, the continuous bass slide under the left palm, and the solkattu syllables — the player speaks before playing."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:tabla]]、[[instrument:djembe]]、[[instrument:bass-drum]]。
 :::
 
 ::: en
@@ -250,4 +256,8 @@ The solo section tani avartanam is the drummer's stage: it unfolds across one or
 ```audiolab
 {"type":"instrument","gm":"Taiko Drum","synth":"perc","phrase":["C3","G2","C3","C4","G2","C3"],"label":"两个头：右头说话，左头压底","label_en":"Two heads: the right talks, the left holds the floor","hint":"通用音色表里没有姆里丹甘鼓，这里借 Taiko Drum 近似：高音代表右头（ta / dhi），低音代表左头（nam），交替听两个鼓头的分工。真实的姆里丹甘鼓还有三样这条试听件给不了：一、右头定到 Sa 的准确音高；二、左头掌压造成的连续低音滑落；三、solkattu 的音节——鼓手先说后打。","hint_en":"The General MIDI table has no mridangam, so a Taiko Drum stands in: the high note is the right head (ta, dhi), the low note the left (nam), and the alternation shows the division between them. Three things the sample cannot give you: the right head tuned precisely to Sa, the continuous bass slide under the left palm, and the solkattu syllables — the player speaks before playing."}
 ```
+
+## Related entries
+
+See also: [[instrument:tabla]], [[instrument:djembe]], [[instrument:bass-drum]].
 :::

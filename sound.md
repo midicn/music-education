@@ -23,8 +23,11 @@ instances:
 sources:
   - 声音由振动产生、人耳可听频率范围、乐音与噪音的区分，属声学与音乐声学通则
   - 音的四项属性（音高 / 音长 / 力度 / 音色）为通行表述，行文为原创
-  - "https://en.wikipedia.org/wiki/Special:Search?search=What%20Is%20a%20Musical%20Sound · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +112,10 @@ updated: 2026-12-18
 - 「噪音是形容难听的声音」 → 这里是振动分类，不是审美评价。军鼓打一整个乐章，从头到尾都是噪音。
 - 「低音听起来就是音量大」 → 低音指的是频率低，与力度无关。低音区乐器需要更大的振幅才能被听清，那是另一件事。
 - 「有音高就能写进谱子」 → 写谱还要音高稳定到能被重复。锣、木鱼因此通常只记节奏。
+
+## 相关条目
+
+进一步对照：[[concept:pitch]]、[[concept:timbre]]、[[concept:harmonic-series]]、[[concept:scale]]。
 :::
 
 ::: en
@@ -198,4 +205,8 @@ That is what makes them tones rather than mere sounds.
 - "Noise means an ugly sound." It is a classification of vibration, not an aesthetic verdict. A snare drum plays noise for an entire movement.
 - "Bass sounds like it is just louder." Bass means low frequency, which has nothing to do with loudness. Low instruments need a larger amplitude to be heard clearly — a different matter entirely.
 - "If it has a pitch, it can be notated." Notation also demands that the pitch be stable enough to repeat, which is why gongs and wood blocks usually get rhythm only.
+
+## Related entries
+
+See also: [[concept:pitch]], [[concept:timbre]], [[concept:harmonic-series]], [[concept:scale]].
 :::

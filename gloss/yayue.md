@@ -16,8 +16,11 @@ links:
   - "[[glossary:sheng]]"
 sources:
   - 雅乐作为宫廷礼仪音乐的用途、乐器编制与历代沿革，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Yayue%20%28Court%20Ritual%20Music%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

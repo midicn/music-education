@@ -30,8 +30,11 @@ sources:
   - 「音域约 F4–C8（视琴条数）」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「木琴条更硬更薄、共鸣管更短，因此音色比马林巴更干更脆、余音更短」依乐器制作与声学通识
   - 「**木条越短 → 音越高**」依板振动原理（频率与长度的平方成反比）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Xylophone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -37,8 +37,11 @@ sources:
   - 「《考工记·磬氏》：**『已上则磨其旁，已下则磨其端』** —— 音过高就磨两个正面（相对变薄 → 降音），音过低就磨端面（相对变厚 → 升音）；唐贾公彦疏：**『凡乐器，厚则声清，薄则声浊』**」依文献
   - 「清代宫廷编磬**十六枚一组，大小同制，以磬体之薄厚区分音高**，声音由低到高，厚度依次递增」依清宫编磬资料
   - 「磬属于八音中的**石**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bianqing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

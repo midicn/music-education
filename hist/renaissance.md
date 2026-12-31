@@ -25,8 +25,11 @@ sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Renaissance".
   - Allan Atlas, Renaissance Music (Norton, 1998).
   - Richard Taruskin, The Oxford History of Western Music, vol. 1.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Renaissance%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -131,6 +134,10 @@ updated: 2026-12-18
 ## 中国对照
 
 明代中国的声音世界由宫廷雅乐、戏曲与文人琴乐共同构成。昆山腔在16世纪经魏良辅改良，水磨调讲究字声与气息；工尺谱在民间与戏曲中广泛使用；古琴谱以减字谱记录指法。中西都在16世纪扩大音乐的传播，但欧洲靠印刷，中国更多靠师徒与班社。
+
+## 相关条目
+
+进一步对照：[[period:medieval]]、[[period:baroque]]、[[glossary:madrigal]]、[[instrument:lute]]。
 :::
 
 ::: en
@@ -235,4 +242,8 @@ In a madrigal, follow the entries: one motive passes from high to low like sever
 ## China, at the same time
 
 Ming China's sound world combined court ritual music, opera and literati qin music. Kunshan singing was reformed by Wei Liangfu in the sixteenth century, its water-polished style shaping words and breath; gongche notation spread through folk and operatic circles, while qin notation recorded fingerings. Both places widened musical circulation, but Europe used print while China relied more on teachers and troupes.
+
+## Related entries
+
+See also: [[period:medieval]], [[period:baroque]], [[glossary:madrigal]], [[instrument:lute]].
 :::

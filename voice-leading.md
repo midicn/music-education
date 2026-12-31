@@ -26,8 +26,11 @@ sources:
   - 声部进行的三条基本原则（共同音保持、级进优先、避免同向大跳）为和声学与对位学通则
   - 四声部配置（女高 / 女低 / 男高 / 男低）与声部间距惯例，为通行和声写作表述
   - Kostka, Tonal Harmony — 声部进行与和声功能相关章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Voice%20Leading · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

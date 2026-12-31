@@ -15,8 +15,11 @@ links:
   - "[[glossary:rv]]"
 sources:
   - 亨德尔 HWV 的分卷与编号，参 The New Grove Dictionary of Music and Musicians, "Handel, George Frideric"；目录本体参 Bernd Baselt, Händel-Werke-Verzeichnis（1978–1986）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=HWV%20Handel%20Works%20Catalogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -25,6 +28,10 @@ updated: 2026-12-18
 卷内大致按年代，整体却不是年表。《阿尔米拉》是 HWV 1，1705 年首演；《弥赛亚》是 HWV 56，1741 年写成。两个号相差五十几，实际相隔三十多年，因为它们在目录里属于不同体裁。
 
 同一作品常有两三个号：Op. 6 的十二首大协奏曲就是 HWV 319–330，旧版亨德尔全集又给它们编了 HG 卷号。**HWV 排的是体裁与书架，不是生平。**
+
+## 相关条目
+
+进一步对照：[[glossary:opus]]、[[glossary:rv]]。
 :::
 
 ::: en
@@ -33,4 +40,8 @@ updated: 2026-12-18
 Inside a group the order is roughly chronological, but the whole is not a timeline. Almira is HWV 1 and was first performed in 1705; Messiah is HWV 56 and dates from 1741. The numbers are fifty-five apart, the works thirty-six years, because the catalogue files them under different genres.
 
 One work often has several numbers. The twelve Op. 6 concerti grossi are HWV 319–330, and the old Handel-Gesellschaft edition adds HG volume numbers. **HWV sorts genre and shelf, not biography.**
+
+## Related entries
+
+See also: [[glossary:opus]], [[glossary:rv]].
 :::

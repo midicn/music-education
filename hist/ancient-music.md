@@ -26,8 +26,11 @@ sources:
   - The Garland Encyclopedia of World Music (Routledge), volumes on Africa and Asia.
   - The Metropolitan Museum of Art, Heilbrunn Timeline of Art History, essays on ancient musical instruments.
   - 湖北省博物馆《曾侯乙墓》考古报告，文物出版社。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ancient%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 ## 中国对照
 
 贾湖骨笛把中国音乐的实物证据推到距今约八千年；曾侯乙编钟则证明战国时代已有精密的律制与旋宫实践。与两河、埃及的竖琴传统相比，中国更早把音高关系铸进金属乐器，使律成为可以看见、可以校准的制度。
+
+## 相关条目
+
+进一步对照：[[period:traditional]]、[[period:medieval]]、[[instrument:voice]]、[[glossary:mode]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ First follow the single line and hear how the phrase returns to one tone. Then h
 ## China, at the same time
 
 Jiahu bone flutes push the material evidence of Chinese music back roughly eight millennia, while the Zeng Hou Yi bells show that a refined pitch system and modal rotation existed by the Warring States period. Compared with the harp traditions of Mesopotamia and Egypt, China fixed pitch relations in metal earlier, turning the lü into something visible and calibratable.
+
+## Related entries
+
+See also: [[period:traditional]], [[period:medieval]], [[instrument:voice]], [[glossary:mode]].
 :::

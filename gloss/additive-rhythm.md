@@ -16,8 +16,11 @@ links:
   - "[[glossary:divisive-rhythm]]"
 sources:
   - 定义与跨文化用法参 The New Grove Dictionary of Music and Musicians, "Rhythm"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Additive%20Rhythm · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 巴尔干舞曲、非洲鼓乐、爵士与斯特拉文斯基都常用它。7/8 可以分成 2+2+3，也可以分成 3+2+2；重音位置一变，舞步与律动也随之改变。
 
 **附加节奏与分割节奏相对。** 分割节奏先把大单位等分再细分，附加节奏则从小组向上搭建，因此天然容纳不对称拍号。它不是复节奏：只有一层音组相加时也能成立。数小组，比数整小节更容易抓住它。
+
+## 相关条目
+
+进一步对照：[[glossary:rhythm]]、[[glossary:meter]]、[[glossary:divisive-rhythm]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Balkan dances, West African drumming, jazz and Stravinsky all use it. A 7/8 bar may run 2+2+3 or 3+2+2; move the accents and the step pattern changes with them.
 
 **Additive rhythm is the counterpart of divisive rhythm.** Divisive rhythm divides a large unit into equal parts; additive rhythm builds from small groups and therefore accommodates asymmetric metres. It is not polyrhythm: one layer of added groups is enough. Count the groups rather than the whole bar.
+
+## Related entries
+
+See also: [[glossary:rhythm]], [[glossary:meter]], [[glossary:divisive-rhythm]].
 :::

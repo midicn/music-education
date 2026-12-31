@@ -16,8 +16,11 @@ links:
   - "[[glossary:sonata-form]]"
 sources:
   - 动机发展的手段及其在展开部与赋格中的用法，参 The New Grove Dictionary of Music and Musicians, "Development"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Motivic%20Development · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它最常出现在奏鸣曲式的展开部：主题被拆成碎片，在不同调性与声部间传递，紧张累积到属准备，再把材料交还再现部。赋格的插段、贝多芬晚期四重奏也大量使用。
 
 **动机发展不等于变奏。** 变奏保留完整的主题与结构骨架，只改表面；动机发展则把主题拆开，只取其中一格重新组合，听众听到的是「同源」而非「同一段」。判断它，先找出那个反复出现的小轮廓。
+
+## 相关条目
+
+进一步对照：[[glossary:motive]]、[[glossary:fragmentation]]、[[glossary:sonata-form]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It is most at home in a sonata development, where the theme is broken into cells, passed through keys and voices, and driven toward a dominant preparation before the recapitulation. Fugue episodes and Beethoven's late quartets use the same procedures.
 
 **Motivic development is not variation.** Variation keeps a complete theme and its structural frame while changing the surface; motivic development takes the theme apart, keeps one cell and rebuilds from it, so one hears a common source rather than the same passage. Find the small shape that keeps returning.
+
+## Related entries
+
+See also: [[glossary:motive]], [[glossary:fragmentation]], [[glossary:sonata-form]].
 :::

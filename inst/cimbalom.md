@@ -31,8 +31,11 @@ sources:
   - 「1874 年由布达佩斯的 József Schunda 改造定型：加四条腿、加阻尼踏板、扩展到四个八度」依通行乐器史
   - 「阻尼踏板按下时抬起全部毡垫，使弦自由振动」属该乐器制动机制，依通行演奏资料
   - 音域数据依通行乐器词典与制琴资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Cimbalom · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -174,6 +177,9 @@ updated: 2026-12-18
 {"type":"instrument","synth":"plucked","phrase":["E2","E3","E4","E5","E6"],"label":"四个八度各取一个音","label_en":"One note from each octave","hint":"GM 音色表里没有钦巴龙，这里是合成近似。注意低音与高音的音色落差 —— 那是铜缠弦与钢弦的差别","hint_en":"The GM palette has no cimbalom, so this is the synthesised approximation. Hear the gap between bass and treble — wound versus steel strings."}
 ```
 
+## 相关条目
+
+进一步对照：[[concept:scale]]、[[concept:register]]、[[concept:timbre]]、[[concept:interval]]、[[instrument:santur]]、[[instrument:piano]]、[[instrument:harp]]。
 :::
 
 ::: en
@@ -310,4 +316,8 @@ The attack is more solid than a santur's, the beater tips often wrapped in cotto
 ```audiolab
 {"type":"instrument","synth":"plucked","phrase":["E2","E3","E4","E5","E6"],"label":"四个八度各取一个音","label_en":"One note from each octave","hint":"GM 音色表里没有钦巴龙，这里是合成近似。注意低音与高音的音色落差 —— 那是铜缠弦与钢弦的差别","hint_en":"The GM palette has no cimbalom, so this is the synthesised approximation. Hear the gap between bass and treble — wound versus steel strings."}
 ```
+
+## Related entries
+
+See also: [[concept:scale]], [[concept:register]], [[concept:timbre]], [[concept:interval]], [[instrument:santur]], [[instrument:piano]], [[instrument:harp]].
 :::

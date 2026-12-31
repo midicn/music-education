@@ -23,8 +23,11 @@ instances:
 sources:
   - Grove Music Online 的 Gospel hymn 条目，用于核对桑基与慕迪的布道会出版
   - Sandra Sizer, Gospel Hymns and Social Religion（Temple University Press），用于核对歌本与城市复兴运动
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Gospel%20Song · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -57,6 +60,10 @@ updated: 2026-12-18
 ## 延伸核对
 
 《福音诗歌》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:strophic-form]]展开；音色参照可对照[[instrument:harmonium]]。条目附带的 4 条曲库参照（cyberhymnal-000001、cyberhymnal-000158、cyberhymnal-000422、cyberhymnal-000491）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 交叉核对与延伸阅读
+
+核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:romantic]]、[[glossary:strophic-form]]、[[instrument:harmonium]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
 :::
 
 ::: en
@@ -91,4 +98,7 @@ The turn belongs to [[period:romantic]], with the form at [[glossary:strophic-fo
 For The Gospel Song, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:strophic-form]]; timbre references include [[instrument:harmonium]]. The 4 catalogue references (cyberhymnal-000001, cyberhymnal-000158, cyberhymnal-000422, cyberhymnal-000491) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
 
+## Cross-check and further reading
+
+When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:romantic]], [[glossary:strophic-form]], [[instrument:harmonium]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

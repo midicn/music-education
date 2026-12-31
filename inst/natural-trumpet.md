@@ -30,8 +30,11 @@ sources:
   - 「巴洛克时期的高音技巧称 clarino，可上探至泛音列第 12 次以上」依乐器史与巴洛克演奏传统
   - 「19 世纪被活塞小号取代，20 世纪随古乐运动复兴」依乐器史
   - ⚠️ 库内没有标题可确认为自然小号的曲目 —— 本条给出的是**巴洛克小号曲目**（现代小号演奏）作对照，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Natural%20Trumpet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

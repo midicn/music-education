@@ -24,8 +24,11 @@ instances:
 sources:
   - 五线谱由五条线与四个间构成、线间距为三度（相邻线空一个音级），为记谱法通则
   - 五线谱必须配合谱号才能确定音高，为通行记谱规范
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Staff · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

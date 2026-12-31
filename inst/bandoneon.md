@@ -22,8 +22,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 形制、双音键钮（bisonoric）、十九世纪德国起源与 Heinrich Band 的命名传统，参 Wikipedia "Bandoneon" 与 Grove "Bandoneon
   - https://www.oxfordmusiconline.com/grovemusic · 班多钮进入布宜诺斯艾利斯与探戈乐团的历史、皮亚佐拉的改革，参 Grove "Piazzolla, Astor" 与探戈研究通行叙述；发明者与最早年代按学界保留
   - 曲库无班多钮录音，实例取 C1 的皮亚佐拉探戈作品作参照，逐条在 why 说明
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20bandoneon · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -102,6 +105,9 @@ updated: 2026-12-18
 2. 移民的乐器：德国制造，阿根廷养活；探戈给了它第二个祖国。
 3. 皮亚佐拉：他把班多钮带进音乐厅，却没把它从探戈里拿走。
 
+## 相关条目
+
+进一步对照：[[instrument:accordion]]、[[instrument:harmonica]]。
 :::
 
 ::: en
@@ -176,4 +182,8 @@ Its predecessor is the German concertina family. Common accounts name Heinrich B
 1. Bisonoric: one button, two notes; bellows direction is part of playing.
 2. An immigrant instrument: German-made, Argentine-fed; tango gave it a second homeland.
 3. Piazzolla: he took it to the concert hall without leaving tango.
+
+## Related entries
+
+See also: [[instrument:accordion]], [[instrument:harmonica]].
 :::

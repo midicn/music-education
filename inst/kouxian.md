@@ -33,8 +33,11 @@ sources:
  - **用途与非遗**：「历史上，口簧广泛用于**情感交流 · 求爱 · 祭祀**等活动」；「多用于娱乐和男女社交活动」；「**2008 年布拖彝族口弦 · 2011 年北川羌族口弦**分别列入第二批和第三批**国家级非物质文化遗产名录**（遗产编号 Ⅱ-136 · 类别：传统音乐）」；「现为内蒙古自治区级非物质文化遗产」依非遗资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · ⚠️ **分类口径**：Hornbostel–Sachs 与多份中文报告归入**拨奏体鸣乐器**（并非气鸣）；中文另有把口簧与笙 · 巴乌同列为「自由簧」类部件的用法 —— 口径不同，本页按石峁考古报告与非遗资料的「**拨奏体鸣**」标注，并把它留在吹管编制里作为**边界件**说明依资料整理
  - 「口弦属于八音中的**竹**（多为竹制，亦有骨 · 铜 · 铁制）」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Kouxian%20%28jaw%20harp%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -149,6 +152,9 @@ updated: 2026-12-18
 | **所属族** | 中国 · 吹管（**边界件**）· 30 多个民族共有（蒙古 · 鄂温克 · 满 · 彝 · 羌 · 傣 · 黎……）· 世界性乐器 |
 | **八音** | **竹** —— 多为竹制（亦有骨 · 铜 · 铁制） |
 
+## 相关条目
+
+进一步对照：[[concept:timbre]]、[[concept:harmonic-series]]、[[instrument:sheng]]、[[instrument:qiangdi]]、[[instrument:dizi]]、[[instrument:yu]]。
 :::
 
 ::: en
@@ -261,4 +267,8 @@ Its uses have stayed constant: courtship, ritual, amusement, company. Butuo Yi m
 | Sub-type | frame ＋ tongue (often integral, "self-reed") · bamboo / bronze · plucked by finger or string pull · pitch shaped by mouth resonance and tongue position |
 | **Family** | Chinese · wind (**boundary case**) · shared by 30+ peoples (Mongol, Evenki, Manchu, Yi, Qiang, Dai, Li…) · a world instrument |
 | **Bayin** | **bamboo (竹)** — mostly bamboo (also bone, bronze, iron) |
+
+## Related entries
+
+See also: [[concept:timbre]], [[concept:harmonic-series]], [[instrument:sheng]], [[instrument:qiangdi]], [[instrument:dizi]], [[instrument:yu]].
 :::

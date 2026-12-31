@@ -33,8 +33,11 @@ sources:
  - **Fairlight 的衰落（1986 破产）** —— 「**1985 年，市面上的其它采样器在价格点上打压 CMI**」；「**CMI 的处理架构对采样这件事其实不够高效，E-mu Emulator 与 Ensoniq Mirage 等键盘以零头价格做基本采样**」；「**原 Fairlight 公司 1986 年破产**」； **Vogel 转做影视设备（Fairlight ESP 至今仍在）——2009 年又spin off 新 Fairlight Instruments 尝试新版 CMI**依专题类资料
  - **谱系速览** —— **Synclavier（1978 · New England Digital · ABLE 16-bit 电脑 + 加法/FM）**：**与 Fairlight 并列的采样先驱**；**Emulator II（1984）**：「设计为填补 Fairlight CMI 与 Synclavier 和 Ensoniq Mirage 之间的空隙——8 音复音 · 8-bit · 512kB RAM · 8 轨音序器 · **模拟滤波**」；**Emulator III（1987）**：16-bit 立体声 · 16 音 · **40 MB 硬盘**；**Emax（1985–95）**：「瞄准市场低端」依专题类资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「采样器属**电鸣**（Electrophone · 数字采样回放）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Samplers · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -128,6 +131,9 @@ E-mu 的 Emulator 1981 年出来，价格低得多。它也是一次救亡——
 
 HS 分类：电鸣（Electrophone）· 数字采样回放 · 光笔与显示屏 · 八音：不适用，采样器在八音之外。
 
+## 相关条目
+
+进一步对照：[[instrument:dx7-fm]]、[[instrument:prophet-5]]、[[instrument:voltage-control]]、[[instrument:sequencer]]、[[concept:timbre]]、[[concept:pitch]]。
 :::
 
 ::: en
@@ -219,4 +225,7 @@ Press a piano note on a keyboard today: it is probably not a piano, but a record
 
 HS class: Electrophone · digital sample playback · light pen and display · Bayin: not applicable, the sampler falls outside the eight categories.
 
+## Related entries
+
+See also: [[instrument:dx7-fm]], [[instrument:prophet-5]], [[instrument:voltage-control]], [[instrument:sequencer]], [[concept:timbre]], [[concept:pitch]].
 :::

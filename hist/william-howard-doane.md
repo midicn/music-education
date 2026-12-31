@@ -22,8 +22,11 @@ instances:
 sources:
   - 多恩生平、辛辛那提事业与赞美诗曲调，参 The New Grove Dictionary of Music and Musicians, "Doane, William Howard"
   - 十九世纪美国福音诗歌与克罗斯比的合作，参通行美国宗教音乐研究；实例为声乐或管风琴改编，说明为本站听辨提示
-  - "https://en.wikipedia.org/wiki/Special:Search?search=William%20Howard%20Doane · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

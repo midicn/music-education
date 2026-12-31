@@ -32,8 +32,11 @@ sources:
  - **V-Drums 的研发年表（配件生态的完整性）** —— 「**1998 KD-120：第一款网状底鼓触发器 · 2001 CY-14C/CY-15R：第一款镲面镲边独立感应的电子镲 · 2004 VH-12：第一款上下浮动的 V-踩镲 · 2007 HD-1：家用一体化 · 2008 RMP-12：行进打击 · 2011 Friend Jam：鼓手社交网络应用**」—— **一套电鼓不是一件乐器，是一个生态**（**对照 workstation：**「**箱子装下一切」的逻辑扩展到了鼓**）
  - **一句话总结（Roland 自己的）** —— 「**V-Drums 将成为鼓手的电吉他——允许安静练习与无限的音色可能性。无需调音，一根 MIDI 线简化录音——革命化鼓组的理念**」—— **「鼓手的电吉他」：**「**对照电吉他条（吉他的电声化改写了它的命运）——电鼓的愿景正是对鼓做同一件事**」
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「电鼓属**电鸣**（Electrophone · 触发器 + 音源模块的电子打击乐系统）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Electronic%20drums · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -111,6 +114,9 @@ Roland 把这套东西说成鼓手的电吉他：安静练习，音色无限，�
 | **两个词** | **「acoustic feel without the acoustic noise」** · **「鼓手的电吉他」** |
 | **八音对照** | 八音之外——**鼓皮第一次不是皮** |
 
+## 相关条目
+
+进一步对照：[[instrument:tr-808]]、[[instrument:tr-909]]、[[instrument:piano]]、[[instrument:midi-controller]]、[[concept:articulation]]、[[concept:pitch]]。
 :::
 
 ::: en
@@ -187,4 +193,8 @@ Roland described the aim as the electric guitar for drummers: quiet practice, un
 | **Origin** | **prehistory: Syndrum（1977）· Simmons（1978 · hexagonal）· Octapad（1985）→ V-Drums（1997）** |
 | **Two words** | **「acoustic feel without the acoustic noise」** · **「the electric guitar for drummers」** |
 | **Bayin note** | Outside the bayin — **the drumhead that is not skin** |
+
+## Related entries
+
+See also: [[instrument:tr-808]], [[instrument:tr-909]], [[instrument:piano]], [[instrument:midi-controller]], [[concept:articulation]], [[concept:pitch]].
 :::

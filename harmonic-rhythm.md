@@ -25,8 +25,11 @@ sources:
   - 和声节奏指和弦更换的时间间隔，与旋律节奏相互独立，属和声学与曲式通则
   - 和声节奏的加快与放缓是常见的结构手段（推向高潮 / 收束），为通行表述
   - Kostka, Tonal Harmony — 声部进行与和声功能相关章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Harmonic%20Rhythm · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -123,6 +126,10 @@ updated: 2026-12-18
 - 「和弦换得越快越有推动力」 → 只有在与周围形成对比时才有效。一直很快会失去对比，反而显得吵。
 - 「和声节奏必须与拍子对齐」 → 通常会，但切分式的和声更换（和弦在弱拍上换）是常用的推进手法。
 - 「和声节奏只是伴奏问题」 → 它直接影响听者对结构的感知，是曲式分析的一部分。
+
+## 相关条目
+
+进一步对照：[[concept:harmonic-function]]、[[concept:meter]]、[[concept:melody]]、[[concept:cadence]]、[[concept:sequence]]。
 :::
 
 ::: en
@@ -224,4 +231,8 @@ one chord per bar, once with one chord per half bar. The same chords, a complete
   weak beat) are a standard propulsive device.
 - "It is only an accompaniment matter." It directly shapes how the listener perceives structure, and belongs
   to formal analysis.
+
+## Related entries
+
+See also: [[concept:harmonic-function]], [[concept:meter]], [[concept:melody]], [[concept:cadence]], [[concept:sequence]].
 :::

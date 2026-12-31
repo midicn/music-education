@@ -35,8 +35,11 @@ sources:
   - 「早期琵琶横抱、以拨子演奏；后丝弦取代动物皮弦，弦更柔软而有弹性，使**指弹**成为可能，并催生了轮指等琵琶特有技法」依琵琶形制改良研究
   - 「『琵』『琶』二字依《释名》为两种弹法（推手前曰琵、引手却曰琶），汉唐时『琵琶』是一类抱弹乐器的通称」依通行文献
   - 「琵琶属于八音中的**丝**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Pipa · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

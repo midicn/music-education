@@ -16,8 +16,11 @@ links:
   - "[[glossary:anh]]"
 sources:
   - 贝多芬 Hess 号的收录范围，参 The New Grove Dictionary of Music and Musicians, "Beethoven, Ludwig van"；目录本体参 Willy Hess, Verzeichnis der nicht in der Gesamtausgabe veröffentlichten Werke Ludwig van Beethovens（1957）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Hess%20Beethoven%20Supplement%20Catalogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 因为收录标准是「旧全集没有」，Hess 号既不按年代，也不与 Op.、WoO 互斥。WoO 38 的钢琴三重奏同时也标 Hess 48；有些作品在两份目录里各有一个号。查贝多芬时，三个号都要试。
 
 Hess 号不是作品价值的标记，更多是研究史的路标。**它说明「这份材料曾被旧全集遗漏」，不说明写作年份。**
+
+## 相关条目
+
+进一步对照：[[glossary:woo]]、[[glossary:opus]]、[[glossary:anh]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ Hess 号不是作品价值的标记，更多是研究史的路标。**它说明�
 Because the criterion is what the old edition omitted, Hess numbers are neither chronological nor exclusive. The Piano Trio WoO 38 is also Hess 48, and many works appear in both lists. A Beethoven search may need Op., WoO and Hess together.
 
 The number marks a gap in the old edition, not a date or a verdict on quality. **Hess is a research trail, not a timeline.**
+
+## Related entries
+
+See also: [[glossary:woo]], [[glossary:opus]], [[glossary:anh]].
 :::

@@ -16,8 +16,11 @@ links:
   - "[[glossary:incidental-music]]"
 sources:
   - 音乐剧的歌舞整合、扩声美学与二十世纪代表作品，参 The New Grove Dictionary of Music and Musicians, "Musical theatre"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Musical%20Theatre · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它从轻歌剧、歌舞杂耍与爵士乐的交汇中成形；《演艺船》把种族与家庭议题带进歌舞，《俄克拉何马！》让歌曲真正推动剧情，桑德海姆又拆开线性叙事。也有从头唱到尾的「sung-through」作品。
 
 辨析：音乐剧不是「带歌的话剧」，也不是歌剧的通俗版；判断要看它是否用流行语汇与扩声美学，以及歌舞是否承担叙事。它与轻歌剧的差别更多在二十世纪的制作方式。
+
+## 相关条目
+
+进一步对照：[[glossary:operetta]]、[[glossary:opera]]、[[glossary:incidental-music]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It formed where operetta, variety theatre and jazz met; Show Boat brought race and family into the musical, Oklahoma! made songs carry the plot, and Sondheim took linear narrative apart. Some shows are sung through from start to finish.
 
 **It is not "a play with songs"**, nor a popular version of opera: the test is its use of popular idioms and amplified sound, and whether dance and song do narrative work. Its difference from operetta lies more in twentieth-century production than in form alone.
+
+## Related entries
+
+See also: [[glossary:operetta]], [[glossary:opera]], [[glossary:incidental-music]].
 :::

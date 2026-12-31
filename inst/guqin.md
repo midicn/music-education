@@ -33,8 +33,11 @@ sources:
   - https://www.acs.psu.edu/drussell/Demos.html · 「徽位即弦的等分点（七徽为 1/2、五徽为 1/3、四徽为 1/4 …），轻触等分点即得泛音」依声学通识与古琴徽位定义
   - 「初为五弦，汉代定制为七弦；减字谱为中唐曹柔所创，只记指法弦徽、不记节奏」依乐器史
   - 「古琴属于八音中的**丝**（以蚕丝为弦）；二十世纪中期起多用钢丝尼龙弦」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Guqin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

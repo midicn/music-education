@@ -21,8 +21,11 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 乐部与乐律条目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20on%20the%20Silk%20Road · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -53,6 +56,24 @@ updated: 2026-12-18
 ## 延伸核对
 
 《丝路音乐交流》延伸对照围绕[[glossary:gongdiao]]展开；音色参照可对照[[instrument:pipa]]、[[instrument:konghou]]。条目附带的 3 条曲库参照（essen-009668、essen-000432、essen-000436）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+《丝路音乐交流》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
+
+先用一句话定位本页：胡乐沿丝路东传，琵琶、箜篌与五旦七调改写了中原音乐。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+[[instrument:pipa|琵琶]]提供了一条可核对的音色坐标——梨形四弦、六相二十四品的中国弹拨乐器 —— 它的名字描述的是"弹法"，不是乐器。拿这条描述去听《丝路音乐交流》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+[[instrument:konghou|箜篌]]提供了一条可核对的音色坐标——一个名字，三件乐器 —— 与它"不带实物"的传播。拿这条描述去听《丝路音乐交流》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+容易混淆的地方在[[glossary:gongdiao|宫调]]：中国传统音乐里调高与调式的合称。读《丝路音乐交流》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 乐部与乐律条目核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+回看《丝路音乐交流》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -84,5 +105,21 @@ Silk Road music is often imagined as one style along one route. It is a traffic 
 
 For Music on the Silk Road, further reading centres on [[glossary:gongdiao]]; timbre references include [[instrument:pipa]], [[instrument:konghou]]. The 3 catalogue references (essen-009668, essen-000432, essen-000436) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Music on the Silk Road can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: Along the Silk Road came lutes, harps and new modes that reshaped music in the Central Plains. Every reference below serves that sentence rather than opening a different topic.
+
+[[instrument:pipa|Pipa]] supplies a checkable point of timbre: China's pear-shaped four-string lute — a name that describes a playing action, not an instrument. Take that description into Music on the Silk Road and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+At the level of instruments, start with [[instrument:konghou|Konghou]]: One name, three instruments — and a craft that travelled without objects. Placed inside the forces of Music on the Silk Road, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+At the level of terms, keep [[glossary:gongdiao|Gongdiao]] distinct: The Chinese concept pairing pitch level with modal colour. Find one concrete occurrence in Music on the Silk Road, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+Returning to Music on the Silk Road, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

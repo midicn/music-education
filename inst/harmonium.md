@@ -30,8 +30,11 @@ sources:
   - https://www.acs.psu.edu/drussell/Demos.html · 「**自由簧**指簧片在一个略大的框内自由振动，频率主要由簧片本身决定；这与木管的**拍簧**（簧片互相拍打）是两种不同机制」依管乐器声学
   - 「常见音域 C2–C6」依通行乐器资料
   - 「19 世纪在欧洲的家庭、小教堂与学校广泛使用；在印度成为常用乐器」依乐器史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Harmonium · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

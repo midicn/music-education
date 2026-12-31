@@ -16,8 +16,11 @@ links:
   - "[[glossary:enharmonic-modulation]]"
 sources:
   - 等音关系与拼写的调性依据，参 The New Grove Dictionary of Music and Musicians, "Enharmonic"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Enharmonic%20Spelling · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 拼写不是随意的，它要服从调性与和声功能。例如 D 大调用 C♯ 写导音，A♭ 大调用 D♭ 写下属音；同一和弦若换成另一种等音写法，分析上的级数与倾向就会改变。弦乐与管乐演奏者还会因拼写不同而微调音准。
 
 「等音就是同一个音」是常见误解：在十二平均律键盘上听感相同，但记谱、分析与演奏并不等价；等音拼写还常被用作转调的桥。
+
+## 相关条目
+
+进一步对照：[[glossary:accidental]]、[[glossary:pitch]]、[[glossary:enharmonic-modulation]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Spelling is not arbitrary; it follows key and harmonic function. D major writes its leading note as C♯, A♭ major writes its subdominant as D♭, and respelling a chord can change its degree and tendency. String and wind players may also adjust intonation according to the spelling.
 
 Saying enharmonic notes are the same note is a common mistake. On an equal-tempered keyboard they sound alike, but notation, analysis and performance are not equivalent, and enharmonic respelling often bridges a modulation.
+
+## Related entries
+
+See also: [[glossary:accidental]], [[glossary:pitch]], [[glossary:enharmonic-modulation]].
 :::

@@ -26,8 +26,11 @@ sources:
   - The Garland Encyclopedia of World Music, Volume 5：South Asia, Routledge.
   - Walter Kaufmann, The Ragas of North India, Indiana University Press.
   - Bharata Muni, Natyashastra, translated editions (The Art of Theatre).
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Eras%20of%20Indian%20Classical%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 ## 中国对照
 
 中国五声音阶与印度拉加都把音高组织成可辨认的性格，但方法不同：中国以宫商角徵羽和律吕定音，重作品与曲牌；印度以拉加的特征音型与时段定框架，重写即兴。唐代胡乐与敦煌琵琶谱记录了两国音乐相遇的痕迹，说明两条传统并非互不相知。
+
+## 相关条目
+
+进一步对照：[[period:traditional]]、[[instrument:sitar]]、[[instrument:tabla]]、[[glossary:mode]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ First hear the drone: it barely changes, yet every ornament is measured against 
 ## China, at the same time
 
 China's pentatonic scale and the Indian raga both organise pitch into recognisable character, but by different means: China fixes tones through gong-shang-jue-zhi and the lü system, emphasising composition and qupai; India fixes a frame through characteristic figures and time of day, emphasising improvisation. Tang "foreign" music and the Dunhuang pipa scores record moments when the two traditions met, showing they were not unknown to each other.
+
+## Related entries
+
+See also: [[period:traditional]], [[instrument:sitar]], [[instrument:tabla]], [[glossary:mode]].
 :::

@@ -16,8 +16,11 @@ links:
   - "[[glossary:clipping]]"
 sources:
   - 增益与电平结构，参 Bob Katz, Mastering Audio 与 Huber & Runstein, Modern Recording Techniques
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Gain · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

@@ -23,8 +23,11 @@ instances:
 sources:
   - 柴可夫斯基生平、莫斯科时期与芭蕾创作，参 The New Grove Dictionary of Music and Musicians 的 Tchaikovsky 条目
   - 芭蕾与交响曲的听点参通行作品分析，实例说明由本站撰写
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tchaikovsky · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -55,6 +58,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《柴可夫斯基》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:ballet-music]]、[[glossary:symphony]]展开；音色参照可对照[[instrument:violin]]。条目附带的 4 条曲库参照（pdmx-000255、pdmx-000378、pdmx-000446、pdmx-001822）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+《柴可夫斯基》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
+
+先用一句话定位本页：用旋律与舞蹈把俄罗斯的抒情推向世界舞台的浪漫主义大师。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+把《柴可夫斯基》放回[[period:romantic|浪漫主义]]：1820–1900：个性、钢琴与艺术歌曲把音乐推向表达。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+术语层面要分清[[glossary:ballet-music|芭蕾音乐]]：为芭蕾舞剧写的音乐，靠节奏与配器撑起舞者的身体。回到《柴可夫斯基》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+[[glossary:symphony|交响曲]]给出了一条听辨线索——为管弦乐队写的多乐章作品，不是「放大的奏鸣曲」。把它当作尺子量《柴可夫斯基》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+[[instrument:violin|小提琴]]提供了一条可核对的音色坐标——四根弦按纯五度定弦，是管弦乐队弦乐组的高音成员。拿这条描述去听《柴可夫斯基》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+读《柴可夫斯基》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -86,5 +109,23 @@ He raised ballet music from accompaniment to concert repertoire and carried Russ
 
 For Tchaikovsky, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:ballet-music]], [[glossary:symphony]]; timbre references include [[instrument:violin]]. The 4 catalogue references (pdmx-000255, pdmx-000378, pdmx-000446, pdmx-001822) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+The article on Tchaikovsky already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
+
+One sentence fixes the subject: Romantic melodist and ballet composer who brought Russian lyricism to the world. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:romantic|Romantic]] — 1820–1900: individuality, piano literature and the art song pushed music toward personal expression. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+At the level of terms, keep [[glossary:ballet-music|Ballet Music]] distinct: Music written to carry ballet on stage, shaping the dancers' bodies through rhythm and colour. Find one concrete occurrence in Tchaikovsky, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+[[glossary:symphony|Symphony]] gives a listening cue: A large multi-movement work for orchestra — not an oversized sonata. Use it as a ruler on Tchaikovsky: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+[[instrument:violin|Violin]] supplies a checkable point of timbre: A four-string bowed instrument tuned in fifths, the upper member of the orchestral strings. Take that description into Tchaikovsky and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to Tchaikovsky, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

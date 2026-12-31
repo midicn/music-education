@@ -22,8 +22,11 @@ instances:
 sources:
   - 方法性建议，综合通用音乐教育观察整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Most%20Common%20Myths%20About%20Learning%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

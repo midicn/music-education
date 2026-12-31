@@ -17,8 +17,11 @@ links:
   - "[[glossary:inner-voice]]"
 sources:
   - 副旋律与主调织体的关系，参 The New Grove Dictionary of Music and Musicians, "Melody" 与 "Counterpoint"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Counter-melody · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

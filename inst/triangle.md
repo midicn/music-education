@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「三角铁属**体鸣**乐器 —— 钢棒本身整体振动，没有膜、没有空气柱」依 Hornbostel–Sachs 分类
   - https://www.acs.psu.edu/drussell/Demos.html · 「无固定音高；但泛音高度集中，听起来有相对明确的音高感（通常记在极高的音区）」依乐器声学与配器通识
   - 「三角铁的音量在管弦乐里出人意料地大 —— 它常能穿透整个乐队」依配器通识
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Triangle · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -111,6 +114,9 @@ updated: 2026-12-18
 {"type":"instrument","drum":81,"synth":"perc","phrase":[81,81,80,81],"label":"三角铁：开击与闷击","label_en":"Triangle — open stroke and muted stroke","hint":"注意余音的差别 —— 悬空时能响很久，托住就只剩一下","hint_en":"Hear the tail: hung freely it rings on; held, it is only a tick."}
 ```
 
+## 相关条目
+
+进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:cymbals]]、[[instrument:glockenspiel]]、[[instrument:gong]]、[[instrument:anvil]]。
 :::
 
 ::: en
@@ -190,4 +196,8 @@ Cup it in the hand and the ring disappears, leaving a tick; let it hang and the 
 ```audiolab
 {"type":"instrument","drum":81,"synth":"perc","phrase":[81,81,80,81],"label":"三角铁：开击与闷击","label_en":"Triangle — open stroke and muted stroke","hint":"注意余音的差别 —— 悬空时能响很久，托住就只剩一下","hint_en":"Hear the tail: hung freely it rings on; held, it is only a tick."}
 ```
+
+## Related entries
+
+See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:cymbals]], [[instrument:glockenspiel]], [[instrument:gong]], [[instrument:anvil]].
 :::

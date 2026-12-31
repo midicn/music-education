@@ -41,8 +41,11 @@ sources:
  - 「**秦梆**用于秦腔伴奏，**呈椭圆形，长 20 厘米**」依通行乐器资料
  - 「**2008 年，梆子（同州梆子）被列入第二批国家级非物质文化遗产名录**」依非遗名录（⚠️ 列入的是**剧种**，不是乐器本身）
  - 「梆子属于八音中的**木**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bangzi%20%28wooden%20clapper%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -169,6 +172,9 @@ updated: 2026-12-18
 | **所属族** | 中国 · 打击（**梆子腔**的击节乐器；这一组统计中的**最简形态**） |
 | **八音** | **木** —— 以硬木制成 |
 
+## 相关条目
+
+进一步对照：[[concept:rhythm]]、[[concept:meter]]、[[instrument:bangu]]、[[instrument:banhu]]、[[instrument:xiaoluo]]、[[instrument:cymbals]]、[[instrument:gong]]。
 :::
 
 ::: en
@@ -287,4 +293,8 @@ Today the four types coexist. Tongzhou bangzi entered the second national intang
 | **Sub-type** | two solid hardwood sticks (one cylindrical, one rectangular) · rectangular in the left hand, round in the right · crossed at right angles and struck together |
 | **Family** | Chinese · percussion (the time-keeper of **bangzi qiang**; the **simplest form** in this batch) |
 | **Bayin** | **wood (木)** — made of hardwood |
+
+## Related entries
+
+See also: [[concept:rhythm]], [[concept:meter]], [[instrument:bangu]], [[instrument:banhu]], [[instrument:xiaoluo]], [[instrument:cymbals]], [[instrument:gong]].
 :::

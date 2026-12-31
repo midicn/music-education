@@ -32,8 +32,11 @@ sources:
   - 「名称 cor anglais 与英国无关，源自 cor anglé（折角管）的讹变」依乐器史通说
   - 「德沃夏克第九交响曲第二乐章的主要主题由英国管奏出」依作品通行分析
   - ⚠️ 库内标题可确认为英国管的曲目只有 3 条，其中 2 条在 study 区（C3）—— 因**英国管的独奏文献本就稀少**，而这两条恰能呈现它最著名的用法（交响曲里的独奏段）与抒情性格，故在 C1 缺位时按 R8 选用并在本条写明理由
-  - "https://en.wikipedia.org/wiki/Special:Search?search=English%20Horn · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -130,6 +133,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"English Horn","synth":"reed","phrase":["E3","G3","B3","E4","G4","B4"],"label":"英国管的常用区：E3 到 B4","label_en":"The English horn's working register — E3 up to B4","hint":"注意比双簧管低五度之后那种「暗」和「远」—— 球状喇叭口把高频收掉了","hint_en":"Hear how a fifth lower turns dark and distant — the bulbous bell holds the top frequencies back."}
 ```
 
+## 相关条目
+
+进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:oboe]]、[[instrument:oboe-damore]]、[[instrument:bassoon]]。
 :::
 
 ::: en
@@ -226,4 +232,7 @@ To hear the bulb at work, find a passage where English horn and oboe alternate, 
 {"type":"instrument","gm":"English Horn","synth":"reed","phrase":["E3","G3","B3","E4","G4","B4"],"label":"英国管的常用区：E3 到 B4","label_en":"The English horn's working register — E3 up to B4","hint":"注意比双簧管低五度之后那种「暗」和「远」—— 球状喇叭口把高频收掉了","hint_en":"Hear how a fifth lower turns dark and distant — the bulbous bell holds the top frequencies back."}
 ```
 
+## Related entries
+
+See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:oboe]], [[instrument:oboe-damore]], [[instrument:bassoon]].
 :::

@@ -16,8 +16,11 @@ links:
   - "[[glossary:program-music]]"
 sources:
   - 主题变形的定义、与变奏的区别及浪漫派用法，参 The New Grove Dictionary of Music and Musicians, "Thematic transformation"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Thematic%20Transformation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它与变奏不同：变奏守着主题的结构与和声骨架，只改表面；主题变形让主题适配新场景，段落长度、速度、调性都可变。它与动机发展的区别在尺度：变形保留主题的完整轮廓，发展则拆到动机。
 
 **主题变形靠「认得出」成立。** 改得不够，戏剧性不足；改得太多，来历就断了。作曲家往往保留一个特征音程、节奏型或音色，作为追踪主题的线索。
+
+## 相关条目
+
+进一步对照：[[glossary:theme]]、[[glossary:motivic-development]]、[[glossary:program-music]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It differs from variation, which guards the theme's structure and harmonic frame and works on the surface. Transformation may reshape the theme to fit a scene, changing length, tempo and key. It differs from motivic development in scale: transformation keeps the theme's full outline, while development breaks it to the motive.
 
 **Transformation works only if the theme is still recognised.** Change too little and the drama stalls; change too much and the thread snaps. Composers usually keep one signature interval, rhythmic figure or colour as a clue.
+
+## Related entries
+
+See also: [[glossary:theme]], [[glossary:motivic-development]], [[glossary:program-music]].
 :::

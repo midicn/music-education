@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「口琴属**气鸣**乐器（自由簧）」依 Hornbostel–Sachs 分类
   - 「十孔口琴的音域约 C4–C7；**吹与吸各自对应不同的音**，因此一个孔可以得到两个音」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「**弯音（bending）**：靠口腔与气流改变簧片振动状态，使音高下降，可得半音 —— 这是口琴最独特的技术」依乐器声学与演奏通识
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Harmonica · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

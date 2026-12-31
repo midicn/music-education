@@ -18,8 +18,11 @@ instances:
 sources:
   - 本页为音阶对比练习的说明；音阶结构依据通用乐理记法
   - 实例均标注来源与许可档位，可在线试听；练习用的合成音由浏览器实时生成，非录音
-  - "https://en.wikipedia.org/wiki/Special:Search?search=One%20Melody%2C%20Three%20Keys · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -24,8 +24,11 @@ instances:
 sources:
   - 和弦听辨的三个层次（性质 / 转位 / 功能）与"功能优先"的训练次序，为通行视唱练耳教学表述
   - 功能听辨以调性中心为前提，为通行和声学与练耳教学结论
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Hearing%20Chords · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

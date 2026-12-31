@@ -22,8 +22,11 @@ instances:
 sources:
   - 塔尔贝格生平、日内瓦出身与欧洲巡演，参 The New Grove Dictionary of Music and Musicians, "Thalberg, Sigismond"
   - 十九世纪歌剧幻想曲与炫技风格的背景，参通行塔尔贝格研究；实例 why 为本站听辨提示
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sigismond%20Thalberg · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -56,6 +59,10 @@ updated: 2026-12-18
 ## 延伸核对
 
 《塔尔贝格》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:bravura]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（pdmx-000660、pdmx-002747、pdmx-000568）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 交叉核对与延伸阅读
+
+核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:romantic]]、[[instrument:piano]]、[[glossary:bravura]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
 :::
 
 ::: en
@@ -90,4 +97,7 @@ Thalberg's fame matched Liszt's in his lifetime and faded quickly after his deat
 For Sigismond Thalberg, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:bravura]]; timbre references include [[instrument:piano]]. The 3 catalogue references (pdmx-000660, pdmx-002747, pdmx-000568) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
 
+## Cross-check and further reading
+
+When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:romantic]], [[instrument:piano]], [[glossary:bravura]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

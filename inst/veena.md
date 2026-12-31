@@ -23,8 +23,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 萨拉斯瓦蒂维纳的形制、二十四品、四根主弦与三根 thala 弦、以手指拨弦与横向拉弦取滑音，参 Wikipedia "Veena" 与 The New Grove Dictionary of Music and Musicians "Vina" 条目
   - https://www.oxfordmusiconline.com/grovemusic · 「veena」作为一类乐器名与萨拉斯瓦蒂维纳的区分、Carnatic 独奏传统，参 Grove "Vina" 与南印度音乐通行叙述
   - 曲库无维纳琴录音，实例取 C1 的印度旋律、鲁特琴与钢琴曲作参照，逐条在 why 里写明取材角度
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20veena · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -142,6 +145,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Sitar","synth":"plucked","phrase":["C3","G3","C4","D4","E4","G4","E4","C4"],"label":"四根主弦上的一个来回","label_en":"One turn on the four main strings","hint":"通用音色表里没有维纳琴，这里借 Sitar 近似：听拨弦的音头、四根弦的支撑与持续音。真实的维纳琴还有三样这条试听件给不了：一、固定品上横向拉弦产生的 meend；二、三根 thala 弦的节奏持续音；三、大葫芦腔与副腔同时共鸣的厚度。","hint_en":"The General MIDI table has no veena, so a Sitar stands in: listen to the plucked attack, the support of four strings and the drone. Three things the sample cannot give you: the meend produced by pulling a string sideways across a fixed fret, the rhythmic drone of the three thala strings, and the depth of the large main chamber resonating together with the small one."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:sitar]]、[[instrument:lute]]、[[instrument:harp]]。
 :::
 
 ::: en
@@ -258,4 +264,8 @@ It is also a large instrument: modest in volume and awkward to carry, it needs a
 ```audiolab
 {"type":"instrument","gm":"Sitar","synth":"plucked","phrase":["C3","G3","C4","D4","E4","G4","E4","C4"],"label":"四根主弦上的一个来回","label_en":"One turn on the four main strings","hint":"通用音色表里没有维纳琴，这里借 Sitar 近似：听拨弦的音头、四根弦的支撑与持续音。真实的维纳琴还有三样这条试听件给不了：一、固定品上横向拉弦产生的 meend；二、三根 thala 弦的节奏持续音；三、大葫芦腔与副腔同时共鸣的厚度。","hint_en":"The General MIDI table has no veena, so a Sitar stands in: listen to the plucked attack, the support of four strings and the drone. Three things the sample cannot give you: the meend produced by pulling a string sideways across a fixed fret, the rhythmic drone of the three thala strings, and the depth of the large main chamber resonating together with the small one."}
 ```
+
+## Related entries
+
+See also: [[instrument:sitar]], [[instrument:lute]], [[instrument:harp]].
 :::

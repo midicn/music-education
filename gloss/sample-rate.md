@@ -17,8 +17,11 @@ links:
   - "[[concept:pitch]]"
 sources:
   - 采样率、奈奎斯特频率与常用工程采样率，参 The New Grove Dictionary of Music and Musicians, "Sound recording" 与 Modern Recording Techniques（Huber & Runstein）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sample%20Rate · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

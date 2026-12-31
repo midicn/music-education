@@ -16,8 +16,11 @@ links:
   - "[[glossary:singspiel]]"
 sources:
   - 萨苏埃拉的宫廷起源、大小两种形态与民族舞曲，参 The New Grove Dictionary of Music and Musicians, "Zarzuela"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Zarzuela · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 十九世纪复兴后，它分成两种规模：三幕、管弦乐与合唱的「大萨苏埃拉」，以及一幕、小乐队、描写马德里市井的「小萨苏埃拉」。巴维耶里、丘埃卡、查皮是代表作曲家。
 
 辨析：它不是西班牙语的歌剧，也不是单纯的歌舞秀；对白与塞吉迪亚、霍塔等民族舞曲的运用是识别点。与轻歌剧相比，它更强调地方色彩与社会风俗。
+
+## 相关条目
+
+进一步对照：[[glossary:opera]]、[[glossary:operetta]]、[[glossary:singspiel]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 After its nineteenth-century revival it split into two scales: the three-act género grande with orchestra and chorus, and the one-act género chico with a small band, depicting Madrid street life. Barbieri, Chueca and Chapí are representative composers.
 
 **It is not Spanish-language opera**, nor a mere song-and-dance show: dialogue and national dances such as the seguidilla and jota are the markers. Compared with operetta, it stresses local colour and social custom more strongly.
+
+## Related entries
+
+See also: [[glossary:opera]], [[glossary:operetta]], [[glossary:singspiel]].
 :::

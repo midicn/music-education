@@ -16,8 +16,11 @@ links:
   - "[[glossary:espressivo]]"
 sources:
   - religioso 的含义与用法，参 The New Grove Dictionary of Music and Musicians, "Religioso"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Religioso · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

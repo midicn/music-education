@@ -22,8 +22,11 @@ instances:
 sources:
   - Steve Barrow and Peter Dalton, The Rough Guide to Reggae（Rough Guides, 2004），用于核对金斯敦录音室与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Ska，用于交叉核对风格特征
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ska · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

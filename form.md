@@ -25,8 +25,11 @@ sources:
   - 曲式的基本组织手段（重复 / 对比 / 变奏 / 回归）与字母标记法，属曲式分析通则
   - 曲式划分以终止式与段落对比为依据，为通行表述
   - Kostka, Tonal Harmony — 曲式相关章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Musical%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

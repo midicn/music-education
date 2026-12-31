@@ -41,8 +41,11 @@ sources:
  - **节日场合**：「凡盛大节日……**如傣族 · 布朗族的泼水节，舞蹈行列都由象脚鼓手领舞**；而在**景颇族的木瑙纵歌**和**阿昌族的赶会街上**，也表演象脚鼓舞」依通行乐器资料
  - **传说两版**：一说「一位傣族武士带着一群猎人到湖边，消灭了吞噬人畜的蟒兽，**取皮蒙在空心树和竹筒上敲击取乐**，于是便形成了鼓。几年以后，有两位驯象人**把鼓改成象脚腿的形状**」；另一说「剥下蛟龙皮，**仿照象征吉祥如意的白象的脚**，作成了象脚鼓」依民间传说
  - 「象脚鼓属于八音中的**革**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Elephant-foot%20drum · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -145,6 +148,9 @@ updated: 2026-12-18
 
 手艺人的说法里，它还能模仿说话的节奏，两个鼓手可以拿鼓对话。先有岗位，再有舞；先有话说，再有曲子。一件乐器的用法，是被人一次次改宽的。
 
+## 相关条目
+
+进一步对照：[[concept:timbre]]、[[concept:rhythm]]、[[instrument:tanggu]]、[[instrument:paigu]]、[[instrument:bangu]]、[[instrument:tonggu]]、[[instrument:bianqing]]、[[instrument:naobo]]。
 :::
 
 ::: en
@@ -246,4 +252,8 @@ He organises the whole dance. Too heavy for solo playing, it appears with a gong
 In earlier days it was struck in temples for ritual, never danced; after it moved into ordinary life the two fused. Today it appears at the water festival and at Achang street fairs, and in 2011 the Dai craft of making it entered the national heritage list.
 
 Players say it can imitate the rhythm of speech, and two drummers can hold a conversation on their drums. First a post, then a dance. The uses of an instrument get widened, one generation at a time.
+
+## Related entries
+
+See also: [[concept:timbre]], [[concept:rhythm]], [[instrument:tanggu]], [[instrument:paigu]], [[instrument:bangu]], [[instrument:tonggu]], [[instrument:bianqing]], [[instrument:naobo]].
 :::

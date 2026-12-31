@@ -33,8 +33,11 @@ sources:
   - 「音域记谱 F♯2–C6（实音 B1–F5）」依通行配器资料
   - 「右手在喇叭口内靠手塞改变音色与音准，历史上曾用于改变音高」依乐器史与演奏通识
   - https://www.acs.psu.edu/drussell/Demos.html · 「管越长泛音列越密，音准容错越小 —— 这是圆号音准难的根本原因」依管乐器声学
-  - "https://en.wikipedia.org/wiki/Special:Search?search=French%20Horn · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

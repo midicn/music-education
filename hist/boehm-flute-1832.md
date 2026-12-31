@@ -21,8 +21,11 @@ instances:
 sources:
   - Grove Music Online, entry Boehm.
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Flute.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Boehm%20Flute%20System · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -55,6 +58,24 @@ updated: 2026-12-18
 ## 延伸核对
 
 《贝姆长笛体系》时间坐标落在[[period:romantic]]；音色参照可对照[[instrument:flute]]、[[instrument:recorder]]。条目附带的 3 条曲库参照（mutopia-001358、pdmx-000650、pdmx-000002）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《贝姆长笛体系》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：贝姆按声学重排音孔与按键，长笛从手艺传统变成可以计算的设计。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+时间坐标先摆正：[[period:romantic|浪漫主义]]——1820–1900：个性、钢琴与艺术歌曲把音乐推向表达。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
+
+要把《贝姆长笛体系》里的器乐色彩听具体，可以对照[[instrument:flute|长笛]]：横吹的无簧木管，气流与吹口边缘、管内空气柱耦合发声。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
+
+乐器层面先看[[instrument:recorder|竖笛]]：靠哨嘴固定通道发声的古老木管，巴洛克的标准独奏乐器。放回《贝姆长笛体系》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“Grove Music Online, entry Boehm”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+回看《贝姆长笛体系》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -88,5 +109,21 @@ This turn belongs to [[period:romantic]]; see [[instrument:flute]] and [[instrum
 
 For The Boehm Flute System, its time coordinate is [[period:romantic]]; timbre references include [[instrument:flute]], [[instrument:recorder]]. The 3 catalogue references (mutopia-001358, pdmx-000650, pdmx-000002) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+After reading the overview of The Boehm Flute System, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
+
+One sentence fixes the subject: Boehm placed holes and keys by acoustics, turning the flute from craft tradition into calculated design. Every reference below serves that sentence rather than opening a different topic.
+
+Put The Boehm Flute System back into [[period:romantic|Romantic]]: 1820–1900: individuality, piano literature and the art song pushed music toward personal expression. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
+
+[[instrument:flute|Flute]] supplies a checkable point of timbre: A reedless transverse woodwind whose air jet interacts with the embouchure edge and the air column. Take that description into The Boehm Flute System and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+At the level of instruments, start with [[instrument:recorder|Recorder]]: The old duct flute whose air is shaped by a fixed channel — the Baroque's standard solo wind. Placed inside the forces of The Boehm Flute System, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+When reading The Boehm Flute System, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

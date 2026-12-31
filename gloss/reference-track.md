@@ -17,8 +17,11 @@ links:
   - "[[glossary:lufs]]"
 sources:
   - 参考曲目的响度匹配，参 Bobby Owsinski, The Mixing Engineer's Handbook 与 Bob Katz, Mastering Audio
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Reference%20Track · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

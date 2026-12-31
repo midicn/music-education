@@ -39,8 +39,11 @@ sources:
  - 《新唐书·骠传》：「**铃钹四，制如龟兹部，周围三寸，贯以韦，击磕应节**」；清《**皇朝礼器图式**》称碰铃为**铃钹**；**乾隆二十五年（1760）用于清代凯歌乐**；**明代万历元年（1573）传入云南丽江** 依文献与通行资料
  - 「虽然在两献中碰铃的名字不同，但**均属钹类乐器**，**形状也介于铃与钹之间**，所以称为「铃钹」」；「**星是满 · 蒙古 · 藏 · 纳西 · 汉等多民族共用的互击体鸣乐器**」依通行乐器资料
  - 「碰铃属于八音中的**金**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Pengling%20%28bells%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -161,6 +164,9 @@ updated: 2026-12-18
 {"type":"instrument","drum":51,"synth":"metal","phrase":[51,51,51,51],"label":"碰铃的一碰：清脆、延音长、穿透力强","label_en":"One clash of pengling bells — bright, long-ringing, piercing","hint":"注意它是两枚小钟相碰出来的，比铙钹小得多、也亮得多 —— 通用打击乐表里没有碰铃，这里借「Ride Cymbal 1」近似","hint_en":"Hear two tiny bells colliding — far smaller and brighter than cymbals. General MIDI has no pengling, so Ride Cymbal 1 stands in."}
 ```
 
+## 相关条目
+
+进一步对照：[[concept:timbre]]、[[concept:rhythm]]、[[instrument:naobo]]、[[instrument:bianzhong]]、[[instrument:bianqing]]、[[instrument:yunluo]]、[[instrument:tonggu]]、[[instrument:muyu]]。
 :::
 
 ::: en
@@ -272,4 +278,8 @@ It can also be one bell on a stick, struck with a metal slip. Resonant bronze ri
 ```audiolab
 {"type":"instrument","drum":51,"synth":"metal","phrase":[51,51,51,51],"label":"碰铃的一碰：清脆、延音长、穿透力强","label_en":"One clash of pengling bells — bright, long-ringing, piercing","hint":"注意它是两枚小钟相碰出来的，比铙钹小得多、也亮得多 —— 通用打击乐表里没有碰铃，这里借「Ride Cymbal 1」近似","hint_en":"Hear two tiny bells colliding — far smaller and brighter than cymbals. General MIDI has no pengling, so Ride Cymbal 1 stands in."}
 ```
+
+## Related entries
+
+See also: [[concept:timbre]], [[concept:rhythm]], [[instrument:naobo]], [[instrument:bianzhong]], [[instrument:bianqing]], [[instrument:yunluo]], [[instrument:tonggu]], [[instrument:muyu]].
 :::

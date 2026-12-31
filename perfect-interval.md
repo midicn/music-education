@@ -24,8 +24,11 @@ instances:
 sources:
   - 纯音程的频率比（1:1 / 4:3 / 3:2 / 2:1）与泛音列中的位置，属音乐声学通则
   - 纯音程只有增减、不加大小的命名规则，为通行乐理表述
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Perfect%20Intervals · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

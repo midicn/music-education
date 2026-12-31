@@ -17,8 +17,11 @@ links:
   - "[[glossary:sample-rate]]"
 sources:
   - 真峰值（inter-sample peak）与限制，参通行母带教材
-  - "https://en.wikipedia.org/wiki/Special:Search?search=True-Peak%20Limiter · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

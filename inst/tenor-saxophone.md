@@ -33,8 +33,11 @@ sources:
   - 「音域记谱 B♭3–F♯6（实音 A♭2–E5）」依通行配器资料
   - 「大乐队萨克斯声部的标准编制为两支中音 + 两支次中音 + 一支上低音」依通行爵士编制惯例
   - ⚠️ 库内标题可确认为次中音萨克斯的曲目很少 —— 本条另给**同族其他支**的曲目作音色对照，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tenor%20Saxophone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

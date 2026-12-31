@@ -31,8 +31,11 @@ sources:
   - 「音域记谱 E♭3–G6（实音 D♭2–F5）」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「低音单簧管保留单簧管族的三个音区结构，只是整体下移」依管乐器声学
   - ⚠️ 库内标题可确认为低音单簧管的曲目很少 —— 本条另给两条**同族/同编制**曲目作音区与分工对照，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bass%20Clarinet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

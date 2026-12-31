@@ -34,8 +34,11 @@ sources:
   - 「钟体用浑铸法与分铸法铸成，工匠以耳测听音、用锐石打磨钟坯内壁来保证发音精准」依湖北省博物馆资料
   - 「年代约公元前 433 年（战国早期），1978 年出土于湖北随州擂鼓墩一号墓；出土时仍悬挂于钟架上，音律仍准确」依湖北省博物馆资料
   - 「编钟属于八音中的**金**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bianzhong · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -142,6 +145,9 @@ updated: 2026-12-18
 
 低音深沉，中音圆润，高音清脆，余音长，音与音靠叠置做出厚度。一钟双音还能当和音用，一口钟就成一个音程。定音鼓可以临时调音，钟不能，它只能提前铸好。
 
+## 相关条目
+
+进一步对照：[[concept:pitch]]、[[concept:chromatic]]、[[concept:timbre]]、[[instrument:guqin]]、[[instrument:pipa]]、[[instrument:dizi]]、[[instrument:gong]]、[[instrument:tubular-bells]]、[[instrument:timpani]]。
 :::
 
 ::: en
@@ -247,4 +253,8 @@ How wide a set reaches was settled at the foundry. The Zeng Hou Yi set has 65 be
 ```
 
 Deep in the bass, round in the middle, bright at the top, with a long ring that cannot be wiped away, so thickness comes from overlapping notes. The two pitches of one bell can be used as a chord. A timpani can be retuned in performance; a bell cannot, and must be cast right the first time.
+
+## Related entries
+
+See also: [[concept:pitch]], [[concept:chromatic]], [[concept:timbre]], [[instrument:guqin]], [[instrument:pipa]], [[instrument:dizi]], [[instrument:gong]], [[instrument:tubular-bells]], [[instrument:timpani]].
 :::

@@ -30,8 +30,11 @@ sources:
  - **流派与传承群体**：「据华秋萍 1819 年《琵琶谱》载，当时存**南 · 北两派**。至 19 世纪末 20 世纪初，江南（长江下游）地区形成四派：**无锡派 · 平湖派 · 崇明派 · 浦东派**，均以发源地命名」；「1920—30 年代，上海**汪昱庭**（1872—1951）代表的新流派成型」；「同期，**王露**（1877—1921）代表的早期**北派**主要存续于**山东省**」；「诸派差异体现于不同曲目 · 演奏技法及对同曲的相异诠释，然**整体皆属文人传统范畴**，共享诸多基本特征与曲目」依新格罗夫与辞书资料
  - **尺子量不到的地方**：「**低社会地位乐人**是传承琵琶独奏的另一群体。他们于**街头茶馆**奏琵琶谋生，音乐依赖**口传**，曲目多采自**民歌或地方戏曲**。《**龙船**》为其典型曲目——描绘民间节庆龙舟竞渡的市井喧腾场景，由若干『**锣鼓段**』（模仿打击乐音响）与民歌曲调段落交替构成。盲人乐师**阿炳**（1893—1950）是该群体杰出代表」；「约 1920 年代起，现代知识分子群体开始影响琵琶独奏传统……按**十二平均律**重置品位，采用**简谱或五线谱**记谱……**刘天华**1927 年作《改进操》与《歌舞引》为此类创作典范。具影响力的现代教育家包括**卫仲乐 · 林石城**」依新格罗夫音乐与音乐家辞典
  - **明清流派源流**：「明清时期形成**浙江 · 直隶 · 无锡**等流派，其中无锡派华秋苹融合南北技法编撰《华氏谱》」；「清朝乾嘉时期……中国琵琶大体分为南北两系，**南以浙江陈牧夫为代表，北则以直隶王君锡为翘首**」依辞书资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20pipa%27s%20civil%20and%20martial%20pieces · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -153,6 +156,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Shamisen","synth":"plucked","phrase":["A2","A2","D3","D3","A3","E5","A2"],"label":"重音与余音：文曲的「静」与武曲的「威」（借三味线音色近似）","label_en":"Weight and after-ring — the civil 'stillness' and the martial 'might' (shamisen standing in)","hint":"通用音色表里没有琵琶，这里沿用本维度「琵琶」条目所用的近似音色。请听两头：文曲求「静」与「余音」（左手推拉吟揉 · 长轮），武曲求「威」与「雄壮」（右手扫拂 · 满轮 · 煞音）—— 同一件乐器，两种用力方式","hint_en":"General MIDI has no pipa; this reuses the stand-in from the pipa page. Listen for two ends: the civil style wants stillness and after-ring (left-hand slides and soft rolls), the martial wants might (right-hand sweeps and hard rolls)."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:pipa]]、[[instrument:guqin-notation]]、[[concept:timbre]]、[[concept:pitch]]。
 :::
 
 ::: en
@@ -274,4 +280,8 @@ A classification is made by someone for something. It explains much, not everyth
 ```audiolab
 {"type":"instrument","gm":"Shamisen","synth":"plucked","phrase":["A2","A2","D3","D3","A3","E5","A2"],"label":"重音与余音：文曲的「静」与武曲的「威」（借三味线音色近似）","label_en":"Weight and after-ring — the civil 'stillness' and the martial 'might' (shamisen standing in)","hint":"通用音色表里没有琵琶，这里沿用本维度「琵琶」条目所用的近似音色。请听两头：文曲求「静」与「余音」（左手推拉吟揉 · 长轮），武曲求「威」与「雄壮」（右手扫拂 · 满轮 · 煞音）—— 同一件乐器，两种用力方式","hint_en":"General MIDI has no pipa; this reuses the stand-in from the pipa page. Listen for two ends: the civil style wants stillness and after-ring, the martial wants might — one instrument, two ways of using force."}
 ```
+
+## Related entries
+
+See also: [[instrument:pipa]], [[instrument:guqin-notation]], [[concept:timbre]], [[concept:pitch]].
 :::

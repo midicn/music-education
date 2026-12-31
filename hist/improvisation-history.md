@@ -22,8 +22,11 @@ instances:
 sources:
   - Paul Berliner, Thinking in Jazz (University of Chicago Press).
   - Grove Music Online, entry "Improvisation".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Tradition%20of%20Improvisation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -54,6 +57,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《即兴的传统》时间坐标落在[[period:baroque]]、[[period:modern]]；延伸对照围绕[[glossary:concerto]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（atepp-002773、atepp-001261、giantmidi-006448）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《即兴的传统》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：即兴不是古典音乐的反面，而是它长期隐藏的创作方式。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+时间坐标先摆正：[[period:baroque|巴洛克音乐]]——通奏低音、大小调与戏剧性表达，如何催生歌剧、协奏曲与赋格。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
+
+历史背景不是装饰。[[period:modern|现代]]的坐标是：1900–1945：调性被拆开，节奏与形式重新发明。读《即兴的传统》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+容易混淆的地方在[[glossary:concerto|协奏曲]]：独奏与乐队既合作又对抗，华彩段是独奏的舞台。读《即兴的传统》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+要把《即兴的传统》里的器乐色彩听具体，可以对照[[instrument:piano|钢琴]]：键盘击弦的弦鸣乐器，能靠触键控制力度，全音域乐器之一。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
+
+条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“Paul Berliner, Thinking in Jazz (University of Chicago Press)”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+读《即兴的传统》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -85,5 +108,23 @@ Improvisation crosses [[period:baroque]] and [[period:modern]]. The cadenza belo
 
 For The Tradition of Improvisation, its time coordinate is [[period:baroque]], [[period:modern]]; further reading centres on [[glossary:concerto]]; timbre references include [[instrument:piano]]. The 3 catalogue references (atepp-002773, atepp-001261, giantmidi-006448) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+The article on The Tradition of Improvisation already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
+
+One sentence fixes the subject: Improvisation is not the opposite of classical music but a creative practice it long kept hidden. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:baroque|Baroque Music]] — Basso continuo, major-minor tonality and dramatic expression gave birth to opera, the concerto and the fugue. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+Historical context is not decoration. The coordinate for [[period:modern|Modern]] is: 1900–1945: tonality was taken apart, and rhythm and form were reinvented. Read it beside the dates and places in The Tradition of Improvisation; the timeline separates conditions already present at the time from influences that formed only later.
+
+[[glossary:concerto|Concerto]] gives a listening cue: Soloist and orchestra cooperating and competing — the cadenza is the soloist's stage. Use it as a ruler on The Tradition of Improvisation: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+At the level of instruments, start with [[instrument:piano|Piano]]: A keyboard-struck chordophone with touch-sensitive dynamics — one of the few full-range instruments. Placed inside the forces of The Tradition of Improvisation, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+When reading The Tradition of Improvisation, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

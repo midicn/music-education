@@ -33,8 +33,11 @@ sources:
   - "https://midi.org/specs"
   - 结构依通行制琴资料：小槌敲击金属叉齿（tine），叉齿与音条（tone bar）构成类似音叉的振子，电磁拾音器拾取振动后送放大器
   - 「Rhodes 由 Harold Rhodes 创制，先后经 Pre-Piano、Fender Rhodes、Mark I、Mark II 等阶段；MK1 Stage 73 为经典型号」依制造商沿革资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Rhodes%20Electric%20Piano · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

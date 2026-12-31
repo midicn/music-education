@@ -36,8 +36,11 @@ sources:
  - **ARP 1050：序列化音频（不只电压）** —— 「**ARP 2500 常配 1050 Mix-Sequencer——不同于只产生电压的当代音序器，**1050 也能序列化音频信号——**序列的每一步可以来自完全不同的声源**」；「**8 个位置可以顺序运行或拆成两个独立的四步音序器**；它那**垂直一列 8 个白色方形按钮会亮起指示活动步**」依专题类资料
  - **TR-808 的编程范式（1980 · 详见鼓机条）** —— 「**步进编程：用户在 16 步网格上一次一步输入图样，点按按钮放置声音 · 图样链接：最多 32 个图样链成歌 · accent track：一条独立的力度音序轨道 · 独立输出**」→ **「808 的步进输入工作流成了鼓编程的模板」**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「音序器属**电鸣**（Electrophone · 电压序列发生器）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20sequencer · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -133,6 +136,9 @@ ARP 的 1050 更进一步：它序列的不只是电压，还有声音本身，�
 
 HS 分类：电鸣（Electrophone）· 电压序列发生器 · 步进机制 · CV 与门脉冲输出 · 八音：不适用，音序器在八音之外。
 
+## 相关条目
+
+进一步对照：[[instrument:voltage-control]]、[[instrument:moog-modular]]、[[instrument:prophet-5]]、[[instrument:hammond-organ]]、[[concept:pitch]]、[[concept:articulation]]。
 :::
 
 ::: en
@@ -228,4 +234,7 @@ ARP's 1050 sequenced audio too, each step from a different source. By the TR-808
 
 HS class: Electrophone · voltage sequence generator · step mechanism · CV and gate output · Bayin: not applicable.
 
+## Related entries
+
+See also: [[instrument:voltage-control]], [[instrument:moog-modular]], [[instrument:prophet-5]], [[instrument:hammond-organ]], [[concept:pitch]], [[concept:articulation]].
 :::

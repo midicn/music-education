@@ -30,8 +30,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 「女高音/中音/次中音三型的定弦为 G–C–E–A 且第 1 弦为高音 G（复入式定弦）；上低音型为 D–G–B–E」属通行乐器学常识
   - 起源自 19 世纪葡萄牙马德拉群岛的 braguinha，1879 年由移民带到夏威夷，依通行乐器史叙述
   - ⚠️ 库内没有标题或作曲家可确认指向尤克里里的曲目 —— 本条给出的 5 首是**单声部传统舞曲**（尤克里里最典型的用途是给这类旋律配和弦），音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ukulele · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

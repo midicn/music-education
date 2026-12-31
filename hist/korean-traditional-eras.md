@@ -26,8 +26,11 @@ sources:
   - The Garland Encyclopedia of World Music, Volume 7：East Asia, Routledge.
   - National Museum of Korea, collections and essays on traditional Korean music.
   - Andrew Killick, "Korean Music", in The Garland Encyclopedia of World Music, Volume 7.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Eras%20of%20Korean%20Traditional%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 ## 中国对照
 
 中国朝鲜族聚居区与朝鲜半岛共享阿里郎等曲目，说明音乐跨越现代边界流动。更长的历史上，中国乐制影响韩国宫廷雅乐，本土乡乐又与之并行，形成双重体系；中国的礼乐则更强调雅乐与俗乐的分工。两者都把外来制度本土化，但韩国保留了雅乐与乡乐并立的清晰分类。
+
+## 相关条目
+
+进一步对照：[[period:traditional]]、[[instrument:gayageum]]、[[instrument:janggu]]、[[glossary:mode]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ First hear the triple metre and falling cadence of Arirang, the most recognisabl
 ## China, at the same time
 
 Chinese Korean communities share pieces such as Arirang with the peninsula, showing how music crosses modern borders. Over the longer history, Chinese institutions shaped Korean court aak while native hyangak ran alongside it, forming a double system; Chinese ritual music put more weight on the division between yayue and suyue. Both localised an imported institution, but Korea preserved the clear classification of aak and hyangak standing side by side.
+
+## Related entries
+
+See also: [[period:traditional]], [[instrument:gayageum]], [[instrument:janggu]], [[glossary:mode]].
 :::

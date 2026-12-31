@@ -22,8 +22,11 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Guqin%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -56,6 +59,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《古琴传统》延伸对照围绕[[glossary:jianzipu]]、[[glossary:dapu]]、[[glossary:qiyun]]展开；音色参照可对照[[instrument:guqin]]。条目附带的 3 条曲库参照（essen-000191、essen-000517、chinafolk-000171）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+《古琴传统》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
+
+先用一句话定位本页：古琴以减字谱、散按泛音与文人琴境，形成中国最古老的独奏传统。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+要把《古琴传统》里的器乐色彩听具体，可以对照[[instrument:guqin|古琴]]：七弦无品的中国文人乐器 —— 散·按·泛三种音色，十三徽就是弦的等分点。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
+
+[[glossary:jianzipu|减字谱]]给出了一条听辨线索——古琴专用的指法谱，用拼合的减笔字记弦、徽与指法。把它当作尺子量《古琴传统》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+术语层面要分清[[glossary:dapu|打谱]]：把只记指法的古琴谱整理成可弹的定节奏版本。回到《古琴传统》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+术语层面要分清[[glossary:qiyun|气韵]]：中国艺术的核心品评语，在音乐里指气息与余韵。回到《古琴传统》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+读《古琴传统》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -89,5 +112,23 @@ The qin is often confused with the guzheng, or assumed to play only five notes. 
 
 For The Guqin Tradition, further reading centres on [[glossary:jianzipu]], [[glossary:dapu]], [[glossary:qiyun]]; timbre references include [[instrument:guqin]]. The 3 catalogue references (essen-000191, essen-000517, chinafolk-000171) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+After reading the overview of The Guqin Tradition, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
+
+One sentence fixes the subject: With jianzipu tablature and three kinds of string sound, the guqin became China's classic solo tradition of the literati. Every reference below serves that sentence rather than opening a different topic.
+
+To hear the instrumental colour of The Guqin Tradition concretely, compare [[instrument:guqin|Guqin]]: The seven-string fretless literati zither of China — three ways to sound one note, and thirteen studs that are simply the string's division points. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+At the level of terms, keep [[glossary:jianzipu|Jianzipu (Qin Tablature)]] distinct: Qin tablature that fuses abbreviated characters into one sign for string, position and finger. Find one concrete occurrence in The Guqin Tradition, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+The easy confusion lies in [[glossary:dapu|Dapu (Realizing Qin Tablature)]]: Turning a rhythm-less qin tablature into a coherent, playable piece. While reading The Guqin Tradition, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+[[glossary:qiyun|Qiyun (Breath and Resonance)]] gives a listening cue: A key Chinese aesthetic ideal: the breath that drives a phrase and the resonance that lingers. Use it as a ruler on The Guqin Tradition: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+Returning to The Guqin Tradition, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

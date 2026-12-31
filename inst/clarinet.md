@@ -32,8 +32,11 @@ sources:
   - 「音域记谱 E3–C7（实音 D3–B♭6）」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「圆柱管只产生奇次泛音、超吹得十二度，因此单簧管拥有三个性格差异明显的音区」依管乐器声学
   - 「现代单簧管键系分成法式 Böhm 体系与德式 Oehler 体系两支」依乐器史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Clarinet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

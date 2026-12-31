@@ -16,8 +16,11 @@ links:
   - "[[glossary:operetta]]"
 sources:
   - 法国抒情歌剧的中间规模、旋律优先与代表作曲家，参 The New Grove Dictionary of Music and Musicians, "Opéra lyrique"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Lyric%20Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 古诺《罗密欧与朱丽叶》、马斯内《埃罗底亚德》把重心放在旋律与女声上；乐队规模适中，合唱不再讲历史，而是烘托气氛。它影响了意大利与俄罗斯的抒情歌剧。
 
 辨析：opéra lyrique 有历史边界，不是「抒情的歌剧」这种形容；意大利语 opera lirica 只是「歌剧」的日常说法。与轻歌剧比，它不说白；与音乐剧比，它不扩声。
+
+## 相关条目
+
+进一步对照：[[glossary:opera]]、[[glossary:grand-opera]]、[[glossary:operetta]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Gounod's Roméo et Juliette and Massenet's Hérodiade put melody and the female voice first; the orchestra stays moderate, and the chorus colours the scene rather than narrating history. The style reached Italy and Russia as well.
 
 The term names a historical French form, not any opera that happens to be lyrical; in Italian, opera lirica simply means opera. Unlike operetta it avoids spoken satire, and unlike musical theatre it neither amplifies nor dances.
+
+## Related entries
+
+See also: [[glossary:opera]], [[glossary:grand-opera]], [[glossary:operetta]].
 :::

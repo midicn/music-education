@@ -24,6 +24,10 @@ sources:
   - 方法性建议，综合通用成人音乐教学经验整理，不涉及外部数据引用
   - 涉及的旋律均标注来源与许可档位，可在线试听
 updated: 2026-12-17
+reviewed_on: 2026-12-17
+next_review: 2027-06-15
+freshness: current
+source_level: B
 ---
 
 ::: zh

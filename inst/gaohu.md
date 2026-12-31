@@ -23,17 +23,15 @@ instances:
  - essen-000275 | 《三元里抗英》（EsAC 世界民谣档案，档案例题作 Sanyuanli kang ying · 广东） —— 「广东」：高胡的故乡，就是它一辈子的岗位（广东音乐 · 粤剧）—— 这条广东民歌作地域参照（C1 · 站点开放声明）
  - chinafolk-007774 | 《五更鸟》 —— 「鸟」：高胡名曲里有易剑泉的《鸟投林》—— 这条民歌里也是一只鸟（C3 · 仅限学习研究）
 sources:
- - https://en.wikipedia.org/wiki/Special:Search?search=Gaohu · **创制（1920 年代 · 中西合璧）**：「高胡，**高音二胡**的简称，又叫**粤胡**，是一种弓弦乐器，**于 1920 年代由司徒梦岩及其学生吕文成创制，取代了二弦的位置**，成为广东音乐和粤剧的主要伴奏乐器」；另一记：「20 世纪 20 年代，擅长演奏二胡的**吕文成**结识了**小提琴家司徒梦岩**，两人相互影响。吕文成结合中西弓弦乐器的特色，**改二胡丝弦为小提琴钢弦**，**采用双腿夹奏的方式**，创制了独具岭南风韵的高胡」；又记：「他打破二胡横置膝上的传统持奏方式，创造性地**将琴筒置于右腿，以竖式持琴法**配合**四度定弦的提升**，催生出音色清越 · 穿透力极强的『高胡』」依维基与央视 · 中山日报资料
  - **从"硬弓"到"软弓"（编制之变）**：「广东音乐早期沿用粤剧伴奏形式，以**二弦 · 竹提胡 · 三弦 · 月琴 · 横箫**组成『**五架头**』，因整体音色**高亢嘹亮**，被称为『**硬弓组合**』。20 世纪 20 年代……（高胡创制后）随后，**高胡与扬琴 · 秦琴 · 洞箫和椰胡组成『软弓五架头』**，更加擅长表现**细腻的感情变化**。在此基础上，广东音乐进一步吸收**小提琴 · 萨克斯 · 吉他**等西洋乐器」；「广东音乐**从『硬』到『软』的演进**背后，是音乐人融会贯通 · 拥抱变化的创新精神」；「高胡**以清亮的音色撑起岭南丝竹独有的筋骨和气韵**」依央视资料
- - https://en.wikipedia.org/wiki/Special:Search?search=Gaohu · **形制与定弦**：「高胡的**琴筒比二胡小**，**皮膜和音窗通常是圆形**，定弦是 **G4 到 D5**，**比二胡高四度**」；传统粤式高胡「**龙头圆琴筒无底座**」依维基资料
- - https://en.wikipedia.org/wiki/Special:Search?search=Gaohu · **持琴法与"狼音"**：「高胡是**坐着演奏**，大腿**夹住皮膜和音窗以控制音色 · 音量，并能减少狼音**」；「演奏时**皮膜向右**，**弓毛置于两弦之间，弓杆置于外侧**」；「高胡在演奏时，一般多用**双膝夹持琴筒**，以利于**消除杂音**」依维基与央视资料
- - https://en.wikipedia.org/wiki/Special:Search?search=Gaohu · **音色与方言**：「高胡的音色比二胡**清澈明丽**，因此常用于演奏**欢快明媚**的曲」；「**细腻的滑音 · 丰富的加花**等演奏技巧，让高胡的琴声**贴合粤语独有的抑扬声调**」；「不同于广东音乐传统二弦的粗犷，高胡以清亮的音色撑起岭南丝竹独有的筋骨和气韵」依维基与央视资料
- - https://en.wikipedia.org/wiki/Special:Search?search=Gaohu · **作品与演奏家**：吕文成《醒狮》《**步步高**》《青梅竹马》《**平湖秋月**》· 易剑泉《**鸟投林**》· 任光《**彩云追月**》· 刘天一《鱼游春水》· 林韵《春到田间》· 乔飞《珠江之恋》；演奏家 **吕文成**（1898—1981）· **刘天一**（1910—1990）· 甘尚时 · **余其伟** · 陈国产 · 高润鸿（粤剧拍和）；「为满足模仿管弦乐团的民乐团对高音域弓弦乐器的需求，（高胡）与**二胡 · 中胡 · 板胡 · 大提琴（或革胡）和低音提琴（或低音革胡）**组成弓弦乐器组」依维基资料
  - **被改编时也没被换掉**：「新中国成立后，**彭修文**等作曲家将广东音乐改编为大型民族管弦乐时，**依旧保留高胡声部，没有替换为二胡**，比如 20 世纪 50 年代改编创作的民族管弦版《步步高》《彩云追月》」依央视资料
  - **《步步高》与《平湖秋月》的写法**：《步步高》「全曲以**密集三连音**构建递进式旋律框架，犹如**阶梯层层攀升**」，「**木鱼**以均匀短促的敲击勾勒出**点状节奏**，与弦乐绵延不绝的线性旋律形成精妙的『**点线对话**』」；《平湖秋月》「开篇，吕文成以**独特的滑音技法**在琴弦上游走，宛如月光倾泻湖面时泛起的粼粼波光」，「他大胆**引入钢琴作为伴奏乐器**」依中山日报资料
  - 「高胡属于八音中的**丝**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Gaohu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +107,9 @@ updated: 2026-12-18
 | **所属族** | 中国 · 拉弦（**广东音乐 · 粤剧**的当家；又名**粤胡**） |
 | **八音** | **丝** |
 
+## 相关条目
+
+进一步对照：[[concept:pitch]]、[[concept:timbre]]、[[instrument:erhu]]、[[instrument:banhu]]、[[instrument:yangqin]]、[[instrument:muyu]]。
 :::
 
 ::: en
@@ -183,4 +184,8 @@ The repertoire follows. Lü's Step by Step stacks dense triplets while the woodb
 | Sub-type | soprano erhu (smaller box · usually round skin and sound window · traditional Cantonese form: dragon-head round box, no base) · two strings · tuned G4–D5, a fourth above the erhu · played seated, box gripped between the legs |
 | **Family** | Chinese · bowed (the lead of **Guangdong music and Cantonese opera**; also called **yuehu**) |
 | **Bayin** | **silk (丝)** |
+
+## Related entries
+
+See also: [[concept:pitch]], [[concept:timbre]], [[instrument:erhu]], [[instrument:banhu]], [[instrument:yangqin]], [[instrument:muyu]].
 :::

@@ -23,8 +23,11 @@ instances:
 sources:
   - Rickey Vincent, Funk：The Music, the People, and the Rhythm of the One（St. Martin's Press, 1996），用于核对放克的代表人物与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Funk，用于交叉核对风格特征与谱系
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Funk · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -52,6 +55,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《放克》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 4 条曲库参照（groove-001079、groove-001058、groove-000275、groove-000011）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+读完《放克》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
+
+先用一句话定位本页：和声退到背后，鼓与贝斯用切分和留白把一拍变成主角。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+历史背景不是装饰。[[period:contemporary|当代]]的坐标是：1945 至今：序列、电子、极简与频谱并行的时代。读《放克》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+容易混淆的地方在[[glossary:syncopation|切分]]：把重音放在弱拍或拍与拍之间。读《放克》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+[[instrument:electric-guitar|电吉他的发声原理]]提供了一条可核对的音色坐标——弦扰动磁场，线圈里长出电流 —— 共鸣箱退休，拾音器上岗。拿这条描述去听《放克》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+[[instrument:drum-kit|爵士鼓组]]提供了一条可核对的音色坐标——底鼓军鼓嗵鼓镲片组合成一套，由一个人用四肢同时演奏。拿这条描述去听《放克》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+条目附带的 4 条曲库实例先要读清身份：它们是节奏型或片段，不是某个乐队的历史录音，也不是整首作品的替代。用它们核对速度、重音位置与留白，再把同一套耳朵带回本流派自己的唱片；示例只说明律动骨架，不替风格划定全部边界。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+读《放克》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -80,5 +103,23 @@ Funk need not be slow; fast funk is just as tight. Nor is it loose repetition, s
 
 For Funk, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 4 catalogue references (groove-001079, groove-001058, groove-000275, groove-000011) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+After reading the overview of Funk, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
+
+One sentence fixes the subject: Harmony steps back while drums and bass turn a single beat into the main event through syncopation and space. Every reference below serves that sentence rather than opening a different topic.
+
+Historical context is not decoration. The coordinate for [[period:contemporary|Contemporary]] is: 1945 to today: serialism, electronics, minimalism and spectral music run in parallel. Read it beside the dates and places in Funk; the timeline separates conditions already present at the time from influences that formed only later.
+
+The easy confusion lies in [[glossary:syncopation|Syncopation]]: Putting the accent on a weak beat, or between beats. While reading Funk, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+[[instrument:electric-guitar|How the electric guitar makes sound]] supplies a checkable point of timbre: The string disturbs a magnetic field and a current grows in the coil — the soundbox retires, the pickup clocks in. Take that description into Funk and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+[[instrument:drum-kit|Drum Kit]] supplies a checkable point of timbre: Kick, snare, toms and cymbals assembled into one set — played by a single person with four limbs. Take that description into Funk and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+The 4 catalogue examples attached to this entry need one caveat first: they are rhythmic patterns or fragments, not historical recordings by a band and not replacements for whole works. Use them to check tempo, accent placement and spacing, then take the same ears back to the genre's own records; an example shows a rhythmic frame, not the whole boundary of a style.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+When reading Funk, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

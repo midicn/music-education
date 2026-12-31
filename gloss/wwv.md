@@ -16,8 +16,11 @@ links:
   - "[[glossary:opus]]"
 sources:
   - 瓦格纳 WWV 的编排与《指环》分号，参 The New Grove Dictionary of Music and Musicians, "Wagner, Richard"；目录本体参 John Deathridge, Martin Geck and Egon Voss, Wagner Werk-Verzeichnis（1986）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=WWV%20Wagner%20Works%20Catalogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 但《指环》四部共用 WWV 86，再以 A–D 区分：《莱茵的黄金》86A、《女武神》86B、《齐格弗里德》86C、《众神的黄昏》86D。四部写作跨了二十年，字母却按戏剧顺序排；《汤豪瑟》WWV 70 也同时容纳德累斯顿版与巴黎版。
 
 瓦格纳极少使用 Op. 号，作品几乎只靠 WWV 识别，所以 86 后面必须带上字母才算完整。**WWV 把作品与手稿放在一起编号，号不等于完成日期。**
+
+## 相关条目
+
+进一步对照：[[glossary:s]]、[[glossary:trv]]、[[glossary:opus]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 The Ring breaks that order. Its four operas share WWV 86 and are distinguished by letters: Das Rheingold 86A, Die Walküre 86B, Siegfried 86C, Götterdämmerung 86D. They were composed across two decades, yet the letters follow the drama's sequence, not the dates. Tannhäuser, WWV 70, likewise covers the Dresden and Paris versions.
 
 Wagner used opus numbers very rarely, so WWV is usually the work's only identity, and 86 alone is incomplete without its letter. **WWV numbers works and sources together; the number is not a completion date.**
+
+## Related entries
+
+See also: [[glossary:s]], [[glossary:trv]], [[glossary:opus]].
 :::

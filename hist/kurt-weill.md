@@ -22,8 +22,11 @@ instances:
 sources:
   - 魏尔生平、魏玛时期合作与百老汇作品，参 The New Grove Dictionary of Music and Musicians, "Weill, Kurt"
   - 《三分钱歌剧》与百老汇音乐剧的语境，参通行音乐戏剧研究；实例为无乐器标注的改编谱，说明为本站听辨提示
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Kurt%20Weill · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

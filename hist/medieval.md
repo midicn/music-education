@@ -25,8 +25,11 @@ sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Medieval music".
   - Richard Hoppin, Medieval Music (Norton, 1978).
   - Richard Taruskin, The Oxford History of Western Music, vol. 1.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Medieval%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -158,6 +161,10 @@ updated: 2026-12-18
 ## 中国对照
 
 同一千年里，中国经历南北朝至明初。唐代宫廷燕乐与法曲规模宏大，宋代词乐把旋律与长短句绑定，古琴谱与工尺谱先后成熟，佛教梵呗与道教斋仪也大量用乐。中西都从口传与仪式起步，但中国的记谱长期服务单声部旋律。
+
+## 相关条目
+
+进一步对照：[[period:renaissance]]、[[glossary:mass]]、[[glossary:mode]]、[[instrument:organ]]。
 :::
 
 ::: en
@@ -289,4 +296,8 @@ Begin with chant: do not count beats, follow the pause at each phrase's end. The
 ## China, at the same time
 
 In the same millennium China moved from the Southern and Northern Dynasties to the early Ming. Tang court yanyue and faqu were large-scale, Song ci joined melody to irregular verse, guqin and gongche notation matured, and Buddhist and Daoist ritual used music widely. Both worlds began with oral tradition and ritual, but Chinese notation served a single line.
+
+## Related entries
+
+See also: [[period:renaissance]], [[glossary:mass]], [[glossary:mode]], [[instrument:organ]].
 :::

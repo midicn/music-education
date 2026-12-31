@@ -16,8 +16,11 @@ links:
   - "[[glossary:key]]"
 sources:
   - 罗马数字和声标记的级数与性质，参 The New Grove Dictionary of Music and Musicians, "Analysis"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Roman%20Numeral · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它把具体音名抽象成功能关系，因此同一进行在不同调里写法相同，转调与模进一眼可见；加上 6、6/4、7 等数字还能标转位与七和弦。
 
 要避免把数字当成绝对和弦名：脱离调性，V 没有意义；遇到借用和弦还要写降号或升号（如 ♭VI、♯iv°）。分析时先定调，再读数字，顺序不能反。
+
+## 相关条目
+
+进一步对照：[[glossary:scale-degree]]、[[glossary:triad]]、[[glossary:key]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 The notation abstracts away letter names, so the same progression looks identical in every key and modulations or sequences are easy to see. Added figures such as 6, 6/4 or 7 mark inversions and seventh chords.
 
 Avoid reading numerals as absolute chord names: a V means nothing without a key, and borrowed chords need flats or sharps, as in ♭VI or ♯iv°. Establish the key first, then read the number.
+
+## Related entries
+
+See also: [[glossary:scale-degree]], [[glossary:triad]], [[glossary:key]].
 :::

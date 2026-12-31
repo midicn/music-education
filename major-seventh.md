@@ -28,6 +28,10 @@ sources:
   - 大七和弦 = 大三和弦 + 大七度；根音到七音为 11 个半音，属和声学通则
   - 大七和弦在 20 世纪和声与爵士中成为稳定的色彩和弦，为通行表述
 updated: 2026-12-16
+reviewed_on: 2026-12-16
+next_review: 2027-06-14
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -23,8 +23,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 三味线形制（三弦 · 皮膜琴身 · 无品长颈 · 拨子）与三种用法，参 Wikipedia 与 Grove 的 "Shamisen" 条目
   - https://www.oxfordmusiconline.com/grovemusic · 津轻三味线与高桥竹山，参 Grove 与 Groemer, The Spirit of Tsugaru
   - 曲库曲库无三味线录音
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20shamisen · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +97,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Shamisen","synth":"plucked","phrase":["B2","E3","B3","E4","B3","A3","E3","B2"],"label":"本调子：四度上去，五度回来","label_en":"Honchoshi: up a fourth, back by a fifth","hint":"GM 表里有 Shamisen，这里用采样走本调子。真实三味线少了三样：拨子撞皮的噪音、sawari 的嗡声、为穿过舞台保留的硬音头。","hint_en":"The GM table has a Shamisen patch, used for a honchoshi figure. It cannot give you the plectrum noise on skin, the sawari buzz, or the hard attack kept to cut through a stage."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:sanxian]]、[[instrument:banjo]]、[[instrument:koto]]。
 :::
 
 ::: en
@@ -160,4 +166,8 @@ Three jobs: gidayū (bunraku) pits a narrator against a thick-necked shamisen; n
 ```audiolab
 {"type":"instrument","gm":"Shamisen","synth":"plucked","phrase":["B2","E3","B3","E4","B3","A3","E3","B2"],"label":"本调子：四度上去，五度回来","label_en":"Honchoshi: up a fourth, back by a fifth","hint":"GM 表里有 Shamisen，这里用采样走本调子。真实三味线少了三样：拨子撞皮的噪音、sawari 的嗡声、为穿过舞台保留的硬音头。","hint_en":"The GM table has a Shamisen patch, used for a honchoshi figure. It cannot give you the plectrum noise on skin, the sawari buzz, or the hard attack kept to cut through a stage."}
 ```
+
+## Related entries
+
+See also: [[instrument:sanxian]], [[instrument:banjo]], [[instrument:koto]].
 :::

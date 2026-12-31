@@ -16,8 +16,11 @@ links:
   - "[[glossary:rondo]]"
 sources:
   - 三部曲式的结构、对比段与再现写法，参 The New Grove Dictionary of Music and Musicians, "Ternary form"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ternary%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 中间段常转入关系调、下属调或同名调，性格、织体、音区都要与 A 拉开距离；否则回来时没有对比可解。若 A 的再现被压缩、只取开头，或 B 与 A 的材料互相渗透，就介于三部与回归二部之间。
 
 **三部曲式的关键是「完整的回来」。** 只回来一句便收尾，是二部；回来之后又展开成新段落，则接近回旋或奏鸣曲式。听时先记住 A 的收束方式，再听它第二次是否原样落地。
+
+## 相关条目
+
+进一步对照：[[glossary:binary-form]]、[[glossary:da-capo]]、[[glossary:rondo]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 The middle usually moves to a related, subdominant or parallel key and changes character, texture and register, so the return has something to resolve. If the return is shortened to its opening phrase, or B and A share material, the result sits between ternary and rounded binary.
 
 **The test is a complete return.** A single recalled phrase that leads to the close is binary; a return that develops further leans toward rondo or sonata form. Memorise how A closes, then hear whether it closes the same way again.
+
+## Related entries
+
+See also: [[glossary:binary-form]], [[glossary:da-capo]], [[glossary:rondo]].
 :::

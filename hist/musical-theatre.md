@@ -23,8 +23,11 @@ instances:
 sources:
   - Larry Stempel, Showtime：A History of the Broadway Musical Theater（W. W. Norton, 2010），用于核对百老汇音乐剧的年代与作品
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Musical Theatre，用于交叉核对体裁边界与人物
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Musical%20Theatre · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -52,6 +55,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《音乐剧》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:musical-theatre]]展开；音色参照可对照[[instrument:voice]]、[[instrument:trumpet]]。条目附带的 4 条曲库参照（pdmx-001853、pdmx-002775、pdmx-000551、pdmx-000545）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+读完《音乐剧》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
+
+先用一句话定位本页：用流行唱法把戏剧唱段接起来，歌要推动情节，而不是停下来抒情。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+历史背景不是装饰。[[period:contemporary|当代]]的坐标是：1945 至今：序列、电子、极简与频谱并行的时代。读《音乐剧》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+术语层面要分清[[glossary:musical-theatre|音乐剧]]：用歌曲、对白与舞蹈推进剧情的现代舞台音乐戏剧。回到《音乐剧》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+[[instrument:voice|人声]]提供了一条可核对的音色坐标——肺提供气流，声带产生有声音源，声道塑造元音与音色。拿这条描述去听《音乐剧》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+要把《音乐剧》里的器乐色彩听具体，可以对照[[instrument:trumpet|小号]]：嘴唇激励的高音铜管，常用降B或C调，以阀门改变管长。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
+
+条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+读《音乐剧》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -80,5 +103,23 @@ Musical theatre is not opera, since it relies on microphones and popular singing
 
 For Musical Theatre, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:musical-theatre]]; timbre references include [[instrument:voice]], [[instrument:trumpet]]. The 4 catalogue references (pdmx-001853, pdmx-002775, pdmx-000551, pdmx-000545) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+After reading the overview of Musical Theatre, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
+
+One sentence fixes the subject: Popular singing carries the drama forward, so a song must move the plot rather than pause it for a lyric. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:contemporary|Contemporary]] — 1945 to today: serialism, electronics, minimalism and spectral music run in parallel. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+The easy confusion lies in [[glossary:musical-theatre|Musical Theatre]]: Modern stage music that drives a story through songs, dialogue and dance. While reading Musical Theatre, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+At the level of instruments, start with [[instrument:voice|The human voice]]: Airflow powers vocal-fold vibration, while the vocal tract shapes vowels and timbre. Placed inside the forces of Musical Theatre, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+[[instrument:trumpet|Trumpet]] supplies a checkable point of timbre: A high brass instrument excited by the lips, commonly in B♭ or C, with valves that change tube length. Take that description into Musical Theatre and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to Musical Theatre, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

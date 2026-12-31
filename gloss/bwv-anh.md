@@ -16,8 +16,11 @@ links:
   - "[[glossary:hess]]"
 sources:
   - BWV Anh. 的分组与佩措尔德归属，参 The New Grove Dictionary of Music and Musicians, "Bach, Johann Sebastian"；目录本体参 Wolfgang Schmieder, Bach-Werke-Verzeichnis（1990 修订版）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=BWV%20Anh.%20Bach%20Appendix · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 附录号不表示创作年代。BWV Anh. 114 与 115 是《安娜·玛格达莱娜笔记本》里的两首小步舞曲，长期题作巴赫，现在通常归到佩措尔德（Christian Petzold）名下；它们仍用 Anh. 号流通，只因为旧版谱与唱片已经这样印了。
 
 同一首曲子可能先有 Anh. 号，后来移入正编或别人的目录；反过来，新发现的伪作也会被补进附录。**Anh. 号是一张「待定」标签，不是年份，更不是巴赫真迹的证书。**
+
+## 相关条目
+
+进一步对照：[[glossary:bwv]]、[[glossary:anh]]、[[glossary:hess]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 An appendix number says nothing about when a piece was written. BWV Anh. 114 and 115 are the two minuets from the Notebook for Anna Magdalena Bach, long printed as Bach and now usually credited to Christian Petzold. They still circulate under Anh. numbers because old scores and recordings were issued that way.
 
 A piece may begin in the appendix and later move into the main catalogue or another composer's list; newly exposed spurious works may be added in turn. **Anh. is a "pending" label, not a date and not a certificate of Bach's hand.**
+
+## Related entries
+
+See also: [[glossary:bwv]], [[glossary:anh]], [[glossary:hess]].
 :::

@@ -16,8 +16,11 @@ links:
   - "[[glossary:key]]"
 sources:
   - 定义与借用和弦的用法参 The New Grove Dictionary of Music and Musicians, "Modal mixture"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Modal%20Mixture · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 借用和弦常出现在下属功能与终止之前。降 VI 与降 VII 可下行接属，iv 中的降六级常与属音形成半音叹息，皮卡迪三度则可视为终止处的调式交替。它们让音乐在不离开主调的情况下变暗或变亮。
 
 **借用和弦不等于转调。** 新调没有建立，也没有新主音的终止式确认；它也不等于半音经过和弦，后者是横向的声部运动。判断时看主音与终止式是否仍守住原调，而不是只看出现了几个变化音。
+
+## 相关条目
+
+进一步对照：[[glossary:mode]]、[[glossary:chord]]、[[glossary:key]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Borrowed chords usually appear in subdominant areas and before cadences. ♭VI and ♭VII may descend to the dominant, the ♭6 of iv sighs against 5, and a Picardy third is mixture at the final cadence. They darken or brighten the music without leaving the key.
 
 **Mixture is not modulation.** No new tonic is established and no cadence confirms a new key; nor is it a chromatic passing chord, a horizontal voice-leading event. Judge by whether the tonic and cadences still hold the old key, not by the number of accidentals.
+
+## Related entries
+
+See also: [[glossary:mode]], [[glossary:chord]], [[glossary:key]].
 :::

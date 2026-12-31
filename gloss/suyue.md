@@ -16,8 +16,11 @@ links:
   - "[[glossary:xiqu]]"
 sources:
   - 俗乐与雅乐的对举、历代俗乐的范围与用途，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Suyue%20%28Secular%20Music%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

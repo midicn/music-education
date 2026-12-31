@@ -13,8 +13,12 @@ alias: [写歌, 作曲入门, 写一首歌, songwriting path]
 order: 3
 sources:
   - 本页为路径导航，链接目标为已发布条目（2026-12-01 核对）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Writing%20a%20Song · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+  - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

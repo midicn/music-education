@@ -16,8 +16,11 @@ links:
   - "[[glossary:polar-pattern]]"
 sources:
   - 麦克风类型与录音基础，参 Huber & Runstein, Modern Recording Techniques 与 Bartlett, Practical Recording Techniques
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Microphone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 按换能方式，常见的有动圈、电容与铝带三类；按用途还可分人声、乐器、测量等。选麦先看声源、声压级与所需指向性，再看手头的前置放大器。摆位改变往往比换一支更贵的麦更明显。
 
 常见误解是以为贵麦就能录好一切。麦克风只忠实记录它所在位置听到的声音，房间、距离与角度同样决定结果；先学会听位置，再谈型号。
+
+## 相关条目
+
+进一步对照：[[glossary:condenser-microphone]]、[[glossary:dynamic-microphone]]、[[glossary:polar-pattern]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Common types are dynamic, condenser and ribbon, grouped by transduction, with models for voice, instruments and measurement. Choose by source, sound pressure level and desired polar pattern, then by the preamp on hand. Moving a microphone often changes the result more than spending more on one.
 
 The usual mistake is assuming a costly microphone records everything well. It reports only what reaches its position, so room, distance and angle matter just as much. Learn to listen to placement before shopping for models.
+
+## Related entries
+
+See also: [[glossary:condenser-microphone]], [[glossary:dynamic-microphone]], [[glossary:polar-pattern]].
 :::

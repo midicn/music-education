@@ -16,8 +16,11 @@ links:
   - "[[glossary:monitoring]]"
 sources:
   - 辅助发送与辅助总线，参 Huber & Runstein, Modern Recording Techniques 与 Bobby Owsinski, The Mixing Engineer's Handbook
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Aux%20Send · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

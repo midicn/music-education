@@ -15,8 +15,11 @@ links:
   - "[[glossary:suyue]]"
 sources:
   - 信天游的两句结构、比兴手法、代表曲目与流传地域，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Xintianyou · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

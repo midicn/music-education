@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Chorale Prelude, 用于核对体裁类型划分
   - Peter Williams, The Organ Music of J. S. Bach, 用于核对巴赫众赞歌前奏曲的写法分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Chorale%20Prelude · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -51,6 +54,24 @@ updated: 2026-12-18
 ## 延伸核对
 
 《众赞歌前奏曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:counterpoint]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（pdmx-000808、mutopia-000437、mutopia-000241、mutopia-000246）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+《众赞歌前奏曲》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
+
+先用一句话定位本页：管风琴把一首赞美诗拆开、加花、对位化。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+历史背景不是装饰。[[period:baroque|巴洛克音乐]]的坐标是：通奏低音、大小调与戏剧性表达，如何催生歌剧、协奏曲与赋格。读《众赞歌前奏曲》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+乐器层面先看[[instrument:organ|管风琴]]：用键盘控制气阀、让气流进入音管的气鸣乐器，音可无限持续。放回《众赞歌前奏曲》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+[[glossary:counterpoint|对位]]给出了一条听辨线索——几条独立旋律同时走，各自成立又彼此咬合。把它当作尺子量《众赞歌前奏曲》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+回看《众赞歌前奏曲》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -79,5 +100,21 @@ A chorale prelude is not improvised accompaniment, since most are written works 
 
 For Chorale Prelude, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:counterpoint]]; timbre references include [[instrument:organ]]. The 4 catalogue references (pdmx-000808, mutopia-000437, mutopia-000241, mutopia-000246) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+After reading the overview of Chorale Prelude, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
+
+One sentence fixes the subject: The organ takes a hymn tune apart, ornaments it and sets it in counterpoint. Every reference below serves that sentence rather than opening a different topic.
+
+Put Chorale Prelude back into [[period:baroque|Baroque Music]]: Basso continuo, major-minor tonality and dramatic expression gave birth to opera, the concerto and the fugue. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
+
+At the level of instruments, start with [[instrument:organ|Organ]]: Keys open valves that admit air into pipes — an aerophone whose notes can sustain indefinitely. Placed inside the forces of Chorale Prelude, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+[[glossary:counterpoint|Counterpoint]] gives a listening cue: Independent melodic lines moving together, each complete and interlocking. Use it as a ruler on Chorale Prelude: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to Chorale Prelude, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - 鲍罗丁生平、化学教职与五人团关系，参 The New Grove Dictionary of Music and Musicians, "Borodin, Aleksandr"
   - 《伊戈尔王》的续完过程与《在中亚细亚草原上》的背景，参通行鲍罗丁研究；实例 why 为本站听辨提示
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Alexander%20Borodin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -57,6 +60,24 @@ updated: 2026-12-18
 ## 延伸核对
 
 《鲍罗丁》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:symphony]]、[[glossary:string-quartet]]展开。条目附带的 4 条曲库参照（pdmx-001105、pdmx-001200、pdmx-002458、giantmidi-000313）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+《鲍罗丁》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
+
+先用一句话定位本页：化学教授出身的俄国作曲家，写下草原与波罗维茨。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+把《鲍罗丁》放回[[period:romantic|浪漫主义]]：1820–1900：个性、钢琴与艺术歌曲把音乐推向表达。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+[[glossary:symphony|交响曲]]给出了一条听辨线索——为管弦乐队写的多乐章作品，不是「放大的奏鸣曲」。把它当作尺子量《鲍罗丁》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+[[glossary:string-quartet|弦乐四重奏]]给出了一条听辨线索——四件弦乐器、每声部一人，靠对话而不是指挥。把它当作尺子量《鲍罗丁》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+回看《鲍罗丁》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -91,5 +112,21 @@ His harmony and scoring shaped Rimsky-Korsakov and the French school, and the Po
 
 For Alexander Borodin, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:symphony]], [[glossary:string-quartet]]. The 4 catalogue references (pdmx-001105, pdmx-001200, pdmx-002458, giantmidi-000313) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+After reading the overview of Alexander Borodin, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
+
+One sentence fixes the subject: A chemistry professor who wrote the steppes and the Polovtsian Dances. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:romantic|Romantic]] — 1820–1900: individuality, piano literature and the art song pushed music toward personal expression. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+At the level of terms, keep [[glossary:symphony|Symphony]] distinct: A large multi-movement work for orchestra — not an oversized sonata. Find one concrete occurrence in Alexander Borodin, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+At the level of terms, keep [[glossary:string-quartet|String Quartet]] distinct: Four string instruments, one player per part, held together by conversation rather than a conductor. Find one concrete occurrence in Alexander Borodin, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to Alexander Borodin, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

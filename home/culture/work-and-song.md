@@ -22,8 +22,11 @@ instances:
 sources:
   - 劳动歌唱的功能通识性介绍；具体形态因劳动种类与地区差异很大，不作完整分类
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Work%20and%20Song%20%E2%80%94%20the%20Movement%20Is%20the%20Meter · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -35,8 +35,11 @@ sources:
   - 四个空弦的音高（G3 D4 A4 E5）依通行乐谱，属公有领域
   - 巴洛克琴与现代琴在琴颈角度、低音梁、指板长度、琴弦材质上的差异，依通行制琴史叙述
   - 「**琴体越大 → 声音越低**（弦长与共鸣体同步增大）」依弦鸣乐器原理 —— 这也是小提琴族四件成为一组的原因
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Violin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

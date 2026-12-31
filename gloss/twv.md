@@ -15,8 +15,11 @@ links:
   - "[[glossary:hwv]]"
 sources:
   - 泰勒曼 TWV 与 TVWV 的分工，参 The New Grove Dictionary of Music and Musicians, "Telemann, Georg Philipp"；目录本体参 Martin Ruhnke, Telemann-Werke-Verzeichnis（1984）与 Werner Menke, Telemann-Vokalwerke-Verzeichnis（1982）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=TWV%20Telemann%20Works%20Catalogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -25,6 +28,10 @@ updated: 2026-12-18
 它按体裁分组，不按年代：51 是独奏协奏曲，55 是乐队组曲，43 是四重奏，40 是无通奏低音的重奏。大调用大写字母，小调用小写，所以 TWV 55:g4 与 TWV 55:G4 是两部不同的作品。
 
 声乐与器乐分属两套目录，同一部作品不会同时占两边的号；但《宴席音乐》这类出版集里的曲子，除 TWV 号外还常按集内位置引用。引用时要把冒号后的调性与序号写全，单写 TWV 55 只说明体裁。**TWV 固定的是体裁与调性，不是写作年份。**
+
+## 相关条目
+
+进一步对照：[[glossary:bwv]]、[[glossary:hwv]]。
 :::
 
 ::: en
@@ -33,4 +40,8 @@ updated: 2026-12-18
 The system is by genre, not by date: 51 is the solo concerto, 55 the orchestral suite, 43 the quartet, 40 chamber music without continuo. Major keys use capitals and minor keys lower case, so TWV 55:g4 and TWV 55:G4 are different works.
 
 Vocal and instrumental music sit in separate catalogues; a piece in a collection such as Tafelmusik may also be cited by its place in that print. Quote the whole number, since TWV 55 alone names only a genre. **TWV fixes genre and key, not a year.**
+
+## Related entries
+
+See also: [[glossary:bwv]], [[glossary:hwv]].
 :::

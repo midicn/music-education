@@ -16,8 +16,11 @@ links:
   - "[[glossary:meter]]"
 sources:
   - Cut time 与 alla breve 的拍号关系，参 The New Grove Dictionary of Music and Musicians, "Alla breve"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Cut%20Time · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它常被当作「快一点的 4/4」，但记谱意义不止于速度。拍的单位变大，音乐的重心也跟着变：同样的音符在 cut time 里更强调两拍骨架，适合进行曲、快板交响曲与复调段落。
 
 常见误解：看到竖线就以为只是提醒「演奏得快」。竖线首先改变的是拍的单位与分组，速度是随之而来的效果。
+
+## 相关条目
+
+进一步对照：[[glossary:alla-breve]]、[[glossary:common-time]]、[[glossary:meter]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It is often called "faster 4/4", yet the notation does more than speed things up. A larger beat changes the centre of gravity: the same notes stress a two-beat frame, which suits marches, fast symphonic movements and contrapuntal passages.
 
 A common mistake is to see the stroke as a simple reminder to play fast. The stroke first changes the beat unit and grouping; the quicker pace follows from that.
+
+## Related entries
+
+See also: [[glossary:alla-breve]], [[glossary:common-time]], [[glossary:meter]].
 :::

@@ -15,8 +15,11 @@ links:
   - "[[glossary:bwv-anh]]"
 sources:
   - 德奥作品目录中 Anhang 的用法，参 The New Grove Dictionary of Music and Musicians, "Bach, Johann Sebastian" 与 "Buxtehude, Dieterich"；目录本体分别参 BWV 与 BuxWV
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Anh.%20Appendix%20Numbers · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -25,6 +28,10 @@ updated: 2026-12-18
 它不是创作顺序，也不表示作品次一等。BWV Anh. 分三组：仅存残片或已佚之作、真伪难定之作、旧归巴赫而今已改归他人之作。以 B-A-C-H 为主题的赋格 BWV Anh. 45 长期题作巴赫，现在多归克内希特（Justin Heinrich Knecht）名下；布克斯特胡德的附录也收了十三首伪作。
 
 随着研究变化，作品会在附录与正编、或附录与他人目录之间移动，旧号仍留在唱片与旧版谱上。**Anh. 记录的是归属状态，不是年代，也不是排名。**
+
+## 相关条目
+
+进一步对照：[[glossary:bwv]]、[[glossary:bwv-anh]]。
 :::
 
 ::: en
@@ -33,4 +40,8 @@ updated: 2026-12-18
 It is not a chronology, and it is not a rank. In BWV Anh. the entries fall into three groups: works lost or surviving only in fragments, works of uncertain authorship, and works once given to Bach but now assigned elsewhere. The B-A-C-H Fugue, BWV Anh. 45, was long ascribed to Bach and is now credited to Justin Heinrich Knecht; Buxtehude's appendix holds thirteen spurious pieces.
 
 As research changes, a work can move between an appendix, a main catalogue or another composer's list, while the old number survives on recordings. **Anh. records status of attribution, not date or quality.**
+
+## Related entries
+
+See also: [[glossary:bwv]], [[glossary:bwv-anh]].
 :::

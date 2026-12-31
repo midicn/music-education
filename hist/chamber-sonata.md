@@ -23,8 +23,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Sonata, 用于核对巴洛克两类奏鸣曲的划分
   - Charles Rosen, Sonata Forms, 用于核对十八世纪以后键盘声部地位的变化
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Chamber%20Sonata · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -52,6 +55,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《室内奏鸣曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:sonata]]展开；音色参照可对照[[instrument:cello]]、[[instrument:piano]]。条目附带的 4 条曲库参照（pdmx-000271、musicnet-000166、musicnet-000224、musicnet-000218）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+读完《室内奏鸣曲》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
+
+先用一句话定位本页：一件独奏乐器加键盘，两个人把奏鸣曲谈成对话。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+把《室内奏鸣曲》放回[[period:baroque|巴洛克音乐]]：通奏低音、大小调与戏剧性表达，如何催生歌剧、协奏曲与赋格。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+[[glossary:sonata|奏鸣曲]]给出了一条听辨线索——多乐章的器乐作品，不等于「奏鸣曲式」。把它当作尺子量《室内奏鸣曲》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+要把《室内奏鸣曲》里的器乐色彩听具体，可以对照[[instrument:cello|大提琴]]：抱在膝间演奏的男中音弦乐器，音色最接近人声，独奏曲目从巴赫开始。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
+
+[[instrument:piano|钢琴]]提供了一条可核对的音色坐标——键盘击弦的弦鸣乐器，能靠触键控制力度，全音域乐器之一。拿这条描述去听《室内奏鸣曲》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+回看《室内奏鸣曲》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -80,5 +103,23 @@ A chamber sonata is not a scaled-down sonata, since in the Baroque it stood besi
 
 For Chamber Sonata, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:sonata]]; timbre references include [[instrument:cello]], [[instrument:piano]]. The 4 catalogue references (pdmx-000271, musicnet-000166, musicnet-000224, musicnet-000218) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+After reading the overview of Chamber Sonata, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
+
+One sentence fixes the subject: One solo instrument with a keyboard, a sonata argued between two players. Every reference below serves that sentence rather than opening a different topic.
+
+Put Chamber Sonata back into [[period:baroque|Baroque Music]]: Basso continuo, major-minor tonality and dramatic expression gave birth to opera, the concerto and the fugue. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
+
+The easy confusion lies in [[glossary:sonata|Sonata]]: A multi-movement instrumental work — not the same as "sonata form". While reading Chamber Sonata, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+At the level of instruments, start with [[instrument:cello|Cello]]: The baritone of the string family, held between the knees — its voice is the closest to a human one. Placed inside the forces of Chamber Sonata, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+To hear the instrumental colour of Chamber Sonata concretely, compare [[instrument:piano|Piano]]: A keyboard-struck chordophone with touch-sensitive dynamics — one of the few full-range instruments. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to Chamber Sonata, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

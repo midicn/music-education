@@ -16,8 +16,11 @@ links:
   - "[[glossary:daw]]"
 sources:
   - 位深、量化噪声与每比特 6 dB 动态范围的通行表述，参 Modern Recording Techniques（Huber & Runstein）与 The New Grove Dictionary of Music and Musicians, "Sound recording"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bit%20Depth · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

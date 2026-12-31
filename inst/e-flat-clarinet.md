@@ -31,8 +31,11 @@ sources:
   - 「音域记谱 E3–G6（实音 G3–B♭6）」依通行配器资料
   - 「在管乐团中承担主旋律的高八度加强，在管弦乐中用于极端亮色」依通行配器惯例
   - ⚠️ 库内没有标题可确认为高音单簧管的曲目 —— 本条给出的是**含该乐器的标准管乐团编制**与**同族单簧管曲目**，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=E-flat%20Clarinet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

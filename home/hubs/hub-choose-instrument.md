@@ -13,8 +13,12 @@ alias: [乐器枢纽, 选乐器, 学什么乐器, instrument hub]
 order: 303
 sources:
   - 本页为导航页，内容为据实整理；乐器站实测 292 个产物页（2026-10-03）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=I%20Want%20to%20Learn%20an%20Instrument · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+  - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「风铃属**体鸣**的无音高乐器（个别形制有相对音高但不构成音阶）」依 Hornbostel–Sachs 分类
   - https://www.acs.psu.edu/drussell/Demos.html · 「管越短音越高，因此一排管可做出向上或向下的滑扫效果」依乐器声学
   - 「风触发时其节奏不由任何人控制 —— 这是打击乐里少见的"非演奏者决定"的乐器」依通行认知
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Wind%20Chimes · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -121,6 +124,9 @@ updated: 2026-12-18
 
 一件东西能在法器、乐器、陈设之间来回走，说明它靠的从来不是曲目，是那一声本身。
 
+## 相关条目
+
+进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:rainstick]]、[[instrument:tubular-bells]]、[[instrument:gong]]、[[instrument:maracas]]。
 :::
 
 ::: en
@@ -210,4 +216,8 @@ Both are hung metal tubes, but a tubular bell gives one note per tube with a tai
 East Asian eaves carried wind bells long ago; the wind rang them, and music had nothing to do with it. Twentieth-century orchestras took the hand-triggered row in, film scoring made it a standard transition, and today it mostly hangs on a balcony, still sounding when the air moves.
 
 An object that travels between ritual, instrument and furnishing is not relying on repertoire. It relies on that one sound.
+
+## Related entries
+
+See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:rainstick]], [[instrument:tubular-bells]], [[instrument:gong]], [[instrument:maracas]].
 :::

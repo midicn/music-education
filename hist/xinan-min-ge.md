@@ -23,8 +23,11 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与地域核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Southwest%20China%20Folk%20Songs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -55,6 +58,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《西南民歌》延伸对照围绕[[glossary:shange]]、[[glossary:sanban]]展开；音色参照可对照[[instrument:dizi]]、[[instrument:suona]]。条目附带的 4 条曲库参照（essen-000495、essen-000016、essen-000032、essen-000279）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《西南民歌》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：川滇黔的山歌与号子，羽调长句、高腔起句和下滑句尾连成一片。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+容易混淆的地方在[[glossary:shange|山歌]]：在山野田间唱的歌，节奏自由、音调高亢，多即兴。读《西南民歌》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+乐器层面先看[[instrument:dizi|笛子]]：常见形制有吹孔、膜孔与六个按音孔，笛膜参与形成音色。放回《西南民歌》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+[[instrument:suona|唢呐]]提供了一条可核对的音色坐标——木管、铜碗、苇哨的"外来户"—— 音量洪大，而八音只好把它塞进最近的一个旧类别。拿这条描述去听《西南民歌》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+容易混淆的地方在[[glossary:sanban|散板]]：撤掉固定节拍的板式，节奏跟着语气走。读《西南民歌》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+条目列出的 4 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与地域核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+读《西南民歌》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -86,5 +109,23 @@ A common mistake is to treat all southwest song as minority music. Han mountain 
 
 For Southwest China Folk Songs, further reading centres on [[glossary:shange]], [[glossary:sanban]]; timbre references include [[instrument:dizi]], [[instrument:suona]]. The 4 catalogue references (essen-000495, essen-000016, essen-000032, essen-000279) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Southwest China Folk Songs can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: Mountain songs and work songs of Sichuan, Yunnan and Guizhou, in yu mode with high openings and falling closes. Every reference below serves that sentence rather than opening a different topic.
+
+At the level of terms, keep [[glossary:shange|Shange (Mountain Songs)]] distinct: Open-air songs with free rhythm, high tessitura and improvised verses. Find one concrete occurrence in Southwest China Folk Songs, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+[[instrument:dizi|Dizi]] supplies a checkable point of timbre: A common form has an embouchure hole, a membrane hole and six finger holes; the membrane contributes to timbre. Take that description into Southwest China Folk Songs and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+At the level of instruments, start with [[instrument:suona|Suona]]: A wooden pipe with a bronze bell and a reed — an import so loud that the bayin could only file it under the nearest old category. Placed inside the forces of Southwest China Folk Songs, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+At the level of terms, keep [[glossary:sanban|Sanban]] distinct: A free-metre style with the beat withdrawn — rhythm follows the phrasing. Find one concrete occurrence in Southwest China Folk Songs, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+The 4 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+Returning to Southwest China Folk Songs, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

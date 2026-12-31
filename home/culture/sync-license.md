@@ -21,8 +21,11 @@ instances:
 sources:
   - 同步授权流程的通识介绍，不构成法律意见；具体项目请咨询专业人士
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20for%20Video%20%E2%80%94%20How%20Sync%20Licensing%20Actually%20Works · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

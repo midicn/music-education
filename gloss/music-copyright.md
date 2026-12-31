@@ -17,8 +17,11 @@ links:
   - "[[glossary:sync-license]]"
 sources:
   - 音乐版权中「作品（composition）」与「录音（master）」的二分，参 The New Grove Dictionary of Music and Musicians, "Copyright" 与通行音乐产业教材；通识说明，不构成法律意见
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Copyright · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

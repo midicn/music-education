@@ -26,8 +26,11 @@ sources:
   - Grove Music Online, entry "China" (The New Grove Dictionary of Music and Musicians).
   - The Garland Encyclopedia of World Music, Volume 7：East Asia, Routledge.
   - 湖北省博物馆《曾侯乙墓》考古报告，文物出版社。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20Institutions%20of%20Chinese%20Dynasties · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 ## 中国对照
 
 这一条本身就是中国音乐的内部脉络。若与欧洲同期比较，中国把音高关系写成律吕制度，并让编钟把制度固化成器物；欧洲则把音高关系写成调式与后来的大小调，靠理论著作与记谱传播。一个重制度与器物的可校准性，一个重理论与作品的可记录性，两条路径塑造了各自的声音记忆。
+
+## 相关条目
+
+进一步对照：[[period:traditional]]、[[period:medieval]]、[[instrument:bianzhong]]、[[glossary:gongdiao]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ First hear how a pentatonic frame settles on a mode, then how a held final sylla
 ## China, at the same time
 
 This entry traces an internal Chinese line. Against contemporary Europe, China wrote pitch relations into the lü system and fixed the system in bronze bells; Europe wrote them into modes and later major-minor tonality, spreading them through treatises and notation. One emphasised the calibratability of institution and object, the other the recordability of theory and work; each shaped its own sound memory.
+
+## Related entries
+
+See also: [[period:traditional]], [[period:medieval]], [[instrument:bianzhong]], [[glossary:gongdiao]].
 :::

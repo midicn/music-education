@@ -33,8 +33,11 @@ sources:
  - **House 与 rave 的两大预设** —— 「**M1 的两个预设被 90 年代 house 与 rave 音乐大量使用：『Piano16』与『Organ2』**」—— **对照 DX7 的 E.PIANO 1（1986 年冠军单曲的 40%）：**「**每一台王牌合成器都有一两支统治舞池的预设**」；「**Madonna 的 Vogue · Queen 的 Don't Try So Hard · 后来的 Beyoncé 与 Calvin Harris**」
  - **谱系与软件复刻** —— 「**M1 一直生产到 1995 年底——比它的后继 T 系列停产还久**」；「**Trinity → Triton（1999 · M1 之后 Korg 最成功）→ Kronos**」；「**Korg Legacy Collection 与 iM1 app 软件复刻**」—— **一条从 1988 到今天不断的血脉**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「工作站属**电鸣**（Electrophone · PCM 采样 + 减法处理 + 音序 + 效果的一体机）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20music%20workstation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

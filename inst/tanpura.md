@@ -23,8 +23,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 坦布拉的四弦定音、以空弦拨奏提供持续音、jawari 琴桥与 jiva 线产生泛音，参 Wikipedia "Tanpura" 与 The New Grove Dictionary of Music and Musicians "Tanpura" 条目
   - https://www.oxfordmusiconline.com/grovemusic · 米拉杰（Miraj）制琴传统与电子坦布拉的替代现象，参 Grove "Tanpura" 与印度音乐研究通行叙述
   - 曲库无坦布拉录音，实例取 C1 的印度旋律、持续音管风琴与钢琴曲作参照，逐条在 why 里写明取材角度
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20tanpura · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -131,6 +134,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Sitar","synth":"plucked","phrase":["C3","G3","C4","C3","G3","C4","C3"],"label":"四根空弦：Pa–Sa–Sa–Sa","label_en":"Four open strings: Pa–Sa–Sa–Sa","hint":"通用音色表里没有坦布拉，这里借 Sitar 的空弦近似：听四根弦按顺序拨响、余响互相接上。真实的坦布拉还有两样这条试听件给不了：一、jiva 线擦过弧形琴桥产生的高频「沙沙」泛音；二、真琴每个音的衰减与轻微不等间隔，让持续音像呼吸；电子坦布拉正是把这两样抹平了。","hint_en":"The General MIDI table has no tanpura, so open Sitar strings stand in: listen to the four strings plucked in order, each ring overlapping the next. Two things the sample cannot give you: the fine high-frequency buzz of the jiva thread grazing the curved bridge, and the natural decay and slight irregularity that make a real tanpura breathe — exactly what an electronic tanpura smooths away."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:sitar]]、[[instrument:harmonium]]、[[instrument:guqin]]。
 :::
 
 ::: en
@@ -236,4 +242,8 @@ There is a loss in that convenience: an electronic tanpura gives a steady, sine-
 ```audiolab
 {"type":"instrument","gm":"Sitar","synth":"plucked","phrase":["C3","G3","C4","C3","G3","C4","C3"],"label":"四根空弦：Pa–Sa–Sa–Sa","label_en":"Four open strings: Pa–Sa–Sa–Sa","hint":"通用音色表里没有坦布拉，这里借 Sitar 的空弦近似：听四根弦按顺序拨响、余响互相接上。真实的坦布拉还有两样这条试听件给不了：一、jiva 线擦过弧形琴桥产生的高频「沙沙」泛音；二、真琴每个音的衰减与轻微不等间隔，让持续音像呼吸；电子坦布拉正是把这两样抹平了。","hint_en":"The General MIDI table has no tanpura, so open Sitar strings stand in: listen to the four strings plucked in order, each ring overlapping the next. Two things the sample cannot give you: the fine high-frequency buzz of the jiva thread grazing the curved bridge, and the natural decay and slight irregularity that make a real tanpura breathe — exactly what an electronic tanpura smooths away."}
 ```
+
+## Related entries
+
+See also: [[instrument:sitar]], [[instrument:harmonium]], [[instrument:guqin]].
 :::

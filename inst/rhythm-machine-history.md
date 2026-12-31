@@ -33,8 +33,11 @@ sources:
  - **发明人互评（两大宗师的耳朵）** —— **J.J. Cale 对 Rhythm Ace**：「**An old Japanese drum box that went bomp-chink, bomp-chink.（一台老日本鼓盒，砰-叮、砰-叮）**」； **Roger Linn 对 TR-808**：「**It sounded like crickets.（听起来像蟋蟀）**」—— **对照 808 条（LinnDrum 立场「录来的真实」）**：**发明人互评都是「贬」——但两个「贬」都被舞池翻案**
  - **一句话总结** —— 「**Human creativity often thrives on technological flaws.**（人的创造力常在技术缺陷上繁荣）」——**六步长路的总纲**：**Rhythmicon 的「失败」· Sideman 的「土气」· Rhythm King 的「限制」· 808 的「假」——每一步的缺陷都是下一步的燃料**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「节奏机属**电鸣**（Electrophone · 预置/可编程节奏发生器）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20rhythm%20machine%2C%20evolved · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -219,6 +222,9 @@ J.J. Cale 对 Rhythm Ace：「An old Japanese drum box that went bomp-chink, bom
 {"type":"instrument","gm":"Synth Drum","synth":"bowed","phrase":["C1","C1","G1","C1"],"label":"六十年的节拍：从伴奏到主角（借合成鼓近似）","label_en":"Sixty years of beats — from accompaniment to protagonist (a synth drum stands in)","hint":"节拍机的本质是「节奏的发生器」——这条合成鼓采样取其 kick 的骨架。真实节拍机的三样特征这里听不出来：一是预置与可编程的分野（CR-78 之前的机器只认 waltz/fox trot）；二是六步演化中每一步的「缺陷变燃料」（Rhythmicon 被遗忘 · Sideman 的土气 · 808 的假）；三是它最终从「伴奏工具」升职为「音乐本身」的角色重写。","hint_en":"The rhythm machine's essence is 「a generator of rhythm」 — this synth drum sample takes the kick's skeleton. Three things are absent: the preset-versus-programmable divide（pre-CR-78 machines knew only waltz and fox trot）, the flaw-into-fuel pattern across six steps（the Rhythmicon forgotten, the Sideman tacky, the 808 fake）, and the final promotion from accompaniment tool to music itself."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:tr-808]]、[[instrument:linndrum]]、[[instrument:hammond-organ]]、[[instrument:midi-controller]]、[[concept:articulation]]、[[concept:pitch]]。
 :::
 
 ::: en
@@ -407,4 +413,8 @@ every 「off-label」 use pushed it toward a higher proper one.
 ```audiolab
 {"type":"instrument","gm":"Synth Drum","synth":"bowed","phrase":["C1","C1","G1","C1"],"label":"六十年的节拍：从伴奏到主角（借合成鼓近似）","label_en":"Sixty years of beats — from accompaniment to protagonist (a synth drum stands in)","hint":"节拍机的本质是「节奏的发生器」——这条合成鼓采样取其 kick 的骨架。真实节拍机的三样特征这里听不出来：一是预置与可编程的分野（CR-78 之前的机器只认 waltz/fox trot）；二是六步演化中每一步的「缺陷变燃料」（Rhythmicon 被遗忘 · Sideman 的土气 · 808 的假）；三是它最终从「伴奏工具」升职为「音乐本身」的角色重写。","hint_en":"The rhythm machine's essence is 「a generator of rhythm」 — this synth drum sample takes the kick's skeleton. Three things are absent: the preset-versus-programmable divide（pre-CR-78 machines knew only waltz and fox trot）, the flaw-into-fuel pattern across six steps（the Rhythmicon forgotten, the Sideman tacky, the 808 fake）, and the final promotion from accompaniment tool to music itself."}
 ```
+
+## Related entries
+
+See also: [[instrument:tr-808]], [[instrument:linndrum]], [[instrument:hammond-organ]], [[instrument:midi-controller]], [[concept:articulation]], [[concept:pitch]].
 :::

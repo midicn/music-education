@@ -16,8 +16,11 @@ links:
   - "[[glossary:pitch]]"
 sources:
   - 还原号的记号来源与生效范围，参 The New Grove Dictionary of Music and Musicians, "Accidental"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Natural%20Sign · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 在调号之后写还原号，等于临时把这个音拉回本位：D 大调里的 C♮ 就是降七级。现代乐谱还常用提示性还原号：前一小节改过的音，到了新小节即使按规则已失效，也会再写一次提醒演奏者。
 
 ♮ 并非只对当前音符有效：它与其他变音记号一样，在小节内对同一音高持续有效。还原号的方形轮廓来自中世纪的 b 字形，读古谱时要结合上下文判断。
+
+## 相关条目
+
+进一步对照：[[glossary:accidental]]、[[glossary:key-signature]]、[[glossary:pitch]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ A **natural sign**, written ♮, cancels a preceding sharp or flat and restores 
 After a key signature, a natural pulls that degree back to its natural form: C♮ in D major is the flattened seventh. Modern scores also use courtesy naturals: a note altered in the previous bar is marked again in the new bar, even though the alteration has already lapsed, to warn the player.
 
 ♮ does not affect only its own note. Like other accidentals it lasts for that pitch to the end of the bar. The square shape of the natural descends from the medieval letter b, so read old sources in context.
+
+## Related entries
+
+See also: [[glossary:accidental]], [[glossary:key-signature]], [[glossary:pitch]].
 :::

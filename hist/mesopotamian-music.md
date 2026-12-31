@@ -26,8 +26,11 @@ sources:
   - The Garland Encyclopedia of World Music, Volume 6：The Middle East, Routledge.
   - The Metropolitan Museum of Art, "Ancient Near Eastern Art" collection, essays on music and instruments.
   - The British Museum, "Ancient Mesopotamia" collection, object records for the Ur lyres.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20of%20Mesopotamia · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 ## 中国对照
 
 商周中国的礼乐同样把音乐嵌入神庙与等级秩序，也用青铜乐器固定音高。不同在于，中国留下了系统律吕与大量后世乐书，两河则主要依靠泥板术语与考古器物。前者让制度可以被后代阅读，后者让器物可以被今天测量，两种证据各有盲区。
+
+## 相关条目
+
+进一步对照：[[period:traditional]]、[[instrument:voice]]、[[glossary:mode]]、[[glossary:melody]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ There is no Mesopotamian music in the library. Hear how a monophonic line stands
 ## China, at the same time
 
 Shang and Zhou China likewise embedded music in temple and rank order, and fixed pitch in bronze. The difference is that China left a systematic lü theory and many later treatises, while Mesopotamia left mainly tablet terminology and archaeological objects. The first lets later ages read the institution; the second lets us measure the object today. Each kind of evidence has its own blind spot.
+
+## Related entries
+
+See also: [[period:traditional]], [[instrument:voice]], [[glossary:mode]], [[glossary:melody]].
 :::

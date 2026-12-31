@@ -13,8 +13,12 @@ alias: [教学枢纽, 练习枢纽, 怎么教, 怎么练, teaching hub]
 order: 305
 sources:
   - 本页为导航页，内容为据实整理；教学法条目以 culture C5 的 10 篇为准（2026-10-03 实测）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=How%20to%20Teach%2C%20How%20to%20Practise · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+  - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

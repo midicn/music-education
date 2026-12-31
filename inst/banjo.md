@@ -31,8 +31,11 @@ sources:
   - 「四弦高音班卓琴（tenor）定弦 C–G–D–A（纯五度）」「班卓里里（banjolele）定弦与尤克里里相同 G–C–E–A」依通行资料
   - 起源自西非的拨弦乐器、经大西洋奴隶贸易传入北美，19 世纪在美国普及，20 世纪成为蓝草音乐的核心乐器，依通行乐器史
   - ⚠️ 库内没有标题或作曲家可确认为班卓琴的曲目 —— 本条给出的是**传统单声部舞曲**（班卓琴最典型的用途之一），音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Banjo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

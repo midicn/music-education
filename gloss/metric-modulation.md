@@ -16,8 +16,11 @@ links:
   - "[[glossary:beat]]"
 sources:
   - 术语、比例换算与实例参 The New Grove Dictionary of Music and Musicians, "Metric modulation"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Metric%20Modulation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它不同于渐快或渐慢，比例是算好的，可以记谱，也可以由演奏者准确执行。共同音值像枢纽和弦一样承担桥梁作用，鼓点或固定音型能帮听者抓住新旧脉搏。
 
 **换拍号不等于节拍转调。** 直接改拍号未必改变一拍的速度；节拍转调的关键是脉搏被重新定义。它也与 rubato 不同：后者是时间弹性，前者是结构性的比例转换。
+
+## 相关条目
+
+进一步对照：[[glossary:meter]]、[[glossary:tempo]]、[[glossary:beat]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Unlike an accelerando or ritardando, the ratio is calculated, notated and can be performed precisely. The shared value works like a pivot chord, and a drum pattern or ostinato helps the ear catch the new pulse.
 
 **A change of time signature is not metric modulation.** The new signature need not alter the speed of the beat; what matters is that the pulse itself is redefined. It also differs from rubato: rubato is flexible timing, while metric modulation is a structural exchange of proportions.
+
+## Related entries
+
+See also: [[glossary:meter]], [[glossary:tempo]], [[glossary:beat]].
 :::

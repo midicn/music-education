@@ -23,8 +23,11 @@ instances:
 sources:
   - 无伴奏合唱（a cappella）史 —— 意大利语「in the style of the chapel」；「The term a cappella was originally intended to differentiate between Renaissance polyphonic and Baroque concertato musical styles. In the 19th century, a renewed interest in Renaissance polyphony, coupled with an ignorance of the fact that vocal parts were often doubled by instrumentalists, led to the term coming to mean unaccompanied vocal music」——其他条目「名与实」谱系里又一例：**一个词的流行不是因为理解，而是因为误解**（文艺复兴复调其实常被乐器加倍——「Recent evidence has shown that some of the early pieces by Palestrina, such as those written for the Sistine Chapel, were intended to be accompanied by an organ doubling for some or all of the voices」——连「无伴奏大本营」西斯廷都不曾是纯人声）；复调源头 9 世纪 organum → 14–16 世纪 Franco-Flemish 顶峰（Du Fay · Ockeghem · Josquin）→ 16 世纪后被康塔塔取代；希腊东正教完全无伴奏（Bishop Kallistos Ware —「In the Orthodox Church today, as in the early Church, singing is unaccompanied and instrumental music is not found」，源于对 Psalm 150 的严格解读）；世俗化谱系 — spirituals（奴隶社区既无乐器也用不起）→ barbershop 四重唱（close harmony + ringing overtones）→ doo-wop（The Platters · The Flamingos，nonsense syllables + vocal bass）→ gospel quartets（Dixie Hummingbirds）→ collegiate（Whiffenpoofs 1909 耶鲁首创）→ Swingle Singers（把巴洛克器乐改人声）· The King's Singers · Pentatonix（vocal percussion）· The Sing-Off · ICCA；20 世纪成为学术学科（vocal arranging 课程）；技术特征 — vocal percussion（beatboxing 用嘴造鼓）· close harmony（barbershop/doo-wop 的标志）· scat（爵士人声拟器乐）
   - 主线的两半 —— 「误会的诞生」（19 世纪把风格读成配置）+「无伴奏的真相」（人声独扛旋律/和声/节奏三职——对照其他条目：Telharmonium 想把乐队送上电线，无伴奏合唱把电线拔了——一个「全部电气化」，一个「全部肉身化」）；呼应 voice 条「先有歌唱后有语言」——无伴奏是人声的出厂设置，乐器才是后来加的外设
-  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20cappella%20singing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

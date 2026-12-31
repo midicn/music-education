@@ -33,8 +33,11 @@ sources:
  - **原型结构**：「**第一台原型**是一只木箱装电子电路 + 一根垂直天线控音高 + **一个踏板控音量**；捷尔明很快把踏板**换成了水平环形天线**——即今天通行的形制」；「1920 年代电路全用**真空管**；现代设计用运放、模拟乘法器与 CMOS 振荡器 IC——**原理完全相同，元件只是更小更稳**」依专题类资料
  - **定位（电子段的起点）**：「它是**最早的电子乐器之一**」与「**合成器的先声**（a forerunner of the synthesizer）」—— **电子段从它写起，因为后面所有合成器的「以电发声、以电压控形」都从这一步开始**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「特雷门琴属**电鸣**（Electrophone · 电子振荡发声）」依 Hornbostel–Sachs 分类（1940 年后增补的第五类）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Theremin · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -113,6 +116,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Ocarina","synth":"blown","phrase":["A3","B3","C4","E4","G4","A4","C5"],"label":"连续滑移的正弦气质（借奥卡里那笛近似）","label_en":"The sine-ish, sliding character (an ocarina stands in)","hint":"通用音色表里没有特雷门琴，这里借奥卡里那笛近似——取其空洞的正弦气质。真实特雷门琴的三样特征这条固定音高的试听件里听不出来：一是「连续滑音」（无品无键，音与音之间没有台阶）；二是「音量靠左手与环的距离」（可以瞬间静音）；三是那层「外星」气质——而试听件固定在十二平均律的格子里，恰恰是它最不像自己的样子。","hint_en":"General MIDI has no theremin, so an ocarina stands in for its hollow, sine-ish character. Three things are absent in this fixed-pitch sample: the continuous glide (no frets, no steps between notes); the volume shaped by the left hand's distance from the loop, down to instant silence; and the alien aura — this sample is locked to the twelve-tone grid, which is exactly where the theremin least resembles itself."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:piano]]、[[instrument:violin]]、[[concept:timbre]]、[[concept:pitch]]、[[instrument:niutuiqin]]。
 :::
 
 ::: en
@@ -190,4 +196,8 @@ Hollywood took to the instrument before the concert hall did. Spellbound used it
 ```audiolab
 {"type":"instrument","gm":"Ocarina","synth":"blown","phrase":["A3","B3","C4","E4","G4","A4","C5"],"label":"连续滑移的正弦气质（借奥卡里那笛近似）","label_en":"The sine-ish, sliding character (an ocarina stands in)","hint":"通用音色表里没有特雷门琴，这里借奥卡里那笛近似——取其空洞的正弦气质。真实特雷门琴的三样特征这条固定音高的试听件里听不出来：一是「连续滑音」（无品无键，音与音之间没有台阶）；二是「音量靠左手与环的距离」（可以瞬间静音）；三是那层「外星」气质——而试听件固定在十二平均律的格子里，恰恰是它最不像自己的样子。","hint_en":"General MIDI has no theremin, so an ocarina stands in for its hollow, sine-ish character. Three things are absent in this fixed-pitch sample: the continuous glide (no frets, no steps between notes); the volume shaped by the left hand's distance from the loop, down to instant silence; and the alien aura — this sample is locked to the twelve-tone grid, which is exactly where the theremin least resembles itself."}
 ```
+
+## Related entries
+
+See also: [[instrument:piano]], [[instrument:violin]], [[concept:timbre]], [[concept:pitch]], [[instrument:niutuiqin]].
 :::

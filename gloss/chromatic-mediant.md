@@ -16,8 +16,11 @@ links:
   - "[[glossary:chromaticism]]"
 sources:
   - 半音中音的和弦关系与色彩，参 The New Grove Dictionary of Music and Musicians, "Chromaticism"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Chromatic%20Mediant · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它不同于调内的中音与下中音：vi 与 iii 仍在同一音阶里，半音中音则跨越调式。浪漫派与电影配乐常用它制造突然的明暗转换；两个和弦之间常有共同音，声部可以平滑连接。
 
 它也不等于借用和弦。借用有明确的调式来源，半音中音只要求三度根音关系与色彩差异；同一个和弦在不同上下文里，可能被解释为借用，也可能只是色彩中音。
+
+## 相关条目
+
+进一步对照：[[glossary:borrowed-chord]]、[[glossary:chord]]、[[glossary:chromaticism]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ A chromatic mediant is a chord whose root lies a third from another chord, with 
 It differs from the diatonic mediant and submediant: vi and iii stay within the scale, while a chromatic mediant crosses the mode. Romantic music and film scores use it for sudden shifts of light and shade; a common tone often lets the voices move smoothly.
 
 It is not a borrowed chord. Borrowing has a definite modal source, whereas a chromatic mediant only requires the third relation and the colour gap; the same chord may sound like borrowing in one context and pure colour in another.
+
+## Related entries
+
+See also: [[glossary:borrowed-chord]], [[glossary:chord]], [[glossary:chromaticism]].
 :::

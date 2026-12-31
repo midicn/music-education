@@ -17,18 +17,29 @@ links:
   - "[[glossary:legato]]"
 sources:
   - 空弦的定弦、记谱与音色，参 The New Grove Dictionary of Music and Musicians, "Open string"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Open%20string · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
 **空弦（open string）** 是左手**不按任何指位**、让整条弦自由振动发出的音，谱上常在音符上方写「0」。小提琴的四条空弦是 G、D、A、E，中提琴、大提琴、低音提琴各有自己的定弦；空弦音明亮、共鸣充分，泛音丰富，但也因此容易从织体中凸出来。
 
 它没有按弦手指，所以**不能做手指揉弦**，长音会显得直、白，这也是它在抒情旋律里常被避开的原因。**常见误解是把空弦只当初学者的音**：作曲家会刻意用空弦的明亮与共鸣，也会用空弦做持续低音或双音；但长而外露的旋律仍然少用空弦，因为它缺少揉弦与音色变化。
+
+## 相关条目
+
+进一步对照：[[glossary:double-stop]]、[[glossary:pizzicato]]、[[glossary:legato]]。
 :::
 
 ::: en
 **An open string** is sounded with **no finger stopping it**, the whole string vibrating freely, usually marked "0" above the note. The violin's open strings are G, D, A and E; viola, cello and double bass have their own tunings. The tone is bright and resonant, rich in overtones, and for that very reason it can protrude from the texture.
 
 With no finger on the string there is **no finger vibrato**, so a long open note sounds straight and pale, which is why lyrical lines often avoid it. **The usual mistake is to regard open strings as beginner's notes**: composers use their brightness and resonance deliberately, as drones or in double-stops, yet still keep them out of long exposed melodies for the same lack of colour.
+
+## Related entries
+
+See also: [[glossary:double-stop]], [[glossary:pizzicato]], [[glossary:legato]].
 :::

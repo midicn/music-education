@@ -16,8 +16,11 @@ links:
   - "[[glossary:key]]"
 sources:
   - 同主音调的定义与借用关系，参 The New Grove Dictionary of Music and Musicians, "Key"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Parallel%20Keys · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 同主音调不是关系调。关系调共享调号而主音不同；同主音调共享主音而调号不同。大调向同主音小调借用 iv、降 VI 等和弦，就是常见的调式交替。
 
 两调之间可以直接切换，也可以通过共同和弦或属和弦过渡。直接并置时色彩鲜明，常出现在奏鸣曲式的对比与流行歌曲的副歌转调中。
+
+## 相关条目
+
+进一步对照：[[glossary:relative-keys]]、[[glossary:borrowed-chord]]、[[glossary:key]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ Parallel keys are a major and a minor key on the same tonic, such as C major and
 They are not relative keys. Relative keys share a key signature but not a tonic; parallel keys share a tonic but not a signature. A major key borrowing iv or ♭VI from its parallel minor is the familiar case of modal mixture.
 
 The two keys can switch directly or pass through a shared chord or dominant. Direct juxtaposition is vivid and appears in sonata contrasts and in the key change of a pop chorus.
+
+## Related entries
+
+See also: [[glossary:relative-keys]], [[glossary:borrowed-chord]], [[glossary:key]].
 :::

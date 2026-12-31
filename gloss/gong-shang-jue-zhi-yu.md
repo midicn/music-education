@@ -17,8 +17,11 @@ links:
   - "[[glossary:scale]]"
 sources:
   - 五声阶名的相对音高性质与旋宫转调，参 The New Grove Dictionary of Music and Musicians, "China" 与《中国音乐词典》相关条目
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Gong%2C%20Shang%2C%20Jue%2C%20Zhi%2C%20Yu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

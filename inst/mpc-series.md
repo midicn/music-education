@@ -34,8 +34,11 @@ sources:
  - **J Dilla：把 MPC 弹成乐器的极致** —— 「**在最受尊敬的 beatmaker 之中，J Dilla 也在早期 MPC60 上大量工作，后转 MPC3000**」—— **J Dilla 的「off-grid」演奏（故意不量化）把 MPC swing 的「机器人性化」推到了反面——他不修节拍，他让节拍呼吸**（对照 909 的 shuffle 旋钮：**Dilla 用手指做出了旋钮做不出的摇摆**）
  - **从 Renaissance 到 standalone（2010s）** —— 「电脑时代的 DAW 崛起后，standalone 硬件逐渐被软件与控制器掩盖——五年间隔后，**MPC Renaissance（2012）标记了重大转向：复古垫硬件 + 专用 MPC 软件**」；「**MPC Live 与 MPC X（2017）引入了产品线的新时代——standalone 设备把经典机器的 hands-on 手感与现代触屏控制合并——免去电脑**」依专题类资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「MPC 属**电鸣**（Electrophone · 12/16-bit 采样回放 + MIDI 音序 + 力度垫）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20MPC%20series · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -21,8 +21,11 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 畲族民歌与高皇歌条目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=She%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

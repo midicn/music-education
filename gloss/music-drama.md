@@ -16,8 +16,11 @@ links:
   - "[[glossary:aria]]"
 sources:
   - 瓦格纳乐剧的整体艺术、主导动机与连续结构，参 The New Grove Dictionary of Music and Musicians, "Music drama"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20Drama · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它取消编号咏叹调与宣叙调的交替，音乐连续不断；短小的主导动机代表人物、物件与念头，随剧情变形、交织，乐队成为叙事的主脑。歌手在乐队织体里半说半唱，不再停下来炫技。
 
 辨析：乐剧不是「带音乐的戏剧」的泛称，也不是音乐剧；它的对立面正是意大利分曲歌剧与法国大歌剧。听它要跟着动机走，而不是等一首好听的曲子。
+
+## 相关条目
+
+进一步对照：[[glossary:opera]]、[[glossary:grand-opera]]、[[glossary:aria]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Numbered arias and recitatives give way to continuous music; short leitmotifs stand for people, objects and ideas, changing and interweaving as the plot moves, and the orchestra becomes the main narrator. Singers declaim inside the texture rather than stopping to display.
 
 It is not a general label for any drama with music, nor is it musical theatre; its opposite is the numbered Italian opera and French grand opera. To listen, follow the motifs instead of waiting for a tune.
+
+## Related entries
+
+See also: [[glossary:opera]], [[glossary:grand-opera]], [[glossary:aria]].
 :::

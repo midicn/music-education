@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「木鱼（西洋用法）属**体鸣**的无音高乐器；因腔体形状明确，音高感比实心的敲击棒更清楚」依 Hornbostel–Sachs 分类与乐器声学
   - 「成对或成套使用（不同大小 = 不同音高感），可做出两个音的音型」依通行配器惯例
   - 「西方作曲家借自东亚的木鱼类乐器；中国木鱼另有独立传统与用法，见中国乐器部分」依乐器史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Woodblock · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -108,6 +111,9 @@ updated: 2026-12-18
 
 五件的材料几乎都是硬木或金属，差别全在腔体的有无与规整程度。想要一个不带场景的点，用敲击棒；想要一点高低，用木鱼。
 
+## 相关条目
+
+进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:claves]]、[[instrument:castanets]]、[[instrument:whip]]、[[instrument:anvil]]。
 :::
 
 ::: en
@@ -184,4 +190,8 @@ The same hollowed block is a ritual instrument in one place and an entry in an o
 | Anvil | steel block | none | none; a set gives relative height |
 
 The materials are nearly all hardwood or metal; what separates them is whether a cavity exists and how regular it is. For a point with no scene, claves. For a little height, the woodblock.
+
+## Related entries
+
+See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:claves]], [[instrument:castanets]], [[instrument:whip]], [[instrument:anvil]].
 :::

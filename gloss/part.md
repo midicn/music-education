@@ -16,8 +16,11 @@ links:
   - "[[glossary:cue]]"
 sources:
   - 分谱的提取与演奏惯例，参 The New Grove Dictionary of Music and Musicians, "Part"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Part · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 分谱为使用而生：翻页要留出休止，长休止要写清小节数，排练记号与总谱一致，独奏或关键进入前常加提示。移调乐器的分谱按记谱音高写，演奏者自行移调。
 
 分谱并非总谱的等比例裁切。它经过编辑：分页、提示、换谱号都为减少台上出错，同一段音乐在总谱与分谱上未必长得一样。
+
+## 相关条目
+
+进一步对照：[[glossary:score]]、[[glossary:rehearsal-mark]]、[[glossary:cue]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Parts are made for use. Page turns need rests, long rests need bar counts, rehearsal marks must match the score, and entries after solos or long silences often carry cues. For transposing instruments the part is written at written pitch, and the player transposes.
 
 A part is not a proportional crop of the score. It is edited: page layout, cues and clef changes all exist to prevent errors on stage, so the same music may look different in score and part.
+
+## Related entries
+
+See also: [[glossary:score]], [[glossary:rehearsal-mark]], [[glossary:cue]].
 :::

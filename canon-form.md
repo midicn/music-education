@@ -24,8 +24,11 @@ instances:
 sources:
  - 卡农曲式指以卡农写法组织整曲时的结构安排，与"卡农（写法）"分属不同层面，属曲式分析通则
  - 巴赫《哥德堡变奏曲》每三首变奏含一首卡农、进入间隔逐次递增，为音乐史通行记载
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Canon%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

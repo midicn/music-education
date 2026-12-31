@@ -16,8 +16,11 @@ links:
   - "[[glossary:coda]]"
 sources:
   - Fine 在 da capo 与 dal segno 结构中的止点作用，参 The New Grove Dictionary of Music and Musicians, "Da capo"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Fine · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 **常见误解**：把 Fine 当成普通的终止线。终止线只划分小节，Fine 是给「返始路线」用的出口；没有 D.C. 或 D.S. 时，它通常只是提醒此处是全曲终点。
 
 读谱顺序要按路线走，而不是按纸面从上到下走。先确认 D.C. 或 D.S.，再找 Fine 和 coda，才能还原作曲家安排的时间顺序。
+
+## 相关条目
+
+进一步对照：[[glossary:da-capo]]、[[glossary:dal-segno]]、[[glossary:coda]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 **A common mistake** is to read Fine as an ordinary final barline. A barline divides bars; Fine is an exit for a return route. Without D.C. or D.S. it normally confirms the end of the piece.
 
 Read by the route, not down the page. Locate the D.C. or D.S. first, then Fine and the coda, and the composer's order in time becomes clear.
+
+## Related entries
+
+See also: [[glossary:da-capo]], [[glossary:dal-segno]], [[glossary:coda]].
 :::

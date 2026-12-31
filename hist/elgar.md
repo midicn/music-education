@@ -22,8 +22,11 @@ instances:
 sources:
   - 埃尔加生平、伍斯特出身与作品编号，参 The New Grove Dictionary of Music and Musicians, "Elgar, Edward"
   - 《谜语变奏曲》与英国音乐复兴的背景，参通行埃尔加研究；实例 why 为本站听辨提示
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Edward%20Elgar · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -56,6 +59,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《埃尔加》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:theme-variations]]、[[glossary:march]]展开；音色参照可对照[[instrument:cello]]。条目附带的 3 条曲库参照（pdmx-001845、pdmx-002713、pdmx-002839）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+读完《埃尔加》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
+
+先用一句话定位本页：让英国音乐重返欧洲视野的晚期浪漫主义者。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+历史背景不是装饰。[[period:romantic|浪漫主义]]的坐标是：1820–1900：个性、钢琴与艺术歌曲把音乐推向表达。读《埃尔加》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+容易混淆的地方在[[glossary:theme-variations|主题与变奏]]：一个主题被反复改写，结构不变、表面全变。读《埃尔加》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+术语层面要分清[[glossary:march|进行曲]]：配合行进步伐的功能性体裁，重音清楚、乐句方整。回到《埃尔加》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+乐器层面先看[[instrument:cello|大提琴]]：抱在膝间演奏的男中音弦乐器，音色最接近人声，独奏曲目从巴赫开始。放回《埃尔加》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+回看《埃尔加》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -89,5 +112,23 @@ After Elgar, composers such as Vaughan Williams and Holst continued to build an 
 
 For Edward Elgar, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:theme-variations]], [[glossary:march]]; timbre references include [[instrument:cello]]. The 3 catalogue references (pdmx-001845, pdmx-002713, pdmx-002839) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Edward Elgar can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: The late Romantic who brought English music back into European view. Every reference below serves that sentence rather than opening a different topic.
+
+Historical context is not decoration. The coordinate for [[period:romantic|Romantic]] is: 1820–1900: individuality, piano literature and the art song pushed music toward personal expression. Read it beside the dates and places in Edward Elgar; the timeline separates conditions already present at the time from influences that formed only later.
+
+The easy confusion lies in [[glossary:theme-variations|Theme and Variations]]: One theme rewritten again and again — same frame, new surface. While reading Edward Elgar, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+[[glossary:march|March]] gives a listening cue: A functional genre shaped by the pace of walking, with clear accents and square phrases. Use it as a ruler on Edward Elgar: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+At the level of instruments, start with [[instrument:cello|Cello]]: The baritone of the string family, held between the knees — its voice is the closest to a human one. Placed inside the forces of Edward Elgar, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+When reading Edward Elgar, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

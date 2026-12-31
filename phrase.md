@@ -24,8 +24,11 @@ instances:
 sources:
   - 乐句与乐段的划分以终止式的强弱为依据，属曲式分析通则
   - 四小节乐句的普遍性与呼吸长度及听觉记忆容量相关，为通行旋律学表述
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Phrase%20and%20Period · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -36,8 +36,11 @@ sources:
  - **MIDI 2.0（2019/2020）** —— 「**MIDI 2.0 增强了双向通信与表现力，同时支持便携无线型号**」—— **双向：MIDI 1.0 是「我发你收」，MIDI 2.0 的设备可以互相「介绍自己」**
  - **意大利的独奏传奇（Baglioni 1986）** —— 「**在意大利，MIDI 因 1986 年 Claudio Baglioni 的体育场巡演而获得特别知名度——艺术家以创新方式利用这项技术独自在舞台上表演，没有乐队也没有伴奏**」—— **一个人 + 一套 MIDI = 一支乐队：控制与发声分离的最早大规模舞台证明**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「MIDI 控制器属**电鸣**系统的控制端（本身不发声——**HS 分类之外的「元乐器」**）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20MIDI%20controller · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

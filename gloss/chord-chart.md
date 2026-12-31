@@ -16,8 +16,11 @@ links:
   - "[[glossary:key]]"
 sources:
   - 和弦谱的符号惯例与段落记法，参 The New Grove Dictionary of Music and Musicians, "Chord"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Chord%20Chart · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它适合节奏组快速排练，也适合编曲时先定和声骨架；与领谱的区别是后者至少保留主旋律。纳什维尔数字谱是它的近亲，但用 1、4、5 等级数代替字母，转调更方便。
 
 容易误会的是，和弦谱并没有写清怎么弹：符号不指定转位、节奏型与声部排列，鼓手与贝斯手仍要自行设计。若曲子有固定动机或对位，单靠和弦谱会丢信息。
+
+## 相关条目
+
+进一步对照：[[glossary:chord]]、[[glossary:meter]]、[[glossary:key]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ A **chord chart** gives chords and sections only: chord symbols laid out by bar,
 It suits a rhythm section rehearsing quickly and lets an arranger fix the harmonic frame first. A lead sheet differs by keeping at least the main melody. The Nashville number chart is a close relative, but uses degrees such as 1, 4 and 5 instead of letters, which makes transposition easier.
 
 It is easy to assume the chart says how to play. Symbols fix neither inversion, rhythm pattern nor voicing; drummer and bassist still design their parts, and fixed motifs or counterpoint are lost if only chords are given.
+
+## Related entries
+
+See also: [[glossary:chord]], [[glossary:meter]], [[glossary:key]].
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - Grove Music Online 的 Publishing of music 条目，用于核对十九世纪出版商与版税制度
   - D. W. Krummel, Music Printing and Publishing（Macmillan），用于核对石版印刷与廉价谱的流通
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Sheet%20Music%20Trade · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

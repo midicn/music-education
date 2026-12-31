@@ -16,8 +16,11 @@ links:
   - "[[glossary:counterpoint]]"
 sources:
   - 定义与分类参 The New Grove Dictionary of Music and Musicians, "Non-chord note"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Non-chord%20Tone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 分析外音要问三件事：落在强拍还是弱拍，以级进还是跳进进入，是否由前一和弦保持而来。挂留与延留正是后一类：前一和弦的音留在新和弦里，先协和、后不协和，再分别向下或向上解决。
 
 **常见误解是把所有不协和音都当成外音。** 七音、九音在不少风格里已是和弦成员；同一音在浅层分析里是外音，在更深层的和声骨架里可能是结构和弦音。先确定和弦，再谈外音。
+
+## 相关条目
+
+进一步对照：[[glossary:chord]]、[[glossary:suspension]]、[[glossary:counterpoint]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 To analyse one, ask: is it on a strong or weak beat, is it approached by step or leap, and is it held over? Suspensions and retardations are the held kind: the note stays while the harmony changes, turns dissonant, then resolves down or up.
 
 **The common mistake is to treat every dissonance as a non-chord tone.** Sevenths and ninths are chord members in many styles, and a note that looks foreign on the surface may belong to the structural harmony beneath. Fix the chord first, then label the tone.
+
+## Related entries
+
+See also: [[glossary:chord]], [[glossary:suspension]], [[glossary:counterpoint]].
 :::

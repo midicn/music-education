@@ -33,8 +33,11 @@ sources:
   - 「琴筒由圆形改为六角形；千斤至琴码的距离基本固定在 46–48 厘米；内弦定 D、外弦定 A」依刘天华改革记述
   - 「华彦钧（阿炳，1893—1950）与刘天华（1895—1932）对二胡演奏艺术作出创造性贡献」依乐器史
   - 「二胡属于八音中的**丝**（传统用丝弦，今用钢丝弦）」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Erhu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

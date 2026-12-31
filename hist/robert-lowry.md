@@ -22,8 +22,11 @@ instances:
 sources:
   - 劳里生平、牧职与赞美诗作品，参 The New Grove Dictionary of Music and Musicians, "Lowry, Robert"
   - 十九世纪美国浸信会与福音诗歌，参通行美国宗教音乐研究；实例为声乐或管风琴改编，说明为本站听辨提示
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Robert%20Lowry · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

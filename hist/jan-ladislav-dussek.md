@@ -24,8 +24,11 @@ instances:
 sources:
   - 杜塞克生平、伦敦出版事业与作品编号，参 The New Grove Dictionary of Music and Musicians, "Dussek, Jan Ladislav"
   - 古典钢琴奏鸣曲与标题音乐早期形态，参通行杜塞克研究；实例说明为本站听辨提示
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Jan%20Ladislav%20Dussek · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -58,6 +61,10 @@ updated: 2026-12-18
 ## 延伸核对
 
 《杜塞克》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:sonata-form]]展开；音色参照可对照[[instrument:piano]]。条目附带的 5 条曲库参照（giantmidi-006001、giantmidi-006002、giantmidi-006006、giantmidi-006012、giantmidi-006000）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 交叉核对与延伸阅读
+
+核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:classical]]、[[instrument:piano]]、[[glossary:sonata-form]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
 :::
 
 ::: en
@@ -92,4 +99,7 @@ Dussek's singing touch shaped later pianists, and his sonatas gave Beethoven's g
 For Jan Ladislav Dussek, its time coordinate is [[period:classical]]; further reading centres on [[glossary:sonata-form]]; timbre references include [[instrument:piano]]. The 5 catalogue references (giantmidi-006001, giantmidi-006002, giantmidi-006006, giantmidi-006012, giantmidi-006000) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
 
+## Cross-check and further reading
+
+When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:classical]], [[instrument:piano]], [[glossary:sonata-form]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

@@ -17,8 +17,11 @@ links:
   - "[[glossary:reference-monitor]]"
 sources:
   - 近场监听与摆位，参 Bob Katz, Mastering Audio 与 Philip Newell, Recording Studio Design
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Nearfield%20Monitor · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -27,6 +30,10 @@ updated: 2026-12-18
 摆位通常讲究对称：两只音箱与听音位成等边三角形，高音单元齐耳高，离墙留出距离，桌面反射用垫材或支架压低。近场箱低频有限，别用均衡硬补；需要时加超低音并单独校准。
 
 常见误解是买了近场箱就不必处理房间。它减少的是反射比例，不是驻波；墙角与后墙的问题依旧存在。
+
+## 相关条目
+
+进一步对照：[[glossary:monitoring]]、[[glossary:room-treatment]]、[[glossary:reference-monitor]]。
 :::
 
 ::: en
@@ -35,4 +42,8 @@ updated: 2026-12-18
 Set them up symmetrically: tweeters at ear height, the two speakers and the listening position forming an equilateral triangle, with some distance from the wall. Desk reflections can be reduced with stands or pads. Nearfields have limited low bass; do not force it with EQ. Add a subwoofer and calibrate it separately if needed.
 
 The usual mistake is assuming nearfields remove the need for room treatment. They reduce the ratio of reflected sound, not standing waves; corners and the rear wall still matter.
+
+## Related entries
+
+See also: [[glossary:monitoring]], [[glossary:room-treatment]], [[glossary:reference-monitor]].
 :::

@@ -20,8 +20,11 @@ instances:
 sources:
   - 中国著作权法「著作人身权／财产权」二分结构的通识介绍，与英美体系的差异为通行比较法学表述，不构成法律意见
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Moral%20Rights%20and%20Economic%20Rights%20%E2%80%94%20What%20Kind%20of%20Right%20Is%20a%20Name · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -16,8 +16,11 @@ links:
   - "[[glossary:etude]]"
 sources:
   - 前奏曲从引子到独立钢琴体裁的演变，参 The New Grove Dictionary of Music and Musicians, "Prelude"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Prelude · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 十九世纪，前奏曲脱离引子身份独立成篇。肖邦的二十四首前奏曲每首只写一种情绪，长度从半分钟到数分钟不等；德彪西、拉赫玛尼诺夫延续了这种短篇集的写法。
 
 **判断前奏曲，看它是否还有「后面」**：作为引子时，它服从后面的乐章；独立成篇时，它自己完成起承转合。听成套的前奏曲，留意调性排列与性格对照，而不是只挑熟悉的几首。
+
+## 相关条目
+
+进一步对照：[[glossary:fugue]]、[[glossary:suite]]、[[glossary:etude]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 In the nineteenth century the prelude left its introductory role and became a complete piece. Chopin's twenty-four preludes each hold a single mood and run from half a minute to several minutes; Debussy and Rachmaninoff continued the idea of a short collection.
 
 **To judge a prelude, ask whether anything follows it.** As an introduction it serves the movement after it; standing alone, it must complete its own departure and return. In a set, attend to the key scheme and the contrast of characters rather than picking out the familiar few.
+
+## Related entries
+
+See also: [[glossary:fugue]], [[glossary:suite]], [[glossary:etude]].
 :::

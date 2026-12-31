@@ -16,8 +16,11 @@ links:
   - "[[glossary:meter]]"
 sources:
   - 节拍器标记的写法与历史，参 The New Grove Dictionary of Music and Musicians, "Metronome"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Metronome%20Mark · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 **读它的关键是看清拍的单位**：♩=120 与 ♪=120 完全不同；在 6/8 里，标记常写成附点四分音符，因为那才是真正的大拍。标记也不保证绝对精确——不同厅堂、不同编制会让同一数字听起来快慢不一。**它是坐标，不是命令。**
 
 常见误解：把 BPM 当成拍号。拍号管每小节怎么分组，节拍器标记管每分钟多快。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:beat]]、[[glossary:meter]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 **The note value is the key to reading it**: ♩ = 120 and ♪ = 120 are entirely different, and in 6/8 the mark is often a dotted quarter because that is the real beat. Nor is the figure absolutely precise — different halls and ensembles make the same number feel faster or slower. **It is a coordinate, not a command.**
 
 A common mistake is to confuse BPM with the time signature. The signature governs how each bar is grouped; the metronome mark governs how fast the minutes pass.
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:beat]], [[glossary:meter]].
 :::

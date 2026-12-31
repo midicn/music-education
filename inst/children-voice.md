@@ -27,8 +27,11 @@ sources:
   - **制度的两条时间线** —— 「Pope Benedict XIV attempted to ban the practice as early as 1748, but it was so entrenched, and so popular with audiences, that he eventually relented, fearing it would cause church attendance to drop」；「castration of young males was banned by law in 1870 (Italy)——so no young castrato was being accepted into the choir」；**一条「禁了但没禁成」的制度，和一条「禁成了但太晚了」的法律——中间夹着 Moreschi 的一代人（1870 年法律生效时，唱诗班里的阉伶成了最后的活化石）**
   - **童声的两种命运** —— 教堂传统（treble 声部 · 女声被禁后的替代 · 「belief in innocence and purity attached to the voice」）vs 民歌传统（牧童 · 劳动 · 一领众和里的童声部）；**现代童声合唱团（维也纳童声合唱团 · King's College Cambridge 的圣诞颂歌 · 巴黎木十字）把 treble 做成了五百年的机构——制度换了一种温柔的形式：不再切割身体，只租借窗口期的几年**；**Farinelli 传说**：「reportedly sang Philip V of Spain back to health——a voice as sweet as a flute……like a lark intoxicated with its own flight」——**传说与录音的差距，就是这个制度被文明化后的距离**
   - **变声期之后：voice-types 条的流动性最剧烈时刻** —— 声部在一年多里重新洗牌（「a singer's Fach can evolve」的童年版本）；**破音（cracking）不是失误，是生长超过控制的生理时差——其他条目所有乐器里，只有人声会「自己换一件」；而 countertenor（voice-types 条）是这次换件的现代出口：不再切身体，只练假声**
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Children%27s%20voices%20and%20the%20voice%20break · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

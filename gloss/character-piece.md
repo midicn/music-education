@@ -16,8 +16,11 @@ links:
   - "[[glossary:etude]]"
 sources:
   - 特性小品的定义与十九世纪钢琴小品的传统，参 The New Grove Dictionary of Music and Musicians, "Character piece"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Character%20Piece · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -30,6 +33,10 @@ updated: 2026-12-18
 它不靠大型曲式展开，而靠一个鲜明的乐思反复打磨；标题常提示性格而非故事，如「间奏曲」「册页」。舒伯特、门德尔松、舒曼、勃拉姆斯与福雷把这门体裁写成私人化的日记。
 
 **不要把「小」当成「简单」。** 特性小品的难点在于用极少的材料建立完整的气氛，句法、音区与踏板的微小变化都会改变性格。听的时候，先抓住它反复出现的那个乐思，再看每次回来有什么不同。
+
+## 相关条目
+
+进一步对照：[[glossary:nocturne]]、[[glossary:prelude]]、[[glossary:etude]]。
 :::
 
 ::: en
@@ -42,4 +49,8 @@ updated: 2026-12-18
 It unfolds not through a large form but through the repeated polishing of one vivid idea; titles usually point to a character rather than a story, as in "intermezzo" or "album leaf". Schubert, Mendelssohn, Schumann, Brahms and Faure turned the genre into a private diary.
 
 **Do not mistake small for simple.** The difficulty lies in building a complete atmosphere from very little material; small changes of phrasing, register and pedalling alter the character. Listen first for the idea that keeps returning, then for what is different each time it comes back.
+
+## Related entries
+
+See also: [[glossary:nocturne]], [[glossary:prelude]], [[glossary:etude]].
 :::

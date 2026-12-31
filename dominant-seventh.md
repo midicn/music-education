@@ -25,8 +25,11 @@ instances:
 sources:
   - 属七和弦 = 大三和弦 + 小七度，根音到七音为小七度；三音与七音之间构成三全音，属和声学通则
   - 属七和弦在大小调中的构成差异（小调须升第 7 级）为通行和声学表述
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Dominant%20Seventh · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

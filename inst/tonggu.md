@@ -48,8 +48,11 @@ sources:
  - 「中国现存古代铜鼓**逾 1500 面**，广西现存 700 余面」；「**壮族铜鼓习俗被列入国家级非物质文化遗产**」；「2023 年**铜鼓文化（河池）生态保护区**通过国家验收」；「**2018 年铸造的直径 6.68 米双面鼓创吉尼斯世界纪录**」依通行资料
  - 「唐代**温庭筠《河渎神祠》**记录了南方水边民族将铜鼓作为祭祀礼器用于**竞渡赛神**的场面」；「唐代**刘恂《岭表录异》**：『**蛮夷之乐有铜鼓**』」依文献
  - ⚠️ **它没有皮，所以八音里不在「革」** —— 按材料（青铜）归**金**
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bronze%20drum · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -161,6 +164,9 @@ updated: 2026-12-18
 {"type":"instrument","drum":59,"synth":"metal","phrase":[59,59,59,59],"label":"铜鼓的一击：低沉、浑厚、余音很长","label_en":"One stroke of a bronze drum — low, thick, with a long tail","hint":"注意它是一整块青铜在响 —— 通用打击乐表里没有铜鼓，这里借「Ride Cymbal 2」近似；真实的铜鼓低沉得多，而且鼓心与鼓边是两个不同的音","hint_en":"Hear a whole piece of bronze sounding. General MIDI has no bronze drum, so Ride Cymbal 2 stands in. A real one is far lower, and its head gives two different notes, centre and edge."}
 ```
 
+## 相关条目
+
+进一步对照：[[concept:pitch]]、[[concept:timbre]]、[[instrument:bianzhong]]、[[instrument:bianqing]]、[[instrument:tanggu]]、[[instrument:daluo]]。
 :::
 
 ::: en
@@ -271,4 +277,8 @@ In the Later Book of Han, Ma Yuan takes bronze drums from the Luoyue and melts t
 ```audiolab
 {"type":"instrument","drum":59,"synth":"metal","phrase":[59,59,59,59],"label":"铜鼓的一击：低沉、浑厚、余音很长","label_en":"One stroke of a bronze drum — low, thick, with a long tail","hint":"注意它是一整块青铜在响 —— 通用打击乐表里没有铜鼓，这里借「Ride Cymbal 2」近似；真实的铜鼓低沉得多，而且鼓心与鼓边是两个不同的音","hint_en":"Hear a whole piece of bronze sounding. General MIDI has no bronze drum, so Ride Cymbal 2 stands in. A real one is far lower, and its head gives two different notes, centre and edge."}
 ```
+
+## Related entries
+
+See also: [[concept:pitch]], [[concept:timbre]], [[instrument:bianzhong]], [[instrument:bianqing]], [[instrument:tanggu]], [[instrument:daluo]].
 :::

@@ -17,8 +17,11 @@ links:
   - "[[glossary:counterpoint]]"
 sources:
   - 和声作为同时音高关系及其进行的定义，参 The New Grove Dictionary of Music and Musicians, "Harmony"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Harmony · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

@@ -16,8 +16,11 @@ links:
   - "[[glossary:opera]]"
 sources:
   - 交响诗的单乐章标题性构思、李斯特的奠基与主题变形，参 The New Grove Dictionary of Music and Musicians, "Symphonic poem"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tone%20Poem · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它和标题交响曲的区别在结构：交响诗不套四乐章框架，却常暗含奏鸣曲式、变奏或回旋的轮廓。理查·施特劳斯把叙事推得更远，斯美塔那《我的祖国》由六首交响诗组成。听的时候抓住核心动机的变形与场景切换处的配器变化。
 
 **常见误解**：以为交响诗就是「有故事的交响曲」，或以为标题已经把音乐解释完了。它不是给情节配乐，标题只提供联想的方向；序曲、狂想曲同样是单乐章，却各有来历。
+
+## 相关条目
+
+进一步对照：[[glossary:symphony]]、[[glossary:opera]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Unlike a programmatic symphony, it avoids the four-movement frame, yet often implies sonata form, variation or rondo beneath the surface. Strauss pushes narrative further; Smetana's Má Vlast is a cycle of six tone poems. Listen for the transformation of the core motif and for changes of scoring at each scene.
 
 **A common misconception** treats the tone poem as a symphony with a story, or as music whose title explains it. It is not a soundtrack: the title only sets a direction, and the music must stand on its motives, harmony and structure. Overtures and rhapsodies are single-movement too, but have their own histories.
+
+## Related entries
+
+See also: [[glossary:symphony]], [[glossary:opera]].
 :::

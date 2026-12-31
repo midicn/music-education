@@ -22,8 +22,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 形制、四主弦与四至五共鸣弦、1651 年最早存世乐器，参 Wikipedia "Hardanger fiddle" 与 Grove "Hardanger fiddle
   - https://www.oxfordmusiconline.com/grovemusic · scordatura、舞曲类型与哈尔沃森《Norske Viser og Dandse》（1895），参 Grove 与 Mutopia 条目说明
   - 曲库无哈丁费德尔录音，实例取哈尔沃森据挪威曲调编配的小提琴与钢琴版，逐条在 why 说明
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20hardanger%20fiddle · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -97,6 +100,9 @@ updated: 2026-12-18
 2. 定弦会变：scordatura 是曲目的一部分，不是调音失误。
 3. 它是舞曲乐器：装饰音与不对称重音，都是为舞步加重量。
 
+## 相关条目
+
+进一步对照：[[instrument:violin]]、[[instrument:nyckelharpa]]。
 :::
 
 ::: en
@@ -169,4 +175,8 @@ Named after Hardanger in western Norway. The earliest surviving example is dated
 1. Four plus four: four playing strings carry the tune, four or five answer behind them.
 2. The tuning moves: scordatura is part of the piece, not a tuning mistake.
 3. It is a dance instrument: ornaments and unequal accents give the steps weight.
+
+## Related entries
+
+See also: [[instrument:violin]], [[instrument:nyckelharpa]].
 :::

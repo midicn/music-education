@@ -27,6 +27,10 @@ sources:
   - 八声音阶 = 全音与半音交替排列、每八度八个音，属乐理通则
   - 该音阶由两条减七和弦叠合而成、常见于俄罗斯乐派与爵士，为通行理论表述
 updated: 2026-12-16
+reviewed_on: 2026-12-16
+next_review: 2027-06-14
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -98,6 +102,10 @@ updated: 2026-12-16
 - 「它和全音音阶是一回事」 → 全音音阶步幅全同（6 音），八声音阶步幅交替（8 音），听感差别明显。
 - 「它有十二个调」 → 只有三条（从 C、C♯、D 起），因为结构每三个半音重复一次。
 - 「只有俄罗斯乐派用」 → 爵士里它是减七和弦即兴的标准材料，电影配乐也常用它制造不安。
+
+## 相关条目
+
+进一步对照：[[concept:scale]]、[[concept:whole-tone]]、[[concept:chromatic]]、[[concept:triad]]。
 :::
 
 ::: en
@@ -170,4 +178,8 @@ The whole-tone scale keeps every step identical, so this alternation is what tel
 - "It is the same as the whole-tone scale." The whole-tone scale has identical steps (six notes); the octatonic alternates (eight notes). The heard difference is plain.
 - "There are twelve of them." Only three — from C, C♯ and D — because the structure repeats every three semitones.
 - "Only Russian composers used it." In jazz it is standard material for improvising over diminished sevenths, and film scoring uses it to create unease.
+
+## Related entries
+
+See also: [[concept:scale]], [[concept:whole-tone]], [[concept:chromatic]], [[concept:triad]].
 :::

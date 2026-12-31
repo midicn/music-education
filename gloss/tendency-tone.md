@@ -16,8 +16,11 @@ links:
   - "[[glossary:non-chord-tone]]"
 sources:
   - 倾向音的定义、调内方向与解决方式，参 The New Grove Dictionary of Music and Musicians, "Tendency tone"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tendency%20Tone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 倾向音不一定是外音。属七的导音与七音都是和弦音，却仍带强烈倾向：导音上行到主音，七音下行到三级音，形成终止式最典型的收束。小调中导音常需升高，才能保留上行拉力。
 
 **倾向音的力量来自半音与级进。** 若跳进解决、停在原处或换到别音，预期就落空；作曲家正用这种落空制造悬置与意外。分析时先标出导音、四级音与七音，再听是否按倾向走。
+
+## 相关条目
+
+进一步对照：[[glossary:scale-degree]]、[[glossary:resolution]]、[[glossary:non-chord-tone]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It need not be a non-chord tone. In a dominant seventh the leading tone and seventh are both chord members, yet both still pull, giving the cadence its close. In minor the leading tone is usually raised to keep the upward pull.
 
 **The force lies in semitones and stepwise motion.** Resolve it by leap, leave it hanging or send it elsewhere and the expectation is denied; composers use that denial for suspension and surprise. Mark the leading tone, fourth degree and sevenths, then hear whether they move as they tend.
+
+## Related entries
+
+See also: [[glossary:scale-degree]], [[glossary:resolution]], [[glossary:non-chord-tone]].
 :::

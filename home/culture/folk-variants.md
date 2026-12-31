@@ -22,8 +22,11 @@ instances:
 sources:
   - 据曲库内同一曲名多记录的现象作通识性说明；具体变体的谱系关系需逐条比对谱面，不作完整谱系判断
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Folk%20Variants%20%E2%80%94%20There%20Is%20No%20Original · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

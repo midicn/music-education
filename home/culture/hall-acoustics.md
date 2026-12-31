@@ -20,6 +20,10 @@ sources:
   - https://www.wengercorp.com/downloads/Acoustics_Primer_White_Paper_Wenger.pdf
   - https://www.arup.com/projects/stephen-a-schwarzman-centre-for-the-humanities/
 updated: 2026-11-03
+reviewed_on: 2026-11-03
+next_review: 2027-05-02
+freshness: current
+source_level: B
 ---
 
 ::: zh

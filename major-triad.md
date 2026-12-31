@@ -26,6 +26,10 @@ sources:
   - 大三和弦 = 大三度 + 小三度，根音到五音为纯五度，属和声学通则
   - 大三和弦在主—属功能关系中的核心地位，为通行和声学表述
 updated: 2026-11-02
+reviewed_on: 2026-11-02
+next_review: 2027-05-01
+freshness: current
+source_level: B
 ---
 
 ::: zh

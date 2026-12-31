@@ -15,8 +15,11 @@ links:
   - "[[glossary:opus]]"
 sources:
   - 珀塞尔 Z 号的编排与版本号，参 The New Grove Dictionary of Music and Musicians, "Purcell, Henry"；目录本体参 Franklin B. Zimmerman, Henry Purcell, 1659–1695 — An Analytical Catalogue of His Music（1963）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Z.%20Purcell%20Works%20Catalogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -25,6 +28,10 @@ updated: 2026-12-18
 整体不是年表。《阿布德拉泽》是 Z. 570，写于 1695 年；《狄多与埃涅阿斯》是 Z. 626，却写于 1689 年。后一个号属于先写成的作品，编号与年份并不平行。
 
 同一作品的不同版本会各占一个号，例如《如果音乐是爱情的食粮》就有 Z. 379a、379b、379c。**Z. 号先区分体裁与版本，再谈时间。**
+
+## 相关条目
+
+进一步对照：[[glossary:hwv]]、[[glossary:opus]]。
 :::
 
 ::: en
@@ -33,4 +40,8 @@ updated: 2026-12-18
 The whole is not a timeline. Abdelazer is Z. 570 and dates from 1695; Dido and Aeneas is Z. 626 and dates from 1689. The later number belongs to the earlier work, so number and date do not run in parallel.
 
 Versions receive separate numbers. The song "If Music Be the Food of Love" appears as Z. 379a, 379b and 379c, one number for each surviving version. **Z. separates genre and version first, date second.**
+
+## Related entries
+
+See also: [[glossary:hwv]], [[glossary:opus]].
 :::

@@ -16,8 +16,11 @@ links:
   - "[[glossary:modulation]]"
 sources:
   - 定义、类型与和声模进参 The New Grove Dictionary of Music and Musicians, "Sequence"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sequence · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 严格模进保持音程不变，可能暂时离开本调；调性模进则按音阶调整音程，留在调内。和声模进是同一和弦进行的平移，低音常呈五度循环或级进，连续几次后由终止式收住。
 
 **模进不是重复。** 重复保持原高度，模进改变高度；模进也不等于转调，它可能经过新调性却不建立新主音。听模进时留意它的起点、每次移动的步长，以及在何处被打断。
+
+## 相关条目
+
+进一步对照：[[glossary:motive]]、[[glossary:phrase]]、[[glossary:modulation]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 A real sequence keeps the intervals exact and may leave the key; a tonal sequence adjusts them to the scale. A harmonic sequence shifts the same progression, often over a circle of fifths or a stepwise bass, until a cadence closes it.
 
 **A sequence is not a repetition.** Repetition stays at the same pitch, while a sequence changes it; nor is a sequence necessarily a modulation, since it may pass through a new key without establishing a new tonic. Listen for where it starts, how far each step moves, and where it breaks off.
+
+## Related entries
+
+See also: [[glossary:motive]], [[glossary:phrase]], [[glossary:modulation]].
 :::

@@ -40,8 +40,11 @@ sources:
  - 「内行说**「鼓板难于唱腔」**；优秀的鼓师**提前预判人物情绪，用锣鼓带着演员入戏**；**演员未动，锣鼓先行蓄势**」依通行戏曲资料
  - 「锣鼓经对应的口诀用字在**京剧 · 昆剧 · 粤剧**里并不相同（如粤剧的大锣字作「旁」· 小锣字作「昌」/「叮」）」依通行资料 —— ⚠️ **同一套乐器的"字"是分剧种的**
  - 「小锣属于八音中的**金**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Xiaoluo%20%28small%20gong%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -169,6 +172,9 @@ updated: 2026-12-18
 
 决定岗位的常常不是音量，是持法：提绳的能甩开，掐边的能收住，悬架的能腾出手。
 
+## 相关条目
+
+进一步对照：[[concept:rhythm]]、[[concept:gongchepu]]、[[concept:timbre]]、[[instrument:daluo]]、[[instrument:naobo]]、[[instrument:bangu]]、[[instrument:gong]]、[[instrument:jinghu]]。
 :::
 
 ::: en
@@ -295,4 +301,8 @@ In Tang times a gong carried orders across a camp; in Peking opera the gongs div
 | Yunluo | ten gongs, about 8 cm each | suspended on a frame | the melody of an ensemble |
 
 What decides the job is often not volume but the hold: the cord-hung swings, the pinched stops, the framed leaves both hands free.
+
+## Related entries
+
+See also: [[concept:rhythm]], [[concept:gongchepu]], [[concept:timbre]], [[instrument:daluo]], [[instrument:naobo]], [[instrument:bangu]], [[instrument:gong]], [[instrument:jinghu]].
 :::

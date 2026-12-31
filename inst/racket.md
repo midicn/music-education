@@ -30,8 +30,11 @@ sources:
   - 「低音形制音域约 C2–G3，视形制与制作者而不同；成套制作，另有更低的低音形制」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「风帽限制超吹，因此单件只负责较窄的一段音区，其余音区交给成套的其他尺寸」依乐器史与声学通识
   - 「德文别称 Wurstfagott（字面即「香肠巴松」）」依通行乐器文献
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Racket · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

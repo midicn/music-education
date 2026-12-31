@@ -34,8 +34,11 @@ sources:
  - **其他核心模块（速览）** —— **Sub-oscillator（副振荡器）**「加一个低一两八度的振荡器，把声音变厚」· **Ring modulator（环形调制器）**「输出是两输入频率的**和与差**——通常产生西方音阶『之间』的频率，**最常用于金属声**」· **Glide/Portamento/Slew limiter**「把一个音滑到另一个音——**键盘手天然做不到这个效果，因为每颗键都是分离的半音**，这个模块给他们滑音能力」· **Sample & hold**「采样输入并保持，直到下一个触发——输入噪声就是**随机音符序列**」依专题类资料
  - **1V/octave 的标准化** —— 「**缺点之一是标准化——这跟 CV 原则无关，而是各家实现不同：不同厂商用不同电压系统，一家公司的合成器难以接到另一家上——最终 1V/octave 系统胜出**」（**Buchla 用的是别的标准**——两位发明人的分歧至今仍在 Eurorack 里）依专题类资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「合成器属**电鸣**（Electrophone · 电子振荡 + 电压控制）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Voltage%20control · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -142,6 +145,9 @@ updated: 2026-12-18
 
 标准之争也一样：各家电压系统不同，最后 1V/octave 胜出，Buchla 用的却是另一套。两位发明人的分歧，到今天还在机架里。
 
+## 相关条目
+
+进一步对照：[[instrument:theremin]]、[[instrument:hammond-organ]]、[[instrument:electric-guitar]]、[[instrument:ondes-martenot]]、[[concept:harmonic-series]]、[[concept:pitch]]。
 :::
 
 ::: en
@@ -245,4 +251,8 @@ Modules are unrelated by default; patching turns them into an instrument. Pull e
 The cost sits there too. Ray Manzarek of the Doors described how hard it was to rebuild a setting he liked — that sound could never be reproduced exactly.
 
 Standards were the same argument: different makers used different voltage systems, and 1V/octave won while Buchla kept another scheme. The disagreement is still in the racks.
+
+## Related entries
+
+See also: [[instrument:theremin]], [[instrument:hammond-organ]], [[instrument:electric-guitar]], [[instrument:ondes-martenot]], [[concept:harmonic-series]], [[concept:pitch]].
 :::

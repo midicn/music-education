@@ -30,6 +30,10 @@ sources:
   - 减三和弦 = 小三度 + 小三度，根音到五音为减五度，属和声学通则
   - 大调音阶上仅第 7 级为减三和弦、小调第 2 级与第 7 级常为减三和弦，为通行和声学表述
 updated: 2026-12-16
+reviewed_on: 2026-12-16
+next_review: 2027-06-14
+freshness: current
+source_level: B
 ---
 
 ::: zh

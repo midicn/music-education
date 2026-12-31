@@ -30,8 +30,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「颤音琴属**体鸣**的有音高乐器」依 Hornbostel–Sachs 分类
   - 「常见音域 F3–F6（三组）」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「共鸣管内的旋转阀周期性遮挡管口，产生的是**音量（振幅）周期性变化**，即 tremolo；不是音高颤动（vibrato）」依乐器声学
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Vibraphone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -142,6 +145,9 @@ vibrato 是音高在抖，弦乐与歌声用它；tremolo 是音量在抖，颤�
 {"type":"instrument","gm":"Vibraphone","synth":"metal","phrase":["C4","E4","G4","C5","E5","G5"],"label":"颤音琴的常用区：C4 到 G5","label_en":"The vibraphone's working register — C4 up to G5","hint":"先比较金属音头与衰减。真实颤音琴电机使旋转阀产生周期性音量变化；是否在本次播放中听到相同颤动，还取决于所选采样或合成音色。","hint_en":"Compare the metallic attack and decay. A real vibraphone motor drives rotating vanes that modulate amplitude; whether this playback reproduces that tremolo depends on the selected sample or synthesis sound."}
 ```
 
+## 相关条目
+
+进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:marimba]]、[[instrument:glockenspiel]]、[[instrument:xylophone]]、[[instrument:tubular-bells]]。
 :::
 
 ::: en
@@ -251,4 +257,8 @@ In 1916 the American Herman Winterhoff added resonator tubes and rotating vanes 
 ```audiolab
 {"type":"instrument","gm":"Vibraphone","synth":"metal","phrase":["C4","E4","G4","C5","E5","G5"],"label":"颤音琴的常用区：C4 到 G5","label_en":"The vibraphone's working register — C4 up to G5","hint":"先比较金属音头与衰减。真实颤音琴电机使旋转阀产生周期性音量变化；是否在本次播放中听到相同颤动，还取决于所选采样或合成音色。","hint_en":"Compare the metallic attack and decay. A real vibraphone motor drives rotating vanes that modulate amplitude; whether this playback reproduces that tremolo depends on the selected sample or synthesis sound."}
 ```
+
+## Related entries
+
+See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:marimba]], [[instrument:glockenspiel]], [[instrument:xylophone]], [[instrument:tubular-bells]].
 :::

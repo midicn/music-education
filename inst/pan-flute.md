@@ -30,8 +30,11 @@ sources:
   - 「排箫音域约 G3–G6（视管数与形制而定）」依通行乐器资料
   - 「同类乐器在世界多地独立出现：古希腊的潘笛、罗马尼亚的 nai、中国的排箫、安第斯山的 siku 与 zampoña 等」依乐器史与民族音乐学
   - ⚠️ 库内没有标题可确认为排箫的曲目 —— 本条给出的是**同为无簧边棱音**的竖笛曲目作音色参照，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Pan%20Flute · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

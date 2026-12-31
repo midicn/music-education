@@ -13,7 +13,12 @@ alias: [学习路径, 学习路线, learning paths]
 order: 9
 sources:
   - 本页为路径导航，链接目标为已发布条目（2026-12-18 核对）
+  - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -92,6 +97,11 @@ updated: 2026-12-18
 - [短视频配乐](../scene-short-video/) —— 带着真实任务回到场景页检验理解。
 - [游戏 Demo 配乐](../scene-game-demo/) —— 用交付约束反推该补哪一块知识。
 
+
+<!-- section-hubs-20261231 -->
+
+专题索引：[20 条学习路径](../paths/index/) · [20 个拆歌实验室](../labs/index/) · [20 个教师与家长包](../teachers/index/) · [100 个跨站实体](../entities/index/)。
+
 :::
 
 ::: en
@@ -169,5 +179,10 @@ Not sure where to start, or found a term that reveals a missing prerequisite? Pi
 - [Form](https://theo.midicn.com/en/form/) — place the definition inside a full theory page.
 - [Short-video scoring](../scene-short-video/) — test understanding on a real task.
 - [Game demo scoring](../scene-game-demo/) — let delivery constraints reveal what to learn next.
+
+
+<!-- section-hubs-20261231 -->
+
+Topic indexes: [20 learning paths](../paths/index/) · [20 song labs](../labs/index/) · [20 teacher and parent packs](../teachers/index/) · [100 cross-site entities](../entities/index/).
 
 :::

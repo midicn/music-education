@@ -25,8 +25,11 @@ sources:
   - 第二类对位（二音对一音）规则：强拍须为协和音、弱拍可用级进经过的不协和音，为通行对位教学体系
   - 弱拍放宽与和声节奏的原理一致（强拍承载骨架、弱拍承担连接），为通行表述
   - Kostka, Tonal Harmony — 对位与和声节奏相关章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Second%20Species · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

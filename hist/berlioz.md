@@ -22,8 +22,11 @@ instances:
 sources:
   - 柏辽兹生平、配器论与作品年表，参 The New Grove Dictionary of Music and Musicians, "Berlioz, Hector"
   - 法国浪漫主义标题音乐与《夏夜》的背景，参通行柏辽兹研究；实例 why 为本站听辨提示
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Hector%20Berlioz · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -56,6 +59,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《柏辽兹》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:program-music]]、[[glossary:symphony]]展开；音色参照可对照[[instrument:french-horn]]。条目附带的 3 条曲库参照（openscore-000022、openscore-000007、openscore-000071）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《柏辽兹》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：用固定乐思与庞大配器，把交响曲变成自传。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+把《柏辽兹》放回[[period:romantic|浪漫主义]]：1820–1900：个性、钢琴与艺术歌曲把音乐推向表达。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+术语层面要分清[[glossary:program-music|标题音乐]]：用音乐讲音乐之外的故事，标题只是入口。回到《柏辽兹》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+[[glossary:symphony|交响曲]]给出了一条听辨线索——为管弦乐队写的多乐章作品，不是「放大的奏鸣曲」。把它当作尺子量《柏辽兹》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+[[instrument:french-horn|圆号]]提供了一条可核对的音色坐标——管长近四米的盘绕铜管，漏斗形号嘴，铜管里音准最难的一件。拿这条描述去听《柏辽兹》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+回看《柏辽兹》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -89,5 +112,23 @@ Berlioz raised programme music to a new level, and his ideas about orchestration
 
 For Hector Berlioz, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:program-music]], [[glossary:symphony]]; timbre references include [[instrument:french-horn]]. The 3 catalogue references (openscore-000022, openscore-000007, openscore-000071) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+The article on Hector Berlioz already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
+
+One sentence fixes the subject: With an idée fixe and vast orchestras, he made the symphony an autobiography. Every reference below serves that sentence rather than opening a different topic.
+
+Historical context is not decoration. The coordinate for [[period:romantic|Romantic]] is: 1820–1900: individuality, piano literature and the art song pushed music toward personal expression. Read it beside the dates and places in Hector Berlioz; the timeline separates conditions already present at the time from influences that formed only later.
+
+The easy confusion lies in [[glossary:program-music|Program Music]]: Instrumental music that follows a story or image outside music — the title is only the door. While reading Hector Berlioz, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+The easy confusion lies in [[glossary:symphony|Symphony]]: A large multi-movement work for orchestra — not an oversized sonata. While reading Hector Berlioz, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+[[instrument:french-horn|French Horn]] supplies a checkable point of timbre: The coiled horn with a funnel mouthpiece — the hardest brass to keep in tune. Take that description into Hector Berlioz and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to Hector Berlioz, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

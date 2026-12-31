@@ -35,8 +35,11 @@ sources:
   - 「萨克斯各族成员的记谱音域相同，因而指法通用」依通行配器惯例
   - 「萨克斯由 Adolphe Sax 在 1840 年代发明，1846 年取得专利」依乐器史
   - ⚠️ 库内标题可确认为中音萨克斯的曲目有限，其中一条在 study 区（C3）—— 因中音萨克斯的古典独奏文献本就稀少，而该条能呈现它在抒情旋律里的典型音色，故按 R8 选用并写明理由
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Alto%20Saxophone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

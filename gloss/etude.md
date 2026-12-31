@@ -16,8 +16,11 @@ links:
   - "[[glossary:character-piece]]"
 sources:
   - 练习曲从教材到音乐会体裁的发展，参 The New Grove Dictionary of Music and Musicians, "Etude"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Etude · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -30,6 +33,10 @@ updated: 2026-12-18
 它有两种身份：课堂里的教材，与舞台上的作品。教材型练习曲追求可重复、可渐进；音乐会练习曲则把难点写进乐思，让听者忘了这是练习。德彪西、斯克里亚宾、利盖蒂都留下各自的技术命题。
 
 听练习曲，先辨认它反复锤炼的那一个动作——是手指的均匀、踏板的控制，还是两只手的独立。**技术在这里不是障碍，而是曲子的主题。**
+
+## 相关条目
+
+进一步对照：[[glossary:prelude]]、[[glossary:toccata]]、[[glossary:character-piece]]。
 :::
 
 ::: en
@@ -42,4 +49,8 @@ updated: 2026-12-18
 It leads a double life: textbook in the studio, artwork on the stage. A teaching etude aims at what can be repeated and gradually mastered; a concert etude writes its difficulty into the musical idea, making the listener forget the exercise. Debussy, Scriabin and Ligeti each left their own technical propositions.
 
 To hear an etude, first identify the single action it hammers away at — evenness of fingers, control of the pedal, independence of the hands. **Technique here is not an obstacle but the subject of the piece.**
+
+## Related entries
+
+See also: [[glossary:prelude]], [[glossary:toccata]], [[glossary:character-piece]].
 :::

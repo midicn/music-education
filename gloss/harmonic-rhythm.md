@@ -16,8 +16,11 @@ links:
   - "[[glossary:cadence]]"
 sources:
   - 定义与分析用法参 The New Grove Dictionary of Music and Musicians, "Harmonic rhythm"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Harmonic%20Rhythm · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 加快和声节奏常把音乐推向终止或高潮，放慢则常表示到达、展开或悬停。终止处的四六与属和弦往往持续更久，让和声节奏放慢、解决更有分量。分析时应标出每个和弦的起点，而不只是列出和弦名称。
 
 **和声节奏不是和弦的时值总和**，也不是鼓点节奏；它问的是「多久换一次和声」。一个和弦持续多小节可以形成极慢的和声节奏，频繁换和弦也未必热闹，可能只是经过性写法。
+
+## 相关条目
+
+进一步对照：[[glossary:harmony]]、[[glossary:rhythm]]、[[glossary:cadence]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 A faster harmonic rhythm often drives towards a cadence or climax, while a slower one suggests arrival, development or suspension. At a cadence the six-four and the dominant are often held longer so that the resolution carries weight. Analysis should mark where each chord begins, not merely list them.
 
 **Harmonic rhythm is not the sum of chord durations**, nor is it the drum pattern; it asks how often the harmony changes. A single chord held for several bars can create an extremely slow harmonic rhythm, and frequent chord changes are not necessarily exciting — they may be merely passing.
+
+## Related entries
+
+See also: [[glossary:harmony]], [[glossary:rhythm]], [[glossary:cadence]].
 :::

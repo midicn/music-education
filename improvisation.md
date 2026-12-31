@@ -24,8 +24,11 @@ instances:
 sources:
   - 即兴的本质为在既定素材与规则约束下实时创作；历史上与作曲并无严格分界，为通行音乐学表述
   - 巴洛克时期通奏低音实现、装饰音添加与华彩段即兴为通行做法，属音乐史通行记载
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Improvisation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

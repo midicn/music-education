@@ -43,10 +43,12 @@ sources:
   - 传承方式的通识性比较，参照音乐学与民族音乐学中的常见论述；不针对具体传统的完整描述
 
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Oral%20and%20Written%20%E2%80%94%20Two%20Worlds%20of%20Transmission · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 
 updated: 2026-12-18
-
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 

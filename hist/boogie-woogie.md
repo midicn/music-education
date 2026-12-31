@@ -23,8 +23,11 @@ instances:
 sources:
   - Peter J. Silvester, The Story of Boogie-Woogie（Scarecrow Press, 2009），用于核对唱片年代与钢琴家
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Boogie-woogie，用于交叉核对风格特征
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Boogie-Woogie · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -52,6 +55,10 @@ updated: 2026-12-18
 ## 延伸核对
 
 《布吉伍吉》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:ostinato]]、[[glossary:syncopation]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（pdmx-001471、giantmidi-009878、giantmidi-005962、groove-000627）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 交叉核对与延伸阅读
+
+核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:modern]]、[[instrument:piano]]、[[glossary:ostinato]]、[[glossary:syncopation]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
 :::
 
 ::: en
@@ -81,4 +88,7 @@ Boogie-woogie is not the "boogie" of 1970s disco, and not every blues pianist pl
 For Boogie-Woogie, its time coordinate is [[period:modern]]; further reading centres on [[glossary:ostinato]], [[glossary:syncopation]]; timbre references include [[instrument:piano]]. The 4 catalogue references (pdmx-001471, giantmidi-009878, giantmidi-005962, groove-000627) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
 
+## Cross-check and further reading
+
+When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:modern]], [[instrument:piano]], [[glossary:ostinato]], [[glossary:syncopation]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

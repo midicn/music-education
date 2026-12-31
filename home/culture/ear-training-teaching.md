@@ -21,8 +21,11 @@ instances:
 sources:
   - 视唱练耳教学方法的通识性介绍；具体课程体系与考试要求因地区与机构而异，不作完整比较
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Teaching%20Ear%20Training%20%E2%80%94%20From%20Hearing%20It%20to%20Writing%20It · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

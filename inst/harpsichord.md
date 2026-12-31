@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「大键琴属**弦鸣**乐器（键盘拨弦）」依 Hornbostel–Sachs 分类
   - 「常见音域约 F1–F6，视乐器形制而定」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「拨弦的力度由机械固定，按键快慢不影响音量 —— 因此大键琴不能靠触键控制力度」依乐器声学
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Harpsichord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

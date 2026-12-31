@@ -16,8 +16,11 @@ links:
   - "[[glossary:comb-filtering]]"
 sources:
   - 房间模式与低频驻波，参 Everest & Pohlmann, Master Handbook of Acoustics 与 Philip Newell, Recording Studio Design
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Room%20Mode · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 低频波长长，小房间的模式间隔大，容易在某个音高上轰鸣、在另一个位置消失。房间比例、音箱摆位与听音位都会改变激发程度；低频陷阱与多点测量比盲目加均衡更有效。
 
 常见误解是以为只有大房间才有房间模式。任何封闭空间都有，只是频率与密度不同；小房间的问题往往更明显，也更难靠移动音箱完全避开。
+
+## 相关条目
+
+进一步对照：[[glossary:room-treatment]]、[[glossary:bass-trap]]、[[glossary:comb-filtering]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Low frequencies have long wavelengths, so small rooms space their modes widely, booming on one note and disappearing at another seat. Room proportions, speaker placement and listening position all affect how strongly modes are excited. Bass traps and measurements at several points work better than blind equalisation.
 
 The usual mistake is assuming only large rooms have modes. Every enclosed space does, though the frequencies and density differ; small rooms often show the problem more plainly and are harder to escape by moving speakers alone.
+
+## Related entries
+
+See also: [[glossary:room-treatment]], [[glossary:bass-trap]], [[glossary:comb-filtering]].
 :::

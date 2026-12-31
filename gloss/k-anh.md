@@ -17,8 +17,11 @@ links:
   - "[[glossary:anh]]"
 sources:
   - K. Anh. 的用途与疑作问题，参 The New Grove Dictionary of Music and Musicians, "Mozart"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=K.%20Anh.%20Number · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

@@ -43,10 +43,12 @@ sources:
   - 采录史的关键节点（早期蜡筒、民俗采集运动、跨国采录、数字档案）为民族音乐学通行分期；不引具体录音年份清单
 
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20Short%20History%20of%20Field%20Recording%20%E2%80%94%20Wax%20to%20Hard%20Drive · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 
 updated: 2026-12-18
-
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 

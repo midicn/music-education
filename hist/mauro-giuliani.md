@@ -24,8 +24,11 @@ instances:
 sources:
   - 朱利安尼生平、维也纳宫廷职位与作品目录，参 The New Grove Dictionary of Music and Musicians, "Giuliani, Mauro"
   - 古典吉他从沙龙到音乐会的转变，参通行朱利安尼研究；实例说明为本站听辨提示
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Mauro%20Giuliani · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

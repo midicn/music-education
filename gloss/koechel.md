@@ -17,8 +17,11 @@ links:
   - "[[glossary:hoboken]]"
 sources:
   - 莫扎特 K. 编号及其修订史，参 The New Grove Dictionary of Music and Musicians, "Köchel, Ludwig von" 与 "Mozart"；目录本体参 Köchel, Chronologisch-thematisches Verzeichnis（1862）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=K%C3%B6chel%20Number%20%28K.%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

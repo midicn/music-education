@@ -24,8 +24,11 @@ instances:
 sources:
   - 频率与音高的对应关系、听觉的对数特性、A4 = 440 Hz 的近代标准，属音乐声学通则
   - 行文为原创，未采用任何参考源句式
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Pitch · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

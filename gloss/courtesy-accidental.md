@@ -16,8 +16,11 @@ links:
   - "[[glossary:natural-sign]]"
 sources:
   - 提示性临时记号的用法，参 The New Grove Dictionary of Music and Musicians, "Accidental"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Courtesy%20Accidental · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它常出现在跨小节线后的同一音、换了八度的重复音、调号刚变之后，或声部长期休止后重新进入处。它不改变音高，只防止误读。
 
 各出版社做法不一：有的加圆括号，有的用小号符号，有的只靠排版间隔。看到多余记号，先判断它是否只是提醒，不要当成新的变化音。
+
+## 相关条目
+
+进一步对照：[[glossary:accidental]]、[[glossary:key-signature]]、[[glossary:natural-sign]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It appears after a barline when the same note returns, when a pitch repeats in another octave, after a key-signature change, or when a part re-enters after a long rest. It does not change pitch; it guards against misreading.
 
 Publishers differ: some add parentheses, some use a smaller sign, some rely on spacing alone. When you meet an extra accidental, ask whether it is only a reminder before treating it as a new inflection.
+
+## Related entries
+
+See also: [[glossary:accidental]], [[glossary:key-signature]], [[glossary:natural-sign]].
 :::

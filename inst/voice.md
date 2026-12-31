@@ -34,8 +34,11 @@ instances:
 sources:
   - "UNSW — Voice Acoustics：an introduction. https://www.phys.unsw.edu.au/jw/voice.html"
   - "NIDCD — Taking Care of Your Voice. https://www.nidcd.nih.gov/health/taking-care-your-voice"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20human%20voice · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

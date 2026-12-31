@@ -23,8 +23,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 塔布拉鼓的成对形制、dayan 与 bayan 的分工、syahi 结构与 bols 体系，参 Wikipedia "Tabla" 与 The New Grove Dictionary of Music and Musicians "Tabla" 条目；两派源流（阿米尔·胡斯劳传说与 18 世纪成形说）并录，正文标明传说性质
   - https://www.oxfordmusiconline.com/grovemusic · 六大学派（Delhi · Ajrada · Lucknow · Farrukhabad · Banaras · Punjab）与 theka / lehara 的用法，参 Grove "Tabla" 与 Bor, The Raga Guide 导论
   - 曲库无塔布拉鼓录音，实例取 C1 的印度旋律与鼓组循环作参照，逐条在 why 里写明取材角度
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20tabla · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -177,6 +180,9 @@ dayan 定到 Sa——不是固定的 C 或 A，而是这一场演出选择的主
 5. **自测标准**：能念准基本 bols（na/tin/ge/dha）；右手 na/tin 击法干净；左手 ge 开放低音稳。达到这三条，就可以跟简单 theka 循环练习了。
 
 
+## 相关条目
+
+进一步对照：[[instrument:djembe]]、[[instrument:talking-drum]]、[[instrument:kora]]。
 :::
 
 ::: en
@@ -333,4 +339,7 @@ beginner's core is "learn to say it before playing it, plus the division of labo
    strokes; a steady left-hand open bass on ge. Meet these three and you can follow simple theka cycles.
 
 
+## Related entries
+
+See also: [[instrument:djembe]], [[instrument:talking-drum]], [[instrument:kora]].
 :::

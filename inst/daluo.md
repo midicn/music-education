@@ -40,9 +40,13 @@ sources:
   - 「《旧唐书·音乐志》（卷 29）「铜拔」条：**『铜拔，亦谓之铜盘，出自西戌及南蛮』** —— 关于锣的早期文献记载之一」依《旧唐书》
   - 「元代后渐入戏曲与民间音乐；明清成为**昆曲**重要伴奏乐器；**18 世纪末传入欧洲，1791 年法国作曲家戈赛克（Gossec）首次将其用于管弦乐**；中国的大锣传播到欧洲后，**成为交响乐队中唯一的中国乐器**」依通行音乐史资料
   - 「大锣属于八音中的**金**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Daluo%20%28great%20gong%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
+
 
 ::: zh
 武将上场，大锣一响，整座戏院都知道该看谁。它从来不做旋律的活。
@@ -169,7 +173,12 @@ updated: 2026-12-18
 
 挑哪面锣，等于给下一句台词标音量：苏锣深厚悠长，奉锣是高音京锣，黑锣又叫开道锣。它和 tam-tam 也不一样——一个手提、有脐、可闷可掩，一个悬挂、软槌、通常只敲一下。
 
+## 相关条目
+
+进一步对照：[[concept:timbre]]、[[concept:articulation]]、[[instrument:gong]]、[[instrument:yunluo]]、[[instrument:bianzhong]]、[[instrument:tanggu]]、[[instrument:jinghu]]、[[instrument:suona]]。
+
 :::
+
 
 ::: en
 A general steps on stage, the gong sounds, and the house knows where to look. Melody was never its job. A bronze disc with a boss: a raised plate at the centre, a face sloping away, a rim drilled for a cord. No definite pitch — a job description, not a defect: it needs to carry, and carrying far is not sounding a clear note.
@@ -223,7 +232,9 @@ The boss is the main sounding part; outside it the face, then the sloped rim. Bo
 
 ## Where you strike is which timbre
 
-One disc gives no pitch, but it does give several layers of colour.```svg
+One disc gives no pitch, but it does give several layers of colour.
+
+```svg
 <svg viewBox="0 0 640 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three actions on one daluo: striking the centre gives a low thick sound, striking near the rim gives a thinner higher sound, and pressing a hand on the face after the stroke cuts the sound off">
   <g font-family="system-ui,sans-serif" font-size="11.5" fill="#A9A49B">
     <text x="20" y="22">One disc, three actions</text>
@@ -291,4 +302,9 @@ Cords through two holes in the rim: left hand holds, right hand wields a cloth-w
 Six strokes: heavy, light, muted, covered, thrusting, edge. Peking opera uses six gongs of different pitch, since one instrument gives one note; one stroke changes a scene.
 
 Which gong you pick is a dynamic marking for the next line. It is not the tam-tam: one is carried and muteable, the other hung and struck once.
+
+## Related entries
+
+See also: [[concept:timbre]], [[concept:articulation]], [[instrument:gong]], [[instrument:yunluo]], [[instrument:bianzhong]], [[instrument:tanggu]], [[instrument:jinghu]], [[instrument:suona]].
+
 :::

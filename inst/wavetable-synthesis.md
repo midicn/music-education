@@ -35,8 +35,11 @@ sources:
  - **PPG 关闭与 Waldorf 的续命** —— 「**PPG 1987 年关闭，但波表原理通过后代延续——包括 1990 年代的 Waldorf Microwave 家族与大量现代软件合成器（部分与 Palm 本人合作开发）**」；「**Waldorf Wave——更大更先进的旗舰——今天被视为有史以来最受追捧的合成器之一**」；「**没有 PPG 与 Waldorf，现代波表合成可能不存在**」
  - **现代：Serum 与免费 Vital** —— 「**Xfer Serum 可能是世界上最流行的波表合成器——漂亮的界面 · 拖放工作流 · 大型调制系统**」；「**Ableton Wavetable 内置于 Live Suite · Native Instruments Massive · 免费的 Vital**」；「**几乎所有现代流派——EDM · Dubstep · Cinematic · Synthwave——你听到演化的数字质感处，多半有波表合成**」
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「波表合成器属**电鸣**（Electrophone · 波表扫描 + 模拟滤波的 hybrid）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Wavetable%20synthesis · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -134,6 +137,9 @@ PPG 在 1987 年关门，原理却留了下来。Waldorf 的 Microwave 与 Wave 
 
 隔壁还有一条路：Sequential 的 Prophet VS 把四种音色放在方形四角，用摇杆混，叫矢量合成。一个是在四角之间推拉，一个是在长廊里走。团队后来随公司去了 Yamaha 和 Korg，方法也跟着人走。
 
+## 相关条目
+
+进一步对照：[[instrument:dx7-fm]]、[[instrument:prophet-5]]、[[instrument:voltage-control]]、[[instrument:samplers]]、[[concept:timbre]]、[[concept:harmonic-series]]。
 :::
 
 ::: en
@@ -230,4 +236,8 @@ The users' list is long: Bowie, Depeche Mode, Rush, Tangerine Dream, Tears for F
 PPG closed in 1987 and the principle survived: Waldorf's Microwave and Wave carried it, software took over in the nineties, and today the tools are Serum, Ableton's Wavetable and the free Vital. The breathing synths of dance music are wavetables in motion.
 
 A neighbouring road: Sequential's Prophet VS placed four timbres at the corners of a square and mixed them with a joystick — vector synthesis. One pushes between four corners, the other walks a corridor. The team later moved to Yamaha and Korg, the method went with them.
+
+## Related entries
+
+See also: [[instrument:dx7-fm]], [[instrument:prophet-5]], [[instrument:voltage-control]], [[instrument:samplers]], [[concept:timbre]], [[concept:harmonic-series]].
 :::

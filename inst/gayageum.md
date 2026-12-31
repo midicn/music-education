@@ -22,8 +22,11 @@ instances:
 sources:
   - https://www.oxfordmusiconline.com/grovemusic · 伽倻琴的十二弦、雁足、正乐与散调两类形制、弄弦技法，参 Wikipedia "Gayageum" 与 Grove "Kayagum"；《三国史记》所记嘉悉王与于勒的起源叙述在正文标明为传统叙述
   - 25 弦等现代改良型的弦制与七声定弦，参国立国乐院与国立国乐博物馆的乐器说明；曲库无伽倻琴录音，实例取 C1 韩国旋律与日本筝风格 MIDI 作参照
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20gayageum · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -92,6 +95,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["D3","G3","A3","C4","D4","A3"],"label":"伽倻琴：五声骨架上的弄弦","label_en":"Gayageum: a pentatonic frame, bent","hint":"通用音色表里没有伽倻琴，这里借 Koto 近似：五声音阶的拨弦同属东亚板面筝。真实的伽倻琴还有三样这条试听件给不了：一、雁足移动后一弦一音的自由定弦；二、左手在雁足左侧按弦，把音推高或压低的弄弦；三、丝弦或尼龙弦拨后的粗糙衰减。","hint_en":"The General MIDI table has no gayageum, so a Koto stands in: both are East Asian board zithers plucked on a pentatonic frame. Three things the sample cannot give you: the free one-string-one-pitch tuning set by moving the bridges, the left hand pressing to the left of a bridge to bend the pitch (nonghyeon), and the grainy decay of silk or nylon strings."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:koto]]、[[instrument:guqin]]、[[instrument:zheng]]。
 :::
 
 ::: en
@@ -159,4 +165,8 @@ The Japanese koto has thirteen strings, movable bridges (ji) and picks (tsume) o
 ```audiolab
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["D3","G3","A3","C4","D4","A3"],"label":"伽倻琴：五声骨架上的弄弦","label_en":"Gayageum: a pentatonic frame, bent","hint":"通用音色表里没有伽倻琴，这里借 Koto 近似：五声音阶的拨弦同属东亚板面筝。真实的伽倻琴还有三样这条试听件给不了：一、雁足移动后一弦一音的自由定弦；二、左手在雁足左侧按弦，把音推高或压低的弄弦；三、丝弦或尼龙弦拨后的粗糙衰减。","hint_en":"The General MIDI table has no gayageum, so a Koto stands in: both are East Asian board zithers plucked on a pentatonic frame. Three things the sample cannot give you: the free one-string-one-pitch tuning set by moving the bridges, the left hand pressing to the left of a bridge to bend the pitch (nonghyeon), and the grainy decay of silk or nylon strings."}
 ```
+
+## Related entries
+
+See also: [[instrument:koto]], [[instrument:guqin]], [[instrument:zheng]].
 :::

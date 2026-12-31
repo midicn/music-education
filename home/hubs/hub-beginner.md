@@ -13,8 +13,12 @@ alias: [入门枢纽, 新手枢纽, 从哪开始, beginner hub]
 order: 301
 sources:
   - 本页为导航页，内容为据实整理；状态说明以各站实际条目数为准（2026-10-03 实测）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=I%20Know%20Nothing%20%E2%80%94%20Where%20Do%20I%20Start%3F · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+  - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

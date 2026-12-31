@@ -33,8 +33,11 @@ instances:
 sources:
   - "American Choral Directors Association — High School SATB Honor Choir Files. https://acda.org/conferences/honorchoirs/high-school-satb-honor-choir-files"
   - "Robert Duff and Brandeis Chamber Singers — Chamber Singers Learning Module 2：Coro Spezzati (2020). https://scholarworks.brandeis.edu/esploro/outputs/activity/Chamber-Singers-Learning-Module-2-Coro/9924126024701921"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Choir%20scoring · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -92,6 +95,9 @@ Alto、Tenor 等在这里首先是乐谱声部名称。实际分配要结合歌�
 今天写双合唱，可以让 A 组提出一句、B 组回答，再让两组同时进入。距离较远时，指挥视线、声音延迟与混响都会影响齐奏；因此位置也是排练安排的一部分，不是把音箱声像旋钮向左右转即可替代。
 
 
+## 相关条目
+
+进一步对照：[[instrument:voice-types]]、[[instrument:voice]]、[[instrument:popular-voice]]、[[instrument:vocal-production]]、[[concept:timbre]]。
 :::
 
 ::: en
@@ -148,4 +154,7 @@ Late-Renaissance Venetian cori spezzati used contrasting groups whose positions 
 
 A modern double-choir passage can let group A state a phrase, group B answer, and both later enter together. Greater distance introduces issues of sightline, delay and reverberation. Placement therefore belongs in rehearsal planning and cannot be replaced simply by turning a pan control.
 
+## Related entries
+
+See also: [[instrument:voice-types]], [[instrument:voice]], [[instrument:popular-voice]], [[instrument:vocal-production]], [[concept:timbre]].
 :::

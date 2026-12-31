@@ -30,8 +30,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「手风琴属**气鸣**乐器（自由簧）」依 Hornbostel–Sachs 分类
   - 「常见音域 F3–A6，视形制与键数而定」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「**风箱的推拉速度快慢直接改变气流强度，因此演奏者能实时控制音量** —— 并在推与拉之间做不同的音色处理」依乐器声学与演奏通识
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Accordion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -16,8 +16,11 @@ links:
   - "[[glossary:singspiel]]"
 sources:
   - 轻歌剧的巴黎与维也纳源流、圆舞曲与歌舞结构，参 The New Grove Dictionary of Music and Musicians, "Operetta"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Operetta · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 奥芬巴赫在巴黎把讽刺和康康舞写进《地狱中的奥菲欧》，施特劳斯《蝙蝠》让维也纳圆舞曲成为戏剧动力，莱哈尔《风流寡妇》把它带进二十世纪；伦敦的吉尔伯特与沙利文则用英语讽刺剧另立一支。
 
 辨析：轻歌剧不是「短歌剧」或「简化歌剧」，它有自己的歌舞结构与娱乐逻辑；与音乐剧的分界在年代、唱法与扩声方式，而不只是有没有对白。
+
+## 相关条目
+
+进一步对照：[[glossary:opera]]、[[glossary:musical-theatre]]、[[glossary:singspiel]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Offenbach put satire and the cancan into Orpheus in the Underworld; Strauss made the Viennese waltz a dramatic engine in Die Fledermaus; Lehár's Merry Widow carried the form into the twentieth century, while Gilbert and Sullivan built a distinct English branch of satirical theatre.
 
 **It is not a "short opera" or a "simplified opera"**: it has its own song-and-dance structure and entertainment logic. Its border with musical theatre lies in period, vocal style and amplification, not merely in the presence of dialogue.
+
+## Related entries
+
+See also: [[glossary:opera]], [[glossary:musical-theatre]], [[glossary:singspiel]].
 :::

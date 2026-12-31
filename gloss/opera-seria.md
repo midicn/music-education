@@ -16,8 +16,11 @@ links:
   - "[[glossary:aria]]"
 sources:
   - 正歌剧的三幕程式、退场咏叹调与阉人歌手，参 The New Grove Dictionary of Music and Musicians, "Opera seria"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Opera%20Seria · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它的程式很硬：一场戏常以宣叙调开场、以「退场咏叹调」收束，歌手在返始段加花装饰、展示技艺；阉人歌手与头牌女高音占据舞台中心。梅塔斯塔西奥的脚本被各国作曲家反复谱曲。
 
 十八世纪后期，格鲁克改革与喜歌剧兴起使它失势，但莫扎特《伊多梅纽》与罗西尼《坦克雷迪》仍沿用其骨架。辨析：正歌剧不是「内容严肃的歌剧」的统称，关键是三幕程式与咏叹调支配。
+
+## 相关条目
+
+进一步对照：[[glossary:opera]]、[[glossary:opera-buffa]]、[[glossary:aria]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Its conventions were strict: a scene typically opens in recitative and closes with an exit aria, where the singer ornaments the da capo and displays technique; castratos and leading sopranos occupied the stage. Metastasio's librettos were set again and again across Europe.
 
 In the later eighteenth century Gluck's reform and the rise of comic opera loosened its grip, yet Mozart's Idomeneo and Rossini's Tancredi still use its frame. **It is not a general label for "serious opera"**: the three-act pattern and the rule of the aria are what define it.
+
+## Related entries
+
+See also: [[glossary:opera]], [[glossary:opera-buffa]], [[glossary:aria]].
 :::

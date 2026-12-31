@@ -15,8 +15,11 @@ links:
   - "[[glossary:opus]]"
 sources:
   - 李斯特 S. 号与拉贝 R. 号的关系，参 The New Grove Dictionary of Music and Musicians, "Liszt, Franz"；目录本体参 Humphrey Searle, The Music of Liszt（1966）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=S.%20Liszt%20Searle%20Catalogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -25,6 +28,10 @@ updated: 2026-12-18
 整体不是年表。《前奏曲》是 S. 97，《B 小调奏鸣曲》是 S. 178，《匈牙利狂想曲》是 S. 244；号码的先后主要说明它们属于哪一类，而不是写作先后。
 
 李斯特习惯反复改写，同一作品因此常有几个 S. 号：帕格尼尼练习曲初版是 S. 140，定稿是 S. 141；《匈牙利狂想曲》钢琴版 S. 244，乐队版 S. 359，四手联弹版 S. 621。旧文献还会给出拉贝的 R. 号。**S. 号认的是体裁与版本，不是年份。**
+
+## 相关条目
+
+进一步对照：[[glossary:trv]]、[[glossary:opus]]。
 :::
 
 ::: en
@@ -33,4 +40,8 @@ updated: 2026-12-18
 The whole is not a timeline. Les préludes is S. 97, the B minor Sonata S. 178, the Hungarian Rhapsodies S. 244; the numbers mostly say which shelf a work stands on, not when it was written.
 
 Liszt reworked obsessively, so one piece can hold several S. numbers: the Paganini Etudes are S. 140 in the first version and S. 141 in the final one; the Hungarian Rhapsodies are S. 244 for piano, S. 359 for orchestra and S. 621 for piano duet. Older books still add Raabe's R. numbers. **S. identifies medium and version, not year.**
+
+## Related entries
+
+See also: [[glossary:trv]], [[glossary:opus]].
 :::

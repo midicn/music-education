@@ -16,8 +16,11 @@ links:
   - "[[glossary:operetta]]"
 sources:
   - 滑稽歌舞秀的戏仿传统、英国巡演与美国脱衣舞转向，参 The New Grove Dictionary of Music and Musicians, "Burlesque"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Burlesque · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 维多利亚时期的伦敦流行把《浮士德》一类作品改成短小的 burlesque；1860年代英国团体的金发女郎巡演美国，逐渐与综艺节目混合，二十世纪初变成以脱衣舞为卖点的成人杂耍。
 
 辨析：burlesque 不只是脱衣舞，它的根是戏仿；与 revue 相比，它更依赖对原作的拆解；与杂耍剧场相比，早期它保留一个松散的「戏」的框架。与轻歌剧的差别在于是否讲完整的浪漫故事。
+
+## 相关条目
+
+进一步对照：[[glossary:vaudeville]]、[[glossary:revue]]、[[glossary:operetta]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Victorian London enjoyed short burlesques of Faust and similar works; in the 1860s British troupes such as Lydia Thompson's Blondes toured America, and the form mixed with variety, becoming adult entertainment built on striptease by the early twentieth century.
 
 It is not only striptease: its root is parody. Compared with revue it depends on taking an original apart; compared with vaudeville, early burlesque kept a loose frame of a play. Unlike operetta, it rarely tells a complete romantic story.
+
+## Related entries
+
+See also: [[glossary:vaudeville]], [[glossary:revue]], [[glossary:operetta]].
 :::

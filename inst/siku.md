@@ -23,8 +23,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 双排管、ira 与 arca 的分工、传统两人各持一排，参 Wikipedia "Siku (instrument)" 与 Grove "Siku"；原创
   - https://www.oxfordmusiconline.com/grovemusic · 安第斯排箫的材质、尺寸与 sikuri 合奏语境，参 Grove 与安第斯音乐研究通行叙述；印加之前的排箫实物与传说分开处理
   - 曲库无该乐器录音，实例取 C1 的玻利维亚 sikuri 曲调与安第斯旋律作参照，逐条在 why 说明
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20siku · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -16,8 +16,11 @@ links:
   - "[[glossary:cadence]]"
 sources:
   - 解决的定义、与终止的区别及延迟与规避写法，参 The New Grove Dictionary of Music and Musicians, "Resolution"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Resolution · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 解决不等于终止：终止是乐句层面的收束，解决可发生在任何一拍与声部；一个终止常含多次解决，一次解决未必构成终止。解决也可被推迟、规避或替代：延留推迟它，意外进行绕开它，等音改写引它去别处。
 
 **解决的关键是「预期被兑现」。** 若听觉尚未建立倾向，音走到哪里都不叫解决；若倾向明确却被故意违背，得到悬置或冲击。判断时先问耳朵在等什么，再看音乐给了什么。
+
+## 相关条目
+
+进一步对照：[[glossary:tendency-tone]]、[[glossary:suspension]]、[[glossary:cadence]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Resolution is not a cadence. A cadence closes a phrase; a resolution can occur on any beat and in any voice. A cadence may contain several resolutions; one resolution need not make a cadence. It can be delayed, avoided or replaced: a retardation postpones it, a deceptive move sidesteps it, an enharmonic turn leads it elsewhere.
 
 **The point is that expectation is kept.** Without an established tendency, a note moving anywhere is not a resolution; with a clear tendency deliberately denied, the result is suspension or shock. Ask what the ear waits for, then hear what the music gives.
+
+## Related entries
+
+See also: [[glossary:tendency-tone]], [[glossary:suspension]], [[glossary:cadence]].
 :::

@@ -34,8 +34,11 @@ sources:
   - 「音域记谱 F♯3–C6（实音 E3–B♭5）」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「铜管靠嘴唇振动（唇鸣）发声，音高由管长与泛音列共同决定；活塞延长管长以补齐泛音列之间的音」依管乐器声学
   - 『库内标题含 cornet 的曲目多指文艺复兴的 cornetto（科尔内管），与本族的活塞短号不是同一件乐器』依乐器史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Trumpet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

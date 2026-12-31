@@ -22,8 +22,11 @@ instances:
 sources:
   - https://www.oxfordmusiconline.com/grovemusic · 尺八形制、meri / kari 与普化宗制度史，参 Wikipedia 与 Grove 的 "Shakuhachi" 条目及 De Ferranti, The Japanese Shakuhachi
   - 曲库无尺八录音
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20shakuhachi · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -88,6 +91,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Shakuhachi","synth":"blown","phrase":["D4","F4","G4","A4","C5","D5","C5","A4","G4","D4"],"label":"五个孔能走多远：D4 到 D5 再回来","label_en":"How far five holes go: D4 up to D5 and back","hint":"GM 表里有 Shakuhachi，这里用采样走五声音阶。真实尺八少了 meri / kari 的连续压音、吹气噪声与句尾的「間」。","hint_en":"The GM table has a Shakuhachi patch, used for a pentatonic line. What it cannot give you: continuous meri and kari bends, breath noise that changes with register, and the ma after the phrase."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:ney]]、[[instrument:flute]]、[[instrument:xiao]]。
 :::
 
 ::: en
@@ -151,4 +157,8 @@ The ney is also an end-blown edge flute without a duct, but a reed tube with six
 ```audiolab
 {"type":"instrument","gm":"Shakuhachi","synth":"blown","phrase":["D4","F4","G4","A4","C5","D5","C5","A4","G4","D4"],"label":"五个孔能走多远：D4 到 D5 再回来","label_en":"How far five holes go: D4 up to D5 and back","hint":"GM 表里有 Shakuhachi，这里用采样走五声音阶。真实尺八少了 meri / kari 的连续压音、吹气噪声与句尾的「間」。","hint_en":"The GM table has a Shakuhachi patch, used for a pentatonic line. What it cannot give you: continuous meri and kari bends, breath noise that changes with register, and the ma after the phrase."}
 ```
+
+## Related entries
+
+See also: [[instrument:ney]], [[instrument:flute]], [[instrument:xiao]].
 :::

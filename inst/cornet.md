@@ -29,8 +29,11 @@ sources:
   - https://www.acs.psu.edu/drussell/Demos.html · 「短号的圆锥度大于小号、小于富鲁格号，三者的音色差异由此而来」依管乐器声学
   - 「短号在 19 世纪是管乐团的主力，也是早期爵士的主要独奏乐器，20 世纪后被小号取代」依乐器史
   - ⚠️ **名称陷阱**：历史上的 cornetto（科尔内管）是文艺复兴时期的木制/骨制指孔乐器，与活塞短号无关。库内标题含 cornet 的曲目多指前者
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Cornet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

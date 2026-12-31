@@ -16,8 +16,11 @@ links:
   - "[[glossary:da-capo]]"
 sources:
   - 尾声在曲式与返始路线中的用法，参 The New Grove Dictionary of Music and Musicians, "Coda"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Coda · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 谱面上的 coda 还指一个记号（𝄌）。当 D.S. al coda 或 D.C. al coda 把演奏者送回前方，谱中会先写「To Coda」，到达后再跳到 coda 记号处。**两个记号要分清**：Segno 是返回的起点，coda 是跳过去的目的地。
 
 **常见误解**：以为 coda 只是「最后一个小节」。它更像一段收尾的建筑，长度与重要性都由作品决定。
+
+## 相关条目
+
+进一步对照：[[glossary:dal-segno]]、[[glossary:fine]]、[[glossary:da-capo]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 On the page, coda also names a sign (𝄌). When D.S. al coda or D.C. al coda sends the player back, the score says "To Coda"; there the player jumps to the coda sign. **Keep the two signs apart**: the Segno starts the return, the coda sign receives the jump.
 
 **A common mistake** is to think the coda is just the last bar. It is a closing architecture, and the work decides its length and weight.
+
+## Related entries
+
+See also: [[glossary:dal-segno]], [[glossary:fine]], [[glossary:da-capo]].
 :::

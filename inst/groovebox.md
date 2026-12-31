@@ -32,8 +32,11 @@ sources:
  - **MPC 是隔壁（不是 groovebox，却服务同一市场）** —— 「**Akai MPC 系列本身不能归入 groovebox 类，但服务相似市场——装备大量采样功能，特别流行于 hip-hop**」； **对照 samplers 条的 SP-1200（hip-hop 的 12-bit 砂砾）**：**MPC60（1988）· MPC4000/5000 旗舰——**「**采样+音序+打击垫」的 hip-hop 母语机**（**与 groovebox 的边界：垫与旋钮的优先级不同**）
  - https://www.yamaha.com/en/musical_instrument_guide/ · **谱系（词前与词后）** —— 「**EMS Synthi AKS（1972 · 触控板键盘+数字音序——最早的一台）· Firstman SQ-01（1980）· MC-202（1983）· Linn 9000（1984）· Studio 440（1986）· SP-12（1986）· MPC60（1988）· MC-303（1996）**」；「**Korg Electribe 家族 · Yamaha RM1x/RS7000 · Roland MC-505/808/909 · Elektron Machinedrum/Monomachine**」；「**今天 groovebox 常是成熟的制作中心**」依专题类资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Groovebox 属**电鸣**（Electrophone · 音源+音序+控制面一体机 · 现场向）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20groovebox · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -127,6 +130,9 @@ MC-303 刚出来时，圈内有人嘲笑这类乐器，也嘲笑这个圈子的�
 | **两个词** | **「live, loop-based」** · **「without interruption of the performance」** |
 | **八音对照** | 八音之外——**乐器第一次为「一台机器撑满一整场 set」而设计** |
 
+## 相关条目
+
+进一步对照：[[instrument:music-workstation]]、[[instrument:sequencer]]、[[instrument:tb-303]]、[[instrument:hammond-organ]]、[[concept:articulation]]、[[concept:pitch]]。
 :::
 
 ::: en
@@ -219,4 +225,8 @@ Next door sits Akai's MPC: not a groovebox by classification, but serving a simi
 | **Origin** | **the concept 1981（Movement Drum Computer）· Page R（1982）· the name 1996（Roland MC-303）** |
 | **Two words** | **「live, loop-based」** · **「without interruption of the performance」** |
 | **Bayin note** | Outside the bayin — **an instrument designed for 「one machine filling an entire set」** |
+
+## Related entries
+
+See also: [[instrument:music-workstation]], [[instrument:sequencer]], [[instrument:tb-303]], [[instrument:hammond-organ]], [[concept:articulation]], [[concept:pitch]].
 :::

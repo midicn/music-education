@@ -22,8 +22,11 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sanfen%20Sunyi%20Tuning · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -54,6 +57,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《三分损益法》延伸对照围绕[[glossary:gong-shang-jue-zhi-yu]]、[[glossary:xuangong]]、[[glossary:mode]]展开；音色参照可对照[[instrument:bianzhong-tuning]]。条目附带的 3 条曲库参照（essen-000160、chinafolk-005553、chinafolk-007077）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+读完《三分损益法》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
+
+先用一句话定位本页：三分损益以律管长度的三分之二、三分之四交替相生，是先秦至汉构建十二律的方法。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+[[glossary:gong-shang-jue-zhi-yu|宫商角徵羽]]给出了一条听辨线索——中国五声音阶的五个级名，不是五个固定音高。把它当作尺子量《三分损益法》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+[[glossary:xuangong|旋宫]]给出了一条听辨线索——移动宫音位置以改变调高，常与转调合称。把它当作尺子量《三分损益法》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+要把《三分损益法》里的器乐色彩听具体，可以对照[[instrument:bianzhong-tuning|编钟的音律与一钟双音]]：一口钟两个音，一套钟一部音律学。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
+
+容易混淆的地方在[[glossary:mode|调式]]：以某个音为中心的成套音高，决定音乐的颜色与走向。读《三分损益法》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+回看《三分损益法》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -85,5 +108,23 @@ Sanfen sunyi is often equated with twelve-tone equal temperament, or the pentato
 
 For Sanfen Sunyi Tuning, further reading centres on [[glossary:gong-shang-jue-zhi-yu]], [[glossary:xuangong]], [[glossary:mode]]; timbre references include [[instrument:bianzhong-tuning]]. The 3 catalogue references (essen-000160, chinafolk-005553, chinafolk-007077) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Sanfen Sunyi Tuning can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: Sanfen sunyi alternates two-thirds and four-thirds of a pipe's length to generate the twelve pitches, the core tuning method of early China. Every reference below serves that sentence rather than opening a different topic.
+
+[[glossary:gong-shang-jue-zhi-yu|Gong, Shang, Jue, Zhi, Yu]] gives a listening cue: The five degrees of the Chinese pentatonic scale — not five fixed pitches. Use it as a ruler on Sanfen Sunyi Tuning: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+At the level of terms, keep [[glossary:xuangong|Xuangong (Rotating the Gong)]] distinct: Moving the gong, the tonic, to a new pitch — the Chinese art of changing key. Find one concrete occurrence in Sanfen Sunyi Tuning, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+[[instrument:bianzhong-tuning|Bianzhong — tuning and the two-tone bell]] supplies a checkable point of timbre: Two tones from one bell — a tuning treatise from one set. Take that description into Sanfen Sunyi Tuning and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+At the level of terms, keep [[glossary:mode|Mode]] distinct: A set of pitches gathered around a centre, shaping the colour and direction of the music. Find one concrete occurrence in Sanfen Sunyi Tuning, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+When reading Sanfen Sunyi Tuning, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

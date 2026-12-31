@@ -34,8 +34,11 @@ sources:
  - **HS-60 与 Alpha Juno（家族支线）** —— 「Juno-106 还有个更便宜的化身 **HS-60——带内置扬声器的 hobbyist 版**」；「**1986 Alpha Juno 换成薄膜按键 + Alpha Dial**（编程更费劲，可配 PG-300 程序器恢复滑杆控制）」；「Alpha Juno 2 加**外部存储卡槽**与**力度/触后**」；「**声音不如初代暖，但在 jungle、rave、hardcore 音乐的语境里仍常见**」
  - **复刻（2019 JU-06A / JUNO-X）** —— 「**2019 JU-06A：结合 60 与 106 之长**——106 的高通滤波、60 的包络可控 PWM、两者独特的滤波行为，面板即切」；「**忠实于复古 JUNO 的还有那传奇合唱的旋涡声——连可爱的（幸好可调的）噪声都忠实重制**」；「**JUNO-X：三台 Juno 合一** + ZEN-Core 引擎 + Super Saw 增强」—— **连噪声都被复刻：**「**不完美到被复刻的程度，就不再是缺陷而是身份**」
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Juno 系列属**电鸣**（Electrophone · DCO 数字控制振荡 + 模拟滤波放大——**混合架构**）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Roland%20Juno%20series · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -214,6 +217,9 @@ Minimoog 的性格是「不精确」，Juno 的性格是「永远在调上」。
 {"type":"instrument","gm":"Pad 1 (new age)","synth":"bowed","phrase":["C3","G3","C4","E4","G4","C5","E5"],"label":"Juno 的合唱垫：稳定清澈的底色（借 new age pad 近似）","label_en":"The Juno chorus pad — stable and clean (a new age pad stands in)","hint":"Juno 的招牌是「稳定清澈」的合唱垫——这条 GM new age pad 采样取其底色。真实 Juno 的两样特征这里听不出来：一是内置合唱把单 DCO 增肥的「旋涡」感（效果器史上的专有名词 Juno chorus）；二是 DCO 与 VCO 的差别——这个采样永远在调上，恰恰是 DCO 的胜利，而 Minimoog 的漂移签名在这里缺席。","hint_en":"The Juno's signature is the stable, clean chorus pad — this GM new-age pad takes its bedrock colour. Two things are absent here: the swirl of the built-in chorus fattening a single DCO (the proper noun 「Juno chorus」), and the DCO-vs-VCO difference — this sample is always in tune, which is the DCO's victory, while the Minimoog's drift signature is absent."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:voltage-control]]、[[instrument:minimoog]]、[[instrument:prophet-5]]、[[instrument:moog-modular]]、[[concept:pitch]]、[[concept:timbre]]。
 :::
 
 ::: en
@@ -400,4 +406,8 @@ both characters survive today, because players need both.
 ```audiolab
 {"type":"instrument","gm":"Pad 1 (new age)","synth":"bowed","phrase":["C3","G3","C4","E4","G4","C5","E5"],"label":"Juno 的合唱垫：稳定清澈的底色（借 new age pad 近似）","label_en":"The Juno chorus pad — stable and clean (a new age pad stands in)","hint":"Juno 的招牌是「稳定清澈」的合唱垫——这条 GM new age pad 采样取其底色。真实 Juno 的两样特征这里听不出来：一是内置合唱把单 DCO 增肥的「旋涡」感（效果器史上的专有名词 Juno chorus）；二是 DCO 与 VCO 的差别——这个采样永远在调上，恰恰是 DCO 的胜利，而 Minimoog 的漂移签名在这里缺席。","hint_en":"The Juno's signature is the stable, clean chorus pad — this GM new-age pad takes its bedrock colour. Two things are absent here: the swirl of the built-in chorus fattening a single DCO (the proper noun 「Juno chorus」), and the DCO-vs-VCO difference — this sample is always in tune, which is the DCO's victory, while the Minimoog's drift signature is absent."}
 ```
+
+## Related entries
+
+See also: [[instrument:voltage-control]], [[instrument:minimoog]], [[instrument:prophet-5]], [[instrument:moog-modular]], [[concept:pitch]], [[concept:timbre]].
 :::

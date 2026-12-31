@@ -21,8 +21,11 @@ instances:
 sources:
   - 贾凫西《木皮散人鼓词》— 明末鼓词文本核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Guci%2C%20Drum-Song%20Storytelling · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -53,6 +56,24 @@ updated: 2026-12-18
 ## 延伸核对
 
 《鼓词》延伸对照围绕[[glossary:banqiangti]]展开；音色参照可对照[[instrument:bangu]]、[[instrument:sanxian]]。条目附带的 3 条曲库参照（chinafolk-005533、chinafolk-007654、chinafolk-000325）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《鼓词》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：鼓词是明清北方以鼓板三弦说唱的叙事体裁，板腔体，讲十三辙。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+容易混淆的地方在[[glossary:banqiangti|板腔体]]：戏曲唱腔的结构体制：一个基本腔调靠板式变化展开。读《鼓词》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+乐器层面先看[[instrument:bangu|板鼓]]：一张只有五厘米在响的鼓 —— 它凭什么指挥整个戏班。放回《鼓词》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+[[instrument:sanxian|三弦]]提供了一条可核对的音色坐标——三弦、无品的中国弹拨乐器 —— 它的琴鼓是一只鼓，那是出身留下的证据。拿这条描述去听《鼓词》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“贾凫西《木皮散人鼓词》— 明末鼓词文本核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+回看《鼓词》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -84,5 +105,21 @@ The common assumption is that all guci uses a drum. Daoqing uses a fish-drum, Li
 
 For Guci, Drum-Song Storytelling, further reading centres on [[glossary:banqiangti]]; timbre references include [[instrument:bangu]], [[instrument:sanxian]]. The 3 catalogue references (chinafolk-005533, chinafolk-007654, chinafolk-000325) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Guci, Drum-Song Storytelling can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: Guci is the northern drum-and-three-string narrative genre of the Ming and Qing, built on banqiang metre and the thirteen rhymes. Every reference below serves that sentence rather than opening a different topic.
+
+The easy confusion lies in [[glossary:banqiangti|Banqiang Form]]: A structural principle in Chinese opera, where one basic tune grows through metrical patterns. While reading Guci, Drum-Song Storytelling, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+To hear the instrumental colour of Guci, Drum-Song Storytelling concretely, compare [[instrument:bangu|Bangu (Peking-opera drum)]]: A drum whose sounding area is five centimetres wide — and it conducts the whole company. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+[[instrument:sanxian|Sanxian]] supplies a checkable point of timbre: China's three-string, fretless lute — its body is a drum, and that drum is the evidence of where it came from. Take that description into Guci, Drum-Song Storytelling and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+When reading Guci, Drum-Song Storytelling, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

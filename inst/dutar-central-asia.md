@@ -31,8 +31,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 中亚都塔尔史（Wikipedia Dutar + Wikipedia Dotara + Encyclopaedia Iranica 论 dutar 与乌兹别克音乐 + 世界乐器数据库 worldinstruments 的 dutar 条目 + 新格罗夫音乐与音乐家辞典 Groves 论 dutar + 乌兹别克斯坦 2025 年 UNESCO 人类非物质文化遗产代表作名录申报文件）——**主线：一个名字跨国之后就不再是数量，而是出身**——「**dutar**」（亦作 **dotar**）源自波斯语 **du**（二）＋ **tar**（弦），字面义为「**两条弦的乐器**」；乌兹别克语作 **dutor**，土库曼语与阿富汗语仍作 **dutar**，阿富汗另有专名 **herat dutar**，孟加拉与西孟加拉作 **dotara（多塔拉）**，汉语音译多写 都塔尔 · 都他尔 · 独塔尔 · 独它尔。**而「二」只是这个名字记下的那个最典型的样子**——**阿富汗的赫拉特都塔尔有十四根弦**，**部分孟加拉 dotara 有四根弦**，波斯语系的现代 dutar 也演化出四弦的形制。**可带走的规律：民间乐器名里的数字不是规格说明，是出身凭证**——名字跨国之后就不再描述数量，而开始描述来历。**形制**：**长柄梨形（长柄大水瓢形）**；**共鸣箱常由多块木条拼粘**（维吾尔与乌兹别克的大都塔尔用桑木条拼，**接缝外常贴一条半圆凸起的窄条**）；**面板也是薄桑木，无出音孔**；**细长琴杆**（桑木或杏木）**缠丝弦品 16–18**（大 17 · 小 14）；**平顶琴头，T 形弦轴**；**两条丝弦**（传统）或尼龙弦；**全长 1–2 米**（乌兹别克与维吾尔的大都塔尔可达 3 米），**尺寸分大中小**。**演奏**：**右手五指并用，或拨或挑或扫**；**左手两指按第一弦、拇指按第二弦**（维吾尔式），**第二弦常作持续音**；⚠️ **族别与技法不是一一对应**——来源原文「维吾尔族演奏都塔尔时通常用拨弦的技法进行演奏，而乌兹别克族、塔吉克斯坦族、土库曼族和阿富汗人、维吾尔族常用扫弦和拨弦的演奏技法」——**维吾尔族自己也常用扫弦**，故这一条只写「拨与扫并用」。**音乐角色**：**《十二木卡姆》的主要伴奏乐器**；**「维吾尔族乐器之母」**；俗语「**没有都塔尔就没有宴席**」；**许多维吾尔家庭都有一把**；**中亚一侧与 doira 框鼓搭档给歌手伴奏**；**阿富汗的独唱与史诗演唱用它伴奏**。**HS**：**弦鸣 · 拨弦 · 长颈梨形**（321.322 有颈箱体鲁特琴）。
   - 对照线 ——**dutar（维吾尔族都塔尔 · 站内另有一条）**：**同一个名字的两条分工**——那一条讲「**维吾尔族的都塔尔＝两条弦：第一弦主奏、第二弦持续音**」与《十二木卡姆》、起源传说与乐器之母的地位；**这一条讲中亚这一支的形制漂移（弦数从二到十四、琴体从长柄水瓢到更接近曼陀林）、多族共享一个名字而各自改造它、以及它与框鼓 doira 的搭档关系**。**tanbur（弹布尔）**：**同一片中亚—波斯音乐圈的同族长颈拨弦**——但**五弦分三组**（两根外弦同度成组主奏 ＋ 三弦伴奏），**都塔尔是两条**；**dombra（冬不拉）**：**哈萨克与卡拉卡尔帕克的两弦拨弦**——**琴身从长柄水瓢换成扁平或铲形、弦品从缠丝换成缠羊肠**，**同在中亚，同是两弦，一个被记住的是弦数，一个被记住的是民族**；**santur-persian（波斯桑图尔）**：**同为「乐器被某种体系约束」的标本**——桑图尔被调式限制住（换调必须换琴），都塔尔被「二弦」这个名字限制住；**cimbalom（钦巴龙）**：**同族的彻底工程化**——加腿加踏板加到全半音，把桑图尔换调的麻烦一次解决掉；**daf（达夫鼓）**：**中亚一侧的老搭档**——**doira 框鼓**与都塔尔配对给歌手伴奏；**rebab（拉巴卜）**：**同一片世界的弓弦**；**erhu（二胡）与 yehu（椰胡）**：**中国尖杆琴与蒙皮共鸣的一支**；**ney（奈伊笛）与 oud（乌德琴）**：**同一个中东—中亚音乐圈里的邻居**。
   - 这一条只负责中亚（乌兹别克 · 塔吉克 · 土库曼 · 阿富汗 · 孟加拉）这一支，维吾尔族一支见 dutar 条
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Central%20Asian%20dutar · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -141,6 +144,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Sitar","synth":"plucked","phrase":["C4","G4","A4","G4","E4","G4","C5"],"label":"两弦上的几句：旋律在上面走，底在下面托着","label_en":"A few notes on two strings: the line walks above, the floor holds below","hint":"借近似音色：GM 音色表里没有都塔尔，此处用 Sitar 示范长颈拨弦的基本质地，真实的都塔尔更近人、更轻。试听件里最该听出来的三处：一、底音——第二根弦是持续音，旋律在上面走的时候它一直在响，像有人在下面托着；二、右手很忙而声音很小——右手五指并用，拨、挑、扫轮着来，但出来的声音是柔的，不是响的；三、换把位几乎没有痕迹——它有缠品的指板，按音是落在品上，而不是在无品板上滑动。⚠️ 这里没有出现的十四根弦那一支，是阿富汗赫拉特的形制：弦多，但面板与箱体仍与这一条相同。","hint_en":"A borrowed approximation: there is no dutar in the GM table, so the sitar stands in for the basic texture of a long-necked plucked string, while the real dutar sits closer to the ear and much lighter. Three things to hear here. First, the floor: the second string is a drone, and while the melody walks above it the drone keeps sounding, as if someone were holding it from underneath. Second, a busy right hand and a small sound: all five fingers work, plucking, picking and sweeping in turn, but the result is soft rather than loud. Third, almost no seam at the change of position: the fingerboard is fretted, so notes land on frets instead of the hand sliding on a fretless board. Note that the fourteen-string form is the Afghan Herat type: it has more strings, but the same body and soundboard as described here."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:dutar]]、[[instrument:tanbur]]、[[instrument:dombra]]、[[instrument:santur-persian]]、[[instrument:cimbalom]]、[[instrument:daf]]、[[instrument:rebab]]、[[instrument:erhu]]、[[instrument:yehu]]、[[instrument:ney]]、[[instrument:oud]]。
 :::
 
 ::: en
@@ -259,4 +265,8 @@ The old partner on this side is the doira frame drum: the drum for rhythm, the d
 ```audiolab
 {"type":"instrument","gm":"Sitar","synth":"plucked","phrase":["C4","G4","A4","G4","E4","G4","C5"],"label":"两弦上的几句：旋律在上面走，底在下面托着","label_en":"A few notes on two strings: the line walks above, the floor holds below","hint":"借近似音色：GM 音色表里没有都塔尔，此处用 Sitar 示范长颈拨弦的基本质地，真实的都塔尔更近人、更轻。试听件里最该听出来的三处：一、底音——第二根弦是持续音，旋律在上面走的时候它一直在响，像有人在下面托着；二、右手很忙而声音很小——右手五指并用，拨、挑、扫轮着来，但出来的声音是柔的，不是响的；三、换把位几乎没有痕迹——它有缠品的指板，按音是落在品上，而不是在无品板上滑动。⚠️ 这里没有出现的十四根弦那一支，是阿富汗赫拉特的形制：弦多，但面板与箱体仍与这一条相同。","hint_en":"A borrowed approximation: there is no dutar in the GM table, so the sitar stands in for the basic texture of a long-necked plucked string, while the real dutar sits closer to the ear and much lighter. Three things to hear here. First, the floor: the second string is a drone, and while the melody walks above it the drone keeps sounding, as if someone were holding it from underneath. Second, a busy right hand and a small sound: all five fingers work, plucking, picking and sweeping in turn, but the result is soft rather than loud. Third, almost no seam at the change of position: the fingerboard is fretted, so notes land on frets instead of the hand sliding on a fretless board. Note that the fourteen-string form is the Afghan Herat type: it has more strings, but the same body and soundboard as described here."}
 ```
+
+## Related entries
+
+See also: [[instrument:dutar]], [[instrument:tanbur]], [[instrument:dombra]], [[instrument:santur-persian]], [[instrument:cimbalom]], [[instrument:daf]], [[instrument:rebab]], [[instrument:erhu]], [[instrument:yehu]], [[instrument:ney]], [[instrument:oud]].
 :::

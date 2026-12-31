@@ -16,8 +16,11 @@ links:
   - "[[glossary:cantata]]"
 sources:
   - 英国圣公会赞美歌的全唱与交替形式、代表作曲家，参 The New Grove Dictionary of Music and Musicians, "Anthem"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Anthem · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它有两种基本形态：全唱赞美歌由合唱队通唱，常为复调；交替赞美歌让独唱或小合唱与合唱交替，用管风琴或乐器伴奏。伯德、吉本斯、普赛尔与亨德尔的加冕赞美歌是代表。
 
 辨析：anthem 不是「国歌」（那是 national anthem），也不等于任何宗教歌曲；它是英国国教礼仪的固定体裁。与经文歌的差别主要在语言与礼拜归属。
+
+## 相关条目
+
+进一步对照：[[glossary:motet]]、[[glossary:mass]]、[[glossary:cantata]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It takes two basic shapes: the full anthem, sung throughout by the choir and often contrapuntal, and the verse anthem, which alternates soloists or a small group with the full choir, accompanied by organ or instruments. Byrd, Gibbons, Purcell and Handel's coronation anthems are landmarks.
 
 **An anthem is not a national anthem**, nor any religious song: it is a fixed genre of the Church of England liturgy. Its difference from the motet lies mainly in language and liturgical belonging.
+
+## Related entries
+
+See also: [[glossary:motet]], [[glossary:mass]], [[glossary:cantata]].
 :::

@@ -20,8 +20,11 @@ instances:
 sources:
   - 这里介绍集体管理组织的通行机制与中国语境下的两家主要组织，为制度性通识，不构成法律意见
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Performance%20Rights%20and%20Collective%20Management%20%E2%80%94%20Who%20Collects%20the%20Shop%27s%20Music%20Money · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

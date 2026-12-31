@@ -33,8 +33,11 @@ sources:
  - **multitimbral（多音色）与复音的关系** —— 「**多音色乐器永远复音，但复音乐器不一定多音色**」；「**有些多音色乐器允许用户指定每个音色保留或允许的复音数**」→ **对照大乐队里的「分谱」：multitimbral 是一个人指挥一个团**
  - **更早的原型** —— 「**Harald Bode 1937 年的 Warbo Formant Orguel 是声部分配复音合成器的原型（archetype of a voice-allocation polyphonic synthesizer）**」—— **比 Novachord（1939）还早两年；Bode 也是 1964 Moog 论文「built on the work of Bode」的那位 Bode**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「复音合成器属**电鸣**（Electrophone · 声部分配或倍频分频的多音合成）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Polyphonic%20synthesis · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -136,6 +139,9 @@ Oberheim FVS-1 的办法更直接：四台 SEM 拼起来。SEM 本身就是一�
 {"type":"instrument","gm":"Pad 3 (polysynth)","synth":"bowed","phrase":["C3","E3","G3","C4","E4","G4","C5"],"label":"复音的和弦：多音同时开口（借 polysynth pad 近似）","label_en":"Polyphonic chords — several voices at once (a polysynth pad stands in)","hint":"这条 GM Polysynth pad 采样取复音的本义：多音同时开口。真实复音合成器的两样特征这里听不出来：一是「复音数是流动的」——四振荡器的 patch 会把 16 复音吃成四音；二是 note priority——复音满了谁下台，是每台乐器的算法性格。而单音家族（Minimoog/马特诺）的一次一个音，在此缺席。","hint_en":"This GM polysynth pad takes polyphony at its literal word: several voices sounding at once. Two things are absent: fluid polyphony — a four-oscillator patch eats sixteen voices down to four — and note priority, whose small rules are each instrument's algorithmic character. What is missing most is the monophonic family's one-note-at-a-time discipline."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:voltage-control]]、[[instrument:prophet-5]]、[[instrument:minimoog]]、[[instrument:ondes-martenot]]、[[concept:pitch]]、[[concept:harmonic-series]]。
 :::
 
 ::: en
@@ -236,4 +242,8 @@ The digital years flattened the numbers: six voices by the mid-1980s, sixteen by
 ```audiolab
 {"type":"instrument","gm":"Pad 3 (polysynth)","synth":"bowed","phrase":["C3","E3","G3","C4","E4","G4","C5"],"label":"复音的和弦：多音同时开口（借 polysynth pad 近似）","label_en":"Polyphonic chords — several voices at once (a polysynth pad stands in)","hint":"这条 GM Polysynth pad 采样取复音的本义：多音同时开口。真实复音合成器的两样特征这里听不出来：一是「复音数是流动的」——四振荡器的 patch 会把 16 复音吃成四音；二是 note priority——复音满了谁下台，是每台乐器的算法性格。而单音家族（Minimoog/马特诺）的一次一个音，在此缺席。","hint_en":"This GM polysynth pad takes polyphony at its literal word: several voices sounding at once. Two things are absent: fluid polyphony — a four-oscillator patch eats sixteen voices down to four — and note priority, whose small rules are each instrument's algorithmic character. What is missing most is the monophonic family's one-note-at-a-time discipline."}
 ```
+
+## Related entries
+
+See also: [[instrument:voltage-control]], [[instrument:prophet-5]], [[instrument:minimoog]], [[instrument:ondes-martenot]], [[concept:pitch]], [[concept:harmonic-series]].
 :::

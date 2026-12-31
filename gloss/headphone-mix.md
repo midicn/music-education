@@ -17,8 +17,11 @@ links:
   - "[[glossary:nearfield-monitor]]"
 sources:
   - 耳机监听与混音校验，参 Bobby Owsinski, The Mixing Engineer's Handbook 与 Huber & Runstein, Modern Recording Techniques
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Headphone%20Mix · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -27,6 +30,10 @@ updated: 2026-12-18
 局限也很明确：左右声道完全隔离，没有串音，声像常显得过宽；低频靠耳罩密封，量感与音箱不同；长时间佩戴还会疲劳。做法是用中性耳机，加一点串音，并频繁切到音箱与单声道检查。
 
 常见误解是耳机混音可以取代音箱。耳机擅长查错，不擅长判断整体平衡；最终决定仍应在可信的房间与系统上复核。
+
+## 相关条目
+
+进一步对照：[[glossary:monitoring]]、[[glossary:mixdown]]、[[glossary:nearfield-monitor]]。
 :::
 
 ::: en
@@ -35,4 +42,8 @@ A **headphone mix** is a mix made or checked on headphones. Headphones bypass th
 Their limits are clear: the channels are fully isolated with no crossfeed, so images often seem too wide; bass depends on the earcup seal and differs from speakers; long sessions tire the ears. Work on neutral headphones, add a little crossfeed, and switch to speakers and mono checks often.
 
 The usual mistake is treating headphone mixing as a replacement for monitors. Headphones are good at finding faults, not at judging overall balance; the final call should still be confirmed in a trustworthy room.
+
+## Related entries
+
+See also: [[glossary:monitoring]], [[glossary:mixdown]], [[glossary:nearfield-monitor]].
 :::

@@ -16,8 +16,11 @@ links:
   - "[[glossary:monodrama]]"
 sources:
   - 情节剧的说白配乐传统、卢梭与十九世纪流行剧，参 The New Grove Dictionary of Music and Musicians, "Melodrama"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Melodrama · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 十九世纪它又指流行情节戏：善恶分明、机关布景、配乐烘托，皮克塞雷库尔的剧作风行巴黎。后来电影配乐继承了这套「音乐跟着动作」的写法。
 
 辨析：它不是唱出来的歌剧，也不是戏剧配乐：戏剧配乐在幕间与台词缝隙里工作，情节剧的音乐则跟着台词走。独角音乐剧可以全是情节剧，但情节剧不要求只有一个演员。
+
+## 相关条目
+
+进一步对照：[[glossary:incidental-music]]、[[glossary:opera]]、[[glossary:monodrama]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 In the nineteenth century the word also meant popular sensation drama, with clear villains, stage machinery and a score under the action; Pixérécourt's plays filled Paris. Film scoring later inherited the habit of music following action.
 
 It is not sung opera, nor incidental music: incidental music works between the lines and in the entr'actes, while melodrama keeps music and speech locked together. A monodrama may be all melodrama, but melodrama needs only one speaker, not one performer.
+
+## Related entries
+
+See also: [[glossary:incidental-music]], [[glossary:opera]], [[glossary:monodrama]].
 :::

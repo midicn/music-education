@@ -16,8 +16,11 @@ links:
   - "[[glossary:symphony]]"
 sources:
   - 标题音乐的观念、代表作品与绝对音乐之争，参 The New Grove Dictionary of Music and Musicians, "Programme music"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Program%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -30,6 +33,10 @@ updated: 2026-12-18
 它与绝对音乐相对：后者只按音乐自身的结构成立。但标题不是说明书，而是听者的路标；同一首作品，有人跟着情节听，有人只听见主题变形与和声走向，两者都成立。
 
 判断标题音乐，先看标题提供了多少信息：是笼统的气氛提示，还是逐段对应的场景。
+
+## 相关条目
+
+进一步对照：[[glossary:tone-poem]]、[[glossary:overture]]、[[glossary:symphony]]。
 :::
 
 ::: en
@@ -42,4 +49,8 @@ updated: 2026-12-18
 It stands against absolute music, which is held together by musical structure alone. Yet a programme is not an instruction sheet but a signpost: one listener follows the story, another hears only thematic transformation and harmonic direction, and both readings hold.
 
 To judge program music, ask how much the title supplies: a general mood, or a scene-by-scene correspondence.
+
+## Related entries
+
+See also: [[glossary:tone-poem]], [[glossary:overture]], [[glossary:symphony]].
 :::

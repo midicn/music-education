@@ -16,8 +16,11 @@ links:
   - "[[glossary:fugue]]"
 sources:
   - 可转位对位的音程计算、常见转位与赋格用法，参 The New Grove Dictionary of Music and Musicians, "Invertible counterpoint"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Invertible%20Counterpoint · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 常见的是八度、十度与十二度转位。八度最常用，主题与对题可以互换；十二度会把五度变成八度，需格外小心。巴赫赋格中主题与对题的互换、卡农的声部交换，都建立在这套计算上。
 
 **可转位对位不是旋律倒影。** 倒影改变音程方向，转位改变声部高低；两者可同时使用。判断时看两条线是否交换了位置而仍然协和，而不是看旋律是否上下翻过来。
+
+## 相关条目
+
+进一步对照：[[glossary:counterpoint]]、[[glossary:contrapuntal-imitation]]、[[glossary:fugue]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Inversion at the octave, tenth or twelfth is standard; the octave is commonest, letting subject and countersubject swap. Twelfth inversion turns a fifth into an octave and needs care. Bach's fugues, where subject and countersubject exchange, and canons with crossing voices, rest on this arithmetic.
 
 **It is not melodic inversion.** Inversion reverses the direction of intervals; invertibility reverses the register of the voices, and both can operate at once. Listen for two lines swapping and still consonant, not a tune turned upside down.
+
+## Related entries
+
+See also: [[glossary:counterpoint]], [[glossary:contrapuntal-imitation]], [[glossary:fugue]].
 :::

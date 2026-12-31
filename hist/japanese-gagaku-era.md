@@ -26,8 +26,11 @@ sources:
   - William P. Malm, Japanese Music and Musical Instruments, Tuttle Publishing.
   - The Garland Encyclopedia of World Music, Volume 7：East Asia, Routledge.
   - The Metropolitan Museum of Art, Japanese Art collection, essays on gagaku instruments.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Gagaku%20Era%20in%20Japan · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 ## 中国对照
 
 唐乐东传是中日音乐交流最关键的一章。中国后来把燕乐二十八调与教坊制度推陈出新，世俗音乐继续演变；日本则把输入的唐乐固定为宫廷雅乐，曲目、乐器与演奏法变化较小。同一份遗产，一边不断改写，一边成为活化石，这正是比较的价值。
+
+## 相关条目
+
+进一步对照：[[period:traditional]]、[[instrument:koto]]、[[instrument:shakuhachi]]、[[glossary:mode]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ There is no gagaku ensemble recording in the library. Start with the miyako-bush
 ## China, at the same time
 
 The eastward travel of Tang music is a key chapter in Sino-Japanese exchange. China went on renewing the twenty-eight banquet modes and the Music Bureau system, with secular music continuing to change; Japan fixed the imported Tang music as court gagaku, with relatively little change to repertoire, instruments and playing method. One inheritance was rewritten again and again, the other became a living fossil — and that contrast is the point of comparison.
+
+## Related entries
+
+See also: [[period:traditional]], [[instrument:koto]], [[instrument:shakuhachi]], [[glossary:mode]].
 :::

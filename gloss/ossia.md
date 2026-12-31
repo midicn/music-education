@@ -16,8 +16,11 @@ links:
   - "[[glossary:octave]]"
 sources:
   - ossia 小谱表的用途与写法，参 The New Grove Dictionary of Music and Musicians, "Ossia"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ossia · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它和「装饰性变奏」不同：ossia 是**替代路线**，不是加花。作曲家写它，往往是为了照顾不同水平的演奏者，或让同一段落适应不同声部。读谱时先确认小谱表属于哪一行、从哪一拍开始对齐。
 
 常见误解：把 ossia 当成必须演奏的声部。它是选项，不是叠加。
+
+## 相关条目
+
+进一步对照：[[glossary:clef]]、[[glossary:pitch]]、[[glossary:octave]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It differs from a decorated variation: ossia is an **alternative route**, not added ornament. Composers write it to accommodate players of different levels or to fit the same passage to another voice. First work out which main staff the small staff belongs to and where the beat aligns.
 
 A common mistake is to treat ossia as a part that must be played. It is an option, not an extra layer.
+
+## Related entries
+
+See also: [[glossary:clef]], [[glossary:pitch]], [[glossary:octave]].
 :::

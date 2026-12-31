@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「敲击棒属**体鸣**的无音高乐器 —— 两根实心木棒互击，材料本身振动」依 Hornbostel–Sachs 分类
   - https://www.acs.psu.edu/drussell/Demos.html · 「实心（无腔）使振动被材料迅速阻尼，因此音色干短、无余音 —— 与凹腔的响板形成对照」依乐器声学
   - 「在拉丁音乐里，clave 既是这件乐器，也指由它演奏的那个两小节节奏型」依民族音乐学
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Claves · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -16,8 +16,11 @@ links:
   - "[[glossary:vocal-score]]"
 sources:
   - 缩写总谱的形态与用途，参 The New Grove Dictionary of Music and Musicians, "Short score"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Short%20Score · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它介于草稿与全总谱之间。作曲家先用缩写总谱定和声与声部走向，再据此配器；出版时也给指挥一个便于纵览的版本。
 
 缩写总谱不是钢琴缩编谱。后者为钢琴演奏改写，前者仍按总谱思维组织，乐器提示与声部标记往往保留。
+
+## 相关条目
+
+进一步对照：[[glossary:score]]、[[glossary:full-score]]、[[glossary:vocal-score]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It sits between a sketch and a full score. Composers use one to fix harmony and voice leading before orchestrating, and publishers issue one to give conductors a compact overview.
 
 A short score is not a piano reduction. The reduction is rewritten for two hands, whereas the short score still thinks in orchestral parts and often keeps instrument labels and voice markings.
+
+## Related entries
+
+See also: [[glossary:score]], [[glossary:full-score]], [[glossary:vocal-score]].
 :::

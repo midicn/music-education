@@ -33,8 +33,11 @@ sources:
  - https://www.yamaha.com/en/musical_instrument_guide/ · **公司史（起落一次全）** —— 「Sequential Circuits **1987 年破产**（80 年代竞争与技术更迭的牺牲品）」；「Smith 去过 Yamaha，**2002 年创立 Dave Smith Instruments，2015 年回购 Sequential 品牌名**」；「**2020 年 Prophet-5 Rev4 忠实复刻**（现代更新保留原始音色特征）」；「**Dave Smith 于 2022 年去世——可编程复音合成器与 MIDI，是他留给地球上每位音乐家的永久礼物**」依专题类资料
  - **「记住」的技术细节（四十个槽怎么来的）** —— 「Smith 的洞见是用**微处理器（Zilog Z80）扫描并存储 patch 的每一个参数**」；「Rev1 能存 **64 个 patch**（八组每组八程序），后期扩到约 128」； **对照 ARP 2600（无存储）与 Minimoog（无存储）——** **面板旋钮的位置第一次可以被「写下」再「读回」**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Prophet-5 属**电鸣**（Electrophone · 模拟减法 + 数字控制存储——**混合架构**）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Prophet-5 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -129,6 +132,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Synth Strings 1","synth":"bowed","phrase":["C3","D3","G3","C4","D4","G4","C5"],"label":"五声部的 lush pad（借合成弦乐近似）","label_en":"The five-voice lush pad (synth strings stand in)","hint":"Prophet-5 的招牌是五声部 lush pad——这条 GM 合成弦乐采样取其「清晰、平衡、极其通用」。真实 Prophet-5 的两样特征这里听不出来：一是 patch memory（这些音色是被「记」下来的，而不是现场调的）；二是 Poly-Mod 的模拟 FM（一个振荡器调制另一个——DX7 之前提前开缝的门）。","hint_en":"The Prophet-5's signature is the five-voice lush pad — this GM synth-strings sample takes its 「clear, balanced, supremely versatile」 voice. Two things are absent here: patch memory（these sounds were remembered, not dialled in live）, and Poly-Mod's analog FM（one oscillator modulating another — a door opened early, before the DX7）."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:voltage-control]]、[[instrument:minimoog]]、[[instrument:arp-2600]]、[[instrument:moog-modular]]、[[concept:timbre]]、[[concept:pitch]]。
 :::
 
 ::: en
@@ -222,4 +228,8 @@ Eighteen years, two musical worlds, one instrument. To hear it at its most itsel
 ```audiolab
 {"type":"instrument","gm":"Synth Strings 1","synth":"bowed","phrase":["C3","D3","G3","C4","D4","G4","C5"],"label":"五声部的 lush pad（借合成弦乐近似）","label_en":"The five-voice lush pad (synth strings stand in)","hint":"Prophet-5 的招牌是五声部 lush pad——这条 GM 合成弦乐采样取其「清晰、平衡、极其通用」。真实 Prophet-5 的两样特征这里听不出来：一是 patch memory（这些音色是被「记」下来的，而不是现场调的）；二是 Poly-Mod 的模拟 FM（一个振荡器调制另一个——DX7 之前提前开缝的门）。","hint_en":"The Prophet-5's signature is the five-voice lush pad — this GM synth-strings sample takes its 「clear, balanced, supremely versatile」 voice. Two things are absent here: patch memory（these sounds were remembered, not dialled in live）, and Poly-Mod's analog FM（one oscillator modulating another — a door opened early, before the DX7）."}
 ```
+
+## Related entries
+
+See also: [[instrument:voltage-control]], [[instrument:minimoog]], [[instrument:arp-2600]], [[instrument:moog-modular]], [[concept:timbre]], [[concept:pitch]].
 :::

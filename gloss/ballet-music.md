@@ -15,8 +15,11 @@ links:
   - "[[glossary:opera]]"
 sources:
   - 芭蕾音乐与舞剧配乐的历史，参 The New Grove Dictionary of Music and Musicians, "Ballet"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ballet%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -25,6 +28,10 @@ updated: 2026-12-18
 十九世纪以前，芭蕾音乐常由多位作曲家拼配；柴可夫斯基的《天鹅湖》《睡美人》《胡桃夹子》让整部舞剧的音乐获得独立地位，交响化的配器与贯穿主题使它能够离开舞台单独聆听。后来斯特拉文斯基《春之祭》把节奏的冲击推到前台。
 
 **常见误解是把芭蕾音乐当成背景伴奏。** 舞者的起跳、旋转与落地都由乐句决定；听的时候先抓节拍重音与段落转换，再看音乐如何在舞剧中被用掉。
+
+## 相关条目
+
+进一步对照：[[glossary:suite]]、[[glossary:opera]]。
 :::
 
 ::: en
@@ -33,4 +40,8 @@ updated: 2026-12-18
 Before the nineteenth century, ballet scores were often assembled from several composers. Tchaikovsky's Swan Lake, Sleeping Beauty and Nutcracker gave a whole ballet an independent musical life, with symphonic scoring and recurring themes that can be heard away from the stage; Stravinsky's Rite of Spring later pushed rhythmic attack to the fore.
 
 **The common mistake is to treat ballet music as background accompaniment.** A jump, a turn and a landing are timed by phrases; listen first for metric accent and sectional change, then for how the score is used by the dance.
+
+## Related entries
+
+See also: [[glossary:suite]], [[glossary:opera]].
 :::

@@ -30,8 +30,11 @@ sources:
   - 「音域约 D1–F4」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「低音区泛音间距极大，必须靠更多活塞补齐中间的音」依管乐器声学
   - 「大号在 1835 年取得专利，取代了此前承担低音的奥菲克莱德号」依乐器史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tuba · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

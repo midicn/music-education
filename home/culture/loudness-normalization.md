@@ -21,7 +21,10 @@ sources:
   - https://support.spotify.com/au/artists/article/loudness-normalization/
   - https://tech.ebu.ch/docs/r/r128.pdf
 updated: 2026-11-03
-
+reviewed_on: 2026-11-03
+next_review: 2027-05-02
+freshness: current
+source_level: B
 ---
 
 

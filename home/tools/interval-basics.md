@@ -18,8 +18,11 @@ instances:
 sources:
   - 这一条为音程听辨工具的说明与练习，音名与度数依据通用乐理记法
   - 实例均标注来源与许可档位，可在线试听；练习用的合成音由浏览器实时生成，非录音
-  - "https://en.wikipedia.org/wiki/Special:Search?search=What%20Is%20an%20Interval%20%E2%80%94%20Eight%20Distances%2C%20Once · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

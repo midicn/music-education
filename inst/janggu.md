@@ -22,8 +22,11 @@ instances:
 sources:
   - https://www.oxfordmusiconline.com/grovemusic · 杖鼓的沙漏形胴、两面异皮、绳与皮套调音、左手掌与右鼓槌的奏法，参 Wikipedia "Janggu" 与 Grove "Changgo"；《乐学轨范》所记两面用生马皮与后世左厚右薄的差异并录
   - https://www.oxfordmusiconline.com/grovemusic · 农乐、盘索里、宫廷正乐与散调中的长短用法，参 Grove "Changgo" 与国立国乐院教材；曲库无杖鼓录音，实例取 C1 韩国旋律作参照
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20janggu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -98,6 +101,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Melodic Tom","synth":"perc","phrase":["D2","A2","D3","A2","D2","A2"],"label":"杖鼓：左低右高，一呼一应","label_en":"Janggu: low left, high right, call and answer","hint":"通用音色表里没有杖鼓，这里借 Melodic Tom 近似：低音代表左手掌击左面，高音代表右手竹槌击右面。真实的杖鼓还有三样这条试听件给不了：一、两面皮料与腔体不同造成的音色差；二、左掌压皮把低音往下带；三、长短的循环重音。","hint_en":"The General MIDI table has no janggu, so a Melodic Tom stands in: the low note is the palm on the left head, the high note the bamboo stick on the right. Three things the sample cannot give you: the timbral gap made by two hides and chambers, the left palm bending the bass downward, and the jangdan cycle."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:tabla]]、[[instrument:mridangam]]、[[instrument:bangu]]。
 :::
 
 ::: en
@@ -171,4 +177,8 @@ The tabla is a pair, the right drum tuned and the left making the bass; the mrid
 ```audiolab
 {"type":"instrument","gm":"Melodic Tom","synth":"perc","phrase":["D2","A2","D3","A2","D2","A2"],"label":"杖鼓：左低右高，一呼一应","label_en":"Janggu: low left, high right, call and answer","hint":"通用音色表里没有杖鼓，这里借 Melodic Tom 近似：低音代表左手掌击左面，高音代表右手竹槌击右面。真实的杖鼓还有三样这条试听件给不了：一、两面皮料与腔体不同造成的音色差；二、左掌压皮把低音往下带；三、长短的循环重音。","hint_en":"The General MIDI table has no janggu, so a Melodic Tom stands in: the low note is the palm on the left head, the high note the bamboo stick on the right. Three things the sample cannot give you: the timbral gap made by two hides and chambers, the left palm bending the bass downward, and the jangdan cycle."}
 ```
+
+## Related entries
+
+See also: [[instrument:tabla]], [[instrument:mridangam]], [[instrument:bangu]].
 :::

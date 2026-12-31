@@ -16,8 +16,11 @@ links:
   - "[[glossary:opera]]"
 sources:
   - 进行曲的步伐节拍、曲式与在艺术音乐中的用法，参 The New Grove Dictionary of Music and Musicians, "March"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=March · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 典型结构是带引子的二部或三部曲式，中段常转入下属调，形成对比后再回到开头。它也进入艺术音乐：贝多芬第三交响曲的葬礼进行曲、肖邦的《葬礼进行曲》、埃尔加的《威仪堂堂》，以及歌剧与交响曲中的进行曲段落，常被赋予反讽或悲悼的意味。
 
 **常见误解**：以为进行曲只是「走路时放的背景音乐」，或把它等同于军乐。进行曲可以在音乐会里独立演奏，也可以承载胜利、哀悼与讽刺；并非所有 2/4 作品都是进行曲，关键仍是步伐感与功能。
+
+## 相关条目
+
+进一步对照：[[glossary:symphony]]、[[glossary:opera]]。
 :::
 
 ::: en
@@ -38,4 +45,8 @@ updated: 2026-12-18
 The typical shape is a binary or ternary form with an introduction; the trio often moves to the subdominant before the opening returns. Marches also enter art music — the funeral march in Beethoven's Third Symphony, Chopin's Funeral March, Elgar's Pomp and Circumstance — and operatic or symphonic marches often carry irony or mourning.
 
 **A common misconception** treats the march as background music for walking, or equates it with military band music. A march can stand alone in the concert hall and can carry triumph, grief or satire; and not every piece in 2/4 is a march — the sense of step and function still decides.
+
+## Related entries
+
+See also: [[glossary:symphony]], [[glossary:opera]].
 :::

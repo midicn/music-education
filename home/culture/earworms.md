@@ -21,8 +21,11 @@ instances:
 sources:
   - 耳虫的常见特征（简单循环、节奏轻快等）来自聚焦此现象的心理学研究综述；应对方法的有效程度不一，按证据强弱分级表述
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Earworms%20%E2%80%94%20How%20a%20Melody%20Gets%20Stuck · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -23,17 +23,15 @@ instances:
  - chinafolk-009578 | 《慢慢打来慢慢唱》 —— 「慢慢」：来源明说革胡「不适宜演奏过快的音符或者是过多的加花」—— 这条歌名里写着"慢慢"（C3 · 仅限学习研究）
  - chinafolk-005956 | 《四大景》 —— 「四」：革胡张弦四根，且初期有小 · 中 · 大及低音革胡四种规格 —— "四"在这件乐器上数出现两次（C3 · 仅限学习研究）
 sources:
- - https://en.wikipedia.org/wiki/Special:Search?search=Gehu · **创制（留形换嗓）**：「革胡是胡琴类的**低音**拉弦乐器，**二十世纪五十年代杨雨森**经过多年的改革和实践后，在**保留胡琴类乐器基本音色和造形**的基础上，**结合西方提琴类乐器的发音结构**研制而成」；「革胡初期有**小 · 中 · 大及低音革胡四种**……大大**丰富了民族乐队的低音域**」依百科与辞书资料
- - https://en.wikipedia.org/wiki/Special:Search?search=Gehu · **形制（三处"提琴化"）**：「革胡由**圆形和横置**的木制琴筒组成，一端蒙有**蟒蛇皮**（**单皮震动式或双皮震动式**），用**杠杆式琴码**架起弦线，**张弦四根**」；「**中国中国香港中乐团**现时采用的革胡是**单皮震动式革胡**」依百科资料
- - https://en.wikipedia.org/wiki/Special:Search?search=Gehu · **发声方式（与胡琴族不同）**：「革胡以琴弓**在弦外拉奏**发声，或用右手手指**拨弦**弹奏。它的**音色变化大致与二胡相同**」；「由于革胡的**琴箱较大 · 琴弦较长 · 馀音亦较长**，因此亦不时会以**拨弦**的方式演奏」依百科资料
- - https://en.wikipedia.org/wiki/Special:Search?search=Gehu · **音色 · 音域 · 声部**：「革胡的音色**坚韧响亮**，音域宽广，约有**三个八度**」；「多负责演奏乐曲中的**中低音声部**，可演奏各种**双音 · 和弦**，而且**适应任何转调**」；「在合奏时，有**增强音响厚度 · 丰富和声效果**的作用」依百科资料
- - https://en.wikipedia.org/wiki/Special:Search?search=Gehu · **演奏技巧与短板**：「右手主要是弓法技巧，有**慢弓 · 快弓 · 分弓 · 连弓 · 断弓 · 顿弓 · 跳弓 · 抖弓**等」；「至于左手的技巧则主要有**泛音 · 颤音 · 打音和滑音**等」；⚠️「由于革胡的**指位距离比较宽**，故此，它**不适宜演奏过快的音符或者是过多的加花演奏**」依百科资料
  - **低音革胡（更矮一档）**：「低音革胡的**外形与革胡相同，但体形较大**，同样是**杨雨森于二十世纪五十年代在二胡基础上创制而成**的低音拉弦乐器」；「由于它的体形较大，**拉奏的时候需要站或坐在较高的椅子上**。它的声音**低沉浑厚**，演奏方法与革胡一样，**弓法亦如西洋乐器中的低音大提琴**」依辞书资料
  - **它所处的现实（承中胡页的"低音没补上"）**：「20 世纪 50 年代以来，研制改革出的低音拉弦乐器有：**大胡 · 低胡系列；革胡 · 低音革胡系列；大马头琴 · 低音马头琴系列；拉阮 · 低音拉阮系列**等等。**由于改革出的民族低音拉弦乐器在性能上还存在一定的缺陷**，所以，**现今绝大多数民族管弦乐队采用西洋大提琴 · 低音提琴**作为低音拉弦乐器」依高校资料
  - **名字说的就是那层皮**：「革胡」之「**革**」即皮革 —— 琴筒一端蒙的**蟒蛇皮**依辞书资料
  - 「革胡属于八音中的**丝**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Gehu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -114,6 +112,9 @@ updated: 2026-12-18
 | **所属族** | 中国 · 拉弦（**民族乐队的低音域**；另立**低音革胡**一档，体形更大、需站或坐高凳） |
 | **八音** | **丝** |
 
+## 相关条目
+
+进一步对照：[[concept:register]]、[[concept:pitch]]、[[instrument:zhonghu]]、[[instrument:erhu]]、[[instrument:gaohu]]、[[concept:timbre]]。
 :::
 
 ::: en
@@ -193,4 +194,8 @@ It has not been abandoned. The Hong Kong Chinese Orchestra uses a single-skin ge
 | Sub-type | low bowed string (round box placed horizontally, one end skinned in python — single-skin or double-skin vibrating types · lever bridge · four strings · bowed outside the strings, also plucked) · about three octaves |
 | **Family** | Chinese · bowed (the **bass register of the national orchestra**; with a separate **bass gehu**, larger, needing a tall stool) |
 | **Bayin** | **silk (丝)** |
+
+## Related entries
+
+See also: [[concept:register]], [[concept:pitch]], [[instrument:zhonghu]], [[instrument:erhu]], [[instrument:gaohu]], [[concept:timbre]].
 :::

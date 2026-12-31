@@ -21,11 +21,13 @@ instances:
   - mutopia-001274 | 莫扎特《Komm, liebe Zither, komm》标题直接呼唤齐特琴；这首为人声与曼陀林而作的小歌，说明 zither 曾泛指拨弦伴奏乐器
   - openscore-000764 | 埃米莉·楚姆施特格《An meine Zither》把齐特琴当作家庭歌唱的伴奏；这首艺术歌曲补上齐特琴作为闺房乐器的一面
 sources:
-  - https://en.wikipedia.org/wiki/Special:Search?search=The%20zither · 结构、慕尼黑定弦 F1–A4、五根旋律弦与37根伴奏弦，参 Wikipedia 与 Britannica
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · HS 314.122 板面齐特与筝、古琴、扬琴的归类，参 Hornbostel–Sachs 分类与 Grove "Zither
   - 《The Third Man》与 Anton Karas 的配乐，参电影史资料；曲库无齐特琴录音，实例取 C1 作品
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20zither · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -111,6 +113,9 @@ guzheng 常被叫 Chinese zither；差别在**雁柱、定弦与演奏传统**�
 2. 两组弦分工：左手按旋律，右手拨开放伴奏弦。
 3. 边界看结构：筝、古琴、扬琴、钢琴都属板面齐特，叫不叫 zither 是语言习惯。
 
+## 相关条目
+
+进一步对照：[[instrument:zheng]]、[[instrument:guqin]]、[[instrument:yangqin]]、[[instrument:cimbalom]]。
 :::
 
 ::: en
@@ -195,4 +200,8 @@ In 1949 "The Third Man", Anton Karas played a solo zither across the whole score
 1. Zither is a class name: a flat body, strings parallel to the soundboard, no separate neck.
 2. Two string groups: the left hand stops melody, the right hand plucks open accompaniment.
 3. Boundaries follow structure: zheng, guqin, yangqin and piano all fall under board zithers; whether we call them zithers is a matter of habit.
+
+## Related entries
+
+See also: [[instrument:zheng]], [[instrument:guqin]], [[instrument:yangqin]], [[instrument:cimbalom]].
 :::

@@ -23,8 +23,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Suite, 用于核对序曲组曲的乐章顺序
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2, 用于核对法国与德国的两条源流
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Orchestral%20Suite · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -52,6 +55,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《管弦乐组曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:suite]]展开；音色参照可对照[[instrument:oboe]]、[[instrument:trumpet]]。条目附带的 4 条曲库参照（pdmx-000124、pdmx-001374、pdmx-001446、pdmx-000104）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+《管弦乐组曲》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
+
+先用一句话定位本页：乐队演奏的一串舞曲，以法国式序曲开场。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+把《管弦乐组曲》放回[[period:baroque|巴洛克音乐]]：通奏低音、大小调与戏剧性表达，如何催生歌剧、协奏曲与赋格。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+[[glossary:suite|组曲]]给出了一条听辨线索——一组可独立成章的乐章，常以舞曲为骨架。把它当作尺子量《管弦乐组曲》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+[[instrument:oboe|双簧管]]提供了一条可核对的音色坐标——圆锥管加双簧片 —— 管弦乐用它给全团定音。拿这条描述去听《管弦乐组曲》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+[[instrument:trumpet|小号]]提供了一条可核对的音色坐标——嘴唇激励的高音铜管，常用降B或C调，以阀门改变管长。拿这条描述去听《管弦乐组曲》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+读《管弦乐组曲》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -80,5 +103,23 @@ An orchestral suite is not a medley of hits, because its movements obey conventi
 
 For Orchestral Suite, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:suite]]; timbre references include [[instrument:oboe]], [[instrument:trumpet]]. The 4 catalogue references (pdmx-000124, pdmx-001374, pdmx-001446, pdmx-000104) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Orchestral Suite can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: A run of dances for orchestra, opened by a French overture. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:baroque|Baroque Music]] — Basso continuo, major-minor tonality and dramatic expression gave birth to opera, the concerto and the fugue. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+At the level of terms, keep [[glossary:suite|Suite]] distinct: A set of self-contained movements, often built on dances. Find one concrete occurrence in Orchestral Suite, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+At the level of instruments, start with [[instrument:oboe|Oboe]]: A conical tube driven by a double reed — the instrument an orchestra tunes to. Placed inside the forces of Orchestral Suite, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+[[instrument:trumpet|Trumpet]] supplies a checkable point of timbre: A high brass instrument excited by the lips, commonly in B♭ or C, with valves that change tube length. Take that description into Orchestral Suite and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to Orchestral Suite, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

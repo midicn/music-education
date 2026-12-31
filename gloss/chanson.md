@@ -16,8 +16,11 @@ links:
   - "[[glossary:ballade]]"
 sources:
   - 法语尚松从马肖、勃艮第乐派到巴黎尚松的演变，参 The New Grove Dictionary of Music and Musicians, "Chanson"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Chanson · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 十六世纪巴黎出版业兴起，「巴黎尚松」随之流行：歌词多为民谣、爱情与讽刺，音乐主调化、节奏轻快，雅内坎用模仿写鸟鸣、战场与市集。它与意大利牧歌几乎同时繁荣，却更重清晰音节与舞曲感。
 
 辨析：尚松不是「香颂」流行歌的同义词，也不等于牧歌；从马肖到德彪西的 mélodie，法语歌曲的体裁名与风格一直在变。
+
+## 相关条目
+
+进一步对照：[[glossary:madrigal]]、[[glossary:lied]]、[[glossary:ballade]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 The rise of Parisian printing in the sixteenth century spread the Parisian chanson: its texts drew on popular song, love and satire, its texture was more homophonic and its rhythms light, and Janequin imitated birds, battles and market cries. It flourished alongside the Italian madrigal but stressed clear syllables and dance-like motion.
 
 **Chanson is not a synonym for French pop** (the modern "chanson" genre), nor for madrigal; from Machaut to Debussy's mélodie, both the label and the style kept changing.
+
+## Related entries
+
+See also: [[glossary:madrigal]], [[glossary:lied]], [[glossary:ballade]].
 :::

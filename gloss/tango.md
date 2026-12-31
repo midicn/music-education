@@ -17,8 +17,11 @@ links:
   - "[[instrument:bandoneon]]"
 sources:
   - 探戈的音乐特征与班多钮的核心地位，参 The New Grove Dictionary of Music and Musicians, "Tango"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tango · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

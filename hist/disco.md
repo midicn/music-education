@@ -23,8 +23,11 @@ instances:
 sources:
   - Alice Echols, Hot Stuff — Disco and the Remaking of American Culture（W. W. Norton, 2010），用于核对迪斯科的场景与文化争议
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Disco，用于交叉核对风格特征与年代
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Disco · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -52,6 +55,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《迪斯科》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:drum-kit]]、[[instrument:violin]]。条目附带的 4 条曲库参照（groove-001103、groove-001104、groove-000110、groove-000089）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+读完《迪斯科》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
+
+先用一句话定位本页：四拍落地鼓、反拍开镲与弦乐，把舞池变成持续上升的编曲机器。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+历史背景不是装饰。[[period:contemporary|当代]]的坐标是：1945 至今：序列、电子、极简与频谱并行的时代。读《迪斯科》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+[[glossary:syncopation|切分]]给出了一条听辨线索——把重音放在弱拍或拍与拍之间。把它当作尺子量《迪斯科》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+要把《迪斯科》里的器乐色彩听具体，可以对照[[instrument:drum-kit|爵士鼓组]]：底鼓军鼓嗵鼓镲片组合成一套，由一个人用四肢同时演奏。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
+
+乐器层面先看[[instrument:violin|小提琴]]：四根弦按纯五度定弦，是管弦乐队弦乐组的高音成员。放回《迪斯科》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+条目附带的 4 条曲库实例先要读清身份：它们是节奏型或片段，不是某个乐队的历史录音，也不是整首作品的替代。用它们核对速度、重音位置与留白，再把同一套耳朵带回本流派自己的唱片；示例只说明律动骨架，不替风格划定全部边界。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+回看《迪斯科》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -80,5 +103,23 @@ Disco is not just old dance music; its arranging and production shaped house dir
 
 For Disco, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:drum-kit]], [[instrument:violin]]. The 4 catalogue references (groove-001103, groove-001104, groove-000110, groove-000089) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+The article on Disco already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
+
+One sentence fixes the subject: Four-on-the-floor kick, offbeat hi-hat and strings turn the dance floor into a machine that keeps lifting. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:contemporary|Contemporary]] — 1945 to today: serialism, electronics, minimalism and spectral music run in parallel. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+[[glossary:syncopation|Syncopation]] gives a listening cue: Putting the accent on a weak beat, or between beats. Use it as a ruler on Disco: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+At the level of instruments, start with [[instrument:drum-kit|Drum Kit]]: Kick, snare, toms and cymbals assembled into one set — played by a single person with four limbs. Placed inside the forces of Disco, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+[[instrument:violin|Violin]] supplies a checkable point of timbre: A four-string bowed instrument tuned in fifths, the upper member of the orchestral strings. Take that description into Disco and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+The 4 catalogue examples attached to this entry need one caveat first: they are rhythmic patterns or fragments, not historical recordings by a band and not replacements for whole works. Use them to check tempo, accent placement and spacing, then take the same ears back to the genre's own records; an example shows a rhythmic frame, not the whole boundary of a style.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to Disco, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

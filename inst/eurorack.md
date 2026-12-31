@@ -33,8 +33,11 @@ sources:
  - **DIY 精神的谱系** —— 「**1975 年 Serge Tcherepnin 以成本价把模块卖给同学与音乐人——Serge 系统开创『patch 即乐器』与穿越零点 FM，其亲民定价是现代 DIY Eurorack 精神的直系前身**」依专题类资料
  - **复兴的时间线** —— 「**2010s：Eurorack 复兴**（Make Noise · Mutable Instruments 等）」；「**从 1990 年代中期的 humble beginnings 到今天深受喜爱的地位，Eurorack 合成器已牢固确立为重要的当代乐器**」；「**从地下冒出来，独立世界 of Eurorack 一直是让 live、硬件为本的电子音乐保持繁荣与必要的革命性力量**」依专题类资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Eurorack 模块属**电鸣**（Electrophone · 模块化电压控制合成系统的现代形态）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Modular%20and%20Eurorack · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -120,6 +123,9 @@ Doepfer 在 1980 年代初做 voice card 模块系统，1982 年完成。第二�
 | **两个数字** | **2018 年：300+ 品牌 · 7000+ 模块** · **1HP = 5.08mm** |
 | **八音对照** | 八音之外——**它甚至不是「一件乐器」，是一个让所有人造乐器的规格** |
 
+## 相关条目
+
+进一步对照：[[instrument:voltage-control]]、[[instrument:moog-modular]]、[[instrument:minimoog]]、[[instrument:roland-juno]]、[[concept:timbre]]、[[concept:pitch]]。
 :::
 
 ::: en
@@ -204,4 +210,8 @@ Freedom has a bill: too much choice, cluttered systems, ergonomics worse than 5U
 | **Origin** | **autumn 1996, the Doepfer A-100**（Dieter Doepfer）— **the spec borrowed from the Eurocard industrial standard** |
 | **Two numbers** | **2018: 300+ brands · 7,000+ modules** · **1HP = 5.08mm** |
 | **Bayin note** | Outside the bayin — **not even 「an instrument」 but a spec that lets everyone build instruments** |
+
+## Related entries
+
+See also: [[instrument:voltage-control]], [[instrument:moog-modular]], [[instrument:minimoog]], [[instrument:roland-juno]], [[concept:timbre]], [[concept:pitch]].
 :::

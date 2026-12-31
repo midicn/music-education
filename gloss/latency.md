@@ -17,8 +17,11 @@ links:
   - "[[glossary:plugin]]"
 sources:
   - 监听延迟与往返延迟，参 Huber & Runstein, Modern Recording Techniques 与通行音频接口文档
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Latency · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

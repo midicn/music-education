@@ -16,8 +16,11 @@ links:
   - "[[glossary:period]]"
 sources:
   - 叠接的定义、句界共用与在乐句结构中的用法，参 The New Grove Dictionary of Music and Musicians, "Elision"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Elision · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 叠接常见于古典与浪漫派的乐句之间，尤其在需要连续推进的段落：前句的终止音被后句当作起点，低音或旋律共用一音。它与「句句分明」相反，后者每句有独立收束与呼吸；叠接则故意不让耳朵休息。
 
 **叠接不是没有句界，而是句界重叠。** 分析时仍要写出前句的终止与后句的起点，再看二者是否落在同一拍、同一音上。若只是后句紧接前句、并无共用，那是紧凑连接，不是叠接。
+
+## 相关条目
+
+进一步对照：[[glossary:phrase]]、[[glossary:cadence]]、[[glossary:period]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It is common in Classical and Romantic music, especially where momentum must continue: one phrase's closing note becomes the next phrase's start, shared by bass or melody. It is the opposite of neatly separated phrasing, where every phrase gets its own close and breath.
 
 **Elision does not remove the boundary; it overlaps it.** Still mark the first phrase's cadence and the second phrase's beginning, then ask whether they fall on the same beat and note. A phrase that merely follows closely, sharing nothing, is a tight link, not an elision.
+
+## Related entries
+
+See also: [[glossary:phrase]], [[glossary:cadence]], [[glossary:period]].
 :::

@@ -30,8 +30,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「马林巴属**体鸣**的有音高乐器」依 Hornbostel–Sachs 分类
   - 「常见音域 C2–C7（视琴的组数，常见 4 组至 5 组半）」依通行乐器资料
   - 「四槌技术使其能演奏和声与复调，因此成为独奏乐器」依通行演奏惯例
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Marimba · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

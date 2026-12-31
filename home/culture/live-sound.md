@@ -21,8 +21,11 @@ instances:
 sources:
   - 现场扩声原理的通识性介绍；具体设备型号、场地声学测量与工程规范不在这里展开
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Live%20Sound%20%E2%80%94%20How%20Sound%20Gets%20to%20Your%20Ears · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

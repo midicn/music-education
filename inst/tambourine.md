@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「铃鼓主体属**膜鸣**（框架鼓），同时其钹片属**体鸣** —— 一件乐器同时包含两类振动体」依 Hornbostel–Sachs 分类与乐器声学
   - 「无固定音高」依分类
   - 「两种基本用法：摇动（钹片发声）与击打鼓面（膜发声）」依通行打击乐惯例
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tambourine · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

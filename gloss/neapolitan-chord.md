@@ -16,8 +16,11 @@ links:
   - "[[glossary:scale-degree]]"
 sources:
   - 构造、转位与解决参 The New Grove Dictionary of Music and Musicians, "Neapolitan chord"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Neapolitan%20Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它属于下属或前属功能，常接属和弦、属七或终止四六。低音常级进上行到属音；降六级则下行半音到属音，形成它最有辨识度的半音接近。它常由 iv 或降 VI 引入，音响突然而色彩鲜明。
 
 **它不是增六和弦。** 增六和弦以降六级与升四级构成的增六度为核心，那不勒斯则是完整的大三和弦；两者都常接属，但构造与解决不同。它通常也不确立新主音，只是原调内的变和弦。
+
+## 相关条目
+
+进一步对照：[[glossary:chord]]、[[glossary:cadence]]、[[glossary:scale-degree]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It works as a subdominant or predominant, leading to the dominant or a six-four. Typically the bass rises from 4 to 5 while ♭6 falls to 5, the two closing on the dominant by contrary motion. It often follows iv or ♭VI.
 
 **It is not an augmented sixth chord.** An augmented sixth centres on the augmented sixth between ♭6 and ♯4, whereas the Neapolitan is a full major triad; both lead to the dominant, but their construction and resolution differ. Nor does it establish a new tonic: it is a chromatic chord within the old key.
+
+## Related entries
+
+See also: [[glossary:chord]], [[glossary:cadence]], [[glossary:scale-degree]].
 :::

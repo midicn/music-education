@@ -13,8 +13,12 @@ alias: [新手入门, 入门引导, 从零开始, start here, beginners guide]
 order: 0
 sources:
   - 入门引导的目录页：按阶段和问题分组，各条目均可在站内继续读
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Start%20Here%20%E2%80%94%20a%20Beginner%27s%20Guide%20to%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+  - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

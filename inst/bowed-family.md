@@ -37,8 +37,11 @@ sources:
   - **一条贯穿全族的实用判据 · 弓压在哪一侧**：在正文里对照各家时，最容易忽略也最要紧的一句是 **"弓在弦外"** —— **它同时决定三件事**：**① 能奏几个音**（弦外 → 双音）· **② 手要不要管角度**（弦外 → 必須保持直角）· **③ 音色朝哪一边**（弦外 → 洪阔 · 低沉 · 豪放；弦内 → 柔和 · 清亮 · 内敛）
   - **收口 · 三句记住这一族**：**弓压在哪儿**（弦内九件 / 弦外四件）·**弦有几根**（一根到四根，或一根主奏 + 一排不被按的）· **音色从哪儿来**（蒙皮的位置 · 共鸣弦 · 一个可调件 · 弓的位置 · 或者直接换一套别人的弦）
   - 「拉弦乐器属八音中的**丝**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bow%20technique%20and%20character%20in%20the%20bowed%20strings · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -146,6 +149,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D4","G4","A4","D5","B4","G4","D4"],"label":"十三件里最常被借用的音色（借二胡近似）","label_en":"The timbre this family lends most often (an erhu stands in)","hint":"通用音色表里没有马头琴、艾捷克、萨它尔和牛腿琴，其他条目给它们配的替身大多借了二胡或提琴——这一页的十三件里，九件弓在弦间的本就与二胡同构。真实家族的三样特征这条单声部试听件里听不出来：一是弓在弦外那四件的双音（一次两个音）；二是萨它尔那排只调颜色的共鸣弦；三是牛腿琴手边可拧的音柱。","hint_en":"General MIDI has no matouqin, aijieke, saer or niutuiqin, and most stand-ins across this site borrow the erhu or a violin — nine of the thirteen here are built like the erhu anyway. Three things are absent in this single-part sample: the double stops of the four outside-bow instruments (two pitches at once); the saer's resonance strings that only colour the tone; and the niutuiqin's post you turn with one hand."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:erhu]]、[[instrument:matouqin]]、[[instrument:aijieke]]、[[instrument:saer]]、[[instrument:niutuiqin]]、[[instrument:sihu]]、[[concept:timbre]]、[[concept:register]]。
 :::
 
 ::: en
@@ -252,4 +258,8 @@ Bowing is not only pulling: long, short, linked, separate, stopped, struck, brok
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D4","G4","A4","D5","B4","G4","D4"],"label":"十三件里最常被借用的音色（借二胡近似）","label_en":"The timbre this family lends most often (an erhu stands in)","hint":"通用音色表里没有马头琴、艾捷克、萨它尔和牛腿琴，其他条目给它们配的替身大多借了二胡或提琴——这一页的十三件里，九件弓在弦间的本就与二胡同构。真实家族的三样特征这条单声部试听件里听不出来：一是弓在弦外那四件的双音（一次两个音）；二是萨它尔那排只调颜色的共鸣弦；三是牛腿琴手边可拧的音柱。","hint_en":"General MIDI has no matouqin, aijieke, saer or niutuiqin, and most stand-ins across this site borrow the erhu or a violin — nine of the thirteen here are built like the erhu anyway. Three things are absent in this single-part sample: the double stops of the four outside-bow instruments (two pitches at once); the saer's resonance strings that only colour the tone; and the niutuiqin's post you turn with one hand."}
 ```
+
+## Related entries
+
+See also: [[instrument:erhu]], [[instrument:matouqin]], [[instrument:aijieke]], [[instrument:saer]], [[instrument:niutuiqin]], [[instrument:sihu]], [[concept:timbre]], [[concept:register]].
 :::

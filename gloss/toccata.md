@@ -16,8 +16,11 @@ links:
   - "[[glossary:etude]]"
 sources:
   - 托卡塔的起源、巴洛克对位传统与现代钢琴写法，参 The New Grove Dictionary of Music and Musicians, "Toccata"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Toccata · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 巴洛克时期，托卡塔常作为赋格的前奏，巴赫的管风琴托卡塔与赋格是代表；二十世纪，拉威尔、普罗科菲耶夫、哈恰图良把它写成钢琴上的节奏与触键实验。
 
 托卡塔的听点不在旋律，而在手：同一音型如何在键盘上移位、加速、加厚。**它和练习曲的差别在于目的——练习曲训练一种技术，托卡塔展示整台键盘的爆发力。**
+
+## 相关条目
+
+进一步对照：[[glossary:fugue]]、[[glossary:prelude]]、[[glossary:etude]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 In the Baroque era the toccata often served as a prelude to a fugue, as in Bach's organ works; in the twentieth century Ravel, Prokofiev and Khachaturian made it an experiment in piano rhythm and touch.
 
 The ear goes not to a tune but to the hands: how one figure is shifted, accelerated and thickened across the keyboard. **The difference from an etude is purpose — an etude trains one technique, a toccata displays the whole keyboard's explosive power.**
+
+## Related entries
+
+See also: [[glossary:fugue]], [[glossary:prelude]], [[glossary:etude]].
 :::

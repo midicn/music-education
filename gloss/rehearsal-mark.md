@@ -16,8 +16,11 @@ links:
   - "[[glossary:repeat-sign]]"
 sources:
   - 排练记号的编排惯例，参 The New Grove Dictionary of Music and Musicians, "Notation"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Rehearsal%20Mark · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它按乐曲段落编排，而不按固定小节数；总谱与分谱上的位置必须完全一致，通常与谱号、拍号或段落的转折对齐。
 
 排练记号不是小节号：小节号连续计数，排练记号可以跳号，也可以用 A1、B2 细分。改编或删节后要重编，否则旧录音与旧谱会对不上。
+
+## 相关条目
+
+进一步对照：[[glossary:score]]、[[glossary:part]]、[[glossary:repeat-sign]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Marks follow the sections of a work rather than a fixed count of bars. Their positions must match exactly in score and parts, and they usually align with a change of clef, metre or texture.
 
 A rehearsal mark is not a bar number. Bar numbers run continuously, while rehearsal marks may skip letters and may be subdivided as A1 or B2. After cuts or reorchestration they must be renumbered, or old recordings and old parts will disagree.
+
+## Related entries
+
+See also: [[glossary:score]], [[glossary:part]], [[glossary:repeat-sign]].
 :::

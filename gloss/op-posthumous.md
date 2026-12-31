@@ -15,8 +15,11 @@ links:
   - "[[glossary:woo]]"
 sources:
   - Op. posth. 的出版性质与肖邦遗作号，参 The New Grove Dictionary of Music and Musicians, "Opus" 与 "Chopin, Fryderyk Franciszek"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Op.%20posth.%20Posthumous%20Opus · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -25,6 +28,10 @@ updated: 2026-12-18
 肖邦生前用到 Op. 65，身后的作品由友人冯塔纳整理，编为 Op. 66–74，1855 年起陆续出版。Op. 66《幻想即兴曲》大约写于 1834 年，Op. 74 的十七首歌曲则写于 1829–1847 年；同一串遗作号里，创作年份前后颠倒。肖邦曾要求销毁未刊手稿，这些作品是家人与友人不忍而留下的。
 
 同一作品还可能另有目录号：科比兰斯卡的 KK 号、波兰国家版的 WN 号，或旧出版商的另一套遗作号。**Op. posth. 说明的是出版时机，不是作品价值，也不是写作顺序。**
+
+## 相关条目
+
+进一步对照：[[glossary:opus]]、[[glossary:woo]]。
 :::
 
 ::: en
@@ -33,4 +40,8 @@ updated: 2026-12-18
 Chopin's last opus was Op. 65. His friend Julian Fontana gathered the remaining manuscripts and issued them as Op. 66–74 from 1855, although Chopin had asked that unpublished papers be destroyed. Op. 66, the Fantaisie-Impromptu, was written around 1834; the seventeen songs of Op. 74 were written between 1829 and 1847. One posthumous series therefore runs backwards and forwards in time.
 
 A work may also carry a later catalogue number, such as Kobylańska's KK or the Polish National Edition's WN. **Op. posth. records when a work was printed, not when it was made or how good it is.**
+
+## Related entries
+
+See also: [[glossary:opus]], [[glossary:woo]].
 :::

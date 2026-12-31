@@ -16,8 +16,11 @@ links:
   - "[[glossary:chord]]"
 sources:
   - 定义、历史用法与名称问题参 The New Grove Dictionary of Music and Musicians, "Picardy third"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Picardy%20Third · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它给阴暗的小调一个明亮的终点，也让终止的主和弦更接近泛音列中的大三和弦。在功能和声中，它不改变调性，只改变主和弦的三音，可视为调式色彩在终止处的最后一次调整。
 
 **它不是转调，也不是临时借用大调和弦。** 乐曲仍然是原来的小调，只是最后的和弦被升高三音；若整段已经转向大调，那就不是皮卡迪三度。名称来源不确定，与法国皮卡第地区未必有直接关系。
+
+## 相关条目
+
+进一步对照：[[glossary:mode]]、[[glossary:cadence]]、[[glossary:chord]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It gives a dark minor key a bright final sonority and brings the tonic closer to the major triad of the harmonic series. It does not change the key: only the final chord's third is altered, a last adjustment of modal colour at the cadence.
 
 **It is not a modulation or a borrowed major chord.** The piece remains minor, and only the last chord has its third raised; if the whole passage has turned major, that is not a Picardy third. The name's origin is uncertain, and a direct link with the French region is doubtful.
+
+## Related entries
+
+See also: [[glossary:mode]], [[glossary:cadence]], [[glossary:chord]].
 :::

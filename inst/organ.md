@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「管风琴属**气鸣**乐器 —— 振动的是音管内的空气柱」依 Hornbostel–Sachs 分类
   - 「音管分两大类：**哨管**（气流切过棱边）与**簧管**（气流使簧片振动）」依管风琴制作通识
   - 「音域随乐器差别极大，常见约 C2–C7；大型管风琴可超出此范围」依通行乐器资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Organ · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -25,8 +25,11 @@ instances:
 sources:
   - "https://www.nidcd.nih.gov/health/taking-care-your-voice"
   - "https://onlinelibrary.wiley.com/doi/abs/10.1002/j.1538-7305.1972.tb02651.x"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=How%20the%20voice%20works · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -117,6 +120,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Choir Aahs","phrase":["C3","E3","G3","C4","E4","G4","C5"],"label":"合唱音色上的音高短句","label_en":"A pitched phrase using a choir sound","hint":"这段GM Choir Aahs短句用来听相近元音上的音高变化，不是声带振动或气压测量。仅凭采样音色不能区分具体声门状态，也不能用于判断嗓音健康。","hint_en":"This GM Choir Aahs phrase illustrates pitch changes on a similar vowel, not vocal-fold motion or pressure measurements. A sample alone cannot establish a glottal condition or voice health."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:voice]]、[[instrument:children-voice]]、[[instrument:talk-box]]、[[instrument:auto-tune]]、[[concept:timbre]]、[[concept:pitch]]。
 :::
 
 ::: en
@@ -200,4 +206,8 @@ The vibrating vocal folds provide the source, while the throat, mouth and nasal 
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","phrase":["C3","E3","G3","C4","E4","G4","C5"],"label":"合唱音色上的音高短句","label_en":"A pitched phrase using a choir sound","hint":"这段GM Choir Aahs短句用来听相近元音上的音高变化，不是声带振动或气压测量。仅凭采样音色不能区分具体声门状态，也不能用于判断嗓音健康。","hint_en":"This GM Choir Aahs phrase illustrates pitch changes on a similar vowel, not vocal-fold motion or pressure measurements. A sample alone cannot establish a glottal condition or voice health."}
 ```
+
+## Related entries
+
+See also: [[instrument:voice]], [[instrument:children-voice]], [[instrument:talk-box]], [[instrument:auto-tune]], [[concept:timbre]], [[concept:pitch]].
 :::

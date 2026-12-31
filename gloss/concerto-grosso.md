@@ -16,8 +16,11 @@ links:
   - "[[glossary:chamber-music]]"
 sources:
   - 大协奏曲的协奏组、全奏组与利托奈罗结构，参 The New Grove Dictionary of Music and Musicians, "Concerto grosso"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Concerto%20Grosso · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

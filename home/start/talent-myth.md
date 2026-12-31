@@ -22,8 +22,11 @@ instances:
 sources:
   - 方法性建议，综合通用音乐教育与练习研究常识整理，不涉及外部数据引用
   - 涉及的旋律均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Do%20I%20Have%20Talent%3F%22%20%E2%80%94%20The%20Wrong%20Question · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

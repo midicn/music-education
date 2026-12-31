@@ -21,8 +21,11 @@ instances:
 sources:
   - Grove Music Online 的 Verismo 条目，用于核对《乡村骑士》1890 年与《丑角》1892 年的首演
   - Richard Taruskin, The Oxford History of Western Music, vol. 4 (Oxford, 2005), for verismo and its literary sources
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Verismo%20Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -53,6 +56,24 @@ updated: 2026-12-18
 ## 延伸核对
 
 《真实主义歌剧》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]、[[glossary:timbre]]展开。条目附带的 3 条曲库参照（pdmx-000603、pdmx-001711、giantmidi-005049）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+《真实主义歌剧》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
+
+先用一句话定位本页：1890 年罗马，歌剧把街头血案与穷人生活搬上舞台。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+把《真实主义歌剧》放回[[period:romantic|浪漫主义]]：1820–1900：个性、钢琴与艺术歌曲把音乐推向表达。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+容易混淆的地方在[[glossary:opera|歌剧]]：用歌唱演完的戏剧，乐队在乐池里推着剧情走。读《真实主义歌剧》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+容易混淆的地方在[[glossary:timbre|音色]]：同一个音高、同样的响度，听起来还是两件不同的乐器。读《真实主义歌剧》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“Grove Music Online 的 Verismo 条目，用于核对《乡村骑士》1890 年与《丑角》1892 年的首演”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+回看《真实主义歌剧》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -84,5 +105,21 @@ This turn belongs to [[period:romantic]]; the stage manner is discussed under [[
 
 For Verismo Opera, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]], [[glossary:timbre]]. The 3 catalogue references (pdmx-000603, pdmx-001711, giantmidi-005049) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+The article on Verismo Opera already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
+
+One sentence fixes the subject: Rome in 1890, when opera puts a street killing and poor lives on stage. Every reference below serves that sentence rather than opening a different topic.
+
+Historical context is not decoration. The coordinate for [[period:romantic|Romantic]] is: 1820–1900: individuality, piano literature and the art song pushed music toward personal expression. Read it beside the dates and places in Verismo Opera; the timeline separates conditions already present at the time from influences that formed only later.
+
+[[glossary:opera|Opera]] gives a listening cue: Drama carried entirely by singing, with an orchestra pushing the plot from the pit. Use it as a ruler on Verismo Opera: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+The easy confusion lies in [[glossary:timbre|Timbre]]: Same pitch, same loudness, and still unmistakably two different instruments. While reading Verismo Opera, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+When reading Verismo Opera, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

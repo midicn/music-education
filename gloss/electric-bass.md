@@ -16,8 +16,11 @@ links:
   - "[[glossary:synthesizer]]"
 sources:
   - 各语种乐器名依通行音乐术语词典（参 The New Grove Dictionary of Music and Musicians, "Bass guitar"）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Electric%20Bass · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

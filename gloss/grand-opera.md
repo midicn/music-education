@@ -16,8 +16,11 @@ links:
   - "[[glossary:music-drama]]"
 sources:
   - 巴黎大歌剧的五幕体制、历史题材与芭蕾场面，参 The New Grove Dictionary of Music and Musicians, "Grand opéra"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Grand%20Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它靠场面说话：起义、宗教冲突与宫廷阴谋铺满舞台，音乐偏重合唱、进行曲和壮阔终曲，独唱服务于整体。全剧唱到底，不用口语对白，这一点把它与喜歌剧分开。
 
 辨析：大歌剧不是「规模大的歌剧」的泛称，而是有巴黎制度背景的历史样式；它没有轻歌剧的说白与讽刺，也不靠音乐剧的扩声和流行唱法。
+
+## 相关条目
+
+进一步对照：[[glossary:opera]]、[[glossary:ballet-music]]、[[glossary:music-drama]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It thinks in scenes: uprisings, religious conflict and court intrigue fill the stage, so the music leans on choruses, marches and huge finales while solo singing serves the whole. The drama is sung throughout, with no spoken dialogue, which separates it from opéra comique.
 
 It is not a loose label for any large opera but a Parisian genre with institutional demands; unlike operetta it has no spoken comedy, and unlike musical theatre it does not rely on amplification or popular vocal style.
+
+## Related entries
+
+See also: [[glossary:opera]], [[glossary:ballet-music]], [[glossary:music-drama]].
 :::

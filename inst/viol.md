@@ -31,8 +31,11 @@ sources:
   - 「文弓持于手心向上（下握）」、外凸弓杆、轻张力低音量，依通行乐器史叙述
   - https://www.oxfordmusiconline.com/grovemusic · 「维奥尔琴不是大提琴的前身」属乐器学界的通行结论（两者并行发展、来源不同），据此纠正常见说法
   - ⚠️ 库内可确认为维奥尔琴的曲目只有 1 首（BWV 1027）—— 另两条取同代（16–17 世纪）独奏曲，本条已如实说明
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Viol · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -181,6 +184,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["D2","G2","C3","E3","A3","D4"],"label":"六根空弦：四度夹三度","label_en":"Six open strings — fourths with a third in the middle","hint":"⚠️ GM 音色表里没有维奥尔琴，这里借大提琴的采样；维奥尔更轻、更干、音量小得多，请按下握持弓、少揉弦的印象去听","hint_en":"The GM palette has no viol, so this borrows the cello; a viol is lighter, drier and far quieter — imagine an underhand bow and almost no vibrato."}
 ```
 
+## 相关条目
+
+进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[concept:clef]]、[[instrument:lute]]、[[instrument:cello]]、[[instrument:violin]]、[[instrument:double-bass]]。
 :::
 
 ::: en
@@ -327,4 +333,8 @@ Viol music is written by part. In a consort the instrument sings one independent
 ```audiolab
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["D2","G2","C3","E3","A3","D4"],"label":"六根空弦：四度夹三度","label_en":"Six open strings — fourths with a third in the middle","hint":"⚠️ GM 音色表里没有维奥尔琴，这里借大提琴的采样；维奥尔更轻、更干、音量小得多，请按下握持弓、少揉弦的印象去听","hint_en":"The GM palette has no viol, so this borrows the cello; a viol is lighter, drier and far quieter — imagine an underhand bow and almost no vibrato."}
 ```
+
+## Related entries
+
+See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[concept:clef]], [[instrument:lute]], [[instrument:cello]], [[instrument:violin]], [[instrument:double-bass]].
 :::

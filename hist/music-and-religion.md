@@ -22,8 +22,11 @@ instances:
 sources:
   - Grove Music Online 的 Sacred music 与 Gregorian chant 条目，用于核对圣咏与清唱剧的仪式功能
   - John Rutter, The Oxford Book of English Church Music 导言，用于核对赞美诗与教会音乐实践
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Religion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -54,6 +57,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《音乐与宗教》时间坐标落在[[period:medieval]]；延伸对照围绕[[glossary:mass]]、[[glossary:requiem]]展开；音色参照可对照[[instrument:organ]]。条目附带的 3 条曲库参照（pdmx-002777、pdmx-000444、pdmx-000312）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+读完《音乐与宗教》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
+
+先用一句话定位本页：宗教给音乐一套时间与空间，音乐把看不见的信仰变成可听的经验。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+历史背景不是装饰。[[period:medieval|中世纪音乐]]的坐标是：从圣咏到复调，教堂、记谱与最早的作曲家如何塑造西方音乐的起点。读《音乐与宗教》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+容易混淆的地方在[[glossary:mass|弥撒曲]]：把礼拜的五个常规段落写成一套多声部音乐。读《音乐与宗教》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+[[glossary:requiem|安魂曲]]给出了一条听辨线索——为死者祈祷的弥撒，不是任何悼念音乐的统称。把它当作尺子量《音乐与宗教》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+乐器层面先看[[instrument:organ|管风琴]]：用键盘控制气阀、让气流进入音管的气鸣乐器，音可无限持续。放回《音乐与宗教》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“Grove Music Online 的 Sacred music 与 Gregorian chant 条目，用于核对圣咏与清唱剧的仪式功能”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+回看《音乐与宗教》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -85,5 +108,23 @@ The [[glossary:mass]] and [[glossary:requiem]] are its two major genres; the mon
 
 For Music and Religion, its time coordinate is [[period:medieval]]; further reading centres on [[glossary:mass]], [[glossary:requiem]]; timbre references include [[instrument:organ]]. The 3 catalogue references (pdmx-002777, pdmx-000444, pdmx-000312) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Music and Religion can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: Religion gives music a time and a space, and music makes invisible belief audible. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:medieval|Medieval Music]] — From plainchant to polyphony, the church, notation and the first named composers shaped Western music's beginnings. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+The easy confusion lies in [[glossary:mass|Mass]]: The five fixed sections of the liturgy set as one polyphonic whole. While reading Music and Religion, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+[[glossary:requiem|Requiem]] gives a listening cue: The Mass for the dead — not a general label for any music of mourning. Use it as a ruler on Music and Religion: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+To hear the instrumental colour of Music and Religion concretely, compare [[instrument:organ|Organ]]: Keys open valves that admit air into pipes — an aerophone whose notes can sustain indefinitely. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+Returning to Music and Religion, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

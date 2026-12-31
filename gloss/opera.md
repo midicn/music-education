@@ -17,8 +17,11 @@ links:
   - "[[glossary:cantata]]"
 sources:
   - 歌剧的诞生、宣叙调与咏叹调的分工，参 The New Grove Dictionary of Music and Musicians, "Opera"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

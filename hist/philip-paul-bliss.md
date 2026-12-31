@@ -22,8 +22,11 @@ instances:
 sources:
   - 布利斯生平、歌本与福音诗歌作品，参 The New Grove Dictionary of Music and Musicians, "Bliss, Philip Paul"
   - 十九世纪美国布道会音乐与《Gospel Songs》歌本，参通行美国宗教音乐研究；实例为管风琴或钢琴改编，说明为本站听辨提示
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Philip%20Paul%20Bliss · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

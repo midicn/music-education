@@ -16,8 +16,11 @@ links:
   - "[[glossary:syncopation]]"
 sources:
   - 定义、分组与实例参 The New Grove Dictionary of Music and Musicians, "Cross-rhythm"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Cross-rhythm · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 这种手法可以只持续一小节，也可以贯穿整段。重音、时值长短与音高重复都能标记另一套分组；在流行与非洲音乐中，它常是律动的核心，而非偶发的错拍。
 
 **并非所有切分都是交错节奏。** 切分移动个别重音，交错节奏则建立另一套稳定的分组轮廓；它也与复节奏相关但不相同，复节奏是不同等分同时进行，交错节奏是分组冲突，单声部也能成立。
+
+## 相关条目
+
+进一步对照：[[glossary:polyrhythm]]、[[glossary:meter]]、[[glossary:syncopation]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 The device may last a single bar or run through a whole section. Accents, note lengths and pitch repetition can all mark the second grouping; in popular and West African music it is often the core of the groove, not an accidental mistake.
 
 **Not every syncopation is a cross-rhythm.** Syncopation displaces individual accents, while a cross-rhythm establishes another steady grouping. It is related to polyrhythm but not the same: polyrhythm sets different equal divisions together, whereas cross-rhythm is a conflict of grouping and can exist in one voice alone.
+
+## Related entries
+
+See also: [[glossary:polyrhythm]], [[glossary:meter]], [[glossary:syncopation]].
 :::

@@ -35,8 +35,11 @@ sources:
  - **转布钢琴线的细节**：「Hammond 手键盘与踏板最初用**钯合金线**制造，保证按键时的高质量电连接——音轮风琴含 **3.2–8.4 克钯**（依型号）」依专题类资料
  - **衰亡与复刻**：「**1975 年放弃音轮转向集成电路，销量下滑，公司 1985 年倒闭**」；「Hammond 名字被 **Suzuki 收购**，转向**数字仿真**——2002 年『**New B-3**』用数字技术复刻原版」； 「**clonewheel**（克隆轮）乐器——Korg CX3 · Roland VK-7 · Nord Electro——名字本身就是对原版的致敬」；「**用现代软件插件仿真音轮 Hammond 的声音是困难的，因为音轮之间的相位关系难以复制**」依专题类资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Hammond 风琴属**电机械**（electromechanical · 音轮发电而非电子振荡器）——HS 归**电鸣**之下的机电混合类」依 Hornbostel–Sachs 分类及本页分类讨论
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Hammond%20organ · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -152,6 +155,9 @@ updated: 2026-12-18
 | **两个数字** | **96 只音轮 → 九个谐波**（每谐波一根拉杆）· **约 200 万台**产量 |
 | **八音对照** | 八音之外——它生在**大萧条前夜的芝加哥** |
 
+## 相关条目
+
+进一步对照：[[instrument:theremin]]、[[instrument:ondes-martenot]]、[[instrument:organ]]、[[instrument:sheng]]、[[concept:timbre]]、[[concept:harmonic-series]]。
 :::
 
 ::: en
@@ -266,4 +272,8 @@ In 1975 the company dropped tonewheels for chips, sales fell, and it closed in 1
 | Origin | 1935, by Laurens Hammond（a clockmaker-inventor, not a musician）— sold to churches as a low-cost pipe-organ substitute |
 | **Two numbers** | **96 tonewheels → nine harmonics**（one drawbar each）· **about two million** built |
 | **Bayin note** | Outside the bayin — born in Chicago on the eve of the Depression |
+
+## Related entries
+
+See also: [[instrument:theremin]], [[instrument:ondes-martenot]], [[instrument:organ]], [[instrument:sheng]], [[concept:timbre]], [[concept:harmonic-series]].
 :::

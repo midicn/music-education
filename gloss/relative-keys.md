@@ -16,8 +16,11 @@ links:
   - "[[glossary:modulation]]"
 sources:
   - 关系调的定义与转调，参 The New Grove Dictionary of Music and Musicians, "Key"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Relative%20Keys · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 关系大调与关系小调共享自然音阶，但小调常升高七音甚至六音，形成和声小调或旋律小调；这些变化音正是两调性格的分界。共同和弦很多，转调可以很平滑。
 
 关系调不同于同主音调：前者共享调号，后者共享主音。判断关系调，看调号与主音；判断同主音调，看主音与调式。
+
+## 相关条目
+
+进一步对照：[[glossary:parallel-keys]]、[[glossary:key-signature]]、[[glossary:modulation]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ Relative keys are a major and a minor key with the same signature but different 
 They share the natural scale, but the minor often raises its seventh and sometimes its sixth to form harmonic or melodic minor; those altered notes mark the change of character. With so many common chords, the modulation can be very smooth.
 
 Relative keys differ from parallel keys: the former share a signature, the latter a tonic. To identify relative keys, compare signature and tonic; to identify parallel keys, compare tonic and mode.
+
+## Related entries
+
+See also: [[glossary:parallel-keys]], [[glossary:key-signature]], [[glossary:modulation]].
 :::

@@ -25,8 +25,11 @@ sources:
   - 歌曲形式的常见形态（AABA 的 32 小节形式 / 主歌—副歌 / 主歌—副歌—桥段—副歌）为流行音乐与音乐剧通行分析框架
   - "副歌反复回归"与回旋曲式同源，为通行曲式学表述
   - Kostka, Tonal Harmony — 曲式相关章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Song%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

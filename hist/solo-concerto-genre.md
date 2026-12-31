@@ -23,8 +23,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Concerto, 用于核对独奏协奏曲的形成
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2, 用于核对回归段与奏鸣曲式的结合
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Solo%20Concerto · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -52,6 +55,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《独奏协奏曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:concerto]]、[[glossary:sonata-form]]展开；音色参照可对照[[instrument:oboe]]。条目附带的 4 条曲库参照（pdmx-002754、pdmx-002012、pdmx-001271、pdmx-002839）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《独奏协奏曲》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：一件乐器对一支乐队，回归段与华彩撑起三段结构。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+历史背景不是装饰。[[period:baroque|巴洛克音乐]]的坐标是：通奏低音、大小调与戏剧性表达，如何催生歌剧、协奏曲与赋格。读《独奏协奏曲》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+[[glossary:concerto|协奏曲]]给出了一条听辨线索——独奏与乐队既合作又对抗，华彩段是独奏的舞台。把它当作尺子量《独奏协奏曲》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+[[glossary:sonata-form|奏鸣曲式]]给出了一条听辨线索——呈示、展开、再现——古典时期最常用的大型结构。把它当作尺子量《独奏协奏曲》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+乐器层面先看[[instrument:oboe|双簧管]]：圆锥管加双簧片 —— 管弦乐用它给全团定音。放回《独奏协奏曲》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+回看《独奏协奏曲》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -80,5 +103,23 @@ A solo concerto is not an orchestra accompanying a soloist, since the orchestral
 
 For Solo Concerto, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:concerto]], [[glossary:sonata-form]]; timbre references include [[instrument:oboe]]. The 4 catalogue references (pdmx-002754, pdmx-002012, pdmx-001271, pdmx-002839) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+The article on Solo Concerto already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
+
+One sentence fixes the subject: One instrument against an orchestra, held by ritornello and cadenza. Every reference below serves that sentence rather than opening a different topic.
+
+Put Solo Concerto back into [[period:baroque|Baroque Music]]: Basso continuo, major-minor tonality and dramatic expression gave birth to opera, the concerto and the fugue. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
+
+The easy confusion lies in [[glossary:concerto|Concerto]]: Soloist and orchestra cooperating and competing — the cadenza is the soloist's stage. While reading Solo Concerto, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+At the level of terms, keep [[glossary:sonata-form|Sonata Form]] distinct: Exposition, development, recapitulation — the Classical era's large-scale frame. Find one concrete occurrence in Solo Concerto, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+To hear the instrumental colour of Solo Concerto concretely, compare [[instrument:oboe|Oboe]]: A conical tube driven by a double reed — the instrument an orchestra tunes to. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to Solo Concerto, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

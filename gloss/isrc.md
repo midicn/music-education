@@ -17,8 +17,11 @@ links:
   - "[[glossary:royalty]]"
 sources:
   - ISRC 的结构与用途，参 International ISRC Agency 的通行说明与通行音乐产业教材；不构成法律意见
-  - "https://en.wikipedia.org/wiki/Special:Search?search=ISRC · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

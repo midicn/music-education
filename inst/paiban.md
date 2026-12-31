@@ -48,8 +48,11 @@ sources:
  - **板数不一（这里的整理）**：中唐敦煌四板 · 南音五板 · 宋教坊与王建墓六板 · 古代九片制称「**大拍板**」· 今通行三块 —— 「**板片数量在历史上并不固定，因时代和使用场合而异**」依通行乐器资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · **HS 归类**：拍板在 Hornbostel–Sachs 分类中属 **111.12 互击板（Concussion plaques）** —— 分类表给这一格所举的例子直接写作 **paiban**；中文译本列「111.12 互击板（笏 · 板 · 拍板）」依 Hornbostel–Sachs 分类资料
  - 「拍板属于八音中的**木**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Paiban%20%28clappers%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -193,6 +196,9 @@ updated: 2026-12-18
 {"type":"instrument","drum":75,"synth":"perc","phrase":[75,75,75,75],"label":"拍板的一击：坚实、短促、穿透力强","label_en":"One clack of the paiban — solid, short, piercing","hint":"它其实是「拍手」的替身 ——《旧唐书》说它「长阔如手」「击以代抃」（抃就是拍手）。通用打击乐表里没有拍板，这里借「Claves」近似；真实拍板是三块硬木合击，声音更宽更沉","hint_en":"Think of it as a stand-in for clapping: the Old Book of Tang calls it hand-sized, struck in place of clapping. General MIDI has no paiban, so Claves stands in; a real one is three hardwood boards clapped together, wider and lower."}
 ```
 
+## 相关条目
+
+进一步对照：[[concept:rhythm]]、[[concept:meter]]、[[concept:free-meter]]、[[concept:gongchepu]]、[[instrument:bangu]]、[[instrument:bangzi]]、[[instrument:xiaoluo]]、[[instrument:muyu]]、[[instrument:bianzhong]]、[[instrument:xiao]]。
 :::
 
 ::: en
@@ -346,4 +352,8 @@ The count was never fixed — four, five, six, nine, three. The number moves; th
 ```audiolab
 {"type":"instrument","drum":75,"synth":"perc","phrase":[75,75,75,75],"label":"拍板的一击：坚实、短促、穿透力强","label_en":"One clack of the paiban — solid, short, piercing","hint":"它其实是「拍手」的替身 ——《旧唐书》说它「长阔如手」「击以代抃」（抃就是拍手）。通用打击乐表里没有拍板，这里借「Claves」近似；真实拍板是三块硬木合击，声音更宽更沉","hint_en":"Think of it as a stand-in for clapping: the Old Book of Tang calls it hand-sized, struck in place of clapping. General MIDI has no paiban, so Claves stands in; a real one is three hardwood boards clapped together, wider and lower."}
 ```
+
+## Related entries
+
+See also: [[concept:rhythm]], [[concept:meter]], [[concept:free-meter]], [[concept:gongchepu]], [[instrument:bangu]], [[instrument:bangzi]], [[instrument:xiaoluo]], [[instrument:muyu]], [[instrument:bianzhong]], [[instrument:xiao]].
 :::

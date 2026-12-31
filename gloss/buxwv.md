@@ -16,8 +16,11 @@ links:
   - "[[glossary:opus]]"
 sources:
   - 布克斯特胡德 BuxWV 的编排与范围，参 The New Grove Dictionary of Music and Musicians, "Buxtehude, Dieterich"；目录本体参 Georg Karstädt, Thematisch-systematisches Verzeichnis der musikalischen Werke von Dietrich Buxtehude（1974，1985 修订）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=BuxWV%20Buxtehude%20Works%20Catalogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 编号不表示创作先后。BuxWV 75《耶稣的肢体》是康塔塔套曲，BuxWV 161 是 D 小调帕萨卡利亚，两个号之间没有时间关系；同一体裁内也不严格按年份排。
 
 同一作品还可能有第二个名字：十四首三重奏鸣曲是布克斯特胡德生前唯一出版的作品，前七首常称 Op. 1，后七首称 Op. 2，今天又统一收在 BuxWV 252–265。**BuxWV 认的是哪一首，不是哪一年。**
+
+## 相关条目
+
+进一步对照：[[glossary:bwv]]、[[glossary:swv]]、[[glossary:opus]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 The number does not mark when a work was written. BuxWV 75, the cantata cycle Membra Jesu nostri, and BuxWV 161, the D minor Passacaglia, are neighbours on the shelf but not in time, and even within a genre the order is not strictly chronological.
 
 A work may carry a second name. The fourteen trio sonatas were the only music Buxtehude published in his lifetime; the first seven are often called Op. 1, the next seven Op. 2, and all now sit at BuxWV 252–265. **BuxWV identifies the piece, not the year.**
+
+## Related entries
+
+See also: [[glossary:bwv]], [[glossary:swv]], [[glossary:opus]].
 :::

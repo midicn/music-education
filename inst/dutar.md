@@ -22,18 +22,14 @@ instances:
   - chinafolk-008015 | 《月亮出来万丈高》 —— 「月出」：都塔尔最常见的用法是家庭里的自弹自唱（维吾尔妇女尤其喜欢），而这样的弹唱多在夜晚（仅限学习研究）
   - chinafolk-000713 | 《采花蝴蝶爱成双》 —— 「成双」：都塔尔的名字 dutar 直译就是「两条弦」—— 这条歌反复唱的"成双"，与那个名字说的是同一件事：成对（仅限学习研究）
 sources:
-  - https://en.wikipedia.org/wiki/Special:Search?search=Dutar · **名称（名字即说明书）**：「都塔尔名称来源于波斯语『**dutar**』，『**du**』意为『二』，『**tar**』为『琴弦』之意，即**拥有两条弦的乐器**」；「汉语译音也写为『**都他尔 · 都塔尔 · 独塔尔 · 独他尔**』等」；⚠️「其名称源于波斯语，意为『两根弦』，**但某些种类的杜塔尔拥有超过两根弦**」；「亦称独塔尔 · 都它尔 · 独他尔等」依辞书与百科资料
   - **弦的分工**：「**在某些类型的杜塔尔上，只有第一根弦用手指按弦，第二根弦作为持续音**；在另一些类型上，**第二根弦也会被按弦，通常用拇指**」；「有**钢丝弦五根，内 · 外两弦同度合并为一组**」——（同族弹布尔的记法可作对照）；「张两根纵弦，按**四度 · 五度和同度关系定弦**」；「在某些类型的杜塔尔上，只有第一根弦用手指按弦，**第二根弦作为持续音**」依新格罗夫音乐与音乐家辞典与辞书资料
-  - https://en.wikipedia.org/wiki/Special:Search?search=Dutar · **形制**：「琴身通常呈**梨形**，以**桑木或杏木**制成，**面板无出音孔**，共鸣箱为关键部件，全长 **120 厘米**。琴杆较长，其上用丝弦缠有**十六至十八个品位**」；「传统制作包含选材 · 弯制弧度 · 雕刻装饰等多道手工工序。装饰采用**白色牛骨 · 黑色牛角贴片及烙花镶嵌**」；「构造与**弹布尔**相似，外形像个**长柄的大水瓢**」；「大的柄上用丝弦缠 **17** 个品位，小的有 **14** 个品位」；规格「分为**大 · 中 · 小三种**」，按男士 · 女士 · 儿童分类依百科与辞书资料
-  - https://en.wikipedia.org/wiki/Special:Search?search=Dutar · **演奏与音色**：「演奏时**右手五指并用，缺一不可**，或拨或挑，或挑或扫，弹奏出来的琴音**声音虽小但音色却很柔美**，弹奏者尽可通过琴声淋漓尽致地抒发感情，**所以维吾尔族的妇女尤其喜欢用都塔尔自弹自唱**」；「都塔尔音色**深沉浑厚**，除独奏 · 合奏外，常用于伴奏」依百科资料
-  - https://en.wikipedia.org/wiki/Special:Search?search=Dutar · **它在社会里的位置**：「都塔尔是维吾尔社会**流布最广 · 最常使用的弹拨乐器**，是维吾尔族同胞情感与文化的载体」；「民间有『**没有都塔尔就没有宴席**』的俗语」；「作为『**维吾尔族乐器之母**』」；用于「家庭自娱 · 婚礼庆典 · 节日聚会及《**十二木卡姆**》的伴奏」；曲目：《木夏乌热克木卡姆间奏曲》《艾介姆》《幸福的时代》依百科资料
   - **来源（权威辞书）**：「各种类型的杜塔尔被认为源自**霍拉桑（Khorāssān）的古代弹拨尔（tanbūr）**」；「以其各种形式，杜塔尔因其所属的民族群体（**乌兹别克 · 塔吉克 · 土库曼或维吾尔**）或其发现的地域（霍拉桑或赫拉特）而为人所知」；共同特征：「**细长且略微锥形的琴颈；由桑木制成的面板；弦品的使用；以及（最初）两根**过去由**丝或肠衣**制成的琴弦」；「丝弦仍用于乌兹别克和维吾尔杜塔尔，但从 **20 世纪中期开始采用钢弦**」依新格罗夫音乐与音乐家辞典
-  - https://en.wikipedia.org/wiki/Special:Search?search=Dutar · **民间传说（起源）**：「相传在远古时期，以游牧为生的维吾尔族牧人……把黄羊的肠子随意丢弃在大草地上，**经太阳晒干的黄羊肠子被风一吹，会发出一种优美的声音**……人们就有意识地把**风干了的羊肠子挂在挖空的木头上**，用来制作乐器，最原始最古老也最简陋的都塔尔出现了」依百科资料
-  - https://en.wikipedia.org/wiki/Special:Search?search=Dutar · **图像与改良**：「在**克孜尔石窟 · 库木吐拉石窟**的古代伎乐壁画上，就能看到它那修长的身影」；「大约自十世纪到十四世纪……在刀郎热瓦普和库布孜的基础上创制了细长柄 · 瓢形共鸣箱形制的弦乐器系列，即**萨塔尔 · 热瓦甫 · 弹布尔 · 都塔尔**」；「20 世纪 60 年代改良出**新型都它尔与低音都它尔**，琴杆缩短，采用**骨制品位及尼龙缠钢丝弦**」依百科资料
-  - https://en.wikipedia.org/wiki/Special:Search?search=Dutar · **当代传承**：都塔尔弹唱的代表性音乐家**赛努拜尔 · 吐尔逊**（新疆伊犁音乐世家 · 曾学扬琴与作曲 · 出版十余张专辑 · 创作逾 90 首 · 把泰戈尔 · 叶赛宁 · 阿拜 · 库南巴耶夫的诗作谱成维吾尔语歌谣）；传承人胡迪云 · 马西木；新疆新和县**加依村**以手工乐器制作闻名依百科与报刊资料
   - 「都塔尔属于八音中的**丝**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Dutar · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -162,6 +158,9 @@ updated: 2026-12-18
 
 今天把这门艺术带得更远的人是赛努拜尔·吐尔逊。伊犁的音乐世家出身，出过十余张专辑，创作超过九十首，还把泰戈尔、叶赛宁、阿拜的诗谱成维吾尔语歌。弹唱从屋里的一把琴，长成了一种跨语言的唱法。
 
+## 相关条目
+
+进一步对照：[[concept:pitch]]、[[concept:timbre]]、[[instrument:tanbur]]、[[instrument:rewapu]]、[[instrument:pipa]]。
 :::
 
 ::: en
@@ -285,4 +284,8 @@ Its ancestry is traced to the ancient tanbūr of Khorasan, and its slender silho
 In the 1960s it was revised: a shorter neck, bone frets, nylon-wound steel strings, and a bass dutar. What changed was size and material.
 
 Sanubar Tursun, from a musical family in Ili and trained in yangqin and composition, has released more than ten albums, written over ninety pieces, and set Tagore, Yesenin and Abai to Uyghur song.
+
+## Related entries
+
+See also: [[concept:pitch]], [[concept:timbre]], [[instrument:tanbur]], [[instrument:rewapu]], [[instrument:pipa]].
 :::

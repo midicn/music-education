@@ -16,8 +16,11 @@ links:
   - "[[glossary:aria]]"
 sources:
   - 通谱体的定义、与分节歌的对照及歌曲用法，参 The New Grove Dictionary of Music and Musicians, "Through-composed"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Through-Composed · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 通谱体与分节歌相对，但不是「完全不重复」。它允许动机、和声型或伴奏音型回来，只是不把整节歌词套进同一段旋律。判断时看段落是否按节再现，而不是听有没有重复的音。
 
 **通谱体也有风险：缺少反复，听众少了落脚点。** 作曲家常用调性回归、主导动机或副歌式的短句来维系统一，让不断向前的音乐仍然像一首完整的作品。
+
+## 相关条目
+
+进一步对照：[[glossary:strophic-form]]、[[glossary:opera]]、[[glossary:aria]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Through-composed is the opposite of strophic, but not a ban on repetition. Motives, harmonic patterns or accompanimental figures may return; what does not return is a whole stanza-shaped melody. Judge it by whether sections recur per stanza, not by whether anything repeats.
 
 **The risk is that constant change leaves the ear without a foothold.** Composers hold such pieces together with tonal return, a recurring motive or a refrain-like phrase, so constant motion still feels like one work.
+
+## Related entries
+
+See also: [[glossary:strophic-form]], [[glossary:opera]], [[glossary:aria]].
 :::

@@ -17,8 +17,11 @@ links:
   - "[[glossary:headphone-mix]]"
 sources:
   - 多麦克风相位与单声道校验，参 Huber & Runstein, Modern Recording Techniques 与 Bobby Owsinski, The Mixing Engineer's Handbook
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Phase%20Check · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -27,6 +30,10 @@ updated: 2026-12-18
 常用手段是单声道折叠、相关性表、极性反转与逐轨独听：单声道下明显变薄或消失，说明存在抵消；极性反转若让低频变实，原极性可能接反。时间对齐比单纯反转更根本。
 
 常见误解是把相位问题一律「修掉」。立体声的宽度本身依赖左右差异；该保留的相位差要保留，只在抵消损害音色时处理。
+
+## 相关条目
+
+进一步对照：[[glossary:mixdown]]、[[glossary:monitoring]]、[[glossary:headphone-mix]]。
 :::
 
 ::: en
@@ -35,4 +42,8 @@ A **phase check** verifies whether combined signals reinforce or cancel each oth
 Useful tools are the mono fold-down, a correlation meter, polarity inversion and soloing each source. If the sound thins or vanishes in mono, cancellation is present; if inverting polarity restores low end, the original polarity may be reversed. Time alignment is more fundamental than a simple flip.
 
 The usual mistake is fixing every phase difference. Stereo width depends on differences between left and right; keep the phase relationships that serve the sound and treat only the cancellations that damage it.
+
+## Related entries
+
+See also: [[glossary:mixdown]], [[glossary:monitoring]], [[glossary:headphone-mix]].
 :::

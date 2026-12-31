@@ -25,8 +25,11 @@ sources:
   - 卡农指同一旋律在不同声部按固定规则严格追随的复调写法，属对位学通则
   - 变形卡农（倒影 / 逆行 / 增值 / 减值）与"不同间隔、不同音程"的进入方式为通行对位教学表述
   - Kostka, Tonal Harmony — 对位与和声节奏相关章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Canon · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

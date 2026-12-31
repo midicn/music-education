@@ -41,10 +41,12 @@ sources:
   - 「共享加工 + 可分离」为语言与音乐认知研究的主流观察（失语症/失歌症的双向分离证据）；声调语言关联等为研究中的常见发现，程度仍有讨论
 
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Language%20%E2%80%94%20Two%20Roads%20in%20the%20Brain · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 
 updated: 2026-12-18
-
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 

@@ -43,10 +43,12 @@ sources:
   - "world music" 作为产业类别与作为学术批评对象的历史，为音乐学与文化研究中的公开讨论；通识性介绍
 
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Problem%20with%20the%20Label%20%22World%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 
 updated: 2026-12-18
-
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 

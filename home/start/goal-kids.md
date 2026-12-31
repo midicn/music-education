@@ -22,8 +22,11 @@ instances:
 sources:
   - 方法性建议，综合通用儿童音乐教育实践整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20with%20Kids%20at%20Home%20%E2%80%94%20Where%20to%20Start · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

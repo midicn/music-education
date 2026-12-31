@@ -25,6 +25,10 @@ sources:
   - 多里亚调式 = 自然小调升第 6 级；亦等于大调音阶自第 2 级起的排列，属乐理通则
   - 多里亚为教会调式之一，中世纪理论与民间音乐中均常见，为通行表述
 updated: 2026-11-02
+reviewed_on: 2026-11-02
+next_review: 2027-05-01
+freshness: current
+source_level: B
 ---
 
 ::: zh

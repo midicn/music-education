@@ -30,8 +30,11 @@ sources:
   - **材料与改良**：早期「截取长约百厘米 · 直径 12 至 16 厘米的粗壮**毛竹筒**，劈去小半，所余大半边竹筒作为琴身；以**薄竹篾作弦**，**竹片或牛角片**弯制成摇杆，杆身穿缀**半截葫芦**以加大共鸣」；短板：「竹筒共鸣效果微弱 · 音量偏小 · 仅适合近距离室内弹拨；且竹制琴体**极易受潮湿海风侵蚀断裂**」；现代革新：「原始竹篾 · 麻绳琴弦替换为**钢丝弦**」·「琴面增设**泛音点位刻度**，降低入门学习门槛」·「加装**内置拾音器与扩音接口**，解决传统乐器音量微弱 · 难以适配大型舞台的短板」· 便携款「尺寸缩减六成」；木制琴由「**桐木面板 · 松木底板与红木框板**胶合成长方形匣状」；「虽然几经变迁，独弦琴**始终保留着『一弦一摇杆』的核心设计**」依报刊与辞书资料
   - **非遗与曲目**：「**2011 年 5 月 23 日被列入第三批国家级非物质文化遗产名录，项目编号 Ⅱ-154**」；代表性传承人**苏春发**（2007 年认定为国家级传承人）· 赵霞（东兴京族博物馆馆长）；「2013 年，独弦琴开始有了**考级机制，最高为十级**」；代表曲目：《**高山流水**》《**渔家四季歌**》《**拜月**》《**静静的海**》《**过桥风吹**》《**问明月**》依非遗与辞书资料
   - 「独弦琴在民族乐队中往往作为**色彩性乐器**使用；音色柔和优美，高音清晰 · 中音明亮 · 低音丰满，宜于表现悠长抒情的旋律」依辞书资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Duxianqin%20%28one-string%20zither%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -137,6 +140,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Sitar","synth":"plucked","phrase":["C4","D4","E4","G4","A4","C5"],"label":"一根弦上的滑动：C4 到 C5（借西塔琴近似）","label_en":"A slide along one string — C4 to C5 (sitar standing in)","hint":"独弦琴靠摇杆把音「滑」出来，音与音之间是连的 —— 通用音色表里没有它，这里借同属「弦上有滑音传统」的「Sitar」近似；真实独弦琴更柔、更「远」","hint_en":"Its notes are slid, not stepped — General MIDI has no duxianqin, so the sitar (another string with a sliding tradition) stands in; the real one is softer and farther away."}
 ```
 
+## 相关条目
+
+进一步对照：[[concept:pitch]]、[[concept:harmonic-series]]、[[instrument:guqin]]、[[instrument:zheng]]、[[instrument:pipa]]。
 :::
 
 ::: en
@@ -241,4 +247,8 @@ In 2011 it entered the national intangible heritage list; since 2013 it has had 
 ```audiolab
 {"type":"instrument","gm":"Sitar","synth":"plucked","phrase":["C4","D4","E4","G4","A4","C5"],"label":"一根弦上的滑动：C4 到 C5（借西塔琴近似）","label_en":"A slide along one string — C4 to C5 (sitar standing in)","hint":"独弦琴靠摇杆把音「滑」出来，音与音之间是连的 —— 通用音色表里没有它，这里借同属「弦上有滑音传统」的「Sitar」近似；真实独弦琴更柔、更「远」","hint_en":"Its notes are slid, not stepped — General MIDI has no duxianqin, so the sitar (another string with a sliding tradition) stands in; the real one is softer and farther away."}
 ```
+
+## Related entries
+
+See also: [[concept:pitch]], [[concept:harmonic-series]], [[instrument:guqin]], [[instrument:zheng]], [[instrument:pipa]].
 :::

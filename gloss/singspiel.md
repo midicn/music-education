@@ -16,8 +16,11 @@ links:
   - "[[glossary:lied]]"
 sources:
   - 德语歌唱剧的对白传统、莫扎特与贝多芬的用法，参 The New Grove Dictionary of Music and Musicians, "Singspiel"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Singspiel · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它先在维也纳、莱比锡的流动剧团里流行，莫扎特《后宫诱逃》《魔笛》把它带上大舞台；贝多芬《费德里奥》也保留对白，说明这一形式可以承载严肃主题。十九世纪德国浪漫歌剧仍延续对白传统。
 
 辨析：歌唱剧不是「德语歌剧」的统称，也不是轻歌剧；它的核心是口语对白与唱段交替。它与艺术歌曲（Lied）更不同：一个在舞台上演，一个在客厅里唱。
+
+## 相关条目
+
+进一步对照：[[glossary:opera]]、[[glossary:operetta]]、[[glossary:lied]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It first flourished with travelling troupes in Vienna and Leipzig; Mozart's Seraglio and Magic Flute carried it onto the great stage, and Beethoven's Fidelio keeps spoken dialogue, showing that the form can bear serious subjects. Nineteenth-century German romantic opera continued the dialogue tradition.
 
 **It is not a general term for "German opera"**, nor is it operetta: its core is the alternation of speech and song. It differs from the Lied as well — one belongs to the stage, the other to the parlour.
+
+## Related entries
+
+See also: [[glossary:opera]], [[glossary:operetta]], [[glossary:lied]].
 :::

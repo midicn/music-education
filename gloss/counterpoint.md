@@ -17,8 +17,11 @@ links:
   - "[[concept:fugue]]"
 sources:
   - 对位的定义、分类与species 教学法，参 The New Grove Dictionary of Music and Musicians, "Counterpoint"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Counterpoint · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

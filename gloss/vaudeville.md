@@ -16,8 +16,11 @@ links:
   - "[[glossary:musical-theatre]]"
 sources:
   - 美国杂耍剧场的院线制度与法国 vaudeville 源流，参 The New Grove Dictionary of Music and Musicians, "Vaudeville"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Vaudeville · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 基思、奥菲厄姆等院线把节目标准化，做成老少咸宜的大众娱乐，巡演演员按节目单走遍全国。法国早先的 vaudeville 是用流行曲调填词的喜剧，两者同名而不同路。
 
 辨析：它不是时事歌舞剧，revue 有一致的主题与包装；也不是卡巴莱，后者在酒馆里、观众围桌。它与音乐剧的分界很清楚：音乐剧用书串起歌舞，杂耍剧场只卖节目。
+
+## 相关条目
+
+进一步对照：[[glossary:revue]]、[[glossary:cabaret]]、[[glossary:musical-theatre]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Keith and Orpheum circuits standardised the bill as clean family entertainment, and touring performers followed the routes. The earlier French vaudeville was a comic play with songs fitted to popular tunes, a different animal under the same name.
 
 It is not revue, which has a unifying theme and production, nor cabaret, which is intimate and performed among tables. The line with musical theatre is clear: a musical uses a book to bind its songs, vaudeville simply sells the acts.
+
+## Related entries
+
+See also: [[glossary:revue]], [[glossary:cabaret]], [[glossary:musical-theatre]].
 :::

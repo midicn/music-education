@@ -30,8 +30,11 @@ sources:
   - 「中音竖笛（F 调）音域约 F4–G6」依通行配器资料
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「气流由哨嘴的固定通道导向棱边发声 —— 属边棱音，但激振方式与长笛不同」依 Hornbostel–Sachs 分类与管乐器声学
   - 「竖笛在巴洛克时期是标准独奏乐器，18 世纪后衰落，20 世纪由古乐运动与音乐教育复兴」依乐器史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Recorder · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

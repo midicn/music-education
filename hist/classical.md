@@ -26,8 +26,11 @@ sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Classical".
   - Philip G. Downs, Classical Music.
   - Richard Taruskin, The Oxford History of Western Music, vol. 2.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Classical%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -131,6 +134,10 @@ updated: 2026-12-18
 ## 中国对照
 
 清乾隆时期，中国戏曲与宫廷音乐同时繁盛。1790年四大徽班进京，徽调与汉调合流，逐渐形成京剧；昆曲仍在上层流行，琵琶、古琴与江南丝竹在民间传承。欧洲此时把交响曲写成公共体裁，中国则把戏曲声腔与板式推向成熟。
+
+## 相关条目
+
+进一步对照：[[period:baroque]]、[[period:romantic]]、[[glossary:sonata-form]]、[[instrument:clarinet]]。
 :::
 
 ::: en
@@ -234,4 +241,8 @@ In a symphony's first movement, remember the two themes of the exposition, then 
 ## China, at the same time
 
 Under the Qianlong emperor, Chinese opera and court music both flourished. In 1790 four Anhui troupes came to Beijing, where Hui and Han styles merged into what became Peking opera; kunqu remained fashionable among the elite, while pipa, qin and Jiangnan sizhu passed through local hands. Europe was making the symphony a public genre, China was bringing operatic vocal style and metre to maturity.
+
+## Related entries
+
+See also: [[period:baroque]], [[period:romantic]], [[glossary:sonata-form]], [[instrument:clarinet]].
 :::

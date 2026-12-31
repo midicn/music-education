@@ -16,8 +16,11 @@ links:
   - "[[glossary:vocal-score]]"
 sources:
   - 大总谱与缩编谱的区分，参 The New Grove Dictionary of Music and Musicians, "Score"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Full%20Score · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它与缩编谱相对：缩写总谱把织体压到两三行，声乐谱只留人声与钢琴，大总谱则保留每个声部的独立走向，配器与内声部都能查证。
 
 大总谱可以是移调谱，也可以是实际音高谱。读之前先看乐器表与谱号，别把移调乐器的记谱音直接当成实音。
+
+## 相关条目
+
+进一步对照：[[glossary:score]]、[[glossary:short-score]]、[[glossary:vocal-score]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It is defined against reductions. A short score compresses the texture onto two or three staves and a vocal score keeps only voices and piano, while a full score preserves each part's independent line, so scoring and inner voices can be checked.
 
 A full score may be transposed or in concert pitch. Read the instrumentation list and the clefs first, and do not mistake a transposing instrument's written note for its sounding pitch.
+
+## Related entries
+
+See also: [[glossary:score]], [[glossary:short-score]], [[glossary:vocal-score]].
 :::

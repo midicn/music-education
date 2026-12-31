@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「小鼓属**膜鸣**乐器；响弦使音高感消失，因此归入**无固定音高**一类」依 Hornbostel–Sachs 分类与乐器声学
   - 「鼓面直径常见 14 英寸、深度 5–8 英寸」依通行制琴规格
   - 「军乐与爵士鼓组的核心；管弦乐里承担节奏骨架」依通行配器惯例
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Snare%20Drum · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -134,6 +137,9 @@ updated: 2026-12-18
 
 下次听见歌里最脆的那一声“啪”，看鼓手有没有把棒身压到圈上——他是在给这一小节加标点。
 
+## 相关条目
+
+进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:timpani]]、[[instrument:bass-drum]]、[[instrument:drum-kit]]、[[instrument:cymbals]]。
 :::
 
 ::: en
@@ -236,4 +242,8 @@ In the seventeenth century it was standard issue in European military music, wor
 ```
 
 Next time the sharpest crack in a track goes by, watch whether the player lays the stick into the hoop — that is punctuation, added by hand.
+
+## Related entries
+
+See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:timpani]], [[instrument:bass-drum]], [[instrument:drum-kit]], [[instrument:cymbals]].
 :::

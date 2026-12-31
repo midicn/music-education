@@ -16,8 +16,11 @@ links:
   - "[[glossary:melodrama]]"
 sources:
   - 独角音乐剧的独唱者配置与勋伯格、普朗克作品，参 The New Grove Dictionary of Music and Musicians, "Monodrama"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Monodrama · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它常把心理活动外化成音乐：乐队不是伴奏，而是另一个角色、环境与记忆。结构可以是一段连续场景，也可以由几段独白拼成，但始终不离开这一个人。
 
 辨析：它不是话剧加几段配乐，也不是歌剧里的一段独唱；话剧可以完全无音乐，咏叹调仍在整部歌剧的对手戏里。与情节剧相比，独角音乐剧多数时候唱，情节剧多数时候说。
+
+## 相关条目
+
+进一步对照：[[glossary:opera]]、[[glossary:aria]]、[[glossary:melodrama]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It often turns inner life outward: the orchestra is not accompaniment but another character, a landscape and a memory. The shape may be one continuous scene or several monologues, but it never leaves the single figure.
 
 It is not a play with a few songs added, nor an aria concert: a spoken play can have no music at all, and an aria still belongs to an opera full of partners. Compared with melodrama, monodrama mostly sings where melodrama mostly speaks.
+
+## Related entries
+
+See also: [[glossary:opera]], [[glossary:aria]], [[glossary:melodrama]].
 :::

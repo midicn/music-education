@@ -28,8 +28,11 @@ sources:
  - **funk 支线：Zapp 与 Roger Troutman** —— 「Roger Troutman，funk 乐队 Zapp 的主唱，以使用 talk box 闻名——《More Bounce to the Ounce》」； **西海岸 G-funk 的 talk box 血统（T-Pain · Snoop Dogg）——funk 的「机器嗓子」与 Kraftwerk 的「机器嗓子」走的是两条路：一个用嘴，一个用电**
  - **用户谱系（乐器名人堂）** —— Joe Walsh《Rocky Mountain Way》（1973）· Jeff Beck《Blow By Blow》· Pink Floyd《Pigs》（1979）· Bon Jovi《Livin' on a Prayer》· Daft Punk（「机器人」形象常由 talk box 演出——眼见耳听都未必为实，对照 vocoder 条）· Foo Fighters（Dave Grohl）
  - **DIY 传统** —— 「Ghetto Talkbox：一种 homemade 版本，通常很粗糙」—— **效果器的民间传统：塑料管 + 喇叭 driver，谁都能攒一台（对照 eurorack 的模块民主）**
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20talk%20box · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -139,6 +142,9 @@ Kraftwerk 的机器嗓子用电，走的是声码器的滤波器组；Zapp 的 R
 
 以后再听见那种像人又不像人的嗓子，先分辨一件事：声音是从电路里出来的，还是从一张嘴里出来的。
 
+## 相关条目
+
+进一步对照：[[instrument:vocoder]]、[[instrument:electric-guitar]]、[[instrument:theremin]]、[[concept:timbre]]、[[concept:pitch]]。
 :::
 
 ::: en
@@ -241,4 +247,8 @@ Kraftwerk's machine voice ran on electricity, through a vocoder's filter banks. 
 ```
 
 When a voice that is not quite a voice comes out of a speaker, the first question is where it came from: a circuit, or a mouth.
+
+## Related entries
+
+See also: [[instrument:vocoder]], [[instrument:electric-guitar]], [[instrument:theremin]], [[concept:timbre]], [[concept:pitch]].
 :::

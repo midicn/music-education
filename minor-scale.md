@@ -25,8 +25,11 @@ instances:
 sources:
   - 自然小调的音程结构（全半全全半全全）与"大调第 3/6/7 级降低"的对应关系，属乐理通则
   - 自然小调与爱奥利亚调式同构，为通行表述
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Natural%20Minor%20Scale · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

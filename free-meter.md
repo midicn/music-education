@@ -24,8 +24,11 @@ instances:
 sources:
   - 自由节拍指无固定等分拍与重音周期的节奏组织方式；西方见于圣咏、宣叙调与弹性速度，属乐理通则
   - 「散板」为中国戏曲与器乐中的自由节拍形式，有板式而无等分律动，为通行戏曲音乐表述
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Free%20Metre%20and%20Sanban · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -142,6 +145,10 @@ updated: 2026-12-18
 - 「散板是随便弹」 → 散板有板式、有句读、有张弛规范，只是没有可数的固定拍。
 - 「自由节拍比有拍号简单」 → 更难。没有网格可以依靠，全靠演奏者对语气与结构的判断。
 - 「自由节拍是东方或古代独有的」 → 圣咏、宣叙调、rubato 都属于它。西方音乐从未离开过它。
+
+## 相关条目
+
+进一步对照：[[concept:meter]]、[[concept:metric-accent]]、[[concept:tempo]]、[[concept:phrase]]、[[cn:gongshang-jiaozhiyu|宫商角徵羽（中国用法）]]。
 :::
 
 ::: en
@@ -260,4 +267,8 @@ compressed**, while the phrase boundaries stay put.
   the performer's judgement of inflection and structure.
 - "Free metre is uniquely Eastern or ancient." Chant, recitative and rubato all belong to it; Western music
   never left it behind.
+
+## Related entries
+
+See also: [[concept:meter]], [[concept:metric-accent]], [[concept:tempo]], [[concept:phrase]], [[cn:gongshang-jiaozhiyu|宫商角徵羽（中国用法）]].
 :::

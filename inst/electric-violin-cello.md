@@ -31,8 +31,11 @@ sources:
  - https://www.yamaha.com/en/musical_instrument_guide/ · **电大提琴与现代** —— 「Pfeil 也构想了几件电弦乐器，包括一把 cello，用磁拾音」；「Stroh 把设计扩展到 viola、cello 甚至 double bass，统称 Stroviols」； **现代对照**：「Yamaha Silent Violin 与 1930 年 Makhonine 的无琴身提琴的相似」——**六十年，同一个答案被两次给出：把琴身拿掉，声音就有了自由**；MIDI 小提琴（Zeta 等）把弓速/压力变成 MIDI；五弦、六弦、七弦扩展音域—— **电提琴的尽头是「什么都行」：没有标准形制，因为琴身已经不在**
  - **对照「去身体化」谱系（auto-tune 条）** —— Auto-Tune 去掉了**歌者**的身体（音高被直接挪位），电小提琴去掉了**琴**的身体（共鸣被交给拾音器与音箱）—— **两条去身体化的路线在同一时代完成：一个让「唱」不再需要嗓子，一个让「提琴」不再需要琴身。而 talk box 条的口腔滤波提醒我们：也有反方向的——把身体接回去**
  - **用户谱系** —— Jean-Luc Ponty（fusion 小提琴）· Mahavishnu Orchestra 的 Jerry Goodman · Tom Waits · They Might Be Giants（《I Can Hear You》——在爱迪生实验室的蜡筒上录，用 Stroh 提琴）· Shakira 巡演（Una Palliser）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20electric%20violin%20and%20cello · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -161,6 +164,9 @@ Pfeil 设想过电大提琴，Stroh 把设计扩到中提琴、大提琴、低�
 | **出身** | **动机在录音棚与体育场**：蜡筒录不下泛音（100–2,500Hz 窄带）、球场听不见原声——**一件乐器的电声化，动机往往不在音乐厅** |
 | **八音注** | 八音之外——**提琴属丝，电提琴属「丝 × 电」：同一条弦，两种活法（对照 auto-tune 条的去身体化）** |
 
+## 相关条目
+
+进一步对照：[[instrument:violin]]、[[instrument:cello]]、[[instrument:electric-guitar]]、[[instrument:theremin]]、[[instrument:electronic-drums]]、[[concept:timbre]]。
 :::
 
 ::: en
@@ -280,4 +286,8 @@ Listen for what is missing rather than for resemblance: the wooden colour is gon
 | **HS class** | **electrophone chordophones** (string vibration → magnetic/piezo transduction → amplification; the body degrades from resonator to fitting) — the Stroh line is **mechanical amplification** (membrane + horn), strictly the eve of the electric era |
 | **Origin** | **the motive lay in studios and stadiums**: wax cylinders lost the overtones (a 100–2,500Hz slice), arenas couldn't hear acoustics — **an instrument's electrification is rarely motivated by the concert hall** |
 | **Bayin note** | Outside the bayin — **the violin belongs to silk, the electric violin to 「silk × electricity」: one string, two ways of living (against the auto-tune entry's de-bodiment)** |
+
+## Related entries
+
+See also: [[instrument:violin]], [[instrument:cello]], [[instrument:electric-guitar]], [[instrument:theremin]], [[instrument:electronic-drums]], [[concept:timbre]].
 :::

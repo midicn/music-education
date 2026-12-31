@@ -16,8 +16,11 @@ links:
   - "[[glossary:mid-side]]"
 sources:
   - 近同点立体声制式，参 Huber & Runstein, Modern Recording Techniques 与 Bartlett, Practical Recording Techniques
-  - "https://en.wikipedia.org/wiki/Special:Search?search=ORTF%20Stereo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它同时保留时间差与强度差，因此比 XY 宽、比大间距 A/B 更稳定，单声道折叠后仍可用。摆放时两只麦要同高、同型号，并让声源中心落在正前方；房间反射强时，近同点式仍可能拾到多余空间。
 
 常见误解是随便拉开一点就算 ORTF。17 厘米与 110 度是它的定义；改动其中一个，得到的已是另一种摆法。
+
+## 相关条目
+
+进一步对照：[[glossary:stereo-technique]]、[[glossary:xy-pair]]、[[glossary:mid-side]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It keeps both time and level differences, so it is wider than XY yet more stable than a widely spaced A/B pair, and it still folds to mono usefully. Mount the pair at equal height with matched models, centred on the source. In a reflective room even a near-coincident pair may take in too much space.
 
 The usual mistake is calling any slightly separated pair ORTF. The 17 cm spacing and 110-degree angle define it; change one and you have a different setup.
+
+## Related entries
+
+See also: [[glossary:stereo-technique]], [[glossary:xy-pair]], [[glossary:mid-side]].
 :::

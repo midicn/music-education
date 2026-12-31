@@ -25,8 +25,11 @@ sources:
   - 协奏曲的"独奏—乐队"对话机制、双呈示部与华彩段（常位于终止四六和弦上）为音乐史与曲式学通行记载
   - 华彩段由即兴演变为写定，为通行演奏实践史表述
   - Kostka, Tonal Harmony — 曲式相关章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Concerto%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

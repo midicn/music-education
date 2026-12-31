@@ -26,8 +26,11 @@ sources:
   - 《聂耳全集》，人民音乐出版社。
   - 汪毓和《中国近现代音乐史》，人民音乐出版社。
   - 关于中华人民共和国国歌《义勇军进行曲》的官方史料与国歌法资料。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Nie%20Er · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -60,6 +63,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《聂耳》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:anthem]]、[[glossary:march]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（giantmidi-003222、chinafolk-008987、giantmidi-009641、chinafolk-002045）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+《聂耳》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
+
+先用一句话定位本页：用进行曲与群众歌曲写下时代的声音，《义勇军进行曲》的作者。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+历史背景不是装饰。[[period:modern|现代]]的坐标是：1900–1945：调性被拆开，节奏与形式重新发明。读《聂耳》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+要把《聂耳》里的器乐色彩听具体，可以对照[[instrument:voice|人声]]：肺提供气流，声带产生有声音源，声道塑造元音与音色。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
+
+[[glossary:anthem|赞美歌]]给出了一条听辨线索——英国圣公会的英文经文歌，分全唱与交替唱。把它当作尺子量《聂耳》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+容易混淆的地方在[[glossary:march|进行曲]]：配合行进步伐的功能性体裁，重音清楚、乐句方整。读《聂耳》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+条目列出的 4 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+读《聂耳》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -93,5 +116,23 @@ His work joined individual composition to collective singing and defined the bas
 
 For Nie Er, its time coordinate is [[period:modern]]; further reading centres on [[glossary:anthem]], [[glossary:march]]; timbre references include [[instrument:voice]]. The 4 catalogue references (giantmidi-003222, chinafolk-008987, giantmidi-009641, chinafolk-002045) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Nie Er can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: Composer of marches and mass songs, author of the March of the Volunteers. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:modern|Modern]] — 1900–1945: tonality was taken apart, and rhythm and form were reinvented. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+To hear the instrumental colour of Nie Er concretely, compare [[instrument:voice|The human voice]]: Airflow powers vocal-fold vibration, while the vocal tract shapes vowels and timbre. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+At the level of terms, keep [[glossary:anthem|Anthem]] distinct: The Anglican English motet, in full and verse forms. Find one concrete occurrence in Nie Er, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+[[glossary:march|March]] gives a listening cue: A functional genre shaped by the pace of walking, with clear accents and square phrases. Use it as a ruler on Nie Er: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+The 4 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to Nie Er, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

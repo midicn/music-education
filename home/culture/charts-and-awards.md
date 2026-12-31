@@ -21,8 +21,11 @@ instances:
 sources:
   - 只讲榜单与奖项的「机制」不公布具体名次数据；机制描述来自公开资料与通行做法
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Charts%20and%20Awards%20%E2%80%94%20How%20Rankings%20Are%20Counted · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

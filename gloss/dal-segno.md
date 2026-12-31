@@ -16,8 +16,11 @@ links:
   - "[[glossary:coda]]"
 sources:
   - dal segno 及其 al fine / al coda 变体，参 The New Grove Dictionary of Music and Musicians, "Da capo"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Dal%20Segno · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它与 D.C. 的差别只在起点：D.C. 回开头，D.S. 回记号。记号的位置决定结构——若 Segno 标在第二主题之后，D.S. 就把呈示部后半段再奏一次，而不是整段返始。写谱时 Segno 与 D.S. 必须成对出现，否则演奏者找不到归路。
 
 常见误解：把 D.S. 当成反复记号。反复记号是即时的局部循环，D.S. 则要先走到段末才启动。
+
+## 相关条目
+
+进一步对照：[[glossary:da-capo]]、[[glossary:segno]]、[[glossary:coda]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 The only difference from D.C. is the starting point: D.C. goes to the beginning, D.S. to the sign. Where the sign sits decides the structure — placed after the second subject, it repeats only the latter half of the exposition. Segno and D.S. must appear as a pair, or there is no way back.
 
 A common mistake is to treat D.S. as a repeat sign. A repeat sign loops on the spot; D.S. starts only at the section's end.
+
+## Related entries
+
+See also: [[glossary:da-capo]], [[glossary:segno]], [[glossary:coda]].
 :::

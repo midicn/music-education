@@ -30,8 +30,11 @@ sources:
   - 「音域约 G3–G5，视形制而不同」依通行乐器资料
   - 「只要轮子在转，弦就没有不响的时刻 → 没有真正的休止与断音」依乐器结构与演奏通识
   - 「中世纪与文艺复兴时期常见于舞曲与宗教场合；近代在法国中部等地的民间音乐中延续，20 世纪被民谣复兴运动重新带红」依乐器史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Hurdy-Gurdy · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -16,8 +16,11 @@ links:
   - "[[glossary:chromatic-mediant]]"
 sources:
   - 借用和弦与调式交替的关系，参 The New Grove Dictionary of Music and Musicians, "Modal mixture"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Borrowed%20Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 调式交替讲的是过程，借用和弦指的是结果。它和副属不同，副属指向另一个临时主音，借用仍围绕原主音；它也不要求解决，常作为色彩和弦停留或接下属。
 
 分析时先确认主音没有移动，再看和弦的级数是否来自同主音调式。若新和弦之后出现新调的属与终止，中心已经搬家，那就不是借用，而是转调。
+
+## 相关条目
+
+进一步对照：[[glossary:parallel-keys]]、[[glossary:secondary-dominant]]、[[glossary:chromatic-mediant]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ A borrowed chord comes from the parallel mode on the same tonic. In a major key 
 Mixture names the process; borrowed chord names the result. It differs from a secondary dominant, which points to another temporary tonic, whereas a borrowing still circles the original tonic. It need not resolve and often stays as colour or leads to the subdominant.
 
 To analyse one, first confirm that the tonic has not moved, then ask whether the chord's degree comes from the parallel mode. If a new dominant and cadence follow, the centre has moved and the event is a modulation, not a borrowing.
+
+## Related entries
+
+See also: [[glossary:parallel-keys]], [[glossary:secondary-dominant]], [[glossary:chromatic-mediant]].
 :::

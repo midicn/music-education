@@ -16,8 +16,11 @@ links:
   - "[[glossary:added-tone]]"
 sources:
   - 九和弦的构成与常见类型，参 The New Grove Dictionary of Music and Musicians, "Chord"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ninth%20Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 九音常被当作色彩音，实际弹奏会省掉五音，甚至把根音交给低音乐器；但七音通常保留，否则它就成了加音和弦。降九音会带来更尖锐的紧张感，常解决到主和弦或继续半音下行。
 
 九和弦不是「三和弦加九音」的同义词。后者是加音和弦，没有七音；九和弦的七音仍在，功能上属于七和弦的延伸。
+
+## 相关条目
+
+进一步对照：[[glossary:seventh-chord]]、[[glossary:extended-chord]]、[[glossary:added-tone]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ A ninth chord adds one more third above a seventh chord, making five notes: root
 The ninth is usually heard as colour. Performers often drop the fifth, or hand the root to the bass, but they normally keep the seventh; without it the chord becomes an added-tone chord. A flat ninth sharpens the tension and often resolves to the tonic or slides down chromatically.
 
 A ninth chord is not simply a triad plus a ninth. That description fits an added-tone chord, which has no seventh; the ninth chord keeps its seventh and belongs to the extended seventh-chord family.
+
+## Related entries
+
+See also: [[glossary:seventh-chord]], [[glossary:extended-chord]], [[glossary:added-tone]].
 :::

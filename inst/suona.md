@@ -36,8 +36,11 @@ sources:
   - 「《百鸟朝凤》流传于山东 · 安徽 · 河南 · 河北一带，充分发挥了唢呐模仿鸟鸣的能力」依通行资料
   - 「2006 年唢呐艺术被列入第一批国家级非物质文化遗产名录」依通行资料
   - 「唢呐按材料属**木**（木制管身）；但它是**后来传入**的乐器，不在周代八音的原生体系之内」—— 本页说明
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Suona · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

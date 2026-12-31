@@ -29,8 +29,11 @@ sources:
   - 「十二孔陶笛（中音 C 调）音域约 A4–F6」依通行乐器资料；不同型号差异较大
   - 「19 世纪意大利由 Donati 等人改良定型为现代陶笛；同类闭腔乐器在世界多地古已有之」依乐器史
   - ⚠️ 库内没有标题可确认为陶笛的曲目 —— 本条给出的是**同为哨嘴驱动的竖笛**曲目作音色参照，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ocarina · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

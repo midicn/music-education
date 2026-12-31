@@ -17,18 +17,29 @@ links:
   - "[[glossary:tremolo]]"
 sources:
   - sul ponticello 的弓位与音色，参 The New Grove Dictionary of Music and Musicians, "Sul ponticello"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sul%20ponticello · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
 **靠琴桥奏（sul ponticello）** 是把弓移到**非常靠近琴桥**的位置拉奏。弓在琴桥附近擦弦，基音减弱、高次谐波被强调，声音因此变薄、变亮，带金属感甚至「沙沙」的噪声；作曲家常把它与 tremolo 结合，制造紧张或怪异的氛围。
 
 它改变的是**音色的频谱**，不是音量。**常见误解是把 sul ponticello 当成弱音器或「小声奏法」**：它完全可以拉得很响、很刺耳；真正决定它的是弓的接触点，而不是加在琴上的装置。靠近琴桥时弓压不宜过大，否则容易出杂音。
+
+## 相关条目
+
+进一步对照：[[glossary:sul-tasto]]、[[glossary:col-legno]]、[[glossary:tremolo]]。
 :::
 
 ::: en
 **Sul ponticello** means bowing **very close to the bridge**. There the bow excites the string at a point that favours higher harmonics: the fundamental weakens and the upper partials come forward, so the sound thins, brightens and takes on a metallic, even gritty, edge; composers often combine it with tremolo for tension or the uncanny.
 
 What changes is the **spectrum**, not the volume. **The usual mistake is to hear sul ponticello as a mute or a "quiet effect"**: it can be loud and piercing; the contact point, not a device on the instrument, is what makes the colour. Near the bridge the bow pressure should not be too heavy, or the sound turns scratchy.
+
+## Related entries
+
+See also: [[glossary:sul-tasto]], [[glossary:col-legno]], [[glossary:tremolo]].
 :::

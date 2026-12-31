@@ -22,8 +22,11 @@ instances:
 sources:
   - Grove Music Online, entry "ASCAP"（Oxford University Press），用于核对其 1914 年成立与许可模式
   - Russell Sanjek, American Popular Music and Its Business, Vol. 3（Oxford University Press, 1988），用于核对早期许可与广播冲突
-  - "https://en.wikipedia.org/wiki/Special:Search?search=ASCAP%20and%20Performing%20Rights · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -54,6 +57,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《表演权组织的诞生》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:music-copyright]]、[[glossary:royalty]]、[[glossary:licensing]]展开。条目附带的 3 条曲库参照（giantmidi-004937、giantmidi-004934、giantmidi-004932）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《表演权组织的诞生》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：1914 年，词曲作者第一次靠公开表演持续收取版税。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+把《表演权组织的诞生》放回[[period:modern|现代]]：1900–1945：调性被拆开，节奏与形式重新发明。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+[[glossary:music-copyright|版权]]给出了一条听辨线索——作品与录音各有一层权利，别把两者混为一谈。把它当作尺子量《表演权组织的诞生》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+[[glossary:royalty|版税]]给出了一条听辨线索——按使用或销售付的钱，不是固定工资。把它当作尺子量《表演权组织的诞生》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+容易混淆的地方在[[glossary:licensing|许可]]：权利人给出的使用许可，不等于转让版权。读《表演权组织的诞生》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“Grove Music Online, entry "ASCAP"（Oxford University Press），用于核对其 1914 年成立与许可模式”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+回看《表演权组织的诞生》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -85,5 +108,23 @@ The thread belongs to [[period:modern]]; see [[glossary:music-copyright]], [[glo
 
 For ASCAP and Performing Rights, its time coordinate is [[period:modern]]; further reading centres on [[glossary:music-copyright]], [[glossary:royalty]], [[glossary:licensing]]. The 3 catalogue references (giantmidi-004937, giantmidi-004934, giantmidi-004932) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+ASCAP and Performing Rights can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: In 1914 songwriters gained a society that collected fees for public performances. Every reference below serves that sentence rather than opening a different topic.
+
+Put ASCAP and Performing Rights back into [[period:modern|Modern]]: 1900–1945: tonality was taken apart, and rhythm and form were reinvented. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
+
+At the level of terms, keep [[glossary:music-copyright|Copyright]] distinct: A composition and a recording carry separate rights — do not merge them. Find one concrete occurrence in ASCAP and Performing Rights, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+The easy confusion lies in [[glossary:royalty|Royalty]]: Payment per use or sale — not a salary. While reading ASCAP and Performing Rights, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+[[glossary:licensing|License]] gives a listening cue: Permission from a rights holder — not a transfer of copyright. Use it as a ruler on ASCAP and Performing Rights: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+When reading ASCAP and Performing Rights, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

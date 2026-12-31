@@ -16,8 +16,11 @@ links:
   - "[[glossary:phase-check]]"
 sources:
   - 短延迟叠加与梳状滤波，参 Everest & Pohlmann, Master Handbook of Acoustics 与 Huber & Runstein, Modern Recording Techniques
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Comb%20Filtering · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它常来自两支麦克风拾到同一声源、桌面或调音台的早期反射，以及极短的延迟效果。听感是空洞、发薄或某些音高特别突出，且随听音位置移动而变化。处理办法是调整距离与时间对齐、减少重复拾音，或改变反射面。
 
 常见误解是以为均衡器能修好梳状滤波。固定位置的谷可以硬提，但换一个听音点峰谷就移位；先解决时间与路径，再考虑均衡。
+
+## 相关条目
+
+进一步对照：[[glossary:phase]]、[[glossary:room-mode]]、[[glossary:phase-check]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It commonly comes from two microphones hearing one source, early reflections off a desk or console, and very short delay effects. The result sounds hollow, thin or oddly coloured, and it shifts as the listener moves. Remedies include changing distance and time alignment, reducing duplicate pickup, or treating the reflecting surface.
 
 The usual mistake is expecting an equaliser to repair it. A fixed notch can be filled, but move the listening point and the pattern moves; fix timing and paths first, then consider EQ.
+
+## Related entries
+
+See also: [[glossary:phase]], [[glossary:room-mode]], [[glossary:phase-check]].
 :::

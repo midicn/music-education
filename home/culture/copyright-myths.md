@@ -20,8 +20,11 @@ instances:
 sources:
   - 逐条误区的通识回应，汇总自版权系列条目；不构成法律意见（各条细节见对应链接）
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Copyright%20Myths%20%E2%80%94%20Ten%20Claims%2C%20Ten%20Replies · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

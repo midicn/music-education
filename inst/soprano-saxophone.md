@@ -30,8 +30,11 @@ sources:
   - 「音域记谱 B♭3–F♯6（实音 A♭3–E6）」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「高音萨克斯的记谱偏移与降 B 调单簧管完全相同，但管形不同（圆锥 vs 圆柱）」依通行配器与声学资料
   - ⚠️ 库内没有标题可确认为高音萨克斯的曲目 —— 本条给出的是**同族其他支**的曲目作音色对照，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Soprano%20Saxophone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

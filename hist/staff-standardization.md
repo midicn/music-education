@@ -22,8 +22,11 @@ instances:
 sources:
   - Grove Music Online, entry "Staff".
   - Kate van Orden, Music, Authorship, and the Book in the First Century of Print (University of California Press).
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Standardizing%20the%20Five-Line%20Staff · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -54,6 +57,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《五线谱的定型》时间坐标落在[[period:medieval]]、[[period:renaissance]]；延伸对照围绕[[glossary:clef]]、[[glossary:score]]展开。条目附带的 3 条曲库参照（mutopia-001669、pdmx-001862、giantmidi-005077）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《五线谱的定型》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：从圭多的四线到印刷谱表，五线谱把音高与节奏固定成可复制的坐标。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+时间坐标先摆正：[[period:medieval|中世纪音乐]]——从圣咏到复调，教堂、记谱与最早的作曲家如何塑造西方音乐的起点。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
+
+把《五线谱的定型》放回[[period:renaissance|文艺复兴音乐]]：声部平等、模仿与印刷术，如何让音乐从教堂走向宫廷与市镇。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+容易混淆的地方在[[glossary:clef|谱号]]：五线谱开头的符号，决定线与间代表哪个音。读《五线谱的定型》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+容易混淆的地方在[[glossary:score|总谱]]：把各声部按小节纵向对齐的完整乐谱。读《五线谱的定型》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“Grove Music Online, entry "Staff"”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+读《五线谱的定型》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -85,5 +108,23 @@ This turn spans [[period:medieval]] and [[period:renaissance]]; see [[glossary:c
 
 For Standardizing the Five-Line Staff, its time coordinate is [[period:medieval]], [[period:renaissance]]; further reading centres on [[glossary:clef]], [[glossary:score]]. The 3 catalogue references (mutopia-001669, pdmx-001862, giantmidi-005077) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+After reading the overview of Standardizing the Five-Line Staff, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
+
+One sentence fixes the subject: From Guido's four lines to printed scores, the five-line staff fixed pitch and rhythm into a copyable grid. Every reference below serves that sentence rather than opening a different topic.
+
+Put Standardizing the Five-Line Staff back into [[period:medieval|Medieval Music]]: From plainchant to polyphony, the church, notation and the first named composers shaped Western music's beginnings. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
+
+Put Standardizing the Five-Line Staff back into [[period:renaissance|Renaissance Music]]: Equal voices, imitation and music printing carried music from church to court and town. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
+
+The easy confusion lies in [[glossary:clef|Clef]]: The sign at the start of a staff that fixes which pitch each line and space means. While reading Standardizing the Five-Line Staff, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+The easy confusion lies in [[glossary:score|Score]]: A complete score that aligns every part bar by bar, one staff system under another. While reading Standardizing the Five-Line Staff, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+When reading Standardizing the Five-Line Staff, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

@@ -35,8 +35,11 @@ sources:
   - 「由于板胡的音色个性太强，不易与二胡系列的拉弦乐器融和，故在乐队中板胡一般只作为特殊乐器声部使用，**没有编入常规编制之中**」依通行资料
   - 「秦腔原先以二股弦为主奏，两者皆为桐木板面，差异在琴弦材质（皮弦 vs 丝弦）；板胡因音色更宜表现而取代二股弦成为文场领衔」依戏曲资料
   - 「板胡属于八音中的**丝**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Banhu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -151,6 +154,9 @@ updated: 2026-12-18
 | **所属族** | 中国 · 拉弦（胡琴族 · 戏曲主奏支系） |
 | **八音** | **丝** —— 传统以蚕丝为弦（今用钢丝弦，归属沿用传统说法） |
 
+## 相关条目
+
+进一步对照：[[concept:timbre]]、[[concept:register]]、[[concept:articulation]]、[[instrument:erhu]]、[[instrument:jinghu]]、[[instrument:sanxian]]、[[instrument:ruan]]、[[instrument:guqin]]、[[instrument:pipa]]。
 :::
 
 ::: en
@@ -264,4 +270,8 @@ An instrument built by a way of singing is not common. The singing came first; t
 | **Sub-type** | **thin paulownia board glued to the body's front** · coconut-shell body · no sound windows · two strings · a **yama** (waist nut) instead of the qianjin · thick, long bow |
 | **Family** | Chinese · bowed (huqin family, operatic-lead branch) |
 | **Bayin** | **silk (丝)** — silk strings traditionally (steel today; the name is retained) |
+
+## Related entries
+
+See also: [[concept:timbre]], [[concept:register]], [[concept:articulation]], [[instrument:erhu]], [[instrument:jinghu]], [[instrument:sanxian]], [[instrument:ruan]], [[instrument:guqin]], [[instrument:pipa]].
 :::

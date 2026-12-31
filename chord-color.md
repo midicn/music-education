@@ -24,8 +24,11 @@ instances:
 sources:
   - 和弦色彩受音区、排列、重复音与乐器音色共同影响，属和声学与配器学通则
   - 低音区密集排列造成浑浊、高音区密集排列造成明亮，为配器通行表述
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Chord%20Colour · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

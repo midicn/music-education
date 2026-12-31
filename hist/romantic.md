@@ -26,8 +26,11 @@ sources:
   - Taruskin, Music in the Nineteenth Century（Oxford, 2010），用于核对年代、体裁与社会背景
   - Grove Music Online 的 Romanticism 与相关作曲家条目，用于交叉核对史实
   - midi-lib v1.23 catalog 的时期、乐器与许可字段，用于实例与选曲核验
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Romantic · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

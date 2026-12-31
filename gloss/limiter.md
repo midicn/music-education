@@ -20,6 +20,10 @@ sources:
   - https://www.fabfilter.com/help/pro-l/using/truepeaklimiting
   - https://www.fabfilter.com/help/pro-l/using/advancedsettings
 updated: 2026-11-03
+reviewed_on: 2026-11-03
+next_review: 2027-05-02
+freshness: current
+source_level: B
 ---
 
 ::: zh

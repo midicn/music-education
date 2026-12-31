@@ -21,8 +21,11 @@ instances:
 sources:
   - Grove Music Online, entry "Tablature"（Oxford University Press），用于核对起源与各国体系
   - Howard Mayer Brown, Instrumental Music Printed before 1600（Harvard University Press, 1965），用于核对佩特鲁奇 1507 年印本
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Rise%20of%20Lute%20Tablature · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -53,6 +56,24 @@ updated: 2026-12-18
 ## 延伸核对
 
 《琉特琴指法谱的兴起》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:tablature]]展开；音色参照可对照[[instrument:lute]]。条目附带的 3 条曲库参照（giantmidi-006717、giantmidi-009128、giantmidi-006047）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+《琉特琴指法谱的兴起》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
+
+先用一句话定位本页：十六世纪，指法谱让琉特琴手不学五线谱也能读复调。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+把《琉特琴指法谱的兴起》放回[[period:renaissance|文艺复兴音乐]]：声部平等、模仿与印刷术，如何让音乐从教堂走向宫廷与市镇。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+容易混淆的地方在[[glossary:tablature|指法谱]]：用弦线与数字记录按弦位置，而不是音高。读《琉特琴指法谱的兴起》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+要把《琉特琴指法谱的兴起》里的器乐色彩听具体，可以对照[[instrument:lute|鲁特琴]]：梨形琴体、折角背板、多组复弦，文艺复兴与巴洛克的独奏主力。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
+
+条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“Grove Music Online, entry "Tablature"（Oxford University Press），用于核对起源与各国体系”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+读《琉特琴指法谱的兴起》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -84,5 +105,21 @@ This turn belongs to [[period:renaissance]]; see [[glossary:tablature]] and the 
 
 For The Rise of Lute Tablature, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:tablature]]; timbre references include [[instrument:lute]]. The 3 catalogue references (giantmidi-006717, giantmidi-009128, giantmidi-006047) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+The Rise of Lute Tablature can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: In the sixteenth century, tablature let lutenists read polyphony without staff notation. Every reference below serves that sentence rather than opening a different topic.
+
+Historical context is not decoration. The coordinate for [[period:renaissance|Renaissance Music]] is: Equal voices, imitation and music printing carried music from church to court and town. Read it beside the dates and places in The Rise of Lute Tablature; the timeline separates conditions already present at the time from influences that formed only later.
+
+The easy confusion lies in [[glossary:tablature|Tablature]]: Lines and numbers show where the fingers go, not which pitch sounds. While reading The Rise of Lute Tablature, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+[[instrument:lute|Lute]] supplies a checkable point of timbre: Pear-shaped with a ribbed back and several doubled courses — the solo instrument of the Renaissance and Baroque. Take that description into The Rise of Lute Tablature and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+When reading The Rise of Lute Tablature, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

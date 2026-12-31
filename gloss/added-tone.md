@@ -16,8 +16,11 @@ links:
   - "[[glossary:suspension]]"
 sources:
   - 加音和弦与七和弦的区别，参 The New Grove Dictionary of Music and Musicians, "Chord"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Added-Tone%20Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 加音与挂留不同：挂留音暂时替换和弦音，解决时再回到原音；加音与三音并存，不承担解决义务。它也不同于九和弦，后者默认包含七音；Cadd9 与 C9 只差一个七音，紧张度却不同。
 
 加音和弦常见于流行、摇滚与民谣，常作主和弦或循环中的色彩变化。它适合停留；若要推动进行，仍得依靠低音或后续和弦。
+
+## 相关条目
+
+进一步对照：[[glossary:chord]]、[[glossary:ninth-chord]]、[[glossary:suspension]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ An added-tone chord places a note directly on a triad without stacking it throug
 An added tone is not a suspension. A suspension displaces a chord tone and resolves back to it; an added tone coexists with the third and owes no resolution. Nor is it a ninth chord, which normally includes a seventh. Cadd9 and C9 differ by that one note, yet their tension differs.
 
 Added-tone chords are common in pop, rock and folk, often as the tonic or as colour inside a loop. They are made to stay; if the progression must move, the bass or the next chord has to do the work.
+
+## Related entries
+
+See also: [[glossary:chord]], [[glossary:ninth-chord]], [[glossary:suspension]].
 :::

@@ -31,8 +31,11 @@ sources:
  - **CHER 1998 与 Auto-Tune 的滥用** —— 「**重度应用把人声锁到最近的半音太快，把歌手的音高规训到不自然的机器完美——常被误认为声码器效果，合成的 Auto-Tune 摆音由 Cher 的 1998 年金曲 Believe 推广，此后被 Kanye West · T-Pain · Will.i.am 使用（可以说过度使用）**」—— **对照 TB-303（缺陷成签名）：**「**Auto-Tune 的「过度修正」也是缺陷成签名——但它是「软件缺陷」而非「硬件缺陷」**
  - **Daft Punk** —— 「**Daft Punk 用声码器人格化他们的『唱歌机器人』形象，在音乐上融合人声与合成器——不过法国组合常用 talkbox——经管子说话的物理盒子来创造类声码器效果**」—— **连「机器人形象」本身都可以是 talkbox 演的：眼见耳听都未必为实**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「声码器属**电鸣**系统的效果端（**不独立发声——寄生在音源上**）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20vocoder · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -125,6 +128,9 @@ updated: 2026-12-18
 
 三条路的分别很清楚。声码器搬的是频谱，两个输入造一个新声音；修音软件只做一件事，把跑调的音拽回最近的半音；talkbox 的滤波发生在演奏者口腔里，是身体在替电路干活。九十年代那种阶梯式电音被记在声码器账上，其实是第二种。
 
+## 相关条目
+
+进一步对照：[[instrument:theremin]]、[[instrument:hammond-organ]]、[[instrument:midi-controller]]、[[concept:timbre]]、[[concept:pitch]]。
 :::
 
 ::: en
@@ -216,4 +222,8 @@ Music arrived later and went further. In the late sixties Moog and Carlos wired 
 ```
 
 The three are distinct. The vocoder moves a spectrum: two inputs, one new sound. Pitch correction drags a stray note to the nearest semitone. The talkbox filters inside the mouth, the body doing the circuit's work. The stepped sound of the nineties, usually credited to it, belongs to the second.
+
+## Related entries
+
+See also: [[instrument:theremin]], [[instrument:hammond-organ]], [[instrument:midi-controller]], [[concept:timbre]], [[concept:pitch]].
 :::

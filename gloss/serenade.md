@@ -16,8 +16,11 @@ links:
   - "[[glossary:string-quartet]]"
 sources:
   - 小夜曲的声乐与器乐两条传统，参 The New Grove Dictionary of Music and Musicians, "Serenade"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Serenade · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 作为声乐，小夜曲是向爱人唱的情歌，舒伯特《小夜曲》是典型；作为器乐，它近似嬉游曲与组曲，乐章轻快，供户外或社交场合使用。十九世纪以后，小夜曲进入音乐厅，弦乐小夜曲成为常见编制。
 
 **同名之下有两种传统**：窗下的情歌，与厅堂里的组曲。听的时候先看编制与乐章数：单首短歌多半是前者，四五个乐章的多半是后者。
+
+## 相关条目
+
+进一步对照：[[glossary:divertimento]]、[[glossary:nocturne]]、[[glossary:string-quartet]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 As vocal music, a serenade is a love song addressed to another person, Schubert's being the model. As instrumental music it stands close to the divertimento and suite, with light movements for outdoor or social use. After 1800 the serenade entered the concert hall, the string serenade becoming a standard form.
 
 **Two traditions share the name**: the song beneath the window and the suite in the hall. Look first at the forces and the number of movements: a single short song usually belongs to the first, four or five movements to the second.
+
+## Related entries
+
+See also: [[glossary:divertimento]], [[glossary:nocturne]], [[glossary:string-quartet]].
 :::

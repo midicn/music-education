@@ -16,8 +16,11 @@ links:
   - "[[glossary:symphony]]"
 sources:
   - 嬉游曲的宫廷社交功能与莫扎特作品，参 The New Grove Dictionary of Music and Musicians, "Divertimento"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Divertimento · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它和交响曲共享乐章结构，但气质更轻：不追求戏剧冲突，而追求场合里的愉悦。海顿、莫扎特的一些四重奏与嬉游曲界限模糊，说明这类轻音乐在当时并未与严肃音乐分家。
 
 听嬉游曲，先注意**编制与场合**：是弦乐四重奏式的室内乐，还是加管乐、加打击乐的露天合奏。**别用听交响曲的期待去听它——它的目标是把一段时间陪得舒服。**
+
+## 相关条目
+
+进一步对照：[[glossary:serenade]]、[[glossary:string-quartet]]、[[glossary:symphony]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It shares the movement plan of a symphony but carries a lighter tone: it seeks pleasure for an occasion rather than dramatic conflict. The blurred line between some Haydn and Mozart quartets and divertimenti shows that light and serious music had not yet separated.
 
 Listen first for **forces and occasion**: chamber music for a string quartet, or an outdoor ensemble with winds and percussion. **Do not bring the expectations of a symphony — the aim is to keep a stretch of time pleasant.**
+
+## Related entries
+
+See also: [[glossary:serenade]], [[glossary:string-quartet]], [[glossary:symphony]].
 :::

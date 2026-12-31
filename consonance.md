@@ -28,6 +28,10 @@ sources:
   - 协和分层次（完全协和 / 不完全协和 / 不协和）及与泛音重合度的对应关系，属音乐声学与和声学通则
   - 协和判断随时代与语境变化（如三度从不协和转为协和），为音乐史通行记载
 updated: 2026-11-02
+reviewed_on: 2026-11-02
+next_review: 2027-05-01
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -34,8 +34,11 @@ sources:
  - **Novachord（1939 · 第一台商业化复音合成器）** —— 「Hammond 出品：**163 只真空管**、divide-down 振荡器链，**72 键全部同时发声**；每键九个可选真空管电路塑形波形 + 颤音系统；**空灵的弦乐般音色**」；「**1942 年因战时限制停产，只造了约 1000 台**」—— **Hammond 家族在音轮风琴之外，还悄悄造了第一台复音合成器**
  - **三次实验的「失败」各不相同** —— **Telharmonium**：**太大了**（物理失败——技术对了，时代没跟上）· **Trautonium**：**太特殊了**（市场失败——音色奇、乐器难、只有 Sala 会玩）· **Rhythmicon**：**太早了**（需求失败——那时没人需要节奏机）→ **而它们留下的零件**：音轮（→ Hammond）· 拉带（→ 特雷门/马特诺/Ondes 丝带）· 节奏机（→ drum machine）—— **失败的巨人没有白倒，每一具骨架都被后来者拆去用了**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Telharmonium 属**电机械**（音轮发电）；Trautonium 属**电鸣**（电子振荡 + 亚谐波）；Rhythmicon 属**电鸣**」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Early%20electro-acoustic%20experiments · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -138,6 +141,9 @@ updated: 2026-12-18
 | **一句话** | **失败的巨人没有白倒——每一具骨架都被后来者拆去用了** |
 | **八音对照** | 八音之外——**十九世纪末的电力时代** |
 
+## 相关条目
+
+进一步对照：[[instrument:theremin]]、[[instrument:hammond-organ]]、[[instrument:electric-guitar]]、[[instrument:ondes-martenot]]、[[concept:harmonic-series]]、[[concept:register]]。
 :::
 
 ::: en
@@ -239,4 +245,8 @@ Three failures, three kinds: too big, too special, too early. The tonewheels wen
 | **Scope** | **a pre-history roundup**: the three great experiments before the theremin（1920）and the Martenot（1928）— **all three failed, or nearly failed** |
 | **In one line** | **the failed giants did not fall in vain — every skeleton was cannibalised by what came after** |
 | **Bayin note** | Outside the bayin — born in the age of electricity's first century |
+
+## Related entries
+
+See also: [[instrument:theremin]], [[instrument:hammond-organ]], [[instrument:electric-guitar]], [[instrument:ondes-martenot]], [[concept:harmonic-series]], [[concept:register]].
 :::

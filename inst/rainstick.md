@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「雨棍属**体鸣**的无音高乐器」依 Hornbostel–Sachs 分类
   - https://www.acs.psu.edu/drussell/Demos.html · 「声音由颗粒沿螺旋逐级落下产生 —— 因此倾斜速度决定声音的密度与延续时间」依乐器声学
   - 「传统形制见于南美（智利、秘鲁一带），与求雨仪式有关；20 世纪后期成为世界性的氛围乐器」依乐器史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Rainstick · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

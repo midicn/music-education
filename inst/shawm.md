@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「肖姆管属**气鸣**乐器，双簧驱动，圆锥管」依 Hornbostel–Sachs 分类 —— 与双簧管同族
   - 「音域约 C4–D6，视形制而定」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「管径较粗、哨片较大，故音量远大于现代双簧管，是户外与仪典场合的常用乐器」依乐器史与声学通识
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Shawm · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

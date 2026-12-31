@@ -17,8 +17,11 @@ links:
   - "[[glossary:theme-variations]]"
 sources:
   - 曲牌作为曲调模板与曲牌体/板腔体的区别，参 The New Grove Dictionary of Music and Musicians, "China" 与《中国音乐词典》相关条目
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Qupai · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

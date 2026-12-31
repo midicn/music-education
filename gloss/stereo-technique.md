@@ -16,8 +16,11 @@ links:
   - "[[glossary:mid-side]]"
 sources:
   - 立体声拾音制式，参 Huber & Runstein, Modern Recording Techniques 与 Bartlett, Practical Recording Techniques
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Stereo%20Technique · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 同点式如 XY 与 M/S 几乎没有时间差，单声道兼容好、声像稳定；间隔式如 A/B 时间差明显，宽度大但中间可能发空。ORTF 介于两者之间。选择要看声源规模、房间反射与最终载体，还要留一条单声道检查。
 
 常见误解是以为麦克风越多立体感越强。多支麦克风会带来相位叠加与梳状滤波，先想清楚要时间差还是电平差，再决定摆法。
+
+## 相关条目
+
+进一步对照：[[glossary:xy-pair]]、[[glossary:ortf]]、[[glossary:mid-side]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Coincident pairs such as XY and mid-side have almost no time difference, giving stable images and good mono compatibility. Spaced pairs such as A/B rely on time difference, offering width but sometimes a hollow centre. ORTF sits between them. Choose by ensemble size, room reflection and final format, and keep a mono check.
 
 The usual mistake is assuming more microphones create more space. Extra mics bring phase summing and comb filtering; decide whether you want time or level differences before placing them.
+
+## Related entries
+
+See also: [[glossary:xy-pair]], [[glossary:ortf]], [[glossary:mid-side]].
 :::

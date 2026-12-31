@@ -17,8 +17,11 @@ links:
   - "[[glossary:cantata]]"
 sources:
   - 艺术歌曲的体裁定义与舒伯特以来的传统，参 The New Grove Dictionary of Music and Musicians, "Lied"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Lied · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

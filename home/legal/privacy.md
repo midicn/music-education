@@ -15,6 +15,10 @@ updated: 2026-12-31
 sources:
   - "https://support.google.com/adsense/answer/13554020"
   - "https://policies.google.com/technologies/partner-sites"
+reviewed_on: 2026-12-31
+next_review: 2027-06-29
+freshness: current
+source_level: B
 ---
 
 ::: zh

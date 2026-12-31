@@ -22,8 +22,11 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Sheng%20Tradition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -56,6 +59,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《笙传统》延伸对照围绕[[glossary:yayue]]、[[glossary:qupai]]展开；音色参照可对照[[instrument:sheng]]、[[instrument:suona]]。条目附带的 3 条曲库参照（giantmidi-003222、essen-000024、chinafolk-002518）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+《笙传统》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
+
+先用一句话定位本页：笙以自由簧与吹吸皆鸣，既能奏和声，也是民间合奏的黏合剂。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+乐器层面先看[[instrument:sheng|笙]]：世界上最早的自由簧乐器 —— 音高由簧片决定，所以按几根苗就同时响几个音。放回《笙传统》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+[[instrument:suona|唢呐]]提供了一条可核对的音色坐标——木管、铜碗、苇哨的"外来户"—— 音量洪大，而八音只好把它塞进最近的一个旧类别。拿这条描述去听《笙传统》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+术语层面要分清[[glossary:yayue|雅乐]]：古代宫廷祭祀朝会所用的礼仪音乐，与俗乐相对。回到《笙传统》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+[[glossary:qupai|曲牌]]给出了一条听辨线索——有名字的曲调模板，同一曲牌可以填不同词、变出不同性格。把它当作尺子量《笙传统》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+回看《笙传统》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -89,5 +112,23 @@ The sheng is often grouped with the suona, or assumed to be only an accompanist.
 
 For The Sheng Tradition, further reading centres on [[glossary:yayue]], [[glossary:qupai]]; timbre references include [[instrument:sheng]], [[instrument:suona]]. The 3 catalogue references (giantmidi-003222, essen-000024, chinafolk-002518) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+The Sheng Tradition can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: With free reeds and sound on both blow and draw, the sheng plays chords and binds wind ensembles together. Every reference below serves that sentence rather than opening a different topic.
+
+To hear the instrumental colour of The Sheng Tradition concretely, compare [[instrument:sheng|Sheng]]: The world's earliest free-reed instrument — pitch comes from the reed, so pressing several pipes sounds several notes at once. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+To hear the instrumental colour of The Sheng Tradition concretely, compare [[instrument:suona|Suona]]: A wooden pipe with a bronze bell and a reed — an import so loud that the bayin could only file it under the nearest old category. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+The easy confusion lies in [[glossary:yayue|Yayue (Court Ritual Music)]]: Court ritual music of ancient China, the counterpart of secular music. While reading The Sheng Tradition, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+[[glossary:qupai|Qupai]] gives a listening cue: A named tune template — one qupai, many texts and many moods. Use it as a ruler on The Sheng Tradition: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+When reading The Sheng Tradition, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

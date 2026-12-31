@@ -22,8 +22,11 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Song%20Ci%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -54,6 +57,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《宋代词乐》延伸对照围绕[[glossary:qupai]]、[[glossary:suzipu]]、[[glossary:gongdiao]]展开；音色参照可对照[[instrument:dizi]]。条目附带的 3 条曲库参照（essen-009678、essen-000286、chinafolk-010475）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+《宋代词乐》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
+
+先用一句话定位本页：宋词按词牌填唱，旋律多已失传，姜夔俗字谱是少数幸存证据。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+术语层面要分清[[glossary:qupai|曲牌]]：有名字的曲调模板，同一曲牌可以填不同词、变出不同性格。回到《宋代词乐》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+[[glossary:suzipu|俗字谱]]给出了一条听辨线索——宋代流行的简写谱字，用于词乐与仪式音乐。把它当作尺子量《宋代词乐》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+[[glossary:gongdiao|宫调]]给出了一条听辨线索——中国传统音乐里调高与调式的合称。把它当作尺子量《宋代词乐》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+[[instrument:dizi|笛子]]提供了一条可核对的音色坐标——常见形制有吹孔、膜孔与六个按音孔，笛膜参与形成音色。拿这条描述去听《宋代词乐》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+回看《宋代词乐》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -85,5 +108,23 @@ A common mistake is to assume all Song ci melodies survived, or that a cipai is 
 
 For Song Ci Music, further reading centres on [[glossary:qupai]], [[glossary:suzipu]], [[glossary:gongdiao]]; timbre references include [[instrument:dizi]]. The 3 catalogue references (essen-009678, essen-000286, chinafolk-010475) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+After reading the overview of Song Ci Music, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
+
+One sentence fixes the subject: Song ci was sung to fixed tune patterns; most melodies are lost, and Jiang Kui's notation is the rare surviving evidence. Every reference below serves that sentence rather than opening a different topic.
+
+[[glossary:qupai|Qupai]] gives a listening cue: A named tune template — one qupai, many texts and many moods. Use it as a ruler on Song Ci Music: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+[[glossary:suzipu|Suzipu]] gives a listening cue: A Song-era shorthand notation for song and ritual music. Use it as a ruler on Song Ci Music: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+[[glossary:gongdiao|Gongdiao]] gives a listening cue: The Chinese concept pairing pitch level with modal colour. Use it as a ruler on Song Ci Music: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+[[instrument:dizi|Dizi]] supplies a checkable point of timbre: A common form has an embouchure hole, a membrane hole and six finger holes; the membrane contributes to timbre. Take that description into Song Ci Music and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+Returning to Song Ci Music, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

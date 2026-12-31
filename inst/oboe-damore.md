@@ -29,8 +29,11 @@ sources:
   - 「柔音管在现代乐谱中按实音记谱，不按双簧管指法移调」依通行配器惯例（历史上亦有按双簧管记谱的写法）
   - 「18 世纪上半叶在德国广泛使用，巴赫为它写过相当数量的独奏与助奏声部；19 世纪几乎停用，20 世纪复兴」依乐器史
   - ⚠️ 库内没有标题可确认为柔音管的曲目 —— 本条给出的是**同族双簧管曲目**作音区与音色对照，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Oboe%20d%27amore · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

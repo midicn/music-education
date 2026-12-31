@@ -17,8 +17,11 @@ links:
   - "[[instrument:violin]]"
 sources:
   - arco 的记谱含义与弦乐演奏，参 The New Grove Dictionary of Music and Musicians, "Arco"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Arco · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

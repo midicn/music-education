@@ -17,8 +17,11 @@ links:
   - "[[concept:counterpoint]]"
 sources:
   - 持续音的定义、类型与和声功能，参 The New Grove Dictionary of Music and Musicians, "Pedal point"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Pedal%20Point · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -27,6 +30,10 @@ updated: 2026-12-18
 持续音不限于低音。它也可以出现在高音或中间声部（高音持续音、内声部持续音），只是低音最常见，也最容易听出来。它可以由管风琴的脚踏键、低音提琴的空弦、定音鼓的滚奏或合成器的长音实现。「踏板」一词原指管风琴的脚键盘，后来才引申为任何声部上的持续音。持续音常出现在曲子的开头、结尾或段落的交接处，用来积累张力或确认调性。
 
 持续音的判断依据是同一音高在其他声部的和声变化中保持或反复，而不是单看时值长短。它可以由长音、滚奏或反复音构成。分析时先标出持续的音高，再比较各和弦与它形成的关系，以及它结束后的和声走向。
+
+## 相关条目
+
+进一步对照：[[concept:pedal-point]]、[[glossary:texture]]、[[concept:counterpoint]]。
 :::
 ::: en
 **A pedal point** is a note held or repeated for a long stretch, usually in the bass, like a foot holding one organ pedal down. It does not move with the harmony above, so it forms consonances or clashes with the chords that pass over it: over a dominant pedal the upper parts may wander through remote harmonies and still resolve through the dominant into the tonic; over a tonic pedal they may stray briefly and return home. **A pedal point is the art of staying put while everything else moves**: the bass stands still and the harmony travels above it.
@@ -34,4 +41,8 @@ updated: 2026-12-18
 A pedal need not be in the bass. It can appear in the top voice or an inner voice (an inverted or inner pedal), but the bass is the most common and the easiest to hear. It may be played by an organ pedal, an open string on a double bass, a timpani roll or a sustained synth note. The term comes from the organ pedalboard, and only later came to mean a sustained note in any voice. Pedal points often mark openings, endings or the joints between sections, where they build tension or confirm a key.
 
 Identify a pedal by a pitch held or repeated while harmony in the other parts changes, not by duration alone. It may be sustained, rolled or reiterated. Mark the recurring pitch, compare its relationship to successive chords, and follow the harmony when the pedal ends.
+
+## Related entries
+
+See also: [[concept:pedal-point]], [[glossary:texture]], [[concept:counterpoint]].
 :::

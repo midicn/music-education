@@ -25,8 +25,11 @@ sources:
   - 吴祖强《曲式与作品分析》，人民音乐出版社，乐句与乐段章节
   - 勋伯格《作曲基本原理》，人民音乐出版社，关于乐句构造的论述
   - Hindemith, The Craft of Musical Composition, 关于旋律分句与呼吸的章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Breath%20and%20Phrasing%20in%20Melody%20Writing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

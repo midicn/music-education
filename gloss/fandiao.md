@@ -17,8 +17,11 @@ links:
   - "[[glossary:qupai]]"
 sources:
   - 犯调在词乐与戏曲中的用法，参《中国音乐词典》与 Grove "China"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Fandiao · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

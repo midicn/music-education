@@ -30,8 +30,11 @@ sources:
   - 「1876 年为《尼伯龙根的指环》首演而造，由瓦格纳委托，通常由圆号手演奏」依乐器史
   - 「常以四支为一组（两支次中音 + 两支低音）使用」依通行配器惯例
   - 「号嘴与管身是铜管设计上可分别选配的两个部件 —— 瓦格纳大号是这个自由度的直接实证」依乐器制作通识
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Wagner%20Tuba · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -139,6 +142,9 @@ updated: 2026-12-18
 
 通用音色表里没有瓦格纳大号，上面响的是圆号搬到它的音区。号嘴对得上，大号管身那层厚度听不到。
 
+## 相关条目
+
+进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:french-horn]]、[[instrument:tuba]]、[[instrument:euphonium]]、[[instrument:bass-trombone]]。
 :::
 
 ::: en
@@ -245,4 +251,8 @@ In the 1850s Wagner, planning the Ring, asked for a colour between horn and tuba
 Bruckner, Richard Strauss and Stravinsky borrowed it later, turning a piece of Ring equipment into a standard orchestral colour. Bespoke instruments usually vanish with the work; this one did not, for a practical reason: nothing else fills that gap.
 
 General MIDI has no Wagner tuba, so a horn moved into its register is playing above. The mouthpiece matches; the thickness of the tuba body is missing.
+
+## Related entries
+
+See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:french-horn]], [[instrument:tuba]], [[instrument:euphonium]], [[instrument:bass-trombone]].
 :::

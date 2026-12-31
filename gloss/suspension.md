@@ -16,8 +16,11 @@ links:
   - "[[glossary:chord]]"
 sources:
   - 定义、标记与解决参 The New Grove Dictionary of Music and Musicians, "Suspension"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Suspension%20and%20Retardation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 数字标记如 9–8、7–6、4–3，表示挂留音与解决音的音程。挂留常落在强拍，是复调与终止式中的常客；延留较少见，多出现在上声部。挂留音也可以发生在内声部，形成更隐蔽的张力。
 
 **任何长音都不是挂留。** 它必须有准备与解决，且解决方向通常向下；先现音是提前出现后一和弦的音，时间上与挂留相反，倚音则没有准备。分析时把三个阶段逐一写出，才能看清不协和从何而来、往何处去。
+
+## 相关条目
+
+进一步对照：[[glossary:non-chord-tone]]、[[glossary:counterpoint]]、[[glossary:chord]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Figures such as 9–8, 7–6 and 4–3 show the intervals of suspension and resolution. Suspensions usually fall on a strong beat and are common in counterpoint and cadences; retardations are rarer and usually in an upper voice. A suspension can also occur in an inner voice, with subtler tension.
 
 **Not every long note is a suspension.** It needs preparation and resolution, normally downward; an anticipation arrives early instead of staying late, while an appoggiatura has no preparation. Write out all three stages to see where the dissonance comes from and goes.
+
+## Related entries
+
+See also: [[glossary:non-chord-tone]], [[glossary:counterpoint]], [[glossary:chord]].
 :::

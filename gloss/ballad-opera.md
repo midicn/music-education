@@ -16,8 +16,11 @@ links:
   - "[[glossary:operetta]]"
 sources:
   - 谣曲歌剧的《乞丐歌剧》开端、借曲填词与政治讽刺，参 The New Grove Dictionary of Music and Musicians, "Ballad opera"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ballad%20Opera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 盖伊与佩普施的《乞丐歌剧》（1728）是开端，也是高峰：它把伦敦的下层社会、盗贼与官场腐败搬上台，顺便讽刺意大利歌剧的浮夸。续作《波莉》被禁，但这一形式继续流行。
 
 辨析：谣曲歌剧不是歌剧的「民谣版」，它的音乐多是借来的；与轻歌剧相比，它没有原创圆舞曲与浪漫故事；与歌唱剧相比，它更尖锐、更政治。它影响了法国喜歌剧与德国歌唱剧。
+
+## 相关条目
+
+进一步对照：[[glossary:opera]]、[[glossary:singspiel]]、[[glossary:operetta]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Gay and Pepusch's The Beggar's Opera (1728) was both beginning and peak: London's underworld, thieves and corrupt officials filled the stage, and Italian opera's pretensions were mocked. Its sequel Polly was banned, but the form flourished.
 
 It is not a folk version of opera; most of its music was borrowed. Unlike operetta it has no original waltz tunes or romantic story, and unlike Singspiel it is sharper and more political. It influenced French opéra comique and German Singspiel.
+
+## Related entries
+
+See also: [[glossary:opera]], [[glossary:singspiel]], [[glossary:operetta]].
 :::

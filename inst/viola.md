@@ -32,8 +32,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 定弦 C–G–D–A（比小提琴低纯五度）与音域范围属通行乐器学常识，各版乐器词典表述一致
   - https://www.oxfordmusiconline.com/grovemusic · 「低五度需要约 21 英寸（≈534 毫米）琴体」这一比例推算依弦长—频率关系（弦长加长 1.5 倍降纯五度）与乐器学通行说法
   - 谱号用法（中音谱号为主，高把位转高音谱号）依通行记谱规范
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Viola · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

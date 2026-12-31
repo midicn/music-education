@@ -16,8 +16,11 @@ links:
   - "[[glossary:oratorio]]"
 sources:
   - 安魂弥撒的专用经文、末日经与历代作曲家对文本的取舍，参 The New Grove Dictionary of Music and Musicians, "Requiem"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Requiem · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 文艺复兴已有复调安魂曲，后来莫扎特、柏辽兹、威尔第的作品成为音乐会曲目，福雷略去末日经的主要段落，布里顿《战争安魂曲》把拉丁经文与战争诗并置。不同版本选用的段落并不相同，听之前值得看一眼文本。
 
 **常见误解**：把安魂曲当成「任何悼念音乐」或「悲伤的器乐」，甚至以为它等同于莫扎特那一首。安魂曲是有固定拉丁文本的弥撒音乐；也有作曲家写非礼仪性的安魂曲，但那仍以弥撒文本为骨架。
+
+## 相关条目
+
+进一步对照：[[glossary:mass]]、[[glossary:oratorio]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Polyphonic Requiems exist from the Renaissance; Mozart, Berlioz and Verdi later wrote works that entered the concert repertoire, Fauré omitted most of the Dies irae, and Britten's War Requiem sets Latin beside war poems. Settings differ in which sections they include, so it is worth glancing at the text before listening.
 
 **A common misconception** takes Requiem for any music of mourning, or for Mozart's setting in particular. A Requiem is Mass music with a fixed Latin text; composers have written non-liturgical Requiems, but they still build on the Mass text.
+
+## Related entries
+
+See also: [[glossary:mass]], [[glossary:oratorio]].
 :::

@@ -16,8 +16,11 @@ links:
   - "[[glossary:ledger-line]]"
 sources:
   - 低八度记号的写法与历史用法，参 The New Grove Dictionary of Music and Musicians, "Octave"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ottava%20Bassa · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它主要替低音区省去加线，低音提琴、钢琴左手与管风琴踏板声部常用。虚线结束处即回到记谱音高，必要时写 loco 提醒。
 
 旧谱有时把 8va 写在下方也表示低八度，读谱要看位置与上下文；现代记谱以 8vb 更清楚，也避免与上方的 8va 混淆。
+
+## 相关条目
+
+进一步对照：[[glossary:8va]]、[[glossary:octave]]、[[glossary:ledger-line]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Its main job is to remove ledger lines from the low register, so it appears in double bass, piano left hand and organ pedal parts. Where the dotted line ends, the written pitch returns; loco may be added for clarity.
 
 Older scores sometimes put 8va below the staff to mean the same thing, so read the position and the context. Modern practice prefers 8vb, which is unambiguous and cannot be confused with 8va above.
+
+## Related entries
+
+See also: [[glossary:8va]], [[glossary:octave]], [[glossary:ledger-line]].
 :::

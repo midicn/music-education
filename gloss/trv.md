@@ -16,8 +16,11 @@ links:
   - "[[glossary:op-posthumous]]"
 sources:
   - 施特劳斯 TrV 与 AV 两套编号，参 The New Grove Dictionary of Music and Musicians, "Strauss, Richard"；目录本体参 Franz Trenner, Richard Strauss. Werkverzeichnis（1999）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=TrV%20Richard%20Strauss%20Works%20Catalogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 编年不等于号码就是日期。条目包含改写与配器，号与号之间可以隔很多年；《英雄生涯》Op. 40 是 TrV 190，《最后四首歌》是 TrV 296，在作曲家身后才出版。同一作品可能同时有 Op. 号与 TrV 号；没有 Op. 号的作品另由 AV 号补充，几套号彼此并不对应。
 
 所以 TrV 适合查「作品在生平哪个位置」，不适合反推年份。**号是条目号，不是日历。**
+
+## 相关条目
+
+进一步对照：[[glossary:s]]、[[glossary:opus]]、[[glossary:op-posthumous]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 A chronological catalogue still does not make the number a date. Entries include reworkings and orchestrations, so numbers can be years apart, and Ein Heldenleben, Op. 40, is TrV 190 while the Four Last Songs are TrV 296 and appeared only after Strauss died. Many works carry both an opus number and a TrV number; works without an opus also receive an AV number from Mueller von Asow's catalogue, and the systems do not correspond.
 
 TrV is therefore good for locating a work in Strauss's life, not for reading a year off the number. **The number is an entry, not a calendar date.**
+
+## Related entries
+
+See also: [[glossary:s]], [[glossary:opus]], [[glossary:op-posthumous]].
 :::

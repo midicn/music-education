@@ -32,8 +32,11 @@ sources:
   - 「音域 B♭1–E5」依通行配器资料（约三个半八度）
   - 「低音区用低音谱号、高音区改用次中音谱号」依通行记谱惯例
   - 「S 管（bocal）的几何形状会明显影响音准与音色」依乐器制作与演奏通识
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bassoon · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

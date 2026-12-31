@@ -36,8 +36,11 @@ sources:
   - 「阮的古曲谱均失传，且现代阮与传统阮性能差别很大，故**现代阮没有传统乐曲**；1987 年刘星的《云南回忆》中阮协奏曲奠定了阮独奏乐器的地位」依通行资料
   - 「阮与**月琴**曾为同器异名直到近代；改良之后两者成为两种乐器」依通行资料
   - 「阮属于八音中的**丝**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ruan · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

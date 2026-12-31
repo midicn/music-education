@@ -16,8 +16,11 @@ links:
   - "[[glossary:phase-check]]"
 sources:
   - 中侧矩阵与立体声拾音，参 Huber & Runstein, Modern Recording Techniques 与 Bartlett, Practical Recording Techniques
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Mid-Side · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它的好处是单声道兼容极佳：只取中信号就是完整的单声道，侧信号可随时衰减。后期还能调整中侧比例改变宽度，不必重新摆麦。侧麦克风必须是 8 字形，且与中麦尽量同点；两支麦的极性、时间对齐要事先核对。
 
 常见误解是以为 M/S 只是相位游戏。它依赖真实的侧向拾音，若侧麦指向不对或位置偏离，解码后声像会偏斜甚至抵消。
+
+## 相关条目
+
+进一步对照：[[glossary:stereo-technique]]、[[glossary:polar-pattern]]、[[glossary:phase-check]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Its great advantage is mono compatibility: the mid signal alone is a complete mono picture, and the side can be faded at will. Width can also be changed later by adjusting the ratio, without moving microphones. The side mic must be figure-8 and should sit as close to the mid as possible; check polarity and time alignment first.
 
 The usual mistake is treating mid-side as a phase trick. It depends on real sideways pickup; a wrongly aimed or displaced side mic skews or even cancels the decoded image.
+
+## Related entries
+
+See also: [[glossary:stereo-technique]], [[glossary:polar-pattern]], [[glossary:phase-check]].
 :::

@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「钟琴属**体鸣**的有音高乐器」依 Hornbostel–Sachs 分类
   - 「常见音域 G5–C8（两至三组，另有一种音域更低的音乐会钟琴）」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「钢条极薄且硬，因此高次泛音丰富、音量穿透力强，是打击乐里最亮的一件」依乐器声学
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Glockenspiel · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

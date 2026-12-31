@@ -16,8 +16,11 @@ links:
   - "[[glossary:virelai]]"
 sources:
   - 法语回旋歌的叠句结构、马肖与迪费的复调写作，参 The New Grove Dictionary of Music and Musicians, "Rondeau"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Rondeau · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 十三世纪已有单声回旋歌，十四至十五世纪成为复调尚松的重要形式，马肖与迪费都写过；典型结构可记为 ABaAabAB，大写表示叠句。它篇幅短、语气轻，常用于爱情与宫廷娱乐。
 
 辨析：回旋歌不是器乐回旋曲（rondo），虽然名称同源；前者是带词的固定形式歌曲，后者是十八世纪确立的器乐曲式。识别点是叠句回来时，歌词也一起回来。
+
+## 相关条目
+
+进一步对照：[[glossary:chanson]]、[[glossary:ballade]]、[[glossary:virelai]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Monophonic rondeaux exist from the thirteenth century; in the fourteenth and fifteenth they became a major polyphonic chanson form, written by Machaut and Dufay. The full pattern can be written ABaAabAB, capitals marking the refrain. Short and light in tone, it served love poetry and court entertainment.
 
 **The rondeau is not the instrumental rondo**, though the names share a root: one is a texted fixed-form song, the other an instrumental form codified in the eighteenth century. The marker is that when the refrain returns, its words return too.
+
+## Related entries
+
+See also: [[glossary:chanson]], [[glossary:ballade]], [[glossary:virelai]].
 :::

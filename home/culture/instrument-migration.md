@@ -22,8 +22,11 @@ instances:
 sources:
   - 乐器传播的通识性介绍；具体传播路径与年代在不同乐器上差异很大，仅举已知常见的几条
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Journey%20of%20an%20Instrument%20%E2%80%94%20It%20Becomes%20Another%20One%20Abroad · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

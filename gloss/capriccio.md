@@ -16,8 +16,11 @@ links:
   - "[[glossary:rhapsody]]"
 sources:
   - 随想曲从巴洛克键盘曲到帕格尼尼、勃拉姆斯的演变，参 The New Grove Dictionary of Music and Musicians, "Capriccio"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Capriccio · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 十九世纪它更偏向炫技：帕格尼尼《二十四首随想曲》为独奏小提琴设下技术难题，勃拉姆斯的钢琴随想曲则在短小篇幅里并置冲动与抒情。
 
 听随想曲，别去找奏鸣曲式的主题发展，而要听它怎样在几个性格之间跳转。**「随想」不等于随意**：每次转折都有清楚的落点，技巧也服务于那种即兴般的语气。
+
+## 相关条目
+
+进一步对照：[[glossary:fantasia]]、[[glossary:etude]]、[[glossary:rhapsody]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 In the nineteenth century the genre leaned toward virtuosity: Paganini's twenty-four Caprices set technical trials for solo violin, while Brahms's piano capriccios place impulse and lyricism side by side in a small space.
 
 Listen for how it jumps between characters rather than for sonata-style thematic development. **A whim is not carelessness**: every turn has a clear landing, and the technique serves that improvisatory tone.
+
+## Related entries
+
+See also: [[glossary:fantasia]], [[glossary:etude]], [[glossary:rhapsody]].
 :::

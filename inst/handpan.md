@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「手碟属**体鸣**的有音高乐器 —— 钢壳本身整体振动」依 Hornbostel–Sachs 分类
   - 「常见音域约 D3–D5（依具体调式而定，通常 8–10 个音）」依通行乐器资料
   - 「2000 年前后由瑞士 PANArt 制成（原名 Hang），2000 年代后各地制作者大量仿制并统称 handpan」依乐器史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Handpan · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

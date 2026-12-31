@@ -29,8 +29,11 @@ sources:
   - 「音域约 C3–C6，视形制而不同；多数只有两到三个八度」依通行乐器资料
   - 「一只手必须持续打气，另一只手按键 → 供气量有限且随手动起伏」，以及「无法同时演奏多条独立声部」，依乐器结构与演奏通识
   - 「中世纪与文艺复兴时期用于游行 · 舞曲 · 独唱伴奏，常被画在天使或乐师手中」依乐器史与图像资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Portative%20Organ · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

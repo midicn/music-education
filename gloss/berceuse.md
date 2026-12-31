@@ -16,8 +16,11 @@ links:
   - "[[glossary:barcarolle]]"
 sources:
   - 摇篮曲的摇摆音型、肖邦与勃拉姆斯等作品，参 The New Grove Dictionary of Music and Musicians, "Berceuse"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Berceuse · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 肖邦《降D大调摇篮曲》在左手两小节的固定音型上铺开一串变奏，越到后面装饰越细，却始终不离开那一下一下的摇摆。勃拉姆斯的《摇篮曲》是声乐名篇，福雷、拉威尔也写器乐摇篮曲。
 
 听它时注意低音的周期是否稳定，旋律是否在重复中悄悄变化。**摇篮曲的温柔来自克制**：速度慢、力度轻、和声不刺激，任何一次夸张都会把它吵醒。
+
+## 相关条目
+
+进一步对照：[[glossary:character-piece]]、[[glossary:nocturne]]、[[glossary:barcarolle]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Chopin's Berceuse in D flat major spreads a series of variations over a two-bar bass figure, its ornament growing finer while the sway never stops. Brahms's Wiegenlied is the famous vocal example; Fauré and Ravel also wrote instrumental berceuses.
 
 Listen for the regularity of the bass cycle and the tiny changes hidden in the repeated melody. **The tenderness of a berceuse comes from restraint**: slow tempo, soft dynamics, gentle harmony — any exaggeration wakes the child.
+
+## Related entries
+
+See also: [[glossary:character-piece]], [[glossary:nocturne]], [[glossary:barcarolle]].
 :::

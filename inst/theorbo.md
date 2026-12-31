@@ -31,8 +31,11 @@ sources:
   - 「音域约 E2–A4，视形制与调弦而定」依通行乐器资料
   - 「① ② 两个弦组被调低一个八度，形成**回归式定弦**；通行解释是颈加长后，同样张力下细弦按原音高会断」依乐器史与制琴通识
   - 「17 世纪通奏低音的主要拨弦乐器之一，与羽管键琴 · 管风琴 · 低音维奥尔同组」依乐器史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Theorbo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

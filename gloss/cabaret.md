@@ -16,8 +16,11 @@ links:
   - "[[glossary:chanson]]"
 sources:
   - 卡巴莱的酒馆形态、黑猫酒馆与柏林政治讽刺，参 The New Grove Dictionary of Music and Musicians, "Cabaret"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Cabaret · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 黑猫酒馆是早期代表；二十世纪二十年代的柏林把它变成政治讽刺的武器，布莱希特与魏尔把歌厅唱法带进剧场。法国这边与香颂合流，皮雅芙把歌厅唱成个人叙事。
 
 辨析：卡巴莱不是时事歌舞剧，revue 是大型舞台秀；也不是杂耍剧场，后者靠院线与节目单。它与音乐剧的差别在场地与规模，而不是有没有歌。
+
+## 相关条目
+
+进一步对照：[[glossary:revue]]、[[glossary:vaudeville]]、[[glossary:chanson]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Le Chat Noir was an early model; in 1920s Berlin cabaret became a weapon of political satire, and Brecht and Weill carried its singing style into the theatre. In France the form moved toward chanson, with Piaf turning the hall into personal narrative.
 
 It is not revue, which is a large staged show, nor vaudeville, which runs on circuits and bills. Its difference from musical theatre lies in venue and scale, not in whether there are songs.
+
+## Related entries
+
+See also: [[glossary:revue]], [[glossary:vaudeville]], [[glossary:chanson]].
 :::

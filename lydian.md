@@ -25,6 +25,10 @@ sources:
   - 利底亚调式 = 大调音阶升第 4 级；亦等于大调音阶自第 4 级起的排列，属乐理通则
   - 主音上方为增四度、因而缺乏下属方向的稳定支撑，为通行理论表述
 updated: 2026-11-02
+reviewed_on: 2026-11-02
+next_review: 2027-05-01
+freshness: current
+source_level: B
 ---
 
 ::: zh

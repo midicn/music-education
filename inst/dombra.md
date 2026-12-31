@@ -23,17 +23,13 @@ instances:
   - chinafolk-004095 | 《拿天鹅》 —— 「天鹅」：冬不拉的代表曲目里有《白天鹅》—— 这条歌里也有同一只（仅限学习研究）
 sources:
   - **"方言"：形制与指法的地域分化**：「**共鸣箱形态随地域分化**：**西部梨形长颈款**音域宽广，多为 **14—17 个音品**，适配复杂独奏；**中南部铲形短颈款**音品较少，多为 **7—9 品**，简约轻便，更贴合游牧生活」；「演奏风格更具地域个性：**东部多用食指与拇指弹拨，节奏明快利落；西部以全指演奏，持续音与旋律交织，层次浑厚**」依展陈资料
-  - https://en.wikipedia.org/wiki/Special:Search?search=Dombra · **形制与定弦**：「传统形制是**全长约 90 厘米**，音箱用**松木或桦木**制作，**扁平形或瓢形**。面板用**红柳木或松木**，上开**一个音孔**。琴杆细长，上有**八至十余个品位**，张**两根丝弦或钢弦**，按**四度或五度定弦**，常规定弦有 **d · g 和 c · g** 两种，俗称『**索勒勃绕**』和『**奥恩勃绕**』。音域一般 **d（c）—d²**。可奏二度 · 三度 · 四度 · 五度 · 六度和八度和音」；「张**羊肠弦**两根，琴身有**羊肠弦品位**」依出版资料与百科资料
-  - https://en.wikipedia.org/wiki/Special:Search?search=Dombra · **弦的分工**：「演奏冬不拉，将琴**斜置于怀中**，左手持琴按弦，右手弹拨……**一般以外弦奏旋律，内弦作和弦衬托，有时也相反，还经常用内外弦同时弹奏旋律**」；「演奏的基本方法是**弹与挑**，一般**弹用于重拍，挑用于轻拍**……指法有一弹一挑 · 两弹两挑 · 两弹一挑 · 一弹两挑 · 连奏 · 拨奏等，还可演奏**泛音 · 滑音 · 和音**」依新闻资料与百科资料
   - **奎依（器乐曲）与题材**：「**七千余首『奎依』独奏曲目，分为自然景致与英雄史诗两类**，是民族记忆的声音载体」；「流传在民间的冬不拉乐曲达 200 多首，其中**以马为题材的乐曲最多**。其次为描写**狩猎生活 · 歌颂美丽山河**和反映**青年男女爱情生活**的乐曲」；代表曲目有《**黄河**》《**白天鹅**》《**千里马**》《**黄骠马**》等依展陈资料与出版资料
-  - https://en.wikipedia.org/wiki/Special:Search?search=Dombra · **阿肯弹唱与非遗**：「**冬不拉弹唱**是哈萨克族人民**最喜爱的艺术表演形式**，演唱者既可用于**自弹自唱**，也可用于独奏或乐器合奏……而且它**轻便 · 易于携带，适合于草原上迁徙不定的生活**」；「冬不拉艺术……主要由**弹唱音乐 · 乐曲 · 民间舞蹈音乐 · 演奏方法与技巧 · 乐器与制作工艺五大部分**组成」；「『哈萨克族冬不拉艺术』于 **2008 年入选第二批国家级非物质文化遗产名录**」依百科与出版资料
-  - https://en.wikipedia.org/wiki/Special:Search?search=Dombra · **以人命名的两种形制**：「音箱有两种形式：一种是**三角形**，以近代诗人**阿拜 · 库南巴耶夫**的名字命名，叫『**阿拜冬不拉**』；一种是**椭圆形**，以哈萨克的民间阿肯**江布尔**的名字命名，叫『**江布尔冬不拉**』。两种冬不拉，外形不同，音色也各有千秋」依百科资料
-  - https://en.wikipedia.org/wiki/Special:Search?search=Dombra · **改良品种**：「哈萨克族的音乐工作者对冬不拉进行了改革，**增加了品位，改用钢丝弦**，扩大了音域，增大了音量。制成有高低音不同的冬不拉」：「如**四弦十二品的最高音冬不拉**（音域 d¹—d³）· **四弦十五品的高音冬不拉**（音域 g—g²）· **二弦十三（或十四 · 十六）品的中音冬不拉**（音域 d—d²）· **二弦十七品的次中音冬不拉**（G—g¹）和**十品的低音冬不拉**（音域 D—d¹）等」依出版与百科资料
-  - https://en.wikipedia.org/wiki/Special:Search?search=Dombra · **与热瓦甫之别（来源原话）**：「热瓦普音箱半球形，木质，蒙以蟒皮，张五根金属弦……冬不拉的音箱为木质的，有扁平和瓢形两种，琴杆上有九个缠皮线**的品位，张两根弦**」依百科资料
-  - https://en.wikipedia.org/wiki/Special:Search?search=Dombra · **演奏家与当代**：著名演奏家有**艾西木 · 东舍** · **达吾列特 · 哈力克**等；哈萨克斯坦歌手**迪玛希**曾在中国综艺节目上弹奏冬不拉；冬不拉作为新疆音乐素材「多次被搬上电影银幕，例如电影《带上我的冬不拉》」依出版与百科资料
   - 「冬不拉属于八音中的**丝**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Dombra · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -154,6 +150,9 @@ updated: 2026-12-18
 
 二十世纪以来，这件琴被改过：加品、改用钢丝弦，音量与音域都拉大。但它最动人的评价还是来自它的轻——轻便，易于携带，适合草原上迁徙不定的生活。一件乐器能不能活下来，有时取决于它有多好带走。
 
+## 相关条目
+
+进一步对照：[[concept:pitch]]、[[instrument:dutar]]、[[instrument:tanbur]]、[[instrument:rewapu]]、[[instrument:erhu]]。
 :::
 
 ::: en
@@ -273,4 +272,8 @@ Among the best-known pieces are The Yellow River, The White Swan, The Thousand-L
 Dombra song is the Kazakhs' best-loved performing art, and its heart is the improvised exchange: the instrument in the hand, the words in the mouth. Dombra art has five parts — sung music, instrumental pieces, folk dance music, playing technique and instrument making. It entered the national intangible heritage list in 2008.
 
 The instrument was altered in the twentieth century: more frets, steel strings, more range. The finest thing said about it comes from its weight — light, easy to carry, suited to a life of migration. Whether an instrument survives sometimes depends on how easy it is to take along.
+
+## Related entries
+
+See also: [[concept:pitch]], [[instrument:dutar]], [[instrument:tanbur]], [[instrument:rewapu]], [[instrument:erhu]].
 :::

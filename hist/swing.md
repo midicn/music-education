@@ -23,8 +23,11 @@ instances:
 sources:
   - Ted Gioia, The History of Jazz（Oxford University Press, 3rd ed., 2021），用于核对大乐队与摇摆年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Swing，用于交叉核对风格与人物
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Swing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -52,6 +55,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《摇摆乐》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:rhythm]]展开；音色参照可对照[[instrument:drum-kit]]、[[instrument:trumpet]]。条目附带的 4 条曲库参照（pdmx-002755、groove-000494、groove-000495、pdmx-001471）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《摇摆乐》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：四拍稳定推进，八分音符带三连音感，大乐队把舞厅变成编曲的战场。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+历史背景不是装饰。[[period:modern|现代]]的坐标是：1900–1945：调性被拆开，节奏与形式重新发明。读《摇摆乐》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+乐器层面先看[[instrument:drum-kit|爵士鼓组]]：底鼓军鼓嗵鼓镲片组合成一套，由一个人用四肢同时演奏。放回《摇摆乐》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+乐器层面先看[[instrument:trumpet|小号]]：嘴唇激励的高音铜管，常用降B或C调，以阀门改变管长。放回《摇摆乐》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+[[glossary:rhythm|节奏]]给出了一条听辨线索——声音在时间里的长短与重音组织。把它当作尺子量《摇摆乐》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+条目附带的 4 条曲库实例先要读清身份：它们是节奏型或片段，不是某个乐队的历史录音，也不是整首作品的替代。用它们核对速度、重音位置与留白，再把同一套耳朵带回本流派自己的唱片；示例只说明律动骨架，不替风格划定全部边界。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+读《摇摆乐》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -80,5 +103,23 @@ Swing is not simply fast; a slow dance tune can swing. A big band is not automat
 
 For Swing, its time coordinate is [[period:modern]]; further reading centres on [[glossary:rhythm]]; timbre references include [[instrument:drum-kit]], [[instrument:trumpet]]. The 4 catalogue references (pdmx-002755, groove-000494, groove-000495, pdmx-001471) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+After reading the overview of Swing, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
+
+One sentence fixes the subject: A steady four-beat pulse, eighth notes with a triplet lilt, and big bands turning the ballroom into a contest of arrangements. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:modern|Modern]] — 1900–1945: tonality was taken apart, and rhythm and form were reinvented. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+At the level of instruments, start with [[instrument:drum-kit|Drum Kit]]: Kick, snare, toms and cymbals assembled into one set — played by a single person with four limbs. Placed inside the forces of Swing, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+To hear the instrumental colour of Swing concretely, compare [[instrument:trumpet|Trumpet]]: A high brass instrument excited by the lips, commonly in B♭ or C, with valves that change tube length. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+At the level of terms, keep [[glossary:rhythm|Rhythm]] distinct: How durations and accents are organised in time. Find one concrete occurrence in Swing, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+The 4 catalogue examples attached to this entry need one caveat first: they are rhythmic patterns or fragments, not historical recordings by a band and not replacements for whole works. Use them to check tempo, accent placement and spacing, then take the same ears back to the genre's own records; an example shows a rhythmic frame, not the whole boundary of a style.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to Swing, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

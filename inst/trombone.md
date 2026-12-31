@@ -34,8 +34,11 @@ sources:
   - 「次中音长号音域约 E2–B♭4」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「滑管由七个把位构成，每个把位把音高降低一个半音；取哪个音仍由泛音列决定」依管乐器声学
   - 「长号的基本形制自 15 世纪的萨克布特（sackbut）以来变化极小，是最古老的仍在使用中的管乐器之一」依乐器史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Trombone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

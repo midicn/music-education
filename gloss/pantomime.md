@@ -16,8 +16,11 @@ links:
   - "[[glossary:incidental-music]]"
 sources:
   - 哑剧的芭蕾哑剧源流与英国圣诞童话剧支系，参 The New Grove Dictionary of Music and Musicians, "Pantomime"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Pantomime · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 英国后来把 pantomime 用于圣诞童话剧：灰姑娘、鲁滨逊等故事，加上歌曲、舞蹈、反串与观众互动。它其实不哑，名字是从哑剧传统继承下来的。
 
 辨析：哑剧不等于芭蕾，芭蕾以舞蹈语汇为核心，哑剧以手势与表情叙事；也不是假面剧，后者重宫廷礼仪与布景。它与戏剧配乐的区别是：动作是主角，音乐跟着动作走。
+
+## 相关条目
+
+进一步对照：[[glossary:ballet-music]]、[[glossary:masque]]、[[glossary:incidental-music]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Britain later used the word for Christmas pantomime: fairy-tale plots such as Cinderella or Robinson Crusoe, with songs, dance, cross-dressing and audience participation. It is not silent at all; only the name survives from the older tradition.
 
 It is not ballet, whose core is dance vocabulary, nor masque, which centres on court ritual and scenery. Its difference from incidental music is that action leads and music must follow it.
+
+## Related entries
+
+See also: [[glossary:ballet-music]], [[glossary:masque]], [[glossary:incidental-music]].
 :::

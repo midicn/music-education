@@ -21,8 +21,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Guido of Arezzo".
   - Richard Taruskin, The Oxford History of Western Music (Oxford University Press).
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Guido%27s%20Hand · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -55,6 +58,24 @@ updated: 2026-12-18
 ## 延伸核对
 
 《圭多手》时间坐标落在[[period:medieval]]；延伸对照围绕[[glossary:clef]]、[[glossary:scale]]展开。条目附带的 3 条曲库参照（pdmx-000875、pdmx-000064、pdmx-001598）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《圭多手》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：线谱与六声音节如何让音高可以被写下、教会并远传。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+历史背景不是装饰。[[period:medieval|中世纪音乐]]的坐标是：从圣咏到复调，教堂、记谱与最早的作曲家如何塑造西方音乐的起点。读《圭多手》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+[[glossary:clef|谱号]]给出了一条听辨线索——五线谱开头的符号，决定线与间代表哪个音。把它当作尺子量《圭多手》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+[[glossary:scale|音阶]]给出了一条听辨线索——把音高排成一级一级的梯子，梯级间距决定性格。把它当作尺子量《圭多手》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+回看《圭多手》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -88,5 +109,21 @@ This turn belongs to [[period:medieval]] and explains the origins of [[glossary:
 
 For Guido's Hand, its time coordinate is [[period:medieval]]; further reading centres on [[glossary:clef]], [[glossary:scale]]. The 3 catalogue references (pdmx-000875, pdmx-000064, pdmx-001598) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Guido's Hand can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: How staff lines and solmization syllables made pitch writable, teachable and portable. Every reference below serves that sentence rather than opening a different topic.
+
+Historical context is not decoration. The coordinate for [[period:medieval|Medieval Music]] is: From plainchant to polyphony, the church, notation and the first named composers shaped Western music's beginnings. Read it beside the dates and places in Guido's Hand; the timeline separates conditions already present at the time from influences that formed only later.
+
+The easy confusion lies in [[glossary:clef|Clef]]: The sign at the start of a staff that fixes which pitch each line and space means. While reading Guido's Hand, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+At the level of terms, keep [[glossary:scale|Scale]] distinct: Pitches arranged as a ladder — the step pattern decides the character. Find one concrete occurrence in Guido's Hand, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to Guido's Hand, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

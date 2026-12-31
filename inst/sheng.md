@@ -35,8 +35,11 @@ sources:
   - 「殷商甲骨文中已有其雏形『龢』（小笙）的记载；1978 年湖北随县曾侯乙墓（约公元前 433 年）出土五件匏笙，是中国发现最早的笙」依考古资料
   - 「约 8 世纪东传日本，发展为日本笙（Shō）；**18 世纪西传欧洲，其自由簧结构对风琴 · 口琴 · 手风琴等乐器的发明产生了重要影响**」依通行资料
   - 「笙属于八音中的**匏**（以葫芦/匏为笙斗）」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sheng · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

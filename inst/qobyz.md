@@ -27,11 +27,13 @@ instances:
  - chinafolk-008742 | 《马头调》 —— 「马头」：库布兹的**琴头常常雕成马头**，而它的弦与弓**都是马鬃**——**一件用马鬃做的乐器，顶着一颗马头**；此处借用这首江南小调的曲牌名，不作乐器指认，但这个巧合恰好说中了它（C3 · 仅限学习研究；曲库无库布兹语料，取这首以「马头」为名的民歌作形制同源参照）
  - chinafolk-006577 | 《请你答应我俩配成双》 —— 「一唱一和」：卡拉卡尔帕克的 **jyrau（说唱艺人）用库布兹伴奏史诗**——唱段与旋律线齐奏，说话人不唱时由琴接住旋律；这首吉林小调正是「一人一琴一唱一和」的体裁参照（C3 · 仅限学习研究；曲库无库布兹语料，取这首对唱民歌作体裁同源参照）
 sources:
- - https://en.wikipedia.org/wiki/Special:Search?search=The%20kobyz · 库布兹史（Wikipedia Kobyz + UNESCO 人类非物质文化遗产代表作名录 2025 年乌兹别克斯坦申报条目 · 编号 02329 + Encyclopaedia Iranica 与俄语系突厥乐器文献 + 哈萨克与卡拉卡尔帕克民间音乐研究 + 乌兹别克斯坦国家民族乐器博物馆藏品说明 + 英文乐器数据库条目）—— **主线：两匹马**——**一件由马鬃做成、雕着马头、用来模仿马蹄声的琴**： **马鬃同时是它的弦、它的弓、也是它模仿的对象**——**整部图鉴里最集中的一次「一种材料贯穿一件乐器的全部」**（对照竖琴：木与弦两种材料；对照小提琴：木与羊肠或钢弦）。 **名称**：哈萨克语 **qobyz / kobyz**；巴什基尔语 **qumıź**；鞑靼语 **qylqubız / qubız**； **吉尔吉斯语 kyl kyyak（кыл кыяк）——「kyl」＝马鬃**， **这是整部图鉴里最老实的一次「名字即材料」**（对照「名字史」系列：名字与文献停在最典型的样子上的同族，但这里名字记的是**材料**不是数量）。 **形制**：**整块木头挖制**（吉尔吉斯版多用**杏木**），**通常长 60–70 厘米**；**共鸣腔蒙山羊皮**（有的版本底面也蒙皮）； **一根手柄从琴身中穿出、末端像一根尖杆（spike）**——**演奏时竖直夹在两膝之间，像大提琴一样**；**两根弦**（一根主旋律 ＋ 一根共鸣/持续音），**弦与弓都用马鬃制成**；**许多琴头雕成马头**； **弦不是按在指板上的，是用指甲掐在琴杆上（squeezed against the handle）**——**所以音高是连续的、可滑动的**； **弓也短，传统上绷马鬃**。 **历史与制度**：**突厥古老的弓弦乐器**，流行于**哈萨克 · 卡拉卡尔帕克 · 巴什基尔 · 鞑靼**； **传统上是萨满（shaman）与民间治疗者（baksı / bahsı）持有的神圣乐器**——**传说它能驱邪、治病、甚至驱走死亡**； **乌兹别克 2025 年列入 UNESCO 人类非物质文化遗产代表作名录（编号 02329）**； **苏联时期（1930 年代）为了建民族管弦乐团，库布兹被改成四根金属弦的新版本、变得接近小提琴**（能演奏小提琴文献里最难的作品）—— **「为了进音乐厅而被改造」的其他条目标本**（对照 auto-tune 的算法先于效果 · 桑图尔被调式限制住 · 库布兹被乐团编制改造）； **但两弦的老式今天仍在乡村与民间被珍视**。 **音乐角色**： **哈萨克的 küi —— 短小的标题性器乐**（instrumental narration）， **常刻意模仿鸟鸣与马蹄**——**「purposeful imitation of sounds such as bird calls or horse hooves」**； **卡拉卡尔帕克的 jyrau（说唱艺人）用它伴奏史诗与 dastan**：**在唱段与旋律线齐奏、用反复拉同一个音托住人声的持续音、说话人不唱时由它接旋律**； **jyrau 那种沙哑的嗓音，现代被解释为「在模仿库布兹自己的声音」**（历史上那被关联于萨满 practices）—— **「人的嗓子在模仿琴」——整部图鉴里最漂亮的一次「乐器反过来塑造人声」**； **鞑靼**：**卡赞汗国（1552）灭亡前兴盛，18 世纪末仍在托钵僧（dervish）中保存**。 **HS**：**弦鸣 · 擦弦 · 尖杆琴**（321.311 尖杆碗形鲁特琴）。
  - 对照线 ——**rebab（拉巴卜）**： **同是尖杆弓弦，一蒙皮一整木，一被小提琴淘汰一被体制改造**——拉巴卜的共鸣箱是**一整张羊皮或羊皮纸**、1–3 根弦、**在阿拉伯世界被小提琴逐步取代**；库布兹是**整块木头挖制**、两根马鬃弦、**在苏联时期被改造成四弦小提琴式的乐团乐器**； **一个被市场淘汰，一个被体制改造——「消失」与「变形」是两种完全不同的结局**。**erhu（二胡）与 yehu（椰胡）**： **中国尖杆琴族**——同为**杆贯穿琴身、蒙皮共鸣、竖持**，但**二胡有指板、库布兹没有**；**matouqin（马头琴）**： **同一个「马头」在两件乐器上的意义完全不同**——马头琴的马头是**形制的标记**，库布兹的马头是**被模仿的对象**；**bowed-family（拉弦乐器弓法与韵味）**： **中国拉弦族分「弓在弦内」与「弓在弦外」两派，库布兹的短弓绷马鬃是又一种配置**。**violin（小提琴）与 cello（大提琴）**： **库布兹的「改造目标」与「大提琴的姿势」**——**1930 年代那把四弦金属弦的库布兹是照着小提琴改的，而它的原始姿势却像大提琴**；**dombra（冬不拉）与 dutar（都塔尔）**： **哈萨克与中亚的拨弦邻居**—— **同样是两弦，一边是拨弦一边是擦弦**；**santur-persian（波斯桑图尔）**： **同为「乐器被某种体系约束」的标本**—— **桑图尔被调式限制住（换调必须换琴），库布兹被乐团编制改造**。
  - 这一条只写两弦的老式与 1930 年代改造式两个阶段，四弦金属弦版与蒙古相关变体不在这一条展开
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20kobyz · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -151,6 +153,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["A3","D4","E4","D4","C4","A3","D4"],"label":"两匹马：马鬃的弦，学着马蹄叫","label_en":"Two horses: strings of horsehair, learning to sound like hooves","hint":"借近似音色：GM 音色表里没有库布兹，这里用 Fiddle 示范擦弦的基本质地，真实的库布兹更粗、更干，弓毛是马鬃，摩擦声更毛糙。三处最该听出来的：一、持续音——第二根弦是共鸣与持续音，旋律在上面走的时候它一直在响，jyrau 唱段里那句「反复拉同一个音托住人声」就是它；二、滑音没有台阶——它没有指板，音高靠指甲掐在琴杆上的位置连续滑动，所以过渡音是滑过去的，不是跳过去的；三、学马蹄——哈萨克的 küi 常常刻意模仿鸟鸣与马蹄，盯住那种短促而重复的节奏。⚠️ 试听件里拉出的小提琴式明亮长音与真实的库布兹并不相同，真实的那一把往往更靠近人声、更沙。","hint_en":"A borrowed approximation: there is no kobyz in the GM table, so the Fiddle stands in for the basic texture of a bowed string, while the real kobyz is rougher and drier, its bow hair made of horsehair, so the friction is grittier. Three things to hear here. First, the drone: the second string resonates and holds, sounding all the time while the melody walks above it — in a jyrau's song it is the string that repeats one note to hold the voice up. Second, sliding without steps: there is no fingerboard, the pitch is found by squeezing the string against the handle with the fingernail, so it moves continuously and the transitions are slid, not stepped. Third, the hooves: the Kazakh küi often deliberately imitates bird calls and the sound of horse hooves, so listen for a short and repeated figure. Note that the bright violin-like long notes here are not what a real kobyz sounds like; the real one sits closer to the voice and is grittier."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:rebab]]、[[instrument:erhu]]、[[instrument:yehu]]、[[instrument:matouqin]]、[[instrument:bowed-family]]、[[instrument:violin]]、[[instrument:cello]]、[[instrument:dombra]]、[[instrument:dutar]]、[[instrument:santur-persian]]。
 :::
 
 ::: en
@@ -279,4 +284,8 @@ In 2025 Uzbekistan inscribed it on the UNESCO list, 02329. The jyrau's hoarse vo
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["A3","D4","E4","D4","C4","A3","D4"],"label":"两匹马：马鬃的弦，学着马蹄叫","label_en":"Two horses: strings of horsehair, learning to sound like hooves","hint":"借近似音色：GM 音色表里没有库布兹，这里用 Fiddle 示范擦弦的基本质地，真实的库布兹更粗、更干，弓毛是马鬃，摩擦声更毛糙。三处最该听出来的：一、持续音——第二根弦是共鸣与持续音，旋律在上面走的时候它一直在响，jyrau 唱段里那句「反复拉同一个音托住人声」就是它；二、滑音没有台阶——它没有指板，音高靠指甲掐在琴杆上的位置连续滑动，所以过渡音是滑过去的，不是跳过去的；三、学马蹄——哈萨克的 küi 常常刻意模仿鸟鸣与马蹄，盯住那种短促而重复的节奏。⚠️ 试听件里拉出的小提琴式明亮长音与真实的库布兹并不相同，真实的那一把往往更靠近人声、更沙。","hint_en":"A borrowed approximation: there is no kobyz in the GM table, so the Fiddle stands in for the basic texture of a bowed string, while the real kobyz is rougher and drier, its bow hair made of horsehair, so the friction is grittier. Three things to hear here. First, the drone: the second string resonates and holds, sounding all the time while the melody walks above it — in a jyrau's song it is the string that repeats one note to hold the voice up. Second, sliding without steps: there is no fingerboard, the pitch is found by squeezing the string against the handle with the fingernail, so it moves continuously and the transitions are slid, not stepped. Third, the hooves: the Kazakh küi often deliberately imitates bird calls and the sound of horse hooves, so listen for a short and repeated figure. Note that the bright violin-like long notes here are not what a real kobyz sounds like; the real one sits closer to the voice and is grittier."}
 ```
+
+## Related entries
+
+See also: [[instrument:rebab]], [[instrument:erhu]], [[instrument:yehu]], [[instrument:matouqin]], [[instrument:bowed-family]], [[instrument:violin]], [[instrument:cello]], [[instrument:dombra]], [[instrument:dutar]], [[instrument:santur-persian]].
 :::

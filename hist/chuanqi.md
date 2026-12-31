@@ -22,8 +22,11 @@ instances:
 sources:
   - 汤显祖《牡丹亭》— 万历二十六年刻本年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Chuanqi%2C%20Ming-Qing%20Drama · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -54,6 +57,28 @@ updated: 2026-12-18
 ## 延伸核对
 
 《传奇》延伸对照围绕[[glossary:kunqu]]、[[glossary:qupai]]展开；音色参照可对照[[instrument:dizi]]。条目附带的 4 条曲库参照（essen-000024、chinafolk-005544、chinafolk-008735、chinafolk-005560）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 交叉核对与延伸阅读
+
+核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[glossary:kunqu]]、[[glossary:qupai]]、[[instrument:dizi]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+
+## 听辨对照与版本说明
+
+《传奇》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
+
+先用一句话定位本页：传奇是明清长篇戏曲，曲牌体，魏良辅后的昆腔把它推上文人舞台。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+容易混淆的地方在[[glossary:kunqu|昆曲]]：发源于昆山的古老声腔与剧种，曲牌体，水磨调婉转细腻。读《传奇》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+容易混淆的地方在[[glossary:qupai|曲牌]]：有名字的曲调模板，同一曲牌可以填不同词、变出不同性格。读《传奇》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+要把《传奇》里的器乐色彩听具体，可以对照[[instrument:dizi|笛子]]：常见形制有吹孔、膜孔与六个按音孔，笛膜参与形成音色。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
+
+条目列出的 4 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“汤显祖《牡丹亭》— 万历二十六年刻本年代核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+回看《传奇》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -86,4 +111,25 @@ Chuanqi is often confused with Tang chuanqi tales. The Tang form is a classical-
 For Chuanqi, Ming-Qing Drama, further reading centres on [[glossary:kunqu]], [[glossary:qupai]]; timbre references include [[instrument:dizi]]. The 4 catalogue references (essen-000024, chinafolk-005544, chinafolk-008735, chinafolk-005560) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
 
+## Cross-check and further reading
+
+When checking this entry, read these related entries along the same timeline or stylistic thread: [[glossary:kunqu]], [[glossary:qupai]], [[instrument:dizi]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
+
+## Listening cross-references and version notes
+
+Chuanqi, Ming-Qing Drama can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: Chuanqi is the long Ming-Qing drama in qupai form, raised to the literati stage by Kunshan style after Wei Liangfu. Every reference below serves that sentence rather than opening a different topic.
+
+At the level of terms, keep [[glossary:kunqu|Kunqu]] distinct: An old vocal tradition and opera genre from Kunshan, qupai based and refined in style. Find one concrete occurrence in Chuanqi, Ming-Qing Drama, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+[[glossary:qupai|Qupai]] gives a listening cue: A named tune template — one qupai, many texts and many moods. Use it as a ruler on Chuanqi, Ming-Qing Drama: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+[[instrument:dizi|Dizi]] supplies a checkable point of timbre: A common form has an embouchure hole, a membrane hole and six finger holes; the membrane contributes to timbre. Take that description into Chuanqi, Ming-Qing Drama and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+The 4 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+When reading Chuanqi, Ming-Qing Drama, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

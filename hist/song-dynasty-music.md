@@ -26,8 +26,11 @@ sources:
   - Grove Music Online, entry "China：Song dynasty" (The New Grove Dictionary of Music and Musicians).
   - The Garland Encyclopedia of World Music, Volume 7：East Asia, Routledge.
   - 姜夔《白石道人歌曲》，宋代词乐文献。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20of%20the%20Song%20Dynasty · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 ## 中国对照
 
 宋代城市音乐与欧洲中世纪晚期城市音乐有相似处境：两者都出现职业乐人、娱乐场所和更贴近口语的歌唱。不同在于，宋词以曲牌填词，重文本格律与文人参与；欧洲城市歌曲则逐渐走向复调与记谱的精确化。一个把框架留给文字，一个把框架交给声部。
+
+## 相关条目
+
+进一步对照：[[period:traditional]]、[[instrument:guqin]]、[[glossary:qupai]]、[[glossary:jianzipu]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ First hear how a qin song stretches a poem through repetition, a hallmark of lat
 ## China, at the same time
 
 Song city music resembles late medieval European urban music in having professional players, entertainment venues and singing closer to speech. The difference is that Song ci fitted words to named tune patterns, stressing textual metre and literati participation, while European urban song moved toward polyphony and precise notation. One left the frame to the text, the other to the voices.
+
+## Related entries
+
+See also: [[period:traditional]], [[instrument:guqin]], [[glossary:qupai]], [[glossary:jianzipu]].
 :::

@@ -16,8 +16,11 @@ links:
   - "[[glossary:suspension]]"
 sources:
   - 十一和弦的叠置与音级冲突，参 The New Grove Dictionary of Music and Musicians, "Chord"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Eleventh%20Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 小十一与属十一较常见。小十一的小三度与十一度相距大九度，冲突较缓；属十一常省去三音，听起来接近挂留和弦。十一音是否出现要看具体 voicing，不能只凭和弦符号。
 
 它和挂留和弦的差别在七音与九音：挂留只替换一个和弦音，十一和弦则保留七音、九音，把十一音作为延伸。加十一音又是另一回事，后者没有七音与九音。
+
+## 相关条目
+
+进一步对照：[[glossary:ninth-chord]]、[[glossary:extended-chord]]、[[glossary:suspension]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ An eleventh chord stacks one more third above a ninth chord. The natural elevent
 Minor and dominant elevenths are the common forms. In a minor eleventh the minor third and the eleventh are a major ninth apart, so the friction is gentler; a dominant eleventh often drops the third and sounds close to a suspension. Whether the eleventh sounds depends on the voicing, not on the symbol alone.
 
 It differs from a suspended chord in keeping the seventh and ninth: a suspension replaces one chord tone, while an eleventh chord extends the stack. An added eleventh is different again, since it has neither seventh nor ninth.
+
+## Related entries
+
+See also: [[glossary:ninth-chord]], [[glossary:extended-chord]], [[glossary:suspension]].
 :::

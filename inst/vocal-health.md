@@ -31,8 +31,11 @@ sources:
   - "https://www.nidcd.nih.gov/health/taking-care-your-voice"
   - "https://www.nidcd.nih.gov/health/hoarseness"
   - "https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Vocal%20health%20and%20voice%20care · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +82,9 @@ NIDCD 建议嘶哑超过三周时就医，尤其没有感冒或流感时。若�
 记下何时开始、持续多久、近期用声量、是否伴随感染或反流症状，以及休息后是否改善，会比给自己贴病名更有帮助。恢复过程以日常功能和专业评估为依据，不以“重新唱到最高音”作为唯一标准。
 
 
+## 相关条目
+
+进一步对照：[[instrument:voice]]、[[instrument:vocal-production]]、[[instrument:children-voice]]、[[instrument:vocal-recording]]、[[concept:timbre]]。
 :::
 
 ::: en
@@ -124,4 +130,7 @@ NIDCD advises medical assessment for hoarseness lasting over three weeks, partic
 
 Note onset, duration, recent vocal demands, associated illness or reflux symptoms and whether rest helps. This is more useful than self-diagnosis. Recovery is assessed through everyday function and professional evaluation, not the highest note alone.
 
+## Related entries
+
+See also: [[instrument:voice]], [[instrument:vocal-production]], [[instrument:children-voice]], [[instrument:vocal-recording]], [[concept:timbre]].
 :::

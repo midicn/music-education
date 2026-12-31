@@ -21,8 +21,11 @@ instances:
 sources:
   - The Cambridge Companion to Hip-Hop, edited by Justin A. Williams（Cambridge University Press, 2015），用于核对芝加哥与伦敦说唱场景
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Hip Hop，用于交叉核对低音与鼓组特征
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Drill · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -50,6 +53,24 @@ drill 不是英国独有的，它先在芝加哥成形。它也不完全等于 t
 ## 延伸核对
 
 《德里尔》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:tr-808]]。条目附带的 3 条曲库参照（groove-000870、groove-000972、groove-000611）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+读完《德里尔》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
+
+先用一句话定位本页：从芝加哥到伦敦的冷峻说唱，滑音 808 低音、稀疏旋律与半速鼓组。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+把《德里尔》放回[[period:contemporary|当代]]：1945 至今：序列、电子、极简与频谱并行的时代。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+[[instrument:tr-808|TR-808]]提供了一条可核对的音色坐标——废件晶体管唱出的鼓 —— 一台商业失败品成了节奏的通用语。拿这条描述去听《德里尔》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+容易混淆的地方在[[glossary:syncopation|切分]]：把重音放在弱拍或拍与拍之间。读《德里尔》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+条目附带的 3 条曲库实例先要读清身份：它们是节奏型或片段，不是某个乐队的历史录音，也不是整首作品的替代。用它们核对速度、重音位置与留白，再把同一套耳朵带回本流派自己的唱片；示例只说明律动骨架，不替风格划定全部边界。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+回看《德里尔》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -78,5 +99,21 @@ Drill is not only British, since it formed in Chicago first. Nor is it simply tr
 
 For Drill, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:tr-808]]. The 3 catalogue references (groove-000870, groove-000972, groove-000611) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Drill can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: Cold rap from Chicago to London, with sliding 808 bass, sparse melody and half-time drums. Every reference below serves that sentence rather than opening a different topic.
+
+Historical context is not decoration. The coordinate for [[period:contemporary|Contemporary]] is: 1945 to today: serialism, electronics, minimalism and spectral music run in parallel. Read it beside the dates and places in Drill; the timeline separates conditions already present at the time from influences that formed only later.
+
+To hear the instrumental colour of Drill concretely, compare [[instrument:tr-808|The TR-808]]: Drums sung by out-of-spec transistors — a commercial flop became rhythm's common tongue. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+At the level of terms, keep [[glossary:syncopation|Syncopation]] distinct: Putting the accent on a weak beat, or between beats. Find one concrete occurrence in Drill, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+The 3 catalogue examples attached to this entry need one caveat first: they are rhythmic patterns or fragments, not historical recordings by a band and not replacements for whole works. Use them to check tempo, accent placement and spacing, then take the same ears back to the genre's own records; an example shows a rhythmic frame, not the whole boundary of a style.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+When reading Drill, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

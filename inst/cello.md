@@ -32,8 +32,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 定弦 C–G–D–A（比中提琴低一个八度）与音域范围属通行乐器学常识，各版乐器词典表述一致
   - 尾柱（endpin）19 世纪中叶起普及、以及它同时承担"固定琴身"与"耦合地板"两项功能，依通行制琴史与演奏史叙述
   - 谱号用法（低音谱号为主，高把位转次中音谱号或高音谱号）依通行记谱规范
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Cello · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

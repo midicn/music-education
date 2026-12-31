@@ -23,8 +23,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Chorale.
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2 (Oxford University Press, 2005).
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Chorale · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -52,6 +55,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《众赞歌》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:counterpoint]]、[[glossary:cadence]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（mutopia-000439、mutopia-000438、pdmx-002743、cyberhymnal-001176）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+读完《众赞歌》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
+
+先用一句话定位本页：宗教改革后的德语会众歌曲，旋律方正，人人能唱。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+历史背景不是装饰。[[period:renaissance|文艺复兴音乐]]的坐标是：声部平等、模仿与印刷术，如何让音乐从教堂走向宫廷与市镇。读《众赞歌》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+术语层面要分清[[glossary:counterpoint|对位]]：几条独立旋律同时走，各自成立又彼此咬合。回到《众赞歌》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+容易混淆的地方在[[glossary:cadence|终止式]]：和声的句号、逗号与问号。读《众赞歌》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+乐器层面先看[[instrument:organ|管风琴]]：用键盘控制气阀、让气流进入音管的气鸣乐器，音可无限持续。放回《众赞歌》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“The New Grove Dictionary of Music and Musicians, 2nd ed., entry Chorale”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+回看《众赞歌》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -80,5 +103,23 @@ A chorale is not a translation of Latin chant, since its melody and rhythm were 
 
 For Chorale, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:counterpoint]], [[glossary:cadence]]; timbre references include [[instrument:organ]]. The 4 catalogue references (mutopia-000439, mutopia-000438, pdmx-002743, cyberhymnal-001176) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Chorale can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: German congregational song of the Reformation, square in phrase and easy to sing. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:renaissance|Renaissance Music]] — Equal voices, imitation and music printing carried music from church to court and town. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+[[glossary:counterpoint|Counterpoint]] gives a listening cue: Independent melodic lines moving together, each complete and interlocking. Use it as a ruler on Chorale: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+[[glossary:cadence|Cadence]] gives a listening cue: The full stop, comma and question mark of harmony. Use it as a ruler on Chorale: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+At the level of instruments, start with [[instrument:organ|Organ]]: Keys open valves that admit air into pipes — an aerophone whose notes can sustain indefinitely. Placed inside the forces of Chorale, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+When reading Chorale, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

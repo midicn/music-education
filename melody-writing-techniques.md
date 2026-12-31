@@ -25,8 +25,11 @@ sources:
   - 勋伯格《作曲基本原理》，人民音乐出版社，关于旋律构思与动机的章节
   - 李重光《音乐理论基础》，人民音乐出版社，旋律与音程部分
   - Hindemith, The Craft of Musical Composition, 关于旋律线条构造的章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Melody%20Writing%20Techniques%20as%20Workable%20Choices · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

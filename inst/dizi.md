@@ -34,8 +34,11 @@ sources:
   - 「改良形制：七孔笛可转五种调 · 九孔笛可演奏半音阶 · 十孔笛可奏十二个半音」依通行资料
   - 「河南舞阳贾湖出土的骨笛距今约九千年，是迄今发现最早的吹奏乐器之一；笛由竖吹变为横吹、由骨变为竹」依考古与乐器史
   - 「笛子属于八音中的**竹**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Dizi · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -151,6 +154,9 @@ updated: 2026-12-18
 
 贾湖骨笛距今约九千年，是已知最早的吹奏乐器之一；笛由竖吹变横吹、由骨变竹，笛膜到宋元才从箫管移到横笛上。"笛"这个名字两千多年里指过不同的乐器，一件乐器的身份，往往比它的名字年轻。
 
+## 相关条目
+
+进一步对照：[[concept:harmonic-series]]、[[concept:chromatic]]、[[concept:timbre]]、[[concept:register]]、[[instrument:guqin]]、[[instrument:erhu]]、[[instrument:pipa]]、[[instrument:flute]]、[[instrument:crumhorn]]。
 :::
 
 ::: en
@@ -265,4 +271,8 @@ About two and a half octaves: the low register from opening and closing holes, t
 ```
 
 The bone flutes of Jiahu are about nine thousand years old, among the earliest playable instruments known. The pipe went from end-blown to transverse and from bone to bamboo, and the membrane only moved onto the flute after the Song. The name di has pointed at different instruments for two millennia; an instrument's identity is often younger than its name.
+
+## Related entries
+
+See also: [[concept:harmonic-series]], [[concept:chromatic]], [[concept:timbre]], [[concept:register]], [[instrument:guqin]], [[instrument:erhu]], [[instrument:pipa]], [[instrument:flute]], [[instrument:crumhorn]].
 :::

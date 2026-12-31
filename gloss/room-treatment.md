@@ -17,8 +17,11 @@ links:
   - "[[glossary:bass-trap]]"
 sources:
   - 房间声学与监听环境，参 Philip Newell, Recording Studio Design 与 Everest & Pohlmann, Master Handbook of Acoustics
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Room%20Treatment · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -27,6 +30,10 @@ updated: 2026-12-18
 顺序通常是先摆音箱与听音位，再处理第一反射点、后墙与墙角：中高频用吸声控制早期反射，后墙用扩散保留空间感，墙角放低频陷阱。对称布置比堆材料更重要；处理后要用测量与试听复核。
 
 常见误解是把房间贴满吸音棉。过度吸声会让声音发干、低频更突出；处理不足则混响与梳状滤波干扰判断。
+
+## 相关条目
+
+进一步对照：[[glossary:absorption]]、[[glossary:diffusion]]、[[glossary:bass-trap]]。
 :::
 
 ::: en
@@ -35,4 +42,8 @@ updated: 2026-12-18
 The order is usually speakers and listening position first, then the first reflection points, rear wall and corners: absorption for early reflections, diffusion on the rear wall to keep some space, bass traps in corners. Symmetry matters more than piling up material, and measurement plus listening should confirm the result.
 
 The usual mistake is covering every surface with foam. Too much absorption dries the sound and can make bass seem stronger; too little leaves reverb and comb filtering in the way of judgement.
+
+## Related entries
+
+See also: [[glossary:absorption]], [[glossary:diffusion]], [[glossary:bass-trap]].
 :::

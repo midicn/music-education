@@ -16,8 +16,11 @@ links:
   - "[[glossary:cadence]]"
 sources:
   - 定义、记谱与终止用法参 The New Grove Dictionary of Music and Musicians, "Hemiola"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Hemiola · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它在文艺复兴与巴洛克终止前很常见：低声部继续行进，上方声部却把三拍感压成两拍，推动终止。浪漫派也爱用它制造悬浮，勃拉姆斯的间奏曲里常能听到。
 
 **赫米奥拉不等于复节奏。** 它通常短暂，在同一节拍内重新分组，未必改变拍号；复节奏则强调不同等分同时持续。听辨时先守住原有的三拍，再数另一套两拍的重音。
+
+## 相关条目
+
+进一步对照：[[glossary:meter]]、[[glossary:cross-rhythm]]、[[glossary:cadence]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It is common before cadences in Renaissance and Baroque music: the lower parts continue while the upper parts press the triple feel into duple and drive the close. Romantic composers used it for suspension, and it is easy to hear in Brahms.
 
 **Hemiola is not polyrhythm.** It is usually brief, regroups the existing metre and need not change the time signature, whereas polyrhythm sets different equal divisions running together. To hear it, keep the original triple pulse and count the competing duple accents.
+
+## Related entries
+
+See also: [[glossary:meter]], [[glossary:cross-rhythm]], [[glossary:cadence]].
 :::

@@ -33,8 +33,11 @@ sources:
  - **代表演奏家**：「**Paulinho Da Costa · Airto Moreira · Marcos Suzano · Cyro Baptista · Carlinhos Pandeiro de Ouro**」；当代国际可见的大家「**Marcos Suzano 与 Bernardo Aguiar**」；巴西国内的参考人物「**Jorginho do Pandeiro 与 Celsinho Silva**」依专题类资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「潘德罗属**膜鸣**（Membranophone · 单面框鼓），框边小钹令它兼有**体鸣**成分——与铃鼓同为「一件乐器跨两个打击分类」」依 Hornbostel–Sachs 分类
  - 「**无固定音高**」依分类 —— 鼓面张力可调，演奏者**在高低音色间选择**而非奏出确定音阶，故不生成音域图
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Pandeiro · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -231,6 +234,9 @@ Sule Greg Wilson（卡罗来纳巧克力滴乐队，格莱美专辑《Genuine Ne
 {"type":"instrument","drum":54,"synth":"perc","phrase":[54,54,54,54,54,54],"label":"潘德罗的钹片声（借打击键位 54 近似）","label_en":"The pandeiro's jingle sound (a tambourine key stands in)","hint":"通用音色表的打击键位 54 就是铃鼓——这是潘德罗「像」的那一半。真实潘德罗「不是铃鼓」的那一半这里听不出来：鼓面张力可调（能选高音或低音）、小钹更干更少延音、以及拇指·指尖·掌根·手掌四类击法凑出的完整节奏。","hint_en":"Percussion key 54 in General MIDI is a tambourine — that is the half of the pandeiro that 「is like」 one. The half that 「is not」 is absent here: the tunable head (choose high or low), the drier jingles with shorter sustain, and the complete groove made from thumb, fingertips, heel and palm."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:tambourine]]、[[instrument:bangu]]、[[instrument:anvil]]、[[concept:timbre]]、[[concept:articulation]]。
 :::
 
 ::: en
@@ -445,4 +451,8 @@ one is a bell with a drum attached; the other is a drum with a bell attached.
 ```audiolab
 {"type":"instrument","drum":54,"synth":"perc","phrase":[54,54,54,54,54,54],"label":"潘德罗的钹片声（借打击键位 54 近似）","label_en":"The pandeiro's jingle sound (a tambourine key stands in)","hint":"通用音色表的打击键位 54 就是铃鼓——这是潘德罗「像」的那一半。真实潘德罗「不是铃鼓」的那一半这里听不出来：鼓面张力可调（能选高音或低音）、小钹更干更少延音、以及拇指·指尖·掌根·手掌四类击法凑出的完整节奏。","hint_en":"Percussion key 54 in General MIDI is a tambourine — that is the half of the pandeiro that 「is like」 one. The half that 「is not」 is absent here: the tunable head (choose high or low), the drier jingles with shorter sustain, and the complete groove made from thumb, fingertips, heel and palm."}
 ```
+
+## Related entries
+
+See also: [[instrument:tambourine]], [[instrument:bangu]], [[instrument:anvil]], [[concept:timbre]], [[concept:articulation]].
 :::

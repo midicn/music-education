@@ -31,8 +31,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「钢片琴属**体鸣**的有音高乐器 —— 振动体是钢片；键盘只是触发机构」依 Hornbostel–Sachs 分类
   - 「常见音域 C3–C8（五组）」依通行乐器资料
   - 「1886 年由法国乐器制造者 Auguste Mustel 定型」依乐器史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Celesta · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -151,6 +154,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Celesta","synth":"struck","phrase":["C4","E4","G4","C5","E5","G5"],"label":"钢片琴音色：六个等力度音","label_en":"Celesta sound — six notes at equal velocity","hint":"这组六音采用相同力度，留意音头与余音；要比较触键变化，需要另做不同力度的演奏。","hint_en":"These six notes use equal velocity. Listen to attack and decay; testing touch response requires a separate performance with changing velocity."}
 ```
 
+## 相关条目
+
+进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:glockenspiel]]、[[instrument:tubular-bells]]、[[instrument:vibraphone]]、[[instrument:timpani]]。
 :::
 
 ::: en
@@ -268,4 +274,8 @@ Keyboard size and range vary by model, and celesta parts normally sound an octav
 ```audiolab
 {"type":"instrument","gm":"Celesta","synth":"struck","phrase":["C4","E4","G4","C5","E5","G5"],"label":"钢片琴音色：六个等力度音","label_en":"Celesta sound — six notes at equal velocity","hint":"这组六音采用相同力度，留意音头与余音；要比较触键变化，需要另做不同力度的演奏。","hint_en":"These six notes use equal velocity. Listen to attack and decay; testing touch response requires a separate performance with changing velocity."}
 ```
+
+## Related entries
+
+See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:glockenspiel]], [[instrument:tubular-bells]], [[instrument:vibraphone]], [[instrument:timpani]].
 :::

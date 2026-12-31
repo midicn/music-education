@@ -24,8 +24,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Chorale prelude".
   - Peter Williams, The Organ Music of J. S. Bach (Cambridge University Press, 2nd ed. 2003).
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Chorale%20Prelude · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -16,8 +16,11 @@ links:
   - "[[glossary:opus]]"
 sources:
   - 许茨 SWV 与刊印集的对应，参 The New Grove Dictionary of Music and Musicians, "Schütz, Heinrich"；目录本体参 Werner Bittinger, Schütz-Werke-Verzeichnis（1960）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=SWV%20Sch%C3%BCtz%20Works%20Catalogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 刊印顺序不等于创作顺序。一部集子可以收进多年前写成的曲子，也可以把旧作重新编订；未刊作品则被编者放到后面。因此 SWV 号只说明「收在哪本集子、集内第几首」。
 
 同一作品往往兼有 Op. 号与 SWV 号：《葬礼音乐》是 Op. 7，也是 SWV 279–281。**引用 SWV 是在定位文本，不是在给作品排年表。**
+
+## 相关条目
+
+进一步对照：[[glossary:buxwv]]、[[glossary:bwv]]、[[glossary:opus]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Print order is not composition order. A collection could gather music written years earlier, or revise an older piece, and works never printed in his lifetime were placed at the end by the editor. An SWV number therefore says which volume a piece belongs to, and where inside it.
 
 Many works also have an opus number. The Musikalische Exequien are Op. 7 and SWV 279–281. **SWV locates a text in the printed sets; it does not date the music.**
+
+## Related entries
+
+See also: [[glossary:buxwv]], [[glossary:bwv]], [[glossary:opus]].
 :::

@@ -16,8 +16,11 @@ links:
   - "[[glossary:phase-check]]"
 sources:
   - 同点立体声对，参 Huber & Runstein, Modern Recording Techniques 与 Bartlett, Practical Recording Techniques
-  - "https://en.wikipedia.org/wiki/Special:Search?search=XY%20Pair · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 因为时间差接近零，XY 的单声道兼容性好，折叠后声像稳定，也不会因时间差产生明显梳状滤波。代价是宽度偏窄、纵深不如间隔式，且夹角越大中间越空。它适合房间反射强或需要干净中心的场合。
 
 常见误解是以为 XY 一定要成 90 度。夹角与指向要配合声源宽度；振膜无法完全重合，极近的高频仍会有细微差异。
+
+## 相关条目
+
+进一步对照：[[glossary:stereo-technique]]、[[glossary:ortf]]、[[glossary:phase-check]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ An **XY pair** places two matched microphones as close as possible, capsules sta
 With near-zero time difference, XY folds to mono well: the image stays stable and comb filtering from arrival time is minimal. The trade-off is a narrower image and less depth than spaced methods, and a wider angle can hollow out the centre. It suits reflective rooms or sources that need a solid centre.
 
 The usual mistake is assuming XY must be 90 degrees. Angle and pattern should match the source width; capsules cannot occupy exactly the same point, so slight high-frequency differences remain.
+
+## Related entries
+
+See also: [[glossary:stereo-technique]], [[glossary:ortf]], [[glossary:phase-check]].
 :::

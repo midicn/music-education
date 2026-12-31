@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「乐砧属**体鸣**的无音高乐器 —— 金属块本身振动」依 Hornbostel–Sachs 分类
   - 「打击乐谱上的乐砧常注明需要几个不同音高的砧（如高、中、低），以奏出简单的音型」依通行配器惯例
   - 「在歌剧与管弦乐里主要用于模仿冶炼、机械场景（如《游吟诗人》《莱茵的黄金》）」依乐器史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Anvil · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -88,6 +91,9 @@ updated: 2026-12-18
 
 19 世纪歌剧爱把真声音搬上舞台，铁砧、炮声、雷声都进总谱，《游吟诗人》的铁砧合唱是最出名的一例。20 世纪的作曲家和影视配乐继续用它，有人刻意淡化场景，只取那一下金属的干硬。它和鞭响器同属效果型小响器，区别在于鞭响器标的是一个时点，乐砧标的是一个地方。
 
+## 相关条目
+
+进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:whip]]、[[instrument:woodblock]]、[[instrument:gong]]、[[instrument:claves]]。
 :::
 
 ::: en
@@ -144,4 +150,8 @@ Unpitched, and a set gives only relative height, no scale, so no range chart app
 ## From Il Trovatore to film scores
 
 Nineteenth-century opera put real sounds on stage — anvils, cannon, thunder — and the Anvil Chorus in Il Trovatore is the famous case. Twentieth-century composers and film scorers kept it, some deliberately draining the scene away to leave only that dry metal. It shares the effect-instrument shelf with the whip: the whip marks a moment, the anvil marks a place.
+
+## Related entries
+
+See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:whip]], [[instrument:woodblock]], [[instrument:gong]], [[instrument:claves]].
 :::

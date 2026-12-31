@@ -23,8 +23,11 @@ instances:
 sources:
   - Valerie Wilmer, As Serious as Your Life（Quartet Books, 1977），用于核对自由爵士场景与人物
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Free jazz（Oxford University Press），用于交叉核对年代与唱片
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Free%20Jazz · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -52,6 +55,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《自由爵士》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:timbre]]、[[glossary:chromaticism]]展开；音色参照可对照[[instrument:alto-saxophone]]。条目附带的 4 条曲库参照（groove-000479、groove-000087、aria-002806、aria-004865）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《自由爵士》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：拆掉固定和弦与节拍，靠集体倾听与音色推进。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+历史背景不是装饰。[[period:contemporary|当代]]的坐标是：1945 至今：序列、电子、极简与频谱并行的时代。读《自由爵士》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+术语层面要分清[[glossary:timbre|音色]]：同一个音高、同样的响度，听起来还是两件不同的乐器。回到《自由爵士》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+[[glossary:chromaticism|半音体系]]给出了一条听辨线索——使用调外音，让和声变密、变滑、变不安。把它当作尺子量《自由爵士》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+乐器层面先看[[instrument:alto-saxophone|中音萨克斯]]：单簧片驱动一根圆锥金属管，是木管两大分类维度的交叉点。放回《自由爵士》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+条目附带的 4 条曲库实例先要读清身份：它们是节奏型或片段，不是某个乐队的历史录音，也不是整首作品的替代。用它们核对速度、重音位置与留白，再把同一套耳朵带回本流派自己的唱片；示例只说明律动骨架，不替风格划定全部边界。
+
+资料边界也要交代：本条目已声明的依据以“Valerie Wilmer, As Serious as Your Life（Quartet Books, 1977），用于核对自由爵士场景与人物”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+回看《自由爵士》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -80,5 +103,23 @@ Free jazz is not untrained people playing at random; it demands acute listening,
 
 For Free Jazz, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:timbre]], [[glossary:chromaticism]]; timbre references include [[instrument:alto-saxophone]]. The 4 catalogue references (groove-000479, groove-000087, aria-002806, aria-004865) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+The article on Free Jazz already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
+
+One sentence fixes the subject: Fixed chords and metres fall away, and collective listening drives the music. Every reference below serves that sentence rather than opening a different topic.
+
+Put Free Jazz back into [[period:contemporary|Contemporary]]: 1945 to today: serialism, electronics, minimalism and spectral music run in parallel. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
+
+The easy confusion lies in [[glossary:timbre|Timbre]]: Same pitch, same loudness, and still unmistakably two different instruments. While reading Free Jazz, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+[[glossary:chromaticism|Chromaticism]] gives a listening cue: Using notes outside the scale — denser, slippier, less settled harmony. Use it as a ruler on Free Jazz: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+At the level of instruments, start with [[instrument:alto-saxophone|Alto Saxophone]]: A single reed driving a conical metal tube — where the two axes of woodwind classification cross. Placed inside the forces of Free Jazz, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+The 4 catalogue examples attached to this entry need one caveat first: they are rhythmic patterns or fragments, not historical recordings by a band and not replacements for whole works. Use them to check tempo, accent placement and spacing, then take the same ears back to the genre's own records; an example shows a rhythmic frame, not the whole boundary of a style.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+Returning to Free Jazz, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

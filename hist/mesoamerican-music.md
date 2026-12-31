@@ -26,8 +26,11 @@ sources:
   - The Garland Encyclopedia of World Music, Volume 2：South America, Mexico, Central America, and the Caribbean, Routledge.
   - The Metropolitan Museum of Art, "Art of the Maya" and "Aztec Art" collections, essays on music and dance.
   - The British Museum, "Maya" collection, object records for musical instruments.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20of%20Mesoamerica · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 ## 中国对照
 
 中国与中美洲都在仪式中使用打击乐与管乐，并以乐器象征权力：中国的编钟和编磬列入礼制，中美洲的鼓与排箫出现在祭祀图像里。差别在于，中国发展出可书写的律吕制度，让音高可以跨代校准；中美洲的音乐知识留在器物与身体实践中，靠仪式反复传递。
+
+## 相关条目
+
+进一步对照：[[period:traditional]]、[[instrument:pan-flute]]、[[instrument:drum-kit]]、[[glossary:scale]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ There is no Mesoamerican music in the library. Andean pan-pipe ensembles are the
 ## China, at the same time
 
 China and Mesoamerica both used percussion and pipes in ritual and made instruments symbols of power: Chinese bell and stone-chime sets entered the ritual system, while Mesoamerican drums and pan-pipes appear in sacrifice imagery. The difference is that China developed a writable lü system that let pitch be calibrated across generations, whereas Mesoamerican musical knowledge lived in objects and bodily practice, transmitted by repeating the rite.
+
+## Related entries
+
+See also: [[period:traditional]], [[instrument:pan-flute]], [[instrument:drum-kit]], [[glossary:scale]].
 :::

@@ -29,8 +29,11 @@ sources:
   - 「鼓组本身不是一件乐器，而是**多件打击乐器的组合** —— 之所以被视为一个整体，是因为由一个人同时演奏」依乐器史与通行认知
   - 「底鼓与踩镲用脚控制，其余用手持鼓棒击奏 —— 四肢分工是其技法的核心」依通行演奏惯例
   - 「20 世纪初随爵士乐在美国成型，此前各件分散在新奥尔良的行进乐队与剧场乐队里」依乐器史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Drum%20Kit · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -140,6 +143,9 @@ updated: 2026-12-18
 {"type":"instrument","drum":35,"synth":"perc","phrase":[35,42,38,42,35,42,38,49],"label":"一个基本的鼓组节奏型：底鼓与踩镲加军鼓","label_en":"A basic kit pattern — kick and hi-hat with the snare","hint":"注意四个层次如何同时进行：底鼓、踩镲、军鼓、以及它们之间的空隙","hint_en":"Hear four layers at once: kick, hi-hat, snare — and the space between them."}
 ```
 
+## 相关条目
+
+进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:snare-drum]]、[[instrument:bass-drum]]、[[instrument:cymbals]]、[[instrument:latin-percussion]]。
 :::
 
 ::: en
@@ -249,4 +255,7 @@ That is why the kit evolved alongside recording: double pedals, triggers and pad
 {"type":"instrument","drum":35,"synth":"perc","phrase":[35,42,38,42,35,42,38,49],"label":"一个基本的鼓组节奏型：底鼓与踩镲加军鼓","label_en":"A basic kit pattern — kick and hi-hat with the snare","hint":"注意四个层次如何同时进行：底鼓、踩镲、军鼓、以及它们之间的空隙","hint_en":"Hear four layers at once: kick, hi-hat, snare — and the space between them."}
 ```
 
+## Related entries
+
+See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:snare-drum]], [[instrument:bass-drum]], [[instrument:cymbals]], [[instrument:latin-percussion]].
 :::

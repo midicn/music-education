@@ -30,8 +30,11 @@ sources:
   - 「名称源自希腊语 ophis（蛇）+ kleis（键），即「带键的蛇形号」」依乐器史
   - 「19 世纪初出现，19 世纪后期被大号取代」依乐器史
   - 「在活塞出现之前，'一孔一键'的取音方式在低音区反应迟钝、密封困难，这是它被淘汰的直接原因」依乐器制作与演奏通识
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ophicleide · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

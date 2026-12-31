@@ -23,8 +23,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 班苏里的竹制单管、六至七个指孔、横吹锐边发声、滚管与半孔取音，参 Wikipedia "Bansuri" 与 The New Grove Dictionary of Music and Musicians "Bansuri" 条目
   - https://www.oxfordmusiconline.com/grovemusic · Pannalal Ghosh 把班苏里推上古典独奏舞台、Hariprasad Chaurasia 的现代影响，参 Grove "Bansuri" 与印度音乐通行叙述；南印度 venu 的形制差异见 Grove 相应条目
   - 曲库无班苏里录音，实例取 C1 的印度旋律与西洋长笛曲作参照，逐条在 why 里写明取材角度
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20bansuri · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -144,6 +147,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["C4","D4","E4","G4","A4","C5","A4","G4"],"label":"一口气里的五声：C–D–E–G–A","label_en":"Five notes in one breath: C–D–E–G–A","hint":"通用音色表里没有班苏里，这里借长笛近似：听气声与音头，以及尽量不换气的连句。真实的班苏里还有两样这条试听件给不了：一、滚管与半孔做出的滑音和微分音；二、竹管的泛音结构与「气」的粗细——长笛是金属管，声音更亮更直。","hint_en":"The General MIDI table has no bansuri, so a Western flute stands in: listen to the breath, the onset, and the attempt to keep a phrase in one breath. Two things the sample cannot give you: the slides and microtones made by rolling the tube and half-holing, and the bamboo bore's overtone colour — the metal flute is brighter and straighter."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:flute]]、[[instrument:ney]]、[[instrument:recorder]]。
 :::
 
 ::: en
@@ -262,4 +268,8 @@ The bansuri was long at home in folk music, film music and herding songs. Pannal
 ```audiolab
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["C4","D4","E4","G4","A4","C5","A4","G4"],"label":"一口气里的五声：C–D–E–G–A","label_en":"Five notes in one breath: C–D–E–G–A","hint":"通用音色表里没有班苏里，这里借长笛近似：听气声与音头，以及尽量不换气的连句。真实的班苏里还有两样这条试听件给不了：一、滚管与半孔做出的滑音和微分音；二、竹管的泛音结构与「气」的粗细——长笛是金属管，声音更亮更直。","hint_en":"The General MIDI table has no bansuri, so a Western flute stands in: listen to the breath, the onset, and the attempt to keep a phrase in one breath. Two things the sample cannot give you: the slides and microtones made by rolling the tube and half-holing, and the bamboo bore's overtone colour — the metal flute is brighter and straighter."}
 ```
+
+## Related entries
+
+See also: [[instrument:flute]], [[instrument:ney]], [[instrument:recorder]].
 :::

@@ -20,6 +20,10 @@ sources:
   - https://midi.org/summary-of-midi-1-0-messages
   - https://midi.org/about-midi-part-3midi-messages
 updated: 2026-11-03
+reviewed_on: 2026-11-03
+next_review: 2027-05-02
+freshness: current
+source_level: B
 ---
 
 ::: zh

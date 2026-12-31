@@ -16,8 +16,11 @@ links:
   - "[[glossary:additive-rhythm]]"
 sources:
   - 定义与节拍层级参 The New Grove Dictionary of Music and Musicians, "Rhythm"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Divisive%20Rhythm · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 分割产生稳定的脉搏和规则重音，但表层仍可用切分、连音与交错重音打破。进行曲、圆舞曲的骨架都是分割性的，听觉上的复杂并不取消底层的等分。
 
 **分割节奏不是「简单节奏」。** 它描述时间如何被划分，不描述表面是否热闹；复节奏的每一层也各自分割。与附加节奏对照，一个向下分，一个向上加。分析时问：单位被分成几份，重音落在哪一层。
+
+## 相关条目
+
+进一步对照：[[glossary:rhythm]]、[[glossary:meter]]、[[glossary:additive-rhythm]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Division produces a steady pulse and regular accents, yet the surface can still be disturbed by syncopation, tuplets and cross-accents. A march or a waltz is divisive at its base; surface complexity does not cancel the underlying equal division.
 
 **Divisive rhythm is not "simple rhythm".** It describes how time is divided, not how busy the surface is, and each layer of a polyrhythm is divided too. Set against additive rhythm, one divides downwards and the other adds upwards. Ask how many parts the unit is divided into, and which level carries the accent.
+
+## Related entries
+
+See also: [[glossary:rhythm]], [[glossary:meter]], [[glossary:additive-rhythm]].
 :::

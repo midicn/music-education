@@ -32,8 +32,11 @@ sources:
   - 「木鱼原为佛教寺院的法器，诵经时用以打节拍；后进入民族管弦乐队与戏曲乐队作为节奏乐器」依通行资料
   - 「名字来自其形制 —— 早期木鱼多雕成鱼形」依通行资料
   - 「木鱼属于八音中的**木**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Muyu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

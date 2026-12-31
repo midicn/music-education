@@ -31,8 +31,11 @@ sources:
   - 「音域记谱 B♭3–F♯6（实音 D♭2–A♭4）」依通行配器资料
   - 「是萨克斯族里音最低的常规成员（低音萨克斯 Bass Saxophone 罕见）」依通行配器惯例
   - ⚠️ 库内没有标题可确认为上低音萨克斯的曲目 —— 本条给出的是**同族其他支**的曲目作音区对照，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Baritone%20Saxophone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「钢琴属**弦鸣**乐器 —— 振源是弦；键盘只是操作界面」依 Hornbostel–Sachs 分类
   - 「标准音域 A0–C8（88 键）」依通行制琴规格
   - https://www.acs.psu.edu/drussell/Demos.html · 「击弦机使音量与音色随触键力度变化 —— 这是它与大键琴最根本的区别」依乐器史与乐器声学
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Piano · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -143,6 +146,9 @@ A0 到 C8，八十八个键，七个多八度。常用区到 C7 为止，最上�
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A0","A2","A4","C6","C8"],"label":"钢琴的音域：从最低 A0 到最高 C8","label_en":"The piano's range — from A0 up to C8","hint":"注意低音的厚与高音的亮 —— 这个跨度是它成为「通用乐器」的原因","hint_en":"Hear the depth at the bottom and the brightness at the top — this span is why it became the universal instrument."}
 ```
 
+## 相关条目
+
+进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:harpsichord]]、[[instrument:clavichord]]、[[instrument:celesta]]、[[instrument:organ]]。
 :::
 
 ::: en
@@ -252,4 +258,8 @@ It also cannot do one thing: a struck note only decays. It will not hold like an
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A0","A2","A4","C6","C8"],"label":"钢琴的音域：从最低 A0 到最高 C8","label_en":"The piano's range — from A0 up to C8","hint":"注意低音的厚与高音的亮 —— 这个跨度是它成为「通用乐器」的原因","hint_en":"Hear the depth at the bottom and the brightness at the top — this span is why it became the universal instrument."}
 ```
+
+## Related entries
+
+See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:harpsichord]], [[instrument:clavichord]], [[instrument:celesta]], [[instrument:organ]].
 :::

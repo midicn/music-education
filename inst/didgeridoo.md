@@ -20,10 +20,13 @@ instances:
   - pdmx-000415 | 亨德尔—哈尔沃森《帕萨卡利亚》—— 低音线循环、上方变奏；对照「周期性重复」与「循环换气造成的连续」两种持续。曲库无该乐器录音（C1 · CC0）
   - pdmx-000951 | 布克斯特胡德《D 小调帕萨卡利亚》BuxWV 161 —— 固定低音在 D 小调上循环，低音中心几乎不变；对照迪吉里杜管一口气不断的基音。曲库无该乐器录音（C1 · CC0）
 sources:
-  - https://en.wikipedia.org/wiki/Special:Search?search=The%20didgeridoo · 材料、长度、423.121.11 分类与循环换气/泛音机制，参 Wikipedia "Didgeridoo" 与民族音乐学资料
   - 约尔努的 yidaki、阿纳姆地仪式与性别/社群规定，参 Yothu Yindi Foundation 等公开资料；各地差异并录
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20didgeridoo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+  - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +97,9 @@ updated: 2026-12-18
 2. 嘴唇与声道，不是指孔：持续基音加上泛音与音色变化，才是它的「旋律」。
 3. 循环换气让声音不断：但它的归属很具体；演奏前先问语境与许可。
 
+## 相关条目
+
+进一步对照：[[instrument:natural-trumpet]]、[[instrument:ney]]、[[instrument:pan-flute]]。
 :::
 
 ::: en
@@ -164,4 +170,8 @@ In Yolŋu and other communities it appears in ceremony and song cycles with clap
 1. Termites first, people second: the bore is made by termites, and every tube has its own voice.
 2. Lips and vocal tract, not finger holes: a drone plus overtones and colour is the instrument's "melody".
 3. Circular breathing keeps it continuous: but ownership is specific; ask about context and permission before playing.
+
+## Related entries
+
+See also: [[instrument:natural-trumpet]], [[instrument:ney]], [[instrument:pan-flute]].
 :::

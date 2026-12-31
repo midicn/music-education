@@ -24,8 +24,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Violoncello".
   - Robin Stowell, ed., The Cambridge Companion to the Cello (Cambridge University Press, 1999).
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Cello%20Sonata%20Turns · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -58,6 +61,10 @@ updated: 2026-12-18
 ## 延伸核对
 
 《大提琴奏鸣曲的转折》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:sonata]]展开；音色参照可对照[[instrument:cello]]、[[instrument:piano]]。条目附带的 4 条曲库参照（musicnet-000166、musicnet-000168、musicnet-000198、musicnet-000224）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 交叉核对与延伸阅读
+
+核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:classical]]、[[instrument:cello]]、[[glossary:sonata]]、[[instrument:piano]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
 :::
 
 ::: en
@@ -92,4 +99,7 @@ This turn belongs to [[period:classical]]; the instrument is the [[instrument:ce
 For The Cello Sonata Turns, its time coordinate is [[period:classical]]; further reading centres on [[glossary:sonata]]; timbre references include [[instrument:cello]], [[instrument:piano]]. The 4 catalogue references (musicnet-000166, musicnet-000168, musicnet-000198, musicnet-000224) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
 
+## Cross-check and further reading
+
+When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:classical]], [[instrument:cello]], [[glossary:sonata]], [[instrument:piano]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

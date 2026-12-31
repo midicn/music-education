@@ -26,11 +26,13 @@ instances:
  - chinafolk-006577 | 《请你答应我俩配成双》 —— 「配成双」： **Ravi Shankar 与 George Harrison 的 1968 年《白专辑》巡演** —— 一件乐器靠一次跨界合作完成世界性推广， 正是这首吉林对唱小调写的「你我配成双」；曲库无西塔琴语料， 取这首以两人对唱作体裁同源参照（C3 · 仅限学习研究）
  - chinafolk-005263 | 《两根金线牵砻杠》 —— 「两根金线」： 西塔琴上是两组弦各拉各的， **一组唱旋律、一组只管响**， 这首江苏小调里的两根线一前一后牵着走， 正是「两层声音同时在场」的另一种写法；曲库无西塔琴语料， 取这首以双线写劳动呼应的民歌作体裁同源参照（C3 · 仅限学习研究）
 sources:
- - https://en.wikipedia.org/wiki/Special:Search?search=The%20sitar · 西塔琴史（Wikipedia Sitar + Britannica Sitar + 世界乐器数据库 worldinstruments 的 sitar 条目 + 印度斯坦尼音乐文献 + 拉贾斯坦与北方印度的乐器图录）—— **主线：品是一块可以滑动的木头**—— **名称**：波斯语 **setar（سیتار）**，**se 是「三」、tar 是「弦」，字面义是「三弦的乐器」**；印度斯坦尼语与乌尔都语皆作 sitar。 **而现代西塔琴实际有 6–7 根弦**—— **名字停在最典型的样子上**（对照「名字史」系列里都塔尔说二却可有十四根弦 · 桑图尔说一百根弦却只有七十二根）。 **形制**：**葫芦形共鸣箱（gourd）**，**下腹挖空蒙羊皮（parchment）作共鸣面**；**长而宽的平置指板**（**平置的宽指板是西塔琴的视觉签名**，与其他弹拨器的窄指板相反）； **可移动的弧形琴码（bridge）—— 它的品不是固定品丝，而是一块可以沿指板滑动的弧形琴码**，**沿琴码滑动即改变弦长以取得不同音高**；**约 20–25 个可移动品**（常见说法约 20–24）；**琴头有雕饰**（常雕成神兽或花）。 **弦**：**主旋律弦 1–4 根**（常用钢丝）＋**共鸣弦（chikari / tanpura 弦）若干根**（通常 2–5 根）—— **持续音是它的标志**。 **拨片用拇指甲（wire）**—— **右手拇指套着金属护甲拨弦，是整部图鉴里最特别的触弦方式**； **琴码上系有羊皮圈（baddhi）以形成「半开音」**，与塔布拉的半开音鼓腔是同一族技法。 **调式体系**：**十二个 raga**（大斯坦尼 raga 体系）； **thaat 是七音音阶的母型，raga 是它的具体运用**； **「一个 raga 不是一首曲，是一套关于如何按这个音阶上行与落下的规则」**—— **这是其他条目「调式不是音阶集合而是行为规则」的最佳标本**。 **装饰音**：**meend（滑音）· gamak（滑音）· hasta（手指击弦）· murki（装饰）**； **meend 与 gamak 是西塔琴的标志**—— **「手指出声」：用左手手指在弦上按出装饰**。 **史实与制度**：**拉贾斯坦与北方印度的宫廷与民间传统**； **Ravi Shankar 与 George Harrison 的 1968 年《白专辑》巡演把它带进全球流行文化**—— **一件乐器靠一次跨界合作完成世界性推广**； **梵语里的 sitar 是「女性」一词（对应梵语 swā-）**，**词源上与「母亲」相关**；**巴基斯坦与孟加拉亦有 sitar**。 **HS**：**弦鸣 · 拨弦 · 321.321**（有颈碗形鲁特琴 · plucked）。
  - 对照线 —— **oud（乌德琴）**： **HS 321.321-6 与西塔琴同科**， **编号完全相同这件事本身就是一条历史证据**（对照「出口后的变种」：乌德琴出欧洲加品格 → 鲁特琴）；**santur（桑图尔）**： **同一条解法的两件琴** —— 桑图尔改的是**弦下的桥**， 西塔琴改的是**弦上那块可以推着走的木料**， 一家把音准做成调音时定死的东西， 另一家把它交还给演奏者；**cimbalom（钦巴龙）**： **桑图尔那条路线的机械化终点**（桥加踏板加全半音）；**qanun（卡农琴）**： **在演奏中改音高的那一种**（铜片杠杆压弦）， 与西塔琴推一下琴码就换一格的即时性最接近；**tanbur（弹布尔）· dutar（都塔尔）· dombra（冬不拉）**： **亚洲长颈拨弦的邻居**， 它们的品是缠在指板上的丝弦， **一改几何就改不动的琴**；**violin（小提琴）**： **在北印度古典音乐里与小提琴、萨朗吉、塔布拉同台** —— 小提琴有旋律但音高固定， 塔布拉能自由调音却发不出旋律， 两种乐器各占一半；**harmonium（簧风琴）**： **北印度歌唱伴奏里的键盘件**， 与西塔琴、塔布拉一起构成「唱为主、琴为辅」的编制。
  - ⚠️ 这一条只写拉贾斯坦与北方印度的大西塔琴一种形制， 更大的低音变体等不在这一条展开
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20sitar · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -171,6 +173,9 @@ HS 分类：弦鸣（Chordophone）· 拨弦 · 有颈碗形鲁特琴（321.321�
 4. **常见误区**：① 用吉他或小提琴的方式弹西塔琴——西塔琴的品能推、meend 是灵魂，不能套用；② 一上来就练复杂装饰——raga 装饰要按规则即兴，要在基本音阶稳后才碰；③ 忽视 mizrab 角度——拨片角度不对音色会闷且伤指。
 5. **自测标准**：mizrab 拨弦音头干净；能推弦做可控滑音；简单 raga 音阶与核心乐句能弹出。达到这三条，就可以跟简单 raga 框架练习了。
 
+## 相关条目
+
+进一步对照：[[instrument:oud]]、[[instrument:santur]]、[[instrument:cimbalom]]、[[instrument:qanun]]、[[instrument:tanbur]]、[[instrument:dutar]]、[[instrument:dombra]]、[[instrument:violin]]、[[instrument:harmonium]]。
 :::
 
 ::: en
@@ -323,4 +328,7 @@ core is "mizrab plucking, meend slides and the raga framework".
    raga's scale and core phrases played through. Meet these three and you can follow simple raga framework
    drills.
 
+## Related entries
+
+See also: [[instrument:oud]], [[instrument:santur]], [[instrument:cimbalom]], [[instrument:qanun]], [[instrument:tanbur]], [[instrument:dutar]], [[instrument:dombra]], [[instrument:violin]], [[instrument:harmonium]].
 :::

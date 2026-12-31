@@ -17,8 +17,11 @@ links:
   - "[[concept:motive]]"
 sources:
   - 固定音型的定义、类型与历史用法，参 The New Grove Dictionary of Music and Musicians, "Ostinato"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ostinato · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -27,6 +30,10 @@ updated: 2026-12-18
 固定音型与「主题」不同：主题是要被发展、被回答的完整陈述，固定音型则故意不发展，保持原样，让别的东西在它上面变化。它可以是背景（恰空、帕萨卡利亚的低音），也可以是动力（摇滚鼓组的节奏型），还可以是结构骨架（整首曲子按同一个循环组织）。**固定音型越短、越稳定，上方声部的自由就越容易被听出来。**
 
 常见误解是把固定音型当成「重复的旋律」，以为只要旋律重复就算。固定音型通常原样反复、位置稳定；如果每次重复都移调、加花或改变节奏，那更接近变奏或模进。另一个误解是以为固定音型只属于早期音乐；从巴洛克到极简主义、摇滚与电子舞曲，它都是最常见的组织手段之一。**判断固定音型，听它是否在同一层上持续回来，而不只是听它是否重复。**
+
+## 相关条目
+
+进一步对照：[[concept:rhythm]]、[[glossary:texture]]、[[concept:motive]]。
 :::
 
 ::: en
@@ -35,4 +42,8 @@ updated: 2026-12-18
 An ostinato differs from a theme. A theme is a complete statement meant to be developed and answered; an ostinato is deliberately not developed, so that something else can change over it. It can be a background (the bass of a chaconne or passacaglia), a driving force (a rock drum pattern), or a structural frame (a whole piece organised around one loop). **The shorter and more stable the ostinato, the more clearly the freedom of the upper parts can be heard.**
 
 The common misconception is to call any repeated melody an ostinato. An ostinato normally repeats unchanged and keeps its place; if each return is transposed, decorated or rhythmically altered, it is closer to variation or sequence. Another misconception is that ostinato belongs only to early music. From the Baroque to minimalism, rock and electronic dance music, it is one of the most common organising devices. **To identify an ostinato, hear whether it keeps returning on the same layer, not merely whether something repeats.**
+
+## Related entries
+
+See also: [[concept:rhythm]], [[glossary:texture]], [[concept:motive]].
 :::

@@ -16,8 +16,11 @@ links:
   - "[[glossary:suite]]"
 sources:
   - 戏剧配乐的功能与十九世纪代表作品，参 The New Grove Dictionary of Music and Musicians, "Incidental music"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Incidental%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 十九世纪这类音乐常由一部戏催生出一整套管弦乐，如门德尔松为《仲夏夜之梦》所作；其中若干段后来编成组曲单独演出。二十世纪电影配乐吸收了它的写法，舞台演出则保留现场演奏的传统。
 
 听戏剧配乐，要把它放回戏剧结构：哪一段在换景，哪一段在等观众入场，哪一段替台词留白。**它的成败不在旋律是否动听，而在是否让舞台的时间顺滑地过去。**
+
+## 相关条目
+
+进一步对照：[[glossary:overture]]、[[glossary:opera]]、[[glossary:suite]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 In the nineteenth century a single play often produced a whole orchestral score, as with Mendelssohn's music for A Midsummer Night's Dream; selected numbers were later arranged as a concert suite. Film scoring absorbed its methods in the twentieth century, while the stage kept live performance.
 
 To hear incidental music, put it back into the play's structure: which passage covers a scene change, which waits for the audience to sit, which leaves space after a line. **Its success lies not in a memorable tune but in making stage time pass smoothly.**
+
+## Related entries
+
+See also: [[glossary:overture]], [[glossary:opera]], [[glossary:suite]].
 :::

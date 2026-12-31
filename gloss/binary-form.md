@@ -16,8 +16,11 @@ links:
   - "[[glossary:sonata-form]]"
 sources:
   - 二部曲式的类型、反复与回归写法，参 The New Grove Dictionary of Music and Musicians, "Binary form"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Binary%20Form · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 第一部在新调上完满收住，叫**分段二部**；停在半终止或转调途中，叫**连续二部**，第二部必须接着把调性走回来。若第二部后段带回第一部的开头，称**回归二部**，但回来的通常只是一句，不是完整的 A。
 
 判断二部曲式，看两部分如何分工，不要数主题。 若第二部完整独立地再现 A，形成对称，那已是三部曲式；只带回开头便转收尾，仍属二部。
+
+## 相关条目
+
+进一步对照：[[glossary:ternary-form]]、[[glossary:repeat-sign]]、[[glossary:sonata-form]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 If the first part closes fully in the new key it is **sectional** binary; if it stops on a half cadence or mid-modulation it is **continuous**, and the second must bring the key home. If the later part recalls the opening in the tonic, the form is **rounded binary**; but only the head of A returns.
 
 Judge binary form by how the two halves divide the work, not by counting themes. A complete, independent return of A makes it ternary; a brief recall that turns to the close is still binary.
+
+## Related entries
+
+See also: [[glossary:ternary-form]], [[glossary:repeat-sign]], [[glossary:sonata-form]].
 :::

@@ -16,8 +16,11 @@ links:
   - "[[glossary:chord]]"
 sources:
   - 三种类型、构造与解决参 The New Grove Dictionary of Music and Musicians, "Augmented sixth chord"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Augmented%20Sixth%20Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它们都是前属变和弦，常接属和弦或终止四六。德国六和弦听起来像属七和弦，但低音是降六级而不是属音，功能也属下属准备；直接解决到属时容易产生平行五度，常借终止四六缓冲。
 
 **名称里的「六」指增六度音程**，不是三和弦的第一转位；三种类型也不是三个不同根音的和弦，而是同一框架上的不同变体。等音重拼能改变记谱与去向，听感相近而功能不同。
+
+## 相关条目
+
+进一步对照：[[glossary:interval]]、[[glossary:cadence]]、[[glossary:chord]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 All three are chromatic predominants, normally leading to the dominant or a six-four. The German sixth sounds like a dominant seventh, but its bass is ♭6, not 5, and it functions as subdominant preparation; resolving it directly can produce parallel fifths, so a six-four is often used.
 
 **The "sixth" in the name is an interval**, not the first inversion of a triad, and the three types are not chords on different roots but variants of one framework. Enharmonic respelling can change the notation and destination while sounding the same.
+
+## Related entries
+
+See also: [[glossary:interval]], [[glossary:cadence]], [[glossary:chord]].
 :::

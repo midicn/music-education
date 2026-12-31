@@ -19,6 +19,10 @@ sources:
   - https://tech.ebu.ch/files/live/sites/tech/files/shared/tech/tech3341v4_0.pdf
   - https://support.spotify.com/au/artists/article/loudness-normalization/
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

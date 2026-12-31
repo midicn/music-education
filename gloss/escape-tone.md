@@ -17,8 +17,11 @@ links:
   - "[[glossary:non-chord-tone]]"
 sources:
   - 逃音（échappée）的定义，参 The New Grove Dictionary of Music and Musicians, "Non-chord tone"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Escape%20Tone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

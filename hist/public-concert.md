@@ -22,8 +22,11 @@ instances:
 sources:
   - Weber, The Great Transformation of Musical Taste（Cambridge, 2008），用于核对公共音乐会与曲目变迁
   - Grove Music Online 的 Concert 与 London 条目，用于交叉核对班尼斯特、所罗门音乐会
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Public%20Concert · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -54,6 +57,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《公共音乐会兴起》时间坐标落在[[period:baroque]]、[[period:classical]]；延伸对照围绕[[glossary:oratorio]]、[[glossary:symphony]]展开。条目附带的 3 条曲库参照（pdmx-001399、pdmx-002210、pdmx-001715）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+读完《公共音乐会兴起》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
+
+先用一句话定位本页：售票、租厅与订阅制，把音乐从宫廷推向市场。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+历史背景不是装饰。[[period:baroque|巴洛克音乐]]的坐标是：通奏低音、大小调与戏剧性表达，如何催生歌剧、协奏曲与赋格。读《公共音乐会兴起》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+历史背景不是装饰。[[period:classical|古典主义音乐]]的坐标是：清晰的句法、奏鸣曲式与公共音乐会，如何把音乐变成市民的艺术。读《公共音乐会兴起》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+容易混淆的地方在[[glossary:oratorio|清唱剧]]：有叙事、无舞台的大型声乐戏剧，合唱地位突出。读《公共音乐会兴起》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+[[glossary:symphony|交响曲]]给出了一条听辨线索——为管弦乐队写的多乐章作品，不是「放大的奏鸣曲」。把它当作尺子量《公共音乐会兴起》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“Weber, The Great Transformation of Musical Taste（Cambridge, 2008），用于核对公共音乐会与曲目变迁”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+回看《公共音乐会兴起》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -85,5 +108,23 @@ This turn spans [[period:baroque]] and [[period:classical]]; see [[glossary:orat
 
 For The Public Concert, its time coordinate is [[period:baroque]], [[period:classical]]; further reading centres on [[glossary:oratorio]], [[glossary:symphony]]. The 3 catalogue references (pdmx-001399, pdmx-002210, pdmx-001715) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+The Public Concert can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: Tickets, rented halls and subscriptions turn music from court service into a market. Every reference below serves that sentence rather than opening a different topic.
+
+Put The Public Concert back into [[period:baroque|Baroque Music]]: Basso continuo, major-minor tonality and dramatic expression gave birth to opera, the concerto and the fugue. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
+
+Set the time coordinate first: [[period:classical|Classical Music]] — Clear phrasing, sonata form and public concerts turned music into an art for the concert-going public. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+The easy confusion lies in [[glossary:oratorio|Oratorio]]: A large vocal drama with narrative but no staging, in which the chorus carries unusual weight. While reading The Public Concert, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+At the level of terms, keep [[glossary:symphony|Symphony]] distinct: A large multi-movement work for orchestra — not an oversized sonata. Find one concrete occurrence in The Public Concert, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+Returning to The Public Concert, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

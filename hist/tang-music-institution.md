@@ -26,8 +26,11 @@ sources:
   - 崔令钦《教坊记》（唐代教坊史料）。
   - Grove Music Online, entry "China：Tang dynasty" (The New Grove Dictionary of Music and Musicians).
   - The Garland Encyclopedia of World Music, Volume 7：East Asia, Routledge.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20Institutions%20of%20the%20Tang%20Dynasty · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 ## 中国对照
 
 唐乐本身是中国音乐史的一段。若与同时期的拜占庭或伊斯兰世界比较，唐宫廷以机构（教坊、梨园）和调名体系（二十八调）吸收外来音乐，伊斯兰世界则以马卡姆与节奏型吸收希腊和波斯遗产；两者都把外来元素制度化，但中国更重曲目与表演机构，伊斯兰更重调式理论与即兴框架。
+
+## 相关条目
+
+进一步对照：[[period:traditional]]、[[instrument:pipa]]、[[glossary:gongdiao]]、[[glossary:daqu]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ In Three Variations on Yangguan, hear how a poem is stretched by repetition; in 
 ## China, at the same time
 
 Tang music is itself a chapter of Chinese history. Against contemporary Byzantium or the Islamic world, the Tang court absorbed foreign music through institutions (Music Bureau, Pear Garden) and a system of modal names (twenty-eight modes), while the Islamic world absorbed Greek and Persian heritage through maqam and rhythmic cycles. Both institutionalised the foreign, but China emphasised repertoire and performance organisations, while Islam emphasised modal theory and improvisational frames.
+
+## Related entries
+
+See also: [[period:traditional]], [[instrument:pipa]], [[glossary:gongdiao]], [[glossary:daqu]].
 :::

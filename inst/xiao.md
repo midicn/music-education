@@ -35,8 +35,11 @@ sources:
   - 「箫在汉代称『竖篴』，初为四孔，西汉增至五孔，西晋乐工列和与荀勖改为六孔；形制至清代完全定型」依通行资料
   - 「闽南与中国台湾的南音洞箫（尺八）是 14 世纪传入日本、演化为日本尺八的原型」依通行资料
   - 「箫属于八音中的**竹**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Xiao · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

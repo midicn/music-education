@@ -15,6 +15,10 @@ sources:
   - 本站自订说明，据实描述本站工具区的功能与实现方式
   - https://musictheory.pugetsound.edu/mt21c/VoiceLeadingSeventhChordsIntro.html
 updated: 2026-11-03
+reviewed_on: 2026-11-03
+next_review: 2027-05-02
+freshness: current
+source_level: B
 ---
 
 ::: zh

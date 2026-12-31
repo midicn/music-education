@@ -16,8 +16,11 @@ links:
   - "[[glossary:cello]]"
 sources:
   - 通奏低音的编制与历史用法，参 The New Grove Dictionary of Music and Musicians, "Continuo"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Basso%20Continuo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它不是一个声部，而是一个小组；谱面上通常只有低音线与数字，实际音响取决于人数、乐器组合与演奏者的实现。从 1600 年前后到 1750 年前后，它是协奏曲、康塔塔与歌剧的标配，随后逐渐让位于写定的伴奏。
 
 把通奏低音等同于羽管键琴是一种窄化：大提琴、巴松管、低音琉特琴都可能参与；而数字低音只是它的记谱方式，两者不能互换使用。
+
+## 相关条目
+
+进一步对照：[[glossary:figured-bass]]、[[glossary:harpsichord]]、[[glossary:cello]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It is a group rather than a single part. The score usually carries only a bass line and figures; the sound depends on numbers, instruments and the player's realisation. It was standard in concertos, cantatas and opera from about 1600 to 1750, then gave way to written-out accompaniment.
 
 Equating continuo with the harpsichord narrows it too far. Cello, bassoon and bass lute may join, and figured bass is only its notation, not a synonym for the practice.
+
+## Related entries
+
+See also: [[glossary:figured-bass]], [[glossary:harpsichord]], [[glossary:cello]].
 :::

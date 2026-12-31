@@ -16,8 +16,11 @@ links:
   - "[[glossary:ribbon-microphone]]"
 sources:
   - 电容换能与供电，参 Huber & Runstein, Modern Recording Techniques 与 Bartlett, Practical Recording Techniques
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Condenser%20Microphone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 多数电容麦需要 48 伏幻象供电来驱动内部电路，有的还带衰减、低切与指向切换。它灵敏度高，录安静声源轻松，但在近距离强声压前容易过载；潮湿环境也可能让振膜出问题。
 
 常见误解是把电容麦等同于人声麦。它同样适合原声乐器、房间声与合唱；真正要判断的是声源动态、摆放距离与是否需要供电，而不是标签。
+
+## 相关条目
+
+进一步对照：[[glossary:microphone]]、[[glossary:polar-pattern]]、[[glossary:ribbon-microphone]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ A **condenser microphone** forms a capacitor between a thin diaphragm and a back
 Most condensers need 48-volt phantom power for their internal electronics, and many offer pads, low-cut filters and switchable patterns. High sensitivity makes quiet sources easy to record, yet close loud sources can overload them, and damp conditions may trouble the diaphragm.
 
 The usual mistake is treating condensers as vocal microphones only. They suit acoustic instruments, room sound and choirs just as well. Judge the source, working distance and power requirement rather than the label.
+
+## Related entries
+
+See also: [[glossary:microphone]], [[glossary:polar-pattern]], [[glossary:ribbon-microphone]].
 :::

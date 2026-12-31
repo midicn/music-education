@@ -20,6 +20,10 @@ sources:
   - "https://academic.oup.com/book/49267"
   - rubato 的「借还」定义与历史用法，参 The New Grove Dictionary of Music and Musicians, "Rubato"
 updated: 2026-11-02
+reviewed_on: 2026-11-02
+next_review: 2027-05-01
+freshness: current
+source_level: B
 ---
 
 ::: zh

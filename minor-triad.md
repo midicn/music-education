@@ -26,6 +26,10 @@ sources:
   - 小三和弦 = 小三度 + 大三度，根音到五音仍为纯五度，属和声学通则
   - 小三和弦与大三和弦共用同一骨架、仅三音高度不同，为通行和声学表述
 updated: 2026-11-02
+reviewed_on: 2026-11-02
+next_review: 2027-05-01
+freshness: current
+source_level: B
 ---
 
 ::: zh

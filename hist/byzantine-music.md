@@ -26,8 +26,11 @@ sources:
   - Oliver Strunk, A History of Byzantine Music and Hymnography, Oxford University Press.
   - Andrew Barker (ed.), Greek Musical Writings, Cambridge University Press.
   - The Metropolitan Museum of Art, Byzantine Art collection, essays on liturgy and music.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Byzantine%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 ## 中国对照
 
 中国寺庙的经韵与梵呗同样是仪式中缓慢、重复的单声歌唱，靠师徒口传，记谱只给骨架。不同之处在于，拜占庭把八个调式编入周循环，中国则把音高纳入律吕与宫调体系；一个以调式轮转组织时间，一个以律与调名组织音高。
+
+## 相关条目
+
+进一步对照：[[period:medieval]]、[[instrument:voice]]、[[glossary:mode]]、[[glossary:strophic-form]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ First follow the single line and hear how the phrase settles on its modal final.
 ## China, at the same time
 
 Chinese temple jingyun and Buddhist chant are likewise slow, repetitive monophonic singing in ritual, passed from master to disciple with notation that gives only a frame. The difference is that Byzantium organised the eight modes into a weekly cycle, while China folded pitch into the lü and gongdiao systems: one ordered time through rotating modes, the other ordered pitch through temperaments and modal names.
+
+## Related entries
+
+See also: [[period:medieval]], [[instrument:voice]], [[glossary:mode]], [[glossary:strophic-form]].
 :::

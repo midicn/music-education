@@ -27,6 +27,10 @@ sources:
   - 爱奥尼亚调式 = 自然小调（大调音阶自第 6 级起的排列），属乐理通则
   - 中世纪理论将调式归为八种（含正格与变格），后简化为六种，为通行乐史记载
 updated: 2026-12-16
+reviewed_on: 2026-12-16
+next_review: 2027-06-14
+freshness: current
+source_level: B
 ---
 
 ::: zh

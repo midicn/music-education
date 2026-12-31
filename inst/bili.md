@@ -22,10 +22,13 @@ instances:
   - chinafolk-000603 | 《思乡》 ——「思乡」：李益那句「不知何处吹芦管，一夜征人尽望乡」的民歌回声——芦管一响，全营失眠；一件乐器最古老的用途是当乡愁的开关（C3 · 仅限学习研究）
   - chinafolk-006884 | 《塞北之歌》 ——「塞北」：383 年吕光带龟兹乐队北上的那条路——丝路不只是商队，也是乐器队的巡演路线；塞北的歌里住着一整个乐队（C3 · 仅限学习研究）
 sources:
-  - https://en.wikipedia.org/wiki/Special:Search?search=The%20bili%20%28ancient%20Guanzi%29 · 筚篥史（百度百科 + 央视《乐动中国》+ 临夏网）——**名字**：又称管子；「其名称系古龟兹语 Pi-Li 的译音」——别名群：觱篥 · 悲篥 · 笳管 · 芦管 · 头管（其他条目「名与实」谱系的音译层：名字不是描述，是音译——对照 saer 条的名实错位）。**出身**：古代龟兹（今新疆库车）；383 年前秦吕光出征西域带回龟兹乐队，「筚篥这件乐器就此传入中原」；最早文献南朝何承天《纂文》「必栗者，羌胡乐器名也」；唐段安节《乐府杂录》「筚篥者，本龟兹国乐也。亦名悲篥，有类于茄」。**形制演化**：伯孜克里克千佛洞壁画「其形弯曲，下细上粗，可见最初的筚篥是由羊角或牛角制作而成，传入中原后，才改用竹制，体身也由弯变直」（云冈石窟北魏壁画可见直形）；今制「管身多为木制，上面开有八孔，管口插一苇制的哨子而发音」；改革后音域两个八度又六个音，加键管可奏十二半音；双管并扎双簧哨发双音。**地位**：唐代宫廷十部乐主要乐器；隋唐宴享胡乐（龟兹乐为主，天竺 · 疏勒 · 安国 · 高昌乐中都有筚篥）；唐宋教坊「众器之首」、领奏故称「头管」；宋代主要旋律伴奏乐器，**管色谱**成为乐工记录曲调的重要方式。**名手**：安万善 · 尉迟青 · 董庭兰 · 李龟年 · 敬纳 · 张野狐 · 王麻奴 · 薛阳陶（《全唐诗》中至少七位诗人感叹薛阳陶技巧）；东传朝鲜、日本（正仓院无实物，仅《乐具欠失物注文》留遗失记载）。**音色**：「最悲凉的乐器」故称悲管/悲篥；「或高亢清脆，或哀婉悲凉」；「通过气息支撑，可以表现出圆润不断，委婉起伏的持续音」。**诗歌三绝**：李颀《听安万善吹筚篥歌》「南山截竹为筚篥，此乐本自龟兹出」· 李益「不知何处吹芦管，一夜征人尽望乡」· 白居易「下声乍坠石沉重，高声忽举云飘萧」「何言胡越异，闻此一同悲」。**遗制**：新疆维吾尔巴拉曼（维语「皮皮」=簧片）保持古龟兹形制苇制，《十二木卡姆》琼拉克曼散序；现代民族乐队中音管 · 低音管 · 加键管
   - 对照线（guanzi 条已写今制管子）——**筚篥是管子的「前世」**：同一条线，古形制（角→竹→木）与丝路传播在本条；guanzi 条讲现代管子与地方戏曲。羌笛也出自「羌胡」（何承天「必栗者，羌胡乐器名也」——筚篥与羌笛同出一个词根，却走向两极：**羌笛留在边塞当乡愁，筚篥进教坊当头管**。唢呐（另一件丝路来）走民间送葬，筚篥进宫廷领奏——**同一条丝路，两种命运**
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20bili%20%28ancient%20Guanzi%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+  - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -103,6 +106,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Shanai","label":"丝路的悲凉之管 —— 苇哨与八孔木管","label_en":"The Silk Road pipe of sorrow — reed whistle and eight-hole wood","hint":"借近似音色：GM 音色表里没有筚篥，此处用 Shanai 借双簧管的毛边。 筚篥（今制管子）的听辨点：苇哨双簧的「毛边感」——高亢清脆与哀婉悲凉两极；「下声乍坠石沉重，高声忽举云飘萧」（白居易）——同一件乐器的低与高是两种质地。它是唐宋教坊的「众器之首」——领奏的职责要求它既穿透乐队又携带情绪。","hint_en":"A borrowed approximation: there is no bili in the GM table, so Shanai stands in for the frayed edge of a double reed. What to listen for in the bili (today's guanzi): the fringed edge of the double reed — two poles of brilliant clarity and mournful desolation; 「low notes drop like stones, heavy; high notes rise like drifting cloud」 (Bai Juyi) — the same instrument's low and high are two different textures. It was the 「first of all instruments」 in the Tang-Song conservatory — a lead role demanding it pierce the ensemble and carry emotion at once."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:guanzi]]、[[instrument:qiangdi]]、[[instrument:suona]]、[[instrument:guqin-notation]]、[[concept:timbre]]。
 :::
 
 ::: en
@@ -179,4 +185,8 @@ The old form survives in the west: the Uyghur balaman is still reed, keeps the K
 ```audiolab
 {"type":"instrument","gm":"Shanai","label":"丝路的悲凉之管 —— 苇哨与八孔木管","label_en":"The Silk Road pipe of sorrow — reed whistle and eight-hole wood","hint":"借近似音色：GM 音色表里没有筚篥，此处用 Shanai 借双簧管的毛边。 筚篥（今制管子）的听辨点：苇哨双簧的「毛边感」——高亢清脆与哀婉悲凉两极；「下声乍坠石沉重，高声忽举云飘萧」（白居易）——同一件乐器的低与高是两种质地。它是唐宋教坊的「众器之首」——领奏的职责要求它既穿透乐队又携带情绪。","hint_en":"A borrowed approximation: there is no bili in the GM table, so Shanai stands in for the frayed edge of a double reed. What to listen for in the bili (today's guanzi): the fringed edge of the double reed — two poles of brilliant clarity and mournful desolation; 「low notes drop like stones, heavy; high notes rise like drifting cloud」 (Bai Juyi) — the same instrument's low and high are two different textures. It was the 「first of all instruments」 in the Tang-Song conservatory — a lead role demanding it pierce the ensemble and carry emotion at once."}
 ```
+
+## Related entries
+
+See also: [[instrument:guanzi]], [[instrument:qiangdi]], [[instrument:suona]], [[instrument:guqin-notation]], [[concept:timbre]].
 :::

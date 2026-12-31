@@ -37,8 +37,11 @@ sources:
   - 「乐队中大三弦定弦多为 G · d · g，常用音域 G–d²，最高可到 d³；音域约三个八度」依通行资料
   - 「中国三弦传入琉球后发展为**三线**，三线传入日本后发展为**三味线**」依通行资料
   - 「三弦属于八音中的**丝**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sanxian · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

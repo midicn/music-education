@@ -17,8 +17,11 @@ links:
   - "[[glossary:agitato]]"
 sources:
   - deciso 的表情含义与词源，参 The New Grove Dictionary of Music and Musicians, "Deciso"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Deciso · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

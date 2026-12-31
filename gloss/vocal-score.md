@@ -16,8 +16,11 @@ links:
   - "[[glossary:aria]]"
 sources:
   - 声乐谱的编制与用途，参 The New Grove Dictionary of Music and Musicians, "Vocal score"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Vocal%20Score · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它保留歌词、角色名与段落编号，序曲与间奏改成钢琴缩编；总谱里的木管与弦乐细节被压成可弹的织体，必要时标出原乐器。
 
 声乐谱不等于独唱分谱。歌手演出仍需要单独的声乐分谱，合唱排练则常用声乐谱，因为一架钢琴能同时给出和声、节奏与进入提示。
+
+## 相关条目
+
+进一步对照：[[glossary:score]]、[[glossary:part]]、[[glossary:aria]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It keeps the text, role names and numberings, turns overtures and interludes into piano music, and compresses woodwind and string detail into a playable texture, naming the original instruments where needed.
 
 A vocal score is not a solo part. Singers still need their own vocal part for performance, while choirs rehearse from the vocal score because one piano can supply harmony, rhythm and entries at once.
+
+## Related entries
+
+See also: [[glossary:score]], [[glossary:part]], [[glossary:aria]].
 :::

@@ -34,8 +34,11 @@ sources:
  - **模块化的衰退与复兴（时间线）** —— 「**1979 年复音预置合成器洪流**（Prophet-5 · Jupiter-4）——**第一代模块化的黄金时代落幕**」；「**1983 年 MIDI 到来，模块化退入地下**——学术工作室、实验作曲家与忠实的地下社群」；「**2010s：Eurorack 复兴**（Make Noise · Mutable Instruments 等）」依专题类资料
  - **标准的确立** —— 「**Moog 的设计为合成器行业确立了多项标准：1V/octave CV 控制、连接与同步多组件的脉冲触发信号**」（与 voltage-control 条呼应：**1V/oct 与 GATE 从此成为行业方言**）
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「合成器属**电鸣**（Electrophone · 电子振荡 + 电压控制）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Moog%20modular%20synthesizer · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

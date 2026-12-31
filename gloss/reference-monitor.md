@@ -17,8 +17,11 @@ links:
   - "[[glossary:reference-track]]"
 sources:
   - 参考监听与主监听，参 Bob Katz, Mastering Audio 与 Philip Newell, Recording Studio Design
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Reference%20Monitor · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -27,6 +30,10 @@ updated: 2026-12-18
 参考级监听往往频响更宽、解析力更高，能在中等音量下听清低频与细节；但价格不等于可信，房间校准与摆位仍是前提。它与近场监听是角色与形态的区别，许多工作室两者并用。
 
 常见误解是把「参考」当成参考曲目。参考监听是硬件基准，参考曲目是拿来对照的成品录音；两者配合，才能判断混音是否站得住。
+
+## 相关条目
+
+进一步对照：[[glossary:monitoring]]、[[glossary:nearfield-monitor]]、[[glossary:reference-track]]。
 :::
 
 ::: en
@@ -35,4 +42,8 @@ A **reference monitor** is a speaker built to be neutral and repeatable, used as
 Reference-grade monitors tend to offer wider bandwidth and higher resolution, revealing bass and detail at moderate levels. Price alone does not make them trustworthy: room calibration and placement still come first. They differ from nearfields in role and size, and many studios use both.
 
 The usual mistake is confusing a reference monitor with a reference track. The monitor is the hardware baseline; the reference track is a finished recording used for comparison. Together they show whether a mix holds up.
+
+## Related entries
+
+See also: [[glossary:monitoring]], [[glossary:nearfield-monitor]], [[glossary:reference-track]].
 :::

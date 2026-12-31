@@ -23,8 +23,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Serenade.
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2 (Oxford University Press, 2005).
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Serenade · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -52,6 +55,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《小夜曲》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:serenade]]展开；音色参照可对照[[instrument:violin]]、[[instrument:french-horn]]。条目附带的 4 条曲库参照（pdmx-000758、pdmx-002875、pdmx-001619、musicnet-000283）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+《小夜曲》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
+
+先用一句话定位本页：夜晚的社交音乐，后来成为轻松多乐章的器乐体裁。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+时间坐标先摆正：[[period:classical|古典主义音乐]]——清晰的句法、奏鸣曲式与公共音乐会，如何把音乐变成市民的艺术。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
+
+[[glossary:serenade|小夜曲]]给出了一条听辨线索——夜晚在窗外唱或奏的曲子，后来进了音乐厅。把它当作尺子量《小夜曲》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+[[instrument:violin|小提琴]]提供了一条可核对的音色坐标——四根弦按纯五度定弦，是管弦乐队弦乐组的高音成员。拿这条描述去听《小夜曲》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+[[instrument:french-horn|圆号]]提供了一条可核对的音色坐标——管长近四米的盘绕铜管，漏斗形号嘴，铜管里音准最难的一件。拿这条描述去听《小夜曲》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“The New Grove Dictionary of Music and Musicians, 2nd ed., entry Serenade”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+读《小夜曲》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -80,5 +103,23 @@ A serenade is not necessarily slow, since marches and dances are common. Nor doe
 
 For Serenade, its time coordinate is [[period:classical]]; further reading centres on [[glossary:serenade]]; timbre references include [[instrument:violin]], [[instrument:french-horn]]. The 4 catalogue references (pdmx-000758, pdmx-002875, pdmx-001619, musicnet-000283) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+The article on Serenade already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
+
+One sentence fixes the subject: Evening social music that became a relaxed multi-movement instrumental genre. Every reference below serves that sentence rather than opening a different topic.
+
+Historical context is not decoration. The coordinate for [[period:classical|Classical Music]] is: Clear phrasing, sonata form and public concerts turned music into an art for the concert-going public. Read it beside the dates and places in Serenade; the timeline separates conditions already present at the time from influences that formed only later.
+
+The easy confusion lies in [[glossary:serenade|Serenade]]: Music sung or played at night beneath a window — later moved into the concert hall. While reading Serenade, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+[[instrument:violin|Violin]] supplies a checkable point of timbre: A four-string bowed instrument tuned in fifths, the upper member of the orchestral strings. Take that description into Serenade and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
+
+To hear the instrumental colour of Serenade concretely, compare [[instrument:french-horn|French Horn]]: The coiled horn with a funnel mouthpiece — the hardest brass to keep in tune. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+When reading Serenade, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

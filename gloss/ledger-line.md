@@ -15,8 +15,11 @@ links:
   - "[[glossary:ottava-bassa]]"
 sources:
   - 加线的记谱规则，参 The New Grove Dictionary of Music and Musicians, "Notation"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ledger%20Line · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -25,6 +28,10 @@ updated: 2026-12-18
 加线只为当前音符服务，不会延长成新谱表。连续的高音区常改用 8va 或换谱号，连续的低音区用 8vb，以减少数线负担。
 
 常见错误是数错线：第一条加线是与谱表相邻的那一条，线与间交替计算；上加线与下加线方向相反，不能凭距离猜音。
+
+## 相关条目
+
+进一步对照：[[glossary:clef]]、[[glossary:ottava-bassa]]。
 :::
 
 ::: en
@@ -33,4 +40,8 @@ updated: 2026-12-18
 Ledger lines belong to the notes they serve; they do not extend into a new staff. Long passages high above the staff are often rewritten with 8va or a clef change, and low passages with 8vb, to spare the reader the counting.
 
 The usual error is counting the lines wrongly. The first ledger line is the one next to the staff, and lines and spaces alternate; upper and lower ledger lines run in opposite directions, so distance alone cannot tell you the note.
+
+## Related entries
+
+See also: [[glossary:clef]], [[glossary:ottava-bassa]].
 :::

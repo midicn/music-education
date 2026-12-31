@@ -34,8 +34,11 @@ sources:
   - 「音域 B♭3–A6」依通行配器资料（高音可延伸至 C7，属特殊技法）
   - https://www.acs.psu.edu/drussell/Demos.html · 「圆柱管只产生奇次泛音、圆锥管产生全部泛音，因此单簧管超吹得十二度而双簧管超吹得八度」依管乐器声学
   - 「管弦乐团以双簧管的 A 作为全团定音标准」依通行乐团惯例
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Oboe · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -22,8 +22,11 @@ instances:
 sources:
   - https://www.oxfordmusiconline.com/grovemusic · 日本筝形制（十三弦 · 桐木 · 可移动柱 · 义甲）与平调子，参 Wikipedia 与 Grove 的 "Koto" 条目
   - https://www.oxfordmusiconline.com/grovemusic · 生田流 / 山田流、宫城道雄与十七弦低音筝，参 Grove 与 Adriaansz, The Kumuita and Danmono Traditions
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20koto · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -90,6 +93,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["D4","E4","G4","A4","B4","D5","E5","D5","B4","A4","G4","D4"],"label":"平调子的骨架：D–E–G–A–B","label_en":"The hirajōshi skeleton: D–E–G–A–B","hint":"GM 表里有 Koto，这里用采样走平调子。真实日本筝少了三样：移柱换整套音阶、拨后押弦升音、义甲硬边的清脆音头。","hint_en":"The GM table has a Koto patch, used for a hirajōshi scale. It cannot give you a whole scale changed by moving bridges, left-hand pressure after the pluck, or the hard attack of the tsume."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:guqin]]、[[instrument:gayageum]]、[[instrument:zheng]]。
 :::
 
 ::: en
@@ -155,4 +161,8 @@ Its arrival from China via Korea is the common account; Yatsuhashi Kengyō is ho
 ```audiolab
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["D4","E4","G4","A4","B4","D5","E5","D5","B4","A4","G4","D4"],"label":"平调子的骨架：D–E–G–A–B","label_en":"The hirajōshi skeleton: D–E–G–A–B","hint":"GM 表里有 Koto，这里用采样走平调子。真实日本筝少了三样：移柱换整套音阶、拨后押弦升音、义甲硬边的清脆音头。","hint_en":"The GM table has a Koto patch, used for a hirajōshi scale. It cannot give you a whole scale changed by moving bridges, left-hand pressure after the pluck, or the hard attack of the tsume."}
 ```
+
+## Related entries
+
+See also: [[instrument:guqin]], [[instrument:gayageum]], [[instrument:zheng]].
 :::

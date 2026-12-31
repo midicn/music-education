@@ -16,8 +16,11 @@ links:
   - "[[glossary:bwv]]"
 sources:
   - 维瓦尔第 RV 编号及 P./F./R. 旧编号，参 The New Grove Dictionary of Music and Musicians, "Vivaldi" 与 "Ryom, Peter"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=RV%20Vivaldi%20Works%20Catalogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

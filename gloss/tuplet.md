@@ -16,8 +16,11 @@ links:
   - "[[glossary:beat]]"
 sources:
   - 定义、记谱与比例参 The New Grove Dictionary of Music and Musicians, "Tuplet"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tuplet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 在复合拍子里也会出现二连音、四连音，用来把三份的拍子临时分成两份或四份。跨拍、跨小节的连音要写清覆盖范围；演奏时先找公分母，再让每个音落在正确的比例位置上。
 
 **三连音不是「弹快一点」**，而是三份等分取代两份，速度由总时值决定。连音组也不等于自由节奏，其时值比例是严格的。嵌套连音，例如三连音里再分五份，需要按比例继续细分。
+
+## 相关条目
+
+进一步对照：[[glossary:rhythm]]、[[glossary:meter]]、[[glossary:beat]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 In compound metre, duplets and quadruplets appear to divide a dotted beat into two or four. Tuplets crossing beats or bars should show their span; performers find a common denominator, then place each note proportionally.
 
 **A triplet does not mean "play faster"**: it means three equal parts instead of two, and its speed follows from the total duration. A tuplet is not free rhythm either: its proportions are strict. Nested tuplets, such as five within a triplet, must be subdivided again.
+
+## Related entries
+
+See also: [[glossary:rhythm]], [[glossary:meter]], [[glossary:beat]].
 :::

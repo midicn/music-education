@@ -24,8 +24,11 @@ instances:
 sources:
   - 视唱的首调与固定唱名法两种体系及其训练侧重，为通行视唱练耳教学表述
   - 视唱训练的核心目的为建立"看谱预知声音"的能力（练耳的预听层），为通行表述
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sight-Singing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -23,8 +23,11 @@ instances:
 sources:
   - https://www.oxfordmusiconline.com/grovemusic · 结构、高地九音与低音 A 470–480 Hz 定音，uilleann 风箱与 regulators、gaida 与 mizwad 分布，参 Wikipedia "Bagpipes" 与 Grove "Bagpipe
   - 曲库无风笛录音，实例取 C1 相关旋律并说明
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20bagpipe · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

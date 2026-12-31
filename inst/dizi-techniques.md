@@ -35,10 +35,12 @@ sources:
   - **"吹破天"与它模仿的对象**：「著名演奏家**冯子存**先生，其演奏技艺有着『**吹破天**』的美誉」，**「冯子存先生运用『吐 · 滑 · 垛 · 花 · 飞』模仿人们聊天与欢笑，尽可能地贴近北方人们奔放热闹的生活场景，注入真情实感」** → **北派五技不是抽象术语，每一个都对应一种生活里的声音**（聊天 → 双吐的「突库」；欢笑 → 花舌的颗粒；马儿奔跑 → 三吐的节奏）
   - **气息与口腔（两派共用的一条总纲）**：「吹奏笛子时候的呼吸方法…要**讲究科学自然，符合生理规律**，其次讲求**均匀、持久和稳定有张力**」；**「口腔宜打开，采用唱美声时候的口腔状态，可以保证足够气流和气速」**；**「风门恰当地收缩，可以节省吹奏气息，这是熟练运用循环换气技巧的方法之一」**；**气震音**「即气流均匀波动，形成声音高低起伏的艺术效果，可以是先平后震，或先震后平」
   - **一口诀（赵松庭《笛艺春秋》）**：「**风门正，笛身平，头要直，胸要挺**。拇指小指相扶持，莫使笛子柳摇金。**虎口之间可容蛋，关节舒畅手才灵**。**六指按孔要严密，指指放松成弧形**。**高低起落有规格，多余动作丢干净**。口劲松紧随我意，口风粗细由我心。**双臂张开四十五**，青龙白虎全都行。演奏姿态忌做作，严肃认真见真情」—— 二十句里**每一句都对应一个可检查的动作**，这是本页最可直接照做的一段依专题类资料
-  - https://en.wikipedia.org/wiki/Special:Search?search=The%20dizi%27s%20two%20schools%20and%20its%20playing%20techniques · **笛子本身的两个小知识（与技法直接相关）**：**笛膜**「一般是用**芦苇膜**做成的，经**揉纹**后取一小方块使用」，作用是「经过气流振动笛膜，便能发出**清脆、明亮**的声音」；**缠丝**「使用**丝弦**，缠于笛身外面，共有**21 道至 24 道**，起**保护笛身以免炸裂**的作用」；**海底（笛脑）**「由笛塞内沿至吹孔中心的一段笛身内膛，它**阻止气流向上，使口风向下流动，集中发音**」依专题与百科类资料
   - 「竹笛属八音中的**竹**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20dizi%27s%20two%20schools%20and%20its%20playing%20techniques · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -126,6 +128,9 @@ updated: 2026-12-18
 
 垛音由装饰音和主干音构成，要的是爆发力；滑音走同一条路却不用爆发力，手指揉动，几度音程平滑过去。同一个动作，一个靠冲，一个靠揉。花舌把音符磨成绵密的颗粒，飞指一抹就是碎音。冯子存外号「吹破天」，他用这五个字模仿聊天和欢笑；1953 年他以《喜相逢》开了竹笛独奏的先例，那一年通常被当作从伴奏到独奏的分界。
 
+## 相关条目
+
+进一步对照：[[instrument:dizi]]、[[instrument:sheng]]、[[instrument:suona]]、[[instrument:xiao]]、[[concept:register]]、[[concept:timbre]]。
 :::
 
 ::: en
@@ -204,4 +209,8 @@ Dou layers the main note by a second and fills the gap between identical notes; 
 ## The north: the busiest part is the tongue
 
 Tap the tip forward for a tu: that is tong. Double tonguing makes tu-ku in long runs of sixteenths; triple tonguing runs tu-tu-ku, a horse galloping. Chuo demands explosive force; the slide takes the same route without it, the fingers kneading the interval smooth. Flower tongue grinds the note into grain; flying fingers sweep the holes for a broken sound. Feng Zicun used all five to imitate talk and laughter, and in 1953 his Meeting with Joy opened the way for the dizi as a solo instrument.
+
+## Related entries
+
+See also: [[instrument:dizi]], [[instrument:sheng]], [[instrument:suona]], [[instrument:xiao]], [[concept:register]], [[concept:timbre]].
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - Grove Music Online, entry "Tonality".
   - Thomas Christensen, Rameau and Musical Thought in the Enlightenment (Cambridge University Press).
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Establishment%20of%20Tonality · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -54,6 +57,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《调性体系的确立》时间坐标落在[[period:renaissance]]、[[period:baroque]]；延伸对照围绕[[glossary:tonality]]、[[glossary:key]]展开。条目附带的 3 条曲库参照（pdmx-001285、pdmx-000582、atepp-001935）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+《调性体系的确立》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
+
+先用一句话定位本页：低音、属和弦与主和弦，让音乐从调式网络走向以主音为中心的大小调。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+时间坐标先摆正：[[period:renaissance|文艺复兴音乐]]——声部平等、模仿与印刷术，如何让音乐从教堂走向宫廷与市镇。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
+
+历史背景不是装饰。[[period:baroque|巴洛克音乐]]的坐标是：通奏低音、大小调与戏剧性表达，如何催生歌剧、协奏曲与赋格。读《调性体系的确立》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+容易混淆的地方在[[glossary:tonality|调性]]：一首曲子围绕哪个音建立中心，以及由此形成的引力。读《调性体系的确立》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+术语层面要分清[[glossary:key|调]]：一个主音加一个调式，合起来才是完整的「调」。回到《调性体系的确立》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本条目已声明的依据以“Grove Music Online, entry "Tonality"”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
+
+读《调性体系的确立》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -85,5 +108,23 @@ This turn runs from [[period:renaissance]] into [[period:baroque]]; see [[glossa
 
 For The Establishment of Tonality, its time coordinate is [[period:renaissance]], [[period:baroque]]; further reading centres on [[glossary:tonality]], [[glossary:key]]. The 3 catalogue references (pdmx-001285, pdmx-000582, atepp-001935) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+After reading the overview of The Establishment of Tonality, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
+
+One sentence fixes the subject: Bass lines and dominant-to-tonic cadences turned modal webs into major-minor keys centred on a tonic. Every reference below serves that sentence rather than opening a different topic.
+
+Historical context is not decoration. The coordinate for [[period:renaissance|Renaissance Music]] is: Equal voices, imitation and music printing carried music from church to court and town. Read it beside the dates and places in The Establishment of Tonality; the timeline separates conditions already present at the time from influences that formed only later.
+
+Put The Establishment of Tonality back into [[period:baroque|Baroque Music]]: Basso continuo, major-minor tonality and dramatic expression gave birth to opera, the concerto and the fugue. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
+
+[[glossary:tonality|Tonality]] gives a listening cue: Which note a piece gathers around, and the pull that centre creates. Use it as a ruler on The Establishment of Tonality: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+[[glossary:key|Key]] gives a listening cue: A tonic plus a mode — only the two together make a key. Use it as a ruler on The Establishment of Tonality: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
+
+Returning to The Establishment of Tonality, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

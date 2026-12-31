@@ -17,8 +17,11 @@ links:
   - "[[glossary:monitoring]]"
 sources:
   - 声扩散与房间处理，参 Everest & Pohlmann, Master Handbook of Acoustics 与 Philip Newell, Recording Studio Design
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Diffusion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -27,6 +30,10 @@ updated: 2026-12-18
 常见器件是二维或三维扩散板，刻槽或方块按数学序列排列，作用频段与尺寸相关。多装在后墙、侧墙后段或天花，离听音位要有足够距离，否则听到的是近场散射而不是扩散。
 
 常见误解是墙面粗糙就等于扩散。随机凹凸只能打散高频，真正扩散需要按频段设计；小房间也不宜滥用，先解决低频更实际。
+
+## 相关条目
+
+进一步对照：[[glossary:room-treatment]]、[[glossary:absorption]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -35,4 +42,8 @@ updated: 2026-12-18
 Typical devices are two- or three-dimensional panels whose wells or blocks follow a mathematical sequence; their size sets the working frequency range. They usually go on the rear wall, the later part of side walls or the ceiling, far enough from the listener to scatter rather than simply reflect nearby.
 
 The usual mistake is thinking any rough surface diffuses. Random bumps scatter only the top end; real diffusion is designed for a frequency range. Small rooms should solve bass first.
+
+## Related entries
+
+See also: [[glossary:room-treatment]], [[glossary:absorption]], [[glossary:monitoring]].
 :::

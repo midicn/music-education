@@ -22,8 +22,11 @@ instances:
 sources:
   - 巴托克生平、与柯达伊的民歌采集及美国流亡时期，参 The New Grove Dictionary of Music and Musicians 的 Bartók 条目
   - 民间舞曲、小宇宙与弦乐四重奏的听点参通行作品分析，实例说明由本站撰写
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bart%C3%B3k · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -54,6 +57,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《巴托克》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:string-quartet]]、[[glossary:mode]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（mutopia-000453、aria-008426、aria-004100）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+读完《巴托克》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
+
+先用一句话定位本页：以田野录音为根，把民间节奏炼成现代主义语言的匈牙利作曲家。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+把《巴托克》放回[[period:modern|现代]]：1900–1945：调性被拆开，节奏与形式重新发明。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+[[glossary:string-quartet|弦乐四重奏]]给出了一条听辨线索——四件弦乐器、每声部一人，靠对话而不是指挥。把它当作尺子量《巴托克》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+术语层面要分清[[glossary:mode|调式]]：以某个音为中心的成套音高，决定音乐的颜色与走向。回到《巴托克》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+[[instrument:piano|钢琴]]提供了一条可核对的音色坐标——键盘击弦的弦鸣乐器，能靠触键控制力度，全音域乐器之一。拿这条描述去听《巴托克》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+回看《巴托克》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -85,5 +108,23 @@ He showed that folk music could be a structural principle rather than decoration
 
 For Bartók, its time coordinate is [[period:modern]]; further reading centres on [[glossary:string-quartet]], [[glossary:mode]]; timbre references include [[instrument:piano]]. The 3 catalogue references (mutopia-000453, aria-008426, aria-004100) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+After reading the overview of Bartók, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
+
+One sentence fixes the subject: Hungarian composer who forged field recordings and folk rhythm into modernist language. Every reference below serves that sentence rather than opening a different topic.
+
+Historical context is not decoration. The coordinate for [[period:modern|Modern]] is: 1900–1945: tonality was taken apart, and rhythm and form were reinvented. Read it beside the dates and places in Bartók; the timeline separates conditions already present at the time from influences that formed only later.
+
+[[glossary:string-quartet|String Quartet]] gives a listening cue: Four string instruments, one player per part, held together by conversation rather than a conductor. Use it as a ruler on Bartók: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+[[glossary:mode|Mode]] gives a listening cue: A set of pitches gathered around a centre, shaping the colour and direction of the music. Use it as a ruler on Bartók: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+At the level of instruments, start with [[instrument:piano|Piano]]: A keyboard-struck chordophone with touch-sensitive dynamics — one of the few full-range instruments. Placed inside the forces of Bartók, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+When reading Bartók, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

@@ -23,8 +23,11 @@ instances:
 sources:
   - Scott DeVeaux, The Birth of Bebop（University of California Press, 1997），用于核对纽约场景与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Bebop，用于交叉核对人物与风格
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bebop · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -52,6 +55,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《比波普》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:seventh-chord]]展开；音色参照可对照[[instrument:alto-saxophone]]、[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-004940、groove-000495、aria-001968、aria-015990）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《比波普》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：小乐队、快速度、半音绕行，爵士从舞池退到深夜俱乐部。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+时间坐标先摆正：[[period:modern|现代]]——1900–1945：调性被拆开，节奏与形式重新发明。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
+
+[[glossary:seventh-chord|七和弦]]给出了一条听辨线索——在三和弦上再叠一个三度，多出的七音带来方向感。把它当作尺子量《比波普》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+[[instrument:alto-saxophone|中音萨克斯]]提供了一条可核对的音色坐标——单簧片驱动一根圆锥金属管，是木管两大分类维度的交叉点。拿这条描述去听《比波普》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+要把《比波普》里的器乐色彩听具体，可以对照[[instrument:piano|钢琴]]：键盘击弦的弦鸣乐器，能靠触键控制力度，全音域乐器之一。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
+
+条目附带的 4 条曲库实例先要读清身份：它们是节奏型或片段，不是某个乐队的历史录音，也不是整首作品的替代。用它们核对速度、重音位置与留白，再把同一套耳朵带回本流派自己的唱片；示例只说明律动骨架，不替风格划定全部边界。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+读《比波普》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -80,5 +103,23 @@ Bebop is not melodyless; its heads are short and difficult, and the solos are lo
 
 For Bebop, its time coordinate is [[period:modern]]; further reading centres on [[glossary:seventh-chord]]; timbre references include [[instrument:alto-saxophone]], [[instrument:piano]]. The 4 catalogue references (giantmidi-004940, groove-000495, aria-001968, aria-015990) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Bebop can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: Small groups, fast tempos and chromatic detours moved jazz off the dance floor into after-hours clubs. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:modern|Modern]] — 1900–1945: tonality was taken apart, and rhythm and form were reinvented. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+[[glossary:seventh-chord|Seventh Chord]] gives a listening cue: A triad plus one more third — the seventh adds direction. Use it as a ruler on Bebop: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+At the level of instruments, start with [[instrument:alto-saxophone|Alto Saxophone]]: A single reed driving a conical metal tube — where the two axes of woodwind classification cross. Placed inside the forces of Bebop, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+At the level of instruments, start with [[instrument:piano|Piano]]: A keyboard-struck chordophone with touch-sensitive dynamics — one of the few full-range instruments. Placed inside the forces of Bebop, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+The 4 catalogue examples attached to this entry need one caveat first: they are rhythmic patterns or fragments, not historical recordings by a band and not replacements for whole works. Use them to check tempo, accent placement and spacing, then take the same ears back to the genre's own records; an example shows a rhythmic frame, not the whole boundary of a style.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+When reading Bebop, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

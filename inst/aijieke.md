@@ -28,17 +28,15 @@ sources:
  - 共鸣弦（本条目与胡琴族最不一样的地方）：传统艾捷克「一般有**主奏弦两条**，在主奏弦的弦柱下另设有若干**共鸣弦**，弓用竹片张马尾而成，演奏时用弓**擦奏主奏弦，其它弦起共鸣作用**」；「**两侧用金属弦各 5 根为共鸣弦**」；多朗一弦艾捷克「在**琴杆中部两侧，设有 6~8 条钢丝共鸣弦**，以增大音量」；三弦艾捷克「**10 条钢丝共鸣弦**」；哈密艾捷克「在琴柱一侧有**七根**（一说 4·5·7 或 8 条）钢丝共鸣弦」—— **这是整部图鉴里唯一"一排不发声的弦"的乐器：它们不被按，只靠主奏弦经弦马带动一起响**（对照：四胡的 2·4 弦是与 1·3 同度、**要按**；马头琴两弦都要按）
  - 两种形态（当代并存）：「艾捷克乐器现有**两种**：一种**仍保留共鸣弦**，一种是**没有共鸣弦**的，**常用的是后一种**」；「近代理逐步改良，**摒弃了共鸣弦，主奏弦由一根增加到四根**」，**20 世纪 50 年代**在多朗三弦艾捷克基础上制成**新型艾捷克**（又名哈尔扎克）：**加大共鸣箱 · 去掉皮膜改蒙面板 · 取消共鸣弦 · 采用四根小提琴弦 · 底部设人字形转动支架**—— **这是一次"减法改革"：把一排共鸣弦去掉，换成四根正经的主奏弦**
  - 定弦（三档 + 低音）：**高音艾捷克**按五度关系 **g · d¹ · a¹ · e²**，音域 **g～g³（三个八度）**；**中音艾捷克**比高音低五度，常定 **c · g · d¹ · a¹**，音域 c～c³；**低音艾捷克**比高音**低八度**，定 **G · d · a · e¹**，音域 G～g²；**三个档位各有一种音色**：「分别具有**清新 · 明亮**和**浑厚**的音色，优美而动听」；传统多朗三弦按四度定 **d¹ · g¹ · c²**
- - https://en.wikipedia.org/wiki/Special:Search?search=Aijieke · 低音艾捷克（一次"直接照搬"的改革）：**20 世纪 60 年代**新疆维吾尔自治区歌舞团音乐工作者与乌鲁木齐市依堤伯克乐器厂的维吾尔族乐器制作师合作设计研制；**共鸣箱显著增大，球形体用 32 块核桃木板条拼粘胶合**，面径 17 厘米，琴箱中部装有衬梁，纵断面蒙蟒皮内皮膜；琴头 · 琴杆用一块色木制成长 68 厘米；**采用大提琴弦、使用大提琴弓**；**「其演奏姿势和方法均与大提琴相同」**，在新疆民族乐队中作为**低音拉弦乐器**使用依百科类资料
- - https://en.wikipedia.org/wiki/Special:Search?search=Aijieke · 名字的来历：**艾捷克**这一名称源自**清代宫廷文献中的「哈尔扎克」**，「为当时**回部乐**中的乐器，后汉译为『艾捷克』」；清《**律吕正义后编**》将它列入「**回部乐**」；⚠️ 学术文献中还有「**艾介克**」「**哀介克**」等异写依百科类资料
  - 起源（各说并列，均未成定论）：① 「**起源于古代波斯**，14 世纪左右传入中亚，流传在**撒马尔罕 · 布哈拉**等地，以后传入**喀什**一带，**增加了一些共鸣弦**，形成了有主奏弦和共鸣弦的原先艾捷克」；② 「有研究者认为，艾捷克的**原型是古代波斯的弦乐器卡曼恰**，在传播和发展中逐渐形成现今的形制」；③ 「有研究者认为艾捷克作为一种弓弦乐器，与我国早期的**擦弦乐器**有相似度，因此应当由此发展而来」；⚠️ **「学界对艾捷克的起源问题尚未形成共识」**；另记「名称可能释译为『**摩擦演奏的东西**』」；⚠️ **年代与地名按来源原样记录，不作断代断言**
  - 种类划分（这一层最值得记）：**按主奏弦**分**一弦 · 二弦 · 三弦**艾捷克；**按地区**分**多朗（刀郎）艾捷克**（流行于和田 · 莎车 · 麦盖提 · 喀什 · 巴楚 · 阿瓦提 · 库车，全长约 100 厘米，琴杆圆柱形用椰木，共鸣箱半球形多用枣木，正面蒙**羊皮或驴皮**）· **哈密艾捷克**（"因外形与胡琴相似又称**哈密胡琴**"，琴筒有木制和薄铁板卷制两种，前口蒙山羊皮 · 牛皮或蟒皮，「音色与中胡相似，优美动听，柔和而有厚度」）· **塔吉克艾捷克**（琴杆长 56 厘米，琴头稍尖，共鸣箱为**扁长方形铝铁板**、右侧有椭圆形音孔，**是塔吉克族唯一的拉弦乐器**）；另有**龟兹艾捷克**（曾流传于库车，**二十世纪五十年代之后消亡**）
- - https://en.wikipedia.org/wiki/Special:Search?search=Aijieke · 三种演奏形式：① **自拉自唱** —— 「利用艾捷克，新疆人们在**劳动之余，随时随地地自拉自唱**一些曲调优美的民歌……供他人来舞蹈和演唱」；民间乐手常在**集市**上一边拉琴一边说唱民间传说与趣闻；② **与手鼓合奏** —— 「多与**手鼓**的合奏……在**自娱性质的小型聚会**上被普遍应用，一个人来演奏艾捷克，另一个人来演奏手鼓，为他人的唱歌舞蹈伴奏」，民间专职乐手中「**艾捷克的演奏者一般也是主唱者，而手鼓演奏者是帮唱者**」；③ **乐队中演奏** —— 「主要负责**旋律**的演奏，使得整体演奏具有强烈的**异域风情**」依百科类资料
- - https://en.wikipedia.org/wiki/Special:Search?search=Aijieke · 与胡琴族的渊源关系：「它与藏族的**根卡**、中亚乌兹别克 · 土克曼 · 塔吉克等民族的**吉查克**十分相似，**尤其与流行在伊朗 · 土耳其和克什米尔地区的卡曼贾近似**」；**「这些新型四弦艾捷克，吸收了二胡和提琴的弓、指法」**（连弓 · 短弓 · 顿弓 · 跳弓 · 碎弓；左手各种滑音 · 泛音 · 和弦及装饰音）依百科类资料
- - https://en.wikipedia.org/wiki/Special:Search?search=Aijieke · 曲目与传承：独奏曲《**古丽阿勒汗**》（据库车同名民歌改编）·《**恰尔尕木卡姆间奏曲**》·《**乌夏克木卡姆第一达斯坦间奏曲**》·《**疆**》（艾捷克与西洋双管乐队融合，民族音乐交响化的尝试）；**阿布都克力木·吾斯曼**著有《**艾捷克教材**》并创作独奏改编曲《**博木帕德**》；**阿地力·阿不力孜**是艾捷克走向世界的代表人物；**中央民族大学音乐学院 2024 年招生中包括艾捷克专业**；「**哈密艾捷克**」**2007 年列入新疆维吾尔自治区非物质文化遗产名录**依百科类资料
  - ⚠️ **调式归属**：这条不按「无调五声」归类；木卡姆属另一套体系，另见别处
  - 「艾捷克属八音中的**丝**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Aijieke · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -135,6 +133,9 @@ updated: 2026-12-18
 | 所属族 | 中国 · 拉弦（维吾尔族 · 又名「哈尔扎克」· 清代列入《律吕正义后编》「回部乐」· 形制分多朗（刀郎）· 哈密 · 塔吉克 · 龟兹 · 与根卡及中亚吉查克 / 卡曼恰近似） |
 | **八音** | **丝** |
 
+## 相关条目
+
+进一步对照：[[instrument:erhu]]、[[instrument:matouqin]]、[[instrument:sihu]]、[[instrument:zhonghu]]、[[concept:register]]、[[concept:timbre]]。
 :::
 
 ::: en
@@ -219,4 +220,8 @@ A player sits in the market, bowing and narrating at once; at a small gathering 
 | Sub-type | mid-register bowed (spherical box made of two walnut half-shells · python membrane stretched between them, settable perpendicular or parallel to the panel · mulberry panel · the bridge's two feet differ in length — the short one rests on the panel, the long one passes through it to the membrane, so panel and skin vibrate together · 1–4 melody strings (traditionally 1–3 of horsehair, the modern type four violin strings) · bow outside the strings · traditionally 5–10 resonance strings that are never stopped) · tuned in fifths (high g·d¹·a¹·e²) · about three octaves |
 | Family | China · bowed strings (Uyghur · also called 「哈尔扎克」 · listed in the《律吕正义后编》as 回部乐 · types include dolan, Kucha-style, Tajik, Kuqa · close to the Tibetan gangan and the Central Asian ghijak / kamancheh) |
 | **Bayin** | **silk** |
+
+## Related entries
+
+See also: [[instrument:erhu]], [[instrument:matouqin]], [[instrument:sihu]], [[instrument:zhonghu]], [[concept:register]], [[concept:timbre]].
 :::

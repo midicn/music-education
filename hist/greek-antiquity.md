@@ -26,8 +26,11 @@ sources:
   - Andrew Barker (ed.), Greek Musical Writings, Cambridge University Press.
   - Richard Taruskin, The Oxford History of Western Music, vol. 1 (Oxford University Press).
   - The Metropolitan Museum of Art, Greek and Roman Art collection, essays on ancient instruments.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20of%20Ancient%20Greece · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 ## 中国对照
 
 先秦的诗三百原本可以配乐歌唱，孔子学琴的故事强调音乐与人格修养的关系，与希腊的"性格论"遥相呼应。不同的是，中国把音高关系发展成律吕制度，并以编钟实物固定下来；希腊则把调式写进伦理与教育论述，影响后世欧洲的音乐观念。
+
+## 相关条目
+
+进一步对照：[[period:medieval]]、[[period:renaissance]]、[[instrument:lute]]、[[glossary:mode]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ There are no ancient Greek recordings in the library. Start with monophonic chan
 ## China, at the same time
 
 The Book of Songs was originally sung, and the story of Confucius learning the qin stresses music as cultivation of character — a distant echo of Greek ethical ideas. The difference is that China developed pitch into the lü system and fixed it in bronze bells, while Greece wrote modes into ethics and education and shaped later European thinking about music.
+
+## Related entries
+
+See also: [[period:medieval]], [[period:renaissance]], [[instrument:lute]], [[glossary:mode]].
 :::

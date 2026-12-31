@@ -34,8 +34,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 「七个踏板分别控制 D C B 与 E F G A 七个音名，每个踏板三档（降／还原／升）」属通行乐器学常识，各版乐器词典表述一致
   - 「弦按降 C 大调自然音阶排列，八度内只有七个音，靠踏板取得全部半音」依通行竖琴演奏法与制琴规范
   - ⚠️ 库内没有标题或作曲家可确认为竖琴的曲目 —— 本条给出的是**同族拨弦曲目**，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Harp · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -223,6 +226,9 @@ updated: 2026-12-18
 {"type":"instrument","synth":"plucked","phrase":["C3","G3","C4","E4","G4","C5"],"label":"琶音：竖琴最典型的音响","label_en":"An arpeggio — the harp's signature sound","hint":"GM 有 Orchestral Harp（第47号，零起算46）。此处为合成/GM试听，用来辨认琶音的音高次序与余响，不是真实竖琴录音。","hint_en":"GM includes Orchestral Harp (program 47, zero-based 46). This synthesised/GM example illustrates arpeggio order and resonance, not a recording of a real harp.","gm":"Orchestral Harp"}
 ```
 
+## 相关条目
+
+进一步对照：[[concept:scale]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[concept:harmonic-series]]、[[instrument:violin]]、[[instrument:classical-guitar]]。
 :::
 
 ::: en
@@ -414,4 +420,7 @@ core is "hand shape and plucking, pedal tuning and two-hand independence".
 {"type":"instrument","synth":"plucked","phrase":["C3","G3","C4","E4","G4","C5"],"label":"琶音：竖琴最典型的音响","label_en":"An arpeggio — the harp's signature sound","hint":"GM 有 Orchestral Harp（第47号，零起算46）。此处为合成/GM试听，用来辨认琶音的音高次序与余响，不是真实竖琴录音。","hint_en":"GM includes Orchestral Harp (program 47, zero-based 46). This synthesised/GM example illustrates arpeggio order and resonance, not a recording of a real harp.","gm":"Orchestral Harp"}
 ```
 
+## Related entries
+
+See also: [[concept:scale]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[concept:harmonic-series]], [[instrument:violin]], [[instrument:classical-guitar]].
 :::

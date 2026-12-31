@@ -16,8 +16,11 @@ links:
   - "[[glossary:koechel]]"
 sources:
   - 舒伯特 D. 编号与目录体例，参 The New Grove Dictionary of Music and Musicians, "Deutsch, Otto Erich" 与 "Schubert"；目录本体参 Deutsch, Schubert Thematic Catalogue（1951）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Deutsch%20Number%20%28D.%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

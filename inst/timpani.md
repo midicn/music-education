@@ -31,8 +31,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「定音鼓属**膜鸣**乐器 —— 鼓皮本身是振源，鼓身起共鸣作用」依 Hornbostel–Sachs 分类
   - 「单支定音鼓音域约一个六度；常见一套四支合起来约 D2–A3」依通行配器资料
   - 「管弦乐里通常配二至四支，现代作品可更多」依通行配器惯例
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Timpani · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

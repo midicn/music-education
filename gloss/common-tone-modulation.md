@@ -16,8 +16,11 @@ links:
   - "[[glossary:enharmonic-modulation]]"
 sources:
   - 共同音转调的手法与边界，参 The New Grove Dictionary of Music and Musicians, "Modulation"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Common-Tone%20Modulation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它常与减七和弦或增六和弦合用：共同音保持不变，其他声部半音移动，和弦身份悄然改变。与共同和弦转调不同，这里共享的是一个音，不是一个完整和弦，因此过渡更隐蔽。
 
 判断它仍是转调，要看新主音是否站住。若共同音只是装饰性的持续音，和声没有建立新中心，那就只是经过，不是转调。
+
+## 相关条目
+
+进一步对照：[[glossary:modulation]]、[[glossary:pivot-chord]]、[[glossary:enharmonic-modulation]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ Common-tone modulation seizes a pitch that belongs to both keys and keeps it sou
 It often works with a diminished seventh or augmented sixth: the common tone stays while the other voices move by semitone, and the chord quietly changes identity. Unlike pivot-chord modulation, the shared element is a single note, not a whole chord, so the join is harder to hear.
 
 To call it a modulation, the new tonic must still establish itself. If the common tone is only a decorative pedal and no new centre forms, the music has passed through, not moved.
+
+## Related entries
+
+See also: [[glossary:modulation]], [[glossary:pivot-chord]], [[glossary:enharmonic-modulation]].
 :::

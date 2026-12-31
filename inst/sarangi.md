@@ -23,8 +23,11 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 萨朗吉的形制、三主弦与共鸣弦（tarab）配置、以指甲按弦、无品与宽琴桥，参 Wikipedia "Sarangi" 与 The New Grove Dictionary of Music and Musicians "Sarangi" 条目
   - https://www.oxfordmusiconline.com/grovemusic · 「最接近人声」的通行说法与 khyal / thumri / dadra 伴奏传统，参 Grove "Sarangi" 与 Bor, The Raga Guide 导论；20 世纪被风琴取代伴衬的说法见 Grove 与相关民族音乐学研究，概括为通行叙述
   - 曲库无萨朗吉录音，实例取 C1 的印度旋律、人声与擦弦乐器作参照，逐条在 why 里写明取材角度
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20sarangi · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -132,6 +135,9 @@ updated: 2026-12-18
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["C3","E3","G3","A3","G3","E3","D3","C3"],"label":"一条会滑的线：从 C3 走到 A3 再回来","label_en":"A line that slides: C3 up to A3 and back","hint":"通用音色表里没有萨朗吉，这里借 Fiddle 近似：听连续的运弓、音与音之间尽量不留缝。真实的萨朗吉还有三样这条试听件给不了：一、指甲按弦造成的滑音（meend），音高是连续移动的；二、三十多根共鸣弦在每个音上叠出的一层雾；三、它模仿人声换气与渐弱的那些句尾。","hint_en":"The General MIDI table has no sarangi, so a Fiddle stands in: listen to the continuous bow and the attempt to leave no gap between notes. Three things the sample cannot give you: the slide produced by a fingernail (meend), where pitch moves continuously; the cloud of thirty-odd sympathetic strings over every note; and the phrase endings where it imitates a singer's breath and decay."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:erhu]]、[[instrument:violin]]、[[instrument:harmonium]]。
 :::
 
 ::: en
@@ -238,4 +244,8 @@ None of this is the instrument's fault: its expressive range is widely agreed to
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["C3","E3","G3","A3","G3","E3","D3","C3"],"label":"一条会滑的线：从 C3 走到 A3 再回来","label_en":"A line that slides: C3 up to A3 and back","hint":"通用音色表里没有萨朗吉，这里借 Fiddle 近似：听连续的运弓、音与音之间尽量不留缝。真实的萨朗吉还有三样这条试听件给不了：一、指甲按弦造成的滑音（meend），音高是连续移动的；二、三十多根共鸣弦在每个音上叠出的一层雾；三、它模仿人声换气与渐弱的那些句尾。","hint_en":"The General MIDI table has no sarangi, so a Fiddle stands in: listen to the continuous bow and the attempt to leave no gap between notes. Three things the sample cannot give you: the slide produced by a fingernail (meend), where pitch moves continuously; the cloud of thirty-odd sympathetic strings over every note; and the phrase endings where it imitates a singer's breath and decay."}
 ```
+
+## Related entries
+
+See also: [[instrument:erhu]], [[instrument:violin]], [[instrument:harmonium]].
 :::

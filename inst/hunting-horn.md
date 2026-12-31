@@ -30,8 +30,11 @@ sources:
   - https://www.acs.psu.edu/drussell/Demos.html · 「只能用一条管子的泛音列；实际可用的从**第 2 泛音**起（基音通常吹不出来），越往上音越密」依声学通识
   - https://www.acs.psu.edu/drussell/Demos.html · 「第 7 泛音比十二平均律上的同名音低约 31 音分」依声学计算（7 次谐波与平均律的固定偏差）
   - 「换调靠更换不同长度的接管（弯管）」依乐器史；加阀之后的圆号才获得完整半音阶
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Hunting%20Horn · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -21,8 +21,11 @@ instances:
 sources:
   - 记谱教学顺序争论的通识性整理；不为任何一方背书，具体顺序应按乐器与目标调整
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20%22Reading%20First%20or%20Playing%20First%22%20Debate · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

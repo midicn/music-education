@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「响板属**体鸣**乐器，无固定音高 —— 两片木壳互击，材料本身振动」依 Hornbostel–Sachs 分类
   - https://www.acs.psu.edu/drussell/Demos.html · 「凹腔形状使其发声清脆而有穿透力，与实心的敲击棒音色明显不同」依乐器声学
   - 「西班牙传统中常成对使用（一手一对），并有专门的滚奏技法（carretilla）」依西班牙音乐传统
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Castanets · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

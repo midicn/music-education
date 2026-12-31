@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「击弦古钢琴属**弦鸣**乐器（键盘击弦）」依 Hornbostel–Sachs 分类
   - 「常见音域 C2–C6」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「铜片持续抵弦这一结构使其能做 Bebung（后触颤音）—— 按键后再改变压力即可让音高微动；但音量极小，只能在小房间内使用」依乐器声学与演奏通识
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Clavichord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -16,8 +16,11 @@ links:
   - "[[glossary:cross-rhythm]]"
 sources:
   - 定义、记谱与实例参 The New Grove Dictionary of Music and Musicians, "Polyrhythm"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Polyrhythm · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它可写成连音组，也可让一层按基本拍、另一层按三连音或五连音。非洲鼓乐、爵士与当代作品常用它制造推力；合奏者往往先找公分母，再把两层对齐。
 
 **复节奏不是交错节奏的同义词。** 复节奏强调不同等分同时进行；交错节奏强调重音分组与节拍骨架的冲突，可以只出现在单一声部。它也与复合拍号不同：后者是每小节含两种拍子，而非两层同时分割。
+
+## 相关条目
+
+进一步对照：[[glossary:rhythm]]、[[glossary:meter]]、[[glossary:cross-rhythm]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It can be notated with tuplets, or with one layer on the beat and another in triplets or quintuplets. West African drumming, jazz and metal use it for drive; performers find a common denominator and align the layers to it.
 
 **Polyrhythm is not a synonym for cross-rhythm.** Polyrhythm stresses different equal divisions sounding together; cross-rhythm stresses a conflict of accent grouping with the metre, and can occur in a single line. Nor is it a composite metre, where one bar contains two metres, not two simultaneous divisions.
+
+## Related entries
+
+See also: [[glossary:rhythm]], [[glossary:meter]], [[glossary:cross-rhythm]].
 :::

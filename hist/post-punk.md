@@ -22,8 +22,11 @@ instances:
 sources:
   - Simon Reynolds, Rip It Up and Start Again（Faber and Faber, 2005），用于核对 1978 至 1984 年的后朋克场景
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Post-Punk，用于交叉核对风格与谱系
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Post-Punk · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -51,6 +54,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《后朋克》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:texture]]、[[glossary:electric-bass]]展开；音色参照可对照[[instrument:drum-kit]]。条目附带的 3 条曲库参照（groove-000815、groove-000817、groove-000748）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《后朋克》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：朋克的能量保留，音色变冷，贝斯与空间成为新的主角。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+历史背景不是装饰。[[period:contemporary|当代]]的坐标是：1945 至今：序列、电子、极简与频谱并行的时代。读《后朋克》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+术语层面要分清[[glossary:texture|织体]]：各声部同时发声的方式：单声、复调或主调。回到《后朋克》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+术语层面要分清[[glossary:electric-bass|电贝斯]]：五语对照：Electric bass · E-Bass。回到《后朋克》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+乐器层面先看[[instrument:drum-kit|爵士鼓组]]：底鼓军鼓嗵鼓镲片组合成一套，由一个人用四肢同时演奏。放回《后朋克》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+条目附带的 3 条曲库实例先要读清身份：它们是节奏型或片段，不是某个乐队的历史录音，也不是整首作品的替代。用它们核对速度、重音位置与留白，再把同一套耳朵带回本流派自己的唱片；示例只说明律动骨架，不替风格划定全部边界。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+读《后朋克》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -79,5 +102,23 @@ Post-punk is not slow punk; it rebuilds timbre and structure. Nor is it only glo
 
 For Post-Punk, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:texture]], [[glossary:electric-bass]]; timbre references include [[instrument:drum-kit]]. The 3 catalogue references (groove-000815, groove-000817, groove-000748) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+The article on Post-Punk already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
+
+One sentence fixes the subject: Punk energy stays, timbres turn cold, and bass and space become the new leads. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:contemporary|Contemporary]] — 1945 to today: serialism, electronics, minimalism and spectral music run in parallel. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+The easy confusion lies in [[glossary:texture|Texture]]: How voices sound together: monophonic, polyphonic or homophonic. While reading Post-Punk, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+The easy confusion lies in [[glossary:electric-bass|Electric Bass]]: The electric bass in five languages — electric bass, basso elettrico, E-Bass, basse électrique. While reading Post-Punk, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+At the level of instruments, start with [[instrument:drum-kit|Drum Kit]]: Kick, snare, toms and cymbals assembled into one set — played by a single person with four limbs. Placed inside the forces of Post-Punk, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+The 3 catalogue examples attached to this entry need one caveat first: they are rhythmic patterns or fragments, not historical recordings by a band and not replacements for whole works. Use them to check tempo, accent placement and spacing, then take the same ears back to the genre's own records; an example shows a rhythmic frame, not the whole boundary of a style.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to Post-Punk, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

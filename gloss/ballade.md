@@ -16,8 +16,11 @@ links:
   - "[[glossary:virelai]]"
 sources:
   - 法语叙事歌的三节叠句结构、马肖的复调处理与后续演变，参 The New Grove Dictionary of Music and Musicians, "Ballade"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ballade · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 十四世纪马肖把单声叙事歌发展为复调，通常三声部，上方声部唱词、下方器乐；十五世纪迪费、班舒瓦继续写作，但叙事歌逐渐让位给尚松。叠句让全曲在结尾收拢，适合反复咏叹爱情与道德。
 
 辨析：法语 ballade 不是英语 ballad（叙事民歌），也不是肖邦的器乐叙事曲；三者同源却是不同体裁。识别点是固定形式与叠句，而不是「讲故事」。
+
+## 相关条目
+
+进一步对照：[[glossary:chanson]]、[[glossary:rondeau]]、[[glossary:virelai]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 In the fourteenth century Machaut turned the monophonic ballade into polyphony, usually in three voices with the text in the upper voice and the lower parts instrumental; Dufay and Binchois continued it in the fifteenth century, though the chanson gradually displaced it. The refrain draws each stanza to a close, well suited to repeated meditation on love or morals.
 
 **The French ballade is not the English ballad** (a narrative folk song), nor Chopin's instrumental ballade; the three share a root but are different genres. The fixed form and refrain identify it, not the telling of a story.
+
+## Related entries
+
+See also: [[glossary:chanson]], [[glossary:rondeau]], [[glossary:virelai]].
 :::

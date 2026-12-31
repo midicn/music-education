@@ -32,8 +32,11 @@ sources:
   - https://www.acs.psu.edu/drussell/Demos.html · 「鼓面越大，音越低；敲击鼓心与鼓边音色不同」依声学通识
   - 「戏曲乐队中由鼓师（司鼓）用鼓点指挥全场；锣鼓乐中鼓是最主要的节奏组织者」依戏曲与民间器乐通行资料
   - 「堂鼓属于八音中的**革**（兽皮）」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tanggu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

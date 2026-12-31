@@ -19,16 +19,28 @@ sources:
   - "https://www.chambermusicsociety.org/about-the-music/appreciation/the-string-quartet"
   - 弦乐四重奏的编制、海顿的奠基与四声部写作传统，参 The New Grove Dictionary of Music and Musicians, "String quartet"
 updated: 2026-11-02
+reviewed_on: 2026-11-02
+next_review: 2027-05-01
+freshness: current
+source_level: B
 ---
 
 ::: zh
 **弦乐四重奏（string quartet）**是两把小提琴、一把中提琴与一把大提琴的合奏编制，也指为这个编制创作的作品，通常每声部由一人演奏。
 
 第一、第二小提琴是两个声部，而不是两种不同的乐器。主题可以在四个声部之间传递，也可以长时间由一个声部突出，其他声部承担伴奏。听辨时可分别追踪旋律、低音和内声部，再比较它们怎样在段落间交换功能。
+
+## 相关条目
+
+进一步对照：[[glossary:chamber-music]]、[[glossary:sonata]]、[[glossary:symphony]]。
 :::
 
 ::: en
 **A string quartet** is an ensemble of two violins, viola and cello, or a work for that ensemble, normally with one player per part.
 
 First and second violin are different parts, not different kinds of instrument. A theme can pass between the four parts or remain prominent in one while the others accompany. Follow melody, bass and inner parts separately, then compare how their functions change between sections.
+
+## Related entries
+
+See also: [[glossary:chamber-music]], [[glossary:sonata]], [[glossary:symphony]].
 :::

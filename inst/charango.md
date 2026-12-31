@@ -22,8 +22,11 @@ instances:
 sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 形制、五组双弦、321.321-5 分类与 18 世纪成形说，参 Wikipedia "Charango" 与 Hornbostel–Sachs；发明地传说已标明
   - 定弦 G4–C5–E5–A4–E5、第三组八度对弦与 12–14 品，参通行乐器资料；木制背板替代犰狳壳，参制琴业与动物福利讨论
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20charango · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -98,6 +101,9 @@ updated: 2026-12-18
 2. 回绕定弦：A4 低于 E5，和弦挤在窄音区，这是它最容易被听出的结构特征。
 3. 殖民交换的产物：西班牙的琴身、安第斯的甲壳与定弦趣味，合成了一件新乐器。
 
+## 相关条目
+
+进一步对照：[[instrument:lute]]、[[instrument:mandolin]]、[[instrument:ukulele]]。
 :::
 
 ::: en
@@ -171,4 +177,8 @@ It shares the lute's bowl back, the mandolin's double courses and tremolo, and t
 1. Five double courses, ten strings: the third course is often an octave pair, which thickens and brightens the tone.
 2. Re-entrant tuning: A4 sits below E5 and the chord tones are packed tightly; this is its most audible structural trait.
 3. A product of colonial exchange: a Spanish body, an Andean shell and a local tuning habit became a new instrument.
+
+## Related entries
+
+See also: [[instrument:lute]], [[instrument:mandolin]], [[instrument:ukulele]].
 :::

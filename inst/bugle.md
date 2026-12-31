@@ -31,8 +31,11 @@ sources:
   - 「只能用一条管子的泛音列；军号令实际只用主三和弦上的几个音（含八度）」依军乐与乐器通识
   - 「号令的区别主要来自**音的顺序与长短（节奏型）**，而不是音高数量」依信号乐器的通行描述
   - 「18 世纪后期在英军中出现并逐步取代部分鼓笛职能，19 世纪各国军队普遍采用」依军乐史
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bugle · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

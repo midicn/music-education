@@ -23,8 +23,11 @@ instances:
 sources:
   - 比才生平、罗马大奖与《卡门》1875 年首演，参 The New Grove Dictionary of Music and Musicians, "Bizet, Georges"
   - 法国十九世纪歌剧与喜歌剧院的制度背景，参通行比才研究；实例 why 为本站听辨提示
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Georges%20Bizet · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -58,6 +61,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《比才》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]、[[glossary:aria]]、[[glossary:overture]]展开。条目附带的 4 条曲库参照（pdmx-000368、pdmx-001644、giantmidi-004998、giantmidi-004994）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+读完《比才》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
+
+先用一句话定位本页：《卡门》的作者，用舞台感改写法国歌剧的真实尺度。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+把《比才》放回[[period:romantic|浪漫主义]]：1820–1900：个性、钢琴与艺术歌曲把音乐推向表达。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+术语层面要分清[[glossary:opera|歌剧]]：用歌唱演完的戏剧，乐队在乐池里推着剧情走。回到《比才》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+[[glossary:aria|咏叹调]]给出了一条听辨线索——歌剧里停下来抒情的一段独唱。把它当作尺子量《比才》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+[[glossary:overture|序曲]]给出了一条听辨线索——歌剧或戏剧开演前的器乐，也能独立成篇。把它当作尺子量《比才》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+回看《比才》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -92,5 +115,23 @@ Carmen brought realist characters onto the opera stage and became one of the mos
 
 For Georges Bizet, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]], [[glossary:aria]], [[glossary:overture]]. The 4 catalogue references (pdmx-000368, pdmx-001644, giantmidi-004998, giantmidi-004994) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Georges Bizet can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: The composer of Carmen, who widened French opera's sense of the real. Every reference below serves that sentence rather than opening a different topic.
+
+Historical context is not decoration. The coordinate for [[period:romantic|Romantic]] is: 1820–1900: individuality, piano literature and the art song pushed music toward personal expression. Read it beside the dates and places in Georges Bizet; the timeline separates conditions already present at the time from influences that formed only later.
+
+[[glossary:opera|Opera]] gives a listening cue: Drama carried entirely by singing, with an orchestra pushing the plot from the pit. Use it as a ruler on Georges Bizet: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+At the level of terms, keep [[glossary:aria|Aria]] distinct: The solo number where opera stops to reflect. Find one concrete occurrence in Georges Bizet, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+At the level of terms, keep [[glossary:overture|Overture]] distinct: The instrumental opening to an opera or play — which can also stand alone. Find one concrete occurrence in Georges Bizet, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+When reading Georges Bizet, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

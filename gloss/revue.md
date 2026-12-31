@@ -16,8 +16,11 @@ links:
   - "[[glossary:vaudeville]]"
 sources:
   - 巴黎时事歌舞剧的段子结构、齐格飞富丽秀与百老汇，参 The New Grove Dictionary of Music and Musicians, "Revue"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Revue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 巴黎的女神游乐厅、伦敦西区与纽约百老汇都靠它吸引观众；齐格飞富丽秀把华丽布景与女郎群舞推到极致。它的单位是「段子」，不是「场」。
 
 辨析：revue 不是音乐剧，音乐剧有书、有人物弧线；也不是卡巴莱，卡巴莱在酒馆里、规模小、观众围桌。它与杂耍剧场的差别在于整体包装与讽刺主题，而不是节目单的拼盘。
+
+## 相关条目
+
+进一步对照：[[glossary:musical-theatre]]、[[glossary:cabaret]]、[[glossary:vaudeville]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 The Folies Bergère, London's West End and Broadway all used it; the Ziegfeld Follies pushed lavish scenery and chorus lines to their limit. Its unit is the number, not the act.
 
 It is not a musical, which has a book and character arcs, nor cabaret, which is small, intimate and performed among tables. What separates it from vaudeville is a unified production and a satirical theme, not a mixed bill.
+
+## Related entries
+
+See also: [[glossary:musical-theatre]], [[glossary:cabaret]], [[glossary:vaudeville]].
 :::

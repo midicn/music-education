@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「砂槌属**体鸣**的无音高乐器 —— 外壳与内部颗粒的共同振动发声」依 Hornbostel–Sachs 分类
   - 「成对使用（一手一支），称 a-xe（左右）或 máraco（右手）与 máraca（左手）」依拉丁音乐传统
   - 「在拉丁节奏组里承担持续的"沙"层，与[[instrument:claves|敲击棒]]的"点"层互补」依通行编配认知
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Maracas · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

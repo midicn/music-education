@@ -31,8 +31,11 @@ sources:
   - https://www.acs.psu.edu/drussell/Demos.html · 「管径加粗使低次泛音在音色中的比重上升 → 听感更柔、更暗」依管乐器声学通识
   - https://www.acs.psu.edu/drussell/Demos.html · 「**管越长 · 越粗 → 音越低 · 音色越柔**」依管乐器声学通识（开管的频率与有效管长成反比；管径加粗则低次泛音占比上升）
   - ⚠️ 库内没有标题可确认为中音长笛的曲目 —— 本条给出的是**含中音长笛的管弦乐作品**与**标准长笛曲目**作对照，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Alto%20Flute · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

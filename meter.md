@@ -24,8 +24,11 @@ instances:
 sources:
   - 拍号由分子（每小节拍数）与分母（以何种音符为一拍）构成，属乐理通则
   - 小节线的功能是标记重音周期而非仅仅是分行，为通行乐理表述
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Metre%20and%20Time%20Signature · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

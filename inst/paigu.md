@@ -38,8 +38,11 @@ sources:
  - 「排鼓用于**民乐合奏 · 音乐会表演及专业教学**，并**被纳入中国打击乐专业教学体系作为核心乐器**」依通行乐器资料
  - ⚠️ **同名异物**：「**曹屯排鼓 · 庆源排鼓（相传起源于北宋）· 长信排鼓**等被列入省级非物质文化遗产名录」——这些指的是**各地的民间鼓乐**，与上面这件 20 世纪 60 年代研制的**民族乐队乐器**不是同一件事
  - 「排鼓属于八音中的**革**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Paigu%20%28set%20of%20tuned%20drums%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -177,6 +180,9 @@ updated: 2026-12-18
 
 排鼓没有固定音高，调的是鼓皮松紧与相对高低。
 
+## 相关条目
+
+进一步对照：[[concept:pitch]]、[[concept:timbre]]、[[instrument:tanggu]]、[[instrument:bangu]]、[[instrument:yunluo]]、[[instrument:timpani]]、[[instrument:bianqing]]。
 :::
 
 ::: en
@@ -312,4 +318,7 @@ The sources say the inner diameters differ and so do the pitches, never which wa
 ```
 Paigu has no definite pitch; tuning is relative, by head tension.
 
+## Related entries
+
+See also: [[concept:pitch]], [[concept:timbre]], [[instrument:tanggu]], [[instrument:bangu]], [[instrument:yunluo]], [[instrument:timpani]], [[instrument:bianqing]].
 :::

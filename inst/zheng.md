@@ -35,8 +35,11 @@ sources:
   - 「演奏多戴**义甲**（玳瑁 · 尼龙 · 塑料制），以胶带固定于第一指节；也有流派不戴」依通行资料
   - 「按地域风格分五大流派：陕西 · 河南 · 山东 · 浙江 · 客家（另有潮州筝 · 福建筝等）」依通行资料
   - 「筝属于八音中的**丝**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Zheng · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

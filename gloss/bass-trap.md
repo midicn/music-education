@@ -17,8 +17,11 @@ links:
   - "[[glossary:nearfield-monitor]]"
 sources:
   - 低频吸收与房间模式，参 Everest & Pohlmann, Master Handbook of Acoustics
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bass%20Trap · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -27,6 +30,10 @@ updated: 2026-12-18
 常见做法是把厚棉板斜跨墙角，或用膜式、亥姆霍兹共振结构针对特定频段；多只小陷阱分散摆放，通常比一只巨型陷阱更均匀。摆放前先测房间响应，确认问题在哪个频率。
 
 常见误解是用均衡器拉平频响就能代替陷阱。均衡只能改直达声，驻波在房间不同位置仍然起伏；陷阱减少的是能量积累本身。
+
+## 相关条目
+
+进一步对照：[[glossary:room-treatment]]、[[glossary:absorption]]、[[glossary:nearfield-monitor]]。
 :::
 
 ::: en
@@ -35,4 +42,8 @@ updated: 2026-12-18
 A common build is a thick mineral-wool panel straddling a corner, or a membrane or Helmholtz resonator tuned to a specific band. Several smaller traps spread around the room usually give a more even result than one huge unit. Measure the room first to see which frequency is actually the problem.
 
 The usual mistake is expecting EQ to replace traps. EQ changes the direct sound, while standing waves still vary from seat to seat; traps reduce the energy build-up itself.
+
+## Related entries
+
+See also: [[glossary:room-treatment]], [[glossary:absorption]], [[glossary:nearfield-monitor]].
 :::

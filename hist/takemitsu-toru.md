@@ -26,8 +26,11 @@ sources:
   - Tōru Takemitsu, Confronting Silence：Selected Writings, Fallen Leaf Press.
   - The Garland Encyclopedia of World Music, Volume 7：East Asia, Routledge.
   - 武满彻《弦乐安魂曲》与《十一月的脚步》的唱片说明与乐团节目册。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Toru%20Takemitsu · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -60,6 +63,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《武满彻》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:timbre]]、[[glossary:tonality]]展开；音色参照可对照[[instrument:koto]]。条目附带的 4 条曲库参照（giantmidi-000153、atepp-000161、atepp-000127、pdmx-002767）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《武满彻》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：在德彪西与日本传统之间，把静默写成声音的一部分。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+时间坐标先摆正：[[period:contemporary|当代]]——1945 至今：序列、电子、极简与频谱并行的时代。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
+
+乐器层面先看[[instrument:koto|日本筝]]：十三根弦，十三个可移动的柱——音阶是可以拆装的。放回《武满彻》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+[[glossary:timbre|音色]]给出了一条听辨线索——同一个音高、同样的响度，听起来还是两件不同的乐器。把它当作尺子量《武满彻》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+容易混淆的地方在[[glossary:tonality|调性]]：一首曲子围绕哪个音建立中心，以及由此形成的引力。读《武满彻》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+读《武满彻》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -93,5 +116,23 @@ He raised timbre and silence to structural matters, showing that when not to sou
 
 For Toru Takemitsu, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:timbre]], [[glossary:tonality]]; timbre references include [[instrument:koto]]. The 4 catalogue references (giantmidi-000153, atepp-000161, atepp-000127, pdmx-002767) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Toru Takemitsu can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: Between Debussy and Japanese tradition, he made silence part of the sound. Every reference below serves that sentence rather than opening a different topic.
+
+Put Toru Takemitsu back into [[period:contemporary|Contemporary]]: 1945 to today: serialism, electronics, minimalism and spectral music run in parallel. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
+
+To hear the instrumental colour of Toru Takemitsu concretely, compare [[instrument:koto|The koto]]: Thirteen strings over thirteen movable bridges — a scale you can take apart and rebuild. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+The easy confusion lies in [[glossary:timbre|Timbre]]: Same pitch, same loudness, and still unmistakably two different instruments. While reading Toru Takemitsu, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+At the level of terms, keep [[glossary:tonality|Tonality]] distinct: Which note a piece gathers around, and the pull that centre creates. Find one concrete occurrence in Toru Takemitsu, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+When reading Toru Takemitsu, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

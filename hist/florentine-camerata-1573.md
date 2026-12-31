@@ -21,8 +21,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Camerata" and "Caccini".
   - Richard Taruskin, The Oxford History of Western Music.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Florentine%20Camerata · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -64,6 +67,22 @@ updated: 2026-12-18
 ## 延伸核对
 
 《佛罗伦萨卡梅拉塔》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:madrigal]]展开。条目附带的 3 条曲库参照（pdmx-002261、pdmx-000158、m21-000487）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+读完《佛罗伦萨卡梅拉塔》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
+
+先用一句话定位本页：一群人想把希腊悲剧唱回来，结果造出了歌剧。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+把《佛罗伦萨卡梅拉塔》放回[[period:renaissance|文艺复兴音乐]]：声部平等、模仿与印刷术，如何让音乐从教堂走向宫廷与市镇。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+术语层面要分清[[glossary:madrigal|牧歌]]：文艺复兴的世俗复调歌曲，用音乐画词里的画面。回到《佛罗伦萨卡梅拉塔》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+回看《佛罗伦萨卡梅拉塔》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -106,5 +125,19 @@ See the Renaissance and Baroque period pages, the monody and madrigal entries, a
 
 For The Florentine Camerata, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:madrigal]]. The 3 catalogue references (pdmx-002261, pdmx-000158, m21-000487) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+The Florentine Camerata can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: A circle trying to sing Greek tragedy back into existence ended up inventing opera. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:renaissance|Renaissance Music]] — Equal voices, imitation and music printing carried music from church to court and town. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+At the level of terms, keep [[glossary:madrigal|Madrigal]] distinct: A Renaissance secular polyphonic song that paints the words with music. Find one concrete occurrence in The Florentine Camerata, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
+
+The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to The Florentine Camerata, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

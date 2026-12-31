@@ -33,8 +33,11 @@ sources:
  - **复原**：「1930 年代有箜篌复制工作，1959 年，北京乐器研究所研制明代的箜篌。**1980 年中国研发了新型改良箜篌——现代箜篌**」，结合竖琴 · 古筝 · 琵琶 · 古琴等，「主要特征为**双排琴弦**，琴弦间为形似琵琶的**梨形共鸣箱**，带有……**琴码**」；「**雁柱箜篌**：琴体高 **175 厘米 · 宽 85 厘米**，有两排琴弦，**每排 44 弦**。两排对应的弦同音，**共 44 个音**，按 C 大调七声音阶排列」；中国首位箜篌演奏家**崔君芝**：「认识箜篌的人确实很少，**一般都会误认为是竖琴**」；2015 年鲁璐团队带现代箜篌回且末，2016 年建新疆首个箜篌公益教学基地（「**种子教师**」「**箜篌娃娃**」项目）依报刊与地方资料
  - ⚠️ **音域**：古箜篌（卧 · 竖 · 凤首）**均无实测音域记载**；现代雁柱箜篌「共 44 个音（C 大调七声音阶排列」依资料）。
  - 「箜篌属于八音中的**丝**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Konghou · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -155,6 +158,9 @@ updated: 2026-12-18
 | **所属族** | 中国 · 弹拨（**丝弦**之属；卧箜篌本土，竖箜篌与凤首箜篌自西域 · 印度来） |
 | **八音** | **丝** |
 
+## 相关条目
+
+进一步对照：[[concept:pitch]]、[[instrument:pipa]]、[[instrument:zheng]]、[[instrument:guqin]]。
 :::
 
 ::: en
@@ -272,4 +278,8 @@ In 2015 the player Lu Lu brought a modern konghou back to Qiemo; in 2016 the cou
 | Sub-type | three forms: wogonghou (se-like, 7 strings, with frets) · shukonghou (angular harp, curved soundbox, 22 strings, held upright, both hands) · fengshou konghou (upright form with a phoenix head, boat-shaped soundbox) |
 | **Family** | Chinese · plucked (**silk strings**; the wogonghou native, the others from the Western Regions and India) |
 | **Bayin** | **silk (丝)** |
+
+## Related entries
+
+See also: [[concept:pitch]], [[instrument:pipa]], [[instrument:zheng]], [[instrument:guqin]].
 :::

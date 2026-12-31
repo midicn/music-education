@@ -34,8 +34,11 @@ sources:
   - "Metropolitan Opera — Opera History Tour Guide. https://www.metopera.org/user-information/nightly-met-opera-streams/week-34/opera-history-tour-guide/"
   - "Manuel García — Hints on Singing, translated by Beata García; London：E. Ascherberg, 1894. https://books.google.com/books?id=4-s5AAAAIAAJ"
   - "Library of Congress — Giuseppe Verdi and Italian Opera. https://www.loc.gov/exhibits/night-at-the-opera/giuseppe-verdi-and-italian-opera.html"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bel%20canto · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

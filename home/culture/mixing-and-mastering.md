@@ -21,8 +21,11 @@ instances:
 sources:
   - 混音与母带工序职能的通识性介绍；具体技术标准、交付规格与平台要求不在这里展开
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Mixing%20and%20Mastering%20%E2%80%94%20The%20Last%20Two%20Steps · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

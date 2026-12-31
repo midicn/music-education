@@ -17,8 +17,11 @@ links:
   - "[[glossary:chord]]"
 sources:
   - 密集排列与开放排列的对比，参 The New Grove Dictionary of Music and Musicians, "Voicing"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Close%20Position · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

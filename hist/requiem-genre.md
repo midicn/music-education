@@ -24,6 +24,10 @@ sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Requiem mass".
   - Richard Taruskin, The Oxford History of Western Music, vol. 3.
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -56,6 +60,26 @@ updated: 2026-12-18
 ## 延伸核对
 
 《安魂曲》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:requiem]]、[[glossary:counterpoint]]展开；音色参照可对照[[instrument:voice]]。条目附带的 3 条曲库参照（pdmx-000583、pdmx-000789、pdmx-000450）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《安魂曲》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：为死者写的弥撒，从圣咏一路写到音乐厅。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+把《安魂曲》放回[[period:classical|古典主义音乐]]：清晰的句法、奏鸣曲式与公共音乐会，如何把音乐变成市民的艺术。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+术语层面要分清[[glossary:requiem|安魂曲]]：为死者祈祷的弥撒，不是任何悼念音乐的统称。回到《安魂曲》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
+
+容易混淆的地方在[[glossary:counterpoint|对位]]：几条独立旋律同时走，各自成立又彼此咬合。读《安魂曲》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+乐器层面先看[[instrument:voice|人声]]：肺提供气流，声带产生有声音源，声道塑造元音与音色。放回《安魂曲》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+读《安魂曲》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -89,5 +113,23 @@ A requiem is not always in Latin; Brahms used German. It is not always gloomy, s
 
 For Requiem, its time coordinate is [[period:classical]]; further reading centres on [[glossary:requiem]], [[glossary:counterpoint]]; timbre references include [[instrument:voice]]. The 3 catalogue references (pdmx-000583, pdmx-000789, pdmx-000450) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+After reading the overview of Requiem, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
+
+One sentence fixes the subject: The Mass for the dead, from plainchant to the concert hall. Every reference below serves that sentence rather than opening a different topic.
+
+Set the time coordinate first: [[period:classical|Classical Music]] — Clear phrasing, sonata form and public concerts turned music into an art for the concert-going public. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
+
+[[glossary:requiem|Requiem]] gives a listening cue: The Mass for the dead — not a general label for any music of mourning. Use it as a ruler on Requiem: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+[[glossary:counterpoint|Counterpoint]] gives a listening cue: Independent melodic lines moving together, each complete and interlocking. Use it as a ruler on Requiem: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+At the level of instruments, start with [[instrument:voice|The human voice]]: Airflow powers vocal-fold vibration, while the vocal tract shapes vowels and timbre. Placed inside the forces of Requiem, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to Requiem, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

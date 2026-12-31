@@ -24,8 +24,11 @@ instances:
 sources:
   - 调性中心感由终止式、重复与强调共同建立；大小调最省力的判据为主音上的三度性质，为通行练耳教学表述
   - 关系大小调共用同一音集，故"音集"不能判定调性，为通行乐理表述
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Hearing%20Key%20and%20Scale · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -39,10 +39,12 @@ sources:
   - 音乐治疗的专业定义、训练路径与适用领域为行业通行表述（各国执业规范不同）；具体临床效果问题以专业文献为准，不引具体研究结论
 
   - 涉及的曲目均标注来源与许可档位，可在线试听
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20Therapy%20%E2%80%94%20What%20It%20Is%2C%20and%20What%20It%20Isn%27t · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 
 updated: 2026-12-18
-
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 

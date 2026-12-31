@@ -16,8 +16,11 @@ links:
   - "[[glossary:neapolitan-chord]]"
 sources:
   - 三全音替代的构造与解决，参 The New Grove Dictionary of Music and Musicians, "Harmony"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tritone%20Substitution · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 替代后低音常从降二级半音下行到目标和弦的根音，声部连接更平滑。它在爵士里极常见，也用于副属和弦的替换；记号仍按新根音写，功能上却保留原属和弦的解决方向。
 
 它和降二级那不勒斯和弦不同：后者是大三和弦，通常作为前属；三全音替代是属七和弦，直接承担属功能。两者都以降二级为根音，和弦性质与解决方式却不同。
+
+## 相关条目
+
+进一步对照：[[glossary:seventh-chord]]、[[glossary:secondary-dominant]]、[[glossary:neapolitan-chord]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ Tritone substitution replaces a dominant seventh with another dominant seventh w
 The substitute bass often falls by a semitone to the root of its target chord, which smooths the voice leading. The device is common in jazz and also works on secondary dominants; the symbol takes the new root, while the function keeps the old direction of resolution.
 
 It differs from the Neapolitan chord on the flat second: that is a major triad, usually a predominant, whereas a tritone substitute is a dominant seventh acting as the dominant. Both put a flat second in the bass, but their quality and resolution differ.
+
+## Related entries
+
+See also: [[glossary:seventh-chord]], [[glossary:secondary-dominant]], [[glossary:neapolitan-chord]].
 :::

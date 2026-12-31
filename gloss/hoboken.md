@@ -17,8 +17,11 @@ links:
   - "[[glossary:koechel]]"
 sources:
   - 海顿 Hob. 的分组与编号，参 The New Grove Dictionary of Music and Musicians, "Hoboken, Anthony van" 与 "Haydn"；目录本体参 Hoboken-Verzeichnis（1957–1978）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Hoboken%20Number%20%28Hob.%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

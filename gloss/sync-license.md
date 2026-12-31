@@ -17,8 +17,11 @@ links:
   - "[[glossary:music-copyright]]"
 sources:
   - 同步权的定义与双层授权（词曲 + 录音），参 The New Grove Dictionary of Music and Musicians, "Copyright" 与通行影视音乐教材；不构成法律意见
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Synchronization%20License · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

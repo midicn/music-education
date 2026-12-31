@@ -30,8 +30,11 @@ sources:
   - 「音域记谱 D5–C8（实音 D6–C9）」依通行配器资料
   - 「短笛的军乐队传统来自军笛（fife）」依乐器史
   - ⚠️ 库内标题可确认为短笛的曲目只有 1 条 —— 另两条取自**编制里含短笛**的标准管乐团作品，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Piccolo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

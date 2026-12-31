@@ -20,10 +20,13 @@ instances:
   - pdmx-001385 | 《Rumba Calypso》—— calypso 是特立尼达狂欢节与钢鼓乐队的核心语汇；这条传统曲调给出节奏骨架，曲库无钢鼓录音（C1 · CC0）
   - groove-000651 | afrocuban-calypso 鼓循环（124 BPM）—— 钢鼓乐队的 engine room 用铁、牛铃与鼓守住律动；这条循环给出同一骨架，但没有钢鼓（C1 · CC-BY-4.0）
 sources:
-  - https://en.wikipedia.org/wiki/Special:Search?search=The%20steel%20drum · 钢鼓起源、油桶制作、五度圈音位与钢鼓乐队编制，参 Wikipedia "Steelpan"、联合国世界钢鼓日页面与特立尼达和多巴哥国家钢鼓资料
   - 凹面定音、音区浅沟与 1992 年国家乐器，参通行制琴与官方资料；早期发展并录多位制作者，不归功于单一人
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20steel%20drum · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+  - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +97,9 @@ updated: 2026-12-18
 2. 体鸣，不是膜鸣：声音来自钢面自身振动，橡胶头木槌只是激发。
 3. 回收材料成为民族乐器：20 世纪的发明，1992 年成为国家乐器。
 
+## 相关条目
+
+进一步对照：[[instrument:xylophone]]、[[instrument:glockenspiel]]、[[instrument:bianzhong]]。
 :::
 
 ::: en
@@ -163,4 +169,8 @@ Zones are not laid out by scale. The tenor pan follows the **circle of fifths**,
 1. One concave face, many note zones: the oil drum itself becomes the soundboard, and the zones stay connected.
 2. Idiophone, not membranophone: the steel vibrates; the rubber-tipped sticks only excite it.
 3. Recycled material becomes a national instrument: a twentieth-century invention, declared the national instrument in 1992.
+
+## Related entries
+
+See also: [[instrument:xylophone]], [[instrument:glockenspiel]], [[instrument:bianzhong]].
 :::

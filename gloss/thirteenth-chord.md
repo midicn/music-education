@@ -16,8 +16,11 @@ links:
   - "[[glossary:chord]]"
 sources:
   - 十三和弦的省略与记谱，参 The New Grove Dictionary of Music and Musicians, "Chord"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Thirteenth%20Chord · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 完整叠置有七个音，实际弹奏几乎总要省略：五音与十一音最常被省掉，尤其在属十三里，自然十一度会与三音冲突。常见 voicing 是根、三、七、九、十三，听感饱满而不浑浊。
 
 大十三、小十三与属十三的色彩不同：大三度配大十三明亮，小三度配大十三柔和，属十三则带解决倾向。记谱上的 13 只是上限，不代表每个音都必须出现。
+
+## 相关条目
+
+进一步对照：[[glossary:eleventh-chord]]、[[glossary:extended-chord]]、[[glossary:chord]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ A thirteenth chord stacks thirds up to the thirteenth. That note shares its pitc
 A full stack has seven notes, and players almost always omit some: the fifth and eleventh go first, especially in a dominant thirteenth, where the natural eleventh clashes with the third. A common voicing is root, third, seventh, ninth and thirteenth, full but not muddy.
 
 Major, minor and dominant thirteenths differ in colour: a major third with a major thirteenth is bright, a minor third with a major thirteenth is soft, and the dominant thirteenth leans toward resolution. The 13 is a ceiling, not an order to sound every note.
+
+## Related entries
+
+See also: [[glossary:eleventh-chord]], [[glossary:extended-chord]], [[glossary:chord]].
 :::

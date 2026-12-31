@@ -30,8 +30,11 @@ sources:
   - 「常见音域 C4–F6（一组半），另有音域更宽的形制」依通行乐器资料
   - 「每根管有一个由制造者标定的敲击位置 —— 在那里击奏才得到正确音高」依乐器制作通识
   - 「**管越长 → 音越低**，与气鸣管乐器的方向一致」依金属壳体／管体振动原理
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tubular%20Bells · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -29,8 +29,11 @@ sources:
  - **气声：从故障到风格（缺陷成签名的第三形态）** —— 「Techniques like 『breathy singing』 (allowing un-vibrated air to pass through the glottis) **became an aesthetic choice rather than a sign of poor technique**」； **对照其他条目缺陷成签名谱系：TB-303 是硬件缺陷被收编 · Auto-Tune 是软件过度被收编 · 气声是生理「漏气」被收编——三种形态，同一个机制**；Vaudeville→麦克风的 phrase 转变：「Vaudeville phrasing was rhythmic and staccato……phrasing became 『Legato』 and speech-like」；「Billie Holiday could treat her voice like a saxophone, lagging behind or pushing ahead of the beat」
  - **crooner 传统与 intimacy at scale** —— 「Rudy Vallee appears to have been the first major star to use a microphone for live singing in a ballroom, around 1930. Bing Crosby made his first recording that same year」；「his relaxed, conversational delivery would have been completely inaudible without it」；「The technology literally created the style. Without the electric microphone, there is no crooning — period」； **「对一个人说话的规模经济」：耳语被电台与唱片复制成百万份亲密——悄悄话成为第一种「大规模私密」**
  - **中国第三极** —— 与「民族」「美声」并称的「通俗唱法」是 1980 年代后才进入中国大陆声乐话语的第三极（港台流行 → 1986 百名歌星《让世界充满爱》→ 崔健开启的摇滚唱法）； **三唱并举是制度分类（chinese-vocal-style 条），而通俗唱法的天性就是不服分类：声部体系把人分进抽屉（voice-types 条），通俗唱法崇尚「辨识度」——每个人都自成一声部**
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Popular%20singing%20and%20the%20microphone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -177,6 +180,9 @@ microphone, there is no crooning — period**」。
 {"type":"instrument","gm":"Voice Oohs","phrase":["C3","E3","G3","C4","E4","G4","C5"],"label":"通俗唱法的耳语：气声人声（借女声嘟近似耳语气声）","label_en":"Popular singing's whisper — a breathy voice (voice oohs stand in for the breathy tone)","hint":"通俗唱法的本质是「话筒取消了穿透的任务」——这条人声取其「贴耳质感」，但它最标志的三个特征在这里听不出来：一是气声——美声传统里的「漏气故障」在话筒时代成了风格本身（defects into signature 的第三形态）；二是距离即旋钮——近讲效应让靠近=低频增多，Sinatra 用贴近/后退/侧头在身体上操控一台混音台；三是任务的改写——singer's formant 为穿透乐队而调，话筒把这一切作废：bel canto 用几百年练出的均匀与穿透，一夜之间从必要条件变成选项。","hint_en":"Popular singing's essence is 「the microphone retired projection」 — this voice takes the close-to-the-ear quality, but its three signatures are absent: breathiness — the 「leaky fault」 of the bel canto tradition became the style itself in the microphone era (the third form of defects-into-signature); distance as knob — the proximity effect makes closer equal more bass, Sinatra ran a mixing desk on his body with lean-in, pull-back and head-tilt; and the rewritten task — the singer's formant was tuned to pierce an orchestra, the microphone voided all that: bel canto's centuries of evenness and projection went from prerequisite to option overnight."}
 ```
 
+## 相关条目
+
+进一步对照：[[instrument:vocal-production]]、[[instrument:bel-canto]]、[[instrument:chinese-vocal-style]]、[[instrument:auto-tune]]、[[concept:timbre]]。
 :::
 
 ::: en
@@ -327,4 +333,8 @@ voice-type system sorts people into drawers; popular singing worships
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","phrase":["C3","E3","G3","C4","E4","G4","C5"],"label":"通俗唱法的耳语：气声人声（借女声嘟近似耳语气声）","label_en":"Popular singing's whisper — a breathy voice (voice oohs stand in for the breathy tone)","hint":"通俗唱法的本质是「话筒取消了穿透的任务」——这条人声取其「贴耳质感」，但它最标志的三个特征在这里听不出来：一是气声——美声传统里的「漏气故障」在话筒时代成了风格本身（defects into signature 的第三形态）；二是距离即旋钮——近讲效应让靠近=低频增多，Sinatra 用贴近/后退/侧头在身体上操控一台混音台；三是任务的改写——singer's formant 为穿透乐队而调，话筒把这一切作废：bel canto 用几百年练出的均匀与穿透，一夜之间从必要条件变成选项。","hint_en":"Popular singing's essence is 「the microphone retired projection」 — this voice takes the close-to-the-ear quality, but its three signatures are absent: breathiness — the 「leaky fault」 of the bel canto tradition became the style itself in the microphone era (the third form of defects-into-signature); distance as knob — the proximity effect makes closer equal more bass, Sinatra ran a mixing desk on his body with lean-in, pull-back and head-tilt; and the rewritten task — the singer's formant was tuned to pierce an orchestra, the microphone voided all that: bel canto's centuries of evenness and projection went from prerequisite to option overnight."}
 ```
+
+## Related entries
+
+See also: [[instrument:vocal-production]], [[instrument:bel-canto]], [[instrument:chinese-vocal-style]], [[instrument:auto-tune]], [[concept:timbre]].
 :::

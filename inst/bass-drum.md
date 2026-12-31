@@ -30,8 +30,11 @@ sources:
   - 「管弦乐用大鼓与爵士鼓组的底鼓是同一原理的两种形态 —— 前者竖立、单槌击；后者横放、脚踏」依乐器制作与演奏通识
   - 「管弦乐里的大鼓鼓面直径常达 80 厘米以上」依通行制琴规格
   - 「**鼓面越大 → 基频越低**（张力不变时，膜的振动频率与直径成反比），余音也越难控制」依膜振动原理
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bass%20Drum · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

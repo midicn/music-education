@@ -17,8 +17,11 @@ links:
   - "[[glossary:voice-leading]]"
 sources:
   - 声部进行分类与平行五八度的限制，参 The New Grove Dictionary of Music and Musicians, "Voice leading"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Similar%20Motion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

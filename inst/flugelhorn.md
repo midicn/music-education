@@ -30,8 +30,11 @@ sources:
   - https://www.acs.psu.edu/drussell/Demos.html · 「富鲁格号的圆锥度大于短号，号嘴更深，因此音色最柔最暗」依管乐器声学
   - 「在爵士里是常用的柔音色彩，在管乐团与铜管重奏里承担柔声部」依通行配器惯例
   - ⚠️ 库内没有标题可确认为富鲁格号的曲目 —— 本条给出的是**同族小号曲目**作对照，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Flugelhorn · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

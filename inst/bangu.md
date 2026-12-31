@@ -43,8 +43,11 @@ sources:
   - 「**拍板**又叫檀板 · 拍板，由**三块**宽约六公分 · 长约二十余公分的**红木或黄杨木**板制成，分二组；京剧等剧种用以**辅助单皮鼓指挥其他乐器**，主要用于**歌唱时按节拍**，由**司鼓兼管**；奏时**左手架板，以底板下面的棱碰击中板**；习惯上常与单皮鼓合称「**鼓板**」」依京剧乐器资料
   - 「**左手持檀板**，合击发出的「**板**」声对应乐谱的**强拍**；**右手持鼓签**敲击板鼓，通过**鼓心 · 鼓边**敲击差异发出「**眼**」「**花**」等音色，对应**次强拍与弱拍**」依通行戏曲资料
   - 「板鼓属于八音中的**革**」依通行资料
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bangu%20%28Peking-opera%20drum%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -170,6 +173,9 @@ updated: 2026-12-18
 | **所属族** | 中国 · 打击（**戏曲乐队的指挥乐器**；武场的灵魂） |
 | **八音** | **革** —— 以牛皮蒙面 |
 
+## 相关条目
+
+进一步对照：[[concept:articulation]]、[[concept:tempo]]、[[concept:meter]]、[[instrument:tanggu]]、[[instrument:daluo]]、[[instrument:naobo]]、[[instrument:jinghu]]、[[instrument:muyu]]。
 :::
 
 ::: en
@@ -287,4 +293,8 @@ The small bore, five centimetres, is high and crackling, for Peking opera. The m
 | Sub-type | body built from five thick hardwood boards (maple, birch, locust, mulberry, beech, teak) · one ox-hide head · flaring bore · iron ring at the base · suspended on a stand · struck with two cane or bamboo sticks |
 | **Family** | Chinese · percussion (**the conducting instrument of the opera orchestra**; the soul of the **wu-chang** section) |
 | **Bayin** | **hide (革)** — the head is ox hide |
+
+## Related entries
+
+See also: [[concept:articulation]], [[concept:tempo]], [[concept:meter]], [[instrument:tanggu]], [[instrument:daluo]], [[instrument:naobo]], [[instrument:jinghu]], [[instrument:muyu]].
 :::

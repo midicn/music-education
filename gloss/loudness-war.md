@@ -17,8 +17,11 @@ links:
   - "[[glossary:true-peak]]"
 sources:
   - 响度竞争与动态压缩，参 Bob Katz, Mastering Audio 与 Huber & Runstein, Modern Recording Techniques
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Loudness%20War · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -27,6 +30,10 @@ updated: 2026-12-18
 代价是瞬态变软、失真增加、听众疲劳；整张专辑听下来缺少起伏。流媒体按 LUFS 归一化后，做得更响会被整体压回，靠限幅换来的优势基本消失，但母带仍需在目标响度与动态之间取舍。
 
 常见误解是响度战争已经结束。归一化削弱了动机，却没有消除「在同等响度下更饱满」的竞争；**通行说法**是保留动态比争峰值更耐听。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:mastering]]、[[glossary:true-peak]]。
 :::
 
 ::: en
@@ -35,4 +42,8 @@ The **loudness war** is the record industry's long push to be louder than the co
 The cost is softer transients, more distortion and listener fatigue; an album loses its ups and downs. Streaming platforms normalize by LUFS, so a louder master is turned down as a whole and the advantage gained through limiting largely disappears. Masters still balance target loudness against dynamics.
 
 The usual mistake is declaring the war over. Normalization weakens the motive but not the contest to sound fuller at equal loudness; the common view is that keeping dynamics ages better than chasing peaks.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:mastering]], [[glossary:true-peak]].
 :::

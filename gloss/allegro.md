@@ -17,8 +17,11 @@ links:
   - "[[glossary:adagio]]"
 sources:
   - 速度术语的性格含义与通行 BPM 区间，参 The New Grove Dictionary of Music and Musicians, "Tempo and tempo marks" 与通行乐理教材
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Allegro · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

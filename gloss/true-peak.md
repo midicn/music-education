@@ -17,8 +17,11 @@ links:
   - "[[glossary:loudness-war]]"
 sources:
   - 真峰值测量与上限设置，参 Bob Katz, Mastering Audio 与 Huber & Runstein, Modern Recording Techniques
-  - "https://en.wikipedia.org/wiki/Special:Search?search=True%20Peak · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -27,6 +30,10 @@ updated: 2026-12-18
 它以 dBTP 表示，按 ITU-R BS.1770 与 EBU R128 的方法用数倍过采样估算。母带常把上限设在 -1 dBTP 左右，给有损编码留余量；限制器若只看样本峰值，导出后仍可能削波。
 
 常见误解是采样峰值不超 0 dBFS 就安全。转换器与编解码器会在采样之间插值，真峰值超限照样失真；看表时要认准 dBTP 而不是 dBFS。
+
+## 相关条目
+
+进一步对照：[[glossary:clipping]]、[[glossary:lufs]]、[[glossary:loudness-war]]。
 :::
 
 ::: en
@@ -35,4 +42,8 @@ updated: 2026-12-18
 It is expressed in dBTP and estimated with several times oversampling, following the methods of ITU-R BS.1770 and EBU R128. Masters often set the ceiling near -1 dBTP to leave room for lossy encoding; a limiter watching only sample peaks may still clip after export.
 
 The usual mistake is assuming a sample peak below 0 dBFS is safe. Converters and codecs interpolate between samples, so a true peak over the ceiling distorts just the same. Read dBTP, not dBFS.
+
+## Related entries
+
+See also: [[glossary:clipping]], [[glossary:lufs]], [[glossary:loudness-war]].
 :::

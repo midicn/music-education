@@ -16,8 +16,11 @@ links:
   - "[[glossary:continuo]]"
 sources:
   - 数字低音的数字含义与实现惯例，参 The New Grove Dictionary of Music and Musicians, "Figured bass"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Figured%20Bass · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 数字是音程的简写，不是和弦代号：它只规定低音上方的音高结构，声部排列、重复音与连接由演奏者按对位规则补完。数字旁的升号、降号作用于该音程，而不是低音本身。
 
 数字不是指法，也不是拍数。它既不管节奏，也不管用哪根手指，只描述和声；同一串数字可以配出完全不同的织体。
+
+## 相关条目
+
+进一步对照：[[glossary:harmony]]、[[glossary:counterpoint]]、[[glossary:continuo]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 The figures abbreviate intervals, not chord symbols. They fix the pitch structure above the bass, while spacing, doubling and voice leading are supplied by the player from contrapuntal rules. A sharp or flat beside a figure alters that interval, not the bass note.
 
 The numbers are neither fingerings nor beats. They say nothing about rhythm or which finger to use, only about harmony, and one progression can be realised in very different textures.
+
+## Related entries
+
+See also: [[glossary:harmony]], [[glossary:counterpoint]], [[glossary:continuo]].
 :::

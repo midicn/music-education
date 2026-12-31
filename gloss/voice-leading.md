@@ -16,8 +16,11 @@ links:
   - "[[glossary:interval]]"
 sources:
   - 定义、禁则与转位选择参 The New Grove Dictionary of Music and Musicians, "Voice leading"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Voice%20Leading · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 传统规则禁止平行五度与平行八度，也限制外声部的隐伏五八度，以保持各声部独立。转位与重复音的选择常由声部进行决定，而非和弦本身；同一个和弦因此在不同前后文中写法不同。
 
 **声部进行不只是「听起来顺」。** 它解释某些连接为何可行、某些为何别扭。自由织体与流行音乐也讲声部进行，只是规则放宽。逐声部画线比只看和弦符号更容易发现隐藏的平行与跳进。
+
+## 相关条目
+
+进一步对照：[[glossary:counterpoint]]、[[glossary:chord]]、[[glossary:interval]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Traditional rules forbid parallel fifths and octaves and restrict hidden ones between the outer parts, to keep the voices independent. Inversion and doubling are often decided by voice leading rather than by the chord itself, which is why one chord may be written differently in different contexts.
 
 **Voice leading is more than "what sounds smooth".** It explains why some connections work and others do not. Free textures and popular music have voice leading too, with looser rules. Drawing a line for each part reveals parallels and awkward leaps that chord symbols conceal.
+
+## Related entries
+
+See also: [[glossary:counterpoint]], [[glossary:chord]], [[glossary:interval]].
 :::

@@ -17,8 +17,11 @@ links:
   - "[[glossary:isrc]]"
 sources:
   - 录音母带权的归属与授权，参通行音乐产业教材与 The New Grove Dictionary of Music and Musicians, "Copyright"；不构成法律意见
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Master%20Rights · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

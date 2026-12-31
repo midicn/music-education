@@ -29,8 +29,11 @@ sources:
   - 「音域约 B♭1–B♭4」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「阀门的作用是扩展低音区（把位 7 无法到达的音靠阀门补齐）」依管乐器声学
   - 「低音长号与次中音长号是两支独立的乐器，管径与喇叭口都不同」依乐器制作与配器通识
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bass%20Trombone · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

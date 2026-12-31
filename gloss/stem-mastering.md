@@ -17,8 +17,11 @@ links:
   - "[[glossary:mixdown]]"
 sources:
   - 分轨母带流程，参 Bob Katz, Mastering Audio 与 Bobby Owsinski, The Mixing Engineer's Handbook
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Stem%20Mastering · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -27,6 +30,10 @@ updated: 2026-12-18
 它适合影视、游戏或需要小幅修正的项目，也便于保留器乐版与清唱版。前提是各组来自同一混音、起始点与采样率一致，汇总后与原始立体声混音逐段比对；组间处理不当会带来相位与响度偏差。
 
 常见误解是分轨母带等于重混。若需要大幅改平衡，那已经回到混音；母带只做有限修正，并保留可回溯的立体声版本。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:mastering]]、[[glossary:mixdown]]。
 :::
 
 ::: en
@@ -35,4 +42,8 @@ updated: 2026-12-18
 It suits film, game or projects needing small corrections, and makes instrumental and vocal versions easier to keep. The stems must come from the same mix with matching start points and sample rates. Compare the summed result with the original stereo mix section by section; careless group processing can introduce phase and loudness shifts.
 
 The usual mistake is treating stem mastering as remixing. If the balance needs large changes, the work belongs back in the mix; mastering makes limited corrections and keeps a stereo version for reference.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:mastering]], [[glossary:mixdown]].
 :::

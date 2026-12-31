@@ -16,8 +16,11 @@ links:
   - "[[glossary:short-score]]"
 sources:
   - 总谱的构成与读法，参 The New Grove Dictionary of Music and Musicians, "Score"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Score · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它不是把分谱装订成册：拍号、调号、排练记号必须统一，纵向对齐才成立。移调乐器的声部可以写成记谱音高，也可以写成实际音高，后者常称 C 谱或实际音高总谱。
 
 容易误会的是把总谱只当资料。它首先是工作工具：横向追旋律，纵向看和声与节奏的咬合，再把结论带回分谱排练。
+
+## 相关条目
+
+进一步对照：[[glossary:part]]、[[glossary:full-score]]、[[glossary:short-score]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It is not a binding of parts: time signatures, key signatures and rehearsal marks must agree before vertical alignment means anything. A score may print transposing instruments at sounding pitch, which is called a C score, or at their written pitch.
 
 The common mistake is to treat a score as archive material. It is a working tool: follow melody across, read harmony and rhythm down, then carry those findings back to the parts.
+
+## Related entries
+
+See also: [[glossary:part]], [[glossary:full-score]], [[glossary:short-score]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - Grove Music Online, entry Tonic Sol-fa.
   - Bernarr Rainbow, The Land Without Music (Boydell Press).
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tonic%20Sol-fa%20and%20Mass%20Sight-Singing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

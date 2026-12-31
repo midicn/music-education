@@ -34,8 +34,11 @@ sources:
   - **Brian Eno 与 Enya** —— 「**英国制作人 Brian Eno 熟练编程自己的音色，它对他的氛围音乐作品至关重要**」（「甚至他在 U2 的 Where the Streets Have No Name 上演奏」）；「**Tubular Bells 预设 essentially 是新一代音乐人的首选武器，最著名用于 Enya 的首张专辑**」——** FM 的两个极端用户：一个编程（Eno），一个用预设（Enya）**
   - https://www.yamaha.com/en/musical_instrument_guide/ · **衰落与复刻** —— 「**后期 DX7 的声音被视为过时或老套，使用下降**」；「**Dexed——一款 GPL v3 免费插件——紧密建模 DX7 并能加载原版卡匣**」；「**Yamaha 仍造 FM 硬件：reface DX 以四算子 FM 引擎**」——**「Chowning 的数学现在免费可试」**
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「DX7 属**电鸣**（Electrophone · FM 数字合成）」依 Hornbostel–Sachs 分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20DX7%20and%20FM%20synthesis · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -135,6 +138,9 @@ FM 编程是出了名的难受：膜按键面板，显示屏只有两行，参�
 
 DX7 的不可编程性后来成了它退场的理由，也成了模拟合成器回归的理由。三个教训可以一起记：数字能在性格上赢；预设不是作弊，是分发；接口决定历史。它的声音芯片派生出 YM2612，进了 Sega Genesis。Eno 自己编音色，把 FM 当语言；Enya 用预设，把 FM 当家具——两种用法在同一台机器上都成立。
 
+## 相关条目
+
+进一步对照：[[instrument:prophet-5]]、[[instrument:voltage-control]]、[[instrument:polysynth]]、[[instrument:electric-guitar]]、[[concept:timbre]]、[[concept:harmonic-series]]。
 :::
 
 ::: en
@@ -233,4 +239,8 @@ FM programming was famously miserable: membrane buttons and a two-line display, 
 The most famous was E.PIANO 1, an electric piano that effectively replaced the Rhodes on record. In 1986 it was used on forty percent of America's number-one singles — one factory preset, forty percent of the top of the chart.
 
 The DX7's unprogrammability later became the reason it dated, and the reason analog synths returned with one knob per function. Three lessons fit together: digital can win on character; presets are not cheating but distribution; interfaces decide history. A chip derived from its engine, the YM2612, went into the Sega Genesis. Eno programmed his own sounds and treated FM as a language; Enya used the Tubular Bells preset and treated it as furniture. Both were true on the same instrument.
+
+## Related entries
+
+See also: [[instrument:prophet-5]], [[instrument:voltage-control]], [[instrument:polysynth]], [[instrument:electric-guitar]], [[concept:timbre]], [[concept:harmonic-series]].
 :::

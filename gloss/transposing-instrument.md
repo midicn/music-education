@@ -16,8 +16,11 @@ links:
   - "[[glossary:concert-pitch]]"
 sources:
   - 移调乐器的记谱惯例与常见调性，参 The New Grove Dictionary of Music and Musicians, "Transposing instruments"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Transposing%20Instrument · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 这样做是为了让同类乐器共用手型与指法：单簧管、萨克斯、圆号与短号家族都靠移调保持指法一致。总谱可以写成移调谱（各声部按本乐器记谱），也可以写成实际音高谱；读谱前要先确认是哪一种。
 
 望文生义最容易出错：B♭ 乐器并不是只能吹 B♭，而是吹奏写出的 C 时发出 B♭。移调方向也容易弄反——以 B♭ 乐器为例，实际音高比记谱低大二度，谱面就要写得高大二度。
+
+## 相关条目
+
+进一步对照：[[glossary:pitch]]、[[glossary:clarinet]]、[[glossary:concert-pitch]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ A **transposing instrument** sounds at a pitch different from the one written. A
 The practice lets a family share fingerings: clarinets, saxophones, horns and cornets keep the same hand positions across sizes. A score may be transposed, with each part written for its instrument, or in concert pitch, so check which you have before reading.
 
 Taking the label literally is the usual error: a B♭ instrument does not play only B♭; it sounds B♭ when it reads C. Direction is easy to reverse too: for a B♭ instrument, since the sound lies a major second below the written note, the part must be written a major second higher.
+
+## Related entries
+
+See also: [[glossary:pitch]], [[glossary:clarinet]], [[glossary:concert-pitch]].
 :::

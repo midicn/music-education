@@ -16,8 +16,11 @@ links:
   - "[[glossary:tone-poem]]"
 sources:
   - 序曲从法国歌剧序曲到音乐会序曲的演变，参 The New Grove Dictionary of Music and Musicians, "Overture"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Overture · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -30,6 +33,10 @@ updated: 2026-12-18
 十九世纪，序曲脱离舞台独立：贝多芬《莱奥诺拉》、门德尔松《仲夏夜之梦》与柏辽兹的戏剧序曲可在音乐会单独演出。单乐章、带标题的音乐会序曲，又直接通向交响诗。
 
 判断序曲，先问它是否附属于一部舞台作品：附属于舞台时，主题常从后面的唱段里取；独立时，它自己完成陈述与收束。**同一名称下，前者是门厅，后者是独立的建筑。**
+
+## 相关条目
+
+进一步对照：[[glossary:opera]]、[[glossary:incidental-music]]、[[glossary:tone-poem]]。
 :::
 
 ::: en
@@ -42,4 +49,8 @@ updated: 2026-12-18
 In the nineteenth century the overture left the stage: Beethoven's Leonora, Mendelssohn's A Midsummer Night's Dream and Berlioz's dramatic overtures could be played in concert on their own. The one-movement, titled concert overture leads directly toward the symphonic poem.
 
 To judge an overture, ask whether it belongs to a stage work: when it does, its themes are often drawn from the numbers that follow; when it stands alone, it must supply its own statement and close. **Under one name, the first is a lobby, the second a building in its own right.**
+
+## Related entries
+
+See also: [[glossary:opera]], [[glossary:incidental-music]], [[glossary:tone-poem]].
 :::

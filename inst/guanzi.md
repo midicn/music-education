@@ -33,8 +33,11 @@ sources:
  - **技巧**：「除了一般经常运用的颤音 · 滑音 · 溜音 · 吐音和花舌音外，还有特殊的**打音 · 跨音 · 涮音和齿音**等。除手指的技巧外，**哨子含在嘴里的深浅也决定着管子发音的高低**，吹奏时，利用口形的变化，还能**模拟出人声和各种动物的叫声**。运用**循环换气法**可不间歇地奏出长时值音型」；「用于河北吹歌 · 冀东吵子会 · 山西八大套 · 西安鼓乐等民间器乐合奏 · 民族乐队 · 戏曲乐队和宗教音乐」；「演奏技巧与唢呐大致相同，但其**用气较唢呐吃力**」依通行乐器资料
  - **品种与改革**：「大 · 中 · 小管及**双管**和**加键管**等种类」；「**双管**可同时演奏发出双音」；「大管比小管低四度」；改革后「加键管能演奏 12 个半音」，乐队常用「中音管 · 低音管和加键管」；传统乐曲有《万年欢》《放驴》《雁落沙滩》《柳青娘》《小二番》《拿鹅》等依通行乐器资料
  - 「管子属于八音中的**竹**（元明文献记『以竹为管』，后改木制）」依通行资料与史籍
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Guanzi · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -170,6 +173,9 @@ updated: 2026-12-18
 | **所属族** | 中国 · 吹管（前身**筚篥**，出自西域龟兹；今以中国北方为主，多民族共用） |
 | **八音** | **竹** —— 元明文献记「以竹为管」（明代起改木制） |
 
+## 相关条目
+
+进一步对照：[[instrument:suona]]、[[instrument:sheng]]、[[instrument:dizi]]、[[instrument:erhu]]、[[instrument:bianzhong]]。
 :::
 
 ::: en
@@ -298,4 +304,8 @@ In 1962 the erhu player Huang Haihuai heard it in Guangzhou and transplanted it;
 | Sub-type | reed (double, on a reed-stem) ＋ bronze conical qinzi  (holds the reed and tunes) ＋ hardwood cylindrical body (rosewood, sandalwood, ebony…) · eight holes (seven front, one back) · small/mid/large · double · keyed |
 | **Family** | Chinese · wind (from the **bili** of Kucha; today mainly north China, shared across peoples) |
 | **Bayin** | **bamboo (竹)** — Yuan–Ming texts: "bamboo for the pipe" (wood from the Ming on) |
+
+## Related entries
+
+See also: [[instrument:suona]], [[instrument:sheng]], [[instrument:dizi]], [[instrument:erhu]], [[instrument:bianzhong]].
 :::

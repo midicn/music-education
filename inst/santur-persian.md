@@ -24,10 +24,13 @@ instances:
  - chinafolk-000170 | 《四根花棍儿》 —— 「四根」：桑图尔把弦编成四弦一组的十八组，一组四根同音——**「四根一束」是这件乐器的基本单位**，十八束弦架在十八座桥上，桥一动、音就变（C3 · 仅限学习研究）
  - chinafolk-001727 | 《成双展翅飞起来》 —— 「成双」：演奏者双手各执一支轻木槌，左右手交替敲击，音才连得起来——**单槌打不出桑图尔，双槌才成其为桑图尔**（C3 · 仅限学习研究）
 sources:
- - https://en.wikipedia.org/wiki/Special:Search?search=The%20Persian%20santur · 波斯桑图尔史（Wikiwand Santouri + Wikipedia Santur + Rice 大学硕士论文《When Persian Traditional Music meets Western Violin Tradition》+ liraacademy 桑图尔条目 + 伊拉克桑图尔说明）—— **主线：它是一把为「换调」而生的琴**——「**Modulating between maqams on the Santur is difficult and requires completely retuning the strings; therefore, professional musicians often use several different Santurs during concerts, each pre-tuned to a specific maqam.**」 **整部图鉴里唯一一件「换调必须换琴」的乐器**：乌德琴换调靠手在无品板上挪位置（琴不变）· 卡农琴换调靠扳键（琴不变）· 奈伊笛换调靠换一支笛（乐器是七支一套）—— **桑图尔是第四种：连弦带桥一起重调，所以干脆带好几把琴上台**。 **桥才是这件乐器的机关**：波斯桑图尔有两组各九个桥（kharak），共十八座，把弦分成三个位置；**每座桥上横过四根同音弦，弦被桥切成三段、每段一个音**—— **其他条目「一根弦一个音」这条直觉的彻底反面：72 根弦只给出 25 个独立音**（对照竖琴 47 根弦给六个半八度，靠的是一根一音加踏板——**两种完全不同的取舍**）。 **桥可以推**：移动桥就改变弦的有效长度，也就改变音高——**这是其他条目「调音只有三种物理动作（改张力·改几何·改质量）」里「改几何」这条路的典型**，而乌德琴的「改几何」在人手指上、卡农琴的在铜片上、桑图尔的在木桥上。 **微分音是调音时定死的，不是演奏时**：与乌德琴（人手现场定位）· 卡农琴（mandal 实时轻压）· 奈伊笛（口型与吹奏角度）都不同， **桑图尔的四分音靠移动琴桥取得**——**「koron」向下微调、「sori」向上微调**； 而「**the note G can either be natural, sharp, flat, koron or sori for a given register**」——**同一个音名在一个八度里只能有一种形态**， 这就是「换调要重调弦」的根本原因，也是它必须带好几把琴的原因。 **形制**：梯形扁箱（胡桃木 / 枫木 · 约 90cm 宽 × 35cm 深 × 8cm 高）· **两组各九个可移动的羊形小桥 kharak** · **72 根弦（18 组，每组 4 根同音）** · **右半低音区用黄铜或铜弦、左半高音区用钢弦**（20 世纪前用丝弦）· **两个音窗** · 三个位置各九音（低音 E♭3–F4 · 中音 E♭4–F5 · 高音 E♭5–F6），共 27 个音位，**最高的 F 重复一次，实际 25 个独立音**。 **槌叫 mezrab**：椭圆薄片、羽状轻，「held between the thumb, index, and middle fingers」；**击弦后立刻用手指或掌心止音**（制造断奏）；**扫弦（glissando）** 用槌横掠相邻弦。 **一手旋律一手伴奏**：右手主旋律、左手节奏与和声；**「the technique of riz」（颤音）与塞塔琴同源**——双手交替快速敲同一根弦把音延续； **八度的双音永远交替成颤音、从不同时响**（这是波斯桑图尔最醒目的织体习惯）。 **名字**：来自波斯语 sanṭīr，与希腊 ψαλτήριον (psalterion) 相关，「**the Biblical Aramaic form psantērīn is found in the Book of Daniel 3:5**」—— **《但以理书》里已经写着这个音**（整部图鉴里最古老的一次「乐器的名字进入圣经」）。 **祖先**：浮雕上最古的形象见巴比伦（公元前 1600–911）与新亚述（公元前 911–612），**琴挂在演奏者颈上**；Habib Hasan Touma 认为巴比伦桑图尔是竖琴、扬琴、羽管键琴、卡农琴、钦巴龙与击弦扬琴的共同祖先。 **三种下游**：**伊拉克桑图尔**（92 根钢或青铜弦 · 23 组四弦同音 · 桥叫 dama，「像国际象棋的兵」）· **印度 santoor**（直接借自波斯，更宽更矩形更多弦，槌的握法与奏法都不同，Pandit Shivkumar Sharma 一系把它带进北印度斯坦尼音乐）· **东欧钦巴龙**（更大、全半音化、有腿有踏板，1874 年 Schunda 在布达佩斯定型）—— **一件乐器分出三条血脉，每一条都改了自己身上最要紧的那一件东西**（对照「出口后的变种」：乌德琴加品格 → 鲁特琴 · 班卓琴绕地球回非洲）。 **一条别处没有的规矩**：传统桑图尔一个八度里同一个音名只能取一种形态，**所以它演不了大部分西方古典作品**—— **「一件乐器的音律限制，反过来划定了它能演的音乐的边界」**（对照 auto-tune 的算法先于效果 · 卡农琴被设计成理论器物 —— **桑图尔是被调式限制住的乐器**）。 **演奏家**：Abolhasan Saba（1902–1957，其 radif 版本最流行）· Faramarz Payvar · Hossein Malek · Mohammed Heydari · Parviz Meshkatian（1955–2009）· Ardavan Kamkar（「the inventor of the contemporary Santur」，把手从颤音里解放出来、引入复音）· Pashang Kamkar（教学法奠基人）。 **十二个大斯塔哈（dastgah）与 radif**：波斯古典音乐的调式体系由七个主 dastgah 与五个 avaz 组成，曲目总集称 radif。
  - 对照线 ——**santur（中国八音族的板箱击弦条目）**： **同一件乐器的两个视角**：那一条讲「形制与家族」（梯形扁箱 · 十八组弦 · 两组九个桥 · 击弦家族的谱系与出口），这一条讲「**它为什么必须带好几把琴上台**」；**cimbalom（钦巴龙）**： **同族最彻底的一次工程化**——加腿、加踏板、加到全半音，**把桑图尔「搬琴换调」的麻烦一次解决掉**（ **整部图鉴里最清楚的一次「机械如何替人干活」：桑图尔用搬琴解决换调，钦巴龙用踏板解决换调**）；**yangqin（扬琴）**： **中国八音族里的近亲**——同为击弦板箱，但**中国的扬琴改的是「琴竹」**（竹制琴竹 · 铜弦 · 更宽音域），**桑图尔改的是「琴桥」**（可移动 kharak）， **一个改击弦工具，一个改定音机构——同一族的两条分工**；**qanun（卡农琴）**： **同样服务马卡姆，但取微分音的路径相反**——卡农琴用铜片杠杆实时轻压弦身，桑图尔用木桥在调音时改弦长（ **卡农琴在演奏中改音高，桑图尔在演奏前改音高**）；**oud（乌德琴）**： **同一套马卡姆音阶的三种解法之第一**——人手现场找位置；**ney（奈伊笛）**： **第三种解法**——口型与吹奏角度； **桑图尔是「第四种」：换一把琴**；**tanbur（弹布尔）**： **同为波斯—中亚世界的乐器，却是「弦鸣 · 拨弦」**—— **同一个地理文化圈里，一件击弦一件拨弦，凑成一条完整的对照线**。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Persian%20santur · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+  - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -133,6 +136,9 @@ updated: 2026-12-18
 
 HS 分类：弦鸣（Chordophone · 314.122-4 板箱齐特琴 · 槌击）· 有固定音高 · 八音：不适用，周代八音是中国乐器的体系，桑图尔不在其中。
 
+## 相关条目
+
+进一步对照：[[instrument:santur]]、[[instrument:cimbalom]]、[[instrument:yangqin]]、[[instrument:qanun]]、[[instrument:oud]]、[[instrument:ney]]、[[instrument:tanbur]]。
 :::
 
 ::: en
@@ -249,4 +255,7 @@ The hammers, mezrab, are thin ovals held between thumb, index and middle finger.
 
 HS class: Chordophone (314.122-4 · box zither · struck) · definite pitch · Bayin: not applicable, a Chinese system.
 
+## Related entries
+
+See also: [[instrument:santur]], [[instrument:cimbalom]], [[instrument:yangqin]], [[instrument:qanun]], [[instrument:oud]], [[instrument:ney]], [[instrument:tanbur]].
 :::

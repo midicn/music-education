@@ -24,8 +24,11 @@ instances:
 sources:
  - 调号写在谱号之后并全局生效；升号顺序 F-C-G-D-A-E-B、降号顺序为其倒序，属记谱法通则
  - 同一调号可对应大调及其关系小调（含各种调式），为通行乐理表述
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Key%20Signature · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

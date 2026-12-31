@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「铙钹属**体鸣**乐器 —— 合金材料本身整体振动，没有膜、没有空气柱」依 Hornbostel–Sachs 分类
   - 「无固定音高，但不同尺寸与厚度有相对的音高感（小的偏高、大的偏低）」依乐器制作通识
   - 「常见形态：两片对击（对镲 / crash）、单面吊击（吊镲 / ride）、踩镲（hi-hat）」依通行打击乐惯例
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Cymbals · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -113,6 +116,9 @@ updated: 2026-12-18
 {"type":"instrument","drum":49,"synth":"perc","phrase":[49,49,42,42,49],"label":"吊镲与踩镲的对比","label_en":"Crash against closed hi-hat","hint":"这里依次触发GM鼓组的49（吊镲）与42（闭合踩镲）。可比较音头和衰减；实际演奏中吊镲也能用手止音，闭合踩镲的短音不能代替脚踏动作演示。","hint_en":"The example triggers GM drum notes 49 (crash) and 42 (closed hi-hat). Compare attacks and decay; real crashes can be damped by hand, and a closed-hi-hat sample is not a demonstration of pedal movement."}
 ```
 
+## 相关条目
+
+进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:snare-drum]]、[[instrument:gong]]、[[instrument:drum-kit]]、[[instrument:triangle]]。
 :::
 
 ::: en
@@ -194,4 +200,8 @@ Unpitched. Size and weight only give a relative sense of height: a hi-hat is usu
 ```audiolab
 {"type":"instrument","drum":49,"synth":"perc","phrase":[49,49,42,42,49],"label":"吊镲与踩镲的对比","label_en":"Crash against closed hi-hat","hint":"这里依次触发GM鼓组的49（吊镲）与42（闭合踩镲）。可比较音头和衰减；实际演奏中吊镲也能用手止音，闭合踩镲的短音不能代替脚踏动作演示。","hint_en":"The example triggers GM drum notes 49 (crash) and 42 (closed hi-hat). Compare attacks and decay; real crashes can be damped by hand, and a closed-hi-hat sample is not a demonstration of pedal movement."}
 ```
+
+## Related entries
+
+See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:snare-drum]], [[instrument:gong]], [[instrument:drum-kit]], [[instrument:triangle]].
 :::

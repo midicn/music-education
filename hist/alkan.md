@@ -23,8 +23,11 @@ instances:
 sources:
   - 阿尔坎生平、巴黎音乐学院经历与作品编号，参 The New Grove Dictionary of Music and Musicians, "Alkan, Charles-Valentin"
   - 钢琴独奏交响化的写法与 Op.39 的结构，参通行阿尔坎研究；实例 why 为本站听辨提示
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Charles-Valentin%20Alkan · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

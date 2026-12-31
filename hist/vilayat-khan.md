@@ -26,8 +26,11 @@ sources:
   - The Garland Encyclopedia of World Music, Volume 5：South Asia, Routledge.
   - Walter Kaufmann, The Ragas of North India, Indiana University Press.
   - Grove Music Online, entry "Sitar" (The New Grove Dictionary of Music and Musicians).
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Vilayat%20Khan · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -60,6 +63,30 @@ updated: 2026-12-18
 ## 延伸核对
 
 《维拉亚特·汗》时间坐标落在[[period:traditional]]；延伸对照围绕[[glossary:mode]]、[[glossary:ornaments]]展开；音色参照可对照[[instrument:sitar]]。条目附带的 4 条曲库参照（abcmisc-001488、abcmisc-001551、pdmx-000440、aria-042537）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 交叉核对与延伸阅读
+
+核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:traditional]]、[[instrument:sitar]]、[[glossary:mode]]、[[glossary:ornaments]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+
+## 听辨对照与版本说明
+
+理解《维拉亚特·汗》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：让西塔琴像人声一样歌唱，把即兴拉加带入世界舞台。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+历史背景不是装饰。[[period:traditional|传统音乐]]的坐标是：各地口头传承的音乐实践，由地域、族群与仪式场合共同塑造。读《维拉亚特·汗》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
+
+乐器层面先看[[instrument:sitar|西塔琴]]：三弦之名，六到七根弦的琴 —— 它的品是一块可以滑动的木头。放回《维拉亚特·汗》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
+
+[[glossary:mode|调式]]给出了一条听辨线索——以某个音为中心的成套音高，决定音乐的颜色与走向。把它当作尺子量《维拉亚特·汗》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
+
+容易混淆的地方在[[glossary:ornaments|装饰音]]：写在主音旁边的小音符或符号，改变旋律的细节。读《维拉亚特·汗》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+条目列出的 4 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+读《维拉亚特·汗》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -94,4 +121,27 @@ He recast the sitar as an extension of the voice, influencing generations of pla
 For Vilayat Khan, its time coordinate is [[period:traditional]]; further reading centres on [[glossary:mode]], [[glossary:ornaments]]; timbre references include [[instrument:sitar]]. The 4 catalogue references (abcmisc-001488, abcmisc-001551, pdmx-000440, aria-042537) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
 
+## Cross-check and further reading
+
+When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:traditional]], [[instrument:sitar]], [[glossary:mode]], [[glossary:ornaments]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
+
+## Listening cross-references and version notes
+
+The article on Vilayat Khan already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
+
+One sentence fixes the subject: He made the sitar sing like a voice and brought improvised raga to the world stage. Every reference below serves that sentence rather than opening a different topic.
+
+Put Vilayat Khan back into [[period:traditional|Traditional music]]: Music carried by oral tradition and shaped by region, community and ceremony. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
+
+To hear the instrumental colour of Vilayat Khan concretely, compare [[instrument:sitar|The sitar]]: Named for three strings, fitted with six or seven — and its frets are a block of wood that slides. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
+
+[[glossary:mode|Mode]] gives a listening cue: A set of pitches gathered around a centre, shaping the colour and direction of the music. Use it as a ruler on Vilayat Khan: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+[[glossary:ornaments|Ornaments]] gives a listening cue: Small notes or signs beside the main note — shaping the melodic surface. Use it as a ruler on Vilayat Khan: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
+
+The 4 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+Returning to Vilayat Khan, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

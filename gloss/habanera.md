@@ -17,8 +17,11 @@ links:
   - "[[glossary:syncopation]]"
 sources:
   - 哈巴涅拉的节奏型与跨大西洋流传，参 The New Grove Dictionary of Music and Musicians, "Habanera"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Habanera · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

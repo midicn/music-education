@@ -16,8 +16,11 @@ links:
   - "[[glossary:clef]]"
 sources:
   - 8va 与 8vb 的记谱含义，参 The New Grove Dictionary of Music and Musicians, "Octave"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=8va · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 在低音谱表下方，常用 **8vb** 表示低八度，但历史上也有用 8va 写在下方表示低八度的写法，读旧谱时要看上下文。**8va 只改变八度位置，不改变音名与和声功能**：C4 变成 C5，仍然是主音或三音。
 
 常见误解：把 8va 当成装饰或力度记号。它是明确的音高移位，演奏者必须照做，否则会与伴奏错开八度。
+
+## 相关条目
+
+进一步对照：[[glossary:octave]]、[[glossary:pitch]]、[[glossary:clef]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 Below the bass staff **8vb** is common for an octave lower, though older scores sometimes put 8va below to mean the same thing, so read old editions with care. **8va changes octave placement only, not note names or harmonic function**: C4 becomes C5 and remains the tonic or the third.
 
 A common mistake is to take 8va as an ornament or a dynamic. It is a definite pitch shift, and ignoring it puts the player an octave out of step with the accompaniment.
+
+## Related entries
+
+See also: [[glossary:octave]], [[glossary:pitch]], [[glossary:clef]].
 :::

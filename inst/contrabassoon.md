@@ -29,8 +29,11 @@ sources:
   - 「音域记谱 B♭1–B♭4（实音 B♭0–B♭3）」依通行配器资料
   - 「最低音 B♭0 低于低音提琴的 E1，是管弦乐团里音最低的常规管乐器」依通行配器资料
   - ⚠️ 库内没有标题可确认为低音巴松的曲目 —— 本条给出的是**同族巴松曲目**作音区对照，音色由试听件负责
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Contrabassoon · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

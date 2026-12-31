@@ -25,6 +25,10 @@ sources:
   - 弗里吉亚调式 = 自然小调降第 2 级；亦等于大调音阶自第 3 级起的排列，属乐理通则
   - 弗里吉亚在西班牙、巴尔干与弗拉门戈音乐中常见，为民族音乐学通行表述
 updated: 2026-11-02
+reviewed_on: 2026-11-02
+next_review: 2027-05-01
+freshness: current
+source_level: B
 ---
 
 ::: zh

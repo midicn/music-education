@@ -17,8 +17,11 @@ links:
   - "[[glossary:pipa]]"
 sources:
   - 各语种名称与形制，参 The New Grove Dictionary of Music and Musicians, "Sitar"；译名参通行音乐术语词典
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sitar · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh

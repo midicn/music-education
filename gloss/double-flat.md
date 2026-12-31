@@ -16,8 +16,11 @@ links:
   - "[[glossary:enharmonic-spelling]]"
 sources:
   - 重降号的含义与用法，参 The New Grove Dictionary of Music and Musicians, "Accidental"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Double%20Flat · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它出现在降号调与变化和声里：G♭ 大调的降七级是 F♭，再降一次就成重降 F；某些增六和弦与减七和弦的拼写也会用到重降。写重降是为了让音级关系清楚，而不是故意为难读谱。
 
 别把重降当成两个降号分别生效：它是一个记号、一次降低全音，且只作用于本小节同一音高。演奏时若只盯着琴键，容易把它与等音的另一个音名混为一谈，应先认音级再找键。
+
+## 相关条目
+
+进一步对照：[[glossary:accidental]]、[[glossary:pitch]]、[[glossary:enharmonic-spelling]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ A **double flat** is a single sign built from two flat signs; it lowers a note b
 It appears in flat keys and chromatic harmony. The lowered seventh of G♭ major is F♭, and flattening it again gives F double flat; some augmented-sixth and diminished-seventh spellings also use double flats. The sign keeps degrees legible rather than making the score harder on purpose.
 
 Do not treat it as two flats acting separately. It is one sign, one whole-tone lowering, valid for that pitch for the rest of the bar. Players who watch only the keyboard confuse it with its enharmonic twin, so read the degree before finding the key.
+
+## Related entries
+
+See also: [[glossary:accidental]], [[glossary:pitch]], [[glossary:enharmonic-spelling]].
 :::

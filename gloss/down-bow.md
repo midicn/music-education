@@ -17,18 +17,29 @@ links:
   - "[[glossary:legato]]"
 sources:
   - 下弓记号与弦乐弓法分配，参 The New Grove Dictionary of Music and Musicians, "Bowing"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Down-bow · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
 **下弓（down-bow）** 是弦乐的弓向记号，符号像一个方角的「Π」，表示**从弓根拉向弓尖**。小提琴与中提琴上手臂顺势向下，大提琴上则是向演奏者的右侧拉开。它是分弓的基本单位之一，常与小节的重拍、和弦的起点对齐。
 
 弓根附近弓毛的**自然重量更大**，所以下弓容易做出厚实的起音与宽阔的声音；但这不是物理必然。**常见误解是「下弓一定更强」**：熟练的演奏者可以用上弓做出同样的力度，下弓也可以拉得很轻；记号规定的是方向与弓段分配，不是固定的强弱。
+
+## 相关条目
+
+进一步对照：[[glossary:up-bow]]、[[glossary:staccato]]、[[glossary:legato]]。
 :::
 
 ::: en
 **Down-bow**, marked by a square-topped "Π", means drawing the bow **from the frog toward the tip**. On violin and viola the arm travels downward; on the cello the bow moves to the player's right. It is one of the basic units of détaché and often aligns with downbeats and the start of chords.
 
 Near the frog the hair carries **more natural weight**, so a down-bow readily produces a firm attack and a broad sound. That is not a law of physics. **The usual mistake is "down-bow is always stronger"**: a skilled player can make an up-bow just as powerful, and a down-bow can be played softly; the sign fixes direction and bow distribution, not a dynamic.
+
+## Related entries
+
+See also: [[glossary:up-bow]], [[glossary:staccato]], [[glossary:legato]].
 :::

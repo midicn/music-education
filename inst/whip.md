@@ -29,8 +29,11 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「鞭响器属**体鸣**的无音高乐器 —— 木板本身振动」依 Hornbostel–Sachs 分类
   - https://www.acs.psu.edu/drussell/Demos.html · 「声音极短、极尖，几乎没有余音 —— 因此只能作"点"，不能作"层"」依乐器声学
   - 「常用于标记强拍或制造突然的冲击；在管弦乐里也可模仿鞭声」依通行配器惯例
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Whip · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -106,6 +109,9 @@ updated: 2026-12-18
 
 五件东西材料不同，量级却差不多，能分出的只有尾巴的长短和音头尖不尖。配器时想要一个干净的重音，先想鞭响器；想要一段气氛，别想它。
 
+## 相关条目
+
+进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:anvil]]、[[instrument:claves]]、[[instrument:castanets]]、[[instrument:woodblock]]。
 :::
 
 ::: en
@@ -180,4 +186,8 @@ It is one of the few instruments that means the same thing on stage and in the p
 | Anvil | short | place and scene, metallic |
 
 Five instruments, different materials, much the same magnitude; what separates them is how long the tail is and how sharp the front edge is. Want one clean accent, reach for the whip. Want an atmosphere, reach for something else.
+
+## Related entries
+
+See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:anvil]], [[instrument:claves]], [[instrument:castanets]], [[instrument:woodblock]].
 :::

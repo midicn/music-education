@@ -16,8 +16,11 @@ links:
   - "[[glossary:clef]]"
 sources:
   - 指法谱的弦线记法与历史形态，参 The New Grove Dictionary of Music and Musicians, "Tablature"
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tablature · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -26,6 +29,10 @@ updated: 2026-12-18
 它省去了「这个音在哪根弦上」的换算，照谱就能按弦；代价是同一音高在不同把位有不同写法，换调弦或换乐器便失效，早期指法谱还常不标节奏。
 
 今天吉他谱常把六线谱与五线谱并排：五线谱给音高与节奏，六线谱给位置。把 TAB 当成「简化的五线谱」是常见误解，它记录的是动作，不是音级关系。
+
+## 相关条目
+
+进一步对照：[[glossary:guitar]]、[[glossary:lute]]、[[glossary:clef]]。
 :::
 
 ::: en
@@ -34,4 +41,8 @@ updated: 2026-12-18
 It removes the work of deciding which string carries a pitch: read the sign and place the finger. The cost is that one pitch has several positions, so the notation depends on tuning and instrument, and early sources often leave rhythm unmarked.
 
 Guitar music today often prints TAB beneath the staff: the staff carries pitch and rhythm, TAB carries position. Calling TAB a simplified staff is a common mistake; it records actions, not scale-degree relationships.
+
+## Related entries
+
+See also: [[glossary:guitar]], [[glossary:lute]], [[glossary:clef]].
 :::

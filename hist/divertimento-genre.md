@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Divertimento, 用于核对编制与场合
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2, 用于核对十八世纪社交音乐的语境
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Divertimento · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -51,6 +54,24 @@ updated: 2026-12-18
 ## 延伸核对
 
 《嬉游曲》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:divertimento]]展开；音色参照可对照[[instrument:french-horn]]。条目附带的 4 条曲库参照（mutopia-001299、pdmx-002699、giantmidi-006897、giantmidi-000995）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+
+## 听辨对照与版本说明
+
+理解《嬉游曲》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
+
+先用一句话定位本页：十八世纪的社交器乐，轻织体、多乐章、当场助兴。接下来的参照都围绕这句话展开，而不是另起一个题目。
+
+把《嬉游曲》放回[[period:classical|古典主义音乐]]：清晰的句法、奏鸣曲式与公共音乐会，如何把音乐变成市民的艺术。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
+
+容易混淆的地方在[[glossary:divertimento|嬉游曲]]：为社交场合写的轻松多乐章器乐，不必正襟危坐。读《嬉游曲》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
+
+[[instrument:french-horn|圆号]]提供了一条可核对的音色坐标——管长近四米的盘绕铜管，漏斗形号嘴，铜管里音准最难的一件。拿这条描述去听《嬉游曲》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
+
+条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
+
+资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
+
+回看《嬉游曲》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -79,5 +100,21 @@ A divertimento is not necessarily unserious, since Mozart wrote intricate counte
 
 For Divertimento, its time coordinate is [[period:classical]]; further reading centres on [[glossary:divertimento]]; timbre references include [[instrument:french-horn]]. The 4 catalogue references (mutopia-001299, pdmx-002699, giantmidi-006897, giantmidi-000995) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
 
+## Listening cross-references and version notes
 
+Divertimento can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
+
+One sentence fixes the subject: Eighteenth-century social music, light in texture, many movements, written to entertain. Every reference below serves that sentence rather than opening a different topic.
+
+Put Divertimento back into [[period:classical|Classical Music]]: Clear phrasing, sonata form and public concerts turned music into an art for the concert-going public. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
+
+The easy confusion lies in [[glossary:divertimento|Divertimento]]: Light multi-movement instrumental music for social occasions, no solemnity required. While reading Divertimento, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
+
+At the level of instruments, start with [[instrument:french-horn|French Horn]]: The coiled horn with a funnel mouthpiece — the hardest brass to keep in tune. Placed inside the forces of Divertimento, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
+
+The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
+
+The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
+
+When reading Divertimento, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::
