@@ -11,7 +11,7 @@ tags: [法律, 条款]
 tags_en: [legal, terms]
 alias: [服务条款, Terms of Service, ToS]
 order: 91
-updated: 2026-12-27
+updated: 2026-12-31
 sources: []
 ---
 
@@ -26,6 +26,14 @@ sources: []
 
 曲目、音色、录音、外部图片及其他第三方材料不自动适用上述许可，应按各自来源的条件使用。页面中的分类或简称仅用于帮助查阅，不构成对权利状态的保证；完整许可仍以原始来源为准。
 
+## AI 功能与在线工作台（Beta）
+
+本站的 AI 音乐工坊、在线工作台及部分生成、评分、对比、导出辅助功能可能处于 **Beta 测试**或持续改进阶段，按“现状”和“可用”状态提供，本站可随时调整、暂停或终止其全部或部分功能。你应自行备份草稿、导出文件与来源记录，并在正式发布、演出、发行或商业交付前进行人工复核；不应将工作台输出、自动评分、自动首选或 QA 结果作为唯一依据。
+
+部分功能允许你自行接入本地模型、本地 Runner、ComfyUI 或第三方 API（包括填写接口地址、模型名与 API Key）。这些模型、引擎和服务由你自行选择，相关账号、费用、配额、许可、内容政策、可用性及数据处理由你与相应提供方约定；本站不提供、不托管、不转售、不代收费用，也不作任何保证或背书。你应妥善保管 API Key 等凭据，避免在共享设备、公共网络或不受信任的浏览器环境中使用，并自行核对浏览器直连所需的跨域、安全与合规条件。
+
+你应对通过本站输入、上传、生成、导出或传播的全部内容负责，包括提示词、歌词、文本、音频、图片、视频、分镜和生成结果。你保证已取得输入内容所需的全部权利与授权，不得利用本站或接入模型生成、传播侵权、违法、虚假、误导、深度伪造、冒充真实人物声音或其他违反适用法律、第三方条款及模型许可的内容，也不得规避模型或服务的安全限制。AI 生成内容可能不准确、不完整或与既有作品相似，不保证可获得著作权、独占性或适合商业使用；公开发布时建议按要求标注 AI 生成并保留来源记录。
+
 ## 使用规则
 
 页面可免费浏览，页脚广告用于支持网站运行。广告不改变知识内容或第三方材料的许可，也不构成对广告商品、服务或说法的认可。
@@ -38,11 +46,11 @@ sources: []
 
 ## 免责与责任限制
 
-本站内容、试听、下载入口和服务按“现状”和“可用”状态提供，不保证准确、完整、及时、无误、无病毒、不侵权或适合任何特定用途；部分内容可能使用自动化工具辅助整理、翻译或生成，可能存在错误或遗漏。在适用法律允许的最大范围内，本站及其维护者、贡献者不对因使用或无法使用本站而产生的任何直接、间接、附带、特殊、惩罚性或后果性损失承担责任，包括数据丢失、利润损失、业务中断或第三方索赔。法律法规不允许排除或限制的责任，按法律要求承担。详细说明见[免责声明](../disclaimer/)。
+本站内容、试听、下载入口和服务（包括 AI 生成内容、在线工作台及你自行接入的第三方模型/API 服务）按“现状”和“可用”状态提供，不保证准确、完整、及时、无误、无病毒、不侵权或适合任何特定用途；部分内容可能使用自动化工具辅助整理、翻译或生成，可能存在错误或遗漏。在适用法律允许的最大范围内，本站及其维护者、贡献者不对因使用或无法使用本站而产生的任何直接、间接、附带、特殊、惩罚性或后果性损失承担责任，包括数据丢失、利润损失、业务中断或第三方索赔。法律法规不允许排除或限制的责任，按法律要求承担。详细说明见[免责声明](../disclaimer/)。
 
 ## 用户责任与赔偿
 
-你应自行判断内容、示例、参数、文件与许可是否适合你的用途，并在正式出版、演出、商业交付、发行或法律事务前另行核实事实、安全性与授权。因你违反本条款、侵害第三方权利、违法使用本站内容或违反适用法律而产生的索赔、损失、责任和合理费用，在适用法律允许的范围内由你承担，并应使本站及其维护者、贡献者免受损害。
+你应自行判断内容、示例、参数、文件、AI 生成结果与许可是否适合你的用途，并在正式出版、演出、商业交付、发行或法律事务前另行核实事实、安全性与授权。因你违反本条款、侵害第三方权利、违法使用本站内容、违反模型许可或第三方服务条款、或违法使用 AI 生成内容而产生的索赔、损失、责任和合理费用，在适用法律允许的范围内由你承担，并应使本站及其维护者、贡献者免受损害。
 
 ## 反馈与权利通知
 
@@ -64,6 +72,14 @@ Unless otherwise marked, the site's own text and diagrams use [CC BY 4.0](https:
 
 Music, soundbanks, recordings, external images and other third-party material do not automatically share those licences and remain subject to their source terms. Labels or abbreviations on pages are lookup aids and not a guarantee of rights status; the complete original licence remains authoritative.
 
+## AI features and the online workbench (Beta)
+
+The AI Music Studio, the online workbench and some generation, scoring, comparison and export-assistance features are or may be in **Beta** or under continuous development. They are provided “as is” and “as available”, and the site may change, suspend or discontinue all or part of them at any time. Back up your drafts, exports and provenance records, and review outputs manually before publication, performance, distribution or commercial delivery; do not rely on workbench outputs, automated scores, automatic picks or QA results as your sole basis.
+
+Some features let you connect local models, a local Runner, ComfyUI or third-party APIs (including entering an endpoint, model name and API key). You choose those models, engines and services, and the relevant accounts, fees, quotas, licences, content policies, availability and data handling are between you and the relevant provider. The site does not provide, host, resell or bill them, and gives no warranty or endorsement. Keep API keys and similar credentials secure, avoid shared devices, public networks or untrusted browser environments, and check CORS, security and compliance requirements for direct browser calls yourself.
+
+You are responsible for all content you enter, upload, generate, export or distribute through the site, including prompts, lyrics, text, audio, images, video, shot lists and outputs. You represent that you hold all rights and permissions needed for your inputs, and you must not use the site or connected models to generate or distribute infringing, unlawful, false, misleading or deepfake material, content imitating a real person's voice, or anything else that violates applicable law, third-party terms or model licences, or to circumvent safety controls. AI-generated content may be inaccurate, incomplete or resemble existing works, and is not guaranteed to be copyrightable, exclusive or suitable for commercial use; mark it as AI-generated where appropriate and retain provenance records.
+
 ## Site rules
 
 Pages may be browsed free of charge, with footer advertising supporting operation. Advertising does not change content licences or third-party rights and is not an endorsement of advertised goods, services or claims.
@@ -76,11 +92,11 @@ The site may link to or embed third-party sites, resources, advertisements and p
 
 ## Disclaimer and limitation of liability
 
-Site content, playback, download links and services are provided “as is” and “as available”, without warranty of accuracy, completeness, timeliness, freedom from errors or malware, non-infringement or fitness for a particular purpose. Some content may be prepared, translated or illustrated with automated tools and may contain errors or omissions. To the maximum extent permitted by applicable law, the site and its maintainers and contributors are not liable for any direct, indirect, incidental, special, punitive or consequential loss arising from use of or inability to use the site, including lost data, lost profits, business interruption or third-party claims. Liability that cannot lawfully be excluded or limited remains subject to the law. See the [Disclaimer](../disclaimer/) for details.
+Site content, playback, download links and services (including AI-generated content, the online workbench and third-party models/APIs you connect yourself) are provided “as is” and “as available”, without warranty of accuracy, completeness, timeliness, freedom from errors or malware, non-infringement or fitness for a particular purpose. Some content may be prepared, translated or illustrated with automated tools and may contain errors or omissions. To the maximum extent permitted by applicable law, the site and its maintainers and contributors are not liable for any direct, indirect, incidental, special, punitive or consequential loss arising from use of or inability to use the site, including lost data, lost profits, business interruption or third-party claims. Liability that cannot lawfully be excluded or limited remains subject to the law. See the [Disclaimer](../disclaimer/) for details.
 
 ## User responsibility and indemnity
 
-You are responsible for deciding whether content, examples, settings, files and licences suit your purpose, and for independently verifying facts, safety and permissions before publication, performance, commercial delivery, distribution or legal reliance. To the extent permitted by applicable law, you are responsible for claims, losses, liabilities and reasonable costs arising from your breach of these terms, infringement of third-party rights, unlawful use of the site or violation of applicable law, and you agree to hold the site and its maintainers and contributors harmless.
+You are responsible for deciding whether content, examples, settings, files, AI-generated results and licences suit your purpose, and for independently verifying facts, safety and permissions before publication, performance, commercial delivery, distribution or legal reliance. To the extent permitted by applicable law, you are responsible for claims, losses, liabilities and reasonable costs arising from your breach of these terms, infringement of third-party rights, breach of a model licence or third-party terms, unlawful use of AI-generated content or unlawful use of the site, and you agree to hold the site and its maintainers and contributors harmless.
 
 ## Feedback and rights notices
 

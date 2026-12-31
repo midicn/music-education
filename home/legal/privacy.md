@@ -11,7 +11,7 @@ tags: [法律, 隐私]
 tags_en: [legal, privacy]
 alias: [Privacy, 隐私, 数据收集]
 order: 92
-updated: 2026-12-27
+updated: 2026-12-31
 sources:
   - "https://support.google.com/adsense/answer/13554020"
   - "https://policies.google.com/technologies/partner-sites"
@@ -29,6 +29,12 @@ sources:
 ## 浏览器偏好与本地播放
 
 主题、语言和播放设置可能保存在浏览器的 `localStorage` 或 Cookie 中；`midicn-theme`、`midicn-lang` Cookie 可能用于在 `.midicn.com` 分站之间同步偏好。你可以通过浏览器清除站点数据和 Cookie，这会重置相关偏好。选择本地 SoundFont 时，播放器在浏览器中读取文件，不把该文件上传到本站。
+
+## 在线工作台、API Key 与本地媒体
+
+AI 音乐工坊的在线工作台为纯前端工具，本站没有其后端，不接收、不存储、不托管你在工作台中输入的提示词、歌词、分镜或上传的音频、图片、视频，也不备份你生成的草稿。上述内容连同项目设置、最近任务记录和草稿默认保存在你当前浏览器（`localStorage`、`sessionStorage` 或 IndexedDB）中；清除站点数据、更换浏览器或设备可能使其丢失，请自行导出备份。
+
+若你启用第三方 API 或 LLM 助手，所填写的 API Key 保存在当前标签页会话（`sessionStorage`）中，Base URL 与模型名随项目设置保存在浏览器本地存储中；当你主动测试连接或发起生成请求时，你的浏览器会直接把相关配置、提示词、输入素材与密钥发送给你指定的第三方服务；本站不代理、不中转、不记录这些请求与密钥。第三方服务商将按其隐私政策、服务条款和数据处理规则处理你的提示词、输入素材与凭据，请仅在你信任的网络和设备上使用，并在使用后清除会话或关闭标签页。若你使用本机 Runner、ComfyUI 或其他本地服务，数据在本机浏览器与本地服务之间传输，输出文件保存在你选择的本机位置。
 
 ## 第三方服务与广告
 
@@ -57,6 +63,12 @@ When you view pages, play audio or download files, your browser sends standard n
 ## Browser preferences and local playback
 
 Theme, language and playback settings may be stored in browser `localStorage` or cookies; `midicn-theme` and `midicn-lang` cookies may synchronise preferences across `.midicn.com` subdomains. You can clear site data and cookies in your browser, which resets those preferences. A local SoundFont selected in the player is read in the browser and is not uploaded to this site.
+
+## Online workbench, API keys and local media
+
+The AI Music Studio online workbench is a front-end tool. The site has no backend for it and does not receive, store or host prompts, lyrics, shot lists, uploaded audio, images or video you enter in the workbench, nor back up drafts you generate. That content, together with project settings, recent job records and drafts, is stored by default in your current browser (`localStorage`, `sessionStorage` or IndexedDB); clearing site data or changing browser or device may delete it, so export your own backups.
+
+If you enable a third-party API or the LLM assistant, the API key you enter is kept in the current tab session (`sessionStorage`), while the Base URL and model name are stored with project settings in browser local storage. When you actively test a connection or request generation, your browser sends the relevant settings, prompts, input material and key directly to the third-party service you specify; the site does not proxy, relay or log those requests or keys. The third-party provider will process your prompts, input material and credentials under its own privacy policy, terms and data practices; use such features only on networks and devices you trust, and clear the session or close the tab afterwards. If you use a local Runner, ComfyUI or another local service, data travels between your browser and that local service, and output files are saved where you choose on your machine.
 
 ## Third-party services and advertising
 
