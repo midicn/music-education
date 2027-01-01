@@ -106,6 +106,11 @@ source_level: B
 
 - 「同主音调式都只用白键」 → 白键调式以不同的音为主音。同以 C 为主音时，自然小调用 E♭、A♭、B♭，多里亚用 E♭、B♭；两者的第 6 级不同。
 - 「名称换成 Aeolian 就没有主音」 → 名称不取消主音；应从旋律落点、低音与和声判断中心。
+
+## 相关条目与对照
+
+[[concept:minor-scale|自然小调]]；[[concept:dorian|多里亚调式]]；[[concept:phrygian|弗里吉亚调式]]。
+
 :::
 
 ::: en
@@ -180,4 +185,9 @@ and Phrygian: raise the sixth, or lower the second, and the colour changes.
 ## Common misconceptions
 
 - "All modes on C use white keys." The white-key modes have different tonics. Parallel modes share C as tonic and therefore need different altered notes: C Aeolian uses E♭, A♭ and B♭; C Dorian uses E♭ and B♭.
+
+## Related entries and comparisons
+
+[[concept:minor-scale|自然小调]]；[[concept:dorian|多里亚调式]]；[[concept:phrygian|弗里吉亚调式]]。
+
 :::

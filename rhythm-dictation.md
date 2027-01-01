@@ -6,7 +6,7 @@ title: 节奏听写：从稳态到复杂
 title_en: Rhythm Dictation from Steady Pulse to Complexity
 summary: 先定拍与速度，再定细分，最后填时值
 summary_en: Fix the pulse and tempo, then the subdivision, then the durations
-level: core
+level: standard
 tags: [乐理, 练耳, 节奏]
 tags_en: [theory, ear training, rhythm]
 alias: [节奏听写, 节奏复杂度, rhythm dictation]

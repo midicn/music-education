@@ -6,7 +6,7 @@ title: 和弦连接听辨：跟踪变化的过程
 title_en: Hearing Chord Progressions and Tracking the Changes
 summary: 连接听辨问的是何时换、换几次、根音往哪走
 summary_en: Progression hearing asks when the chord changes, how often, and where the root moves
-level: core
+level: standard
 tags: [乐理, 练耳, 和声]
 tags_en: [theory, ear training, harmony]
 alias: [和弦连接听辨, 和弦连接, 进行听辨, chord progression hearing]

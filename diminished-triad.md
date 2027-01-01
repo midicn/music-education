@@ -107,6 +107,11 @@ source_level: B
 - 「大调音阶上有好几个减三和弦」 → 只有一个（第 7 级）。自然小调只有第 2 级；和声小调还会在升高后的第 7 级产生减三和弦。
 - 「减三和弦与减七和弦是一回事」 → 减三和弦三个音，减七和弦四个音。后者见 [[concept:diminished-seventh|减七和弦]]。
 - 「加了七音就变成减七和弦」 → 加小七度是半减七和弦（见 [[concept:half-diminished-seventh|半减七和弦]]）。要加减七度才是减七和弦。
+
+## 相关条目与对照
+
+[[concept:triad|三和弦]]；[[concept:interval|音程]]；[[concept:augmented-diminished|增音程与减音程]]。
+
 :::
 
 ::: en
@@ -182,4 +187,9 @@ Hear the block first (unstable, pushing), then press Arpeggio to hear where the 
 - "A major scale contains several diminished triads." Exactly one, on degree 7. Natural minor has one, on degree 2; harmonic minor also has one on its raised degree 7.
 - "A diminished triad and a diminished seventh are the same." Three notes versus four — see [[concept:diminished-seventh|diminished seventh]].
 - "Add a seventh and it becomes diminished." Adding a minor seventh gives a half-diminished seventh (see [[concept:half-diminished-seventh|half-diminished seventh]]); only a diminished seventh completes the diminished seventh chord.
+
+## Related entries and comparisons
+
+[[concept:triad|三和弦]]；[[concept:interval|音程]]；[[concept:augmented-diminished|增音程与减音程]]。
+
 :::

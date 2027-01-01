@@ -6,7 +6,7 @@ title: 内声部听辨：听见藏在中间的那条线
 title_en: Hearing Inner Voices Hidden Between the Outer Lines
 summary: 高低两声部最先被听见，内声部要靠主动分离
 summary_en: Outer voices are heard first; inner voices need deliberate separation
-level: core
+level: standard
 tags: [乐理, 练耳, 声部]
 tags_en: [theory, ear training, voices]
 alias: [内声部听辨, 中间声部, 内声部, inner voice hearing]

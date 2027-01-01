@@ -104,6 +104,11 @@ source_level: B
 - 「降 2 级就是走音」 → 它是音阶内的合法音，只是不常见于大调体系，故听着"外来的"。
 - 「弗里吉亚只有西班牙用」 → 巴尔干、土耳其、犹太与弗拉门戈传统里都有，名称里的"西班牙"只是最广为人知的一处。
 - 「弗里吉亚与洛克里亚很像」 → 洛克里亚还多降一个第 5 级（见 [[concept:locrian|洛克里亚]]），主音上方同样只有半音，但缺乏稳定的五度支撑。
+
+## 相关条目与对照
+
+[[concept:aeolian|爱奥尼亚调式]]；[[concept:dorian|多里亚调式]]；[[concept:scale|音阶]]。
+
 :::
 
 ::: en
@@ -180,4 +185,9 @@ exotic colour.
 - "A lowered second is a wrong note." It is a legal scale tone, simply rare in the major system, which is why it sounds imported.
 - "Only Spain uses it." Balkan, Turkish, Jewish and flamenco traditions all use it; "Spanish" is just the best-known home.
 - "Phrygian and Locrian are much alike." Locrian also lowers the fifth (see [[concept:locrian|Locrian]]): the semitone above the tonic is there too, but the stable fifth is gone.
+
+## Related entries and comparisons
+
+[[concept:aeolian|爱奥尼亚调式]]；[[concept:dorian|多里亚调式]]；[[concept:scale|音阶]]。
+
 :::

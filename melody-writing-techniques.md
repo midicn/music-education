@@ -6,7 +6,7 @@ title: 旋律写作技法：可以操作的选择
 title_en: Melody Writing Techniques as Workable Choices
 summary: 写旋律靠一组可操作的决定，不是等灵感
 summary_en: Writing melody is a set of workable decisions, not a wait for inspiration
-level: core
+level: standard
 tags: [乐理, 旋律, 写作]
 tags_en: [theory, melody, composition]
 alias: [旋律写作, 旋律写作技法, melody writing]

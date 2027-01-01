@@ -102,6 +102,11 @@ source_level: B
 - 「利底亚就是大调换了个起点」 → 结构上确实可以从大调第 4 级起得到，但听感重心完全不同：主音换了，悬浮感是主音与第 4 级之间那个增四度造成的。
 - 「增四度必然刺耳」 → 在利底亚里它常被处理成柔和的悬浮而非尖锐的紧张，取决于和声与配器。
 - 「利底亚很少见」 → 在电影配乐与后摇滚里它是制造"辽阔、悬浮"的常用工具。
+
+## 相关条目与对照
+
+[[concept:scale|音阶]]；[[concept:dorian|多里亚调式]]；[[concept:minor-scale|自然小调]]。
+
 :::
 
 ::: en
@@ -177,4 +182,9 @@ Hear Lydian, then major. The only difference is the height of the fourth — one
 - "Lydian is just major started elsewhere." Structurally it can be derived that way, but the centre of gravity moves: the hovering comes from the tritone between the new tonic and its fourth.
 - "A tritone must sound harsh." In Lydian it is usually handled as a soft suspension rather than a bite, depending on harmony and scoring.
 - "Lydian is rare." In film scoring and post-rock it is a standard tool for a wide, floating atmosphere.
+
+## Related entries and comparisons
+
+[[concept:scale|音阶]]；[[concept:dorian|多里亚调式]]；[[concept:minor-scale|自然小调]]。
+
 :::

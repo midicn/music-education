@@ -6,7 +6,7 @@ title: 旋律的重复与对比
 title_en: Repetition and Contrast in Melody
 summary: 可记忆性来自重复与变化的比例，不是二选一
 summary_en: Memorability comes from a ratio of repetition to change, not from choosing one
-level: core
+level: standard
 tags: [乐理, 旋律, 曲式]
 tags_en: [theory, melody, form]
 alias: [旋律重复对比, 重复与对比, melody repetition and contrast]

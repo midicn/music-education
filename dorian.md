@@ -111,6 +111,11 @@ source_level: B
 - 「调式只是从另一个音开始弹」 → 排列可以说明音阶结构，音乐仍要建立新的主音。
 - 「调式是古代的东西，现代不用」 → 民谣、摇滚、爵士里大量使用多里亚，因为它既暗又不压抑。
 - 「多里亚有一个固定的调号」 → 调号按主音决定（C 多里亚用 B♭ 大调的调号），不是每条音阶配一套专属符号。
+
+## 相关条目与对照
+
+[[concept:minor-scale|自然小调]]；[[concept:aeolian|爱奥尼亚调式]]；[[concept:phrygian|弗里吉亚调式]]；[[concept:scale|音阶]]。
+
 :::
 
 ::: en
@@ -193,4 +198,9 @@ Hear Dorian (sixth degree A), then natural minor (A♭). One note apart, the dif
 - "A mode is just a scale started on another note." Rotation explains its note pattern, but the music must establish the new tonic.
 - "Modes are ancient history." Folk, rock and jazz use Dorian heavily, precisely because it is dark without being heavy.
 - "Each mode has its own key signature." The signature follows the tonic (C Dorian uses B♭ major's signature). Modes do not get private symbols.
+
+## Related entries and comparisons
+
+[[concept:minor-scale|自然小调]]；[[concept:aeolian|爱奥尼亚调式]]；[[concept:phrygian|弗里吉亚调式]]；[[concept:scale|音阶]]。
+
 :::

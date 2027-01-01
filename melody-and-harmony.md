@@ -6,7 +6,7 @@ title: 旋律与和声的关系
 title_en: The Relation Between Melody and Harmony
 summary: 旋律是和声的横向展开，和声是旋律的纵向解释
 summary_en: Melody unfolds harmony horizontally; harmony explains melody vertically
-level: core
+level: standard
 tags: [乐理, 旋律, 和声]
 tags_en: [theory, melody, harmony]
 alias: [旋律与和声, 旋律和声关系, melody and harmony]

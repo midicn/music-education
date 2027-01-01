@@ -110,6 +110,11 @@ source_level: B
 - 「女高音的音区永远比男低音高」 → 女高音可以唱到低音区（只是音色发暗），男低音也有高音区（只是吃力）。音区不是身份，是当前坐标。
 - 「音区就是音高」 → 音高是单个音的位置，音区是一段音乐整体所在的位置范围。两者尺度不同。
 - 「换了谱号就把音升高了」 → 谱号只改变记谱的读法，不改变实际音高。同一段音乐用中音谱号还是高音谱号写，发出来的声音一样。
+
+## 相关条目与对照
+
+[[concept:pitch|音高]]；[[concept:octave|八度]]；[[concept:clef|谱号]]；[[concept:staff|五线谱]]；[[concept:timbre|音色]]。
+
 :::
 
 ::: en
@@ -196,4 +201,9 @@ away.
 - "A soprano always sings higher than a bass." A soprano can sing low (it just turns dark), and a bass has a high register (it just costs effort). Register is a coordinate, not an identity.
 - "Register means pitch." Pitch is the position of one note; register is the positional band a whole passage occupies. Different scales of description.
 - "Changing the clef raises the notes." A clef changes how notation is read, not the sounding pitch. The same passage written in alto or treble clef sounds identical.
+
+## Related entries and comparisons
+
+[[concept:pitch|音高]]；[[concept:octave|八度]]；[[concept:clef|谱号]]；[[concept:staff|五线谱]]；[[concept:timbre|音色]]。
+
 :::

@@ -35,7 +35,7 @@ source_level: "B"
 ---
 
 ::: zh
-midicn 开放数据只读 API（v1，**Beta**）把所有知识站条目的标题、摘要、标签与链接，以及音乐术语表、学习路径、MIDI 作品元数据、20 集音频导读和本地 AI 音乐模型许可快照，整理成**无需密钥、无需登录的静态 JSON**。它适合做学习工具、术语悬浮提示、内容检索、模型许可核对和播客订阅，不提供写入、账户或付费接口。想先听一遍？从 [音频导读](../audio-guides/) 开始；想系统学习，沿 [AI 音乐学习路线](../hubs/hub-ai-music-roadmap/) 阅读。
+midicn 开放数据只读 API（v1，**Beta**）把所有知识站条目的标题、摘要、标签与链接，以及音乐术语表、学习路径、MIDI 作品元数据、20 集音频导读和本地 AI 音乐模型许可快照，整理成**无需密钥、无需登录的静态 JSON**。它适合做学习工具、术语悬浮提示、内容检索、模型许可核对和播客订阅，不提供写入、账户或付费接口。想先听一遍？从 [音频导读](../audio-guides/) 总目录开始；想系统学习，沿 [AI 音乐学习路线](https://ai.midicn.com/hubs/hub-ai-music-roadmap/) 阅读。
 
 > **服务等级说明**：当前为 Beta 版只读接口，字段可能在不通知的情况下增加，但会保持向后兼容；如需稳定字段请以每个端点的 `schema` 版本号为准。所有数据在站点构建时生成，更新日期见各端点 `updated` 字段。
 
@@ -84,7 +84,7 @@ console.log(data.count, data.paths[0]);
 
 ### midi-works.json 与 audio-guides.json
 
-`midi-works.json` 提供作品—版本元数据：作曲家、作品键和版本列表（版本 ID、演奏者、专辑、标题）。它不打包 MIDI 文件本身，逐文件、逐音符与音色数据仍通过 lib.midicn.com 的公开数据文件获取。`audio-guides.json` 给出 20 集音频导读的时长、音频直链、页面地址和背景音乐署名信息；播客客户端请优先订阅 `podcast.xml`。
+`midi-works.json` 提供作品—版本元数据：作曲家、作品键和版本列表（版本 ID、演奏者、专辑、标题）。它不打包 MIDI 文件本身，逐文件、逐音符与音色数据仍通过 lib.midicn.com 的公开数据文件获取。`audio-guides.json` 给出 20 集音频导读的时长、音频直链、页面地址和背景音乐署名信息（页面地址与音频直链按 AI 音乐、乐理、音乐史、制作分站给出）；播客客户端请优先订阅 `podcast.xml`。
 
 ### model-licenses.json
 
@@ -93,7 +93,7 @@ console.log(data.count, data.paths[0]);
 ## 数据来源与更新
 
 - **知识索引**：构建时扫描各知识站的 Markdown 条目 front matter，不手工维护副本。
-- **术语、路径与音频**：分别来自音乐词典、home 站 `paths/` 目录与 `audio-guides/episodes.json`，音频地址按内容哈希定位。
+- **术语、路径与音频**：分别来自音乐词典、home 站 `paths/` 目录与 `audio-guides/episodes.json`；音频目录在主站汇总，每集页面与音频文件归所属分站，地址按内容哈希定位。
 - **MIDI 作品视图**：来自 lib.midicn.com 当前构建使用的作品数据文件。
 - **模型许可**：来自 Studio 的 `licenses.json`，与网站许可页保持同一口径。
 
@@ -121,7 +121,7 @@ console.log(data.count, data.paths[0]);
 :::
 
 ::: en
-The midicn read-only Open Data API (v1, **Beta**) packages titles, summaries, tags and links across the knowledge sites, plus the music glossary, learning paths, MIDI work metadata, twenty audio guides and local AI-music model licence snapshots as **keyless, login-free static JSON**. It suits learning tools, glossary hover cards, content search, licence checks and podcast subscription. It has no write, account or billing endpoints. Start with the [audio guides](../audio-guides/), then follow the [AI music roadmap](../hubs/hub-ai-music-roadmap/).
+The midicn read-only Open Data API (v1, **Beta**) packages titles, summaries, tags and links across the knowledge sites, plus the music glossary, learning paths, MIDI work metadata, twenty audio guides and local AI-music model licence snapshots as **keyless, login-free static JSON**. It suits learning tools, glossary hover cards, content search, licence checks and podcast subscription. It has no write, account or billing endpoints. Start with the [audio guide index](../audio-guides/), then follow the [AI music roadmap](https://ai.midicn.com/hubs/hub-ai-music-roadmap/).
 
 > **Status**: this is a Beta read-only surface. Fields may be added without notice but remain backward compatible; pin integrations to each endpoint's `schema` version. Data is generated at build time and each response carries an `updated` date.
 

@@ -64,9 +64,9 @@ source_level: "B"
 ## 词典、历史与学习路径：免费的“知道去哪查”
 
 - [midicn 音乐词典](https://gloss.midicn.com/)：查术语、人物、体裁与制作概念，中英对照，适合写作与提示词查词。
-- [音乐史时间线](../hub-music-history-timeline/)：把风格放回年代与技术条件里理解。
-- [乐理 30 天听辨计划](../hub-theory-30-days/)：每天 20 分钟建立听辨地基。
-- [AI 音乐学习路线图](../hub-ai-music-roadmap/)：把乐理、词典、AI 文章与 Studio 工具串成 6 周路线。
+- [音乐史时间线](https://hist.midicn.com/hubs/hub-music-history-timeline/)：把风格放回年代与技术条件里理解。
+- [乐理 30 天听辨计划](https://theo.midicn.com/hubs/hub-theory-30-days/)：每天 20 分钟建立听辨地基。
+- [AI 音乐学习路线图](https://ai.midicn.com/hubs/hub-ai-music-roadmap/)：把乐理、词典、AI 文章与 Studio 工具串成 6 周路线。
 - [学习路径总览](https://midicn.com/paths/index/)：跨站路线的起点，适合按目标选路线。
 
 这些页面以阅读与练习为主，不需要付费，也不要求先安装软件。
@@ -83,7 +83,7 @@ source_level: "B"
 
 ## 只读 API 与开放数据：给开发者和教学工具用
 
-[只读 API](../../api/) 提供静态 JSON 端点：术语表、知识索引、学习路径、MIDI 作品元数据、音频导读与模型许可快照。它不需要密钥、只提供 GET 读取；适合做教学工具、研究脚本、检索增强应用或站内数据核验。引用时请按指南标明来源与许可，不要把 API 返回的数据用于模型训练，也不要移除条目内嵌的第三方许可说明。
+[只读 API](https://midicn.com/api/) 提供静态 JSON 端点：术语表、知识索引、学习路径、MIDI 作品元数据、音频导读与模型许可快照。它不需要密钥、只提供 GET 读取；适合做教学工具、研究脚本、检索增强应用或站内数据核验。引用时请按指南标明来源与许可，不要把 API 返回的数据用于模型训练，也不要移除条目内嵌的第三方许可说明。
 
 ## 一页纸资源清单
 
@@ -95,7 +95,7 @@ source_level: "B"
 | 系统学习路线 | [学习路径](https://midicn.com/paths/index/) | 先修与验收任务 |
 | AI 音乐知识 | [AI 做音乐](https://ai.midicn.com/) | 模型许可、能力边界、版本日期 |
 | 免费 AI 音乐试听与下载 | [Studio](https://studio.midicn.com/) | 逐曲许可、署名、是否开放包 |
-| 开发与教学数据 | [只读 API](../../api/) | 引用格式、CC BY 4.0、不得训练 |
+| 开发与教学数据 | [只读 API](https://midicn.com/api/) | 引用格式、CC BY 4.0、不得训练 |
 
 ## 常见问题
 
@@ -113,7 +113,10 @@ source_level: "B"
 
 ## 下一步
 
-想马上开始做第一首作品：按[AI 音乐学习路线图](../hub-ai-music-roadmap/)走第 1 周；想先练耳朵：从[乐理 30 天听辨计划](../hub-theory-30-days/)开始。
+想马上开始做第一首作品：按[AI 音乐学习路线图](https://ai.midicn.com/hubs/hub-ai-music-roadmap/)走第 1 周；想先练耳朵：从[乐理 30 天听辨计划](https://theo.midicn.com/hubs/hub-theory-30-days/)开始。
+
+
+主站聚合入口：[学习路径总目录](../../paths/index/) · [主题枢纽总目录](../../hubs/) · [音频导读总目录](../../audio-guides/)。
 
 ::: en
 “Free” is ambiguous in music resources: free to download, free for commercial use, open source and public domain are four different things. This page maps midicn's public resources and how to check their licences.
@@ -140,7 +143,7 @@ Studio batch-01 offers 34 public previews across 10 themes, of which 25 tracks a
 
 ## Read-only API
 
-The [read-only API](../../api/) exposes static JSON endpoints for glossary, knowledge index, learning paths, MIDI metadata, audio guides and model licences. No key is required and access is GET-only. Cite the source, do not use the data for model training, and preserve third-party notices.
+The [read-only API](https://midicn.com/api/) exposes static JSON endpoints for glossary, knowledge index, learning paths, MIDI metadata, audio guides and model licences. No key is required and access is GET-only. Cite the source, do not use the data for model training, and preserve third-party notices.
 
 ## One-page checklist
 
@@ -170,4 +173,7 @@ Yes, it is openly readable without a key. Open reading does not turn third-party
 
 ## Next steps
 
-Start the [AI music roadmap](../hub-ai-music-roadmap/) or the [30-day theory plan](../hub-theory-30-days/).
+Start the [AI music roadmap](https://ai.midicn.com/hubs/hub-ai-music-roadmap/) or the [30-day theory plan](https://theo.midicn.com/hubs/hub-theory-30-days/).
+
+
+Main portal: [learning paths](../../paths/index/) · [topic hubs](../../hubs/) · [audio guide index](../../audio-guides/).

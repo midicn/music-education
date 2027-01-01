@@ -114,6 +114,11 @@ source_level: B
 - 「它不存在，只是理论上的一行」 → 它确实出现在实践中（如某些重金属、爵士的局部用法），只是极少作为整曲的调性中心。
 - 「减五度听起来就是走音」 → 它是音阶内的合法音；问题不在音准，而在它无法承担"主音上方稳定五度"这一功能。
 - 「洛克里亚与弗里吉亚一样」 → 弗里吉亚的第 5 级是纯五度，因此它有稳定的属和弦，是能站住的调式。
+
+## 相关条目与对照
+
+[[concept:scale|音阶]]；[[concept:phrygian|弗里吉亚调式]]；[[concept:minor-scale|自然小调]]。
+
 :::
 
 ::: en
@@ -203,4 +208,9 @@ seems to find a resting point — which is why it hardly ever carries a piece.
 - "It does not exist; it is only a line in a textbook." It does appear in practice (passages in metal and jazz), but hardly ever as the tonal centre of a whole piece.
 - "A diminished fifth just sounds out of tune." It is a legal scale tone; the problem is not intonation but that it cannot serve as the stable fifth above a tonic.
 - "Locrian and Phrygian are much the same." Phrygian's fifth is perfect, so it has a stable dominant chord and can stand. That is the difference.
+
+## Related entries and comparisons
+
+[[concept:scale|音阶]]；[[concept:phrygian|弗里吉亚调式]]；[[concept:minor-scale|自然小调]]。
+
 :::

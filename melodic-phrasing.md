@@ -6,7 +6,7 @@ title: 旋律的呼吸与分句
 title_en: Breath and Phrasing in Melody Writing
 summary: 分句由呼吸点与落音共同决定，不是随便断开
 summary_en: Phrasing is decided by breath together with landing notes, not arbitrary breaks
-level: core
+level: standard
 tags: [乐理, 旋律, 乐句]
 tags_en: [theory, melody, phrase]
 alias: [旋律分句, 旋律呼吸, melodic phrasing]

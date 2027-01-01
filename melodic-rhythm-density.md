@@ -6,7 +6,7 @@ title: 旋律的节奏密度
 title_en: Rhythmic Density in Melody
 summary: 同样几个音，疏密一变，旋律性格就变
 summary_en: The same pitches take on a new character when their density changes
-level: core
+level: standard
 tags: [乐理, 旋律, 节奏]
 tags_en: [theory, melody, rhythm]
 alias: [节奏密度, 旋律节奏密度, melodic rhythm density]

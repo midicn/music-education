@@ -6,7 +6,7 @@ title: 旋律的音域设计
 title_en: Designing the Range of a Melody
 summary: 音域不是越宽越好，关键是中心音区与最高点的位置
 summary_en: Range is not about width but about the central register and where the high point falls
-level: core
+level: standard
 tags: [乐理, 旋律, 音区]
 tags_en: [theory, melody, register]
 alias: [旋律音域, 音域设计, melody range]

@@ -115,6 +115,11 @@ source_level: B
 - 「增减只是理论上的东西」 → 增四度是调性音乐推动力最强的音程之一，也是爵士与电影配乐里的常客。
 - 「大音程窄一个半音就是减音程」 → 大音程窄一个半音先变成小音程，减音程要从小音程再窄一个半音。
 - 「三全音听起来一定刺耳」 → 它的张力很强，但在恰当的和声里可以呈现为柔和而悬置的色彩，取决于上下文。
+
+## 相关条目与对照
+
+[[concept:triad|三和弦]]；[[concept:interval|音程]]；[[concept:chord|和弦]]。
+
 :::
 
 ::: en
@@ -204,4 +209,9 @@ spelling — the clearest demonstration that names belong to notation while size
 - "Augmented and diminished are purely theoretical." The tritone is one of the strongest engines in tonal music, and a staple of jazz and film scoring.
 - "A major interval narrowed a semitone is diminished." Narrowing a major interval first yields a minor one; diminished requires one more semitone down from minor.
 - "A tritone always sounds harsh." Its tension is strong, but in the right harmony it can read as a soft, suspended colour. Context decides.
+
+## Related entries and comparisons
+
+[[concept:triad|三和弦]]；[[concept:interval|音程]]；[[concept:chord|和弦]]。
+
 :::
