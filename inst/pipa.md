@@ -35,17 +35,18 @@ sources:
   - 「早期琵琶横抱、以拨子演奏；后丝弦取代动物皮弦，弦更柔软而有弹性，使**指弹**成为可能，并催生了轮指等琵琶特有技法」依琵琶形制改良研究
   - 「『琵』『琶』二字依《释名》为两种弹法（推手前曰琵、引手却曰琶），汉唐时『琵琶』是一类抱弹乐器的通称」依通行文献
   - 「琵琶属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 琵琶身上叠着**三套不同的命名与分类逻辑** —— 这是理解整批中国乐器的一个好例子：
 
-> ⚠️ **三套逻辑，一件乐器**
+> 注意： **三套逻辑，一件乐器**
 > | 名字 / 体系 | 依据是什么 | 琵琶的答案 |
 > |---|---|---|
 > | **「琵琶」这个名字** | **演奏动作** | 「琵」＝推手向前弹，「琶」＝引手向后挑 —— 依《释名》，这两个字本就是两种弹法 |
@@ -280,14 +281,13 @@ source_level: B
 接下来跨出丝，进入竹：[[instrument:dizi|笛子]]把这套讨论整个换掉 ——
 那里没有弦、没有品、也没有按弦，只有一根竹管里的空气柱，和几个用手指开的孔。
 同一件事（改变振动体的有效长度）在弦上和在空气上，做法完全不同。
-
 :::
 
 ::: en
 Three different systems of naming and classification sit on one instrument — a good illustration of this whole
 batch:
 
-> ⚠️ **Three logics, one instrument**
+> 注意： **Three logics, one instrument**
 > | Name / system | Its basis | The pipa's answer |
 > |---|---|---|
 > | **the name "pipa"** | **a playing action** | "pi" is a forward pluck, "pa" a backward one — per the **Shiming**, the two characters began as two strokes |

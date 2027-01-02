@@ -22,11 +22,12 @@ instances:
 sources:
   - 据曲库内同一曲名多来源记录并存的实际情况作通识性说明；不针对具体录音史事件作断言
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -184,4 +185,3 @@ Below is the same skeleton as the previous pages, but it has a definite version 
 - The other way continuity runs: [oral and written](../oral-vs-written/).
 - Where the ethical line sits: [fieldwork ethics](../fieldwork-ethics/).
 :::
-

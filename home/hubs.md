@@ -22,11 +22,12 @@ alias:
 order: 310
 sources:
   - "midicn 门户聚合页（2027-01-01），按分站汇总主题枢纽入口。"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh
@@ -42,6 +43,19 @@ source_level: "B"
 - [怎么教，怎么练](https://midicn.com/hubs/hub-teacher-practice/)：教与练的多数问题不是技巧问题，是设计问题
 - [站点与内容导航](https://midicn.com/hubs/hub-sites-map/)：按学习、创作与资源用途，找到当前分站与具体内容
 - [免费音乐资源清单：MIDI、音色、开放素材与 AI 音乐工具怎么找、怎么用](https://midicn.com/hubs/hub-free-music-resources/)：盘点免费 MIDI、SoundFont、词典、学习路径与 Studio 素材。
+
+## 任务型枢纽（10 条任务路线）
+
+- [做一首中文歌：从词到成品](hub-chinese-song/)：从一页简报、可唱的中文歌词到混音交付，按固定节点做出一首 90–150 秒的成品。
+- [给短视频配一段音乐](hub-short-video-music/)：按画面事件拆时间点，做出一条能直接剪进 15–60 秒竖屏视频的配乐，并保留授权记录。
+- [独立游戏与互动音频入门](hub-game-audio/)：从一个 8 小节可循环的环境层开始，做出能随状态切换的三层音乐与一组音效变体。
+- [播客与有声内容的声音](hub-podcast-audio/)：把双人对白修到可发布状态，并做一条不抢话的片头垫乐与统一响度。
+- [从 MIDI 到成品](hub-midi-to-finish/)：把一条 8 小节 MIDI 草稿扩成 60–90 秒成品，交出立体声、分轨与可编辑工程。
+- [商用授权与署名自查](hub-rights-clearance/)：把模型权重、训练与输出条款、采样、人声同意和平台分发逐项写进一张核对表，避免“听说能商用”。
+- [音乐教师的一节课](hub-teach-one-lesson/)：为 45 分钟课堂准备一份能直接上课的教案：一个听辨目标、两段材料、一次练习和一张出门条。
+- [30 天听辨：节奏到配器](hub-listen-30days/)：每天 20 分钟、四周四个主题，最后交出一份 3 分钟的听辨笔记，而不是“听了很多”。
+- [音乐史的 12 个转折](hub-history-turning-points/)：用 12 个有作品可听的节点，串起从圣咏到流媒体的变化；每个节点只回答“什么变了”。
+- [家庭录音与设备入门](hub-home-studio/)：不先买最贵的设备：先用手头东西录出一条干净的人声或吉他，再决定声卡、麦克风和声学处理怎么补。
 
 ## AI 音乐分站枢纽
 
@@ -71,9 +85,23 @@ source_level: "B"
 ### 主站还提供哪些聚合入口？
 
 学习路径、实体目录、站内搜索、音频总目录、短视频周历与只读 API 都在主站，内容正文在各分站，点击对应链接即可跳转。
+:::
 
 ::: en
 midicn.com is the portal: this page collects every topic hub into one directory by station. Full hub articles live on their owning subdomain or on the main portal, while this page routes readers by topic.
+
+## Task hubs (10 task routes)
+
+- [Make a Chinese Song: From Lyrics to Finished Track](hub-chinese-song/): From a one-page brief and singable Chinese lyrics to a mixed deliverable: a 90–150 second finished song in fixed stages.
+- [Score a Short Video: 15–60 Second Cue](hub-short-video-music/): Turn picture events into timings and deliver a 15–60 second vertical-video cue with a clean rights record.
+- [Indie Games and Interactive Audio: First Playable Loop](hub-game-audio/): Start with an eight-bar explorable loop and build three state-driven layers plus a small set of sound-effect variations.
+- [Podcast and Spoken-Word Sound: Clean Voice, Safe Beds](hub-podcast-audio/): Edit two-voice dialogue to release quality, add an intro bed that never fights speech, and hit one consistent loudness.
+- [From MIDI to Finished Track: Arrange, Mock Up, Mix](hub-midi-to-finish/): Expand an eight-bar MIDI sketch into a 60–90 second finished track with stereo master, stems and an editable project.
+- [Commercial Rights and Credit Self-Check](hub-rights-clearance/): Put model weights, training and output terms, samples, voice consent and platform rules on one checklist instead of trusting hearsay about commercial use.
+- [One Music Lesson: 45-Minute Plan Teachers Can Use Tomorrow](hub-teach-one-lesson/): Prepare a 45-minute lesson you can teach as written: one listening objective, two pieces of material, one exercise and an exit ticket.
+- [30-Day Listening: Rhythm, Harmony, Form, Orchestration](hub-listen-30days/): Twenty minutes a day for four weeks, one theme per week, ending with a three-minute listening note rather than 'I listened a lot'.
+- [12 Turning Points in Music History: A Listening Timeline](hub-history-turning-points/): Twelve nodes with listening examples from chant to streaming; each node answers one question: what actually changed?
+- [Home Recording and Gear Basics: One Clean Take First](hub-home-studio/): Do not buy the most expensive gear first. Get one clean vocal or guitar take with what you have, then decide which interface, microphone and room treatment comes next.
 
 ## Main-site portal hubs
 
@@ -114,3 +142,4 @@ Topical content belongs to its subject station: the AI music roadmap lives on ai
 ### What other aggregation entries does the main site offer?
 
 Learning paths, the entity directory, site search, the audio index, the short-video slate and the read-only API stay on the main site while article bodies live on subdomains.
+:::

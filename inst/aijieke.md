@@ -28,19 +28,19 @@ sources:
  - 共鸣弦（本条目与胡琴族最不一样的地方）：传统艾捷克「一般有**主奏弦两条**，在主奏弦的弦柱下另设有若干**共鸣弦**，弓用竹片张马尾而成，演奏时用弓**擦奏主奏弦，其它弦起共鸣作用**」；「**两侧用金属弦各 5 根为共鸣弦**」；多朗一弦艾捷克「在**琴杆中部两侧，设有 6~8 条钢丝共鸣弦**，以增大音量」；三弦艾捷克「**10 条钢丝共鸣弦**」；哈密艾捷克「在琴柱一侧有**七根**（一说 4·5·7 或 8 条）钢丝共鸣弦」—— **这是整部图鉴里唯一"一排不发声的弦"的乐器：它们不被按，只靠主奏弦经弦马带动一起响**（对照：四胡的 2·4 弦是与 1·3 同度、**要按**；马头琴两弦都要按）
  - 两种形态（当代并存）：「艾捷克乐器现有**两种**：一种**仍保留共鸣弦**，一种是**没有共鸣弦**的，**常用的是后一种**」；「近代理逐步改良，**摒弃了共鸣弦，主奏弦由一根增加到四根**」，**20 世纪 50 年代**在多朗三弦艾捷克基础上制成**新型艾捷克**（又名哈尔扎克）：**加大共鸣箱 · 去掉皮膜改蒙面板 · 取消共鸣弦 · 采用四根小提琴弦 · 底部设人字形转动支架**—— **这是一次"减法改革"：把一排共鸣弦去掉，换成四根正经的主奏弦**
  - 定弦（三档 + 低音）：**高音艾捷克**按五度关系 **g · d¹ · a¹ · e²**，音域 **g～g³（三个八度）**；**中音艾捷克**比高音低五度，常定 **c · g · d¹ · a¹**，音域 c～c³；**低音艾捷克**比高音**低八度**，定 **G · d · a · e¹**，音域 G～g²；**三个档位各有一种音色**：「分别具有**清新 · 明亮**和**浑厚**的音色，优美而动听」；传统多朗三弦按四度定 **d¹ · g¹ · c²**
- - 起源（各说并列，均未成定论）：① 「**起源于古代波斯**，14 世纪左右传入中亚，流传在**撒马尔罕 · 布哈拉**等地，以后传入**喀什**一带，**增加了一些共鸣弦**，形成了有主奏弦和共鸣弦的原先艾捷克」；② 「有研究者认为，艾捷克的**原型是古代波斯的弦乐器卡曼恰**，在传播和发展中逐渐形成现今的形制」；③ 「有研究者认为艾捷克作为一种弓弦乐器，与我国早期的**擦弦乐器**有相似度，因此应当由此发展而来」；⚠️ **「学界对艾捷克的起源问题尚未形成共识」**；另记「名称可能释译为『**摩擦演奏的东西**』」；⚠️ **年代与地名按来源原样记录，不作断代断言**
+ - 起源（各说并列，均未成定论）：① 「**起源于古代波斯**，14 世纪左右传入中亚，流传在**撒马尔罕 · 布哈拉**等地，以后传入**喀什**一带，**增加了一些共鸣弦**，形成了有主奏弦和共鸣弦的原先艾捷克」；② 「有研究者认为，艾捷克的**原型是古代波斯的弦乐器卡曼恰**，在传播和发展中逐渐形成现今的形制」；③ 「有研究者认为艾捷克作为一种弓弦乐器，与我国早期的**擦弦乐器**有相似度，因此应当由此发展而来」；注意： **「学界对艾捷克的起源问题尚未形成共识」**；另记「名称可能释译为『**摩擦演奏的东西**』」；注意： **年代与地名按来源原样记录，不作断代断言**
  - 种类划分（这一层最值得记）：**按主奏弦**分**一弦 · 二弦 · 三弦**艾捷克；**按地区**分**多朗（刀郎）艾捷克**（流行于和田 · 莎车 · 麦盖提 · 喀什 · 巴楚 · 阿瓦提 · 库车，全长约 100 厘米，琴杆圆柱形用椰木，共鸣箱半球形多用枣木，正面蒙**羊皮或驴皮**）· **哈密艾捷克**（"因外形与胡琴相似又称**哈密胡琴**"，琴筒有木制和薄铁板卷制两种，前口蒙山羊皮 · 牛皮或蟒皮，「音色与中胡相似，优美动听，柔和而有厚度」）· **塔吉克艾捷克**（琴杆长 56 厘米，琴头稍尖，共鸣箱为**扁长方形铝铁板**、右侧有椭圆形音孔，**是塔吉克族唯一的拉弦乐器**）；另有**龟兹艾捷克**（曾流传于库车，**二十世纪五十年代之后消亡**）
- - ⚠️ **调式归属**：这条不按「无调五声」归类；木卡姆属另一套体系，另见别处
+ - 注意： **调式归属**：这条不按「无调五声」归类；木卡姆属另一套体系，另见别处
  - 「艾捷克属八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 拉弦乐器的音箱，一件一件看过去：圆的、六方的、八方的、梯形的，都是筒。到艾捷克这里，音箱成了一个球——核桃木旋出两个半壳，对合成一只圆球，球里还绷着一层蟒皮。
 
 演奏的人看不见那层皮。他只知道琴声里有两样东西同时在响。
@@ -82,7 +82,7 @@ source_level: B
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="386" fill="#E8C547"> 一个弦马同时驱动两种材料：板面振动 + 皮面振动</text>
- <text x="20" y="330" fill="#6E6A64">⚠️ 剖面示意：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="330" fill="#6E6A64">注意： 剖面示意：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -125,7 +125,6 @@ source_level: B
 
 哈密艾捷克 2007 年进了新疆维吾尔自治区非物质文化遗产名录。阿布都克力木·吾斯曼写了《艾捷克教材》，还改编了独奏曲《博木帕德》；阿地力·阿不力孜把它带到了国外；中央民族大学音乐学院 2024 年的招生里已经有了艾捷克专业。
 
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 弦鸣（Chordophone）· 拉弦（弓擦）· 有固定音高 |
@@ -136,10 +135,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:erhu]]、[[instrument:matouqin]]、[[instrument:sihu]]、[[instrument:zhonghu]]、[[concept:register]]、[[concept:timbre]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 艾捷克 |
+| 英文名 | Aijieke |
+| 站内分类 | I9 |
+| 一句话 | 琴箱是个球 —— 而球里还蒙着一层看不见的皮 |
 :::
 
 ::: en
-
 Every sound box down the row of bowed instruments is a tube: round, hexagonal, octagonal, trapezoidal. The aijieke's is a sphere turned from two half-shells of walnut, and inside it, a skin you cannot see.
 
 The player never sees it. He only knows that two things are sounding at once.
@@ -208,11 +215,10 @@ A player sits in the market, bowing and narrating at once; at a small gathering 
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="386" fill="#E8C547"> One bridge drives two materials: panel vibration + skin vibration</text>
- <text x="20" y="330" fill="#6E6A64">⚠️ Schematic: section drawn from the text, not to scale.</text>
+ <text x="20" y="330" fill="#6E6A64">注意： Schematic: section drawn from the text, not to scale.</text>
  </g>
 </svg>
 ```
-
 
 | Class | Assignment |
 |---|---|
@@ -224,4 +230,13 @@ A player sits in the market, bowing and narrating at once; at a small gathering 
 ## Related entries
 
 See also: [[instrument:erhu]], [[instrument:matouqin]], [[instrument:sihu]], [[instrument:zhonghu]], [[concept:register]], [[concept:timbre]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 艾捷克 |
+| English name | Aijieke |
+| Site category | I9 |
+| In one line | The sound box is a sphere — and inside it hides a skin you cannot see |
 :::

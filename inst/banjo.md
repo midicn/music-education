@@ -30,12 +30,13 @@ sources:
   - 「五弦班卓的开放 G 定弦自第 5 弦到第 1 弦为 G4–D3–G3–B3–D4，第 5 弦是短弦（弦轴装在第五品处），音高高于第 4 弦」依通行调弦资料
   - 「四弦高音班卓琴（tenor）定弦 C–G–D–A（纯五度）」「班卓里里（banjolele）定弦与尤克里里相同 G–C–E–A」依通行资料
   - 起源自西非的拨弦乐器、经大西洋奴隶贸易传入北美，19 世纪在美国普及，20 世纪成为蓝草音乐的核心乐器，依通行乐器史
-  - ⚠️ 库内没有标题或作曲家可确认为班卓琴的曲目 —— 本条给出的是**传统单声部舞曲**（班卓琴最典型的用途之一），音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内没有标题或作曲家可确认为班卓琴的曲目 —— 本条给出的是**传统单声部舞曲**（班卓琴最典型的用途之一），音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -54,7 +55,7 @@ source_level: B
 | **所属族** | 西洋 · 弦乐（弹拨支系）· 与非洲拨弦乐器同源 |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，班卓琴不在其中 |
 
-> ⚠️ **一个概念上的要点**：班卓琴在 HS 分类里属于弦鸣，不是膜鸣。
+> 注意： **一个概念上的要点**：班卓琴在 HS 分类里属于弦鸣，不是膜鸣。
 > 判断依据是"什么在振动发声"：发源是弦，膜只是把弦的振动放大并染上自己的性格。
 > 定音鼓是膜鸣（膜本身是振源），班卓琴不是 —— 这是 HS 体系里一条常见的分界。
 
@@ -319,7 +320,6 @@ source_level: B
 到这里，西洋弦乐（I1）14 条全部完成。想继续听"膜"这条线：
 同族里还有中东的达夫鼓、日本的太鼓（世界乐器条目里会讲）；
 想对照"复入式定弦"这条线，[[instrument:ukulele|尤克里里]] 一节讲得最细。
-
 :::
 
 ::: en
@@ -340,7 +340,7 @@ It also has a counter-intuitive piece of design: **the fifth of its five strings
 | **Family** | Western · Strings (plucked branch) · shares ancestry with West African plucked instruments |
 | **Bayin** | Not applicable — the eight categories are a Chinese system; the banjo is outside it |
 
-> ⚠️ One conceptual point: in Hornbostel–Sachs the banjo is a chordophone, not a membranophone.
+> 注意： One conceptual point: in Hornbostel–Sachs the banjo is a chordophone, not a membranophone.
 > The test is what vibrates to make the sound: the string is the source; the membrane amplifies and
 > colours it. A timpani is a membranophone (the membrane is the source); a banjo is not — a common line
 > to get wrong in the HS system.

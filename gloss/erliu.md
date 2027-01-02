@@ -16,11 +16,12 @@ links:
   - "[[glossary:liushuiban]]"
 sources:
   - 西皮二六一板一眼、中快速度及与原板、流水的相对位置，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

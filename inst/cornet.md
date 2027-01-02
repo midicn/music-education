@@ -22,18 +22,19 @@ links:
 instances:
   - pdmx-001449 | Sound the trumpet（普赛尔）—— 巴洛克的号角式写法，短号与小号共同的语汇来源
   - pdmx-002313 | 海顿 降 E 大调小号协奏曲 Hob.VIIe:1 —— **小号**演奏；与短号同一套指法，可对照音色
-  - mutopia-001624 | 为两支 cornetto 与三支 sackbut 而作的奏鸣曲 —— ⚠️ 这里的 cornet 指**科尔内管**，不是活塞短号（见下文）
+  - mutopia-001624 | 为两支 cornetto 与三支 sackbut 而作的奏鸣曲 —— 注意： 这里的 cornet 指**科尔内管**，不是活塞短号（见下文）
 sources:
   - 结构依通行制琴资料：管长与小号相同（约 1.48 米），但**管身的圆锥比例明显更大**，号嘴杯更深；三活塞阀
   - 「降 B 调短号是移调乐器，记谱比实音高大二度；音域与小号相同」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「短号的圆锥度大于小号、小于富鲁格号，三者的音色差异由此而来」依管乐器声学
   - 「短号在 19 世纪是管乐团的主力，也是早期爵士的主要独奏乐器，20 世纪后被小号取代」依乐器史
-  - ⚠️ **名称陷阱**：历史上的 cornetto（科尔内管）是文艺复兴时期的木制/骨制指孔乐器，与活塞短号无关。库内标题含 cornet 的曲目多指前者
-updated: 2026-12-18
+  - 注意： **名称陷阱**：历史上的 cornetto（科尔内管）是文艺复兴时期的木制/骨制指孔乐器，与活塞短号无关。库内标题含 cornet 的曲目多指前者
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -50,7 +51,7 @@ source_level: B
 | **所属族** | 西洋 · 铜管（小号族） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，短号不在其中 |
 
-> ⚠️ 一个名称上的要点：历史上的 "cornet" 与今天的短号常常不是同一件乐器。
+> 注意： 一个名称上的要点：历史上的 "cornet" 与今天的短号常常不是同一件乐器。
 > 文艺复兴与巴洛克的 cornetto（科尔内管） 是木制或骨制的管，靠指孔取音 ——
 > 它属木管式的指孔铜管（唇鸣 + 指孔），而不是活塞铜管。
 > 曲目单、古乐唱片里看到的 "cornet"，绝大多数指的是 cornetto。
@@ -140,7 +141,7 @@ source_level: B
 ## 音域
 
 ```range
-{"range":"E3–B♭5","written":"F♯3–C6","caption":"短号的记谱音域与实音音域","caption_en":"The cornet: notated range above, sounding range below","note":"⚠️ 降 B 调短号是移调乐器 —— 记谱比实音高大二度。谱面写 F♯3–C6，实际出声 E3–B♭5 —— 与小号完全相同。三兄弟的音域与指法都一致，差别只在音色。"}
+{"range":"E3–B♭5","written":"F♯3–C6","caption":"短号的记谱音域与实音音域","caption_en":"The cornet: notated range above, sounding range below","note":"注意： 降 B 调短号是移调乐器 —— 记谱比实音高大二度。谱面写 F♯3–C6，实际出声 E3–B♭5 —— 与小号完全相同。三兄弟的音域与指法都一致，差别只在音色。"}
 ```
 
 - 实音 E3–B♭5 —— 与[[instrument:trumpet|小号]]完全一致。
@@ -161,7 +162,7 @@ source_level: B
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["E3","B3","E4","G4","B♭4","E5"],"label":"短号的常用区：E3 到 E5","label_en":"The cornet's working register — E3 up to E5","hint":"注意比小号更圆更柔的音色 —— 通用音色表里没有短号，这里借小号音色近似","hint_en":"Hear a rounder, softer tone than a trumpet's. General MIDI has no cornet, so a trumpet sample stands in."}
 ```
 
-> ⚠️ 关于试听：通用音色表（General MIDI）里没有短号。
+> 注意： 关于试听：通用音色表（General MIDI）里没有短号。
 > 上面播放的是小号音色 —— 它能提示音区与演奏方式，但听不到短号真正的圆柔。
 
 ## 演奏技法
@@ -203,7 +204,7 @@ source_level: B
 - "短号就是小号，只是名字不同。" 同一族、同一套指法，但圆锥度与号嘴深度不同 →
   音色可辨地更圆更柔。这是"管形决定音色"的教科书例证。
 - "短号的音域比小号窄。" 完全相同（都是记谱 F♯3–C6 / 实音 E3–B♭5）。
-- "cornet 就是短号。" ⚠️ 历史上的 cornetto（科尔内管）是另一件乐器：
+- "cornet 就是短号。" 注意： 历史上的 cornetto（科尔内管）是另一件乐器：
   木制或骨制、靠指孔取音。看曲目单时要先判断是哪一个 —— 古乐语境里几乎都是 cornetto。
 - "短号是过时的乐器。" 它在管乐团与英式铜管乐队里仍是主力，
   在那些编制里它的融合性比小号更重要。
@@ -228,7 +229,6 @@ source_level: B
 想跳到铜管三层次的另一个维度，就去看 [[instrument:trombone|长号]]
 （不用活塞，用滑管连续改变管长）或 [[instrument:french-horn|圆号]]
 （圆锥度更大、号嘴是漏斗形的一族）。
-
 :::
 
 ::: en
@@ -246,7 +246,7 @@ differs.
 | **Family** | Western · Brass (trumpet family) |
 | **Bayin** | Not applicable — a Chinese system; the cornet is outside it |
 
-> ⚠️ One point about the name: the historical "cornet" is often not today's cornet.
+> 注意： One point about the name: the historical "cornet" is often not today's cornet.
 > The Renaissance and Baroque cornetto is a wooden or bone pipe with finger holes — a
 > lip-vibrated instrument with holes, not a valved brass. On a programme or an early-music recording,
 > "cornet" nearly always means the cornetto.
@@ -337,7 +337,7 @@ disappear; it went from lead to colour.
 ## Range
 
 ```range
-{"range":"E3–B♭5","written":"F♯3–C6","caption":"短号的记谱音域与实音音域","caption_en":"The cornet: notated range above, sounding range below","note":"⚠️ 降 B 调短号是移调乐器 —— 记谱比实音高大二度。谱面写 F♯3–C6，实际出声 E3–B♭5 —— 与小号完全相同。三兄弟的音域与指法都一致，差别只在音色。"}
+{"range":"E3–B♭5","written":"F♯3–C6","caption":"短号的记谱音域与实音音域","caption_en":"The cornet: notated range above, sounding range below","note":"注意： 降 B 调短号是移调乐器 —— 记谱比实音高大二度。谱面写 F♯3–C6，实际出声 E3–B♭5 —— 与小号完全相同。三兄弟的音域与指法都一致，差别只在音色。"}
 ```
 
 - Sounding E3–B♭5 — identical to the [[instrument:trumpet|trumpet]]. That is what "the three brothers
@@ -360,7 +360,7 @@ Four cues:
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["E3","B3","E4","G4","B♭4","E5"],"label":"短号的常用区：E3 到 E5","label_en":"The cornet's working register — E3 up to E5","hint":"注意比小号更圆更柔的音色 —— 通用音色表里没有短号，这里借小号音色近似","hint_en":"Hear a rounder, softer tone than a trumpet's. General MIDI has no cornet, so a trumpet sample stands in."}
 ```
 
-> ⚠️ On the audio: the General MIDI set has no cornet. A trumpet sample is playing above — it
+> 注意： On the audio: the General MIDI set has no cornet. A trumpet sample is playing above — it
 > suggests the register and the manner, but not the cornet's roundness.
 
 ## Playing techniques
@@ -404,7 +404,7 @@ hole-stopped pipe** — a "lips + holes" approach from three centuries before th
 - "A cornet is just a trumpet with a different name." Same family, same fingerings, but **different
   conicality and cup depth** → audibly rounder and softer. A textbook case of bore deciding colour.
 - "The cornet has a smaller range." Identical (both written F♯3–C6 / sounding E3–B♭5).
-- "A cornet is a cornetto." ⚠️ The historical cornetto is a different instrument: wood or bone, with
+- "A cornet is a cornetto." 注意： The historical cornetto is a different instrument: wood or bone, with
   finger holes. On a programme, check which one — in early music it is almost always the cornetto.
 - "The cornet is obsolete." It remains the lead of wind and British brass bands, where its blending
   matters more than a trumpet's brightness.

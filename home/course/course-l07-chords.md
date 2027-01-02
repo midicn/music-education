@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 上一课你把两个音的距离（音程）建起来了。这一课把音"叠"起来——**三个音叠起来是三和弦，四个音是七和弦**，这是和声的最小单位。流行、古典、爵士的和声都从这来。
 
 ## 这节课你将学到
@@ -71,18 +71,16 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [翻唱一首歌](../../scene-cover-song/)
 - [学校音乐作业](../../scene-school-project/)
 - [想听懂爵士乐，从哪开始](../../start/goal-jazz/)
 - [想写歌、做编曲，从哪入手](../../start/goal-make-music/)
 - [想学乐理，从哪开始](../../start/goal-theory/)
-
-
+:::
 
 ::: en
-
 In lesson six you built the distance between two notes (interval). This lesson stacks notes — **three notes make a triad, four make a seventh chord**, the smallest unit of harmony. Pop, classical and jazz harmony all come from here.
 
 ## What you will learn in this lesson
@@ -137,5 +135,4 @@ The concepts in “Lesson 7 · Intervals Deeper: Chords” recur in the scenario
 - [Want to Get into Jazz?](../../start/goal-jazz/)
 - [Want to Write and Arrange Music? Start Here](../../start/goal-make-music/)
 - [Want to Learn Music Theory? Start Here](../../start/goal-theory/)
-
-
+:::

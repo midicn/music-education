@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用教学实践整理，不涉及外部数据引用
   - 涉及的旋律均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -81,8 +82,7 @@ source_level: B
 - [第 2 课 · 五线谱与谱号](../../course/course-l02-staff/)
 - [第 4 课 · 音程与音阶](../../course/course-l04-scale/)
 - [第 22 课 · 弦乐](../../course/course-l22-strings/)
-
-
+:::
 
 ::: en
 The question hides an assumption: that theory and instrument are a queue — finish one, then start the next. **They are not a queue. They are a loop.**
@@ -136,5 +136,4 @@ For the starting question “Theory First or Instrument First?”, the lessons b
 - [Lesson 2 · The Staff and the Clef](../../course/course-l02-staff/)
 - [Lesson 4 · Intervals and Scales](../../course/course-l04-scale/)
 - [Lesson 22 · Strings](../../course/course-l22-strings/)
-
-
+:::

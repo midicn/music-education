@@ -28,11 +28,12 @@ sources:
   - "https://hybrid-pedagogy.github.io/openmusictheory/triads.html"
   - 小七和弦 = 小三和弦 + 小七度，属和声学通则
   - 小七和弦在大调 ii / iii / vi 级与小调 i / iv / v 级上自然产生，为通行和声学表述
-updated: 2026-12-16
+updated: 2027-01-02
 reviewed_on: 2026-12-16
 next_review: 2027-06-14
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

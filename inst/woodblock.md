@@ -29,15 +29,15 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「木鱼（西洋用法）属**体鸣**的无音高乐器；因腔体形状明确，音高感比实心的敲击棒更清楚」依 Hornbostel–Sachs 分类与乐器声学
   - 「成对或成套使用（不同大小 = 不同音高感），可做出两个音的音型」依通行配器惯例
   - 「西方作曲家借自东亚的木鱼类乐器；中国木鱼另有独立传统与用法，见中国乐器部分」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 一块硬木，中间掏空，侧面开一条长缝。鼓棒落下去，出来的声音是干的、短的，尾巴收得很干净，可你偏偏听得出高低。
 
 | 分类 | 归属 |
@@ -114,10 +114,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:claves]]、[[instrument:castanets]]、[[instrument:whip]]、[[instrument:anvil]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 木鱼（西洋用法） |
+| 英文名 | Woodblock |
+| 站内分类 | I4 |
+| 一句话 | 硬木挖空的响木，西方作曲家借自东亚，音高感比同类小响器更明确 |
 :::
 
 ::: en
-
 One block of hardwood, hollowed out, a long slot cut in one side. The stick comes down and the sound is dry, short, its tail cut off — and you can still hear high and low in it.
 
 | Classification | Value |
@@ -194,4 +202,13 @@ The materials are nearly all hardwood or metal; what separates them is whether a
 ## Related entries
 
 See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:claves]], [[instrument:castanets]], [[instrument:whip]], [[instrument:anvil]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 木鱼（西洋用法） |
+| English name | Woodblock |
+| Site category | I4 |
+| In one line | A hollowed hardwood block borrowed from East Asia — with a clearer sense of pitch than its cousins |
 :::

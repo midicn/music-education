@@ -16,11 +16,12 @@ links:
   - "[[glossary:music-drama]]"
 sources:
   - 巴黎大歌剧的五幕体制、历史题材与芭蕾场面，参 The New Grove Dictionary of Music and Musicians, "Grand opéra"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

@@ -13,15 +13,15 @@ order: 950
 sources:
   - 本页为站内专题索引，链接目标均为已发布条目（2026-12-31 核对）。
   - 子条目由站内生成脚本写入并保留各自 sources 字段，可在对应页面逐条复核。
-updated: 2026-12-31
+updated: 2027-01-02
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 本页列出 20 个教师与家长包，方便课堂、社团与家庭音乐活动按主题选用并核对边界。
 
 - [教师包：认识乐器家族](../teacher-01/) — 适用小学，45 分钟教案：45 分钟教案、听力单、乐器卡、答案
@@ -44,11 +44,9 @@ source_level: B
 - [教师包：吉他弹唱入门](../teacher-18/) — 适用初中以上，45 分钟教案：3 个和弦进行、节奏型、验收
 - [教师包：音乐听辨 30 天](../teacher-19/) — 适用初中以上，45 分钟教案：30 天打卡表、音频清单、自评
 - [教师包：亲子音乐启蒙 4 周](../teacher-20/) — 适用幼儿园/小学低年级，45 分钟教案：亲子活动卡、儿歌清单、观察记录
-
 :::
 
 ::: en
-
 This page lists 20 teacher and parent packs for classroom, club and family music activities, with scope and boundaries.
 
 - [Teacher Pack: Instrument Families](../teacher-01/) — For 小学; 45-minute lesson: 45 分钟教案、听力单、乐器卡、答案
@@ -71,5 +69,4 @@ This page lists 20 teacher and parent packs for classroom, club and family music
 - [Teacher Pack: Guitar and Singing for Beginners](../teacher-18/) — For 初中以上; 45-minute lesson: 3 个和弦进行、节奏型、验收
 - [Teacher Pack: 30 Days of Listening Practice](../teacher-19/) — For 初中以上; 45-minute lesson: 30 天打卡表、音频清单、自评
 - [Teacher Pack: Four Weeks of Parent-Child Music](../teacher-20/) — For 幼儿园/小学低年级; 45-minute lesson: 亲子活动卡、儿歌清单、观察记录
-
 :::

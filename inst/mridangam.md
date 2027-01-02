@@ -23,15 +23,15 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 姆里丹甘鼓的双面桶形、右头定主音、左头以负重与掌压产生低音、solkattu 口传音节，参 Wikipedia "Mridangam" 与 The New Grove Dictionary of Music and Musicians "Mridangam" 条目
   - https://www.oxfordmusiconline.com/grovemusic · adi tala 等周期与 tani avartanam 的用法，参 Grove "Mridangam" 与 Carnatic 音乐通行教材
   - 曲库无姆里丹甘鼓录音，实例取 C1 的印度旋律与鼓组循环作参照，逐条在 why 里写明取材角度
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 主线：一只鼓，两个头，两种音高
 
 姆里丹甘鼓是南印度 **Carnatic** 音乐的主奏打击乐器：一只横放的**桶形鼓**，两面蒙皮，两只手各打一头。它的特别之处不是「鼓」，而是**两个鼓头被调成两个不同的音高**——右头（**valanthalai**）定到演出的主音 Sa，声音清亮、有明确音高；左头（thoppi）更大、更低，掌根压上去还能把音往下抹。
@@ -147,7 +147,6 @@ Carnatic 的节奏以 tala（周期）组织：一个循环有固定的拍数与
 :::
 
 ::: en
-
 ## The main line: one drum, two heads, two pitches
 
 The mridangam is the principal percussion instrument of South Indian **Carnatic** music: a **barrel drum** laid horizontally, with a skin on each end and one hand for each. What makes it special is not "drum" but **two heads tuned to two different pitches** — the right head (**valanthalai**) is tuned to the Sa of the performance, clear and pitched; the left (thoppi) is larger and lower, and the heel of the hand can bend it further down.

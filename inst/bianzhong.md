@@ -34,11 +34,12 @@ sources:
   - 「钟体用浑铸法与分铸法铸成，工匠以耳测听音、用锐石打磨钟坯内壁来保证发音精准」依湖北省博物馆资料
   - 「年代约公元前 433 年（战国早期），1978 年出土于湖北随州擂鼓墩一号墓；出土时仍悬挂于钟架上，音律仍准确」依湖北省博物馆资料
   - 「编钟属于八音中的**金**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -148,6 +149,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:pitch]]、[[concept:chromatic]]、[[concept:timbre]]、[[instrument:guqin]]、[[instrument:pipa]]、[[instrument:dizi]]、[[instrument:gong]]、[[instrument:tubular-bells]]、[[instrument:timpani]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 编钟 |
+| 英文名 | Bianzhong |
+| 站内分类 | I10 |
+| 一句话 | 音高被铸进青铜里的成组钟 —— 演奏者手里没有音高，只有"什么时候敲哪一个" |
 :::
 
 ::: en
@@ -257,4 +267,13 @@ Deep in the bass, round in the middle, bright at the top, with a long ring that 
 ## Related entries
 
 See also: [[concept:pitch]], [[concept:chromatic]], [[concept:timbre]], [[instrument:guqin]], [[instrument:pipa]], [[instrument:dizi]], [[instrument:gong]], [[instrument:tubular-bells]], [[instrument:timpani]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 编钟 |
+| English name | Bianzhong |
+| Site category | I10 |
+| In one line | Bronze bells whose pitches are cast into the metal — the player holds no pitch, only the choice of when to strike which bell |
 :::

@@ -30,11 +30,12 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 「文艺复兴鲁特琴常见为 6 组复弦、G 调定弦 G2 C3 F3 A3 D4 G4；第 3 组弦随调性在升 F 与还原 F 之间变化」依通行乐器学与早期音乐演奏惯例
   - 弦数随时代递增（15 世纪 4 组 → 16 世纪 6 组 → 17 世纪 7–10 组 → 18 世纪巴洛克鲁特琴 13 组）依通行乐器史叙述
   - 折角背板由多段窄板逐条拼接、与整块拱形背板的结构差异依通行制琴工艺叙述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -308,7 +309,6 @@ source_level: B
 
 至此西洋弦乐（I1）的核心四件 + 弹拨支系已完成 5 条。剩下的弦乐条目
 （竖琴、维奥尔琴、班卓琴、桑图尔、钦巴龙）在下一批继续。
-
 :::
 
 ::: en

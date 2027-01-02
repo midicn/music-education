@@ -15,11 +15,12 @@ links:
   - "[[glossary:ottava-bassa]]"
 sources:
   - 加线的记谱规则，参 The New Grove Dictionary of Music and Musicians, "Notation"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

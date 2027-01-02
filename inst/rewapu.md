@@ -25,15 +25,15 @@ instances:
 sources:
  - 「热瓦甫多为木制，外形独特，上部是细长的琴身，顶部弯曲，最下方是一个半球形的共鸣箱，有 **5—7 根弦**」依中亚乐器资料
  - 「热瓦甫属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 热瓦甫横在胸前，皮面朝上。拨子碰到的永远是最外面那一条弦，其余四到六条从头到尾不弹。
 
 它们各自按一个固定音高张着，跟着主奏弦一起振动。你拨一个音，听见的是一片。
@@ -71,7 +71,7 @@ source_level: B
  </g>
  <text x="20" y="330" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">音箱呈半球形，用整块桑木挖制，面部蒙皮；琴头向后呈直角弯曲，琴杆与音箱连接处两侧各有一个弯角。</text>
  <text x="20" y="352" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">演奏时琴身横于胸前，共鸣箱置于右胸、皮面朝上；右手拇指与食指持三角形拨片，在琴马上方弹拨。</text>
- <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：弦数（一主奏 ＋ 四至六共鸣）与装饰纹样按文字描述绘制，非实物比例。</text>
+ <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：弦数（一主奏 ＋ 四至六共鸣）与装饰纹样按文字描述绘制，非实物比例。</text>
 </svg>
 ```
 
@@ -107,9 +107,9 @@ source_level: B
  <text x="476" y="234" text-anchor="middle" fill="#E8C547">五条弦，职责相同（不再分主奏 / 共鸣）</text>
  <text x="476" y="256" text-anchor="middle">二十四至二十五铜品 · 十二平均律 · 音域约三个八度</text>
  </g>
- <text x="20" y="300" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 弦列的"位置"差不多，"职责"完全不同 —— 左边有一层专门陪响的弦，右边没有。</text>
+ <text x="20" y="300" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 弦列的"位置"差不多，"职责"完全不同 —— 左边有一层专门陪响的弦，右边没有。</text>
  <text x="20" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">改革还做出了中音与低音热瓦普，凑成一支"热瓦甫声部"。</text>
- <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 图为弦列示意，不按弦径与实际间距。</text>
+ <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 图为弦列示意，不按弦径与实际间距。</text>
 </svg>
 ```
 
@@ -135,14 +135,21 @@ source_level: B
 
 先听两层：拨一下，余音不止一条弦。再听细腻——喀什热瓦甫音量不大，靠的是填得满，不是喊得响。最后听两代的差别：改革型没有那层陪响，换来的是能转调。两种取舍，说不上谁高谁低。
 
-### HS 分类
+## HS 分类
 
 HS 分类：弦鸣（Chordophone）· 弹拨 · 有固定音高 · 八音：丝。
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 热瓦甫 |
+| 英文名 | Rawap |
+| 站内分类 | I8 |
+| 一句话 | 一条弦主奏，几条弦陪响 |
 :::
 
 ::: en
-
 The rawap lies across the chest, skin face up. The plectrum always finds the outermost string; the other four to six are never touched.
 
 Each of them is tuned to a fixed pitch and vibrates along with the melody string. Pluck one note and a whole spread of sound answers.
@@ -176,7 +183,7 @@ Each of them is tuned to a fixed pitch and vibrates along with the melody string
  </g>
  <text x="20" y="330" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Hemispherical box carved from one piece of mulberry, skinned; head bent back at a right angle.</text>
  <text x="20" y="352" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Held across the chest, box at the right breast, skin up; a triangular plectrum plucks above the bridge.</text>
- <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: string count (one plus four to six) and decoration after the text, not to scale.</text>
+ <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: string count (one plus four to six) and decoration after the text, not to scale.</text>
 </svg>
 ```
 
@@ -212,9 +219,9 @@ The body is a hemisphere carved from one block of mulberry, skinned with sheep o
  <text x="476" y="234" text-anchor="middle" fill="#E8C547">Five strings, one job each — no ringers</text>
  <text x="476" y="256" text-anchor="middle">24–25 bronze frets · equal temperament · three octaves</text>
  </g>
- <text x="20" y="300" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ The strings sit in similar places; their jobs do not. The left has a layer that only rings.</text>
+ <text x="20" y="300" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： The strings sit in similar places; their jobs do not. The left has a layer that only rings.</text>
  <text x="20" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Alto and bass rawaps followed, forming a family section.</text>
- <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic of string layout; gauges and spacing not to scale.</text>
+ <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic of string layout; gauges and spacing not to scale.</text>
 </svg>
 ```
 
@@ -240,8 +247,16 @@ The name appears as 热瓦甫, 热瓦普, 拉瓦波, and in the Qing court as �
 
 First two layers: one pluck, more than one string ringing. Then the fineness — the Kashgar rawap is not loud, and wins by filling rather than by volume. Then the difference between the generations: no ringing layer on the reformed type, but it can change key. Two bargains, neither simply better.
 
-### HS class
+## HS class
 
 HS class: Chordophone · plucked · definite pitch · Bayin: silk.
 
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 热瓦甫 |
+| English name | Rawap |
+| Site category | I8 |
+| In one line | One string leads, several strings just ring along |
 :::

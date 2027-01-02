@@ -24,11 +24,12 @@ instances:
 sources:
   - 节奏指音的长短与强弱的组织方式，与节拍（等分标尺）相区别，属乐理通则
   - 节奏在跨文化音乐中的普遍性高于和声，为民族音乐学通行表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用数字内容消费经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -76,8 +77,7 @@ source_level: B
 - [第 29 课 · DAW 入门](../../course/course-l29-daw/)
 - [第 31 课 · 用 AI 辅助](../../course/course-l31-ai/)
 - [第 32 课 · 毕业项目](../../course/course-l32-capstone/)
-
-
+:::
 
 ::: en
 "Free" vs "paid" in music learning is not about quality — it is about **cost structure**. Read three hidden bills and you can answer "should I pay?" yourself.
@@ -126,5 +126,4 @@ For the starting question “Free vs Paid — What You Are Really Buying”, the
 - [Lesson 29 · DAW Introduction](../../course/course-l29-daw/)
 - [Lesson 31 · Working with AI](../../course/course-l31-ai/)
 - [Lesson 32 · Capstone Project](../../course/course-l32-capstone/)
-
-
+:::

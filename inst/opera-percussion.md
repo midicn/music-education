@@ -36,14 +36,15 @@ sources:
  - **对唱腔的「引 · 承 · 托 · 帮」**：「器乐伴奏对唱腔具体起着『引 · 承 · 托 · 帮』的作用：**引**——用引奏把唱腔引带出来；**承**——在唱腔间隙起桥梁作用；**托**——衬托唱腔，使其丰满；**帮**——使演唱情绪发挥得更充分」依戏曲音乐资料
  - **同一点子 · 两种处理**：「同样一个『长锤』，用于**文戏**时节奏舒缓 · 音量轻弱，用于**武戏**时则紧促猛烈」；「『流水』常用于行路，但《空城计》中诸葛亮城楼抚琴时的『流水』则要处理得**飘逸沉稳**，与紧张的剧情形成对比」；「明明是一场节奏紧迫的生死格斗，器乐却**完全停止**，造成舞台上暂时的**静寂**，使观众屏息」（**反衬**手法）；「《霸王别姬》的舞剑场面，仅以弦乐奏〔夜深沉〕的曲牌，并加用**大堂鼓**击节」依戏曲音乐资料与研究资料
  - **司鼓现场**：「演员上场前，**司鼓手执鼓槌，眼睛紧盯台口**，密切关注演员出场；而**大锣 · 小锣 · 铙钹等乐器的演奏者，则紧盯司鼓，等他起『范儿』**」；「一对配合默契的司鼓和主演，**通常是一辈子的搭档**，就像**杭子和为余叔岩司鼓三十多年；白登云为程砚秋司鼓二十年**」；「鼓是众乐器的灵魂，司鼓……是京剧配乐的『**主心骨儿**』」依地方新闻资料
- - ⚠️ **音高**：武场诸器（板鼓 · 大锣 · 铙钹 · 小锣 · 拍板）**均无固定音高**（见站内各条目）—— 它们不奏旋律，只提供**时间与力度**依站内口径与通行资料
+ - 注意： **音高**：武场诸器（板鼓 · 大锣 · 铙钹 · 小锣 · 拍板）**均无固定音高**（见站内各条目）—— 它们不奏旋律，只提供**时间与力度**依站内口径与通行资料
  - **锣鼓经**：「用特定汉字记录各种打击乐器的演奏方法……**通常演奏者必须先学会（先会背诵）锣鼓经，才能了解如何演奏**」（字表与本页所引点子，详见站内[[instrument:xiaoluo|小锣]]页）依辞书资料
  - 「打击乐在戏曲中由『文场』『武场』分工协作实现；各剧种所用的鼓板与击节乐器不完全相同」依通行戏曲资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,7 +53,7 @@ source_level: B
 上一页的青铜钟回答"一件乐器能做到多精"；这一页回答另一半：
 **一堆无固定音高的东西，在一门综合艺术里能担多大的事？**
 
-> ⚠️ **答案写在戏班的俗话里：「一台锣鼓半台戏。」**
+> 注意： **答案写在戏班的俗话里：「一台锣鼓半台戏。」**
 > （源自**闽南俗语**，老戏班里流传。）
 >
 > 央视《戏曲谚诀》把它拆成锣鼓伴奏的四大作用：
@@ -89,7 +90,7 @@ source_level: B
 武场的家当：单皮鼓 · 堂鼓 · 盆鼓 · 檀板 · 广东板 · 大锣 · 小锣 · 钹 · 小镲钹 · 大铙 · 碰钟 · 汤锣……
 但主奏只有四件：鼓板 · 大锣 · 小锣 · 钹 —— 其中鼓板又是领奏。
 
-⚠️ 各剧种的武场编制不同：豫剧的武场叫「硬五手」（鼓板 · 梆子 · 大锣 · 手镲 · 小锣），
+注意： 各剧种的武场编制不同：豫剧的武场叫「硬五手」（鼓板 · 梆子 · 大锣 · 手镲 · 小锣），
 梆子戏自然还要带上[[instrument:bangzi|梆子]] ——
 "武场"是一个岗位表，不是一张固定的乐器清单。
 
@@ -197,7 +198,7 @@ source_level: B
  <text x="442" y="294">门环 · 箭声：小锣</text>
  </g>
  <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">点子不是"配乐"，是岗位说明书：戏走到哪一步，该谁响、响几下，老规矩都写着。</text>
- <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 例子取自京剧与通行资料；同一锣鼓点在不同剧种 · 不同剧目里的处理并不相同。</text>
+ <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 例子取自京剧与通行资料；同一锣鼓点在不同剧种 · 不同剧目里的处理并不相同。</text>
  <text x="20" y="392" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">「套子」之外还有「加花 · 减字」：框架是死的，留白是活的。</text>
 </svg>
 ```
@@ -257,15 +258,15 @@ source_level: B
 
 ## 常见误解
 
-- "打击乐不就是伴奏的'响'吗。" ⚠️ 反了 —— 它是调度层：
+- "打击乐不就是伴奏的'响'吗。" 注意： 反了 —— 它是调度层：
  时间是它、动作是它、上下场与气氛也是它；「某些场次的弦乐可暂歇，但锣鼓则需从头至尾贯穿始终」。
 - "锣鼓经是一份谱子。" 它更像一套口令：「先会背诵，才能了解如何演奏」——
  它要的是能当场下命令，不是能裱起来。
-- "文场武场各管各的。" ⚠️ 一个总指挥统两场：
+- "文场武场各管各的。" 注意： 一个总指挥统两场：
  板鼓「既是乐队的总指挥（包括文场和武场），还是表演（唱 · 做 · 念 · 打）与伴奏的联系者」。
-- "锣鼓是武戏的事。" ⚠️ 文戏照样离不开：《空城计》的「乱锤」、《霸王别姬》的大堂鼓；
+- "锣鼓是武戏的事。" 注意： 文戏照样离不开：《空城计》的「乱锤」、《霸王别姬》的大堂鼓；
  王宝钏上场的那一记「慢长锤」，也是锣鼓在"说话"。
-- "点子定了，敲完就行。" ⚠️ 死按套子只是入门 —— 好的鼓师要加花 · 减字，
+- "点子定了，敲完就行。" 注意： 死按套子只是入门 —— 好的鼓师要加花 · 减字，
  接住演员的一个停顿、一个眼神。「配合 · 尺寸 · 变化」缺一不可。
 
 ## 音色与听辨
@@ -308,7 +309,6 @@ source_level: B
 一排竹管，一管一个音：它凭什么整齐？
 
 [[instrument:paixiao|排箫]]。
-
 :::
 
 ::: en
@@ -317,7 +317,7 @@ source_level: B
 The last page asked how precise one instrument can be; this page asks the other half:
 **how much can a pile of unpitched things carry in a composite art?**
 
-> ⚠️ **The answer is written in an old troupe saying: "One set of gongs and drums is half the play."**
+> 注意： **The answer is written in an old troupe saying: "One set of gongs and drums is half the play."**
 > (From a southern-Fujian proverb, passed down in theatre troupes.)
 >
 > A CCTV series on operatic sayings breaks the work into **four functions**:
@@ -358,7 +358,7 @@ big gong, small gong, cymbals, small cymbals, big nao, peng zhong, soup gong…
 But only four are main players: drum-and-board · big gong · small gong · cymbals —
 and the drum-and-board leads.
 
-⚠️ Line-ups differ by genre: in Yu opera the wuchang is called the "five hard hands"
+注意： Line-ups differ by genre: in Yu opera the wuchang is called the "five hard hands"
 (drum-and-board · bangzi · big gong · hand cymbals · small gong); bangzi genres add their
 [[instrument:bangzi|bangzi]]. "Wuchang" is a table of posts, not a fixed list of instruments.
 
@@ -466,7 +466,7 @@ cells, with one to give orders, three to surround, and a left hand pressing down
  <text x="442" y="294">door ring · arrow: small gong</text>
  </g>
  <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Patterns are not "background music" but post descriptions: who sounds, and how often, is written down.</text>
- <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Examples from Peking opera and standard sources; handling differs by genre and play.</text>
+ <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Examples from Peking opera and standard sources; handling differs by genre and play.</text>
  <text x="20" y="392" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Beyond the "sets": adding flowers or cutting words — a fixed frame, a living silence.</text>
 </svg>
 ```
@@ -531,18 +531,18 @@ Not playing is one of its uses. That is the last discipline of this family.
 
 ## Common misconceptions
 
-- "Percussion is just the 'noise' that accompanies." ⚠️ It is the dispatch layer: time, movement,
+- "Percussion is just the 'noise' that accompanies." 注意： It is the dispatch layer: time, movement,
  entrances and mood are all its; **"in some scenes the strings may rest, but the gongs and drums run from
  first to last."**
 - "Luogu-jing is a score." It is closer to a set of commands: "memorise first, then you can play" —
  built to give orders on the spot, not to be framed on a wall.
-- "The two halves work separately." ⚠️ One commander rules both: the bangu is "**the band's chief
+- "The two halves work separately." 注意： One commander rules both: the bangu is "**the band's chief
  conductor (strings included), and the link between the performance (song, speech, gesture, combat) and its
  accompaniment.**"
-- "Percussion is for fight scenes." ⚠️ Civil scenes need it just as much: the "luan chui" in *The Empty
+- "Percussion is for fight scenes." 注意： Civil scenes need it just as much: the "luan chui" in *The Empty
  City*, the tanggu in Farewell My Concubine; even Wang Baochuan's entrance "man chang chui" —
  it, too, is percussion speaking.
-- "The pattern is fixed; just play it." ⚠️ Playing by the set is only the entrance exam — a good drummer
+- "The pattern is fixed; just play it." 注意： Playing by the set is only the entrance exam — a good drummer
  adds flowers, cuts words, and catches a pause or a glance. Agreement, measure, change: all three.
 
 ## Timbre, and how to hear it

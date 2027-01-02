@@ -19,11 +19,12 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 曲种与曲目核对，未引用
   - 《中国曲艺音乐集成》编辑委员会编，中国曲艺音乐集成（中国 ISBN 中心）— 唱腔与伴奏核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,13 +52,9 @@ source_level: B
 
 常见误解是把天津时调当成天津快板或相声里的唱段。时调是独立的曲艺曲种，有固定的曲牌与曲目；它也不只唱节令小曲，悲调与家庭故事占了大半。与北京单弦相比，它不联缀曲牌，而以单曲反复为主。时调的曲目多为短段，一本戏很少见；听时先分辨靠山调还是鸳鸯调，调不同语气就不同。时调的段子短，往往只写一个场景，人物几句话就立住。它不追求故事的曲折，追求那一点人情味，所以听一首就够，不必等下文。
 
-## 延伸核对
+### 关联条目
 
-《天津时调》音色参照可对照[[instrument:sanxian]]。条目附带的 3 条曲库参照（chinafolk-010293、chinafolk-010020、chinafolk-010096）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[instrument:sanxian]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[instrument:sanxian]]
 :::
 
 ::: en
@@ -84,13 +81,4 @@ Begin with Tianjin Xirong gui, a signature item, hearing how the Kaoshan slow bo
 ## Common misunderstandings
 
 Tianjin shidiao is often taken for Tianjin kuaiban, or for the songs inside xiangsheng. It is an independent storytelling genre with fixed tunes and items; nor is it only seasonal ditties, since laments and family tales fill most of the repertory. Unlike Beijing danxian it does not link qupai but repeats a single tune.
-
-## Verification notes
-
-For Tianjin Shidiao, timbre references include [[instrument:sanxian]]. The 3 catalogue references (chinafolk-010293, chinafolk-010020, chinafolk-010096) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[instrument:sanxian]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

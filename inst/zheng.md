@@ -35,17 +35,18 @@ sources:
   - 「演奏多戴**义甲**（玳瑁 · 尼龙 · 塑料制），以胶带固定于第一指节；也有流派不戴」依通行资料
   - 「按地域风格分五大流派：陕西 · 河南 · 山东 · 浙江 · 客家（另有潮州筝 · 福建筝等）」依通行资料
   - 「筝属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 筝与[[instrument:guqin|古琴]]同为**丝**、同为**弹拨** —— 但它们的分岔只有一处：
 
-> ⚠️ **筝有柱，古琴没有。**
+> 注意： **筝有柱，古琴没有。**
 > | | [[instrument:guqin\|古琴]]（无柱） | **筝**（一弦一柱） |
 > |---|---|---|
 > | 音高怎么来 | 左手按弦，当下决定 | 柱预先定好 |
@@ -271,14 +272,13 @@ source_level: B
 而拉弦那一支还只有[[instrument:erhu|二胡]]一件：
 接下来是板胡与京胡 —— 它们把"共鸣体换掉"这件事做到了极致：
 同样是两根弦，只换一个琴筒，就换出了一整类戏曲的嗓音。
-
 :::
 
 ::: en
 The zheng shares **silk** and **plucking** with the [[instrument:guqin|guqin]] — and the fork between them is a
 single thing:
 
-> ⚠️ **The zheng has bridges; the guqin has none.**
+> 注意： **The zheng has bridges; the guqin has none.**
 > | | [[instrument:guqin\|Guqin]] (no bridges) | **Zheng** (one bridge per string) |
 > |---|---|---|
 > | Where the pitch comes from | left hand stops a string, in the moment | set in advance by the bridge |

@@ -17,11 +17,12 @@ links:
   - "[[glossary:dub]]"
 sources:
   - 斯卡的节奏特征与牙买加谱系，参 The New Grove Dictionary of Music and Musicians, "Ska"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

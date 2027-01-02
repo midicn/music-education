@@ -14,11 +14,12 @@ order: 0
 sources:
   - 入门引导的目录页：按阶段和问题分组，各条目均可在站内继续读
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -90,8 +91,7 @@ source_level: B
 - [第 1 课 · 声音是什么](../course/course-l01-sound/)
 - [第 3 课 · 节奏与拍子](../course/course-l03-rhythm/)
 - [第 6 课 · 读谱练习](../course/course-l06-sightread/)
-
-
+:::
 
 ::: en
 "You want to learn music and have no idea where to start" — this guide is written for exactly that.
@@ -162,5 +162,4 @@ This guide answers where to start; to build reading, listening and production fo
 - [Lesson 1 · What Sound Is](../course/course-l01-sound/)
 - [Lesson 3 · Rhythm and Metre](../course/course-l03-rhythm/)
 - [Lesson 6 · Sight-reading Practice](../course/course-l06-sightread/)
-
-
+:::

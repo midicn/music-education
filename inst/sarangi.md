@@ -23,15 +23,15 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 萨朗吉的形制、三主弦与共鸣弦（tarab）配置、以指甲按弦、无品与宽琴桥，参 Wikipedia "Sarangi" 与 The New Grove Dictionary of Music and Musicians "Sarangi" 条目
   - https://www.oxfordmusiconline.com/grovemusic · 「最接近人声」的通行说法与 khyal / thumri / dadra 伴奏传统，参 Grove "Sarangi" 与 Bor, The Raga Guide 导论；20 世纪被风琴取代伴衬的说法见 Grove 与相关民族音乐学研究，概括为通行叙述
   - 曲库无萨朗吉录音，实例取 C1 的印度旋律、人声与擦弦乐器作参照，逐条在 why 里写明取材角度
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 主线：把「格子」拿掉，让声音像人一样滑
 
 萨朗吉是一件**没有品**的擦弦乐器。左手不用指腹按弦，而是用**指甲**侧面把弦压向琴颈——这样按下去，音高不是「跳到某一个格子」，而是从上一个音**滑**过来的。印度音乐里最重要的装饰 **meend**（滑音）与 gamak（带压力的来回装饰）因此成了它的母语，而不是加在旋律上的装饰。
@@ -141,7 +141,6 @@ source_level: B
 :::
 
 ::: en
-
 ## The main line: take out the grid and let the sound slide like a voice
 
 The sarangi is a **fretless** bowed instrument. The left hand does not stop the string with the pad of a finger but with the **edge of a fingernail** pressed against the neck — so the pitch does not jump to a square but **slides** from the previous note. The two central ornaments of Indian music, **meend** (slide) and gamak (a pressured back-and-forth), are therefore its native grammar rather than decoration added afterwards.

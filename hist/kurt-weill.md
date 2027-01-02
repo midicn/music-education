@@ -22,11 +22,12 @@ instances:
 sources:
   - 魏尔生平、魏玛时期合作与百老汇作品，参 The New Grove Dictionary of Music and Musicians, "Weill, Kurt"
   - 《三分钱歌剧》与百老汇音乐剧的语境，参通行音乐戏剧研究；实例为无乐器标注的改编谱，说明为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -65,9 +66,9 @@ source_level: B
 {"type":"instrument","gm":"Muted Trumpet","synth":"brass","phrase":["C4","C4","Eb4","F4","F4","Eb4","C4"],"label":"A casual tune over chromatic harmony","label_en":"A casual tune over chromatic harmony","hint":"Muted trumpet stands in. The melody hardly moves; the harmony does the work.","hint_en":"Muted trumpet stands in. The melody hardly moves; the harmony does the work."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《库尔特·魏尔》时间坐标落在[[period:modern]]、[[period:contemporary]]；音色参照可对照[[instrument:voice]]。条目附带的 3 条曲库参照（pdmx-000551、pdmx-002219、pdmx-000545）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+[[period:modern]]、[[period:contemporary]]、[[instrument:voice]]
 :::
 
 ::: en
@@ -105,10 +106,4 @@ Mack the Knife became a jazz standard through Louis Armstrong and Bobby Darin, a
 ```audiolab
 {"type":"instrument","gm":"Muted Trumpet","synth":"brass","phrase":["C4","C4","Eb4","F4","F4","Eb4","C4"],"label":"A casual tune over chromatic harmony","label_en":"A casual tune over chromatic harmony","hint":"Muted trumpet stands in. The melody hardly moves; the harmony does the work.","hint_en":"Muted trumpet stands in. The melody hardly moves; the harmony does the work."}
 ```
-
-## Verification notes
-
-For Kurt Weill, its time coordinate is [[period:modern]], [[period:contemporary]]; timbre references include [[instrument:voice]]. The 3 catalogue references (pdmx-000551, pdmx-002219, pdmx-000545) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
 :::

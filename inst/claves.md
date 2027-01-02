@@ -29,11 +29,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「敲击棒属**体鸣**的无音高乐器 —— 两根实心木棒互击，材料本身振动」依 Hornbostel–Sachs 分类
   - https://www.acs.psu.edu/drussell/Demos.html · 「实心（无腔）使振动被材料迅速阻尼，因此音色干短、无余音 —— 与凹腔的响板形成对照」依乐器声学
   - 「在拉丁音乐里，clave 既是这件乐器，也指由它演奏的那个两小节节奏型」依民族音乐学
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -95,9 +96,22 @@ source_level: B
 
 16 到 19 世纪，非洲的木棒节奏随人口进入加勒比，与欧洲音乐混在一起。19 世纪末 20 世纪初，clave 作为节奏型在古巴确立，敲击棒成了它的载体；20 世纪中期它随拉丁爵士进入美国。它的职责不是打拍子，而是标出音乐在循环里的位置，所以必须极其稳定：音量不必大，清楚就够，错一拍，整块织体就散。20 世纪后期它进入爵士、流行与影视配乐，多数录音里只占一轨，摆在混音正中。
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 敲击棒 |
+| 英文名 | Claves |
+| 站内分类 | I4 |
+| 一句话 | 两根实心硬木棒互击，拉丁音乐里的时间线乐器 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
+
 ## Two sticks as a ruler
 
 In a Latin band everything is placed against a two-bar cycle, and that cycle is called clave. The sticks are its physical form: two solid pieces of hardwood, about 20 cm long, struck together for a sound that is dry, short and without a tail. Because it is short it hides nothing, which is why a whole band can use it as a ruler. Ebony or rosewood, the harder the wood the drier the click, and the pair is matched for pitch and weight before it leaves the bench.
@@ -155,4 +169,17 @@ Unpitched, the pair matched in pitch, so there is no range to draw. Dynamics run
 ## Two halves of one word
 
 African stick-rhythm traditions reached the Caribbean between the sixteenth and nineteenth centuries and mixed with European music. The clave as a pattern was established in Cuban music around 1900, with the sticks as its carrier, and Latin jazz took it to the United States in the mid twentieth century. Its duty is not to count beats but to show where the music sits in the cycle, so it must be extremely steady. It does not need to be loud, only clear, and one misplaced stroke collapses the texture. Since the late twentieth century it has also worked in jazz, pop and film scores, usually as a single track in the middle of the mix.
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 敲击棒 |
+| English name | Claves |
+| Site category | I4 |
+| In one line | Two solid hardwood sticks struck together — the timekeeper of Latin music |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

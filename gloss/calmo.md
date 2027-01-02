@@ -17,11 +17,12 @@ links:
   - "[[glossary:tempo]]"
 sources:
   - calmo 的表情含义，参 The New Grove Dictionary of Music and Musicians, "Expression"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -30,6 +31,8 @@ source_level: C
 它可出现在不同速度中。平稳的乐句并不要求每个音等强，也不表示可以忽略作品已有的渐强、重音或速度变化。
 
 深入阅读 → [[glossary:tranquillo]]
+
+在慢板乐章、间奏或尾声里，它提示声音平稳、呼吸均匀；即使有渐强，也应保持线条从容，不让局部起伏打断整体安宁。
 :::
 
 ::: en

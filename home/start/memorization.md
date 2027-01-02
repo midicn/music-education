@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用演奏记忆研究常识整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -87,8 +88,7 @@ source_level: B
 - [第 3 课 · 节奏与拍子](../../course/course-l03-rhythm/)
 - [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
 - [第 20 课 · 听赏方法](../../course/course-l20-listening/)
-
-
+:::
 
 ::: en
 "I knew it cold, then it fell apart on stage." Such accidents share one root: **you had only one memory thread, and it is the most brittle one — muscle memory.**
@@ -148,5 +148,4 @@ For the starting question “Memorising Music — Build More Than One Index”, 
 - [Lesson 3 · Rhythm and Metre](../../course/course-l03-rhythm/)
 - [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
 - [Lesson 20 · Listening Methods](../../course/course-l20-listening/)
-
-
+:::

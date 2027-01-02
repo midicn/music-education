@@ -13,36 +13,28 @@ order: 1025
 sources:
   - 站内术语互证：从头反复、反复记号（2026-12-31 核对）。
   - 规范条目及其所列来源均可在 gloss 站原始页面复核。
-updated: 2026-12-31
+updated: 2027-01-02
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
+content_type: view
+source_level: C
 ---
 
 ::: zh
-## 术语辨析
+| 词条 | 释义 |
+|---|---|
+| [从头反复](../../da-capo/) | D.C.——回到开头再来一遍，常带「到 Fine 为止」 |
+| [反复记号](../../repeat-sign/) | 两条竖线加两点，把中间一段再来一遍 |
 
-本页对照两个已有术语条目：[从头反复](../../da-capo/) 与 [反复记号](../../repeat-sign/)。前者指：D.C.——回到开头再来一遍，常带「到 Fine 为止」；后者指：两条竖线加两点，把中间一段再来一遍。两词在相近语境中常被混用，先把各自的定义边界分开，再谈联系，能避免把相邻概念当成同义词。
-
-## 容易混淆的地方
-
-从头反复的核心落在“D.C.——回到开头再来一遍，常带「到 Fine 为止」”，而反复记号的核心落在“两条竖线加两点，把中间一段再来一遍”。判断一句话该用哪一个词时，先问它描述的是哪一层对象、哪一种听感或哪一种做法：若句子谈的是前者定义中的对象，就不要因为语境相近换成后者；反过来也一样。两者可以同时出现在一段音乐里，但它们的解释任务不同。
-
-## 使用建议
-
-读条目或写听后感时，先分别用一句话复述两者，再回到规范条目核对来源与限定。若你发现两个定义在某个具体作品上发生冲突，先把冲突写下来，再查各自条目列出的资料与适用范围，而不是用其中一个词覆盖另一个词。本页只做站内互证，不替代规范条目。
+判断用「从头反复」还是「反复记号」：句子描述“D.C.——回到开头再来一遍，常带「到 Fine 为止」”时用前者，描述“两条竖线加两点，把中间一段再来一遍”时用后者。同一段音乐可以先后出现两者，但每次使用都要指向各自修饰的对象。完整定义与来源见词条页。
 :::
 
 ::: en
-## Distinction
+| Term | Definition |
+|---|---|
+| [Da Capo](../../da-capo/) | D.C. — go back to the beginning, often "until Fine |
+| [Repeat Sign](../../repeat-sign/) | Two barlines with dots — play the enclosed passage again |
 
-This page compares two existing glossary entries: [从头反复](../../da-capo/) and [反复记号](../../repeat-sign/). The first means: D.C. — go back to the beginning, often "until Fine. The second means: Two barlines with dots — play the enclosed passage again. Use the two definitions to separate their boundaries before relating them.
-
-## Common confusion
-
-Read each canonical entry in full, write one sentence for each term, then return to the cited sources and scope. This page is an internal cross-reference, not a replacement for the canonical entries.
-
-## Using this contrast
-
-When checking a sentence, first decide which layer of object, listening impression or practice it describes; then verify the claim against the canonical entry and its cited sources instead of treating the two terms as interchangeable.
+Choose “Da Capo” when the sentence describes “D.C. — go back to the beginning, often "until Fine”; choose “Repeat Sign” when it describes “Two barlines with dots — play the enclosed passage again”. Both can appear in one passage, but each word must point to the object it actually qualifies. Full definitions and sources are on the entry pages.
 :::

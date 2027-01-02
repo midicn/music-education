@@ -29,15 +29,15 @@ sources:
  - **演奏技法与音色**：「演奏方法有**单竹类 · 齐竹类 · 轮竹类 · 颤竹类 · 滑抹类 · 揉弦类 · 拨弦类 · 抓弦类 · 点弦类及装饰音类**」；「通过各种**顺打 · 慢打 · 齐打 · 密打 · 分打 · 连打 · 夹打**，**衬音 · 坐音 · 顿音 · 花音 · 装饰音**，轮竹 · 浪竹 · 颤竹 · 滑颤等技巧的运用，形成丰富多样的花点 · 线条」；「音色**清脆悠扬**，讲究织体『横线性』的旋律润饰加花」依乐器资料
  - **曲目**：《翠湖春晓》《三六》《倒垂帘》《大浪淘沙》《木兰辞》《旱天雷》《彝族舞曲》等依乐器资料
  - 「扬琴在八音中属**丝**（击弦弦鸣）」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 两根竹签似的琴竹夹在指间，落下去是硬的，抬起来弦还在响。扬琴的声音是打出来的，却拖着一条尾巴。
 
 | 项 | 内容 |
@@ -84,7 +84,7 @@ source_level: B
  <text x="20" y="300" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">条码「峰部用以支弦，谷部有另一码上的琴弦通过」——两排码交错，把面板排成一张音位表。</text>
  <text x="20" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">左为高音码、右为低音码；传统规格：双八型 f¹–c² · 双十型 d¹–d³ · 双十二型 c–e³。</text>
  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64"> 早期形制还有一记妙招：「在弦的 2/3 处支有条马，使每条弦发出五度关系的两个音」——一弦两音。</text>
- <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：码形 · 弦数与比例未按实物。</text>
+ <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：码形 · 弦数与比例未按实物。</text>
 </svg>
 ```
 
@@ -126,7 +126,7 @@ source_level: B
  <text x="570" y="170" text-anchor="middle">401 · 501 型改革</text>
  <text x="570" y="148" text-anchor="middle">可自由转调</text>
  </g>
- <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 「起源扬州」之说与「域外传入」之说并存；来源明写：当下多数学者持"传入"说。</text>
+ <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 「起源扬州」之说与「域外传入」之说并存；来源明写：当下多数学者持"传入"说。</text>
  <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">两次改动的记录者都留下了文献：清乾隆年间的官修地志（改工具）· 丘鹤寿《琴学新编》（改名字）。</text>
  <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">「洋」字辈：洋片 · 洋火 · 洋琴 —— 一个字标记着"外来"，扬琴后来把它换掉了。</text>
 </svg>
@@ -155,10 +155,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:timbre]]、[[instrument:liuqin]]、[[instrument:yueqin]]、[[instrument:pipa]]、[[instrument:bianzhong]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 扬琴 |
+| 英文名 | Yangqin (hammered dulcimer) |
+| 站内分类 | I8 |
+| 一句话 | 改两次才算中国人：先改工具，再改名字 |
 :::
 
 ::: en
-
 Two bamboo hammers are held like chopsticks. The stroke is hard; the string keeps ringing after the hand lifts. The yangqin is struck, yet it trails a tail.
 
 | Item | Value |
@@ -205,7 +213,7 @@ Struck with bamboo, the sound is a point first and a line second. That is the pa
  <text x="20" y="300" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Peaks carry strings; valleys let the other bridge's pass — two rows into a pitch map.</text>
  <text x="20" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Treble left, bass right; types: double-eight, double-ten, double-twelve.</text>
  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64"> Early forms had a trick: a bridge at two-thirds of the string gave each string two notes a fifth apart.</text>
- <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: bridge shape, string count and proportions not to scale.</text>
+ <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: bridge shape, string count and proportions not to scale.</text>
 </svg>
 ```
 
@@ -247,7 +255,7 @@ The second change was the name. Qiu Heshou, in a handbook of qin studies, replac
  <text x="570" y="170" text-anchor="middle">401 and 501 reforms</text>
  <text x="570" y="148" text-anchor="middle">free modulation</text>
  </g>
- <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ A "Yangzhou origin" account coexists with the imported one.</text>
+ <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： A "Yangzhou origin" account coexists with the imported one.</text>
  <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Both edits left documents: the 1744 gazetteer (tool) and Qiu Heshou's Qinxue Xinbian (name).</text>
  <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The 洋 family: peep-show slides, matches, foreign zithers — a prefix marking "imported," later swapped out.</text>
 </svg>
@@ -276,4 +284,13 @@ Listen to a Shandong qinshu passage and catch the half-beat where the singer bre
 ## Related entries
 
 See also: [[concept:timbre]], [[instrument:liuqin]], [[instrument:yueqin]], [[instrument:pipa]], [[instrument:bianzhong]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 扬琴 |
+| English name | Yangqin (hammered dulcimer) |
+| Site category | I8 |
+| In one line | Two edits to become Chinese — first the hammer, then the name |
 :::

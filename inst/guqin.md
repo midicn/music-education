@@ -33,18 +33,19 @@ sources:
   - https://www.acs.psu.edu/drussell/Demos.html · 「徽位即弦的等分点（七徽为 1/2、五徽为 1/3、四徽为 1/4 …），轻触等分点即得泛音」依声学通识与古琴徽位定义
   - 「初为五弦，汉代定制为七弦；减字谱为中唐曹柔所创，只记指法弦徽、不记节奏」依乐器史
   - 「古琴属于八音中的**丝**（以蚕丝为弦）；二十世纪中期起多用钢丝尼龙弦」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 古琴是**中国文人音乐的核心**，也是理解「八音」这套分类体系的入口。
 它把两件很不一样的事同时摆在一张琴上：
 
-> ⚠️ **第一件：两套分类体系在这里相遇。**
+> 注意： **第一件：两套分类体系在这里相遇。**
 > 前面八十多条用的是 Hornbostel–Sachs 五分法，判据是「**什么在振动**」。
 > 而中国有另一套更早的体系 —— **八音**（金 · 石 · 土 · 革 · 丝 · 木 · 匏 · 竹），
 > 判据是「用什么材料做」。
@@ -263,14 +264,13 @@ source_level: B
 最后到[[instrument:bianzhong|编钟]]（金）。
 它要回答的是最核心的问题：
 把同一批乐器用"材料"分和用"什么在振动"分，会得到两张多么不同的地图？
-
 :::
 
 ::: en
 The guqin is **the heart of Chinese literati music** and the natural entry point to the **bayin** system of
 classification. It puts two very different things on one instrument:
 
-> ⚠️ **First: two systems of classification meet here.**
+> 注意： **First: two systems of classification meet here.**
 > The previous eighty-odd entries used the Hornbostel–Sachs scheme, whose test is "**what vibrates**". China had
 > an earlier system — the bayin (metal, stone, earth, hide, silk, wood, gourd, bamboo) — whose test is
 > "what material it is made of".

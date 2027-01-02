@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用器乐教学经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -87,8 +88,7 @@ source_level: B
 - [第 1 课 · 声音是什么](../../course/course-l01-sound/)
 - [第 3 课 · 节奏与拍子](../../course/course-l03-rhythm/)
 - [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
-
-
+:::
 
 ::: en
 "Practise slowly" — almost every player has heard it. Few are told **why**, so it degrades into a slogan: slow practice as detention, fast playing as the real skill.
@@ -148,5 +148,4 @@ For the starting question “Why Practise Slowly?”, the lessons below build th
 - [Lesson 1 · What Sound Is](../../course/course-l01-sound/)
 - [Lesson 3 · Rhythm and Metre](../../course/course-l03-rhythm/)
 - [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
-
-
+:::

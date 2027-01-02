@@ -24,17 +24,17 @@ instances:
  - chinafolk-000243 | 《十二月探妹》 —— 「月」：牛腿琴「**或自拉自唱，或男拉女唱**」，「是**牛腿琴歌 · 侗族大歌和叙事歌**离不开的伴奏乐器」（**C3 · 仅限学习研究**）
 sources:
  - **一根可以推拉旋转的音柱 —— 整部图鉴里唯一"能调音量"的拉弦乐器** —— 「演奏时常在音孔中**插入一根直径稍细的圆木钉作为音柱**， **通过推进、拉出或旋转木钉，可以调节琴的音量和音色**」； **面板中部右侧（或左侧）开有一个圆形出音孔，可插入音柱** —— **其他条目前十二件拉弦乐器里，没有一件能这样"边奏边调"**：二胡的音量靠弓压，萨它尔靠共鸣弦， AI 捷克的蟒皮膜是固定的，而牛腿琴**把音量做成了手边的一个可调件**。 这也是它"能与人声密切结合"的技术前提
- - ⚠️ **清单曾把牛腿琴注为"西安鼓乐"**，⚠️ **与来源不符** —— 主流资料均指其为**侗族**拉弦乐器，流行于**贵州 · 广西 · 湖南**侗族聚居区 → **本页按侗族乐器写**；「西安鼓乐」一项待查实
+ - 注意： **清单曾把牛腿琴注为"西安鼓乐"**，注意： **与来源不符** —— 主流资料均指其为**侗族**拉弦乐器，流行于**贵州 · 广西 · 湖南**侗族聚居区 → **本页按侗族乐器写**；「西安鼓乐」一项待查实
  - 「牛腿琴属八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 音孔里插着一根木钉
 
 侗族牛腿琴的音孔里插着一根圆木钉。推进去，拉出来，或者转个方向，音量和音色就变了，演奏时随时可调。
@@ -63,7 +63,7 @@ source_level: B
 
 改革逐项对着困难来。音量小，就扩大共鸣箱。音柱要有地方待，就在弦马一侧开音孔。原本没有指板，就加一条。为了音量和稳定，换丝弦钢丝弦与马尾弓。尾部加弯形金属架，可以把琴挟在腋下，减轻左手的负担。原因很实在：年轻人外出打工，传承断了生境。
 
-### HS 分类
+## HS 分类
 
 | 项 | 内容 |
 |---|---|
@@ -106,7 +106,7 @@ source_level: B
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="330" fill="#97C459"> Three motions change volume and tone — nothing else here adjusts while playing</text>
- <text x="20" y="352">⚠️ Schematic: section drawn from the text, not to scale; post depth is indicative.</text>
+ <text x="20" y="352">注意： Schematic: section drawn from the text, not to scale; post depth is indicative.</text>
  </g>
 </svg>
 ```
@@ -119,8 +119,21 @@ source_level: B
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G4","D5","G4","B4","A4","G4","D4"],"label":"A couple of phrases inside one octave (a violin stands in)","label_en":"A couple of phrases inside one octave (a violin stands in)","hint":"通用音色表里没有牛腿琴 —— 这里借小提琴近似：立姿与持琴法都像小提琴。真实牛腿琴的三样特征这条单声部试听件里听不出来：一是棕丝弓毛擦棕绳弦带来的那点「略带嘶声」；二是音柱推进 / 拉出 / 旋转带来的音量变化；三是那种「能贴住人声」的细小与柔软。","hint_en":"General MIDI has no niutuiqin, so a violin stands in: the standing posture and the way it is held both recall the violin. Three things are absent here: the slight hoarseness of palm fibre on palm rope; the volume changes from pushing, pulling or turning the post; and the smallness of tone that keeps it close to the singing voice."}
 ```
 
-::: en
+## 条目速览
 
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 牛腿琴 |
+| 英文名 | Niutuiqin |
+| 站内分类 | I9 |
+| 一句话 | 一根音柱插在音孔里 —— 边走边奏，边拉边唱 |
+
+## 相关条目
+
+进一步对照：[[instrument:erhu|二胡]]、[[instrument:pipa|琵琶]]、[[concept:register|音区]]。
+:::
+
+::: en
 ## A wooden post in the sound hole
 
 A round wooden post sits in the sound hole of the Dong niutuiqin. Push it, pull it or turn it, and volume and colour change while you play. Bowed strings usually take volume from bow pressure or a fixed membrane; this one makes it a part in the hand.
@@ -139,7 +152,7 @@ Seated, the box is clamped between the knees, bow outside the strings. Standing,
 
 The reforms answer specific problems: a bigger box for volume, a hole beside the bridge for the post, a fingerboard where there was none, steel strings and a horsehair bow, and a bracket at the tail so the body clamps under the arm and frees the left hand.
 
-### HS class
+## HS class
 
 | Item | Content |
 |---|---|
@@ -183,7 +196,7 @@ The reforms answer specific problems: a bigger box for volume, a hole beside the
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="330" fill="#97C459"> Three motions change volume and tone — nothing else here adjusts while playing</text>
- <text x="20" y="352">⚠️ Schematic: section drawn from the text, not to scale; post depth is indicative.</text>
+ <text x="20" y="352">注意： Schematic: section drawn from the text, not to scale; post depth is indicative.</text>
  </g>
 </svg>
 ```
@@ -195,4 +208,17 @@ The reforms answer specific problems: a bigger box for volume, a hole beside the
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G4","D5","G4","B4","A4","G4","D4"],"label":"A couple of phrases inside one octave (a violin stands in)","label_en":"A couple of phrases inside one octave (a violin stands in)","hint":"通用音色表里没有牛腿琴 —— 这里借小提琴近似：立姿与持琴法都像小提琴。真实牛腿琴的三样特征这条单声部试听件里听不出来：一是棕丝弓毛擦棕绳弦带来的那点「略带嘶声」；二是音柱推进 / 拉出 / 旋转带来的音量变化；三是那种「能贴住人声」的细小与柔软。","hint_en":"General MIDI has no niutuiqin, so a violin stands in: the standing posture and the way it is held both recall the violin. Three things are absent here: the slight hoarseness of palm fibre on palm rope; the volume changes from pushing, pulling or turning the post; and the smallness of tone that keeps it close to the singing voice."}
 ```
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 牛腿琴 |
+| English name | Niutuiqin |
+| Site category | I9 |
+| In one line | A sound post you can push and pull — and you play it while walking |
+
+## Related entries
+
+进一步对照：[[instrument:erhu|二胡]]、[[instrument:pipa|琵琶]]、[[concept:register|音区]]。
 :::

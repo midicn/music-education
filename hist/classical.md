@@ -26,11 +26,12 @@ sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Classical".
   - Philip G. Downs, Classical Music.
   - Richard Taruskin, The Oxford History of Western Music, vol. 2.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

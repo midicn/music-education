@@ -20,11 +20,12 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,25 +53,9 @@ source_level: B
 {"type":"instrument","gm":"Orchestral Harp","synth":"plucked","phrase":["D3","A3","D4","E4","G4","A4","D5"],"label":"箜篌的竖弦与琶音（竖琴近似）","label_en":"Konghou vertical strings, harp approximation","hint":"现代箜篌双排弦、可转调，音色近竖琴；古代竖箜篌是角形音箱，弦数少得多","hint_en":"The modern konghou has double courses and can modulate, close to a harp; the ancient vertical harp had an angular body and far fewer strings"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《箜篌传统》延伸对照围绕[[glossary:yanyue]]展开；音色参照可对照[[instrument:konghou]]。条目附带的 3 条曲库参照（essen-000425、essen-000345、essen-000167）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《箜篌传统》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：箜篌从西域入华，隋唐燕乐里盛行，失传后在现代被重新造出。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-乐器层面先看[[instrument:konghou|箜篌]]：一个名字，三件乐器 —— 与它"不带实物"的传播。放回《箜篌传统》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-[[glossary:yanyue|燕乐]]给出了一条听辨线索——隋唐宫廷宴飨乐部与曲调的总称。把它当作尺子量《箜篌传统》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-回看《箜篌传统》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
+[[instrument:konghou]]、[[glossary:yanyue]]
 :::
 
 ::: en
@@ -97,24 +82,4 @@ The konghou is often called simply the Chinese harp, or assumed to have been pla
 ```audiolab
 {"type":"instrument","gm":"Orchestral Harp","synth":"plucked","phrase":["D3","A3","D4","E4","G4","A4","D5"],"label":"Konghou vertical strings, harp approximation","label_en":"Konghou vertical strings, harp approximation","hint":"The modern konghou has double courses and can modulate, close to a harp; the ancient vertical harp had an angular body and far fewer strings","hint_en":"The modern konghou has double courses and can modulate, close to a harp; the ancient vertical harp had an angular body and far fewer strings"}
 ```
-
-## Verification notes
-
-For The Konghou Tradition, further reading centres on [[glossary:yanyue]]; timbre references include [[instrument:konghou]]. The 3 catalogue references (essen-000425, essen-000345, essen-000167) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-After reading the overview of The Konghou Tradition, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
-
-One sentence fixes the subject: The konghou came from Central Asia, flourished in Sui-Tang court music, vanished, and was rebuilt in the twentieth century. Every reference below serves that sentence rather than opening a different topic.
-
-At the level of instruments, start with [[instrument:konghou|Konghou]]: One name, three instruments — and a craft that travelled without objects. Placed inside the forces of The Konghou Tradition, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-[[glossary:yanyue|Yanyue (Banquet Music)]] gives a listening cue: Banquet music of the Sui and Tang courts, and the modal legacy it left behind. Use it as a ruler on The Konghou Tradition: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-Returning to The Konghou Tradition, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

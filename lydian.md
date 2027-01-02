@@ -24,11 +24,12 @@ sources:
   - "https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/"
   - 利底亚调式 = 大调音阶升第 4 级；亦等于大调音阶自第 4 级起的排列，属乐理通则
   - 主音上方为增四度、因而缺乏下属方向的稳定支撑，为通行理论表述
-updated: 2026-11-02
+updated: 2027-01-02
 reviewed_on: 2026-11-02
 next_review: 2027-05-01
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -106,7 +107,6 @@ source_level: B
 ## 相关条目与对照
 
 [[concept:scale|音阶]]；[[concept:dorian|多里亚调式]]；[[concept:minor-scale|自然小调]]。
-
 :::
 
 ::: en
@@ -186,5 +186,4 @@ Hear Lydian, then major. The only difference is the height of the fourth — one
 ## Related entries and comparisons
 
 [[concept:scale|音阶]]；[[concept:dorian|多里亚调式]]；[[concept:minor-scale|自然小调]]。
-
 :::

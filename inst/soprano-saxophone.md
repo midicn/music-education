@@ -29,12 +29,13 @@ sources:
   - 「高音萨克斯为降 B 调移调乐器，记谱比实音高大二度」依通行配器资料
   - 「音域记谱 B♭3–F♯6（实音 A♭3–E6）」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「高音萨克斯的记谱偏移与降 B 调单簧管完全相同，但管形不同（圆锥 vs 圆柱）」依通行配器与声学资料
-  - ⚠️ 库内没有标题可确认为高音萨克斯的曲目 —— 本条给出的是**同族其他支**的曲目作音色对照，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内没有标题可确认为高音萨克斯的曲目 —— 本条给出的是**同族其他支**的曲目作音色对照，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,7 +52,7 @@ source_level: B
 | **所属族** | 西洋 · 木管（萨克斯族 · 高音支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，高音萨克斯不在其中 |
 
-> ⚠️ 一个概念上的要点：高音萨克斯与[[instrument:clarinet|单簧管]]的**调性相同（都是降 B）、
+> 注意： 一个概念上的要点：高音萨克斯与[[instrument:clarinet|单簧管]]的**调性相同（都是降 B）、
 > 记谱偏移也相同（都是高大二度），但音响完全不同**。
 > 差别全部来自管形：圆锥管（萨克斯）能激起全部泛音、超吹得八度、音区平滑；
 > 圆柱管（单簧管）只有奇次泛音、超吹得十二度、音区分裂。
@@ -145,7 +146,7 @@ source_level: B
 ## 音域
 
 ```range
-{"range":"A♭3–E6","written":"B♭3–F♯6","common":"A♭3–C6","caption":"高音萨克斯的记谱音域与实音音域","caption_en":"The soprano saxophone: notated range above, sounding range below","note":"⚠️ 高音萨克斯是降 B 调移调乐器 —— 记谱比实音高大二度。谱面写 B♭3–F♯6，实际出声 A♭3–E6。注意这个记谱偏移与降 B 调单簧管完全相同。"}
+{"range":"A♭3–E6","written":"B♭3–F♯6","common":"A♭3–C6","caption":"高音萨克斯的记谱音域与实音音域","caption_en":"The soprano saxophone: notated range above, sounding range below","note":"注意： 高音萨克斯是降 B 调移调乐器 —— 记谱比实音高大二度。谱面写 B♭3–F♯6，实际出声 A♭3–E6。注意这个记谱偏移与降 B 调单簧管完全相同。"}
 ```
 
 - 实音 A♭3–E6，比中音萨克斯高一个纯四度左右。
@@ -168,7 +169,7 @@ source_level: B
 {"type":"instrument","gm":"Soprano Sax","synth":"reed","phrase":["A♭3","C4","E♭4","A♭4","C5","E♭5"],"label":"高音萨克斯的常用区：A♭3 到 E♭5","label_en":"The soprano saxophone's working register — A♭3 up to E♭5","hint":"注意比中音萨克斯更紧、更窄的音色，以及音准对气息的敏感","hint_en":"Hear how much tighter and narrower it is than an alto — and how sensitive the pitch is to air."}
 ```
 
-> ⚠️ 关于试听：通用音色表（General MIDI）里有高音萨克斯（Soprano Sax），
+> 注意： 关于试听：通用音色表（General MIDI）里有高音萨克斯（Soprano Sax），
 > 所以上面播放的是它的音色 —— 但采样有限，实际现场的音色比它更"窄"也更灵活。
 
 ## 演奏技法
@@ -234,7 +235,6 @@ source_level: B
 想把"驱动 × 管形"这张表用满，最值得对照的是 [[instrument:clarinet|单簧管]]
 （同驱动、异管形）与 [[instrument:oboe|双簧管]]（异驱动、同管形）——
 四条放在一起，木管分类的两个维度就完全闭合了。
-
 :::
 
 ::: en
@@ -253,7 +253,7 @@ classification.
 | **Family** | Western · Woodwinds (saxophone family, soprano branch) |
 | **Bayin** | Not applicable — a Chinese system; the soprano saxophone is outside it |
 
-> ⚠️ **One conceptual point**: the soprano saxophone and the [[instrument:clarinet|clarinet]] share a
+> 注意： **One conceptual point**: the soprano saxophone and the [[instrument:clarinet|clarinet]] share a
 > **key (both in B♭) and a transposition (both written a major second above)**, yet they sound nothing
 > alike. The whole difference comes from the bore: a cone (saxophone) sustains all harmonics, overblows
 > an octave and blends registers; a cylinder (clarinet) sustains only odd harmonics, overblows a twelfth and
@@ -348,7 +348,7 @@ Two points:
 ## Range
 
 ```range
-{"range":"A♭3–E6","written":"B♭3–F♯6","common":"A♭3–C6","caption":"高音萨克斯的记谱音域与实音音域","caption_en":"The soprano saxophone: notated range above, sounding range below","note":"⚠️ 高音萨克斯是降 B 调移调乐器 —— 记谱比实音高大二度。谱面写 B♭3–F♯6，实际出声 A♭3–E6。注意这个记谱偏移与降 B 调单簧管完全相同。"}
+{"range":"A♭3–E6","written":"B♭3–F♯6","common":"A♭3–C6","caption":"高音萨克斯的记谱音域与实音音域","caption_en":"The soprano saxophone: notated range above, sounding range below","note":"注意： 高音萨克斯是降 B 调移调乐器 —— 记谱比实音高大二度。谱面写 B♭3–F♯6，实际出声 A♭3–E6。注意这个记谱偏移与降 B 调单簧管完全相同。"}
 ```
 
 - Sounding A♭3–E6, roughly a perfect fourth above an alto saxophone.
@@ -372,7 +372,7 @@ Four cues:
 {"type":"instrument","gm":"Soprano Sax","synth":"reed","phrase":["A♭3","C4","E♭4","A♭4","C5","E♭5"],"label":"高音萨克斯的常用区：A♭3 到 E♭5","label_en":"The soprano saxophone's working register — A♭3 up to E♭5","hint":"注意比中音萨克斯更紧、更窄的音色，以及音准对气息的敏感","hint_en":"Hear how much tighter and narrower it is than an alto — and how sensitive the pitch is to air."}
 ```
 
-> ⚠️ On the audio: the General MIDI set does include a Soprano Sax, so the sound above is genuinely
+> 注意： On the audio: the General MIDI set does include a Soprano Sax, so the sound above is genuinely
 > that instrument — though the sample is limited, and a live one is narrower and more flexible still.
 
 ## Playing techniques

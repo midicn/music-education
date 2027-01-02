@@ -29,12 +29,13 @@ sources:
   - https://www.acs.psu.edu/drussell/Demos.html · 「闭管只产生奇次泛音，因此音色偏暗、带气流声」依管乐器声学（与单簧管同属奇次泛音体系）
   - 「排箫音域约 G3–G6（视管数与形制而定）」依通行乐器资料
   - 「同类乐器在世界多地独立出现：古希腊的潘笛、罗马尼亚的 nai、中国的排箫、安第斯山的 siku 与 zampoña 等」依乐器史与民族音乐学
-  - ⚠️ 库内没有标题可确认为排箫的曲目 —— 本条给出的是**同为无簧边棱音**的竖笛曲目作音色参照，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内没有标题可确认为排箫的曲目 —— 本条给出的是**同为无簧边棱音**的竖笛曲目作音色参照，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,7 +52,7 @@ source_level: B
 | **所属族** | 西洋 · 木管（哨嘴族 · 多管支系）· 同时是世界乐器 |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系；中国的**排箫属竹**，见中国乐器部分 |
 
-> ⚠️ **一个概念上的要点**：闭管只产生奇次泛音（1、3、5…）。
+> 注意： **一个概念上的要点**：闭管只产生奇次泛音（1、3、5…）。
 > 这一条把排箫与[[instrument:clarinet|单簧管]]归到同一个声学家族 —— 两者的音色都因此偏暗、带"空"，
 > 而[[instrument:flute|长笛]]、[[instrument:recorder|竖笛]]这类开管则泛音齐全、音色更亮。
 > **同一件乐器的音色"亮还是暗"，在木管里很多时候先由"开管还是闭管"决定，
@@ -278,7 +279,6 @@ source_level: B
 
 接下来木管组要正式交棒 —— 下一组是铜管，
 那是一个全新的驱动原理：靠嘴唇振动，而不是靠气流切边或簧片开合。
-
 :::
 
 ::: en
@@ -297,7 +297,7 @@ consequence.
 | **Family** | Western · Woodwinds (duct family, multi-tube branch) · also a world instrument |
 | **Bayin** | Not applicable — a Chinese system; the Chinese **paixiao is a bamboo (竹) instrument**, covered with Chinese instruments |
 
-> ⚠️ **One conceptual point**: **a closed tube produces only odd harmonics** (1, 3, 5…). That places the pan
+> 注意： **One conceptual point**: **a closed tube produces only odd harmonics** (1, 3, 5…). That places the pan
 > flute in the same acoustic family as the [[instrument:clarinet|clarinet]]: both sound dark and hollow,
 > while open tubes such as the [[instrument:flute|flute]] and [[instrument:recorder|recorder]] carry all
 > the harmonics and sound brighter. **In woodwinds, whether a tone is bright or dark is often settled first

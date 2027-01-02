@@ -23,11 +23,12 @@ instances:
 sources:
   - 吉本斯生平、皇家礼拜堂与西敏寺职位，参 The New Grove Dictionary of Music and Musicians 的 Gibbons 条
   - 英国牧歌集 1612 年印本与维吉纳琴曲手稿，参通行都铎与早期斯图亚特音乐研究；实例说明为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -58,13 +59,9 @@ source_level: B
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["A4","G4","F4","E4","D4","E4","F4","A4"],"label":"牧歌的收束，声部一层层退走","label_en":"A madrigal ending, voices leaving one by one","hint":"借 Choir Aahs 单线示意。真实牧歌的结尾是几条线先后停下，只剩一条；这里只给出剩下的那条。","hint_en":"A single Choir Aahs line stands in. In the real madrigal several lines stop in turn until one is left; what you hear here is that last line."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《奥兰多·吉本斯》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:madrigal]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（mutopia-000815、pdmx-001000、cyberhymnal-008567、giantmidi-008652）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:renaissance]]、[[glossary:madrigal]]、[[instrument:organ]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:renaissance]]、[[glossary:madrigal]]、[[instrument:organ]]
 :::
 
 ::: en
@@ -94,13 +91,4 @@ After Gibbons, English church music and domestic vocal music kept his way of sha
 ```audiolab
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["A4", "G4", "F4", "E4", "D4", "E4", "F4", "A4"], "label": "A madrigal ending, voices leaving one by one", "label_en": "A madrigal ending, voices leaving one by one", "hint": "借 Choir Aahs 单线示意。真实牧歌的结尾是几条线先后停下，只剩一条；这里只给出剩下的那条。", "hint_en": "A single Choir Aahs line stands in. In the real madrigal several lines stop in turn until one is left; what you hear here is that last line."}
 ```
-
-## Verification notes
-
-For Orlando Gibbons, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:madrigal]]; timbre references include [[instrument:organ]]. The 4 catalogue references (mutopia-000815, pdmx-001000, cyberhymnal-008567, giantmidi-008652) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:renaissance]], [[glossary:madrigal]], [[instrument:organ]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

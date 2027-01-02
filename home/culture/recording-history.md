@@ -21,11 +21,12 @@ instances:
 sources:
   - 录音技术演变的通识性梳理；不涉及具体年份、设备型号与厂商史料
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -177,4 +178,3 @@ Below uses the same synthetic timbre as other audiolabs. **If one source tells y
 - Live versus studio: [live versus studio](../live-vs-studio/).
 - Why the old medium came back: [the vinyl revival](../vinyl-revival/).
 :::
-

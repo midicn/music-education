@@ -25,11 +25,12 @@ sources:
   - 和声节奏指和弦更换的时间间隔，与旋律节奏相互独立，属和声学与曲式通则
   - 和声节奏的加快与放缓是常见的结构手段（推向高潮 / 收束），为通行表述
   - Kostka, Tonal Harmony — 声部进行与和声功能相关章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -16,11 +16,12 @@ links:
   - "[[glossary:adagio]]"
 sources:
   - mesto 的含义与用法，参 The New Grove Dictionary of Music and Musicians, "Mesto"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -28,6 +29,8 @@ source_level: C
 
 注意不要与 maestoso（庄严、宏伟地）混淆。它不规定必须慢奏、弱奏或在每个句尾叹息；具体速度、力度和表情要结合上下文。
 深入阅读 → [[glossary:doloroso]]
+
+在慢板、艺术歌曲与室内乐中，它常与柔和音色和下行旋律相配；演奏者应让忧伤来自句法与和声，而不是机械地放慢每一个音。
 :::
 
 ::: en

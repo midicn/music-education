@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用网络资源鉴别经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -79,8 +80,7 @@ source_level: B
 - [第 18 课 · 二十世纪至今](../../course/course-l18-modern/)
 - [第 20 课 · 听赏方法](../../course/course-l20-listening/)
 - [第 31 课 · 用 AI 辅助](../../course/course-l31-ai/)
-
-
+:::
 
 ::: en
 Online music resources reach choice paralysis: video tutorials, score libraries, Q&A communities, open courses, datasets. **The problem was never scarcity — it is judging, in thirty seconds, whether a resource deserves your investment.**
@@ -132,5 +132,4 @@ For the starting question “Choosing Online Music Resources”, the lessons bel
 - [Lesson 18 · Twentieth Century to Now](../../course/course-l18-modern/)
 - [Lesson 20 · Listening Methods](../../course/course-l20-listening/)
 - [Lesson 31 · Working with AI](../../course/course-l31-ai/)
-
-
+:::

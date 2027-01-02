@@ -17,11 +17,12 @@ links:
   - "[[glossary:tempo]]"
 sources:
   - doloroso 的表情含义，参 The New Grove Dictionary of Music and Musicians, "Expression"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -30,6 +31,8 @@ source_level: C
 这是表情说明，不是限定音域、速度或揉弦幅度的技术命令。可观察乐句中紧张与缓解的位置，再决定重音和音色，不必替每个音附加同一种‘痛苦’效果。
 
 深入阅读 → [[glossary:mesto]]
+
+它多见于慢板、哀歌或歌剧独白，常与级进下行、叹息式乐句或暗淡和声结合；演奏要保留这种语境的克制，而非只靠音量表现悲伤。
 :::
 
 ::: en

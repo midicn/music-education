@@ -30,11 +30,12 @@ sources:
   - T-Pain 与 808s —— 「2003 年，佛罗里达音乐人 Faheem Rasheed Najm（T-Pain）在一首 Jennifer Lopez remix 里听到 Auto-Tune，决定他需要那个声音——不是作为修正工具，而是作为他的全部身份」；「2005 年首张专辑每首歌都用极端 Auto-Tune——评论称之为噱头；然后 Kanye West 2008 年发行 808s & Heartbreak——整张专辑用 Auto-Tune 演唱，以一首『干净』人声大概行不通的方式处理悲伤与心碎」；**「T-Pain 与主流流行唱片的区别从来不是 Auto-Tune 在不在——只在于你能不能听见」**
   - 2023 技术格莱美与伦理辩论 —— 「2023 年 Recording Academy 授予 Hildebrand 技术格莱美奖」（对照 2013 年 Kakehashi 与 Smith 同获——**两次「音乐技术家的迟到承认」**）；伦理争论聚焦 authenticity：「如果歌手的音高被电子修正，她真的在唱准吗」；反面：「录音从来不是现场表演的直接转录——录音棚一直是被建构的环境」；**乡村/Americana 的张力：意识形态要「未处理的声音」，实践里修正无处不在——「最好的人声制作人能听出区别，在乐句层面做修正决定」**
   - 竞争者 Melodyne —— 「Auto-Tune 与其竞争者（特别是 Melodyne）通过分析录音人声的音高、把单个音符移向最近的半音目标来工作」——**一个实时修正，一个离线直接编辑（DNA 级音高编辑）——「改数字」与「画数字」两种哲学**
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -125,6 +126,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:vocoder]]、[[instrument:talk-box]]、[[instrument:software-synth]]、[[instrument:tb-303]]、[[concept:pitch]]、[[concept:timbre]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | Auto-Tune |
+| 英文名 | Auto-Tune |
+| 站内分类 | I11 |
+| 一句话 | 修正到极致就是风格 —— 地震波算法找油，找到的是跑调的人声 |
 :::
 
 ::: en
@@ -214,4 +224,13 @@ In HS class terms Auto-Tune sits at the effects end of the electrophones: no sou
 ## Related entries
 
 See also: [[instrument:vocoder]], [[instrument:talk-box]], [[instrument:software-synth]], [[instrument:tb-303]], [[concept:pitch]], [[concept:timbre]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | Auto-Tune |
+| English name | Auto-Tune |
+| Site category | I11 |
+| In one line | Correction pushed to its extreme becomes style — a seismic algorithm that found oil, then found pitch |
 :::

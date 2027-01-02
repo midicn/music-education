@@ -26,11 +26,12 @@ sources:
   - "https://musictheory.pugetsound.edu/mt21c/DiatonicChordsInMinor.html"
   - 四种终止式（正格 / 变格 / 半 / 阻碍）的构成与收束强度差异，属和声学通则
   - 终止式在曲式分析中用于划分乐句与乐段，为通行表述
-updated: 2026-11-02
+updated: 2027-01-02
 reviewed_on: 2026-11-02
 next_review: 2027-05-01
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

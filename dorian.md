@@ -24,11 +24,12 @@ sources:
   - "https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/"
   - 多里亚调式 = 自然小调升第 6 级；亦等于大调音阶自第 2 级起的排列，属乐理通则
   - 多里亚为教会调式之一，中世纪理论与民间音乐中均常见，为通行表述
-updated: 2026-11-02
+updated: 2027-01-02
 reviewed_on: 2026-11-02
 next_review: 2027-05-01
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -115,7 +116,6 @@ source_level: B
 ## 相关条目与对照
 
 [[concept:minor-scale|自然小调]]；[[concept:aeolian|爱奥尼亚调式]]；[[concept:phrygian|弗里吉亚调式]]；[[concept:scale|音阶]]。
-
 :::
 
 ::: en
@@ -202,5 +202,4 @@ Hear Dorian (sixth degree A), then natural minor (A♭). One note apart, the dif
 ## Related entries and comparisons
 
 [[concept:minor-scale|自然小调]]；[[concept:aeolian|爱奥尼亚调式]]；[[concept:phrygian|弗里吉亚调式]]；[[concept:scale|音阶]]。
-
 :::

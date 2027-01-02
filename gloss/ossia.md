@@ -16,11 +16,12 @@ links:
   - "[[glossary:octave]]"
 sources:
   - ossia 小谱表的用途与写法，参 The New Grove Dictionary of Music and Musicians, "Ossia"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

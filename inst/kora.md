@@ -24,11 +24,12 @@ instances:
 sources:
  - 对照线 ——**djembe（同族两件乐器的制度对照）**：金贝鼓「there are no hereditary restrictions on who may become a djembefola」，科拉琴「you are born into a jali family rather than choosing to become one」—— **同族两件鼓弦，一件谁都能打，一件只能生来就会：一个靠开放扩张，一个靠血统保真**。**guqin-notation（两种「把音乐存起来」的方式）**：古琴靠减字谱写在纸上，科拉琴靠谱系养着一个人——**一个存文字，一个存血脉**。**harp / lute（西洋同族）**：科拉琴同时像这两件乐器，是其他条目「分类边界上的乐器」标本。**制度谱系（其他条目三种）**：bel canto 的 Fach 是「分类身体」· 声部体系是「分类声音」· jali 是「分类血统」——**三种制度，三种保管知识的方式**
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -116,13 +117,20 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Guitar (Nylon)","label":"两线并行 —— 左手低音，右手即兴","label_en":"Two lines at once — left thumb bass, right thumb melody","hint":"科拉琴的听辨点：一只耳朵能同时听见两条线——左手拇指的循环低音（kumbengo，稳如钟摆）与右手的即兴跑句（birimintingo）在同一件琴上并行；加上人声赞唱（satanango）就成了一支乐队。音色是尼龙弦的软、葫芦共鸣箱的暖与金属共鸣板（nyenmyemo）的一层泛音底色——三样材料一层层叠出「瀑布般的泛音」。","hint_en":"What to listen for: one ear can hear two lines at once — the left thumb's cyclic bass (kumbengo, steady as a pendulum) running under the right thumb's improvised runs (birimintingo) on the same instrument; add the vocal praise (satanango) and you have a band. The timbre layers nylon's softness, the calabash's warmth and the metal sympathetic plate's halo of overtones — three materials stacked into a waterfall of harmonics."}
 ```
 
-
-
 ### HS 分类
 
 ## 相关条目
 
 进一步对照：[[instrument:djembe]]、[[instrument:harp]]、[[instrument:lute]]、[[instrument:guqin-notation]]、[[concept:timbre]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 科拉琴 |
+| 英文名 | The kora |
+| 站内分类 | I12 |
+| 一句话 | 一件不服从任何分类的乐器，保存着一部没有写下来的历史 |
 :::
 
 ::: en
@@ -210,11 +218,18 @@ The instrument grew out of the Mali Empire in the thirteenth century; legend cre
 {"type":"instrument","gm":"Acoustic Guitar (Nylon)","label":"两线并行 —— 左手低音，右手即兴","label_en":"Two lines at once — left thumb bass, right thumb melody","hint":"科拉琴的听辨点：一只耳朵能同时听见两条线——左手拇指的循环低音（kumbengo，稳如钟摆）与右手的即兴跑句（birimintingo）在同一件琴上并行；加上人声赞唱（satanango）就成了一支乐队。音色是尼龙弦的软、葫芦共鸣箱的暖与金属共鸣板（nyenmyemo）的一层泛音底色——三样材料一层层叠出「瀑布般的泛音」。","hint_en":"What to listen for: one ear can hear two lines at once — the left thumb's cyclic bass (kumbengo, steady as a pendulum) running under the right thumb's improvised runs (birimintingo) on the same instrument; add the vocal praise (satanango) and you have a band. The timbre layers nylon's softness, the calabash's warmth and the metal sympathetic plate's halo of overtones — three materials stacked into a waterfall of harmonics."}
 ```
 
-
-
 ### HS class
 
 ## Related entries
 
 See also: [[instrument:djembe]], [[instrument:harp]], [[instrument:lute]], [[instrument:guqin-notation]], [[concept:timbre]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 科拉琴 |
+| English name | The kora |
+| Site category | I12 |
+| In one line | An instrument that obeys no single classification, keeping a history that was never written down |
 :::

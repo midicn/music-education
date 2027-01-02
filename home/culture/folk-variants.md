@@ -22,11 +22,12 @@ instances:
 sources:
   - 据曲库内同一曲名多记录的现象作通识性说明；具体变体的谱系关系需逐条比对谱面，不作完整谱系判断
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -160,4 +161,3 @@ Below is the same skeleton as the two-beat cycle above, but the head note of the
 - Why notation misses all of this: [oral and written](../oral-vs-written/).
 - Recording ethics: [fieldwork ethics](../fieldwork-ethics/).
 :::
-

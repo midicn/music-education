@@ -23,15 +23,15 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 坦布拉的四弦定音、以空弦拨奏提供持续音、jawari 琴桥与 jiva 线产生泛音，参 Wikipedia "Tanpura" 与 The New Grove Dictionary of Music and Musicians "Tanpura" 条目
   - https://www.oxfordmusiconline.com/grovemusic · 米拉杰（Miraj）制琴传统与电子坦布拉的替代现象，参 Grove "Tanpura" 与印度音乐研究通行叙述
   - 曲库无坦布拉录音，实例取 C1 的印度旋律、持续音管风琴与钢琴曲作参照，逐条在 why 里写明取材角度
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 主线：一件不演奏旋律的乐器
 
 坦布拉有四根弦，却**不演奏旋律**。它只做一件事：把演出的主音 **Sa** 铺成一片连续的背景，让歌手或独奏者随时有一个「家」可以回。印度音乐里，这叫 **drone**（持续音）——不是伴奏和弦，也不是低音线，而是一个**不移动的参照系**。
@@ -140,7 +140,6 @@ source_level: B
 :::
 
 ::: en
-
 ## The main line: an instrument that plays no melody
 
 The tanpura has four strings and **plays no melody**. It does one thing: spreads the tonic **Sa** of the performance into a continuous background, so that the singer or soloist always has a home to return to. In Indian music this is the **drone** — not an accompanying chord, not a bass line, but a frame of reference that does not move.

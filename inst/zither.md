@@ -23,11 +23,12 @@ instances:
 sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · HS 314.122 板面齐特与筝、古琴、扬琴的归类，参 Hornbostel–Sachs 分类与 Grove "Zither
   - 《The Third Man》与 Anton Karas 的配乐，参电影史资料；曲库无齐特琴录音，实例取 C1 作品
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

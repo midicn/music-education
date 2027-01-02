@@ -30,12 +30,13 @@ sources:
   - 「音域记谱 C4–C7（实音 G3–G6）」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「管径加粗使低次泛音在音色中的比重上升 → 听感更柔、更暗」依管乐器声学通识
   - https://www.acs.psu.edu/drussell/Demos.html · 「**管越长 · 越粗 → 音越低 · 音色越柔**」依管乐器声学通识（开管的频率与有效管长成反比；管径加粗则低次泛音占比上升）
-  - ⚠️ 库内没有标题可确认为中音长笛的曲目 —— 本条给出的是**含中音长笛的管弦乐作品**与**标准长笛曲目**作对照，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内没有标题可确认为中音长笛的曲目 —— 本条给出的是**含中音长笛的管弦乐作品**与**标准长笛曲目**作对照，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,7 +53,7 @@ source_level: B
 | **所属族** | 西洋 · 木管（长笛族 · 中音支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，中音长笛不在其中 |
 
-> ⚠️ 一个概念上的要点：中音长笛与[[instrument:flute|长笛]]的基本指法相近，
+> 注意： 一个概念上的要点：中音长笛与[[instrument:flute|长笛]]的基本指法相近，
 > 但同一份谱子吹出来的音低一个纯四度。这不是"演奏者偷懒"，而是移调乐器的定义：
 > 谱面写的是手指的位置，不是实际音高。
 > 所以中音长笛演奏者读的是一个「听起来比看上去低四度」的世界 ——
@@ -116,7 +117,7 @@ source_level: B
 ## 音域
 
 ```range
-{"range":"G3–G6","written":"C4–C7","common":"G3–D6","caption":"中音长笛的记谱音域与实音音域","caption_en":"The alto flute: notated range above, sounding range below","note":"⚠️ 中音长笛是 G 调移调乐器 —— 记谱比实音高纯四度。谱面写 C4–C7，实际出声 G3–G6（比长笛低纯四度）。"}
+{"range":"G3–G6","written":"C4–C7","common":"G3–D6","caption":"中音长笛的记谱音域与实音音域","caption_en":"The alto flute: notated range above, sounding range below","note":"注意： 中音长笛是 G 调移调乐器 —— 记谱比实音高纯四度。谱面写 C4–C7，实际出声 G3–G6（比长笛低纯四度）。"}
 ```
 
 - 实音 G3–G6，正好卡在长笛音域的下半段再往下延伸一个纯四度。
@@ -135,7 +136,7 @@ source_level: B
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["G3","C4","F4","A4","D5"],"label":"中音长笛的常用区：实音 G3 到 D5","label_en":"The alto flute's working register — sounding G3 up to D5","hint":"注意低音区厚而柔、气声明显 —— 通用音色表里没有独立的中音长笛，这里借标准长笛的低音区近似","hint_en":"Hear the thick, breathy low register. The General MIDI set has no separate alto flute, so a standard flute sample is used here as the closest stand-in."}
 ```
 
-> ⚠️ 关于试听：通用音色表（General MIDI）里没有独立的中音长笛。
+> 注意： 关于试听：通用音色表（General MIDI）里没有独立的中音长笛。
 > 上面播放的是标准长笛的音色，只是音区落在中音长笛的常用范围 —— 它只能近似，不能替代。
 
 ## 演奏技法
@@ -182,7 +183,6 @@ source_level: B
 它们把"管长—管径—音色"这条关系在同一族里做完了三个采样点。
 
 双簧片改变了激励方式与响应，不能据此断言所有音色变化都会减少或音准一定更稳定。
-
 :::
 
 ::: en
@@ -200,7 +200,7 @@ the alto flute **a perfect fourth up** — and all three have similar basic fing
 | **Family** | Western · Woodwinds (flute family, alto branch) |
 | **Bayin** | Not applicable — a Chinese system; the alto flute is outside it |
 
-> ⚠️ One conceptual point: the alto flute has similar basic fingerings as the
+> 注意： One conceptual point: the alto flute has similar basic fingerings as the
 > [[instrument:flute|flute]], yet the same page of music comes out a perfect fourth lower. That is not
 > laziness; it is what a transposing instrument is: the page shows the fingers, not the pitch.
 > So its player reads a world that sounds a fourth below what it looks like — the same arrangement as the
@@ -265,7 +265,7 @@ Two practical consequences follow:
 ## Range
 
 ```range
-{"range":"G3–G6","written":"C4–C7","common":"G3–D6","caption":"中音长笛的记谱音域与实音音域","caption_en":"The alto flute: notated range above, sounding range below","note":"⚠️ 中音长笛是 G 调移调乐器 —— 记谱比实音高纯四度。谱面写 C4–C7，实际出声 G3–G6（比长笛低纯四度）。"}
+{"range":"G3–G6","written":"C4–C7","common":"G3–D6","caption":"中音长笛的记谱音域与实音音域","caption_en":"The alto flute: notated range above, sounding range below","note":"注意： 中音长笛是 G 调移调乐器 —— 记谱比实音高纯四度。谱面写 C4–C7，实际出声 G3–G6（比长笛低纯四度）。"}
 ```
 
 - Sounding G3–G6, exactly the flute's lower half extended by a fourth downwards.
@@ -284,7 +284,7 @@ Four cues:
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["G3","C4","F4","A4","D5"],"label":"中音长笛的常用区：实音 G3 到 D5","label_en":"The alto flute's working register — sounding G3 up to D5","hint":"注意低音区厚而柔、气声明显 —— 通用音色表里没有独立的中音长笛，这里借标准长笛的低音区近似","hint_en":"Hear the thick, breathy low register. The General MIDI set has no separate alto flute, so a standard flute sample is used here as the closest stand-in."}
 ```
 
-> ⚠️ On the audio: the General MIDI set has no separate alto flute. What plays above is a
+> 注意： On the audio: the General MIDI set has no separate alto flute. What plays above is a
 > standard flute sample, placed in the alto flute's working register — an approximation, not a
 > substitute.
 

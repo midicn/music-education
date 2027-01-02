@@ -29,12 +29,13 @@ sources:
   - 琴体尺寸取通行制琴数据：女高音（soprano）型号琴体长 240 毫米、上腰宽 145、腰宽 110、下腰宽 175 毫米，弦长 350 毫米
   - https://www.oxfordmusiconline.com/grovemusic · 「女高音/中音/次中音三型的定弦为 G–C–E–A 且第 1 弦为高音 G（复入式定弦）；上低音型为 D–G–B–E」属通行乐器学常识
   - 起源自 19 世纪葡萄牙马德拉群岛的 braguinha，1879 年由移民带到夏威夷，依通行乐器史叙述
-  - ⚠️ 库内没有标题或作曲家可确认指向尤克里里的曲目 —— 本条给出的 5 首是**单声部传统舞曲**（尤克里里最典型的用途是给这类旋律配和弦），音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内没有标题或作曲家可确认指向尤克里里的曲目 —— 本条给出的 5 首是**单声部传统舞曲**（尤克里里最典型的用途是给这类旋律配和弦），音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -234,10 +235,10 @@ source_level: B
 
 | 型号 | 琴体长 | 定弦 | 是不是复入式 |
 |---|---|---|---|
-| **女高音（soprano）** | 240 毫米 | G4 C4 E4 A4 | ✅ 是 |
-| 中音（concert） | 260 毫米 | G4 C4 E4 A4 | ✅ 是 |
-| 次中音（tenor） | 290 毫米 | G4 C4 E4 A4（也有低音 G 可选） | ✅ 是 |
-| 上低音（baritone） | 320 毫米 | **D3 G3 B3 E4** | ❌ 不是（与吉他第 4–1 弦相同） |
+| **女高音（soprano）** | 240 毫米 | G4 C4 E4 A4 |  是 |
+| 中音（concert） | 260 毫米 | G4 C4 E4 A4 |  是 |
+| 次中音（tenor） | 290 毫米 | G4 C4 E4 A4（也有低音 G 可选） |  是 |
+| 上低音（baritone） | 320 毫米 | **D3 G3 B3 E4** |  不是（与吉他第 4–1 弦相同） |
 
 整个吉他族的关系可以这样看：
 
@@ -298,7 +299,6 @@ source_level: B
 看两条对照：[[instrument:classical-guitar|古典吉他]]（音高顺序 = 弦序的正常情形）、
 [[instrument:mandolin|曼陀林]]（也是四组弦，但用复弦、且定弦与小提琴相同）。
 想弄清"扫弦时听到的音序为什么交错"，回到 [[concept:interval|音程]] 一节看一眼复入式定弦的音程关系。
-
 :::
 
 ::: en
@@ -492,10 +492,10 @@ Chord charts do not transfer directly.
 
 | Size | Body | Tuning | Re-entrant? |
 |---|---|---|---|
-| **Soprano** | 240 mm | G4 C4 E4 A4 | ✅ yes |
-| Concert | 260 mm | G4 C4 E4 A4 | ✅ yes |
-| Tenor | 290 mm | G4 C4 E4 A4 (low-G optional) | ✅ yes |
-| Baritone | 320 mm | **D3 G3 B3 E4** | ❌ no (same as guitar strings 4–1) |
+| **Soprano** | 240 mm | G4 C4 E4 A4 |  yes |
+| Concert | 260 mm | G4 C4 E4 A4 |  yes |
+| Tenor | 290 mm | G4 C4 E4 A4 (low-G optional) |  yes |
+| Baritone | 320 mm | **D3 G3 B3 E4** |  no (same as guitar strings 4–1) |
 
 The whole guitar family looks like this:
 

@@ -25,11 +25,12 @@ sources:
   - 对位变形手法（倒影 / 逆行 / 扩大 / 缩小）各自的定义与保持音程结构的性质，属对位学通则
   - 四种形态在十二音技法中构成"原型—倒影—逆行—逆行倒影"关系，为通行现代作曲技法表述
   - Kostka, Tonal Harmony — 对位与和声节奏相关章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

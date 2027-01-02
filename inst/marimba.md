@@ -30,11 +30,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「马林巴属**体鸣**的有音高乐器」依 Hornbostel–Sachs 分类
   - 「常见音域 C2–C7（视琴的组数，常见 4 组至 5 组半）」依通行乐器资料
   - 「四槌技术使其能演奏和声与复调，因此成为独奏乐器」依通行演奏惯例
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,7 +52,7 @@ source_level: B
 | **所属族** | 西洋 · 打击（体鸣·木条族） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，马林巴不在其中 |
 
-> ⚠️ 一个概念上的要点："共鸣管"是木条一族的共同结构，但它的长度决定了乐器的性格。
+> 注意： 一个概念上的要点："共鸣管"是木条一族的共同结构，但它的长度决定了乐器的性格。
 > [[instrument:xylophone|木琴]]的共鸣管短 → 声音"接住就放"，余音短 → 适合点状的乐句；
 > 马林巴的共鸣管长（低音区可超过一米）→ 声音被"留住"并延迟辐射 → 余音长 → 适合线状的乐句。
 > 这与[[instrument:snare-drum|小鼓]]/[[instrument:timpani|定音鼓]]那条"腔体决定音高"的规律同源 ——
@@ -225,7 +226,6 @@ source_level: B
 木条一族的下一件从木质转向金属：[[instrument:vibraphone|颤音琴]] ——
 它把共鸣管里的"空气"变成了可以被控制的变量（旋转阀），因此得到了"颤音"。
 再往后是 [[instrument:glockenspiel|钟琴]] 与 [[instrument:tubular-bells|管钟]]。
-
 :::
 
 ::: en
@@ -243,7 +243,7 @@ instrument**.
 | **Family** | Western · Percussion (idiophone, wooden-bar family) |
 | **Bayin** | Not applicable — a Chinese system; the marimba is outside it |
 
-> ⚠️ One conceptual point: the resonator is shared across the family, but its length** decides the
+> 注意： One conceptual point: the resonator is shared across the family, but its length** decides the
 > instrument's character.** The [[instrument:xylophone|xylophone]]'s resonators are short → the sound is
 > caught and released at once → short tail → suited to points. The marimba's are long (over a metre in
 > the bass) → the sound is held and radiated later → long tail → suited to lines.

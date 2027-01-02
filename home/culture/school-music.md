@@ -21,11 +21,12 @@ instances:
 sources:
   - 学校音乐教育内容的通识性讨论；不针对任何国家课程标准作评价
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -159,4 +160,3 @@ Below are five notes. First pass: listen only (no looking, no playing). Second: 
 - The writing stage: [[concept:staff|Staff]].
 - The solfège system: [[concept:melody-ear-training|Hearing melody]].
 :::
-

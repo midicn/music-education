@@ -21,11 +21,12 @@ instances:
 sources:
   - 翻唱、复制两轨制度的通识介绍；中国法下「已合法录制作品的重新录制」有其特别安排，具体适用以现行法条为准，不构成法律意见
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

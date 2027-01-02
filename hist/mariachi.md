@@ -21,11 +21,12 @@ instances:
 sources:
   - Daniel Sheehy, Mariachi Music in America（Oxford University Press, 2006），用于核对编制、移民与演出场景
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Mariachi，用于交叉核对起源地与年代
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -50,27 +51,9 @@ Mariachi Vargas de Tecalitlán 从 19 世纪末的乐队发展成标准编制，
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["C5","E5","G5","A5","G5","E5","C5","E5"],"label":"小号的三度旋律","hint":"想象两支小号同时吹，中间隔着三度"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《马里亚奇》音色参照可对照[[instrument:trumpet]]、[[instrument:violin]]。条目附带的 3 条曲库参照（wikifonia-000216、wikifonia-000385、nottingham-000993）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-理解《马里亚奇》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
-
-先用一句话定位本页：墨西哥的合奏传统，提琴与两支小号应答，比乌埃拉与吉他龙推着节奏。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-[[instrument:trumpet|小号]]提供了一条可核对的音色坐标——嘴唇激励的高音铜管，常用降B或C调，以阀门改变管长。拿这条描述去听《马里亚奇》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
-
-要把《马里亚奇》里的器乐色彩听具体，可以对照[[instrument:violin|小提琴]]：四根弦按纯五度定弦，是管弦乐队弦乐组的高音成员。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
-
-要把《马里亚奇》里的器乐色彩听具体，可以对照[[instrument:acoustic-guitar|民谣吉他]]：以六弦钢弦木吉他为例，认识琴体、定弦、记谱与演奏方式。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
-
-条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-读《马里亚奇》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[instrument:trumpet]]、[[instrument:violin]]、[[instrument:acoustic-guitar]]
 :::
 
 ::: en
@@ -94,26 +77,4 @@ Mariachi is not a song genre but a line-up and a repertoire. It did not originat
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["C5","E5","G5","A5","G5","E5","C5","E5"],"label":"小号的三度旋律","hint":"想象两支小号同时吹，中间隔着三度"}
 ```
-
-## Verification notes
-
-For Mariachi, timbre references include [[instrument:trumpet]], [[instrument:violin]]. The 3 catalogue references (wikifonia-000216, wikifonia-000385, nottingham-000993) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-Mariachi can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: Mexico's ensemble tradition, with violins answering two trumpets over vihuela and guitarrón. Every reference below serves that sentence rather than opening a different topic.
-
-At the level of instruments, start with [[instrument:trumpet|Trumpet]]: A high brass instrument excited by the lips, commonly in B♭ or C, with valves that change tube length. Placed inside the forces of Mariachi, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-At the level of instruments, start with [[instrument:violin|Violin]]: A four-string bowed instrument tuned in fifths, the upper member of the orchestral strings. Placed inside the forces of Mariachi, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-At the level of instruments, start with [[instrument:acoustic-guitar|Acoustic Guitar]]: Explore the body, tuning, notation and playing techniques of the six-string steel-string acoustic guitar. Placed inside the forces of Mariachi, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-Returning to Mariachi, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

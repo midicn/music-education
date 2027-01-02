@@ -23,11 +23,12 @@ instances:
 sources:
   - 蓝调音阶 = 小调五声音阶加降五度音（"蓝调音"），属通行乐理与流行音乐教材表述
   - 蓝调音在演唱与演奏中常做微分音滑移，为民族音乐学与爵士研究通行表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

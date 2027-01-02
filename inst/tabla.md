@@ -23,15 +23,15 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 塔布拉鼓的成对形制、dayan 与 bayan 的分工、syahi 结构与 bols 体系，参 Wikipedia "Tabla" 与 The New Grove Dictionary of Music and Musicians "Tabla" 条目；两派源流（阿米尔·胡斯劳传说与 18 世纪成形说）并录，正文标明传说性质
   - https://www.oxfordmusiconline.com/grovemusic · 六大学派（Delhi · Ajrada · Lucknow · Farrukhabad · Banaras · Punjab）与 theka / lehara 的用法，参 Grove "Tabla" 与 Bor, The Raga Guide 导论
   - 曲库无塔布拉鼓录音，实例取 C1 的印度旋律与鼓组循环作参照，逐条在 why 里写明取材角度
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 主线：一对鼓，一只定音，一只说话
 
 塔布拉鼓不是一只鼓，是**一对**：右手的 **dayan**（也叫 dahina）是一只小木鼓，左手的 **bayan**（也叫 duggi）是一只大铜鼓。两只鼓的分工不是音量大小，而是**两种职能**——dayan 被精确调到演奏的 Sa（主音），负责音高清晰的击点；bayan 音低、皮松，脚跟压在鼓面上就能把音往下抹，负责低音与滑音。
@@ -179,14 +179,12 @@ dayan 定到 Sa——不是固定的 C 或 A，而是这一场演出选择的主
 4. **常见误区**：① 只练打不念 bols——塔布拉的节奏靠口传，不念就丢失了节奏骨架；② 双手求同不求分工——dayan 定音、bayan 滑音职能不同，不能混；③ 一上来就练完整 theka——theka（伴奏循环）要在基本击法稳后才拼。
 5. **自测标准**：能念准基本 bols（na/tin/ge/dha）；右手 na/tin 击法干净；左手 ge 开放低音稳。达到这三条，就可以跟简单 theka 循环练习了。
 
-
 ## 相关条目
 
 进一步对照：[[instrument:djembe]]、[[instrument:talking-drum]]、[[instrument:kora]]。
 :::
 
 ::: en
-
 ## The main line: a pair, one tuned, one talking
 
 The tabla is not one drum but **a pair**: the right-hand **dayan** (also dahina) is a small wooden drum, the left-hand **bayan** (also duggi) a large metal one. The division is not about volume but about **two jobs** — the dayan is tuned precisely to the Sa (tonic) of the performance and gives clear pitched strokes; the bayan is low and slack, and the heel of the hand pressed into its skin bends the pitch downwards.
@@ -337,7 +335,6 @@ beginner's core is "learn to say it before playing it, plus the division of labo
    to a full theka at once — the theka (accompaniment cycle) waits until the basic strokes are steady.
 5. **Self-check**: you can say the basic bols (na, tin, ge, dha) accurately; clean right-hand na and tin
    strokes; a steady left-hand open bass on ge. Meet these three and you can follow simple theka cycles.
-
 
 ## Related entries
 

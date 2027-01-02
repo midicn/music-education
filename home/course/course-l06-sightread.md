@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 前五课你学了声音、五线谱、节奏、音程音阶、简谱。这一课是阶段一收官：**把学的合起来用**——给你一段旋律，独立读出来。读谱是"能读谱"的验收，也是后面每一课的地基。
 
 ## 这节课你将学到
@@ -82,7 +82,7 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [新手入门：从这里开始](../../start/)
 - [不识谱，能学音乐吗](../../start/cant-read-notation/)
@@ -95,11 +95,9 @@ source_level: B
 - [视奏怎么练](../../start/sight-reading/)
 - [为什么要慢练](../../start/slow-practice/)
 - [「我有没有天赋」：一个问错的问题](../../start/talent-myth/)
-
-
+:::
 
 ::: en
-
 In the first five lessons you learned sound, the staff, rhythm, intervals and scales, and jianpu. This lesson is the stage-one finale: **put it all together** — given a melody, read it out on your own. Sight-reading is the "can read scores" check and the foundation for every later lesson.
 
 ## What you will learn in this lesson
@@ -171,4 +169,4 @@ The concepts in “Lesson 6 · Sight-reading Practice” recur in the scenarios 
 - [How to Practise Sight-Reading](../../start/sight-reading/)
 - [Why Practise Slowly?](../../start/slow-practice/)
 - [Do I Have Talent?" — The Wrong Question](../../start/talent-myth/)
-
+:::

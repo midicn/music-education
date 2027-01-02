@@ -23,11 +23,12 @@ instances:
 sources:
   - 方法性建议，综合通用古典音乐听赏导览整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -90,8 +91,7 @@ source_level: B
 - [第 16 课 · 古典主义](../../course/course-l16-classical/)
 - [第 17 课 · 浪漫主义](../../course/course-l17-romantic/)
 - [第 21 课 · 音乐会听赏练习](../../course/course-l21-concert/)
-
-
+:::
 
 ::: en
 First, clear up a misunderstanding: **classical music is not "too highbrow to understand"**. It was the popular music of its day — we simply lost the context it lived in.
@@ -153,5 +153,4 @@ For the starting question “Want to Understand Classical Music?”, the lessons
 - [Lesson 16 · Classical Period](../../course/course-l16-classical/)
 - [Lesson 17 · Romantic Period](../../course/course-l17-romantic/)
 - [Lesson 21 · Concert Listening Practice](../../course/course-l21-concert/)
-
-
+:::

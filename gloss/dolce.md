@@ -17,11 +17,12 @@ links:
   - "[[glossary:espressivo]]"
 sources:
   - dolce 的表情含义与演奏实现，参 The New Grove Dictionary of Music and Musicians, "Dolce"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -30,6 +31,8 @@ source_level: C
 它常涉及起音、音色和乐句的连贯。不同乐器可以采用不同方法，不能把‘更慢触键’或‘更多踏板’当作通用规则；也要保留谱面标出的力度与声部平衡。
 
 深入阅读 → [[concept:timbre]]
+
+在古典与浪漫派作品中，它常与弱奏、连奏或柔和的音色相配；弦乐、管乐与声乐各有不同的实现方式，应结合乐器特点判断。
 :::
 
 ::: en

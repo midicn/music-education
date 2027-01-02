@@ -14,11 +14,12 @@ order: 4
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -56,13 +57,14 @@ source_level: B
 - [第 30 课 · 混音概念](../course/course-l30-mixing/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
 
-## 交付前自检
+### 交付前自检
 
 - 是否确认原曲的著作权、录音版权与平台翻唱授权要求？
 - 是否给原唱与编曲来源留下署名和链接，并按平台规则标注？
 - 是否检查人声音高、节奏与伴奏速度，避免只凭单声道手机外放判断？
 
 发布前还要确认平台翻唱规则与版权归属，避免因署名或授权不全而被下架。
+:::
 
 ::: en
 A cover is not a re-recording of the original. **You are delivering your version**, and legally you must separate two things: the song belongs to someone else, this recording belongs to you.
@@ -98,5 +100,4 @@ To build the foundations behind “Covering a Song”, work through the matching
 - [Lesson 7 · Intervals Deeper: Chords](../course/course-l07-chords/)
 - [Lesson 30 · Mixing Concepts](../course/course-l30-mixing/)
 - [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
-
-
+:::

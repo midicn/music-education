@@ -11,7 +11,7 @@ tags: [法律, 隐私]
 tags_en: [legal, privacy]
 alias: [Privacy, 隐私, 数据收集]
 order: 92
-updated: 2026-12-31
+updated: 2027-01-02
 sources:
   - "https://support.google.com/adsense/answer/13554020"
   - "https://policies.google.com/technologies/partner-sites"
@@ -19,6 +19,7 @@ reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -55,7 +56,6 @@ AI 音乐工坊的在线工作台为纯前端工具，本站没有其后端，�
 如需就隐私问题、数据查询、更正或删除你主动提交的信息与我们联系，请使用页脚反馈入口，并避免在公开页面提交敏感个人资料。本页随功能变化更新，修订日期见页面顶部。本政策不构成对任何特定司法辖区合规状态的承诺；在适用法律要求范围内，我们将按法律处理相关请求。
 
 站内对照：[版权与侵权通知](../copyright/)、[使用条款](../terms/)、[免责声明](../disclaimer/)。
-
 :::
 
 ::: en

@@ -22,11 +22,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Notation, III：Mensural notation".
   - Richard Taruskin, The Oxford History of Western Music (Oxford University Press).
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -55,30 +56,6 @@ source_level: B
 ## 接着读
 
 这条转折属于[[period:medieval]]，与[[glossary:rhythm]]、[[glossary:meter]]和[[glossary:tuplet]]直接相关。
-
-## 延伸核对
-
-《有量记谱》时间坐标落在[[period:medieval]]；延伸对照围绕[[glossary:rhythm]]、[[glossary:meter]]、[[glossary:tuplet]]展开。条目附带的 3 条曲库参照（pdmx-000540、m21-003007、giantmidi-005183）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-理解《有量记谱》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
-
-先用一句话定位本页：音符形状开始记录时值，复调音乐由此可以精确设计。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-时间坐标先摆正：[[period:medieval|中世纪音乐]]——从圣咏到复调，教堂、记谱与最早的作曲家如何塑造西方音乐的起点。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
-
-术语层面要分清[[glossary:rhythm|节奏]]：声音在时间里的长短与重音组织。回到《有量记谱》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-[[glossary:meter|拍号]]给出了一条听辨线索——每小节几拍、以什么音符为一拍，写在谱号后面。把它当作尺子量《有量记谱》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-术语层面要分清[[glossary:tuplet|连音组]]：把一段时值分成节拍常规之外的等份。回到《有量记谱》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-回看《有量记谱》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -107,28 +84,4 @@ In Machaut's Mass, hear how four voices offset one another inside a single grid.
 ## Read next
 
 This turn belongs to [[period:medieval]] and connects directly to [[glossary:rhythm]], [[glossary:meter]] and [[glossary:tuplet]].
-
-## Verification notes
-
-For Mensural Notation, its time coordinate is [[period:medieval]]; further reading centres on [[glossary:rhythm]], [[glossary:meter]], [[glossary:tuplet]]. The 3 catalogue references (pdmx-000540, m21-003007, giantmidi-005183) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-After reading the overview of Mensural Notation, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
-
-One sentence fixes the subject: Note shapes began to record duration, letting polyphony be designed with exact proportions. Every reference below serves that sentence rather than opening a different topic.
-
-Historical context is not decoration. The coordinate for [[period:medieval|Medieval Music]] is: From plainchant to polyphony, the church, notation and the first named composers shaped Western music's beginnings. Read it beside the dates and places in Mensural Notation; the timeline separates conditions already present at the time from influences that formed only later.
-
-At the level of terms, keep [[glossary:rhythm|Rhythm]] distinct: How durations and accents are organised in time. Find one concrete occurrence in Mensural Notation, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-The easy confusion lies in [[glossary:meter|Time Signature]]: How many beats to a bar, and which note gets the beat — written after the clef. While reading Mensural Notation, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
-
-[[glossary:tuplet|Tuplet]] gives a listening cue: A group that divides a duration into equal parts not normally allowed by the metre. Use it as a ruler on Mensural Notation: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-Returning to Mensural Notation, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

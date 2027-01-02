@@ -17,11 +17,12 @@ links:
   - "[[glossary:suite]]"
 sources:
   - da capo 及其 al fine / al coda 变体，参 The New Grove Dictionary of Music and Musicians, "Da capo"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

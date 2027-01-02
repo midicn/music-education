@@ -22,11 +22,12 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与儋州方言核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -54,27 +55,9 @@ source_level: B
 {"type":"rhythm","sig":"2/4","pattern":"q q q q q q q q","bpm":108,"label":"Line-dance pulse of Danzhou diaosheng","label_en":"Line-dance pulse of Danzhou diaosheng","hint":"二拍子，每两拍一步，脚步与手臂的摆动就是歌的节拍","hint_en":"Duple time, one step every two beats; the feet and linked arms set the pulse"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《儋州调声》延伸对照围绕[[glossary:shange]]、[[glossary:gong-shang-jue-zhi-yu]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（chinafolk-001750、chinafolk-001807、chinafolk-001842、chinafolk-001975）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-理解《儋州调声》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
-
-先用一句话定位本页：海南儋州的集体对歌，男女列队挽手、且歌且舞，儋州话演唱，节奏明快。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-容易混淆的地方在[[glossary:shange|山歌]]：在山野田间唱的歌，节奏自由、音调高亢，多即兴。读《儋州调声》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-[[instrument:voice|人声]]提供了一条可核对的音色坐标——肺提供气流，声带产生有声音源，声道塑造元音与音色。拿这条描述去听《儋州调声》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
-
-[[glossary:gong-shang-jue-zhi-yu|宫商角徵羽]]给出了一条听辨线索——中国五声音阶的五个级名，不是五个固定音高。把它当作尺子量《儋州调声》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-条目列出的 4 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与儋州方言核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-读《儋州调声》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[glossary:shange]]、[[instrument:voice]]、[[glossary:gong-shang-jue-zhi-yu]]
 :::
 
 ::: en
@@ -101,26 +84,4 @@ A common mistake is to take diaosheng for Li folk song. Diaosheng is sung in Dan
 ```audiolab
 {"type":"rhythm","sig":"2/4","pattern":"q q q q q q q q","bpm":108,"label":"Line-dance pulse of Danzhou diaosheng","label_en":"Line-dance pulse of Danzhou diaosheng","hint":"二拍子，每两拍一步，脚步与手臂的摆动就是歌的节拍","hint_en":"Duple time, one step every two beats; the feet and linked arms set the pulse"}
 ```
-
-## Verification notes
-
-For Danzhou Diaosheng, further reading centres on [[glossary:shange]], [[glossary:gong-shang-jue-zhi-yu]]; timbre references include [[instrument:voice]]. The 4 catalogue references (chinafolk-001750, chinafolk-001807, chinafolk-001842, chinafolk-001975) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-Danzhou Diaosheng can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: Collective antiphonal singing from Danzhou, Hainan, with men and women in lines, arms linked, singing and stepping in brisk time. Every reference below serves that sentence rather than opening a different topic.
-
-The easy confusion lies in [[glossary:shange|Shange (Mountain Songs)]]: Open-air songs with free rhythm, high tessitura and improvised verses. While reading Danzhou Diaosheng, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
-
-[[instrument:voice|The human voice]] supplies a checkable point of timbre: Airflow powers vocal-fold vibration, while the vocal tract shapes vowels and timbre. Take that description into Danzhou Diaosheng and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-[[glossary:gong-shang-jue-zhi-yu|Gong, Shang, Jue, Zhi, Yu]] gives a listening cue: The five degrees of the Chinese pentatonic scale — not five fixed pitches. Use it as a ruler on Danzhou Diaosheng: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-The 4 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-When reading Danzhou Diaosheng, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

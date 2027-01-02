@@ -29,15 +29,15 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「小鼓属**膜鸣**乐器；响弦使音高感消失，因此归入**无固定音高**一类」依 Hornbostel–Sachs 分类与乐器声学
   - 「鼓面直径常见 14 英寸、深度 5–8 英寸」依通行制琴规格
   - 「军乐与爵士鼓组的核心；管弦乐里承担节奏骨架」依通行配器惯例
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 走街的军乐队经过路口，小鼓挂在鼓手左腿边，鼓面斜着朝上。它不吹旋律，只负责让所有人同一拍迈出左脚。
 
 | 项 | 内容 |
@@ -140,10 +140,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:timpani]]、[[instrument:bass-drum]]、[[instrument:drum-kit]]、[[instrument:cymbals]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 小鼓 |
+| 英文名 | Snare Drum |
+| 站内分类 | I4 |
+| 一句话 | 下方绷着响弦的膜鸣鼓，无固定音高，军乐与爵士鼓组的心脏 |
 :::
 
 ::: en
-
 A marching band comes through the intersection. The snare hangs at the drummer's left thigh, head tilted up. It plays no melody; its job is to make everyone step off on the same beat.
 
 | Item | Value |
@@ -246,4 +254,13 @@ Next time the sharpest crack in a track goes by, watch whether the player lays t
 ## Related entries
 
 See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:timpani]], [[instrument:bass-drum]], [[instrument:drum-kit]], [[instrument:cymbals]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 小鼓 |
+| English name | Snare Drum |
+| Site category | I4 |
+| In one line | The membranophone with snares across its lower head — pitchless, and the heart of military music and the drum kit |
 :::

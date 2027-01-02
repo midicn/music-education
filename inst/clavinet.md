@@ -32,11 +32,12 @@ sources:
   - "https://midi.org/specs"
   - 结构依通行制琴资料：橡胶头小槌把弦压在金属砧上，弦的振动由电磁拾音器拾取，经放大器发声
   - 「Clavinet 由德国 Hohner 公司制造，1964—1982 年间生产，D6 型（1971）最为常见」依制造商沿革资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

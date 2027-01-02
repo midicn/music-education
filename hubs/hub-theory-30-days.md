@@ -26,11 +26,12 @@ order: 322
 sources:
   - "依据 midicn 乐理、词典与学习路径条目整理（2027-01-01）。"
   - "练习方法为通用教学建议，不替代系统性课程与教师指导。"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh
@@ -121,8 +122,8 @@ source_level: "B"
 
 听辨入门后，去[midicn 音乐词典](https://gloss.midicn.com/)查没掌握的术语，或回到[音乐史时间线](https://hist.midicn.com/hubs/hub-music-history-timeline/)把风格放进历史脉络。
 
-
 本站入口：[乐理分站首页](../../)。
+:::
 
 ::: en
 Music theory is not memorising definitions; it is giving your ears a map with names. This 30-day plan uses 20 minutes a day and a simple listen–write–look up–review loop. No instrument or staff-reading is required.
@@ -176,5 +177,5 @@ Accurate BPM, key, form and emotional arc make better prompts, and sharper ears 
 
 Look up missing terms in the [midicn glossary](https://gloss.midicn.com/), or place styles in context with the [music history timeline](https://hist.midicn.com/hubs/hub-music-history-timeline/).
 
-
 On this station: [Music Theory home](../../).
+:::

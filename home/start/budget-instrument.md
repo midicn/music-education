@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用乐器消费经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -67,13 +68,14 @@ source_level: B
 - [第 24 课 · 木管铜管](../../course/course-l24-winds/)
 - [第 25 课 · 打击乐](../../course/course-l25-percussion/)
 
-## 一页执行清单
+### 一页执行清单
 
 - 先列出必须满足的三项条件（音域、音量、携带或录音需求），再看型号。
 - 到店或借琴试奏时带上熟悉的曲目与节拍器，重点检查手感、音准稳定性和维修成本。
 - 二手交易保留聊天记录、序列号与验货凭证；涉及保修时先确认是否可转移。
 
 把预算分成乐器、必要配件与后续维护三份，避免把全部预算压在一件需要昂贵维修的设备上。
+:::
 
 ::: en
 Budget for the conditions needed to practise, not just the instrument's sticker price. List what you already have, what must be added and the recurring costs before comparing purchase, rental or borrowing.
@@ -112,5 +114,4 @@ For the starting question “What Instrument Does My Budget Buy?”, the lessons
 - [Lesson 23 · Keyboards](../../course/course-l23-keys/)
 - [Lesson 24 · Winds and Brass](../../course/course-l24-winds/)
 - [Lesson 25 · Percussion](../../course/course-l25-percussion/)
-
-
+:::

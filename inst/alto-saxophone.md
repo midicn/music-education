@@ -34,12 +34,13 @@ sources:
   - 「音域记谱 B♭3–F♯6（实音 D♭3–A♭5）」依通行配器资料
   - 「萨克斯各族成员的记谱音域相同，因而指法通用」依通行配器惯例
   - 「萨克斯由 Adolphe Sax 在 1840 年代发明，1846 年取得专利」依乐器史
-  - ⚠️ 库内标题可确认为中音萨克斯的曲目有限，其中一条在 study 区（C3）—— 因中音萨克斯的古典独奏文献本就稀少，而该条能呈现它在抒情旋律里的典型音色，故按 R8 选用并写明理由
-updated: 2026-12-18
+  - 注意： 库内标题可确认为中音萨克斯的曲目有限，其中一条在 study 区（C3）—— 因中音萨克斯的古典独奏文献本就稀少，而该条能呈现它在抒情旋律里的典型音色，故按 R8 选用并写明理由
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -56,7 +57,7 @@ source_level: B
 | **所属族** | 西洋 · 木管（萨克斯族） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，萨克斯不在其中 |
 
-> ⚠️ 一个概念上的要点：萨克斯是铜做的，但它不是铜管乐器。
+> 注意： 一个概念上的要点：萨克斯是铜做的，但它不是铜管乐器。
 > 判据只有一条：什么在振动发声。
 > 铜管靠嘴唇振动（唇鸣），萨克斯靠簧片振动（簧鸣）—— 所以它在 HS 分类里属气鸣 · 簧鸣，
 > 与[[instrument:clarinet|单簧管]]同源，与"靠嘴唇吹响"的铜管那一族毫无关系。
@@ -151,7 +152,7 @@ source_level: B
 ## 音域
 
 ```range
-{"range":"D♭3–A♭5","written":"B♭3–F♯6","common":"D♭3–F5","caption":"中音萨克斯的记谱音域与实音音域","caption_en":"The alto saxophone: notated range above, sounding range below","note":"⚠️ 中音萨克斯是降 E 调移调乐器 —— 记谱比实音高大六度。谱面写 B♭3–F♯6，实际出声 D♭3–A♭5。高音区可再上探，但需特殊指法。"}
+{"range":"D♭3–A♭5","written":"B♭3–F♯6","common":"D♭3–F5","caption":"中音萨克斯的记谱音域与实音音域","caption_en":"The alto saxophone: notated range above, sounding range below","note":"注意： 中音萨克斯是降 E 调移调乐器 —— 记谱比实音高大六度。谱面写 B♭3–F♯6，实际出声 D♭3–A♭5。高音区可再上探，但需特殊指法。"}
 ```
 
 - 实音 D♭3–A♭5，约两个半八度 —— 不宽，但覆盖了最适合歌唱的音区。
@@ -245,7 +246,6 @@ source_level: B
 
 而它的两个"对照物"分别是 [[instrument:clarinet|单簧管]]（同驱动、异管形）与
 [[instrument:oboe|双簧管]]（异驱动、同管形）—— 三条并排看，木管分类的两个维度就闭合了。
-
 :::
 
 ::: en
@@ -263,7 +263,7 @@ Two things about it are commonly misread: **it is made of metal yet belongs to t
 | **Family** | Western · Woodwinds (saxophone family) |
 | **Bayin** | Not applicable — a Chinese system; the saxophone is outside it |
 
-> ⚠️ **One conceptual point**: the saxophone is **made of brass**, but it is not a brass instrument.
+> 注意： **One conceptual point**: the saxophone is **made of brass**, but it is not a brass instrument.
 > There is only one test: what vibrates to make the sound. Brass instruments use the lips; the
 > saxophone uses a reed — so in Hornbostel–Sachs it is an aerophone · reed instrument, kin to the
 > [[instrument:clarinet|clarinet]], and unrelated to the trumpet family.
@@ -359,7 +359,7 @@ The clarinet family uses the same general approach: basic fingerings transfer wh
 ## Range
 
 ```range
-{"range":"D♭3–A♭5","written":"B♭3–F♯6","common":"D♭3–F5","caption":"中音萨克斯的记谱音域与实音音域","caption_en":"The alto saxophone: notated range above, sounding range below","note":"⚠️ 中音萨克斯是降 E 调移调乐器 —— 记谱比实音高大六度。谱面写 B♭3–F♯6，实际出声 D♭3–A♭5。高音区可再上探，但需特殊指法。"}
+{"range":"D♭3–A♭5","written":"B♭3–F♯6","common":"D♭3–F5","caption":"中音萨克斯的记谱音域与实音音域","caption_en":"The alto saxophone: notated range above, sounding range below","note":"注意： 中音萨克斯是降 E 调移调乐器 —— 记谱比实音高大六度。谱面写 B♭3–F♯6，实际出声 D♭3–A♭5。高音区可再上探，但需特殊指法。"}
 ```
 
 - Sounding D♭3–A♭5, about two and a half octaves — not wide, but covering the most singable register.

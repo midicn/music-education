@@ -29,11 +29,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「管风琴属**气鸣**乐器 —— 振动的是音管内的空气柱」依 Hornbostel–Sachs 分类
   - 「音管分两大类：**哨管**（气流切过棱边）与**簧管**（气流使簧片振动）」依管风琴制作通识
   - 「音域随乐器差别极大，常见约 C2–C7；大型管风琴可超出此范围」依通行乐器资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -50,7 +51,7 @@ source_level: B
 | **所属族** | 西洋 · 键盘（气鸣支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，管风琴不在其中 |
 
-> ⚠️ **一个概念上的要点**：管风琴把"键盘"这个界面的性质讲得最清楚。
+> 注意： **一个概念上的要点**：管风琴把"键盘"这个界面的性质讲得最清楚。
 > 在钢琴上，按键 = 击打（一次动作对应一次发声）；
 > 在管风琴上，按键 = 开阀（按住多久，声音就持续多久）。
 > 所以管风琴的键盘不是"打击装置"，而更像一组开关 ——
@@ -245,7 +246,6 @@ source_level: B
 [[instrument:harmonium|簧风琴]] · [[instrument:accordion|手风琴]] · [[instrument:harmonica|口琴]]。
 它们与管风琴同属气鸣，但发声体从"空气柱"换成了"簧片" ——
 这一换，带来了一整套不同的乐器（也与木管的簧片形成区分）。
-
 :::
 
 ::: en
@@ -262,7 +262,7 @@ note is an independent voice.**
 | **Family** | Western · Keyboard (aerophone branch) |
 | **Bayin** | Not applicable — a Chinese system; the organ is outside it |
 
-> ⚠️ **One conceptual point**: **the organ explains the "keyboard" interface most clearly.**
+> 注意： **One conceptual point**: **the organ explains the "keyboard" interface most clearly.**
 > On a piano, a key = **a strike** (one action, one sound);
 > on an organ, a key = a valve (hold it and the sound lasts as long as you hold).
 > So an organ keyboard is not a percussion device but a set of switches — which also means it **has no

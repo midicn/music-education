@@ -25,15 +25,15 @@ instances:
 sources:
   - "https://www.nidcd.nih.gov/health/taking-care-your-voice"
   - "https://onlinelibrary.wiley.com/doi/abs/10.1002/j.1538-7305.1972.tb02651.x"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 吹一口气，两片声带自己响
 
 把嘴唇放松，吹气，它们会自己振动。声带做的是同一件事：肺给出气压，两片声带靠拢，气流经过，振动自己维持下去，不需要神经一下一下地敲。神经只负责设条件：闭合多紧、拉多长、张力多大。
@@ -123,10 +123,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:voice]]、[[instrument:children-voice]]、[[instrument:talk-box]]、[[instrument:auto-tune]]、[[concept:timbre]]、[[concept:pitch]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 发声原理 |
+| 英文名 | How the voice works |
+| 站内分类 | I13 |
+| 一句话 | 肺部气流支持声带振动，声道共鸣进一步改变音色 |
 :::
 
 ::: en
-
 ## One breath turns two folds into an instrument
 
 Relax your lips and blow: they start to buzz. The vocal folds do the same. The lungs supply pressure, the folds come together, air passes, and the vibration sustains itself without a nerve striking it beat by beat. Nerves only set the conditions: how tightly the folds close, how long they are, how much tension they carry.
@@ -210,4 +218,13 @@ The vibrating vocal folds provide the source, while the throat, mouth and nasal 
 ## Related entries
 
 See also: [[instrument:voice]], [[instrument:children-voice]], [[instrument:talk-box]], [[instrument:auto-tune]], [[concept:timbre]], [[concept:pitch]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 发声原理 |
+| English name | How the voice works |
+| Site category | I13 |
+| In one line | Air from the lungs supports vocal-fold vibration, with vocal-tract resonance further shaping the sound |
 :::

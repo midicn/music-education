@@ -11,7 +11,7 @@ tags: [法律, 免责]
 tags_en: [legal, disclaimer]
 alias: [Disclaimer, 免责]
 order: 93
-updated: 2026-12-31
+updated: 2027-01-02
 sources:
   - 本站法律与合规文本互证：使用条款、免责声明、隐私政策、版权与侵权通知（2026-12-31 修订）。
   - 公开法律法规与监管要求核对说明：具体适用与法律意见请咨询专业人士（2026-12-31 核对）。
@@ -19,6 +19,7 @@ reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

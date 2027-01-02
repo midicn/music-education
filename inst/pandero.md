@@ -33,11 +33,12 @@ sources:
  - **代表演奏家**：「**Paulinho Da Costa · Airto Moreira · Marcos Suzano · Cyro Baptista · Carlinhos Pandeiro de Ouro**」；当代国际可见的大家「**Marcos Suzano 与 Bernardo Aguiar**」；巴西国内的参考人物「**Jorginho do Pandeiro 与 Celsinho Silva**」依专题类资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「潘德罗属**膜鸣**（Membranophone · 单面框鼓），框边小钹令它兼有**体鸣**成分——与铃鼓同为「一件乐器跨两个打击分类」」依 Hornbostel–Sachs 分类
  - 「**无固定音高**」依分类 —— 鼓面张力可调，演奏者**在高低音色间选择**而非奏出确定音阶，故不生成音域图
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -226,7 +227,7 @@ Sule Greg Wilson（卡罗来纳巧克力滴乐队，格莱美专辑《Genuine Ne
  </g>
 
  <text x="20" y="344" font-size="10.5" fill="#E8C547"> 天然皮能出低音（塑料皮不能）· 「许多场合两者同时演奏，互为支撑」</text>
- <text x="20" y="364" fill="#6E6A64" font-size="10">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="364" fill="#6E6A64" font-size="10">注意： 示意图：按文字描述绘制，非实物比例。</text>
 </svg>
 ```
 
@@ -444,7 +445,7 @@ one is a bell with a drum attached; the other is a drum with a bell attached.
  </g>
 
  <text x="20" y="344" font-size="10.5" fill="#E8C547"> natural skin gets the bass tones（plastic cannot）· 「许多场合两者同时演奏，互为支撑」</text>
- <text x="20" y="364" fill="#6E6A64" font-size="10">⚠️ Schematic: drawn from the text, not to scale.</text>
+ <text x="20" y="364" fill="#6E6A64" font-size="10">注意： Schematic: drawn from the text, not to scale.</text>
 </svg>
 ```
 

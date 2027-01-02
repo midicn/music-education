@@ -27,7 +27,7 @@ sources:
  - 「排鼓是**鼓类乐器的新品种**，**出现于 20 世纪 60 年代初**，由**中央广播民族乐团蔡惠泉 · 杨竞明**等根据民间常用的**中型堂鼓和腰鼓**改革制作而成，以后又不断有所改进」依通行乐器资料
  - 「另有资料说明它是**根据浙江吹打乐中中型堂鼓和腰鼓的组合特点**、在堂鼓基础上研制而成，称作「**套鼓**」，也叫排鼓」依通行乐器资料
  - 「排鼓由**五个**大小不同 · 发音有别的鼓组成一套；**鼓身高 29 至 33.3 厘米**，上口面直径 **16.7 至 37 厘米**，下口面直径 **11.7 至 37 厘米**」（另有资料记作「一般由**四至七只**组成」）依通行乐器资料
- - 「**每个鼓的两面鼓框外径相同而内径不一，可发出音高不同的两个音来，故五个鼓有十个音**」依通行乐器资料；⚠️ 来源只说明「内径不一 → 音高不同」，**未说明方向**，本页因此**不补方向**（见「常见误解」）
+ - 「**每个鼓的两面鼓框外径相同而内径不一，可发出音高不同的两个音来，故五个鼓有十个音**」依通行乐器资料；注意： 来源只说明「内径不一 → 音高不同」，**未说明方向**，本页因此**不补方向**（见「常见误解」）
  - 「**每个鼓的两面都装有调音设备，调音幅度可达四或五度，可根据实际需要定音**」依通行乐器资料
  - 「鼓身固定在一个**可以升降的特制鼓架上**，鼓架上端为「**U**」形架，**鼓身置于架中可以翻转进行音高选择**」依通行乐器资料
  - 「排鼓**也是定音鼓**，其两面都装有调音设备」依通行乐器资料
@@ -36,13 +36,14 @@ sources:
  - 「**吉林省歌舞剧院于延河与苏州民族乐器三厂合作**，研制成由**十三面鼓**组成的排鼓，**鼓身用玻璃钢制作**，鼓和架为**插口式结合**，已用于舞台演出」依通行乐器资料
  - 「**整体架五音排鼓**由刘汉林与济南鼓韵打击乐器厂王令新共同设计制作，在原来**分体架**的基础上组合成**整体架**，演出前方便移动、适合赶场，**可以拆装**，也方便长途运输」依通行乐器资料
  - 「排鼓用于**民乐合奏 · 音乐会表演及专业教学**，并**被纳入中国打击乐专业教学体系作为核心乐器**」依通行乐器资料
- - ⚠️ **同名异物**：「**曹屯排鼓 · 庆源排鼓（相传起源于北宋）· 长信排鼓**等被列入省级非物质文化遗产名录」——这些指的是**各地的民间鼓乐**，与上面这件 20 世纪 60 年代研制的**民族乐队乐器**不是同一件事
+ - 注意： **同名异物**：「**曹屯排鼓 · 庆源排鼓（相传起源于北宋）· 长信排鼓**等被列入省级非物质文化遗产名录」——这些指的是**各地的民间鼓乐**，与上面这件 20 世纪 60 年代研制的**民族乐队乐器**不是同一件事
  - 「排鼓属于八音中的**革**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -177,12 +178,20 @@ source_level: B
 {"type":"instrument","drum":50,"synth":"perc","phrase":[50,48,45,43,41],"label":"排鼓的一套：从高音鼓到低音鼓","label_en":"A paigu set — from the highest drum down to the lowest","hint":"五下由高到低 —— 通用打击乐表里没有排鼓，这里借五个「通鼓」键近似；真实的排鼓每一面都能调四到五度，而且可以翻转鼓身换音","hint_en":"Five strokes, high to low. General MIDI has no paigu, so five tom keys stand in. A real paigu can be retuned by a fourth or a fifth on each head, and the shell can be turned over to select the other head."}
 ```
 
-
 排鼓没有固定音高，调的是鼓皮松紧与相对高低。
 
 ## 相关条目
 
 进一步对照：[[concept:pitch]]、[[concept:timbre]]、[[instrument:tanggu]]、[[instrument:bangu]]、[[instrument:yunluo]]、[[instrument:timpani]]、[[instrument:bianqing]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 排鼓 |
+| 英文名 | Paigu (set of tuned drums) |
+| 站内分类 | I10 |
+| 一句话 | 五个鼓，十个音 —— 而且每一个都可以当场改 |
 :::
 
 ::: en
@@ -321,4 +330,13 @@ Paigu has no definite pitch; tuning is relative, by head tension.
 ## Related entries
 
 See also: [[concept:pitch]], [[concept:timbre]], [[instrument:tanggu]], [[instrument:bangu]], [[instrument:yunluo]], [[instrument:timpani]], [[instrument:bianqing]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 排鼓 |
+| English name | Paigu (set of tuned drums) |
+| Site category | I10 |
+| In one line | Five drums, ten notes — and every one of them can be retuned on the spot |
 :::

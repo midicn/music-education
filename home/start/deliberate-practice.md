@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用练习方法研究常识整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -38,8 +39,8 @@ source_level: B
 
 不要以「曲子」为单位练，要以「问题」为单位练：
 
-- ❌「今天练这首奏鸣曲」——太大，无从下手；
-- ✅「第 8 小节换把时有杂音」——具体、可验证、一晚上能解决。
+- 「今天练这首奏鸣曲」——太大，无从下手；
+- 「第 8 小节换把时有杂音」——具体、可验证、一晚上能解决。
 
 一个可用的自检：**如果把你的问题讲给别人听，别人能立刻听懂吗？** 能，说明它足够具体。
 
@@ -100,8 +101,7 @@ source_level: B
 - [第 13 课 · 和声听辨练习](../../course/course-l13-earing/)
 - [第 27 课 · 音色听辨练习](../../course/course-l27-timbre/)
 - [第 32 课 · 毕业项目](../../course/course-l32-capstone/)
-
-
+:::
 
 ::: en
 "I have practised for three years" — the most deceptive word in that sentence is **"practised"**. Same three years: one person solved a thousand problems; another played the same pass a thousand times.
@@ -112,8 +112,8 @@ Three moves turn practice into progress.
 
 Practise in units of **problems**, not pieces:
 
-- ❌ "Today I will practise the sonata" — too big to start;
-- ✅ "The shift in bar 8 buzzes" — specific, testable, solvable tonight.
+-  "Today I will practise the sonata" — too big to start;
+-  "The shift in bar 8 buzzes" — specific, testable, solvable tonight.
 
 A usable self-check: **if you told this problem to someone else, would they get it at once?** If yes, it is specific enough.
 
@@ -174,5 +174,4 @@ For the starting question “Practice That Works — Three Moves”, the lessons
 - [Lesson 13 · Harmonic Ear Training](../../course/course-l13-earing/)
 - [Lesson 27 · Timbre Ear Training](../../course/course-l27-timbre/)
 - [Lesson 32 · Capstone Project](../../course/course-l32-capstone/)
-
-
+:::

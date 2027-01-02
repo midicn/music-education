@@ -22,11 +22,12 @@ instances:
 sources:
   - Steve Barrow and Peter Dalton, The Rough Guide to Reggae（Rough Guides, 2004），用于核对金斯敦录音室与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Ska，用于交叉核对风格特征
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -59,9 +60,9 @@ Skatalites 的 Don Drummond 与 Tommy McCook 定义了器乐编制，Prince Bust
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":140,"cycles":4,"label":"反拍上的短挑","label_en":"A short chop on the offbeat","hint":"把重音放在每两个八分音符的后一个，就是吉他的反拍","hint_en":"Accent the second of every two eighths and you have the guitar's offbeat"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《斯卡》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:syncopation]]展开；音色参照可对照[[instrument:trumpet]]、[[instrument:electric-guitar]]。条目附带的 3 条曲库参照（groove-000662、groove-000663、groove-000193）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+[[period:contemporary]]、[[glossary:syncopation]]、[[instrument:trumpet]]、[[instrument:electric-guitar]]
 :::
 
 ::: en
@@ -93,10 +94,4 @@ The common claim is that ska is a kind of reggae. Chronologically it comes first
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":140,"cycles":4,"label":"A short chop on the offbeat","hint":"Accent the second of every two eighths and you have the guitar's offbeat"}
 ```
-
-## Verification notes
-
-For Ska, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:syncopation]]; timbre references include [[instrument:trumpet]], [[instrument:electric-guitar]]. The 3 catalogue references (groove-000662, groove-000663, groove-000193) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
 :::

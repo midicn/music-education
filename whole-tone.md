@@ -24,11 +24,12 @@ sources:
   - "https://hybrid-pedagogy.github.io/openmusictheory/triads.html"
   - 全音音阶由六个全音构成、八度被等分为六份，属乐理通则
   - 全音音阶在印象派（尤其德彪西）中的使用，为音乐史通行记载
-updated: 2026-11-02
+updated: 2027-01-02
 reviewed_on: 2026-11-02
 next_review: 2027-05-01
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -23,11 +23,12 @@ instances:
 sources:
   - 阿尔贝尼兹生平、童年巡演与巴黎晚年，参 The New Grove Dictionary of Music and Musicians 的 Albéniz 条目
   - 《伊比利亚》与佩德雷尔民族乐派主张的背景，参通行西班牙音乐研究，实例说明由本站撰写
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,13 +58,9 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E4","E4","F4","G4","G#4","A4","G#4","G4","F4","E4","B3","E4"],"label":"阿尔贝尼兹：重复音里的吉他回声","label_en":"Albéniz: a guitar echo in repeated notes","hint":"借钢琴近似《阿斯图里亚斯》，听同一个音被反复敲响，低音像空弦一样托住旋律。","hint_en":"A piano stands in for Asturias: hear one note struck over and over while the bass holds like an open string."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《阿尔贝尼兹》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:character-piece]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-005830、giantmidi-005844、giantmidi-005832、giantmidi-005828）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:romantic]]、[[instrument:piano]]、[[glossary:character-piece]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:romantic]]、[[instrument:piano]]、[[glossary:character-piece]]
 :::
 
 ::: en
@@ -92,13 +89,4 @@ He carried Spanish piano music from the salon into the concert programme. **The 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E4","E4","F4","G4","G#4","A4","G#4","G4","F4","E4","B3","E4"],"label":"Albéniz: a guitar echo in repeated notes","label_en":"Albéniz: a guitar echo in repeated notes","hint":"A piano stands in for Asturias: hear one note struck over and over while the bass holds like an open string.","hint_en":"A piano stands in for Asturias: hear one note struck over and over while the bass holds like an open string."}
 ```
-
-## Verification notes
-
-For Isaac Albéniz, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:character-piece]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-005830, giantmidi-005844, giantmidi-005832, giantmidi-005828) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:romantic]], [[instrument:piano]], [[glossary:character-piece]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

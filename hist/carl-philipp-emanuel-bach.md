@@ -23,11 +23,12 @@ instances:
 sources:
   - 巴赫生平、柏林与汉堡职位及 H 编号，参 The New Grove Dictionary of Music and Musicians 的 Bach, Carl Philipp Emanuel 条
   - 《试论键盘演奏的正确方式》1753 年与 1762 年两卷，参通行十八世纪键盘研究；实例说明为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -58,13 +59,9 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["F#4","A4","C#5","E5","D5","C#5","B4","A4"],"label":"幻想曲的语气，长音之后突然转向","label_en":"The rhetoric of a fantasia, a turn after a long note","hint":"以钢琴近似他偏爱的古钢琴。真实段落节奏自由，句尾常有短促的叹息音型，这里只给出音高轮廓。","hint_en":"A piano stands in for the clavichord he preferred. The real passage is rhythmically free, with short sighing figures at the ends of phrases; here you hear only the contour."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《C. P. E. 巴赫》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:fantasia]]展开；音色参照可对照[[instrument:clavichord]]。条目附带的 4 条曲库参照（giantmidi-001704、giantmidi-001633、giantmidi-001625、giantmidi-001672）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:classical]]、[[instrument:clavichord]]、[[glossary:fantasia]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:classical]]、[[instrument:clavichord]]、[[glossary:fantasia]]
 :::
 
 ::: en
@@ -94,13 +91,4 @@ He turned keyboard music from the performance of counterpoint into the expressio
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["F#4", "A4", "C#5", "E5", "D5", "C#5", "B4", "A4"], "label": "The rhetoric of a fantasia, a turn after a long note", "label_en": "The rhetoric of a fantasia, a turn after a long note", "hint": "以钢琴近似他偏爱的古钢琴。真实段落节奏自由，句尾常有短促的叹息音型，这里只给出音高轮廓。", "hint_en": "A piano stands in for the clavichord he preferred. The real passage is rhythmically free, with short sighing figures at the ends of phrases; here you hear only the contour."}
 ```
-
-## Verification notes
-
-For C. P. E. Bach, its time coordinate is [[period:classical]]; further reading centres on [[glossary:fantasia]]; timbre references include [[instrument:clavichord]]. The 4 catalogue references (giantmidi-001704, giantmidi-001633, giantmidi-001625, giantmidi-001672) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:classical]], [[instrument:clavichord]], [[glossary:fantasia]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

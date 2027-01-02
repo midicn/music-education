@@ -24,11 +24,12 @@ instances:
 sources:
   - 拍号写在谱号与调号之后、第一小节之前；中途更换写在新小节开头，为记谱法通则
   - C 与 ¢ 记号的历史来源（中世纪记谱符号）及其与现代 4/4、2/2 的对应，为音乐史与记谱法通行记载
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

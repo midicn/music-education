@@ -25,11 +25,12 @@ sources:
   - **弦的分工**：「**在某些类型的杜塔尔上，只有第一根弦用手指按弦，第二根弦作为持续音**；在另一些类型上，**第二根弦也会被按弦，通常用拇指**」；「有**钢丝弦五根，内 · 外两弦同度合并为一组**」——（同族弹布尔的记法可作对照）；「张两根纵弦，按**四度 · 五度和同度关系定弦**」；「在某些类型的杜塔尔上，只有第一根弦用手指按弦，**第二根弦作为持续音**」依新格罗夫音乐与音乐家辞典与辞书资料
   - **来源（权威辞书）**：「各种类型的杜塔尔被认为源自**霍拉桑（Khorāssān）的古代弹拨尔（tanbūr）**」；「以其各种形式，杜塔尔因其所属的民族群体（**乌兹别克 · 塔吉克 · 土库曼或维吾尔**）或其发现的地域（霍拉桑或赫拉特）而为人所知」；共同特征：「**细长且略微锥形的琴颈；由桑木制成的面板；弦品的使用；以及（最初）两根**过去由**丝或肠衣**制成的琴弦」；「丝弦仍用于乌兹别克和维吾尔杜塔尔，但从 **20 世纪中期开始采用钢弦**」依新格罗夫音乐与音乐家辞典
   - 「都塔尔属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -81,7 +82,7 @@ source_level: B
   </g>
   <text x="20" y="332" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">琴身呈梨形，用桑木 · 杏木或核桃木；琴杆细长，「外形像个长柄的大水瓢」，与弹布尔的构造相近。</text>
   <text x="20" y="354" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">它的面板「无出音孔」—— 面板是一整块，共鸣箱本身才是关键部件；全长约 120 厘米。</text>
-  <text x="20" y="376" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：弦 · 品位与共振腹腔按文字描述绘制，非实物比例。</text>
+  <text x="20" y="376" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：弦 · 品位与共振腹腔按文字描述绘制，非实物比例。</text>
 </svg>
 ```
 
@@ -122,7 +123,7 @@ source_level: B
     <text x="524" y="218" text-anchor="middle">第二弦作持续音</text>
     <text x="524" y="242" text-anchor="middle" fill="#E8C547">「旋律 ＋ 底」</text>
   </g>
-  <text x="20" y="290" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 三图只画"弦的职责"，不按弦径 · 张力与实际间距；都塔尔为两根弦。</text>
+  <text x="20" y="290" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 三图只画"弦的职责"，不按弦径 · 张力与实际间距；都塔尔为两根弦。</text>
   <text x="20" y="312" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">三件琴常同台：都塔尔与弹布尔「二重奏」，热瓦甫与手鼓在宴席上同席。</text>
   <text x="20" y="334" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">三件弦乐器，三种分工：谁主奏，谁伴奏，谁只负责共鸣。</text>
 </svg>
@@ -143,7 +144,7 @@ source_level: B
 最有特色的一种用法是弹唱：自弹自唱，声音不大，维吾尔妇女尤其喜欢这样用。一把小声的琴，成了家里最常被拿起来的那一件。
 
 ```range
-{"range":"C3–C5","caption":"都塔尔的音域（示意：两弦 · 十六至十八品）","caption_en":"Dutar range — schematic: two strings, 16-18 frets","note":"都塔尔属拨弦弦鸣乐器。形制：两根纵弦，按四度 · 五度和同度关系定弦；琴颈上缠丝弦品位十六至十八个（大者 17 · 小者 14）。⚠️ 未见公开的实测音域记载，本图按两弦与品位数量取约两个八度示意，不代表实测值。记谱即实音。"}
+{"range":"C3–C5","caption":"都塔尔的音域（示意：两弦 · 十六至十八品）","caption_en":"Dutar range — schematic: two strings, 16-18 frets","note":"都塔尔属拨弦弦鸣乐器。形制：两根纵弦，按四度 · 五度和同度关系定弦；琴颈上缠丝弦品位十六至十八个（大者 17 · 小者 14）。注意： 未见公开的实测音域记载，本图按两弦与品位数量取约两个八度示意，不代表实测值。记谱即实音。"}
 ```
 
 ```audiolab
@@ -161,6 +162,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:pitch]]、[[concept:timbre]]、[[instrument:tanbur]]、[[instrument:rewapu]]、[[instrument:pipa]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 都塔尔 |
+| 英文名 | Dutar |
+| 站内分类 | I8 |
+| 一句话 | 名字里写着"两条弦" —— 以及三件琴的三种弦分工 |
 :::
 
 ::: en
@@ -210,7 +220,7 @@ Three plucked instruments on the same ground divided several strings three ways:
   </g>
   <text x="20" y="332" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">A pear-shaped body of mulberry, apricot or walnut; the slender neck makes it "a long-handled ladle."</text>
   <text x="20" y="354" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Its soundboard has no sound holes — one solid board, with the cavity itself as the key part. About 120 cm long.</text>
-  <text x="20" y="376" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: strings, frets and cavity after the text, not to scale.</text>
+  <text x="20" y="376" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: strings, frets and cavity after the text, not to scale.</text>
 </svg>
 ```
 
@@ -251,7 +261,7 @@ Three plucked instruments on the same ground divided several strings three ways:
     <text x="524" y="218" text-anchor="middle">second a drone</text>
     <text x="524" y="242" text-anchor="middle" fill="#E8C547">"melody plus floor"</text>
   </g>
-  <text x="20" y="290" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Only the jobs of the strings are drawn; gauges, tension and spacing are not to scale. The dutar has two.</text>
+  <text x="20" y="290" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Only the jobs of the strings are drawn; gauges, tension and spacing are not to scale. The dutar has two.</text>
   <text x="20" y="312" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The three often share a stage: dutar duets with tanbur; rawap sits at the feast beside the drum.</text>
   <text x="20" y="334" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Writing thread: ㊺ strings divide labour → ㊻ one question two answers → ㊼ three divisions (this page).</text>
 </svg>
@@ -270,7 +280,7 @@ The dutar is not loud and its tone is soft: **busy in the hand, quiet in the ear
 Which is why its setting is not a concert hall but a room. Family amusement, weddings, festivals, and accompaniment in the Twelve Muqam. A Uyghur saying goes: without a dutar there is no feast. It is called the mother of Uyghur instruments and is among the most widespread plucked instruments of the region. Its most characteristic use is song — self-accompanied, quiet enough for a room, and Uyghur women in particular like to sing this way.
 
 ```range
-{"range":"C3–C5","caption":"都塔尔的音域（示意：两弦 · 十六至十八品）","caption_en":"Dutar range — schematic: two strings, 16-18 frets","note":"都塔尔属拨弦弦鸣乐器。形制：两根纵弦，按四度 · 五度和同度关系定弦；琴颈上缠丝弦品位十六至十八个（大者 17 · 小者 14）。⚠️ 未见公开的实测音域记载，本图按两弦与品位数量取约两个八度示意，不代表实测值。记谱即实音。"}
+{"range":"C3–C5","caption":"都塔尔的音域（示意：两弦 · 十六至十八品）","caption_en":"Dutar range — schematic: two strings, 16-18 frets","note":"都塔尔属拨弦弦鸣乐器。形制：两根纵弦，按四度 · 五度和同度关系定弦；琴颈上缠丝弦品位十六至十八个（大者 17 · 小者 14）。注意： 未见公开的实测音域记载，本图按两弦与品位数量取约两个八度示意，不代表实测值。记谱即实音。"}
 ```
 
 ```audiolab
@@ -288,4 +298,13 @@ Sanubar Tursun, from a musical family in Ili and trained in yangqin and composit
 ## Related entries
 
 See also: [[concept:pitch]], [[concept:timbre]], [[instrument:tanbur]], [[instrument:rewapu]], [[instrument:pipa]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 都塔尔 |
+| English name | Dutar |
+| Site category | I8 |
+| In one line | A name that says "two strings" — and three ways to divide a lute's strings |
 :::

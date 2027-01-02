@@ -23,15 +23,15 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 三味线形制（三弦 · 皮膜琴身 · 无品长颈 · 拨子）与三种用法，参 Wikipedia 与 Grove 的 "Shamisen" 条目
   - https://www.oxfordmusiconline.com/grovemusic · 津轻三味线与高桥竹山，参 Grove 与 Groemer, The Spirit of Tsugaru
   - 曲库曲库无三味线录音
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 三味线是**用噪音打拍子**。三根弦、方形琴身蒙皮、无品长颈；右手的大拨子先撞皮再扫弦，那一下「啪」就是重拍。
 
 ## 主线：噪音就是拍点
@@ -59,7 +59,7 @@ source_level: B
 2. sawari 是设计：嗡声可以调，被保留下来成为音色。
 3. 三种岗位：义太夫叙事、长呗舞蹈、民谣自弹自唱，同一件琴三种时间感。
 
-### HS 分类
+## HS 分类
 
 | 项 | 内容 |
 |---|---|
@@ -103,7 +103,6 @@ source_level: B
 :::
 
 ::: en
-
 The shamisen **keeps time with noise**: three strings, a square skin-covered body, a fretless neck, and a big plectrum that hits skin before strings.
 
 ## The main line: noise is the beat
@@ -129,7 +128,7 @@ Three jobs: gidayū (bunraku) pits a narrator against a thick-necked shamisen; n
 2. Sawari is designed: the buzz is adjustable and kept as tone.
 3. Three jobs: gidayū narrates, nagauta drives dance, min'yō accompanies itself.
 
-### HS classification
+## HS classification
 
 | Item | Content |
 |---|---|

@@ -30,15 +30,15 @@ sources:
   - 「音域约 F4–C8（视琴条数）」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「木琴条更硬更薄、共鸣管更短，因此音色比马林巴更干更脆、余音更短」依乐器制作与声学通识
   - 「**木条越短 → 音越高**」依板振动原理（频率与长度的平方成反比）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 槌子落下去，声音在一瞬之内就没了。木琴不是不会响，是响完立刻收，干净得像关上一只抽屉。
 
 | 项 | 内容 |
@@ -152,6 +152,22 @@ F4 到 C8，常用的那段是 C5 到 C7。它住在乐队的高处，一段快�
 
 下次听见一串跑得极快、每个音都清楚的木声，多半就是它。
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 木琴 |
+| 英文名 | Xylophone |
+| 站内分类 | I4 |
+| 一句话 | 硬木条加共鸣管的体鸣乐器，音色干、脆、颗粒清楚 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
+
+## 相关条目
+
+进一步对照：[[instrument:marimba|马林巴]]、[[instrument:glockenspiel|钟琴]]、[[concept:register|音区]]。
 :::
 
 ::: en
@@ -268,4 +284,21 @@ Half the colour is in the mallet. Hard rubber, wood or plastic gives the brittle
 It cannot sing. The tail is too short for legato, so it punctuates rather than phrases; the marimba draws the line, the xylophone cuts it into grains.
 
 Next time a passage runs fast with every note distinct and wooden, it is probably this one.
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 木琴 |
+| English name | Xylophone |
+| Site category | I4 |
+| In one line | Hard wooden bars over resonators — a dry, brittle, clearly grained idiophone |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
+
+## Related entries
+
+进一步对照：[[instrument:marimba|马林巴]]、[[instrument:glockenspiel|钟琴]]、[[concept:register|音区]]。
 :::

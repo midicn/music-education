@@ -20,11 +20,12 @@ alias:
 order: 751
 sources:
   - "midicn 周更短视频脚本库（2027-01-01），脚本与知识卡为原创，依 CC BY 4.0 许可。"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh
@@ -45,6 +46,7 @@ source_level: "B"
 ## 返回总排期
 
 回到 [周更短视频 12 周排期](../) 查看全部 12 周，或前往 [音频导读总目录](../../audio-guides/) 收听同主题的 3–5 分钟讲解；想按主题系统阅读，进入 [本站主题枢纽](https://theo.midicn.com/hubs/hub-theory-30-days/)。
+:::
 
 ::: en
 The **main-site navigation page** for week 1 of the short-video library: the three 45-second vertical scripts and the knowledge card now live on the music-history, theory, production and AI-music subdomains, while this page keeps the weekly entry and links.
@@ -64,3 +66,4 @@ The **main-site navigation page** for week 1 of the short-video library: the thr
 ## Back to the slate
 
 Return to the [weekly short-video slate](../) for all twelve weeks, or visit the [audio guide index](../../audio-guides/) for a three-to-five-minute companion. For full articles on the topic, open the [topic hub](https://theo.midicn.com/hubs/hub-theory-30-days/).
+:::

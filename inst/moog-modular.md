@@ -34,15 +34,15 @@ sources:
  - **模块化的衰退与复兴（时间线）** —— 「**1979 年复音预置合成器洪流**（Prophet-5 · Jupiter-4）——**第一代模块化的黄金时代落幕**」；「**1983 年 MIDI 到来，模块化退入地下**——学术工作室、实验作曲家与忠实的地下社群」；「**2010s：Eurorack 复兴**（Make Noise · Mutable Instruments 等）」依专题类资料
  - **标准的确立** —— 「**Moog 的设计为合成器行业确立了多项标准：1V/octave CV 控制、连接与同步多组件的脉冲触发信号**」（与 voltage-control 条呼应：**1V/oct 与 GATE 从此成为行业方言**）
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「合成器属**电鸣**（Electrophone · 电子振荡 + 电压控制）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 同一套电压，两种性格
 
 1963 年，Buchla 在旧金山做出没有键盘的合成器，触板加序列器，要的是一种新的音色语言。第二年，纽约的 Robert Moog 把键盘接了上去。同一个原理，两种性格。
@@ -73,7 +73,7 @@ synthesizer 这个词比乐器本身更老：1929 年法国的 Coupleux-Givelet 
 
 1979 年复音预置合成器涌来，1983 年 MIDI 到来，模块化退进地下室；2010 年代 Eurorack 把它带了回来。Keith Emerson 巡演时带的那面墙没有消失，只是先变小，又长回来。
 
-### HS 分类
+## HS 分类
 
 | 项 | 内容 |
 |---|---|
@@ -124,7 +124,7 @@ synthesizer 这个词比乐器本身更老：1929 年法国的 Coupleux-Givelet 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="312" fill="#E8C547"> Moog 梯形滤波器 = 减法合成的原型音色工具 —— 一件发明里最长寿的部分是一个部件</text>
  <text x="20" y="334" font-size="10" fill="#A9A49B"> 词源：1929 Coupleux-Givelet 首用「合成器」· 1956 RCA Mark I 正式引入（可编程而不可演奏）</text>
- <text x="20" y="356" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="356" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -137,8 +137,21 @@ synthesizer 这个词比乐器本身更老：1929 年法国的 Coupleux-Givelet 
 {"type":"instrument","gm":"Pad 3 (polysynth)","synth":"bowed","phrase":["C3","E3","G3","B3","C4","E4","G4"],"label":"模块化的垫底与巴洛克（借 polysynth pad 近似）","label_en":"Modular pads and baroque (a polysynth pad stands in)","hint":"模块化 Moog 的声音由 patch 决定——同一台机器既能唱巴洛克（Switched-On Bach）也能咆哮。这条采样里的垫底音色只取了它「像管弦乐」的一面。真实的两样特征听不出来：一是 patch 的自由度（声音由接线决定，拔线即白布）；二是单音本质——那张巴洛克专辑的复音是逐轨叠录出来的。","hint_en":"A modular Moog's voice is decided by its patch — the same machine sings baroque（Switched-On Bach）and snarls. This pad only takes its orchestral side. Two things are absent: the freedom of the patch（the wiring is the instrument; unplug it and you have a blank canvas）, and the monophonic truth — that album's counterpoint was layered track by track."}
 ```
 
-::: en
+## 条目速览
 
+| 项目 | 内容 |
+|---|---|
+| 中文名 | Moog 模块化合成器 |
+| 英文名 | The Moog modular synthesizer |
+| 站内分类 | I11 |
+| 一句话 | 东海岸的键盘哲学 —— 一面墙的模块，与让世界接受合成器的那张巴洛克专辑 |
+
+## 相关条目
+
+进一步对照：[[instrument:minimoog|Minimoog]]、[[instrument:voltage-control|电压控制]]、[[concept:timbre|音色]]。
+:::
+
+::: en
 ## One voltage, two temperaments
 
 In 1963 Buchla built a synthesizer in San Francisco with no keyboard at all: touch plates and sequencers, aimed at a new timbral language. The next year Robert Moog, in New York, wired a keyboard to his. Moog's reason was practical: a keyboard is a ready-made control-voltage generator, one fixed voltage per key. The East Coast victory was half philosophy, half the 1V/octave standard. Buchla sold far less, though Terry Riley and Steve Reich used his machines.
@@ -159,7 +172,7 @@ In 1968 Wendy Carlos recorded Switched-On Bach on a Moog modular: three Grammys,
 
 The word is older than the instrument: Coupleux and Givelet's machine was called one in 1929, and it settled in 1956 with the RCA Mark I, which played twelve tuning forks from punched paper, programmable but not playable. The Moog was the playable one. Polysynths flooded in from 1979, MIDI arrived in 1983, and modulars went underground until Eurorack brought them back.
 
-### HS class
+## HS class
 
 | Item | Content |
 |---|---|
@@ -210,7 +223,7 @@ The word is older than the instrument: Coupleux and Givelet's machine was called
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="312" fill="#E8C547"> Moog 梯形滤波器 = 减法合成的原型音色工具 —— 一件发明里最长寿的部分是一个部件</text>
  <text x="20" y="334" font-size="10" fill="#A9A49B"> 词源：1929 Coupleux-Givelet 首用「合成器」· 1956 RCA Mark I 正式引入（可编程而不可演奏）</text>
- <text x="20" y="356" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="356" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -222,4 +235,17 @@ The word is older than the instrument: Coupleux and Givelet's machine was called
 ```audiolab
 {"type":"instrument","gm":"Pad 3 (polysynth)","synth":"bowed","phrase":["C3","E3","G3","B3","C4","E4","G4"],"label":"模块化的垫底与巴洛克（借 polysynth pad 近似）","label_en":"Modular pads and baroque (a polysynth pad stands in)","hint":"模块化 Moog 的声音由 patch 决定——同一台机器既能唱巴洛克（Switched-On Bach）也能咆哮。这条采样里的垫底音色只取了它「像管弦乐」的一面。真实的两样特征听不出来：一是 patch 的自由度（声音由接线决定，拔线即白布）；二是单音本质——那张巴洛克专辑的复音是逐轨叠录出来的。","hint_en":"A modular Moog's voice is decided by its patch — the same machine sings baroque（Switched-On Bach）and snarls. This pad only takes its orchestral side. Two things are absent: the freedom of the patch（the wiring is the instrument; unplug it and you have a blank canvas）, and the monophonic truth — that album's counterpoint was layered track by track."}
 ```
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | Moog 模块化合成器 |
+| English name | The Moog modular synthesizer |
+| Site category | I11 |
+| In one line | The East Coast keyboard philosophy — a wall of modules, and the baroque album that made the world accept the synthesizer |
+
+## Related entries
+
+进一步对照：[[instrument:minimoog|Minimoog]]、[[instrument:voltage-control|电压控制]]、[[concept:timbre|音色]]。
 :::

@@ -31,13 +31,14 @@ sources:
  - **各民族的名称（50 余种中举例）**：「鄂温克族称『**木库莲**』，蒙古族称『**阿胡敏儿**』，满族称『**莫库尼**』，彝族称『**洪洪**』或『**弄果**』（布拖彝称『**勒果**』），傣族称『**拜**』，黎族称『**口弓**』」；别名另有「**响篾 · 吹篾 · 弹篾 · 口弦琴**」依乐器资料
  - **世界性与扩散**：「（口簧）流行于世界大部分地区」；「爱斯基摩人 · 印第安人 · 北欧拉普人 · 北海道阿依努人等也擅用此类乐器」；「公元前 2000 年左右至公元 5 世纪，约 **2500 年**的历史中，在中国北方 · 蒙古高原以及俄罗斯南西伯利亚地区的**欧亚草原东部区域**，出土了一批早期口簧，它们基本结构相似，均为窄条薄片状，多属**拉线式**」；「如果将公元 2 世纪之前的口簧出土地点放置在地图上，**一条口簧从中国北方向欧亚草原扩散传播的线路就会自然显现出来**」；「口簧最初的传播可能与北方人群的北进及西迁相关……在进入匈奴文化区域后向欧亚草原东部扩散，同时向南进入中原地区」依新华社 · 中国日报资料
  - **用途与非遗**：「历史上，口簧广泛用于**情感交流 · 求爱 · 祭祀**等活动」；「多用于娱乐和男女社交活动」；「**2008 年布拖彝族口弦 · 2011 年北川羌族口弦**分别列入第二批和第三批**国家级非物质文化遗产名录**（遗产编号 Ⅱ-136 · 类别：传统音乐）」；「现为内蒙古自治区级非物质文化遗产」依非遗资料
- - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · ⚠️ **分类口径**：Hornbostel–Sachs 与多份中文报告归入**拨奏体鸣乐器**（并非气鸣）；中文另有把口簧与笙 · 巴乌同列为「自由簧」类部件的用法 —— 口径不同，本页按石峁考古报告与非遗资料的「**拨奏体鸣**」标注，并把它留在吹管编制里作为**边界件**说明依资料整理
+ - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 注意： **分类口径**：Hornbostel–Sachs 与多份中文报告归入**拨奏体鸣乐器**（并非气鸣）；中文另有把口簧与笙 · 巴乌同列为「自由簧」类部件的用法 —— 口径不同，本页按石峁考古报告与非遗资料的「**拨奏体鸣**」标注，并把它留在吹管编制里作为**边界件**说明依资料整理
  - 「口弦属于八音中的**竹**（多为竹制，亦有骨 · 铜 · 铁制）」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -80,7 +81,7 @@ source_level: B
  </g>
  <text x="20" y="330" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">石峁报告原话：一手轻捏框尾，将口簧「贴近唇部虚含」，另一手扯动线绳振动簧框，簧舌在「舌窗」中前后振动，</text>
  <text x="20" y="352" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">借助「口腔共鸣与舌位的变化」，发出「呷呷」「嗡嗡」的音律。</text>
- <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：形制按石峁窄条式与民间金属式综合绘制，非实物比例。</text>
+ <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：形制按石峁窄条式与民间金属式综合绘制，非实物比例。</text>
 </svg>
 ```
 
@@ -115,7 +116,7 @@ source_level: B
  <text x="20" y="312" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">尺寸：长约 8–9 厘米 · 宽约 1 厘米 · 厚仅 1–2 毫米 ——「中国最小的民族乐器」，四千年前就这么小。</text>
  <text x="20" y="334" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">同出器物：骨制管哨 · 陶制球哨 —— 它出土时，身边还躺着别的"声音"。</text>
  <text x="20" y="356" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">23 件（一说 20 余枚）· 3 件完整 · 制作需经切磨骨片 · 剔刻簧舌 · 簧尾钻孔 · 精细加工。</text>
- <text x="20" y="378" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 图为按出土描述绘制的示意；石峁遗址 2019 年入选「全国十大考古新发现」。</text>
+ <text x="20" y="378" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 图为按出土描述绘制的示意；石峁遗址 2019 年入选「全国十大考古新发现」。</text>
 </svg>
 ```
 
@@ -143,11 +144,9 @@ source_level: B
 {"type":"instrument","gm":"Kalimba","synth":"plucked","phrase":["C4","D4","E4","G4","A4","G4","E4"],"label":"一片簧的嗡嗡声（借卡林巴近似）","label_en":"A buzzing tongue — a few overtones (kalimba standing in)","hint":"口弦与卡林巴同属「拨簧体鸣」（同一大类），这里借「Kalimba」近似它金属簧的嗡嗡感；真实的旋律不来自乐器，来自演奏者口腔里选出的泛音","hint_en":"The jaw harp and the kalimba are both plucked idiophones, so the kalimba stands in; the real melody is chosen inside the player's mouth."}
 ```
 
-
-
 | 分类 | 归属 |
 |---|---|
-| HS 分类 | 体鸣（Idiophone · 拨奏体鸣）—— ⚠️ 不靠气流发声，是最特殊的一件 |
+| HS 分类 | 体鸣（Idiophone · 拨奏体鸣）—— 注意： 不靠气流发声，是最特殊的一件 |
 | 次级类型 | 框 ＋ 簧舌（多为框舌一体的自体簧）· 竹质 / 铜质（金属） · 手指弹拨或扯线振动 · 声音靠口腔共鸣与舌位变化成形 |
 | **所属族** | 中国 · 吹管（**边界件**）· 30 多个民族共有（蒙古 · 鄂温克 · 满 · 彝 · 羌 · 傣 · 黎……）· 世界性乐器 |
 | **八音** | **竹** —— 多为竹制（亦有骨 · 铜 · 铁制） |
@@ -155,6 +154,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:timbre]]、[[concept:harmonic-series]]、[[instrument:sheng]]、[[instrument:qiangdi]]、[[instrument:dizi]]、[[instrument:yu]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 口弦 |
+| 英文名 | Kouxian (jaw harp) |
+| 站内分类 | I7 |
+| 一句话 | 人类初音：一件 8 厘米的拨簧体鸣乐器 |
 :::
 
 ::: en
@@ -197,7 +205,7 @@ Pitch and melody are separated: the reed supplies a base vibration, and the audi
  </g>
  <text x="20" y="330" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Shimao report: one hand pinches the foot, the harp is "held loosely to the lips," the other pulls the string;</text>
  <text x="20" y="352" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">the tongue vibrates in its window, and "mouth resonance and tongue position" give a "chirring" hum.</text>
- <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic combining the Shimao strip form and folk metal harps; not to scale.</text>
+ <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic combining the Shimao strip form and folk metal harps; not to scale.</text>
 </svg>
 ```
 
@@ -232,7 +240,7 @@ It is the earliest and largest find of its kind, around four thousand years old.
  <text x="20" y="312" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">About 8–9 cm long, 1 cm wide, 1–2 mm thick — small 4,000 years ago too.</text>
  <text x="20" y="334" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Found with: bone pipe-whistles and clay ball-whistles — other "sounds" lay beside it.</text>
  <text x="20" y="356" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">23 pieces (some say 20-odd), 3 intact; making them took sawing, cutting the tongue, drilling the foot.</text>
- <text x="20" y="378" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Drawn to the excavation description; Shimao entered China's "top ten finds" list in 2019.</text>
+ <text x="20" y="378" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Drawn to the excavation description; Shimao entered China's "top ten finds" list in 2019.</text>
 </svg>
 ```
 
@@ -260,10 +268,9 @@ Its uses have stayed constant: courtship, ritual, amusement, company. Butuo Yi m
 {"type":"instrument","gm":"Kalimba","synth":"plucked","phrase":["C4","D4","E4","G4","A4","G4","E4"],"label":"一片簧的嗡嗡声（借卡林巴近似）","label_en":"A buzzing tongue — a few overtones (kalimba standing in)","hint":"口弦与卡林巴同属「拨簧体鸣」（同一大类），这里借「Kalimba」近似它金属簧的嗡嗡感；真实的旋律不来自乐器，来自演奏者口腔里选出的泛音","hint_en":"The jaw harp and the kalimba are both plucked idiophones, so the kalimba stands in; the real melody is chosen inside the player's mouth."}
 ```
 
-
 | Classification | Value |
 |---|---|
-| **HS class** | **idiophone** (**plucked idiophone**) — ⚠️ not airflow-driven; the odd one out in this section |
+| **HS class** | **idiophone** (**plucked idiophone**) — 注意： not airflow-driven; the odd one out in this section |
 | Sub-type | frame ＋ tongue (often integral, "self-reed") · bamboo / bronze · plucked by finger or string pull · pitch shaped by mouth resonance and tongue position |
 | **Family** | Chinese · wind (**boundary case**) · shared by 30+ peoples (Mongol, Evenki, Manchu, Yi, Qiang, Dai, Li…) · a world instrument |
 | **Bayin** | **bamboo (竹)** — mostly bamboo (also bone, bronze, iron) |
@@ -271,4 +278,13 @@ Its uses have stayed constant: courtship, ritual, amusement, company. Butuo Yi m
 ## Related entries
 
 See also: [[concept:timbre]], [[concept:harmonic-series]], [[instrument:sheng]], [[instrument:qiangdi]], [[instrument:dizi]], [[instrument:yu]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 口弦 |
+| English name | Kouxian (jaw harp) |
+| Site category | I7 |
+| In one line | Humanity's first sound — an eight-centimetre plucked idiophone |
 :::

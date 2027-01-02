@@ -23,11 +23,12 @@ instances:
 sources:
   - 洛克里亚调式 = 自然小调降第 2 级与第 5 级；亦等于大调音阶自第 7 级起的排列，属乐理通则
   - 主音上方为减五度、缺乏稳定的五度支撑，故极少独立成曲，为通行理论表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -118,7 +119,6 @@ source_level: B
 ## 相关条目与对照
 
 [[concept:scale|音阶]]；[[concept:phrygian|弗里吉亚调式]]；[[concept:minor-scale|自然小调]]。
-
 :::
 
 ::: en
@@ -212,5 +212,4 @@ seems to find a resting point — which is why it hardly ever carries a piece.
 ## Related entries and comparisons
 
 [[concept:scale|音阶]]；[[concept:phrygian|弗里吉亚调式]]；[[concept:minor-scale|自然小调]]。
-
 :::

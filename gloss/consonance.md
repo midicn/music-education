@@ -17,11 +17,12 @@ links:
   - "[[concept:cadence]]"
 sources:
   - 协和与不协和的声学解释及历史变迁，参 The New Grove Dictionary of Music and Musicians, "Consonance" 与 "Dissonance"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

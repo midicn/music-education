@@ -36,18 +36,19 @@ sources:
   - 「《百鸟朝凤》流传于山东 · 安徽 · 河南 · 河北一带，充分发挥了唢呐模仿鸟鸣的能力」依通行资料
   - 「2006 年唢呐艺术被列入第一批国家级非物质文化遗产名录」依通行资料
   - 「唢呐按材料属**木**（木制管身）；但它是**后来传入**的乐器，不在周代八音的原生体系之内」—— 本页说明
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 唢呐把这一批的问题推到一个新地方：
 **如果一件乐器出生在八音体系之外，八音该拿它怎么办？**
 
-> ⚠️ **八音是封闭的，而乐器史是开放的。**
+> 注意： **八音是封闭的，而乐器史是开放的。**
 > 周代的八音（金 · 石 · 土 · 革 · 丝 · 木 · 匏 · 竹）是一套**按材料分类的封闭体系** ——
 > 它描述的是**当时中国的乐器**。
 > 而唢呐的雏形「苏尔奈」诞生在公元 3 世纪左右的波斯 · 阿拉伯，
@@ -263,14 +264,13 @@ source_level: B
 它与[[instrument:guqin|古琴]]同为"丝"、同为弹拨，但走了一条完全不同的路：
 有了雁柱 —— 于是它不再靠手指按弦选音，而是靠"移动柱子"预先定好每一根弦的音。
 同一类乐器，一次"结构上的妥协"，就是两种命运。
-
 :::
 
 ::: en
 The suona pushes this batch's question somewhere new: **what does the bayin do with an instrument that was born
 outside it?**
 
-> ⚠️ **The bayin is closed; instrument history is open.**
+> 注意： **The bayin is closed; instrument history is open.**
 > The Zhou-dynasty bayin (metal · stone · earth · hide · silk · wood · gourd · bamboo) is a **closed, material-based
 > system** — it describes **the instruments of China at that time**.
 > But the suona's ancestor, the **surna**, was born in **Persia and Arabia around the 3rd century CE**, reached China

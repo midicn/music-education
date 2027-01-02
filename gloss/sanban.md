@@ -17,11 +17,12 @@ links:
   - "[[glossary:rubato]]"
 sources:
   - 散板作为无固定节拍板式的定义与用法，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

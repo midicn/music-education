@@ -28,12 +28,13 @@ sources:
   - 「柔音管比双簧管低小三度（A 调乐器）」「音域实音 A3–E6」依通行配器资料
   - 「柔音管在现代乐谱中按实音记谱，不按双簧管指法移调」依通行配器惯例（历史上亦有按双簧管记谱的写法）
   - 「18 世纪上半叶在德国广泛使用，巴赫为它写过相当数量的独奏与助奏声部；19 世纪几乎停用，20 世纪复兴」依乐器史
-  - ⚠️ 库内没有标题可确认为柔音管的曲目 —— 本条给出的是**同族双簧管曲目**作音区与音色对照，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内没有标题可确认为柔音管的曲目 —— 本条给出的是**同族双簧管曲目**作音区与音色对照，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,7 +53,7 @@ source_level: B
 | **所属族** | 西洋 · 木管（双簧管族 · 次高音支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，柔音管不在其中 |
 
-> ⚠️ 一个概念上的要点："是 A 调乐器"不等于"要按移调记谱"。
+> 注意： 一个概念上的要点："是 A 调乐器"不等于"要按移调记谱"。
 > [[instrument:english-horn|英国管]]同样比双簧管低，记谱却要高纯五度。
 > 柔音管也低，现代却直接按实音写谱。
 > 调性说的是实际音高，记谱方式说的是谱面怎么写。这是两件事。
@@ -168,7 +169,7 @@ source_level: B
 {"type":"instrument","gm":"Oboe","synth":"reed","phrase":["A3","C4","E4","A4","C5","E5"],"label":"柔音双簧管的常用区：A3 到 E5","label_en":"The oboe d'amore's working register — A3 up to E5","hint":"注意比双簧管低小三度之后那种「柔」—— 通用音色表里没有柔音管，这里借双簧管音色近似","hint_en":"Hear how a minor third lower turns soft. General MIDI has no d'amore, so an oboe sample stands in."}
 ```
 
-> ⚠️ 关于试听：通用音色表（General MIDI）里没有柔音双簧管。
+> 注意： 关于试听：通用音色表（General MIDI）里没有柔音双簧管。
 > 上面播放的是双簧管音色，移到柔音管的音区。
 > 它能提示音区，不能替代真实音色。
 
@@ -242,7 +243,6 @@ source_level: B
 想换一条对照轴，就去看 [[instrument:clarinet|单簧管]]。
 同样是单根木管加单个簧片，却因为圆柱管而有三个截然不同的音区。
 那是"管形决定一切"的另一个极端。
-
 :::
 
 ::: en
@@ -260,7 +260,7 @@ there is **no transposition to do** when reading for it.
 | **Family** | Western · Woodwinds (oboe family, mezzo-soprano branch) |
 | **Bayin** | Not applicable — a Chinese system; the d'amore is outside it |
 
-> ⚠️ **One conceptual point**: "being in A" does not mean "transposing notation".
+> 注意： **One conceptual point**: "being in A" does not mean "transposing notation".
 > The [[instrument:english-horn|English horn]] also sits below the oboe in C terms, yet it **is written a
 > fifth higher; the d'amore, though lower too (a minor third), is simply written at sounding pitch**
 > today. Put another way: **the key (in A) describes the sound; the notation convention describes the
@@ -372,7 +372,7 @@ Four cues:
 {"type":"instrument","gm":"Oboe","synth":"reed","phrase":["A3","C4","E4","A4","C5","E5"],"label":"柔音双簧管的常用区：A3 到 E5","label_en":"The oboe d'amore's working register — A3 up to E5","hint":"注意比双簧管低小三度之后那种「柔」—— 通用音色表里没有柔音管，这里借双簧管音色近似","hint_en":"Hear how a minor third lower turns soft. General MIDI has no d'amore, so an oboe sample stands in."}
 ```
 
-> ⚠️ On the audio: the General MIDI set has no oboe d'amore. What plays above is an oboe sample
+> 注意： On the audio: the General MIDI set has no oboe d'amore. What plays above is an oboe sample
 > moved into the d'amore's register — it suggests the range, not the true colour.
 
 ## Playing techniques

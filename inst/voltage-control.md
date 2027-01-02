@@ -34,15 +34,15 @@ sources:
  - **其他核心模块（速览）** —— **Sub-oscillator（副振荡器）**「加一个低一两八度的振荡器，把声音变厚」· **Ring modulator（环形调制器）**「输出是两输入频率的**和与差**——通常产生西方音阶『之间』的频率，**最常用于金属声**」· **Glide/Portamento/Slew limiter**「把一个音滑到另一个音——**键盘手天然做不到这个效果，因为每颗键都是分离的半音**，这个模块给他们滑音能力」· **Sample & hold**「采样输入并保持，直到下一个触发——输入噪声就是**随机音符序列**」依专题类资料
  - **1V/octave 的标准化** —— 「**缺点之一是标准化——这跟 CV 原则无关，而是各家实现不同：不同厂商用不同电压系统，一家公司的合成器难以接到另一家上——最终 1V/octave 系统胜出**」（**Buchla 用的是别的标准**——两位发明人的分歧至今仍在 Eurorack 里）依专题类资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「合成器属**电鸣**（Electrophone · 电子振荡 + 电压控制）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 一墙模块，插上电，什么也不响。你得先拿线把它们连起来：连错了没人拦，连对了才有一个音。
 
 | 项 | 内容 |
@@ -104,7 +104,7 @@ source_level: B
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="346" fill="#E8C547"> 「模块只是盒子……必须先接线才能发声」· 拔掉 patch 就剩一块白布</text>
- <text x="20" y="366" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="366" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -148,10 +148,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:theremin]]、[[instrument:hammond-organ]]、[[instrument:electric-guitar]]、[[instrument:ondes-martenot]]、[[concept:harmonic-series]]、[[concept:pitch]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 电压控制原理 |
+| 英文名 | Voltage control |
+| 站内分类 | I11 |
+| 一句话 | 任何模块的输出都能控制任何模块 —— 合成器的第一性原理 |
 :::
 
 ::: en
-
 A wall of modules, powered up, silent. You must connect them first: a wrong patch is not stopped, and only a right one gives a note.
 
 | Item | Content |
@@ -213,7 +221,7 @@ A wall of modules, powered up, silent. You must connect them first: a wrong patc
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="346" fill="#E8C547"> 「模块只是盒子……必须先接线才能发声」· 拔掉 patch 就剩一块白布</text>
- <text x="20" y="366" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="366" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -255,4 +263,13 @@ Standards were the same argument: different makers used different voltage system
 ## Related entries
 
 See also: [[instrument:theremin]], [[instrument:hammond-organ]], [[instrument:electric-guitar]], [[instrument:ondes-martenot]], [[concept:harmonic-series]], [[concept:pitch]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 电压控制原理 |
+| English name | Voltage control |
+| Site category | I11 |
+| In one line | The output of any module can control any other — the first principle of the synthesizer |
 :::

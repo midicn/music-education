@@ -23,11 +23,12 @@ instances:
 sources:
   - 阿连斯基生平、莫斯科音乐学院教职与宫廷合唱团任期，参 The New Grove Dictionary of Music and Musicians 的 Arensky 条目
   - 第一钢琴三重奏与《柴可夫斯基主题变奏曲》的背景，参通行俄国音乐史研究，实例说明由本站撰写
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -58,13 +59,9 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A3","C4","E4","A4","G4","E4","C4","A3","B3","D4","F4","B4"],"label":"阿连斯基：卡农式的两句追逐","label_en":"Arensky: two voices chasing in canon","hint":"借钢琴近似卡农，听第二句晚两拍进入，音高不变而和声已经换了一格。","hint_en":"A piano stands in for a canon: the second entry arrives two beats late, keeping the tune while the harmony shifts underneath."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《阿连斯基》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:character-piece]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-000839、giantmidi-000836、giantmidi-000835、giantmidi-000842）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:romantic]]、[[instrument:piano]]、[[glossary:character-piece]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:romantic]]、[[instrument:piano]]、[[glossary:character-piece]]
 :::
 
 ::: en
@@ -94,13 +91,4 @@ His influence came mainly through teaching. The harmony and counterpoint courses
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A3","C4","E4","A4","G4","E4","C4","A3","B3","D4","F4","B4"],"label":"Arensky: two voices chasing in canon","label_en":"Arensky: two voices chasing in canon","hint":"A piano stands in for a canon: the second entry arrives two beats late, keeping the tune while the harmony shifts underneath.","hint_en":"A piano stands in for a canon: the second entry arrives two beats late, keeping the tune while the harmony shifts underneath."}
 ```
-
-## Verification notes
-
-For Anton Arensky, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:character-piece]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-000839, giantmidi-000836, giantmidi-000835, giantmidi-000842) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:romantic]], [[instrument:piano]], [[glossary:character-piece]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

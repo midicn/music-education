@@ -27,11 +27,12 @@ sources:
  - **它所处的现实（承中胡页的"低音没补上"）**：「20 世纪 50 年代以来，研制改革出的低音拉弦乐器有：**大胡 · 低胡系列；革胡 · 低音革胡系列；大马头琴 · 低音马头琴系列；拉阮 · 低音拉阮系列**等等。**由于改革出的民族低音拉弦乐器在性能上还存在一定的缺陷**，所以，**现今绝大多数民族管弦乐队采用西洋大提琴 · 低音提琴**作为低音拉弦乐器」依高校资料
  - **名字说的就是那层皮**：「革胡」之「**革**」即皮革 —— 琴筒一端蒙的**蟒蛇皮**依辞书资料
  - 「革胡属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -78,7 +79,7 @@ source_level: B
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="330">圆筒横置 · 一端蒙蟒蛇皮 · 杠杆式琴码架弦 · 四弦 —— 三处机关都按提琴的做法</text>
  <text x="20" y="352" fill="#E8C547">名字里的「革」就是那层皮：蟒蛇皮</text>
- <text x="20" y="374">⚠️ 示意图：琴码与弓的位置按文字描述示意，非实物比例；单皮/双皮震动式为两种做法。</text>
+ <text x="20" y="374">注意： 示意图：琴码与弓的位置按文字描述示意，非实物比例；单皮/双皮震动式为两种做法。</text>
  </g>
 </svg>
 ```
@@ -90,7 +91,7 @@ source_level: B
 它有自己的补偿：琴箱大、弦长、余音也长，演奏者不时改用拨弦，把厚音直接拨出来。音域约有三个八度，合奏里负责中低音声部，能奏双音与和弦，转调也不挑。弓法一套是慢弓、快弓、分弓、连弓、断弓、顿弓、跳弓、抖弓，左手有泛音、颤音、打音、滑音。
 
 ```range
-{"range":"C2–G4","common":"C2–C4","caption":"革胡的音域（约三个八度 · 低声部示意）","caption_en":"Gehu range — about three octaves in the low register","note":"革胡属拉弦弦鸣乐器（弓擦 · 弓在弦外拉奏 · 四弦）。来源记载：音域宽广，「约有三个八度」；多负责乐曲中的「中低音声部」，可奏双音与和弦。⚠️ 各家资料未给统一记谱音高与定弦，本图按「低音拉弦 · 约三个八度」取 C2—G4 示意，不代表实测值。记谱即实音。"}
+{"range":"C2–G4","common":"C2–C4","caption":"革胡的音域（约三个八度 · 低声部示意）","caption_en":"Gehu range — about three octaves in the low register","note":"革胡属拉弦弦鸣乐器（弓擦 · 弓在弦外拉奏 · 四弦）。来源记载：音域宽广，「约有三个八度」；多负责乐曲中的「中低音声部」，可奏双音与和弦。注意： 各家资料未给统一记谱音高与定弦，本图按「低音拉弦 · 约三个八度」取 C2—G4 示意，不代表实测值。记谱即实音。"}
 ```
 
 ## 再低一档
@@ -103,8 +104,6 @@ source_level: B
 {"type":"instrument","gm":"Contrabass","synth":"bowed","phrase":["C2","G2","C3","E3","G3","E3","C3"],"label":"坚韧而响亮：低音区的一段（借低音提琴近似）","label_en":"Tough and ringing — a phrase in the low register (double bass standing in)","hint":"革胡音色「坚韧响亮」、音域约三个八度，通用音色表里没有它 —— 这里借同属「低音弓弦」的「Contrabass」近似；但要记住差别：革胡「弓在弦外」拉弦、音色「与二胡同源」，而低音提琴的弓压弦、那是提琴的嗓子","hint_en":"The gehu is tough and ringing, about three octaves; General MIDI has no gehu, so the contrabass stands in — but the real instrument bows outside the strings and keeps a huqin-family colour."}
 ```
 
-
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 弦鸣（Chordophone）· 拉弦（弓擦）· 有固定音高 |
@@ -115,6 +114,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:register]]、[[concept:pitch]]、[[instrument:zhonghu]]、[[instrument:erhu]]、[[instrument:gaohu]]、[[concept:timbre]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 革胡 |
+| 英文名 | Gehu |
+| 站内分类 | I9 |
+| 一句话 | 中国身段，西洋嗓子 |
 :::
 
 ::: en
@@ -161,7 +169,7 @@ It did enrich the bass range, and it did not replace the cello. Most national or
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="330">Horizontal box · python skin · lever bridge · four strings — three mechanisms, all violin-style</text>
  <text x="20" y="352" fill="#E8C547">The "ge" in its name is that skin: python</text>
- <text x="20" y="374">⚠️ Schematic: bridge and bow placed from the text, not to scale; single- and double-skin are two variants.</text>
+ <text x="20" y="374">注意： Schematic: bridge and bow placed from the text, not to scale; single- and double-skin are two variants.</text>
  </g>
 </svg>
 ```
@@ -173,7 +181,7 @@ The finger spacing is wide, so fast notes and heavy ornamentation are out. A big
 It compensates. With a large box, long strings and long resonance, players pluck it from time to time for a thick note. In ensemble it covers the middle-low register, plays double stops and chords, and transposes without complaint. The bowing set runs from slow and fast bow to separate, slurred, stopped, dotted, springing and trembling strokes; the left hand adds harmonics, vibrato, tapping and slides.
 
 ```range
-{"range":"C2–G4","common":"C2–C4","caption":"革胡的音域（约三个八度 · 低声部示意）","caption_en":"Gehu range — about three octaves in the low register","note":"革胡属拉弦弦鸣乐器（弓擦 · 弓在弦外拉奏 · 四弦）。来源记载：音域宽广，「约有三个八度」；多负责乐曲中的「中低音声部」，可奏双音与和弦。⚠️ 各家资料未给统一记谱音高与定弦，本图按「低音拉弦 · 约三个八度」取 C2—G4 示意，不代表实测值。记谱即实音。"}
+{"range":"C2–G4","common":"C2–C4","caption":"革胡的音域（约三个八度 · 低声部示意）","caption_en":"Gehu range — about three octaves in the low register","note":"革胡属拉弦弦鸣乐器（弓擦 · 弓在弦外拉奏 · 四弦）。来源记载：音域宽广，「约有三个八度」；多负责乐曲中的「中低音声部」，可奏双音与和弦。注意： 各家资料未给统一记谱音高与定弦，本图按「低音拉弦 · 约三个八度」取 C2—G4 示意，不代表实测值。记谱即实音。"}
 ```
 
 ## One step lower
@@ -186,8 +194,6 @@ It has not been abandoned. The Hong Kong Chinese Orchestra uses a single-skin ge
 {"type":"instrument","gm":"Contrabass","synth":"bowed","phrase":["C2","G2","C3","E3","G3","E3","C3"],"label":"坚韧而响亮：低音区的一段（借低音提琴近似）","label_en":"Tough and ringing — a phrase in the low register (double bass standing in)","hint":"革胡音色「坚韧响亮」、音域约三个八度，通用音色表里没有它 —— 这里借同属「低音弓弦」的「Contrabass」近似；但要记住差别：革胡「弓在弦外」拉弦、音色「与二胡同源」，而低音提琴的弓压弦、那是提琴的嗓子","hint_en":"The gehu is tough and ringing, about three octaves; General MIDI has no gehu, so the contrabass stands in — but the real instrument bows outside the strings and keeps a huqin-family colour."}
 ```
 
-
-
 | Classification | Value |
 |---|---|
 | HS class | chordophone · bowed · definite pitch |
@@ -198,4 +204,13 @@ It has not been abandoned. The Hong Kong Chinese Orchestra uses a single-skin ge
 ## Related entries
 
 See also: [[concept:register]], [[concept:pitch]], [[instrument:zhonghu]], [[instrument:erhu]], [[instrument:gaohu]], [[concept:timbre]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 革胡 |
+| English name | Gehu |
+| Site category | I9 |
+| In one line | A Chinese body with a Western voice |
 :::

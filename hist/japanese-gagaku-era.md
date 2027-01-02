@@ -26,11 +26,12 @@ sources:
   - William P. Malm, Japanese Music and Musical Instruments, Tuttle Publishing.
   - The Garland Encyclopedia of World Music, Volume 7：East Asia, Routledge.
   - The Metropolitan Museum of Art, Japanese Art collection, essays on gagaku instruments.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

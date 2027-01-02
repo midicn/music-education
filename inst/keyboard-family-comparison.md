@@ -33,11 +33,12 @@ sources:
   - "https://www.yamaha.com/en/musical_instrument_guide/celesta/play/"
   - "https://midi.org/specs"
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「键盘乐器按发声体可分为弦鸣、气鸣、体鸣与电鸣」依 Hornbostel–Sachs 分类原则
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

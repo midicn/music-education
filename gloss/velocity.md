@@ -19,11 +19,12 @@ sources:
   - MIDI 力度值的 7 位范围、note on/off 语义与 MIDI 2.0 的扩展，参 MIDI 1.0 Specification 与 MIDI 2.0 Specification（MMA）
   - https://midi.org/summary-of-midi-1-0-messages
   - https://midi.org/about-midi-part-3midi-messages
-updated: 2026-11-03
+updated: 2027-01-02
 reviewed_on: 2026-11-03
 next_review: 2027-05-02
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

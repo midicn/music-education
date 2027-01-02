@@ -23,11 +23,12 @@ instances:
 sources:
   - 弗兰克生平、圣克洛蒂尔德教堂职位与巴黎音乐学院教职，参 The New Grove Dictionary of Music and Musicians, "Franck, César"
   - 循环形式与法国后期浪漫主义的背景，参通行弗兰克研究；实例 why 为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -58,13 +59,9 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["F3","A3","C4","F4","E4","C4","A3","F3"],"label":"弗兰克：一句主题的回归","label_en":"Franck: one theme coming back","hint":"借钢琴近似：听同一句旋律先轻后重地回来，和声在第二次变得更暖。真正的作品里，它还要经过赋格与变奏的考验。","hint_en":"A piano stands in: hear the same phrase return, first quietly then with weight, its harmony warmer the second time. In the real work it must also pass through fugue and variation."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《弗兰克》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:fugue]]、[[glossary:sonata]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（giantmidi-002420、giantmidi-002419、giantmidi-002421、giantmidi-002414）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:romantic]]、[[instrument:organ]]、[[glossary:fugue]]、[[glossary:sonata]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:romantic]]、[[instrument:organ]]、[[glossary:fugue]]、[[glossary:sonata]]
 :::
 
 ::: en
@@ -94,13 +91,4 @@ Franck's class became the organising core of French music; d'Indy and Chausson t
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["F3","A3","C4","F4","E4","C4","A3","F3"],"label":"Franck: one theme coming back","label_en":"Franck: one theme coming back","hint":"A piano stands in: hear the same phrase return, first quietly then with weight, its harmony warmer the second time. In the real work it must also pass through fugue and variation.","hint_en":"A piano stands in: hear the same phrase return, first quietly then with weight, its harmony warmer the second time. In the real work it must also pass through fugue and variation."}
 ```
-
-## Verification notes
-
-For César Franck, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:fugue]], [[glossary:sonata]]; timbre references include [[instrument:organ]]. The 4 catalogue references (giantmidi-002420, giantmidi-002419, giantmidi-002421, giantmidi-002414) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:romantic]], [[instrument:organ]], [[glossary:fugue]], [[glossary:sonata]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

@@ -48,11 +48,12 @@ sources:
  - **板数不一（这里的整理）**：中唐敦煌四板 · 南音五板 · 宋教坊与王建墓六板 · 古代九片制称「**大拍板**」· 今通行三块 —— 「**板片数量在历史上并不固定，因时代和使用场合而异**」依通行乐器资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · **HS 归类**：拍板在 Hornbostel–Sachs 分类中属 **111.12 互击板（Concussion plaques）** —— 分类表给这一格所举的例子直接写作 **paiban**；中文译本列「111.12 互击板（笏 · 板 · 拍板）」依 Hornbostel–Sachs 分类资料
  - 「拍板属于八音中的**木**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -162,7 +163,7 @@ source_level: B
  <text x="20" y="340" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">词典原话：「以鼓板敲击的强拍为板；以签敲鼓按拍的次强拍和弱拍为眼。」</text>
  <text x="20" y="362" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">明·王骥德《曲律·论板眼》：「凡曲，句有长短，字有多寡，调有紧慢，一视板以为节制，故谓之板眼。」</text>
  <text x="20" y="384" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">另有「赠板」（昆曲）：一板三眼再放慢一倍，相当于八拍 —— 节拍是可以"拉伸"的。</text>
- <text x="20" y="406" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 词典提醒：有板无眼是"每拍都是板位"，不等于每拍都是强拍。</text>
+ <text x="20" y="406" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 词典提醒：有板无眼是"每拍都是板位"，不等于每拍都是强拍。</text>
 </svg>
 ```
 
@@ -308,7 +309,7 @@ Ban-yan is not one instrument's invention but a division of labour. Ban is the c
  <text x="20" y="340" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The dictionary: "the strong beat struck on the clapper is ban; the weak beats tapped by the slip are yan."</text>
  <text x="20" y="362" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Wang Jide, Rules of Song (Ming): "all tunes are regulated by the board — hence ban-yan."</text>
  <text x="20" y="384" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">"Zengban" (Kunqu): a triple-eye measure slowed to eight beats — metre can stretch.</text>
- <text x="20" y="406" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ "Board only" means every beat is a board position — not that every beat is strong.</text>
+ <text x="20" y="406" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： "Board only" means every beat is a board position — not that every beat is strong.</text>
 </svg>
 ```
 

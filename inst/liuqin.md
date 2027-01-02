@@ -33,11 +33,12 @@ sources:
  - **规格**：「形似琵琶而略小，**通体长约 65 公分**」；「一般為 **24 品位**，亦有增加到 **28 品位**，按半音排列」；构造含「琴头 · 琴轴 · 面板 · 音窗 · 山口 · 琴品 · 琴码 · 微调 · 琴托」；代表作品有《**春到沂河**》《幸福渠》《木棉花开》等依辞书与地方资料
  - 「现柳琴已发展到东南亚各国 · 港澳台地区及世界上所有的华人地区。各大音乐院校及师范院校也都开设了柳琴专业」依地方资料
  - 「柳琴属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -83,7 +84,7 @@ source_level: B
  </g>
  <text x="20" y="336" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">传统形制小得多：二弦七品，品是高粱秆分两半粘上去的；今天的形制是 1958 年以后才定下来的。</text>
  <text x="20" y="358" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">部件：琴头 · 琴轴 · 面板 · 音窗 · 山口 · 琴品 · 琴码 · 微调 · 琴托；通体长约 65 厘米。</text>
- <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：品数与比例未按实物。</text>
+ <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：品数与比例未按实物。</text>
 </svg>
 ```
 
@@ -148,8 +149,6 @@ source_level: B
 {"type":"instrument","gm":"Shamisen","synth":"plucked","phrase":["G3","D4","G4","D5","G4","D4","G3"],"label":"高音区的一串清亮：G3 → D5（借曼陀林近似）","label_en":"A bright run in the treble — G3 up to D5 (mandolin standing in)","hint":"柳琴是四弦高音弹拨，声音「清脆明亮 · 穿透力强」 —— 通用音色表里没有柳琴，这里借同属「小琴体 + 拨子击弦 + 高音明亮」的「Shamisen」近似；真实的柳琴用三角拨子、靠手腕旋转发力，更「刚劲」一些","hint_en":"A four-course treble plucker — bright and cutting. General MIDI has no liuqin, so the shamisen stands in; the real one is played with a triangular plectrum and a flick of the wrist, and sounds harder-edged."}
 ```
 
-
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 弦鸣（Chordophone）· 弹拨 · 有固定音高 |
@@ -160,6 +159,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:pitch]]、[[instrument:pipa]]、[[instrument:yueqin]]、[[instrument:ruan]]、[[instrument:dizi]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 柳琴 |
+| 英文名 | Liuqin |
+| 站内分类 | I8 |
+| 一句话 | 一片柳叶 —— 以及一次"为岗位而设计"的改造 |
 :::
 
 ::: en
@@ -205,7 +213,7 @@ This was a theatre instrument. Liuqin opera was first called the soul-pulling tu
  </g>
  <text x="20" y="336" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The old form was far smaller: two strings, seven frets cut from sorghum; today's shape dates from 1958 onward.</text>
  <text x="20" y="358" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Parts: head, pegs, face, sound window, nut, frets, bridge, fine tuners, tailpiece; about 65 cm long.</text>
- <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: fret count and proportions not to scale.</text>
+ <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: fret count and proportions not to scale.</text>
 </svg>
 ```
 
@@ -270,8 +278,6 @@ The third is the plainest: it was made to earn a living. The rebuild of 1958 bel
 {"type":"instrument","gm":"Shamisen","synth":"plucked","phrase":["G3","D4","G4","D5","G4","D4","G3"],"label":"高音区的一串清亮：G3 → D5（借曼陀林近似）","label_en":"A bright run in the treble — G3 up to D5 (mandolin standing in)","hint":"柳琴是四弦高音弹拨，声音「清脆明亮 · 穿透力强」 —— 通用音色表里没有柳琴，这里借同属「小琴体 + 拨子击弦 + 高音明亮」的「Shamisen」近似；真实的柳琴用三角拨子、靠手腕旋转发力，更「刚劲」一些","hint_en":"A four-course treble plucker — bright and cutting. General MIDI has no liuqin, so the shamisen stands in; the real one is played with a triangular plectrum and a flick of the wrist, and sounds harder-edged."}
 ```
 
-
-
 | Classification | Value |
 |---|---|
 | HS class | chordophone · plucked · definite pitch |
@@ -282,4 +288,13 @@ The third is the plainest: it was made to earn a living. The rebuild of 1958 bel
 ## Related entries
 
 See also: [[concept:pitch]], [[instrument:pipa]], [[instrument:yueqin]], [[instrument:ruan]], [[instrument:dizi]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 柳琴 |
+| English name | Liuqin |
+| Site category | I8 |
+| In one line | A willow leaf — and an instrument designed to fill a vacancy |
 :::

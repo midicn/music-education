@@ -1,5 +1,4 @@
 ---
-
 id: culture/music-therapy
 
 site: home
@@ -40,28 +39,20 @@ sources:
 
   - 涉及的曲目均标注来源与许可档位，可在线试听
 
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
-
-
 ::: zh
-
 「音乐治疗」在中文语境里被用得极宽：从疗养院的合唱，到商场里的轻音乐，都被叫做"音乐治疗"。**作为一门专业，「音乐治疗」有明确的边界。**
-
-
 
 ## 它是什么
 
-
-
 音乐治疗是**受过专门训练的执业者**，用音乐作为**工作媒介**，与来访者建立**有目标的临床关系**的过程：
-
-
 
 - 有评估：先判断来访者的状况与需要；
 
@@ -71,15 +62,9 @@ source_level: C
 
 - 有记录与复盘：像一切临床工作一样可追踪。
 
-
-
 它的适用场景包括：儿童发展支持、老年与失智照护、精神健康、康复医学、临终关怀等。
 
-
-
 ## 它不是什么
-
-
 
 - 不是「好听的音乐治病」：音乐本身不治病；起作用的是在治疗关系中如何使用它；
 
@@ -89,11 +74,7 @@ source_level: C
 
 - 不是万能：它的效果因人群与目标而异，专业界对它各应用领域的证据等级有持续的评估与讨论。
 
-
-
 ## 与日常用乐的分界
-
-
 
 | 维度 | 日常用乐 | 音乐治疗 |
 
@@ -105,19 +86,11 @@ source_level: C
 
 | 角色 | 听者本人 | 执业者与来访者 |
 
-
-
 把这两栏分开，既保护了疗法的严肃性，也让日常听乐无需背负"治疗"的期待——你放松听歌，什么都不欠。
-
-
 
 ## 听一听：安抚的形态
 
-
-
 听一段摇篮曲式的走向——安抚的形态在文化之间惊人地相似：慢、下行、重复。但请记住：它的"疗效"来自使用它的关系，而非这几个音本身。
-
-
 
 ```audiolab
 
@@ -125,35 +98,21 @@ source_level: C
 
 ```
 
-
-
 ## 下一步
-
-
 
 - 耳朵的训练与治疗不同，但都从听觉开始：[[concept:ear-training|练耳的意义与方法]]。
 
 - 音乐—记忆的机制背景：[音乐与记忆](../music-and-memory/)。
 
 - 一部「被用于照护的倾听史」：[田野录音的伦理](../fieldwork-ethics/) 里的照护视角。
-
 :::
 
-
-
 ::: en
-
 "In Chinese contexts, 'music therapy' stretches almost everything — a nursing-home choir, shopping-mall ambient tracks — under the name. **As a profession, music therapy has firm borders.**
-
-
 
 ## What it is
 
-
-
 Music therapy is a **trained practitioner** using music as the **working medium** inside a **goal-directed clinical relationship**:
-
-
 
 - Assessment first: the client's condition and needs are judged;
 
@@ -163,15 +122,9 @@ Music therapy is a **trained practitioner** using music as the **working medium*
 
 - Records and review: traceable, like all clinical work.
 
-
-
 Typical settings: child development support, elderly and dementia care, mental health, rehabilitation, hospice care.
 
-
-
 ## What it is not
-
-
 
 - Not "nice music cures": music itself does not cure; what works is how it is used inside the therapeutic relationship;
 
@@ -181,11 +134,7 @@ Typical settings: child development support, elderly and dementia care, mental h
 
 - Not omnipotent: effects vary by population and goal, and the field keeps evaluating the evidence levels of each application.
 
-
-
 ## The boundary with everyday listening
-
-
 
 | Aspect | Everyday listening | Music therapy |
 
@@ -197,19 +146,11 @@ Typical settings: child development support, elderly and dementia care, mental h
 
 | Roles | the listener | practitioner and client |
 
-
-
 Keeping the columns apart protects the seriousness of therapy — and frees daily listening from carrying "treatment" as a debt. You relax; you owe nothing.
-
-
 
 ## Listen: the shape of soothing
 
-
-
 Hear a lullaby-like motion — soothing shapes are strikingly similar across cultures: slow, falling, repeating. **And remember: the "effect" comes from the relationship that uses it, not from these notes.**
-
-
 
 ```audiolab
 
@@ -217,17 +158,11 @@ Hear a lullaby-like motion — soothing shapes are strikingly similar across cul
 
 ```
 
-
-
 ## Next
-
-
 
 - Ear training differs from therapy, but both begin with listening: [[concept:ear-training|Ear Training]].
 
 - The background of music and memory: [music and memory](../music-and-memory/).
 
 - A history of listening used in care: [fieldwork ethics](../fieldwork-ethics/).
-
 :::
-

@@ -16,11 +16,12 @@ links:
   - "[[glossary:dapu]]"
 sources:
   - 减字谱的构成、曹柔旧说与记指法不记节奏的特点，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

@@ -30,11 +30,12 @@ sources:
   - **材料与改良**：早期「截取长约百厘米 · 直径 12 至 16 厘米的粗壮**毛竹筒**，劈去小半，所余大半边竹筒作为琴身；以**薄竹篾作弦**，**竹片或牛角片**弯制成摇杆，杆身穿缀**半截葫芦**以加大共鸣」；短板：「竹筒共鸣效果微弱 · 音量偏小 · 仅适合近距离室内弹拨；且竹制琴体**极易受潮湿海风侵蚀断裂**」；现代革新：「原始竹篾 · 麻绳琴弦替换为**钢丝弦**」·「琴面增设**泛音点位刻度**，降低入门学习门槛」·「加装**内置拾音器与扩音接口**，解决传统乐器音量微弱 · 难以适配大型舞台的短板」· 便携款「尺寸缩减六成」；木制琴由「**桐木面板 · 松木底板与红木框板**胶合成长方形匣状」；「虽然几经变迁，独弦琴**始终保留着『一弦一摇杆』的核心设计**」依报刊与辞书资料
   - **非遗与曲目**：「**2011 年 5 月 23 日被列入第三批国家级非物质文化遗产名录，项目编号 Ⅱ-154**」；代表性传承人**苏春发**（2007 年认定为国家级传承人）· 赵霞（东兴京族博物馆馆长）；「2013 年，独弦琴开始有了**考级机制，最高为十级**」；代表曲目：《**高山流水**》《**渔家四季歌**》《**拜月**》《**静静的海**》《**过桥风吹**》《**问明月**》依非遗与辞书资料
   - 「独弦琴在民族乐队中往往作为**色彩性乐器**使用；音色柔和优美，高音清晰 · 中音明亮 · 低音丰满，宜于表现悠长抒情的旋律」依辞书资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -80,7 +81,7 @@ source_level: B
   </g>
   <text x="20" y="336" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">左手推拉摇杆 → 张力变 → 音高连续变；右手持挑棒（拨片）拨弦，并以泛音技法取音。</text>
   <text x="20" y="358" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">琴身中间悬空是为了放大共振；现代改良加装了拾音器，让这支"小声的琴"能上大舞台。</text>
-  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：形制按竹制 / 木制通行的样子综合绘制，非实物比例。</text>
+  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：形制按竹制 / 木制通行的样子综合绘制，非实物比例。</text>
 </svg>
 ```
 
@@ -115,7 +116,7 @@ source_level: B
     <text x="530" y="318" text-anchor="middle" fill="#E8C547">南方滨海之地</text>
     <text x="530" y="336" text-anchor="middle">京族三岛 · 一弦一摇杆活到今天</text>
   </g>
-  <text x="20" y="352" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 此叙述出自非遗传承人（赵霞）的口径；起源另有"一弦琴说""越南说""双向传播说"等并存。</text>
+  <text x="20" y="352" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意：此说法出自非遗传承人赵霞；起源另有一弦琴说、越南说等并存。</text>
   <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">与 ㊳「三种命运」对照：管子是"主动下沉"，篪是"留在宫里"，而独弦琴是"被逐出去"的。</text>
 </svg>
 ```
@@ -143,6 +144,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:pitch]]、[[concept:harmonic-series]]、[[instrument:guqin]]、[[instrument:zheng]]、[[instrument:pipa]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 独弦琴 |
+| 英文名 | Duxianqin (one-string zither) |
+| 站内分类 | I8 |
+| 一句话 | 一根弦，一条音阶：把"调音"弹成"演奏" |
 :::
 
 ::: en
@@ -188,7 +198,7 @@ The right hand also takes harmonics, so one note carries two layers: a fundament
   </g>
   <text x="20" y="336" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Push and pull: tension changes, pitch glides. The right hand plucks with a stick and takes overtones.</text>
   <text x="20" y="358" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The suspended middle amplifies; modern versions add a pickup so a very quiet instrument can reach a stage.</text>
-  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic after the common bamboo and wooden forms; not to scale.</text>
+  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic after the common bamboo and wooden forms; not to scale.</text>
 </svg>
 ```
 
@@ -223,7 +233,7 @@ Three fates in one batch: the guanzi sank into folk bands and survived; the chi 
     <text x="530" y="318" text-anchor="middle" fill="#E8C547">The southern coast</text>
     <text x="530" y="336" text-anchor="middle">Jing islands — still one string, one rod</text>
   </g>
-  <text x="20" y="352" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ This account comes from the heritage-bearer Zhao Xia; other origins (one-string zither, Vietnamese) coexist.</text>
+  <text x="20" y="352" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Note: heritage bearer Zhao Xia gives this account; one-string zither and Vietnamese origins also circulate.</text>
   <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Compare rule ㊳: the guanzi sank by choice, the chi stayed in the palace — the duxianqin was expelled.</text>
 </svg>
 ```
@@ -251,4 +261,13 @@ In 2011 it entered the national intangible heritage list; since 2013 it has had 
 ## Related entries
 
 See also: [[concept:pitch]], [[concept:harmonic-series]], [[instrument:guqin]], [[instrument:zheng]], [[instrument:pipa]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 独弦琴 |
+| English name | Duxianqin (one-string zither) |
+| Site category | I8 |
+| In one line | One string, one scale — tuning itself becomes the playing |
 :::

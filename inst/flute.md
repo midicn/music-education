@@ -32,12 +32,13 @@ sources:
   - 「现代长笛的管径比例与键系由 Theobald Böhm 在 19 世纪中叶确立」依乐器史（约 1847 年定型）
   - 「音域 C4–D7」依通行配器资料（标准音域 C4–C7，高音可延伸至 D7，低音加键可下探至 B3）
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「长笛属气鸣乐器、不发声体不是簧片而是被吹口边缘切开的气流」依 Hornbostel–Sachs 分类
-  - ⚠️ 库内标题可确认为长笛的曲目有 105 条 —— 本条取其中许可最宽、文献地位最具代表性者
-updated: 2026-12-18
+  - 注意： 库内标题可确认为长笛的曲目有 105 条 —— 本条取其中许可最宽、文献地位最具代表性者
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,7 +53,7 @@ source_level: B
 | **所属族** | 西洋 · 木管（长笛族） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，长笛不在其中 |
 
-> ⚠️ 一个概念上的要点：说到"木管"，多数人想到的是"木头做的管"。
+> 注意： 一个概念上的要点：说到"木管"，多数人想到的是"木头做的管"。
 > 但木管组（woodwinds）在配器学里是编制概念，指的是管弦乐里那几件靠气流驱动的管乐器；
 > 长笛的管身今天多为金属，却仍是木管组的一员 —— 就像低音提琴是木制的，却仍属弦乐组。
 > 材料会变，发声方式不会。
@@ -227,7 +228,6 @@ source_level: B
 1. 向上 —— [[instrument:piccolo|短笛]]：同样的指法、高一整个八度，音色为何完全不同？
 2. 向下 —— [[instrument:alto-flute|中音长笛]]：管径变粗之后，"柔和"从哪来？
 3. 换驱动方式 —— [[instrument:oboe|双簧管]]：把气流换成簧片，一切都会变。
-
 :::
 
 ::: en
@@ -243,7 +243,7 @@ column of air; the material of the tube colours the sound but does not decide th
 | **Family** | Western · Woodwinds (flute family) |
 | **Bayin** | Not applicable — the eight categories are a Chinese system; the flute is outside it |
 
-> ⚠️ **One conceptual point**: "woodwind" makes most people think "a tube of wood". But the woodwind section
+> 注意： **One conceptual point**: "woodwind" makes most people think "a tube of wood". But the woodwind section
 > is an orchestral grouping — the instruments driven by an air column — and the flute, though metal,
 > belongs to it, just as the double bass is wooden yet belongs to the strings. Materials change;
 > the way sound is made does not.

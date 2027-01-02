@@ -21,11 +21,12 @@ instances:
 sources:
   - Grove Music Online, entry "Lully, Jean-Baptiste".
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Overture".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -63,14 +64,6 @@ source_level: B
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["G3","G3","D4","D4","G4","F#4","G4","A4","B4","C5","D5","B4","G4"],"label":"附点节奏的法国序曲","label_en":"A French overture in dotted rhythm","hint":"听长音之后短促的接音，再想它怎样让一支乐队听起来像在列队","hint_en":"Hear the long notes answered by short ones, then how it makes a band sound like a procession"}
 ```
-
-## 延伸核对
-
-《吕利的法国序曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:overture]]展开。条目附带的 3 条曲库参照（pdmx-001051、mutopia-001150、pdmx-002314）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:baroque]]、[[glossary:overture]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
 :::
 
 ::: en
@@ -108,13 +101,4 @@ This turn belongs to [[period:baroque]] and connects 吕利, [[glossary:overture
 ```audiolab
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["G3", "G3", "D4", "D4", "G4", "F#4", "G4", "A4", "B4", "C5", "D5", "B4", "G4"], "label": "A French overture in dotted rhythm", "label_en": "A French overture in dotted rhythm", "hint": "听长音之后短促的接音，再想它怎样让一支乐队听起来像在列队", "hint_en": "Hear the long notes answered by short ones, then how it makes a band sound like a procession"}
 ```
-
-## Verification notes
-
-For Lully and the French Overture, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:overture]]. The 3 catalogue references (pdmx-001051, mutopia-001150, pdmx-002314) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:baroque]], [[glossary:overture]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

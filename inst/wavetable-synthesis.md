@@ -35,15 +35,15 @@ sources:
  - **PPG 关闭与 Waldorf 的续命** —— 「**PPG 1987 年关闭，但波表原理通过后代延续——包括 1990 年代的 Waldorf Microwave 家族与大量现代软件合成器（部分与 Palm 本人合作开发）**」；「**Waldorf Wave——更大更先进的旗舰——今天被视为有史以来最受追捧的合成器之一**」；「**没有 PPG 与 Waldorf，现代波表合成可能不存在**」
  - **现代：Serum 与免费 Vital** —— 「**Xfer Serum 可能是世界上最流行的波表合成器——漂亮的界面 · 拖放工作流 · 大型调制系统**」；「**Ableton Wavetable 内置于 Live Suite · Native Instruments Massive · 免费的 Vital**」；「**几乎所有现代流派——EDM · Dubstep · Cinematic · Synthwave——你听到演化的数字质感处，多半有波表合成**」
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「波表合成器属**电鸣**（Electrophone · 波表扫描 + 模拟滤波的 hybrid）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 按住一个键不放，声音自己在变：先柔，再亮，接着带上金属味，最后散成一团气。手没动，音高没动，变的是波形本身。
 
 | 项 | 内容 |
@@ -96,7 +96,7 @@ source_level: B
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="344" fill="#E8C547"> PPG 1987 关闭 → Waldorf 续命 → Serum/Ableton/Vital：现代 EDM 的演化质感之源</text>
- <text x="20" y="364" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="364" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -140,10 +140,18 @@ PPG 在 1987 年关门，原理却留了下来。Waldorf 的 Microwave 与 Wave 
 ## 相关条目
 
 进一步对照：[[instrument:dx7-fm]]、[[instrument:prophet-5]]、[[instrument:voltage-control]]、[[instrument:samplers]]、[[concept:timbre]]、[[concept:harmonic-series]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 波表合成 |
+| 英文名 | Wavetable synthesis |
+| 站内分类 | I11 |
+| 一句话 | 声音在发声前就开始演化 —— 走过一整座美术馆的音色 |
 :::
 
 ::: en
-
 Hold a key down and the sound changes by itself: soft, bright, metallic, a sheet of air. The hand has not moved, the pitch has not; the waveform has.
 
 | Item | Content |
@@ -196,7 +204,7 @@ Hold a key down and the sound changes by itself: soft, bright, metallic, a sheet
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="344" fill="#E8C547"> PPG 1987 关闭 → Waldorf 续命 → Serum/Ableton/Vital：现代 EDM 的演化质感之源</text>
- <text x="20" y="364" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="364" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -240,4 +248,13 @@ A neighbouring road: Sequential's Prophet VS placed four timbres at the corners 
 ## Related entries
 
 See also: [[instrument:dx7-fm]], [[instrument:prophet-5]], [[instrument:voltage-control]], [[instrument:samplers]], [[concept:timbre]], [[concept:harmonic-series]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 波表合成 |
+| English name | Wavetable synthesis |
+| Site category | I11 |
+| In one line | Sound evolves before it sounds — timbre as a walk through an entire gallery |
 :::

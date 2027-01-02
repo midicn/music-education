@@ -18,11 +18,12 @@ instances:
 sources:
   - 这一条为五声音阶的对比练习说明；音阶结构依据通用乐理记法
   - 实例均标注来源与许可档位，可在线试听；练习用的合成音由浏览器实时生成，非录音
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

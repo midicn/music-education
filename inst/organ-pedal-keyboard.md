@@ -33,11 +33,12 @@ sources:
   - 结构依通行管风琴资料：踏板键盘由双脚演奏，通常 30—32 个键，控制以 16 英尺与 32 英尺为主的低音音栓
   - https://www.britannica.com/ · 「现代管风琴的踏板键盘通常多达 32 个音，主要控制较长的音管」依 Britannica 踏板键盘条目
   - https://www.britannica.com/ · 「音管长度可从 32 英尺（约 10 米）到不足一英寸，使管风琴拥有约九个八度的音域」依 Britannica 管风琴条目
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

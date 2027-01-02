@@ -20,11 +20,12 @@ instances:
 sources:
   - 「听觉—运动耦合」（entrainment）为节奏认知研究的通行框架；婴幼儿律动反应的观察来自发展心理学研究，具体年龄与程度仍有讨论
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

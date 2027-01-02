@@ -14,11 +14,12 @@ order: 7
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,11 +58,12 @@ source_level: B
 - [第 30 课 · 混音概念](../course/course-l30-mixing/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
 
-## 交付前自检
+### 交付前自检
 
 - 是否把音乐重音与画面切点对齐，并检查竖屏安全区内没有关键信息？
 - 是否确认平台曲库授权与商用范围，避免误用仅限个人使用的音乐？
 - 是否在手机外放与耳机下各看一遍，检查人声对白是否被配乐盖住？
+:::
 
 ::: en
 Short video gives music no time to set up. One thumb movement and your intro is gone.
@@ -98,5 +100,4 @@ To build the foundations behind “Music for Short Video”, work through the ma
 - [Lesson 28 · Recording Basics](../course/course-l28-recording/)
 - [Lesson 30 · Mixing Concepts](../course/course-l30-mixing/)
 - [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
-
-
+:::

@@ -21,11 +21,12 @@ instances:
 sources:
   - 舞台监听工作流程的通识性介绍；具体设备配置、信号链与工程规范不在此展开
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -169,4 +170,3 @@ Below are three bars. **Imagine the first player hearing only the top line, the 
 - The audience side: [live sound](../live-sound/).
 - Two different worlds: [live versus studio](../live-vs-studio/).
 :::
-

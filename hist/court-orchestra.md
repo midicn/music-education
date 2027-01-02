@@ -23,11 +23,12 @@ instances:
 sources:
   - Grove Music Online 的 Mannheim 与 Harmonie 条目，用于核对宫廷乐队编制与用途
   - H. C. Robbins Landon, Haydn, Chronicle and Works（Indiana University Press），用于核对埃斯特哈齐的音乐日程
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -65,10 +66,6 @@ source_level: B
 ## 相关条目
 
 这条转折属于 [[period:classical]]，体裁见 [[glossary:divertimento]] 与 [[glossary:symphony]]，宫廷乐队的代表音色见 [[instrument:french-horn]]。
-
-## 延伸核对
-
-《宫廷乐队》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:divertimento]]、[[glossary:symphony]]展开；音色参照可对照[[instrument:french-horn]]。条目附带的 3 条曲库参照（musicnet-000283、musicnet-000157、musicnet-000269）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -106,10 +103,4 @@ Begin with Mozart's E-flat serenade, wind music for dinner, dance rhythms and li
 ## Related entries
 
 The turn belongs to [[period:classical]], with genres at [[glossary:divertimento]] and [[glossary:symphony]], and the court band's characteristic colour at [[instrument:french-horn]].
-
-## Verification notes
-
-For The Court Orchestra, its time coordinate is [[period:classical]]; further reading centres on [[glossary:divertimento]], [[glossary:symphony]]; timbre references include [[instrument:french-horn]]. The 3 catalogue references (musicnet-000283, musicnet-000157, musicnet-000269) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
 :::

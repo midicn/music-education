@@ -23,11 +23,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Trio Sonata, 用于核对体裁定义与年代
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2, 用于核对意大利与英国的传播路线
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,33 +53,9 @@ source_level: B
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["D4","F4","A4","G4","F4","E4","D4","A3"],"label":"两条高音线中的上声部","label_en":"The upper of two equal treble lines","hint":"先听这条线，再想象第二小提琴晚两拍在同一主题上进入，低音只在换和声处落一下","hint_en":"Hear this line, then imagine a second violin entering two beats later on the same theme while the bass marks only the harmony changes"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《三重奏鸣曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:continuo]]展开；音色参照可对照[[instrument:violin]]、[[instrument:cello]]。条目附带的 4 条曲库参照（pdmx-002369、pdmx-002789、pdmx-002136、pdmx-000422）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:baroque]]、[[glossary:continuo]]、[[instrument:violin]]、[[instrument:cello]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
-
-## 听辨对照与版本说明
-
-《三重奏鸣曲》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
-
-先用一句话定位本页：两条旋律线加一条低音，三个人写谱四个人演奏。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-把《三重奏鸣曲》放回[[period:baroque|巴洛克音乐]]：通奏低音、大小调与戏剧性表达，如何催生歌剧、协奏曲与赋格。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
-
-术语层面要分清[[glossary:continuo|通奏低音]]：巴洛克时期由低音乐器与键盘即兴填充的和声层。回到《三重奏鸣曲》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-乐器层面先看[[instrument:violin|小提琴]]：四根弦按纯五度定弦，是管弦乐队弦乐组的高音成员。放回《三重奏鸣曲》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-乐器层面先看[[instrument:cello|大提琴]]：抱在膝间演奏的男中音弦乐器，音色最接近人声，独奏曲目从巴赫开始。放回《三重奏鸣曲》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-回看《三重奏鸣曲》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
+[[period:baroque]]、[[glossary:continuo]]、[[instrument:violin]]、[[instrument:cello]]
 :::
 
 ::: en
@@ -102,33 +79,4 @@ A trio sonata is not played by three people, since it usually takes four, and th
 ```audiolab
 {"type": "instrument", "gm": "Violin", "synth": "bowed", "phrase": ["D4", "F4", "A4", "G4", "F4", "E4", "D4", "A3"], "label": "The upper of two equal treble lines", "label_en": "The upper of two equal treble lines", "hint": "先听这条线，再想象第二小提琴晚两拍在同一主题上进入，低音只在换和声处落一下", "hint_en": "Hear this line, then imagine a second violin entering two beats later on the same theme while the bass marks only the harmony changes"}
 ```
-
-## Verification notes
-
-For Trio Sonata, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:continuo]]; timbre references include [[instrument:violin]], [[instrument:cello]]. The 4 catalogue references (pdmx-002369, pdmx-002789, pdmx-002136, pdmx-000422) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:baroque]], [[glossary:continuo]], [[instrument:violin]], [[instrument:cello]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
-
-## Listening cross-references and version notes
-
-The article on Trio Sonata already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
-
-One sentence fixes the subject: Two melodic lines over one bass, three written parts played by four musicians. Every reference below serves that sentence rather than opening a different topic.
-
-Historical context is not decoration. The coordinate for [[period:baroque|Baroque Music]] is: Basso continuo, major-minor tonality and dramatic expression gave birth to opera, the concerto and the fugue. Read it beside the dates and places in Trio Sonata; the timeline separates conditions already present at the time from influences that formed only later.
-
-The easy confusion lies in [[glossary:continuo|Basso Continuo]]: The Baroque rhythm section — a bass line plus an improvised chordal layer. While reading Trio Sonata, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
-
-[[instrument:violin|Violin]] supplies a checkable point of timbre: A four-string bowed instrument tuned in fifths, the upper member of the orchestral strings. Take that description into Trio Sonata and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-At the level of instruments, start with [[instrument:cello|Cello]]: The baritone of the string family, held between the knees — its voice is the closest to a human one. Placed inside the forces of Trio Sonata, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-When reading Trio Sonata, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

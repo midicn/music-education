@@ -22,11 +22,12 @@ instances:
 sources:
   - 多恩生平、辛辛那提事业与赞美诗曲调，参 The New Grove Dictionary of Music and Musicians, "Doane, William Howard"
   - 十九世纪美国福音诗歌与克罗斯比的合作，参通行美国宗教音乐研究；实例为声乐或管风琴改编，说明为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -65,9 +66,9 @@ source_level: B
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["C4","E4","G4","C5","G4","E4","D4","C4"],"label":"A refrain that opens upward","label_en":"A refrain that opens upward","hint":"Organ stands in. The refrain climbs, the verse stays low.","hint_en":"Organ stands in. The refrain climbs, the verse stays low."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《威廉·霍华德·多恩》时间坐标落在[[period:romantic]]；音色参照可对照[[instrument:organ]]、[[instrument:voice]]。条目附带的 3 条曲库参照（mutopia-000772、cyberhymnal-007317、mutopia-000771）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+[[period:romantic]]、[[instrument:organ]]、[[instrument:voice]]
 :::
 
 ::: en
@@ -105,10 +106,4 @@ Doane's tunes entered American church life through Crosby's words and hymnal dis
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["C4","E4","G4","C5","G4","E4","D4","C4"],"label":"A refrain that opens upward","label_en":"A refrain that opens upward","hint":"Organ stands in. The refrain climbs, the verse stays low.","hint_en":"Organ stands in. The refrain climbs, the verse stays low."}
 ```
-
-## Verification notes
-
-For William Howard Doane, its time coordinate is [[period:romantic]]; timbre references include [[instrument:organ]], [[instrument:voice]]. The 3 catalogue references (mutopia-000772, cyberhymnal-007317, mutopia-000771) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
 :::

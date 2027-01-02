@@ -22,11 +22,12 @@ instances:
 sources:
   - Charles Keil, Urban Blues（University of Chicago Press, 1966），用于核对战后城市布鲁斯的场景
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Electric blues，用于交叉核对技术与年代
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,13 +52,9 @@ T-Bone Walker 把电吉他的单音独奏与舞台表演定下样子，B.B. King
 {"type":"instrument","gm":"Electric Guitar (clean)","synth":"plucked","phrase":["A3","C4","D4","Eb4","E4","G4","E4","D4","C4","A3"],"label":"推弦把音高顶上去","label_en":"A bend pushing the pitch up","hint":"听 Eb 被推成 E 的那一下，尾音用揉弦站住","hint_en":"Hear Eb pushed up to E, then held with vibrato"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《电声布鲁斯》时间坐标落在[[period:modern]]；音色参照可对照[[instrument:electric-guitar]]、[[instrument:harmonica]]。条目附带的 3 条曲库参照（groove-000627、groove-001069、groove-000625）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:modern]]、[[instrument:electric-guitar]]、[[instrument:harmonica]]、[[instrument:drum-kit]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:modern]]、[[instrument:electric-guitar]]、[[instrument:harmonica]]、[[instrument:drum-kit]]
 :::
 
 ::: en
@@ -81,13 +78,4 @@ Electric blues is not one city's style, since Memphis, Chicago, Texas and the We
 ```audiolab
 {"type": "instrument", "gm": "Electric Guitar (clean)", "synth": "plucked", "phrase": ["A3", "C4", "D4", "Eb4", "E4", "G4", "E4", "D4", "C4", "A3"], "label": "A bend pushing the pitch up", "label_en": "A bend pushing the pitch up", "hint": "听 Eb 被推成 E 的那一下，尾音用揉弦站住", "hint_en": "Hear Eb pushed up to E, then held with vibrato"}
 ```
-
-## Verification notes
-
-For Electric Blues, its time coordinate is [[period:modern]]; timbre references include [[instrument:electric-guitar]], [[instrument:harmonica]]. The 3 catalogue references (groove-000627, groove-001069, groove-000625) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:modern]], [[instrument:electric-guitar]], [[instrument:harmonica]], [[instrument:drum-kit]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

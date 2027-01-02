@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用音乐学入门路径整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -82,8 +83,7 @@ source_level: B
 - [第 14 课 · 古希腊到中世纪](../../course/course-l14-medieval/)
 - [第 19 课 · 中国音乐史](../../course/course-l19-chinese-history/)
 - [第 20 课 · 听赏方法](../../course/course-l20-listening/)
-
-
+:::
 
 ::: en
 "Studying music" sounds like a professor's job. In fact it starts small: **turn what you are curious about into a question that can be answered.**
@@ -138,5 +138,4 @@ For the starting question “Want to Study Music Seriously?”, the lessons belo
 - [Lesson 14 · Ancient Greece to the Middle Ages](../../course/course-l14-medieval/)
 - [Lesson 19 · History of Chinese Music](../../course/course-l19-chinese-history/)
 - [Lesson 20 · Listening Methods](../../course/course-l20-listening/)
-
-
+:::

@@ -23,11 +23,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Ricercar, 用于核对从琉特琴到键盘的迁移
   - Richard Taruskin, The Oxford History of Western Music, Vol. 1, 用于核对十六世纪意大利器乐出版的背景
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,13 +53,9 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["D4","A4","F4","D4","E4","F4","G4","A4"],"label":"琉特琴上的主题进入","label_en":"A subject entering on the lute","hint":"用尼龙弦吉他代替琉特琴，听主题第一次出现，再想象第二个声部五度上原样接过去","hint_en":"A nylon-string guitar stands in for the lute: hear the subject first time, then imagine a second voice taking it unchanged a fifth above"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《里切尔卡》时间坐标落在[[period:renaissance]]、[[period:baroque]]；延伸对照围绕[[glossary:counterpoint]]展开；音色参照可对照[[instrument:lute]]。条目附带的 4 条曲库参照（mutopia-000121、giantmidi-003867、giantmidi-005114、pdmx-000897）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:renaissance]]、[[period:baroque]]、[[glossary:counterpoint]]、[[instrument:lute]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:renaissance]]、[[period:baroque]]、[[glossary:counterpoint]]、[[instrument:lute]]
 :::
 
 ::: en
@@ -82,13 +79,4 @@ A ricercar is not a casual warm-up, because once the subject appears it is handl
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Guitar (nylon)", "synth": "plucked", "phrase": ["D4", "A4", "F4", "D4", "E4", "F4", "G4", "A4"], "label": "A subject entering on the lute", "label_en": "A subject entering on the lute", "hint": "用尼龙弦吉他代替琉特琴，听主题第一次出现，再想象第二个声部五度上原样接过去", "hint_en": "A nylon-string guitar stands in for the lute: hear the subject first time, then imagine a second voice taking it unchanged a fifth above"}
 ```
-
-## Verification notes
-
-For Ricercar, its time coordinate is [[period:renaissance]], [[period:baroque]]; further reading centres on [[glossary:counterpoint]]; timbre references include [[instrument:lute]]. The 4 catalogue references (mutopia-000121, giantmidi-003867, giantmidi-005114, pdmx-000897) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:renaissance]], [[period:baroque]], [[glossary:counterpoint]], [[instrument:lute]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

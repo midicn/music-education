@@ -25,16 +25,17 @@ sources:
  - **弦的分组（核心）**：「**长钢丝弦五根，内 · 外两弦同度合并为一组**。其定弦为：**内弦 g · g，中弦 d¹，外弦 g · g**」；「有钢丝弦五根，内二弦与外二弦调成同音，与中弦成**五度关系**」；「**五根铜弦分三组**定音，g·g·d¹·g·g 或 d¹·d¹·g·d¹·d¹，音域大三个八度。**两根外弦为主奏弦，三根内弦为伴奏弦**」；「五个琴柱分置于琴柄正面与左侧面，上张钢丝弦五根**分为三组**：外侧并列的两根是**主奏弦**，中间一根和内侧并列的两根是**伴奏弦**」依乐器资料与辞书资料
  - **形制**：「琴身用**桑木或核桃木**制作，全长 **128 厘米**，音箱呈**瓢形**，**琴面用薄松木板蒙制**，上开**月牙形音孔两个**。琴杆细长，以琴杆为指板，上缠 **16—20 余个丝弦品位**，琴面上还设有 **5—10 个用竹片制成的品**」；「用**整块桑木**先挖制出腹腔，两侧壁厚 3 厘米左右，腹底厚约 5 厘米，面部蒙以**桐木板**而成，上部开有两个**水滴形小音孔**」；「共鸣箱呈半梨形……**像一个安了长柄的葫芦水瓢**」；「琴头……平顶无饰 · 呈**方柱形**，不设弦槽，上置 **T 形弦轴**（左侧有二 · 正面有三）」；「琴颈细长，上以丝弦缠成**品位 26 个**，并嵌以**骨质花纹**作装饰」依乐器资料与辞书资料
  - **演奏法**：「演奏时**竖置胸前**，左手食 · 中 · 无名指按弦，右手食指嵌**弧形钢丝拨或塑料片**弹奏」；「用钢丝弯成尖形拨子**卡在手指甲缝中**固定，或弹或拨，**弹拨交替**，其声铿锵 · 悦耳」；「左手技法有**滑音 · 颤音 · 打音 · 泛音 · 揉弦**等；右手技法有**强弹 · 轻弹 · 扫弹 · 滚奏**等。最具特点的基本奏法是**强弹与轻弹 · 轻挑相结合**」依乐器资料与辞书资料
- - **名字与文献**：「清代史籍中译作『**丹不尔**』『**丹布尔**』或『**弹拨尔**』」；「为**阿拉伯乐器 tanbūr** 的一种」；清《钦定大清会典》载：「**丹不尔刻桐为体，以大匏为槽**……直柄，面平背圆……**铁弦四**，上二轴，左右各一绾之……柱用角」（⚠️ 清代记为**四弦**，与今日五弦略有差异）；清《新疆图志》：「**铜弦谓之弹普**」（弹普即弹布尔）；「相传在**十四五世纪**时，已有演奏弹布尔的著名民间艺人」；「正式记载见于 **1854 年**毛拉 · 艾斯木吐拉穆吉孜撰写的《**乐师史**》」；「最初流行于**南疆**……**18 世纪末**，弹布尔传到北疆和东疆」依古籍与乐器资料
+ - **名字与文献**：「清代史籍中译作『**丹不尔**』『**丹布尔**』或『**弹拨尔**』」；「为**阿拉伯乐器 tanbūr** 的一种」；清《钦定大清会典》载：「**丹不尔刻桐为体，以大匏为槽**……直柄，面平背圆……**铁弦四**，上二轴，左右各一绾之……柱用角」（注意： 清代记为**四弦**，与今日五弦略有差异）；清《新疆图志》：「**铜弦谓之弹普**」（弹普即弹布尔）；「相传在**十四五世纪**时，已有演奏弹布尔的著名民间艺人」；「正式记载见于 **1854 年**毛拉 · 艾斯木吐拉穆吉孜撰写的《**乐师史**》」；「最初流行于**南疆**……**18 世纪末**，弹布尔传到北疆和东疆」依古籍与乐器资料
  - **用途与曲目**：「是演奏古典音乐《**十二木卡姆**》的主要乐器之一」；「是『**麦昔若普**』（麦西热甫）和演奏《十二木卡姆》主要乐器之一」；「**常与都它尔作二重奏**，也常用作『木卡姆』『达斯坦』及其他歌舞的伴奏和乐队合奏」；「在家庆宴乐中与热瓦甫 · 手鼓等乐器组合，为歌舞伴奏」；「主要曲目为《**乌扎勒**》《**奥夏克**》和《**木夏乌热克**》等《十二木卡姆》中的曲调；较著名的独奏曲有《**艾介姆**》《**林派特**》《**三只雁子**》和《**给母亲的歌**》等」；「著名独奏曲及弹布尔 · 都它尔二重奏曲有《**埃介姆**》《**你的天上有没有月亮**》等」依乐器资料与辞书资料
  - **音域与音色**：「音域 g—g²，有两个八度」；「音域宽广，音色**清脆**，富有浓郁的民族风格」；「**音量较小，但音色清亮 · 柔美**」；「适于演奏**热情奔放 · 节奏鲜明**的民间音乐」依辞书与乐器资料
  - **演奏家**：当代著名维吾尔族弹布尔演奏家有**于三江 · 加米** · **阿不力孜汗 · 庥木提** · **黑牙斯丁 · 把拉提** · **库尔班江 · 吾买尔**等依乐器资料
  - 「弹布尔属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -94,7 +95,7 @@ source_level: B
  </g>
  <text x="20" y="330" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">音箱呈瓢形，用整块桑木挖出腹腔，再蒙一块薄薄的木面板（不是皮）—— 这是它与热瓦甫最直观的区别。</text>
  <text x="20" y="352" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">面板上开两个月牙形（一说水滴形）音孔；琴杆细长，本身就是指板，上缠十六至二十余个丝弦品位。</text>
- <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：弦距与品位按文字描述压缩绘制，非实物比例。</text>
+ <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：弦距与品位按文字描述压缩绘制，非实物比例。</text>
 </svg>
 ```
 
@@ -137,8 +138,8 @@ source_level: B
  </g>
  <text x="20" y="300" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64"> 名字会自己说话：「都塔尔」直译就是「两弦」—— 它的名字里有一份说明书。</text>
  <text x="20" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">清代《新疆图志》：「铜弦谓之弹普」；《钦定大清会典》记「丹不尔刻桐为体，以大匏为槽」。</text>
- <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 家族关系按来源口径绘制：同属这一名号系统，不等于"同一件乐器"。</text>
- <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 这一条只展开弹布尔；都塔尔 · 冬不拉另立条目。</text>
+ <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 家族关系按来源口径绘制：同属这一名号系统，不等于"同一件乐器"。</text>
+ <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 这一条只展开弹布尔；都塔尔 · 冬不拉另立条目。</text>
 </svg>
 ```
 
@@ -149,7 +150,7 @@ source_level: B
 而「都塔尔（dutar）」这个名字，直译就是「两弦」——
 它的名字里带着一份规格说明书。
 
-⚠️ 顺带记一个差异：清《钦定大清会典》记「丹不尔……铁弦四」——
+注意： 顺带记一个差异：清《钦定大清会典》记「丹不尔……铁弦四」——
 清代文献里的它是四弦，而今天通行的是五弦。乐器在变，文献停在原处。
 
 ## 音域
@@ -173,16 +174,16 @@ source_level: B
 
 ## 常见误解
 
-- "弹布尔和热瓦甫差不多。" ⚠️ 三个硬区别：面板（弹布尔蒙木，热瓦甫蒙皮）·
+- "弹布尔和热瓦甫差不多。" 注意： 三个硬区别：面板（弹布尔蒙木，热瓦甫蒙皮）·
  弦的分法（弹布尔"两弦成组主奏"，热瓦甫"一弦主奏 + 数弦共鸣"）·
  音色（弹布尔清亮铿锵，热瓦甫委婉细腻）。
-- "弦多就是和弦多。" ⚠️ 它五条弦里，真正弹旋律的是外侧那两根同度的主奏弦；
+- "弦多就是和弦多。" 注意： 它五条弦里，真正弹旋律的是外侧那两根同度的主奏弦；
  其余三根是伴奏弦，不参与主旋律。"五弦"说的是配置，不是五声部。
-- "它只是伴奏乐器。" ⚠️ 它同时是独奏乐器（《艾介姆》《林派特》《三只雁子》《给母亲的歌》），
+- "它只是伴奏乐器。" 注意： 它同时是独奏乐器（《艾介姆》《林派特》《三只雁子》《给母亲的歌》），
  也是木卡姆的主要乐器。
-- "名字是中国人起的。" ⚠️ 它是「阿拉伯乐器 tanbūr 的一种」；
+- "名字是中国人起的。" 注意： 它是「阿拉伯乐器 tanbūr 的一种」；
  中文里的写法一串：弹布尔 / 弹拨尔 / 丹布尔 / 丹不尔 / 弹普。
-- "它从来就是五弦。" ⚠️ 清《钦定大清会典》记的是「铁弦四」——
+- "它从来就是五弦。" 注意： 清《钦定大清会典》记的是「铁弦四」——
  它与文献里那个自己，并不完全一样。
 
 ## 音色与听辨
@@ -227,7 +228,6 @@ source_level: B
 一件把说明书写在名字上的乐器。
 
 [[instrument:dutar|都塔尔]]。
-
 :::
 
 ::: en
@@ -287,7 +287,7 @@ just ring." The tanbur lives in the same land — and gives a different answer.*
  </g>
  <text x="20" y="330" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Ladle-shaped box carved from one block of mulberry, closed by a thin board — not skin.</text>
  <text x="20" y="352" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Crescent or teardrop sound holes; the slender neck itself is the fingerboard, silk-fretted.</text>
- <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: string spacing and frets compressed; not to scale.</text>
+ <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: string spacing and frets compressed; not to scale.</text>
 </svg>
 ```
 
@@ -331,8 +331,8 @@ just ring." The tanbur lives in the same land — and gives a different answer.*
  </g>
  <text x="20" y="300" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64"> The names speak for themselves: dutar literally means "two strings" — a spec sheet inside a name.</text>
  <text x="20" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The Qing gazetteers record "tanpu" for bronze strings, and "danbuer, carved of paulownia, body of gourd."</text>
- <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Family relations as the sources give them: sharing a name system is not being the same instrument.</text>
- <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Only the tanbur is described here; dutar and dombra have their own pages.</text>
+ <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Family relations as the sources give them: sharing a name system is not being the same instrument.</text>
+ <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Only the tanbur is described here; dutar and dombra have their own pages.</text>
 </svg>
 ```
 
@@ -340,7 +340,7 @@ just ring." The tanbur lives in the same land — and gives a different answer.*
 Tanbur, dutar, dombra all grew from the same long-necked plucked-lute name system — and **"dutar" simply
 means "two strings": the name carries a spec sheet.**
 
-⚠️ One discrepancy worth noting: the Qing Collected Statutes record "four iron strings," while today's
+注意： One discrepancy worth noting: the Qing Collected Statutes record "four iron strings," while today's
 instrument has five. Instruments change; documents stay where they were.
 
 ## Range
@@ -362,16 +362,16 @@ unlike the [[instrument:rewapu|rawap]]'s "delicate and fine," this is the fast a
 
 ## Common misconceptions
 
-- "The tanbur is much like the rawap." ⚠️ Three hard differences: soundboard (wood versus skin) ·
+- "The tanbur is much like the rawap." 注意： Three hard differences: soundboard (wood versus skin) ·
  string division (melody as a unison pair versus one melody string plus ringers) · timbre
  (bright and ringing versus delicate).
-- "Many strings means many parts." ⚠️ Only the two outer unison strings carry the melody; the other
+- "Many strings means many parts." 注意： Only the two outer unison strings carry the melody; the other
  three accompany. "Five strings" is a configuration, not five voices.
-- "It only accompanies." ⚠️ It is also a soloist (Ejem, Linpat, Three Wild Geese, *Song for
+- "It only accompanies." 注意： It is also a soloist (Ejem, Linpat, Three Wild Geese, *Song for
  Mother*) and a principal muqam instrument.
-- "The name is Chinese." ⚠️ It is "a kind of the Arabic tanbūr"; Chinese spellings run: 弹布尔 /
+- "The name is Chinese." 注意： It is "a kind of the Arabic tanbūr"; Chinese spellings run: 弹布尔 /
  弹拨尔 / 丹布尔 / 丹不尔 / 弹普.
-- "It was always five-stringed." ⚠️ The Qing statutes record "four iron strings" — **the instrument and
+- "It was always five-stringed." 注意： The Qing statutes record "four iron strings" — **the instrument and
  its documents do not quite match.**
 
 ## Timbre, and how to hear it

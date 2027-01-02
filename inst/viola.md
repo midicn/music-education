@@ -32,11 +32,12 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 定弦 C–G–D–A（比小提琴低纯五度）与音域范围属通行乐器学常识，各版乐器词典表述一致
   - https://www.oxfordmusiconline.com/grovemusic · 「低五度需要约 21 英寸（≈534 毫米）琴体」这一比例推算依弦长—频率关系（弦长加长 1.5 倍降纯五度）与乐器学通行说法
   - 谱号用法（中音谱号为主，高把位转高音谱号）依通行记谱规范
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -286,7 +287,6 @@ C3 到 C5 这一段（两个八度）是中提琴在乐队里干活的区域，�
 想继续往下走：先听 [[instrument:cello|大提琴]] —— 同为「低五度」的邻居，
 但它没有中提琴的尺寸困境，两件对照能把「尺寸 → 音色」这条因果听得很清楚；
 再回到 [[concept:timbre|音色]] 一节，把"同样的音、不同的弦"这件事接到概念上。
-
 :::
 
 ::: en

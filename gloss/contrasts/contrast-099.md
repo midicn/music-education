@@ -13,36 +13,28 @@ order: 999
 sources:
   - 站内术语互证：谱号、八度（2026-12-31 核对）。
   - 规范条目及其所列来源均可在 gloss 站原始页面复核。
-updated: 2026-12-31
+updated: 2027-01-02
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
+content_type: view
+source_level: C
 ---
 
 ::: zh
-## 术语辨析
+| 词条 | 释义 |
+|---|---|
+| [谱号](../../clef/) | 五线谱开头的符号，决定线与间代表哪个音 |
+| [八度](../../octave/) | 频率翻倍的两个音，被听成同一类音的高低两级 |
 
-本页对照两个已有术语条目：[谱号](../../clef/) 与 [八度](../../octave/)。前者指：五线谱开头的符号，决定线与间代表哪个音；后者指：频率翻倍的两个音，被听成同一类音的高低两级。两词在相近语境中常被混用，先把各自的定义边界分开，再谈联系，能避免把相邻概念当成同义词。
-
-## 容易混淆的地方
-
-谱号的核心落在“五线谱开头的符号，决定线与间代表哪个音”，而八度的核心落在“频率翻倍的两个音，被听成同一类音的高低两级”。判断一句话该用哪一个词时，先问它描述的是哪一层对象、哪一种听感或哪一种做法：若句子谈的是前者定义中的对象，就不要因为语境相近换成后者；反过来也一样。两者可以同时出现在一段音乐里，但它们的解释任务不同。
-
-## 使用建议
-
-读条目或写听后感时，先分别用一句话复述两者，再回到规范条目核对来源与限定。若你发现两个定义在某个具体作品上发生冲突，先把冲突写下来，再查各自条目列出的资料与适用范围，而不是用其中一个词覆盖另一个词。本页只做站内互证，不替代规范条目。
+判断用「谱号」还是「八度」：句子描述“五线谱开头的符号，决定线与间代表哪个音”时用前者，描述“频率翻倍的两个音，被听成同一类音的高低两级”时用后者。同一段音乐可以先后出现两者，但每次使用都要指向各自修饰的对象。完整定义与来源见词条页。
 :::
 
 ::: en
-## Distinction
+| Term | Definition |
+|---|---|
+| [Clef](../../clef/) | The sign at the start of a staff that fixes which pitch each line and space means |
+| [Octave](../../octave/) | Two notes an octave apart — heard as the same pitch class at two heights |
 
-This page compares two existing glossary entries: [谱号](../../clef/) and [八度](../../octave/). The first means: The sign at the start of a staff that fixes which pitch each line and space means. The second means: Two notes an octave apart — heard as the same pitch class at two heights. Use the two definitions to separate their boundaries before relating them.
-
-## Common confusion
-
-Read each canonical entry in full, write one sentence for each term, then return to the cited sources and scope. This page is an internal cross-reference, not a replacement for the canonical entries.
-
-## Using this contrast
-
-When checking a sentence, first decide which layer of object, listening impression or practice it describes; then verify the claim against the canonical entry and its cited sources instead of treating the two terms as interchangeable.
+Choose “Clef” when the sentence describes “The sign at the start of a staff that fixes which pitch each line and space means”; choose “Octave” when it describes “Two notes an octave apart — heard as the same pitch class at two heights”. Both can appear in one passage, but each word must point to the object it actually qualifies. Full definitions and sources are on the entry pages.
 :::

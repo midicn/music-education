@@ -25,11 +25,12 @@ sources:
   - 调性指以一个中心音（主音）为基准组织音高与和声的体系，属和声学通则
   - 调性的建立依赖终止式、属—主关系与重复强调，为通行和声学表述
   - Kostka, Tonal Harmony — 声部进行与和声功能相关章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

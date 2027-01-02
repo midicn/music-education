@@ -36,18 +36,19 @@ sources:
   - 「阮的古曲谱均失传，且现代阮与传统阮性能差别很大，故**现代阮没有传统乐曲**；1987 年刘星的《云南回忆》中阮协奏曲奠定了阮独奏乐器的地位」依通行资料
   - 「阮与**月琴**曾为同器异名直到近代；改良之后两者成为两种乐器」依通行资料
   - 「阮属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 阮身上有一件事，是这一批里最特别的：
 **它的名字不是自己长出来的，而是从别人手里"接"过来的。**
 
-> ⚠️ **一个名字只能给一支——而「琵琶」被抢走了。**
+> 注意： **一个名字只能给一支——而「琵琶」被抢走了。**
 > 汉唐时期的**「琵琶」是一类抱弹乐器的通称**（这一点在[[instrument:pipa|琵琶]]那一页已经说过）。
 > 这一类里有两支：
 > | 形制 | 后来叫什么 |
@@ -283,14 +284,13 @@ source_level: B
 却靠一张小鼓做的音箱发声。
 而它要回答的是"乐器最少的零件可以是几个"：
 三根弦、一个鼓、什么都没有的琴颈 —— 它凭什么在戏曲与说唱里当了上千年的主力？
-
 :::
 
 ::: en
 One thing about the ruan is unique in this batch: **its name did not grow on it — it was taken over from
 somebody else.**
 
-> ⚠️ **A name can only go to one branch — and "pipa" was taken.**
+> 注意： **A name can only go to one branch — and "pipa" was taken.**
 > In the Han and Tang, **"pipa" was a generic term for a family of held plucked instruments** (as noted on the
 > [[instrument:pipa|pipa]]'s page). That family had two branches:
 > | Form | What it came to be called |

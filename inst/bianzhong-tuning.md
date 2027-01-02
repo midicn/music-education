@@ -38,11 +38,12 @@ sources:
   - **《考工记》**：「**凫氏为钟**，两栾谓之铣，铣间谓之于，于上谓之鼓，鼓上谓之钲，钲上谓之舞，舞上谓之甬，甬上谓之衡……于上之攠谓之隧」（钟的各部名称）；「**薄厚之所震动，清浊之所由出**」；「钟已厚则石，已薄则播」（太厚则声闷，太薄则声散）；「**钟大而短，则其声疾而短闻；钟小而长，则其声舒而远闻**」；「为遂，**六分其厚，以其一为之深而圜之**」（隧的做法）；「**金有六齐：六分其金而锡居一，谓之钟鼎之齐**」（钟鼎的合金配方；各家对『六齐』的解读不完全一致）依《周礼 · 考工记》
   - **认识史**：「音乐考古学家**冯光生**对『一钟双音』现象做了研究……将其发展分为『**原生双音**』『**铸生双音**』『**铸调双音**』三个阶段，分别属于**自然存在 · 有意获取 · 精确调制**；他认为曾侯乙编钟的双音技术属第三阶段的**巅峰**时期，几乎达到技术的极限」；「以前西方有人认为，中国直到战国晚期受西方影响才有了相对音高的概念，**这一说法不攻自破**」；「**1978 年 8 月 1 日**，历史上第一场曾侯乙编钟原件演奏音乐会举行」；「1979 年起 7 家单位联合研究，**1984 年 7 月复制成功**」依研究资料与媒体报道
   - 「编钟属于八音中的**金**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -90,7 +91,7 @@ source_level: B
     <text x="545" y="314" text-anchor="middle">听到「侧鼓音」</text>
   </g>
   <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">两个音相差三度（大三度或小三度）；分开击发互不干扰，同时击发构成和声。</text>
-  <text x="20" y="368" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：节线位置与钟形为示意，非按比例。</text>
+  <text x="20" y="368" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：节线位置与钟形为示意，非按比例。</text>
 </svg>
 ```
 
@@ -138,12 +139,12 @@ source_level: B
     <text x="360" y="122">在钟体内壁打磨减薄 → 音降低</text>
     <text x="360" y="146">磨在「音脊」一带（侧鼓部相对处）</text>
     <text x="360" y="170">内壁可见音塬 · 音隧 · 音槽</text>
-    <text x="360" y="194">⚠️ 只减不加：磨过头，钟就废了</text>
+    <text x="360" y="194">注意： 只减不加：磨过头，钟就废了</text>
     <text x="360" y="218" fill="#6E6A64">出土后多数钟仍能奏响，音准几乎不漂</text>
     <text x="360" y="248" fill="#6E6A64">← 2400 年后测音：误差多在 20 音分内</text>
   </g>
   <text x="20" y="316" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">铸决定"差不多是哪个音"，磨决定"准确是哪个音" —— 《考工记》连那道调音凹槽（隧）怎么做都写了。</text>
-  <text x="20" y="338" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 与编磬同一条路：只能减法调音 —— 见站内编磬页「磨磬不可回头」。</text>
+  <text x="20" y="338" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 与编磬同一条路：只能减法调音 —— 见站内编磬页「磨磬不可回头」。</text>
   <text x="20" y="360" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">乐器史在这里出现了一个罕见的组合：精度靠"磨"，而精度值可以拿音分来验收。</text>
 </svg>
 ```
@@ -169,10 +170,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:pitch]]、[[concept:interval]]、[[concept:scale]]、[[concept:chinese-pentatonic]]、[[instrument:bianzhong]]、[[instrument:bianqing]]、[[instrument:yunluo]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 编钟的音律与一钟双音 |
+| 英文名 | Bianzhong — tuning and the two-tone bell |
+| 站内分类 | I10 |
+| 一句话 | 一口钟两个音，一套钟一部音律学 |
 :::
 
 ::: en
-
 A set of bronze bells on an L-shaped frame. Strike the centre face for one tone, a side face for another a third away, without interference; both can sound together. This is the Zeng Hou Yi set, 65 bells from Suizhou, 2,567 kg of bronze.
 
 | Classification | Value |
@@ -215,7 +224,7 @@ A set of bronze bells on an L-shaped frame. Strike the centre face for one tone,
     <text x="545" y="314" text-anchor="middle">you hear the side tone</text>
   </g>
   <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The two tones lie a third apart; separately struck they do not interfere — together they form harmony.</text>
-  <text x="20" y="368" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: nodal positions and bell outline not to scale.</text>
+  <text x="20" y="368" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: nodal positions and bell outline not to scale.</text>
 </svg>
 ```
 
@@ -263,12 +272,12 @@ The inscriptions also convert: Zeng's lü-names matched to Chu, Jin, Qi, Shen an
     <text x="360" y="122">Grind the inner wall thinner → lower</text>
     <text x="360" y="146">The sensitive spot: the "sound ridge"</text>
     <text x="360" y="170">Traces left: ridges, grooves, channels</text>
-    <text x="360" y="194">⚠️ Subtract only: over-grind ruins the bell</text>
+    <text x="360" y="194">注意： Subtract only: over-grind ruins the bell</text>
     <text x="360" y="218" fill="#6E6A64">Most bells still sound after 2,400 years</text>
     <text x="360" y="248" fill="#6E6A64">← pitch drift almost nil; errors under 20 cents</text>
   </g>
   <text x="20" y="316" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Casting decides roughly which note; grinding decides exactly which note.</text>
-  <text x="20" y="338" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ The same one-way road as the chime stones: tuning by subtraction only.</text>
+  <text x="20" y="338" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： The same one-way road as the chime stones: tuning by subtraction only.</text>
   <text x="20" y="360" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">A rare combination in instrument history: precision by grinding, verified in cents.</text>
 </svg>
 ```
@@ -288,4 +297,13 @@ Three tiers, three characters: upper bells bright, middle bells round, lower bel
 ## Related entries
 
 See also: [[concept:pitch]], [[concept:interval]], [[concept:scale]], [[concept:chinese-pentatonic]], [[instrument:bianzhong]], [[instrument:bianqing]], [[instrument:yunluo]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 编钟的音律与一钟双音 |
+| English name | Bianzhong — tuning and the two-tone bell |
+| Site category | I10 |
+| In one line | Two tones from one bell — a tuning treatise from one set |
 :::

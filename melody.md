@@ -24,11 +24,12 @@ instances:
 sources:
   - 旋律的四个可分析维度（音程关系 / 节奏 / 轮廓 / 句读）为旋律分析通行框架
   - 旋律的音高轮廓与节奏轮廓可相互独立变化，为通行旋律学表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

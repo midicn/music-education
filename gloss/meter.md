@@ -17,11 +17,12 @@ links:
   - "[[glossary:dynamics]]"
 sources:
   - 拍号上下数字的含义与单拍子/复拍子的分组为通行乐理（参 The New Grove Dictionary of Music and Musicians, "Metre"）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

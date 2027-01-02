@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 前二十课你学了乐理、音乐史、听赏方法。这一课是阶段三收官：**真听一场**——去音乐会（或完整听一张专辑），用四维方法写分析。这是"懂历史 + 会听赏"的验收。
 
 ## 这节课你将学到
@@ -78,16 +78,14 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [开始教音乐](../../scene-teaching-music/)
 - [想听懂古典音乐，从哪开始](../../start/goal-classical/)
 - [想了解音乐史，从哪开始](../../start/goal-history/)
-
-
+:::
 
 ::: en
-
 In the previous twenty lessons you learned theory, music history and listening methods. This lesson is the stage-three finale: **really listen** — attend a concert (or listen to a whole album), use the four-dimension method to write an analysis. This is the "understand history + can listen" check.
 
 ## What you will learn in this lesson
@@ -147,5 +145,4 @@ The concepts in “Lesson 21 · Concert Listening Practice” recur in the scena
 - [Starting to Teach Music](../../scene-teaching-music/)
 - [Want to Understand Classical Music?](../../start/goal-classical/)
 - [Want to Explore Music History?](../../start/goal-history/)
-
-
+:::

@@ -31,11 +31,12 @@ sources:
   - 「音域约 E2–A4，视形制与调弦而定」依通行乐器资料
   - 「① ② 两个弦组被调低一个八度，形成**回归式定弦**；通行解释是颈加长后，同样张力下细弦按原音高会断」依乐器史与制琴通识
   - 「17 世纪通奏低音的主要拨弦乐器之一，与羽管键琴 · 管风琴 · 低音维奥尔同组」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -47,7 +48,7 @@ source_level: B
 它和上一件乐器[[instrument:racket|拉凯特管]]问的是同一个问题，
 但答案是**镜像**的：
 
-> ⚠️ 想让一件乐器发出低音，有两种改法
+> 注意： 想让一件乐器发出低音，有两种改法
 > 音高由振动体有多长决定 —— 管子也好，弦也好。
 > 所以想做低音，只有两条路：
 >
@@ -259,7 +260,6 @@ theorbo（鲁特琴家族）是「加长低音弦、右手跨距离、通奏低�
 [[instrument:portative-organ|便携管风琴]]要把一整台管风琴背在身上走。
 它和西奥伯琴问的是同一件事的另一面：
 为了让一件乐器"能带走"，你会牺牲什么？
-
 :::
 
 ::: en
@@ -269,7 +269,7 @@ layer of a 17th-century ensemble**.
 
 It asks the same question as the [[instrument:racket|racket]], and gives the **mirror-image** answer:
 
-> ⚠️ **Two ways to make an instrument sound low**
+> 注意： **Two ways to make an instrument sound low**
 > Pitch is set by how long the vibrating body is — a tube or a string alike.
 > So there are only two roads to a bass register:
 >

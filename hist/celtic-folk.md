@@ -23,11 +23,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Ireland（Oxford University Press），用于核对爱尔兰传统音乐
   - Fintan Vallely, ed., The Companion to Irish Traditional Music, 2nd ed.（Cork University Press, 2011），用于核对舞曲型与装饰
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,29 +53,9 @@ source_level: B
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D4","E4","F#4","G4","A4","B4","A4","G4","F#4","E4","D4","A3"],"label":"吉格舞曲的旋律","label_en":"A jig melody","hint":"听 6/8 的律动与句尾的装饰音","hint_en":"Hear the 6/8 lilt and the ornament at the phrase end"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《凯尔特民谣》时间坐标落在[[period:traditional]]；延伸对照围绕[[glossary:mode]]展开；音色参照可对照[[instrument:violin]]、[[instrument:flute]]。条目附带的 4 条曲库参照（norbeck-000432、norbeck-000420、norbeck-000124、norbeck-001401）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-《凯尔特民谣》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
-
-先用一句话定位本页：爱尔兰与苏格兰的舞曲与歌，旋律靠装饰而不是和声。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-把《凯尔特民谣》放回[[period:traditional|传统音乐]]：各地口头传承的音乐实践，由地域、族群与仪式场合共同塑造。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
-
-术语层面要分清[[glossary:mode|调式]]：以某个音为中心的成套音高，决定音乐的颜色与走向。回到《凯尔特民谣》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-要把《凯尔特民谣》里的器乐色彩听具体，可以对照[[instrument:violin|小提琴]]：四根弦按纯五度定弦，是管弦乐队弦乐组的高音成员。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
-
-[[instrument:flute|长笛]]提供了一条可核对的音色坐标——横吹的无簧木管，气流与吹口边缘、管内空气柱耦合发声。拿这条描述去听《凯尔特民谣》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
-
-条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-读《凯尔特民谣》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[period:traditional]]、[[glossary:mode]]、[[instrument:violin]]、[[instrument:flute]]
 :::
 
 ::: en
@@ -98,28 +79,4 @@ Celtic is not one people's music, since it covers several regions and languages.
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D4","E4","F#4","G4","A4","B4","A4","G4","F#4","E4","D4","A3"],"label":"A jig melody","label_en":"A jig melody","hint":"Hear the 6/8 lilt and the ornament at the phrase end","hint_en":"Hear the 6/8 lilt and the ornament at the phrase end"}
 ```
-
-## Verification notes
-
-For Celtic Folk, its time coordinate is [[period:traditional]]; further reading centres on [[glossary:mode]]; timbre references include [[instrument:violin]], [[instrument:flute]]. The 4 catalogue references (norbeck-000432, norbeck-000420, norbeck-000124, norbeck-001401) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-Celtic Folk can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: Dance tunes and songs of Ireland and Scotland, carried by ornamented melody rather than harmony. Every reference below serves that sentence rather than opening a different topic.
-
-Set the time coordinate first: [[period:traditional|Traditional music]] — Music carried by oral tradition and shaped by region, community and ceremony. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
-
-[[glossary:mode|Mode]] gives a listening cue: A set of pitches gathered around a centre, shaping the colour and direction of the music. Use it as a ruler on Celtic Folk: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-[[instrument:violin|Violin]] supplies a checkable point of timbre: A four-string bowed instrument tuned in fifths, the upper member of the orchestral strings. Take that description into Celtic Folk and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-[[instrument:flute|Flute]] supplies a checkable point of timbre: A reedless transverse woodwind whose air jet interacts with the embouchure edge and the air column. Take that description into Celtic Folk and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-When reading Celtic Folk, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

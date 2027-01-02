@@ -23,15 +23,15 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 萨拉斯瓦蒂维纳的形制、二十四品、四根主弦与三根 thala 弦、以手指拨弦与横向拉弦取滑音，参 Wikipedia "Veena" 与 The New Grove Dictionary of Music and Musicians "Vina" 条目
   - https://www.oxfordmusiconline.com/grovemusic · 「veena」作为一类乐器名与萨拉斯瓦蒂维纳的区分、Carnatic 独奏传统，参 Grove "Vina" 与南印度音乐通行叙述
   - 曲库无维纳琴录音，实例取 C1 的印度旋律、鲁特琴与钢琴曲作参照，逐条在 why 里写明取材角度
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 主线：品是固定的，滑音却是拉出来的
 
 维纳琴（这里指南印度的**萨拉斯瓦蒂维纳**）把**二十四枚金属品**固定在长颈上，音高看起来被「钉死」了。但印度音乐最重要的滑音 **meend** 仍然做得到：演奏者不换品，而是把弦**横向拉**过品面——弦被拉紧，音高就上去；松回来，音高就下来。
@@ -151,7 +151,6 @@ source_level: B
 :::
 
 ::: en
-
 ## The main line: the frets are fixed, yet the slides are pulled out of them
 
 The veena (here the South Indian **Saraswati veena**) fixes **twenty-four metal frets** to a long neck, so the pitches look nailed down. Yet **meend**, the slide at the heart of Indian music, is still possible: the player does not change fret but **pulls the string sideways** across the fret — the string tightens and the pitch rises; release it and the pitch falls.

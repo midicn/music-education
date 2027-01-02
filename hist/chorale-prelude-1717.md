@@ -24,11 +24,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Chorale prelude".
   - Peter Williams, The Organ Music of J. S. Bach (Cambridge University Press, 2nd ed. 2003).
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -66,10 +67,6 @@ source_level: B
 ## 相关条目
 
 这条转折属于[[period:baroque]]，乐器是[[instrument:organ]]，写法见[[glossary:counterpoint]]，句尾见[[glossary:cadence]]。
-
-## 延伸核对
-
-《众赞歌前奏曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:counterpoint]]、[[glossary:cadence]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（mutopia-000437、pdmx-000974、mutopia-000190、giantmidi-003224）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -107,10 +104,4 @@ Begin with Bach's Wer nur den lieben Gott lasst walten, the tune in the top voic
 ## Related entries
 
 This turn belongs to [[period:baroque]]; the instrument is the [[instrument:organ]], the craft [[glossary:counterpoint]] and the phrase endings [[glossary:cadence]].
-
-## Verification notes
-
-For The Chorale Prelude, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:counterpoint]], [[glossary:cadence]]; timbre references include [[instrument:organ]]. The 4 catalogue references (mutopia-000437, pdmx-000974, mutopia-000190, giantmidi-003224) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
 :::

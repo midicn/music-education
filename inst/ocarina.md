@@ -28,12 +28,13 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「陶笛属闭腔气鸣乐器，音高由腔体容积与开孔总面积决定，而非有效管长」依 Hornbostel–Sachs 分类与管乐器声学
   - 「十二孔陶笛（中音 C 调）音域约 A4–F6」依通行乐器资料；不同型号差异较大
   - 「19 世纪意大利由 Donati 等人改良定型为现代陶笛；同类闭腔乐器在世界多地古已有之」依乐器史
-  - ⚠️ 库内没有标题可确认为陶笛的曲目 —— 本条给出的是**同为哨嘴驱动的竖笛**曲目作音色参照，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内没有标题可确认为陶笛的曲目 —— 本条给出的是**同为哨嘴驱动的竖笛**曲目作音色参照，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -50,7 +51,7 @@ source_level: B
 | **所属族** | 西洋 · 木管（哨嘴族 · 闭腔支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系；中国的同类乐器是埙（属土），见中国乐器部分 |
 
-> ⚠️ 一个概念上的要点：管乐器（如[[instrument:flute|长笛]]）的音高由有效管长决定 ——
+> 注意： 一个概念上的要点：管乐器（如[[instrument:flute|长笛]]）的音高由有效管长决定 ——
 > 所以它必须是"一个长条"。
 > 闭腔乐器（陶笛）的音高由容积 + 开孔面积决定 —— 所以它可以是圆的、椭圆的、动物的、星形的。
 > 判断一件气鸣乐器属于哪一类，看的是"什么在决定音高"，而不是它长什么样。
@@ -218,7 +219,6 @@ source_level: B
 从古希腊到安第斯山脉都有它的身影。
 
 这三件（[[instrument:recorder|竖笛]] · 陶笛 · 排箫）讲完，木管组就讲完了。
-
 :::
 
 ::: en
@@ -236,7 +236,7 @@ That single fact explains its most obvious trait: its shape can be anything. Wha
 | **Family** | Western · Woodwinds (duct family, vessel branch) |
 | **Bayin** | Not applicable — a Chinese system; the Chinese relative is the **xun** (an earth instrument), covered with Chinese instruments |
 
-> ⚠️ One conceptual point: a tube instrument such as the [[instrument:flute|flute]] has its pitch set by
+> 注意： One conceptual point: a tube instrument such as the [[instrument:flute|flute]] has its pitch set by
 > effective tube length, so it must be a long shape. A vessel instrument has its pitch set by
 > volume plus hole area, so it can be round, oval, animal-shaped or star-shaped.
 > To place an aerophone, ask what determines the pitch — not what it looks like.

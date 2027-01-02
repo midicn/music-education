@@ -24,11 +24,12 @@ instances:
 sources:
   - 八度频率比 2:1、泛音列中八度重合、八度叠奏的用法，属通行乐理与配器常识
   - 行文为原创，未采用参考源句式
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

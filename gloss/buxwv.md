@@ -16,11 +16,12 @@ links:
   - "[[glossary:opus]]"
 sources:
   - 布克斯特胡德 BuxWV 的编排与范围，参 The New Grove Dictionary of Music and Musicians, "Buxtehude, Dieterich"；目录本体参 Georg Karstädt, Thematisch-systematisches Verzeichnis der musikalischen Werke von Dietrich Buxtehude（1974，1985 修订）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 五线谱是国际通用，但中文世界还有一套更亲切的记谱法——**简谱**：用数字 1 到 7 记音高。这一课把它和五线谱打通，你就不怕看中文乐谱、民歌谱、流行谱了。
 
 ## 这节课你将学到
@@ -91,15 +91,13 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [不识谱，能学音乐吗](../../start/cant-read-notation/)
 - [视奏怎么练](../../start/sight-reading/)
-
-
+:::
 
 ::: en
-
 The staff is international, but the Chinese world also has a friendlier notation — **jianpu** (numbered notation): digits 1 to 7 for pitch. This lesson bridges it with the staff, so Chinese scores, folk tunes and pop charts no longer scare you.
 
 ## What you will learn in this lesson
@@ -171,4 +169,4 @@ The concepts in “Lesson 5 · Jianpu and Movable Do” recur in the scenarios a
 
 - [Can You Learn Music Without Reading Notation?](../../start/cant-read-notation/)
 - [How to Practise Sight-Reading](../../start/sight-reading/)
-
+:::

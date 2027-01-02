@@ -32,18 +32,19 @@ sources:
   - 「木鱼原为佛教寺院的法器，诵经时用以打节拍；后进入民族管弦乐队与戏曲乐队作为节奏乐器」依通行资料
   - 「名字来自其形制 —— 早期木鱼多雕成鱼形」依通行资料
   - 「木鱼属于八音中的**木**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 木鱼是**木**这一类里最纯粹的一件：
 **没有膜，没有管，没有弦，没有簧 —— 只有一块挖空的木头，和一道开口。**
 
-> ⚠️ **把它和上一条放在一起，HS 分类就讲清楚了。**
+> 注意： **把它和上一条放在一起，HS 分类就讲清楚了。**
 > | | [[instrument:tanggu\|堂鼓]] | **木鱼** |
 > |---|---|---|
 > | 什么在振动 | 一张绷紧的皮 | 木头本身 |
@@ -244,14 +245,13 @@ source_level: B
 它是一件又老又关键的乐器：中国最早的自由簧乐器，
 而且一个音孔能同时发出几个音 ——
 它要回答的是：一件管乐器为什么可以不只发出一个音？
-
 :::
 
 ::: en
 The muyu is the purest thing in the **wood** category: **no skin, no pipe, no string, no reed — only a hollowed block of wood
 and a single opening.**
 
-> ⚠️ **Set it beside the previous entry and HS classification explains itself.**
+> 注意： **Set it beside the previous entry and HS classification explains itself.**
 > | | [[instrument:tanggu\|Tanggu]] | **Muyu** |
 > |---|---|---|
 > | What vibrates | **a stretched skin** | the wood itself |

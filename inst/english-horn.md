@@ -31,16 +31,16 @@ sources:
   - 「音域记谱 B3–F♯6（实音 E3–B♭5）」依通行配器资料
   - 「名称 cor anglais 与英国无关，源自 cor anglé（折角管）的讹变」依乐器史通说
   - 「德沃夏克第九交响曲第二乐章的主要主题由英国管奏出」依作品通行分析
-  - ⚠️ 库内标题可确认为英国管的曲目只有 3 条，其中 2 条在 study 区（C3）—— 因**英国管的独奏文献本就稀少**，而这两条恰能呈现它最著名的用法（交响曲里的独奏段）与抒情性格，故在 C1 缺位时按 R8 选用并在本条写明理由
-updated: 2026-12-18
+  - 注意： 库内标题可确认为英国管的曲目只有 3 条，其中 2 条在 study 区（C3）—— 因**英国管的独奏文献本就稀少**，而这两条恰能呈现它最著名的用法（交响曲里的独奏段）与抒情性格，故在 C1 缺位时按 R8 选用并在本条写明理由
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 名字里的折角
 
 英国管（cor anglais）属于双簧木管，并非圆号。“英国”一名的来源仍有不同解释，包括与早期折角形制、以及“天使”一词相关的说法；不能把 cor anglé 被误读当成已经确定的词源。
@@ -114,7 +114,7 @@ source_level: B
 ## 音域
 
 ```range
-{"range":"E3–B♭5","written":"B3–F♯6","common":"E3–F5","caption":"英国管的记谱音域与实音音域","caption_en":"The English horn: notated range above, sounding range below","note":"⚠️ 英国管是 F 调移调乐器 —— 记谱比实音高纯五度。谱面写 B3–F♯6，实际出声 E3–B♭5（比双簧管低纯五度）。"}
+{"range":"E3–B♭5","written":"B3–F♯6","common":"E3–F5","caption":"英国管的记谱音域与实音音域","caption_en":"The English horn: notated range above, sounding range below","note":"注意： 英国管是 F 调移调乐器 —— 记谱比实音高纯五度。谱面写 B3–F♯6，实际出声 E3–B♭5（比双簧管低纯五度）。"}
 ```
 
 实音 E3 到 B♭5，正好在双簧管下方一个纯五度。常用区 E3 到 F5，它最有代表性的声音都在这里：暗、慢、带一点哀。
@@ -136,10 +136,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:oboe]]、[[instrument:oboe-damore]]、[[instrument:bassoon]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 英国管 |
+| 英文名 | English Horn |
+| 站内分类 | I2 |
+| 一句话 | F 调双簧木管，使用弯金属接管与梨形喇叭口，实音低于记谱纯五度 |
 :::
 
 ::: en
-
 ## A name with a kink in it
 
 The English horn, or cor anglais, is a double-reed woodwind rather than a horn. Its name has competing explanations involving early angled instruments and a word associated with angels. The claim that cor anglé was simply misread as cor anglais is not an established fact.
@@ -213,7 +221,7 @@ Compared with the oboe, its lower and middle registers are often fuller. Registe
 ## Range
 
 ```range
-{"range":"E3–B♭5","written":"B3–F♯6","common":"E3–F5","caption":"英国管的记谱音域与实音音域","caption_en":"The English horn: notated range above, sounding range below","note":"⚠️ 英国管是 F 调移调乐器 —— 记谱比实音高纯五度。谱面写 B3–F♯6，实际出声 E3–B♭5（比双簧管低纯五度）。"}
+{"range":"E3–B♭5","written":"B3–F♯6","common":"E3–F5","caption":"英国管的记谱音域与实音音域","caption_en":"The English horn: notated range above, sounding range below","note":"注意： 英国管是 F 调移调乐器 —— 记谱比实音高纯五度。谱面写 B3–F♯6，实际出声 E3–B♭5（比双簧管低纯五度）。"}
 ```
 
 Sounding E3 to B♭5, a fifth below the oboe. The working register is E3 to F5, where its most characteristic sound lives: dark, slow, faintly plaintive.
@@ -235,4 +243,13 @@ To hear the bulb at work, find a passage where English horn and oboe alternate, 
 ## Related entries
 
 See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:oboe]], [[instrument:oboe-damore]], [[instrument:bassoon]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 英国管 |
+| English name | English Horn |
+| Site category | I2 |
+| In one line | An F double-reed woodwind with a metal crook and pear-shaped bell, sounding a perfect fifth below written pitch |
 :::

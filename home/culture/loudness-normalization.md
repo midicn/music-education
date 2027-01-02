@@ -1,5 +1,4 @@
 ---
-
 id: culture/loudness-normalization
 site: home
 cat: C6
@@ -20,14 +19,13 @@ example_basis: 本文讨论录音响度或厅堂声场，MIDI 不含原录音的
 sources:
   - https://support.spotify.com/au/artists/article/loudness-normalization/
   - https://tech.ebu.ch/docs/r/r128.pdf
-updated: 2026-11-03
+updated: 2027-01-02
 reviewed_on: 2026-11-03
 next_review: 2027-05-02
 freshness: current
 source_level: B
+content_type: article
 ---
-
-
 
 ::: zh
 响度归一用于减小节目之间的整体响度差异。它与压缩、限制和自动改变每一处音量不是同一个操作。
@@ -67,7 +65,6 @@ MIDI 记录音符、力度和控制事件，不是原演出录音。本站的 MI
 节目响度按整段或规定时间窗积分，短暂峰值不会单独决定它；因此看表时要同时核对时间范围与是否启用真峰值门限。若两份文件的测量条件不同，先统一工具与窗口，再比较数值；把“某平台显示更响”直接等同于音质更好，也忽略了编码与回放链路的影响。
 
 测量前还要确认文件的声道数、采样率与是否经过有损编码；不同条件会让读数出现偏差，先统一口径再下结论。
-
 :::
 
 ::: en
@@ -95,5 +92,4 @@ MIDI events are not the original audio recording. This site's MIDI playback cann
 ## A reproducible comparison procedure
 
 Measure programme loudness and true peak on the original first, then export copies under two normalisation settings and alternate between quiet passages, drum hits and climaxes at the same playback level. Programme loudness integrates over a whole programme or a specified window, so short peaks do not decide it alone: check the time window and whether a true-peak gate is active. Confirm channel count, sample rate and lossy encoding before comparing readings.
-
 :::

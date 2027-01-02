@@ -22,15 +22,15 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 形制、双音键钮（bisonoric）、十九世纪德国起源与 Heinrich Band 的命名传统，参 Wikipedia "Bandoneon" 与 Grove "Bandoneon
   - https://www.oxfordmusiconline.com/grovemusic · 班多钮进入布宜诺斯艾利斯与探戈乐团的历史、皮亚佐拉的改革，参 Grove "Piazzolla, Astor" 与探戈研究通行叙述；发明者与最早年代按学界保留
   - 曲库无班多钮录音，实例取 C1 的皮亚佐拉探戈作品作参照，逐条在 why 说明
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 主线：德国制造，阿根廷国音
 
 班多钮（bandoneon）是一只**方箱**：两面按钮，中间风箱，没有钢琴键盘。它生在 19 世纪的德国，却在布宜诺斯艾利斯的港口长大。今天它先让人想到**探戈**。鼻音贴住切分，它又能同时给出旋律与和声。**一件乐器换了一个国家，也换了一种性格。**
@@ -111,7 +111,6 @@ source_level: B
 :::
 
 ::: en
-
 ## The main line: German-made, Argentine-sounding
 
 The bandoneon is a **square box**: buttons on both sides, bellows in the middle, no piano keyboard. Born in nineteenth-century Germany, it grew up in the ports and dance halls of Buenos Aires. Today it means **tango**. Its nasal tone fits tango, and it gives melody and harmony at once. **It changed country and character.**

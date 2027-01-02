@@ -18,11 +18,12 @@ sources:
   - "https://usa.yamaha.com/files/download/other_assets/3/1338533/psre273_ypt270_songbook.pdf"
   - "https://dictionary.cambridge.org/us/dictionary/english/poco-a-poco"
   - 术语的释义与用法，参 The New Grove Dictionary of Music and Musicians（Oxford Music Online）相关条目
-updated: 2026-11-02
+updated: 2027-01-02
 reviewed_on: 2026-11-02
 next_review: 2027-05-01
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

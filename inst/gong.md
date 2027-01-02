@@ -29,15 +29,15 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「锣属**体鸣**乐器，无固定音高（西洋 tam-tam 一类）」依 Hornbostel–Sachs 分类
   - 「另有**有固定音高**的排锣（bossed gong，直径较小、中心有隆起），常见于东南亚与东亚乐队」依通行乐器资料
   - 「中国的锣（如大锣、小锣、云锣）是独立发展的传统，与西洋 tam-tam 分属不同的乐器体系」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 一声就够
 
 一面大锣吊在架子上，一只手扶着边缘。槌子落下，声音不是从一个音开始，而是从一整片低频里长出来，慢慢散开，十几秒才退干净。它不给音高，给的是重量。
@@ -118,6 +118,18 @@ source_level: B
 {"type":"instrument","drum":52,"synth":"metal","phrase":[52,52,52,52],"label":"锣的一击：低频与长余音","label_en":"A gong stroke — low frequency and a long tail","hint":"注意泛音的复杂与余音的长 —— 听感是「一团声音」而不是「一个音」","hint_en":"Hear the complex partials and long tail — it reads as a mass of sound, not a note."}
 ```
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 锣 |
+| 英文名 | Gong |
+| 站内分类 | I4 |
+| 一句话 | 合金圆盘制成的体鸣乐器，无固定音高，余音极长 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -202,4 +214,16 @@ Film scoring turned it into a fixed sign for ritual, ending and fate, one stroke
 {"type":"instrument","drum":52,"synth":"metal","phrase":[52,52,52,52],"label":"锣的一击：低频与长余音","label_en":"A gong stroke — low frequency and a long tail","hint":"注意泛音的复杂与余音的长 —— 听感是「一团声音」而不是「一个音」","hint_en":"Hear the complex partials and long tail — it reads as a mass of sound, not a note."}
 ```
 
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 锣 |
+| English name | Gong |
+| Site category | I4 |
+| In one line | The alloy-disc idiophone — unpitched, with an extremely long tail |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

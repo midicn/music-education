@@ -28,11 +28,12 @@ order: 323
 sources:
   - "依据 midicn 各站公开入口与 Studio batch-01 公开下载口径整理（2027-01-01）。"
   - "第三方曲目与音色按各自来源许可使用；本页不授予额外权利。"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh
@@ -115,8 +116,8 @@ source_level: "B"
 
 想马上开始做第一首作品：按[AI 音乐学习路线图](https://ai.midicn.com/hubs/hub-ai-music-roadmap/)走第 1 周；想先练耳朵：从[乐理 30 天听辨计划](https://theo.midicn.com/hubs/hub-theory-30-days/)开始。
 
-
 主站聚合入口：[学习路径总目录](../../paths/index/) · [主题枢纽总目录](../../hubs/) · [音频导读总目录](../../audio-guides/)。
+:::
 
 ::: en
 “Free” is ambiguous in music resources: free to download, free for commercial use, open source and public domain are four different things. This page maps midicn's public resources and how to check their licences.
@@ -175,5 +176,5 @@ Yes, it is openly readable without a key. Open reading does not turn third-party
 
 Start the [AI music roadmap](https://ai.midicn.com/hubs/hub-ai-music-roadmap/) or the [30-day theory plan](https://theo.midicn.com/hubs/hub-theory-30-days/).
 
-
 Main portal: [learning paths](../../paths/index/) · [topic hubs](../../hubs/) · [audio guide index](../../audio-guides/).
+:::

@@ -21,11 +21,12 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 畲族民歌与高皇歌条目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -62,9 +63,9 @@ source_level: B
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["A4","C5","D5","C5","A4","G4","A4"],"label":"She falsetto opening, vocal approximation","label_en":"She falsetto opening, vocal approximation","hint":"Hear the high opening and the rising phrase end, then imagine the alternation of falsetto and chest voice with refrain syllables. The vocal pad gives pitch only, not She words.","hint_en":"Hear the high opening and the rising phrase end, then imagine the alternation of falsetto and chest voice with refrain syllables. The vocal pad gives pitch only, not She words."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《畲族音乐》音色参照可对照[[instrument:dizi]]、[[instrument:kouxian]]。条目附带的 4 条曲库参照（chinafolk-001265、chinafolk-001564、chinafolk-001569、chinafolk-001575）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+[[instrument:dizi]]、[[instrument:kouxian]]
 :::
 
 ::: en
@@ -100,10 +101,4 @@ She songs are often classified as a branch of Hakka mountain song. She and Hakka
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["A4","C5","D5","C5","A4","G4","A4"],"label":"She falsetto opening, vocal approximation","label_en":"She falsetto opening, vocal approximation","hint":"Hear the high opening and the rising phrase end, then imagine the alternation of falsetto and chest voice with refrain syllables. The vocal pad gives pitch only, not She words.","hint_en":"Hear the high opening and the rising phrase end, then imagine the alternation of falsetto and chest voice with refrain syllables. The vocal pad gives pitch only, not She words."}
 ```
-
-## Verification notes
-
-For She Music, timbre references include [[instrument:dizi]], [[instrument:kouxian]]. The 4 catalogue references (chinafolk-001265, chinafolk-001564, chinafolk-001569, chinafolk-001575) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
 :::

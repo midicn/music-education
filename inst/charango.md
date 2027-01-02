@@ -22,15 +22,15 @@ instances:
 sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 形制、五组双弦、321.321-5 分类与 18 世纪成形说，参 Wikipedia "Charango" 与 Hornbostel–Sachs；发明地传说已标明
   - 定弦 G4–C5–E5–A4–E5、第三组八度对弦与 12–14 品，参通行乐器资料；木制背板替代犰狳壳，参制琴业与动物福利讨论
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 查朗戈不是安第斯古乐器，而是殖民交换后的再制作：西班牙有颈琉特、犰狳壳与回绕定弦，被克丘亚人与艾马拉人改成了新的高音乐器。
 
 ## 主线：把吉他缩小，把定弦折回去
@@ -107,7 +107,6 @@ source_level: B
 :::
 
 ::: en
-
 The charango is not an ancient Andean instrument. It is a post-colonial remake: a Spanish necked lute, an armadillo shell and a folded tuning, turned by Quechua and Aymara players into a new treble instrument.
 
 ## The main line: shrink the guitar, fold the tuning back

@@ -22,11 +22,12 @@ instances:
 sources:
   - 泽伦卡生平、德累斯顿宫廷职位与 ZWV 编号，参 The New Grove Dictionary of Music and Musicians 的 Zelenka 条
   - 德累斯顿天主教宫廷音乐与圣周应答咏的用途，参通行巴洛克宗教音乐研究；实例说明为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,13 +58,9 @@ source_level: B
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["D3","F3","A3","D4","C4","A3","F3","D3"],"label":"卡农主题，低音声部先走一遍","label_en":"The canon subject, stated first in the bass","hint":"借 Cello 示意低音声部。真实的卡农里这条主题会由另外几个声部依次接住，间隔不同。","hint_en":"A Cello stands in for the bass part. In the real canon the subject is taken up by the other voices in turn, at different intervals."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《扬·迪斯马斯·泽伦卡》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:fugue]]、[[glossary:counterpoint]]展开。条目附带的 3 条曲库参照（giantmidi-005992、pdmx-002060、pdmx-000386）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:baroque]]、[[glossary:fugue]]、[[glossary:counterpoint]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:baroque]]、[[glossary:fugue]]、[[glossary:counterpoint]]
 :::
 
 ::: en
@@ -93,13 +90,4 @@ His music circulated in manuscript among a small circle in the eighteenth centur
 ```audiolab
 {"type": "instrument", "gm": "Cello", "synth": "bowed", "phrase": ["D3", "F3", "A3", "D4", "C4", "A3", "F3", "D3"], "label": "The canon subject, stated first in the bass", "label_en": "The canon subject, stated first in the bass", "hint": "借 Cello 示意低音声部。真实的卡农里这条主题会由另外几个声部依次接住，间隔不同。", "hint_en": "A Cello stands in for the bass part. In the real canon the subject is taken up by the other voices in turn, at different intervals."}
 ```
-
-## Verification notes
-
-For Jan Dismas Zelenka, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:fugue]], [[glossary:counterpoint]]. The 3 catalogue references (giantmidi-005992, pdmx-002060, pdmx-000386) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:baroque]], [[glossary:fugue]], [[glossary:counterpoint]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

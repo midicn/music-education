@@ -27,11 +27,12 @@ sources:
   - "https://musictheory.pugetsound.edu/mt21c/DiatonicChordsInMinor.html"
   - 和声小调 = 自然小调升第 7 级；升 7 级用于属功能，属乐理通则
   - 由此产生的第 6–7 级增二度是小调写作的常见技术问题，为通行和声学表述
-updated: 2026-12-16
+updated: 2027-01-02
 reviewed_on: 2026-12-16
 next_review: 2027-06-14
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用音乐教育观察整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -78,8 +79,7 @@ source_level: B
 - [第 4 课 · 音程与音阶](../../course/course-l04-scale/)
 - [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
 - [第 13 课 · 和声听辨练习](../../course/course-l13-earing/)
-
-
+:::
 
 ::: en
 "Should I take graded exams?" has been argued for years, because the two sides mean different things: **one is defending what exams do, the other is warning what exams cost.** Taken apart, the answer is clear.
@@ -130,5 +130,4 @@ For the starting question “Must You Take Graded Exams?”, the lessons below b
 - [Lesson 4 · Intervals and Scales](../../course/course-l04-scale/)
 - [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
 - [Lesson 13 · Harmonic Ear Training](../../course/course-l13-earing/)
-
-
+:::

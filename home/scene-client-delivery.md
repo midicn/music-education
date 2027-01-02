@@ -14,11 +14,12 @@ order: 12
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -56,11 +57,12 @@ source_level: B
 - [第 30 课 · 混音概念](../course/course-l30-mixing/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
 
-## 交付前自检
+### 交付前自检
 
 - 是否按合同核对交付物清单，包括立体声、分轨、工程或说明文档？
 - 是否确认修改轮次、授权范围与最终版本号，避免多版文件混用？
 - 是否用无损或约定的编码格式发出，并保留可核验的交付回执？
+:::
 
 ::: en
 Delivery is not sending an audio file. **The client wants something usable immediately**, and answers they can find without calling you.
@@ -96,5 +98,4 @@ To build the foundations behind “Delivering to a Client”, work through the m
 - [Lesson 29 · DAW Introduction](../course/course-l29-daw/)
 - [Lesson 30 · Mixing Concepts](../course/course-l30-mixing/)
 - [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
-
-
+:::

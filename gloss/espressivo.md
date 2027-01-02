@@ -17,11 +17,12 @@ links:
   - "[[glossary:rubato]]"
 sources:
   - espressivo 的表情含义与演奏传统，参 The New Grove Dictionary of Music and Musicians, "Expression" 与 "Espressivo"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -30,6 +31,8 @@ source_level: C
 常缩写为 espress.。它要求注意乐句的重心、连贯和对比，并不指定一种装饰方法。演奏者可以结合旋律走向与和声处理音色、力度和时间，不必一律增加揉弦或渐强。
 
 深入阅读 → [[glossary:cantabile]]
+
+在巴赫、古典奏鸣曲及艺术歌曲中，它常要求演奏者突出旋律的语气和声部层次；具体做法应结合时代惯例、乐器与谱面标记。
 :::
 
 ::: en

@@ -24,11 +24,12 @@ instances:
 sources:
   - 力度记号体系（pp p mp mf f ff 与渐强渐弱）及其于 18 世纪后的系统化，为记谱法与音乐史通行记载
   - 力度具有相对性（无绝对音量标准），与音区、织体及乐器特性相互影响，为通行演奏教学表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

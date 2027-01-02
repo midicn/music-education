@@ -21,11 +21,12 @@ instances:
 sources:
   - Grove Music Online, entry Musica ficta.
   - Margaret Bent, Counterpoint, Composition, and Musica Ficta (Routledge).
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -54,14 +55,6 @@ source_level: B
 ## 接着读
 
 这条转折横跨[[period:medieval]]与[[period:renaissance]]，术语见[[glossary:accidental]]。
-
-## 延伸核对
-
-《假音乐与临时半音》时间坐标落在[[period:renaissance]]、[[period:medieval]]；延伸对照围绕[[glossary:accidental]]展开。条目附带的 3 条曲库参照（pdmx-000483、giantmidi-006696、giantmidi-005077）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:renaissance]]、[[period:medieval]]、[[glossary:accidental]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
 :::
 
 ::: en
@@ -90,13 +83,4 @@ Begin with Josquin's Mille regretz, where the semitone pushing into each cadence
 ## Read next
 
 This turn spans [[period:medieval]] and [[period:renaissance]]; see [[glossary:accidental]].
-
-## Verification notes
-
-For Musica Ficta, its time coordinate is [[period:renaissance]], [[period:medieval]]; further reading centres on [[glossary:accidental]]. The 3 catalogue references (pdmx-000483, giantmidi-006696, giantmidi-005077) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:renaissance]], [[period:medieval]], [[glossary:accidental]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

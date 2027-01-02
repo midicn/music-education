@@ -30,11 +30,12 @@ sources:
   - 「音域约 D1–F4」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「低音区泛音间距极大，必须靠更多活塞补齐中间的音」依管乐器声学
   - 「大号在 1835 年取得专利，取代了此前承担低音的奥菲克莱德号」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,7 +53,7 @@ source_level: B
 | **所属族** | 西洋 · 铜管（大号族 · 低音支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，大号不在其中 |
 
-> ⚠️ **一个概念上的要点**：同一件乐器可以有两套记谱惯例。
+> 注意： **一个概念上的要点**：同一件乐器可以有两套记谱惯例。
 > 大号在管弦乐里按 C 调实音记谱（低音谱号）；在英式铜管乐队里
 > 按降 B 调移调记谱。两者指的是同一件乐器，只是读谱方式不同。
 > 所以"这件乐器要怎么读谱"这个问题，答案取决于它在什么编制里 ——
@@ -235,7 +236,6 @@ source_level: B
 
 铜管的另一端还有一件特殊乐器：[[instrument:wagner-tuba|瓦格纳大号]] ——
 它用圆号的号嘴配大号式的管身，是"号嘴与管身可以分别选配"的实证。
-
 :::
 
 ::: en
@@ -253,7 +253,7 @@ several more valves than a [[instrument:trumpet|trumpet]].
 | **Family** | Western · Brass (tuba family, bass branch) |
 | **Bayin** | Not applicable — a Chinese system; the tuba is outside it |
 
-> ⚠️ **One conceptual point**: **one instrument can carry two notation conventions.** In the
+> 注意： **One conceptual point**: **one instrument can carry two notation conventions.** In the
 > orchestra the tuba is written in C at sounding pitch (bass clef); in a British brass band it is
 > written as a B♭ transposing instrument. Same instrument, different reading practice.
 > So "how is this instrument read?" depends on which ensemble it is in — a theme already met in the

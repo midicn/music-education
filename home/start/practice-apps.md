@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用练琴工具使用经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -77,8 +78,7 @@ source_level: B
 - [第 3 课 · 节奏与拍子](../../course/course-l03-rhythm/)
 - [第 13 课 · 和声听辨练习](../../course/course-l13-earing/)
 - [第 27 课 · 音色听辨练习](../../course/course-l27-timbre/)
-
-
+:::
 
 ::: en
 Practice tools — metronome, tuner, ear-training, play-along — raise practice efficiency sharply. Chosen badly, they waste it just as sharply: **more features, more pop-ups, less focus.**
@@ -128,5 +128,4 @@ For the starting question “Choosing a Practice App”, the lessons below build
 - [Lesson 3 · Rhythm and Metre](../../course/course-l03-rhythm/)
 - [Lesson 13 · Harmonic Ear Training](../../course/course-l13-earing/)
 - [Lesson 27 · Timbre Ear Training](../../course/course-l27-timbre/)
-
-
+:::

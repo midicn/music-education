@@ -25,11 +25,12 @@ sources:
   - 吴祖强《曲式与作品分析》，人民音乐出版社，乐句与乐段章节
   - 勋伯格《作曲基本原理》，人民音乐出版社，关于乐句构造的论述
   - Hindemith, The Craft of Musical Composition, 关于旋律分句与呼吸的章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

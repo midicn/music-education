@@ -36,11 +36,12 @@ sources:
  - **东传日本与朝鲜（与笙同一条船）**：「在日本遣隋使和遣唐使带回我国的音乐艺术和社会文化过程中，筚篥传入日本，成为**日本雅乐队的主奏乐器**」； **正仓院实物**：「正仓院现存唐代**螺钿紫檀筚篥**（长 18.5 厘米），**管身缠银丝**，与西安唐墓出土乐俑所持形制完全一致」； **日本雅乐"三管"**：奈良时代《教训抄》记载筚篥作为雅乐『**三管**』之一，**与龙笛、笙构成固定组合**—— **管子、笛、笙三件吹管，在日本雅乐里锁死成一套**； **朝鲜**：「12 世纪初，**宋徽宗两次赠送**包括筚篥在内的一系列乐器、乐谱和佾舞，高丽宫廷专设**唐乐署**，将宋赐乐器编入《乐学轨范》，形成『**左唐乐（中国乐），右乡乐（本土乐）**』的演奏传统」；朝鲜筚篥九孔改为**八孔**沿用至今
  - **今天的管子**：「当代的管子是从**唐朝筚篥演变**而来的较完善的吹奏乐器」；「管子构造由**管哨、侵子**和**圆柱形管身**三部分组成，音色**响亮、清脆、音量大**，表现力很强」； 「常用于**河北吹歌、冀东吵子会、山西八大套、西安鼓乐**等民间器乐合奏、民族乐队、戏曲乐队和**宗教音乐**中」； **智化寺京音乐**：国家级非遗「智化寺京音乐代表性传承人**胡庆学**」演奏筚篥《清江引》—— **明代太监王振舍宅建的寺院，保存了一件十七簧笙（见[[instrument:sheng-harmony]]）与一批乐僧，管笙同堂**
  - 「管子属八音中的**木**（管身多为木制或竹制）」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -101,7 +102,7 @@ source_level: B
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="336" fill="#E8C547"> 悲进了名字（悲管 · 悲篥）·「一夜征人尽望乡」—— 一件乐器 = 全军望乡的开关</text>
- <text x="20" y="358" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非严格比例。</text>
+ <text x="20" y="358" fill="#6E6A64">注意： 示意图：按文字描述绘制，非严格比例。</text>
  </g>
 </svg>
 ```
@@ -126,8 +127,6 @@ source_level: B
 {"type":"instrument","gm":"Oboe","synth":"blown","phrase":["A3","C4","D4","E4","G4","A4","C5"],"label":"中音区几句（借双簧管近似）","label_en":"A few mid-register phrases (an oboe stands in)","hint":"通用音色表里没有管子，这里借双簧管近似——两者都是双簧、圆柱略锥的管身。真实管子的三样特征这条单声部试听件里听不出来：一是那个「悲」字——悲管悲篥，音色天生指向乡愁（一夜征人尽望乡）；二是它的职位——燕乐诸调要靠它定弦，全乐队的音高从它的哨片出发；三是它管身圆柱、口径小，音色比双簧管更苍、更直。","hint_en":"General MIDI has no guan, so an oboe stands in — both are double-reed pipes of similar bore. Three things are absent in this single-part sample: the grief itself — the name 悲管 carries it, a tone aimed straight at homesickness (one pipe turned a whole garrison homeward); its post — the yanyue modes were tuned against it, the whole band's pitch began at its reed; and its cylindrical, narrow bore, colder and more direct than an oboe's."}
 ```
 
-
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 气鸣（Aerophone）· 簧鸣（双簧）· 有固定音高 |
@@ -135,9 +134,22 @@ source_level: B
 | 三个名字 | 筚篥（龟兹语音译 · 魏晋至唐宋）→ 头管（元明 · 众器之首的职位）→ 管子（清代至今 · 器物）—— 三个名字就是三段历史 |
 | **八音** | **木**（管身多为木制或竹制） |
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 管子的历史 |
+| 英文名 | A history of the guan |
+| 站内分类 | I7 |
+| 一句话 | 从龟兹牧人的乐器到唐宋宫廷的「众器之首」—— 一次标准音的旅程 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
+
 ## A herdsman's bone pipe from Kucha
 
 Its ancestor is not from the Central Plains. Herdsmen in Kucha, today's Kuqa in Xinjiang, made pipes from sheep bone, horn and bird bone. The name is a transliteration: the Kuchean bili, written in Chinese as 筚篥, and earlier as 必栗 in He Chengtian's Southern Dynasties text, which calls it a Qiang-Hu instrument.
@@ -193,7 +205,7 @@ The harder evidence is in Shen Kuo, quoting a pipa preface: three of the pipa's 
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="336" fill="#E8C547"> grief went into the name（悲管 · 悲篥）· one pipe turned a whole garrison homeward</text>
- <text x="20" y="358" fill="#6E6A64">⚠️ Schematic: drawn from the text, not to scale.</text>
+ <text x="20" y="358" fill="#6E6A64">注意： Schematic: drawn from the text, not to scale.</text>
  </g>
 </svg>
 ```
@@ -218,12 +230,23 @@ It travelled east in the same cargo as the sheng. The Shōsōin keeps a Tang pip
 {"type":"instrument","gm":"Oboe","synth":"blown","phrase":["A3","C4","D4","E4","G4","A4","C5"],"label":"中音区几句（借双簧管近似）","label_en":"A few mid-register phrases (an oboe stands in)","hint":"通用音色表里没有管子，这里借双簧管近似——两者都是双簧、圆柱略锥的管身。真实管子的三样特征这条单声部试听件里听不出来：一是那个「悲」字——悲管悲篥，音色天生指向乡愁（一夜征人尽望乡）；二是它的职位——燕乐诸调要靠它定弦，全乐队的音高从它的哨片出发；三是它管身圆柱、口径小，音色比双簧管更苍、更直。","hint_en":"General MIDI has no guan, so an oboe stands in — both are double-reed pipes of similar bore. Three things are absent in this single-part sample: the grief itself — the name 悲管 carries it, a tone aimed straight at homesickness (one pipe turned a whole garrison homeward); its post — the yanyue modes were tuned against it, the whole band's pitch began at its reed; and its cylindrical, narrow bore, colder and more direct than an oboe's."}
 ```
 
-
-
 | Class | Assignment |
 |---|---|
 | HS class | Aerophone · double-reed · with definite pitch |
 | **Scope** | **the history overview for [[instrument:guanzi]]** — no new instrument, only the historical threads from that entry gathered into one line; **it is not just an instrument — it was the pitch standard of the Sui-Tang court** |
 | Three names | bili（a transliteration from Kuchean · Wei-Jin through Tang-Song）→ touguan（"head pipe", Yuan-Ming — a post, not a thing）→ guanzi（Qing to now — the thing itself）— three names, three chapters of history |
 | **Bayin** | **wood**（wooden or bamboo body） |
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 管子的历史 |
+| English name | A history of the guan |
+| Site category | I7 |
+| In one line | From a Kuchean herdsman's pipe to the master instrument of the Tang court — a journey of pitch standards |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

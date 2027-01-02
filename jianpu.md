@@ -24,11 +24,12 @@ instances:
 sources:
   - 简谱以阿拉伯数字 1–7 记写唱名音级、0 记休止，用加点表示八度、用减时线表示时值，为通行简谱规范
   - 简谱于 20 世纪初经日本传入中国并因学堂乐歌普及，为通行音乐史表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

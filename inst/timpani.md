@@ -31,11 +31,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「定音鼓属**膜鸣**乐器 —— 鼓皮本身是振源，鼓身起共鸣作用」依 Hornbostel–Sachs 分类
   - 「单支定音鼓音域约一个六度；常见一套四支合起来约 D2–A3」依通行配器资料
   - 「管弦乐里通常配二至四支，现代作品可更多」依通行配器惯例
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,7 +52,7 @@ source_level: B
 | **所属族** | 西洋 · 打击（膜鸣支系 · 有音高） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，定音鼓不在其中 |
 
-> ⚠️ **一个概念上的要点**：打击乐的两大类不是按材料分的，而是按"什么在振动"分的。
+> 注意： **一个概念上的要点**：打击乐的两大类不是按材料分的，而是按"什么在振动"分的。
 > - 膜鸣（Membranophone）：一张膜是振源 → 所有鼓类（定音鼓、小鼓、大鼓、铃鼓…）
 > - 体鸣（Idiophone）：材料本身振动 → 锣、钹、三角铁、木琴、钟琴…
 >
@@ -222,7 +223,6 @@ source_level: B
 与体鸣（木琴一族 · 金属一族）。
 
 先看小鼓 —— 它是军乐与爵士鼓组的心脏，也是"膜鸣如何变得没有音高"的最好例子。
-
 :::
 
 ::: en
@@ -239,7 +239,7 @@ drawn on a **completely different basis** from woodwind or brass.
 | **Family** | Western · Percussion (membranophone branch, with pitch) |
 | **Bayin** | Not applicable — a Chinese system; the timpani are outside it |
 
-> ⚠️ **One conceptual point**: **percussion's two great classes are not separated by material but by what
+> 注意： **One conceptual point**: **percussion's two great classes are not separated by material but by what
 > vibrates.**
 > - Membranophone: a head is the source → all drums (timpani, snare, bass drum, tambourine…)
 > - Idiophone: the material itself vibrates → gongs, cymbals, triangles, xylophones, bells…

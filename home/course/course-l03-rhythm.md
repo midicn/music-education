@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 上一课你把音高记到了纸上。这一课补上"长短"——**节奏是音乐的时间骨架**。没有节奏，音高再准也只是一堆散落的音符；有了节奏，它们才排成能听、能动、能跟着点头的句子。
 
 ## 这节课你将学到
@@ -86,7 +86,7 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [学校音乐作业](../../scene-school-project/)
 - [开始教音乐](../../scene-teaching-music/)
@@ -96,11 +96,9 @@ source_level: B
 - [背谱与记忆：给音乐建多条索引](../../start/memorization/)
 - [练习类应用怎么挑](../../start/practice-apps/)
 - [为什么要慢练](../../start/slow-practice/)
-
-
+:::
 
 ::: en
-
 In lesson two you put pitches on paper. This lesson adds the "length" — **rhythm is the temporal skeleton of music**. Without rhythm, no matter how accurate the pitches, they are just scattered notes; with rhythm they line up into sentences you can hear, move to, nod along with.
 
 ## What you will learn in this lesson
@@ -173,4 +171,4 @@ The concepts in “Lesson 3 · Rhythm and Metre” recur in the scenarios and st
 - [Memorising Music — Build More Than One Index](../../start/memorization/)
 - [Choosing a Practice App](../../start/practice-apps/)
 - [Why Practise Slowly?](../../start/slow-practice/)
-
+:::

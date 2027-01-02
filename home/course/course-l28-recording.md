@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 阶段四你学会了听乐器。这一课进入**制作**——第一站**录音**：把声音录下来。麦克风选不对、电平爆掉、房间声难听，录得再好的演奏也废。这一课把录音三件事讲清。
 
 ## 这节课你将学到
@@ -79,18 +79,16 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [乐队排练与分轨](../../scene-band-rehearsal/)
 - [修复老磁带](../../scene-old-tape/)
 - [播客片头](../../scene-podcast-intro/)
 - [短视频背景乐](../../scene-short-video/)
 - [婚礼视频配乐](../../scene-wedding-video/)
-
-
+:::
 
 ::: en
-
 Stage four you learned to hear instruments. This lesson enters **production** — first stop **recording**: capturing sound. Wrong mic, clipped level, ugly room sound — the best performance is wasted. This lesson clarifies three recording things.
 
 ## What you will learn in this lesson
@@ -153,5 +151,4 @@ The concepts in “Lesson 28 · Recording Basics” recur in the scenarios and s
 - [A Podcast Intro](../../scene-podcast-intro/)
 - [Music for Short Video](../../scene-short-video/)
 - [Scoring a Wedding Video](../../scene-wedding-video/)
-
-
+:::

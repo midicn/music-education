@@ -16,11 +16,12 @@ links:
   - "[[glossary:meter]]"
 sources:
   - 力度记号为相对指示、非绝对声压级，为通行演奏惯例（参 The New Grove Dictionary of Music and Musicians, "Dynamics"）；velocity 为 MIDI 规范术语（MIDI 1.0 Specification）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

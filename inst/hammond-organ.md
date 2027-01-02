@@ -35,11 +35,12 @@ sources:
  - **转布钢琴线的细节**：「Hammond 手键盘与踏板最初用**钯合金线**制造，保证按键时的高质量电连接——音轮风琴含 **3.2–8.4 克钯**（依型号）」依专题类资料
  - **衰亡与复刻**：「**1975 年放弃音轮转向集成电路，销量下滑，公司 1985 年倒闭**」；「Hammond 名字被 **Suzuki 收购**，转向**数字仿真**——2002 年『**New B-3**』用数字技术复刻原版」； 「**clonewheel**（克隆轮）乐器——Korg CX3 · Roland VK-7 · Nord Electro——名字本身就是对原版的致敬」；「**用现代软件插件仿真音轮 Hammond 的声音是困难的，因为音轮之间的相位关系难以复制**」依专题类资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Hammond 风琴属**电机械**（electromechanical · 音轮发电而非电子振荡器）——HS 归**电鸣**之下的机电混合类」依 Hornbostel–Sachs 分类及本页分类讨论
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -121,7 +122,7 @@ source_level: B
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="342" fill="#E8C547"> Leslie：曾想挤垮的对手 → de facto 必备 · 多普勒颤音 + 温暖过载（「呼噜」到「咆哮」）</text>
- <text x="20" y="362" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="362" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -146,8 +147,6 @@ source_level: B
 {"type":"instrument","gm":"Drawbar Organ","synth":"bowed","phrase":["C2","G2","C3","E3","G3","C4","E4"],"label":"拉出前两根拉杆的温暖音（借 GM 拉杆风琴近似）","label_en":"The warm tone with two drawbars out (a drawbar organ stands in)","hint":"通用音色表的「Drawbar Organ」就是为这类风琴设的音色——名字都来自拉杆。真实音轮风琴的三样特征这条采样里听不出来：一是九根拉杆「当场」调配谐波（演奏中换音色的自由）；二是音轮齿轮的机械底噪与相位差（仿制品抄不像的部分）；三是接上 Leslie 旋转喇叭后的多普勒「咆哮」。","hint_en":"General MIDI's 「Drawbar Organ」 exists for exactly this family — even the name comes from the drawbars. Three things are absent in this sample: nine drawbars mixing harmonics on the fly (changing the timbre mid-performance); the mechanical grain and phase drift of real tonewheel gears (the part clonewheels cannot copy); and the Doppler growl that arrives when a Leslie speaker is bolted on."}
 ```
 
-
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 电鸣之下的电机械（electromechanical · 音轮发电，非电子振荡器）· 复音（full polyphony）· 按分类学严格说不是「电子」乐器 |
@@ -158,6 +157,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:theremin]]、[[instrument:ondes-martenot]]、[[instrument:organ]]、[[instrument:sheng]]、[[concept:timbre]]、[[concept:harmonic-series]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 音轮风琴（Hammond） |
+| 英文名 | The Hammond organ |
+| 站内分类 | I11 |
+| 一句话 | 频率铸在金属凸点里，音色拉在拉杆上 —— 周日早上的福音，周六晚上的爵士 |
 :::
 
 ::: en
@@ -239,7 +247,7 @@ Pull all nine and the tone screams; pull two and it is nearly a flute.
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="342" fill="#E8C547"> Leslie：曾想挤垮的对手 → de facto 必备 · 多普勒颤音 + 温暖过载（「呼噜」到「咆哮」）</text>
- <text x="20" y="362" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="362" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -264,8 +272,6 @@ In 1975 the company dropped tonewheels for chips, sales fell, and it closed in 1
 {"type":"instrument","gm":"Drawbar Organ","synth":"bowed","phrase":["C2","G2","C3","E3","G3","C4","E4"],"label":"拉出前两根拉杆的温暖音（借 GM 拉杆风琴近似）","label_en":"The warm tone with two drawbars out (a drawbar organ stands in)","hint":"通用音色表的「Drawbar Organ」就是为这类风琴设的音色——名字都来自拉杆。真实音轮风琴的三样特征这条采样里听不出来：一是九根拉杆「当场」调配谐波（演奏中换音色的自由）；二是音轮齿轮的机械底噪与相位差（仿制品抄不像的部分）；三是接上 Leslie 旋转喇叭后的多普勒「咆哮」。","hint_en":"General MIDI's 「Drawbar Organ」 exists for exactly this family — even the name comes from the drawbars. Three things are absent in this sample: nine drawbars mixing harmonics on the fly (changing the timbre mid-performance); the mechanical grain and phase drift of real tonewheel gears (the part clonewheels cannot copy); and the Doppler growl that arrives when a Leslie speaker is bolted on."}
 ```
 
-
-
 | Class | Assignment |
 |---|---|
 | HS class | electromechanical（tonewheels generating current, not electronic oscillators）· full polyphony · strictly speaking not an 「electronic」 instrument |
@@ -276,4 +282,13 @@ In 1975 the company dropped tonewheels for chips, sales fell, and it closed in 1
 ## Related entries
 
 See also: [[instrument:theremin]], [[instrument:ondes-martenot]], [[instrument:organ]], [[instrument:sheng]], [[concept:timbre]], [[concept:harmonic-series]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 音轮风琴（Hammond） |
+| English name | The Hammond organ |
+| Site category | I11 |
+| In one line | Frequencies cast into metal bumps, tone pulled on drawbars — gospel on Sunday morning, jazz on Saturday night |
 :::

@@ -23,11 +23,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Concerto".
   - Richard Taruskin, The Oxford History of Western Music, vol. 2.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,29 +58,9 @@ source_level: B
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D4","F4","A4","D5","A4","F4","D4","G4","F4","E4","D4"],"label":"全奏主题与独奏回应","label_en":"Tutti theme and solo answer","hint":"先听齐奏主题，再想象独奏把它加花后交回乐队","hint_en":"Hear the tutti theme first, then imagine the solo decorating it and handing it back"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《巴洛克协奏曲》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:concerto]]、[[glossary:concerto-grosso]]展开；音色参照可对照[[instrument:violin]]。条目附带的 4 条曲库参照（pdmx-000625、pdmx-000938、pdmx-000531、pdmx-001042）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-理解《巴洛克协奏曲》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
-
-先用一句话定位本页：独奏与全奏交替应答，对比成为巴洛克器乐核心。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-历史背景不是装饰。[[period:baroque|巴洛克音乐]]的坐标是：通奏低音、大小调与戏剧性表达，如何催生歌剧、协奏曲与赋格。读《巴洛克协奏曲》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
-
-术语层面要分清[[glossary:concerto|协奏曲]]：独奏与乐队既合作又对抗，华彩段是独奏的舞台。回到《巴洛克协奏曲》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-[[glossary:concerto-grosso|大协奏曲]]给出了一条听辨线索——独奏小组与全奏乐队交替对比的巴洛克协奏曲。把它当作尺子量《巴洛克协奏曲》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-要把《巴洛克协奏曲》里的器乐色彩听具体，可以对照[[instrument:violin|小提琴]]：四根弦按纯五度定弦，是管弦乐队弦乐组的高音成员。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
-
-条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Concerto"”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-回看《巴洛克协奏曲》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
+[[period:baroque]]、[[glossary:concerto]]、[[glossary:concerto-grosso]]、[[instrument:violin]]
 :::
 
 ::: en
@@ -108,28 +89,4 @@ A concerto is not an orchestra accompanying a soloist; the two sides take turns 
 ```audiolab
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["D4", "F4", "A4", "D5", "A4", "F4", "D4", "G4", "F4", "E4", "D4"], "label": "Tutti theme and solo answer", "label_en": "Tutti theme and solo answer", "hint": "先听齐奏主题，再想象独奏把它加花后交回乐队", "hint_en": "Hear the tutti theme first, then imagine the solo decorating it and handing it back"}
 ```
-
-## Verification notes
-
-For Baroque Concerto, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:concerto]], [[glossary:concerto-grosso]]; timbre references include [[instrument:violin]]. The 4 catalogue references (pdmx-000625, pdmx-000938, pdmx-000531, pdmx-001042) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-The article on Baroque Concerto already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
-
-One sentence fixes the subject: Solo and tutti answer each other, making contrast the core of Baroque music. Every reference below serves that sentence rather than opening a different topic.
-
-Put Baroque Concerto back into [[period:baroque|Baroque Music]]: Basso continuo, major-minor tonality and dramatic expression gave birth to opera, the concerto and the fugue. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
-
-[[glossary:concerto|Concerto]] gives a listening cue: Soloist and orchestra cooperating and competing — the cadenza is the soloist's stage. Use it as a ruler on Baroque Concerto: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-[[glossary:concerto-grosso|Concerto Grosso]] gives a listening cue: A Baroque concerto built on the contrast between a small solo group and the full orchestra. Use it as a ruler on Baroque Concerto: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-At the level of instruments, start with [[instrument:violin|Violin]]: A four-string bowed instrument tuned in fifths, the upper member of the orchestral strings. Placed inside the forces of Baroque Concerto, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-When reading Baroque Concerto, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

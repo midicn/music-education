@@ -26,11 +26,12 @@ sources:
  - **为什么可以只记动作**：「**因为它是固定的音高**，那么演奏者按任何徽位所发出的声音，和唐代时期古琴上的徽位所发出的声音就是一样的。**就像钢琴的琴键一样，也是固定音高**」依人民政协网资料
  - **现存家底**：「现存琴谱有 **150 余种**，收录琴曲 **3000 余首**（含不同版本）」；「现存最早的古琴谱，是《碣石调 · 幽兰》，相传为**南朝梁代丘明所传**……1884 年，这份唐代抄本**从日本回流中国**」（另一记「现存日本东京国立博物馆」——**两说并列**）；「明代朱权（宁王）编撰的《**神奇秘谱**》，**刊印于 1425 年**，是中国现存**最早刊印的古琴谱集**……共三卷，收录琴曲 **63（一记 64）首**，上卷『太古之操』多为上古名曲，如《高山》《流水》《广陵散》《潇湘水云》等。**我们今天能听到的《广陵散》《流水》，正是琴家依据《神奇秘谱》打谱而来的**」；「**最早的减字谱：宋代姜夔《白石道人歌曲》中的《古怨》**」依辞书与国琴网资料
  - **古琴的固定音位（背景）**：「古琴有 **13 个徽**，代表着一年有 12 个月及闰月」；「古琴有 **100 多个泛音**，这大概是世界上拥有泛音最多的乐器」；「最初有五根弦……周文王……增加了一根弦，武王伐纣时……又增添了一根弦，所以古琴又称『文武七弦琴』」依辞书资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -75,8 +76,8 @@ source_level: B
  <circle cx="572" cy="196" r="5.5" fill="#E8C547"/>
  <text x="506" y="268" text-anchor="middle" font-size="10.5" fill="#6E6A64">七弦 · 十三徽 —— 位置是固定的</text>
  <text x="20" y="300" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">读法：谱字「大九勾五」＝ 左手大拇指按第九徽，右手用「勾」弹第五弦（按点在右下侧那条弦的徽位上）。</text>
- <text x="20" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 各来源对"四要素"的拆法略有出入（一作"上／下"两块，一作"左上 · 右上 · 中 · 下"四块）；本图取共同骨架。</text>
- <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：谱字与徽位分布为演示用，非真实字形与实测徽距。</text>
+ <text x="20" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 各来源对"四要素"的拆法略有出入（一作"上／下"两块，一作"左上 · 右上 · 中 · 下"四块）；本图取共同骨架。</text>
+ <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：谱字与徽位分布为演示用，非真实字形与实测徽距。</text>
 </svg>
 ```
 
@@ -120,7 +121,7 @@ source_level: B
  </g>
  <text x="20" y="306" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64"> 这不是"把话说短"，而是「换了一套单位」：文字谱记"句子"，减字谱记"动作"。</text>
  <text x="20" y="328" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">现存最早的文字谱是《碣石调 · 幽兰》（南朝梁丘明传谱 · 抄于唐武则天时期）；最早的减字谱见宋代姜夔《古怨》。</text>
- <text x="20" y="350" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 两栏均为示意排版，不是原始谱面影写。</text>
+ <text x="20" y="350" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 两栏均为示意排版，不是原始谱面影写。</text>
 </svg>
 ```
 
@@ -147,6 +148,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:guqin]]、[[instrument:pipa]]、[[concept:pitch]]、[[concept:note-name]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 古琴的琴谱与减字谱 |
+| 英文名 | Guqin scores and the jianzipu |
+| 站内分类 | I8 |
+| 一句话 | 一个字，记一个动作 |
 :::
 
 ::: en
@@ -191,8 +201,8 @@ It records no melody, only the order of two hands' actions. The top half gives t
  <circle cx="572" cy="196" r="5.5" fill="#E8C547"/>
  <text x="506" y="268" text-anchor="middle" font-size="10.5" fill="#6E6A64">Seven strings, thirteen studs — fixed positions</text>
  <text x="20" y="300" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Reading: "big nine gou five" = left thumb on the 9th stud, right hand strikes the 5th string with gou.</text>
- <text x="20" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Sources split the "four elements" differently; the common skeleton is drawn here.</text>
- <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: the character and stud spacing are illustrative, not actual shapes or measurements.</text>
+ <text x="20" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Sources split the "four elements" differently; the common skeleton is drawn here.</text>
+ <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: the character and stud spacing are illustrative, not actual shapes or measurements.</text>
 </svg>
 ```
 
@@ -236,7 +246,7 @@ The Tang compressed it. Cao Rou is credited with cutting the prose notation down
  </g>
  <text x="20" y="306" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64"> Not just "saying it shorter" but a change of unit: sentences gave way to actions.</text>
  <text x="20" y="328" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The oldest prose score is Jieshidiao Youlan (traced to Qiu Ming, copied in Empress Wu's time).</text>
- <text x="20" y="350" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Both panels are layout illustrations, not facsimiles.</text>
+ <text x="20" y="350" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Both panels are layout illustrations, not facsimiles.</text>
 </svg>
 ```
 
@@ -263,4 +273,13 @@ Some 150 collections survive, holding more than 3,000 pieces. The oldest score i
 ## Related entries
 
 See also: [[instrument:guqin]], [[instrument:pipa]], [[concept:pitch]], [[concept:note-name]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 古琴的琴谱与减字谱 |
+| English name | Guqin scores and the jianzipu |
+| Site category | I8 |
+| In one line | One character, one action |
 :::

@@ -22,11 +22,12 @@ instances:
 sources:
   - 冈特利特生平、伦敦管风琴职位与赞美诗曲调数量，参 The New Grove Dictionary of Music and Musicians 的 Gauntlett 条
   - 维多利亚时代赞美诗集与管风琴制作的改良，参通行英国宗教音乐研究；实例说明为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,13 +58,9 @@ source_level: B
 {"type":"instrument","gm":"Reed Organ","synth":"reed","phrase":["C4","E4","G4","C5","B4","G4","E4","C4"],"label":"四句曲调的终止，属和弦落到主和弦","label_en":"The cadence of a four-line tune, dominant falling to tonic","hint":"借 Reed Organ 近似维多利亚时代小教堂里的簧风琴。真实曲调下面还有三个和声声部，这里只给出旋律。","hint_en":"A Reed Organ stands in for the harmonium of a Victorian village church. In the real tune three harmony parts run below; here you hear the melody alone."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《亨利·约翰·冈特利特》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:cadence]]展开；音色参照可对照[[instrument:organ]]。条目附带的 3 条曲库参照（cyberhymnal-003033、cyberhymnal-008684、cyberhymnal-010650）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[instrument:organ]]、[[period:romantic]]、[[glossary:cadence]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[instrument:organ]]、[[period:romantic]]、[[glossary:cadence]]
 :::
 
 ::: en
@@ -93,13 +90,4 @@ His tunes entered the most important English hymnals of the century and travelle
 ```audiolab
 {"type": "instrument", "gm": "Reed Organ", "synth": "reed", "phrase": ["C4", "E4", "G4", "C5", "B4", "G4", "E4", "C4"], "label": "The cadence of a four-line tune, dominant falling to tonic", "label_en": "The cadence of a four-line tune, dominant falling to tonic", "hint": "借 Reed Organ 近似维多利亚时代小教堂里的簧风琴。真实曲调下面还有三个和声声部，这里只给出旋律。", "hint_en": "A Reed Organ stands in for the harmonium of a Victorian village church. In the real tune three harmony parts run below; here you hear the melody alone."}
 ```
-
-## Verification notes
-
-For Henry John Gauntlett, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:cadence]]; timbre references include [[instrument:organ]]. The 3 catalogue references (cyberhymnal-003033, cyberhymnal-008684, cyberhymnal-010650) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[instrument:organ]], [[period:romantic]], [[glossary:cadence]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

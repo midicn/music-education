@@ -24,11 +24,12 @@ instances:
 sources:
   - 20 世纪以来出现的比例记谱、图形记谱、微分音与文字说明等记法，为通行当代音乐记谱表述
   - 传统记谱法以音高与时值为核心前提；当作品不以二者为核心时需另立记法，为通行表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

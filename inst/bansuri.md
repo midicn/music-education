@@ -23,15 +23,15 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 班苏里的竹制单管、六至七个指孔、横吹锐边发声、滚管与半孔取音，参 Wikipedia "Bansuri" 与 The New Grove Dictionary of Music and Musicians "Bansuri" 条目
   - https://www.oxfordmusiconline.com/grovemusic · Pannalal Ghosh 把班苏里推上古典独奏舞台、Hariprasad Chaurasia 的现代影响，参 Grove "Bansuri" 与印度音乐通行叙述；南印度 venu 的形制差异见 Grove 相应条目
   - 曲库无班苏里录音，实例取 C1 的印度旋律与西洋长笛曲作参照，逐条在 why 里写明取材角度
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 主线：一根竹子，一口气
 
 班苏里是**一根竹子**：没有按键、没有簧片、没有吹嘴，只有一个吹孔、六到七个指孔，和一根被磨薄的管壁。声音来自**一口气斜着吹过吹孔的锐边**，空气在管内形成驻波——管子的长度由手指决定，音高就跟着变。
@@ -153,7 +153,6 @@ source_level: B
 :::
 
 ::: en
-
 ## The main line: one bamboo, one breath
 
 The bansuri is **a single bamboo tube**: no keys, no reed, no mouthpiece, just a blow hole, six or seven finger holes, and a thinned wall. The sound comes from **a breath directed across the sharp edge** of the blow hole; the air forms a standing wave in the tube, the fingers set its length, and the pitch follows.

@@ -26,11 +26,12 @@ sources:
   - The Garland Encyclopedia of World Music, Volume 7：East Asia, Routledge.
   - National Museum of Korea, collections and essays on traditional Korean music.
   - Andrew Killick, "Korean Music", in The Garland Encyclopedia of World Music, Volume 7.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

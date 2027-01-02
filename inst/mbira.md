@@ -26,11 +26,12 @@ instances:
 sources:
   - "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbirasanza-01541"
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -67,7 +68,16 @@ HS 分类：体鸣；振动的金属簧片是主要发声体。
 
 先分辨起音、持续部分、附加振响与重复周期，再看演奏者如何组织双手。文化用途应结合具体社群、场合和曲目理解，不能把所有拇指琴都解释成同一种仪式乐器。下方MIDI提供旋律与节奏材料，不能替代传统演奏录音；改编时应保留来源与所用调弦的信息。
 
-## 近亲与听例对照
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 姆比拉（拇指琴） |
+| 英文名 | The mbira (thumb piano) |
+| 站内分类 | I12 |
+| 一句话 | 以手指拨动金属簧片发声的非洲体鸣乐器，布局、调弦和文化用途依传统而异 |
+
+## 近亲条目对照
 
 《姆比拉（拇指琴）》的主体部分已经把形制、发声与听赏展开；这一段只把文中涉及的近亲条目和曲库试听放回可核对的位置。它们不是额外的风格结论，而是帮助读者分清：哪些特征来自这件乐器本身的结构，哪些来自演奏场合或录音选择。
 
@@ -76,6 +86,8 @@ HS 分类：体鸣；振动的金属簧片是主要发声体。
 把[[instrument:djembe|金贝鼓]]与本条并看：五语对照：djembe · Djembe · djembé。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
 
 把[[instrument:marimba|马林巴]]与本条并看：五语对照：marimba 在五种语言中几乎同形。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
+
+## 听例与核对说明
 
 条目卡片的曲库编号为 chinafolk-002099、chinafolk-000332、chinafolk-001295；这些是用于试听与核对的样本编号，不是对作品归属或完整演奏传统的判断。听时先核对音色与音区，再回到正文的形制说明，避免让一段样本替整件乐器下定义。
 
@@ -116,7 +128,16 @@ Map the pitches on the actual instrument rather than assuming they rise continuo
 
 Identify attacks, sustain, buzzing and the repeating cycle before following the player’s hand organisation. Interpret cultural uses through the particular community, occasion and repertoire. Not every thumb piano is one kind of ritual instrument. MIDI can supply melodic or rhythmic material, but cannot replace documented traditional recordings. Preserve source and tuning information when arranging.
 
-## Relatives and listening examples
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 姆比拉（拇指琴） |
+| English name | The mbira (thumb piano) |
+| Site category | I12 |
+| In one line | An African lamellophone played by plucking metal tines, with layout, tuning and cultural use varying by tradition |
+
+## Relative entries
 
 The main sections on The mbira (thumb piano) already cover construction, sound production and listening. This short note only puts the related entries and catalogue examples into checkable positions. They are not extra verdicts about style; they help separate features that follow from the instrument's own construction from choices made by performers or recording practice.
 
@@ -125,6 +146,8 @@ Set [[instrument:kora|The kora]] beside this entry: An instrument that obeys no 
 Set [[instrument:djembe|Djembe]] beside this entry: The djembe, a West African goblet drum, in five languages — djembe, Djembe, djembé. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
 
 Set [[instrument:marimba|Marimba]] beside this entry: The marimba in five languages — nearly the same word across all five. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
+
+## Listening samples and verification
 
 The catalogue IDs on the entry card are sample references for listening and checking, not a judgement about attribution or a complete performance tradition. Check timbre and register first, then return to the construction notes in the text rather than letting one clip define the whole instrument.
 

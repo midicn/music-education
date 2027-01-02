@@ -21,11 +21,12 @@ instances:
 sources:
   - 只讲分成「结构」不承诺具体金额；比例与模式的通行描述来自公开的产业讨论
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

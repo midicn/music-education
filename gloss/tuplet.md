@@ -16,11 +16,12 @@ links:
   - "[[glossary:beat]]"
 sources:
   - 定义、记谱与比例参 The New Grove Dictionary of Music and Musicians, "Tuplet"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

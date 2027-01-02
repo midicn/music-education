@@ -25,15 +25,15 @@ sources:
  - https://www.acs.psu.edu/drussell/Demos.html · 人声制作史四时代（SonusGearFlow + 录音通史）——**声学时代（1877–1925）**：对着大喇叭直刻蜡盘，「the frequency range was narrow (roughly 168 Hz to 2,000 Hz), dynamics were compressed」；歌手「sometimes had to step backward during loud passages to avoid distortion」；适应手段「recording voices — projected midrange, controlled plosives, and careful placement, an early example of technique being shaped by the transducer」；Caruso 1902 年 Victor 录音证明录音可成商业产品；**电气时代（1925–1945）**：Western Electric 电容麦 + 电子放大 + 电驱刻针，可重放频段扩到 60–6,000Hz；「The 『crooner』 style that Crosby pioneered would have been inaudible on an acoustic recording」；「working the mic」成为技术（近则亲密细节、退则电平与近讲控制）；**磁带时代（1945–1975）**：1944 联军在卢森堡电台俘获 Magnetophon → Ampex 1948 美国第一台专业机（Crosby 早期投资人——预录广播节目）；Les Paul 与 Mary Ford 多轨叠录；tape saturation = soft-knee compression + 谐波（+3~+9dB over alignment 得密度）；多轨鼓励隔离（近麦少 bleed）→ 干声 + 人工混响（plate/chamber/algorithmic）——「engineers started treating the vocal as a central, mix-dominant element rather than a naturally balanced capture in a room」；**固态时代（1970s–90s）**：compression 从 damage control 变成 tone and sustain design；FET（快攻快释，如 1176）· VCA（精确可重复）；分级链——Stage 1 tracking 2:1–4:1 数 dB 峰值控制 · Stage 2 mix 累计 3–10dB 密度分两台减 pumping；de-essing 5–10kHz；EQ 手术化问题频段——proximity/room buildup 120–250Hz · boxiness 250–500Hz · nasal 800Hz–1.2kHz · presence 3–5kHz · 空气感 8–12kHz（提高频唤醒齿音→ de-esser 置于其后）
  - https://www.acs.psu.edu/drussell/Demos.html · 中国人声链与两个反直觉（audioapp 指南）——串联压缩：FET（1176 类）抓突发峰值 2–3dB + 光学（LA-2A 类）慢速平滑「温柔的拥抱」，避免单机泵感；**反直觉一**：200Hz 过度削减人声失去饱满与温暖——大幅砍中低频强烈表明录音室要加低频陷阱（问题是房间不是 EQ）；**反直觉二**：现代流行/嘻哈/R&B 趋势更多用延迟而非混响——slap delay 加厚不后移 · ping-pong 增宽 · 预延迟分离干声与尾音；房间声学差时加数字混响「like painting over a stain」（污渍上涂油漆）
  - https://www.acs.psu.edu/drussell/Demos.html · 收束——四个时代每一步都「还回」一样东西：声学时代夺走轻柔（生存唱法），麦克风还回；直刻夺走修正（一次成碟），磁带还回（叠录/剪接）；模拟台夺走细腻，压缩还回。 录音技术不只记录唱法，它发明唱法（齿音被 de-esser 管理 · 轻柔被 crooner 立成美学 · 换声点被约德尔变成技术 · 音高被 Auto-Tune 变成参数）——popular-voice 条的「技术 literally created the style」在此得到全线确认
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 对着大喇叭唱
 
 1920 年代，歌手站在一只大喇叭前唱，声音直接刻进蜡盘。频响只有 168 Hz 到 2,000 Hz，动态被压扁，唱到响处要往后退一步，否则刻针会跳起来。会唱歌先要会对喇叭唱歌，位置成了技术的一部分。
@@ -121,10 +121,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:voice]]、[[instrument:popular-voice]]、[[instrument:vocal-production]]、[[instrument:auto-tune]]、[[concept:timbre]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 人声录音与处理 |
+| 英文名 | Recording and processing the voice |
+| 站内分类 | I13 |
+| 一句话 | 录音史是人声的解放史 —— 四个时代，每一步都「还回」一样东西 |
 :::
 
 ::: en
-
 ## Singing into a horn
 
 In the 1920s a singer stood before a large horn and the sound was cut straight to wax. The range ran from 168 Hz to 2,000 Hz, dynamics were flattened, and a loud passage meant stepping back so the stylus would not jump. Being able to sing began with being able to sing into a horn; placement was part of the technique.
@@ -212,4 +220,13 @@ In the solid-state era compression shifted from damage control to shaping. FET c
 ## Related entries
 
 See also: [[instrument:voice]], [[instrument:popular-voice]], [[instrument:vocal-production]], [[instrument:auto-tune]], [[concept:timbre]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 人声录音与处理 |
+| English name | Recording and processing the voice |
+| Site category | I13 |
+| In one line | The history of recording is the emancipation of the voice — four eras, each giving something back |
 :::

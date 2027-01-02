@@ -16,11 +16,12 @@ links:
   - "[[glossary:ballade]]"
 sources:
   - 法语尚松从马肖、勃艮第乐派到巴黎尚松的演变，参 The New Grove Dictionary of Music and Musicians, "Chanson"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

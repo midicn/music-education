@@ -17,11 +17,12 @@ links:
   - "[[glossary:tempo]]"
 sources:
   - brioso 的表情含义，参 The New Grove Dictionary of Music and Musicians, "Brio"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -30,6 +31,8 @@ source_level: C
 常与 con brio 对读。保持节奏的推进和清楚的重音，可比单纯加速更直接地表现这种性格；若有具体速度、力度记号，应同时遵循。
 
 深入阅读 → [[glossary:con-brio]]
+
+在舞曲、进行曲或协奏曲末乐章中，它常要求节奏轮廓清晰、发音有弹性；是否加快应由速度术语决定，不能只凭表情词猜测。
 :::
 
 ::: en

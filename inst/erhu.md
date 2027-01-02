@@ -33,18 +33,19 @@ sources:
   - 「琴筒由圆形改为六角形；千斤至琴码的距离基本固定在 46–48 厘米；内弦定 D、外弦定 A」依刘天华改革记述
   - 「华彦钧（阿炳，1893—1950）与刘天华（1895—1932）对二胡演奏艺术作出创造性贡献」依乐器史
   - 「二胡属于八音中的**丝**（传统用丝弦，今用钢丝弦）」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 二胡是**中国民族管弦乐队里的旋律主力**，也是"民族乐器里最像人声的一件"。
 但它真正的特点不在音色，而在两个**极其少见的设计选择**：
 
-> ⚠️ **第一件：弓取不下来。**
+> 注意： **第一件：弓取不下来。**
 > 二胡的弓不是一件独立的工具 —— **弓毛穿在两根弦之间**。
 > 弓杆在上、马尾在下，两根弦正好夹在中间。
 >
@@ -256,7 +257,6 @@ source_level: B
 同一根弦，有品与无品，是两件乐器。
 而跨过丝与竹的边界之后，[[instrument:dizi|笛子]]会把这套讨论整个换掉：
 那里没有弦，只有一根竹管里的空气。
-
 :::
 
 ::: en
@@ -264,7 +264,7 @@ The erhu is **the melodic mainstay of the Chinese orchestra** and the instrument
 to the human voice". But its real character lies not in its timbre but in two **extremely unusual design
 choices**:
 
-> ⚠️ **First: the bow cannot be taken out.**
+> 注意： **First: the bow cannot be taken out.**
 > The erhu's bow is not a separate tool — **the hair runs between the two strings**. The stick is above, the hair
 > below, and the two strings sit in the gap between them.
 >

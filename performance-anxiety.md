@@ -24,11 +24,12 @@ instances:
 sources:
   - 演奏紧张的生理与认知机制（肌肉僵硬、注意力内收、工作记忆占用）为通行表演心理学研究结论
   - 应对策略（表演式练习 / 注意力外移 / 多重记忆备份 / 呼吸）为通行演奏教学表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

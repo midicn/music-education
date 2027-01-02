@@ -14,11 +14,12 @@ order: 13
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-12-01 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -58,13 +59,14 @@ source_level: B
 - [第 21 课 · 音乐会听赏练习](../course/course-l21-concert/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
 
-## 交付前自检
+### 交付前自检
 
 - 是否把本课目标写成学生可观察的动作或听辨结果，而不是“理解某概念”？
 - 是否准备一段短示范、一次练习与一个可核对的自评标准？
 - 是否照顾不同起点的学生，并留出可课后复习的音频或讲义？
 
 每次课后留一个可回家完成的小任务，下一次用同一标准检查。
+:::
 
 ::: en
 The easiest mistake in teaching music is treating "I can play" as "I can teach". The real start is working out what the student wants, at what pace, and how you will know they have learned it.
@@ -102,5 +104,4 @@ To build the foundations behind “Starting to Teach Music”, work through the 
 - [Lesson 20 · Listening Methods](../course/course-l20-listening/)
 - [Lesson 21 · Concert Listening Practice](../course/course-l21-concert/)
 - [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
-
-
+:::

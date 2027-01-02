@@ -37,11 +37,12 @@ sources:
  - **世界对照**：「同类乐器在世界多地独立出现：古希腊的潘笛 · 罗马尼亚的 nai · 中国的排箫 · 安第斯山的 siku 与 zampoña 等」（详见站内[[instrument:pan-flute|排箫（西洋木管）]]条目）依乐器史与民族音乐学
  - 「排箫音域约 **G3–G6**（视管数与形制而定）」依通行乐器资料
  - 「排箫属于八音中的**竹**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -53,7 +54,7 @@ source_level: B
 它的幸运也在这里 —— 1978 年，曾侯乙墓出土了两支排箫，
 **2400 年前的十三根管子……有一件尚存八管，还能吹出乐音。**
 
-> ⚠️ 而它更早的身份，是乐队里"校音准的那一件"。
+> 注意： 而它更早的身份，是乐队里"校音准的那一件"。
 > 河南博物院的研究写得很直接：「排箫在上古乐队中确实担任了调校音准的工作。」
 > —— 与曾侯乙编钟的音列一对照，「切合度」清晰可见。
 >
@@ -113,7 +114,7 @@ source_level: B
  </g>
  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">管长递次渐短（左长右短）——长管低、短管高；每管下端以自然竹节封底。</text>
  <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">通体黑漆、朱绘绹纹与三角雷纹；曾侯乙墓出土两件，是一对「雌雄箫」（雄稍长 · 雌略短）。</text>
- <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意的管序与比例；实物管长有具体数据，此处不逐一标注。</text>
+ <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意的管序与比例；实物管长有具体数据，此处不逐一标注。</text>
 </svg>
 ```
 
@@ -263,9 +264,9 @@ source_level: B
 | 战国早期 | **曾侯乙墓两支竹排箫**（前 433 年下葬）—— 13 管 · 苦竹 · 单翼 · 一对「雌雄箫」 |
 | 汉代以后 | **等管形制**出现（蜡底定音）；蔡邕记「大者 23 管、小者 16 管」 |
 | 唐 | 列入宫廷；称「排箫」始见于《因话录》；**正仓院藏唐代排箫残件**（原 18 管） |
-| 宋代以后 | ⚠️ **在民间失传**，多用于宫廷音乐 |
+| 宋代以后 | 注意： **在民间失传**，多用于宫廷音乐 |
 | 明 · 清 | 宫廷雅乐乐器；清改**双翼 · 按律编管 · 木制套架**（乾隆八年排箫存世） |
-| 近代 | ⚠️ **几成绝响** |
+| 近代 | 注意： **几成绝响** |
 | 1980 年代 | **石家环研制双排管加键排箫**（十二平均律 · 音域五个八度）—— 它回来了 |
 
  历史的弧线很完整：从"招来凤凰"的韶乐主奏，到宫廷里的按律器物，到几乎消失，再到上世纪被重新做出来。
@@ -273,14 +274,14 @@ source_level: B
 
 ## 常见误解
 
-- "排箫要用手指按孔。" ⚠️ 它没有指孔：一管一音，旋律靠嘴唇与双手在管口间移动。
-- "排箫和箫是两种乐器，名字没关系。" ⚠️ 关系很深：先秦的「箫」就是排箫；
+- "排箫要用手指按孔。" 注意： 它没有指孔：一管一音，旋律靠嘴唇与双手在管口间移动。
+- "排箫和箫是两种乐器，名字没关系。" 注意： 关系很深：先秦的「箫」就是排箫；
  今天单管的箫，是后来才"接管"了这个名字。
-- "古排箫都是双翼对称的。" ⚠️ 反了：历代实物与图像多为单翼；
+- "古排箫都是双翼对称的。" 注意： 反了：历代实物与图像多为单翼；
  对称双翼是清代改的 —— 而清代学者按文献复原的 26 管双翼形，曾被实物"纠正"。
-- "排箫调音全靠管长。" ⚠️ 管长定基本音，微调靠管底的蜡 ——
+- "排箫调音全靠管长。" 注意： 管长定基本音，微调靠管底的蜡 ——
  「以蜜蜡实其底而增减之，则和」；等管形制里，蜡的深浅干脆就是音高的刻度。
-- "它只是件普通乐器。" ⚠️ 在上古乐队里它还兼着校音准的活：
+- "它只是件普通乐器。" 注意： 在上古乐队里它还兼着校音准的活：
  「排箫在上古乐队中确实担任了调校音准的工作」，是「金石之乐的协调乐器」。
 
 ## 音色与听辨
@@ -305,7 +306,7 @@ source_level: B
 | **排箫** | 一排 · 横向 | **一个** | 中国：13 管单翼（曾侯乙）；清代双翼按律 |
 | [[instrument:pan-flute\|排箫（西洋）]] | 一排 · 横向 | 一个 | 世界版：希腊潘笛 · nai · siku……（另一条目） |
 | [[instrument:sheng\|笙]] | 一束 · 竖向 | **多个**（和声） | 一簧一音 |
-| [[instrument:xiao\|箫]] | 单管 · 竖吹 | 一个 | ⚠️ 先秦的「箫」指排箫，它后来居上 |
+| [[instrument:xiao\|箫]] | 单管 · 竖吹 | 一个 | 注意： 先秦的「箫」指排箫，它后来居上 |
 | [[instrument:dizi\|笛子]] | 单管 · 横吹 | 一个 | 一管多音（指孔） |
 
  最后一栏连起来看："多管"与"单管"的分岔，其实是"音高放在哪里"的分岔 ——
@@ -331,7 +332,6 @@ source_level: B
 为什么一个乐队能容下几百支竽一起吹，后来又为什么几乎消失了？
 
 [[instrument:yu|竽]]。
-
 :::
 
 ::: en
@@ -343,7 +343,7 @@ Melody is no longer made by fingers on holes, but by the **mouth walking along t
 And its luck lies there too — in 1978, two panpipes came out of the tomb of Marquis Yi of Zeng:
 **of the 2,400-year-old tubes, one set still had eight pipes that could sound.**
 
-> ⚠️ And its earlier post was **the band's tuning reference**.
+> 注意： And its earlier post was **the band's tuning reference**.
 > The Henan Museum's research says it plainly: "**the panpipes did serve to check the tuning of the
 > ancient band.**" Compared with the bells' pitch series, the agreement is plain to see.
 >
@@ -404,7 +404,7 @@ its names, its fate.
  </g>
  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Tubes shorten left to right — long = low, short = high; each foot closed by a natural node.</text>
  <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Black lacquer with red coiled and thunder patterns; two were buried — a "male and female" pair.</text>
- <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: tube order and proportions indicative only.</text>
+ <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: tube order and proportions indicative only.</text>
 </svg>
 ```
 
@@ -556,9 +556,9 @@ One story cannot be left out — the character xiao (箫) shrank over history:
 | early Warring States | **two bamboo pipes in Zeng Hou Yi's tomb** (buried 433 BCE) — 13 tubes, bitter bamboo, single wing, a "male-female" pair |
 | after the Han | the **equal-tube** form (wax-footed tuning); Cai Yong records "23 tubes large, 16 small" |
 | Tang | in the court; the name **paixiao** first recorded; **Shōsōin fragments** (18 tubes originally) |
-| after the Song | ⚠️ **lost among the people**, kept in court music |
+| after the Song | 注意： **lost among the people**, kept in court music |
 | Ming–Qing | court ritual instrument; the Qing turns to **double wing · lü-ordered · wooden frame** (a 1743 example survives) |
-| modern times | ⚠️ **nearly extinct** |
+| modern times | 注意： **nearly extinct** |
 | the 1980s | **Shi Jiahuan builds the keyed double-row paixiao** (equal-tempered, five octaves) — **it returns** |
 
  The arc is complete: **from a Shao-music lead that "summoned phoenixes," to a lü-ordered court object,
@@ -567,17 +567,17 @@ keys, semitone tubes, five octaves.
 
 ## Common misconceptions
 
-- "You finger the holes on a paixiao." ⚠️ It has no finger holes: one note per tube, melody by moving
+- "You finger the holes on a paixiao." 注意： It has no finger holes: one note per tube, melody by moving
  lips and hands from tube to tube.
-- "Paixiao and xiao are unrelated names." ⚠️ Deeply related: the pre-Qin "xiao" was the paixiao;
+- "Paixiao and xiao are unrelated names." 注意： Deeply related: the pre-Qin "xiao" was the paixiao;
  the single tube later took over the name.
-- "Ancient panpipes were symmetrical double wings." ⚠️ The reverse: single wings nearly everywhere;
+- "Ancient panpipes were symmetrical double wings." 注意： The reverse: single wings nearly everywhere;
  the double wing is a Qing change — and the Qing scholars' 26-tube double-wing restoration was
  corrected by the object itself.
-- "Length alone tunes it." ⚠️ Length gives the note; wax at the foot trims it —
+- "Length alone tunes it." 注意： Length gives the note; wax at the foot trims it —
  "stop the foot with honey-wax, adding or removing until it agrees"; in equal-tube sets the **wax depth
  is the graduation**.
-- "Just an ordinary instrument." ⚠️ In the ancient band it also checked the tuning:
+- "Just an ordinary instrument." 注意： In the ancient band it also checked the tuning:
  "the panpipes did serve to check the tuning of the ancient band," the coordinator of stone-and-metal music.
 
 ## Timbre, and how to hear it
@@ -603,7 +603,7 @@ Three cues:
 | **Paixiao** | a row, sideways | **one** | China: 13 tubes, single wing; Qing double wing by lü |
 | [[instrument:pan-flute\|Pan flute]] | a row, sideways | one | the world version: syrinx · nai · siku (a separate entry) |
 | [[instrument:sheng\|Sheng]] | a bundle, upright | **several** (chords) | one reed one note — batch rule ⑧ |
-| [[instrument:xiao\|Xiao]] | single tube, vertical | one | ⚠️ the pre-Qin "xiao" was the paixiao; the single tube took over |
+| [[instrument:xiao\|Xiao]] | single tube, vertical | one | 注意： the pre-Qin "xiao" was the paixiao; the single tube took over |
 | [[instrument:dizi\|Dizi]] | single tube, horizontal | one | one tube, many notes (finger holes) |
 
  Read the last column together: **the fork between "many tubes" and "one tube" is a fork about where pitch

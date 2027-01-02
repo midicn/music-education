@@ -34,11 +34,12 @@ sources:
   - 「次中音长号音域约 E2–B♭4」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「滑管由七个把位构成，每个把位把音高降低一个半音；取哪个音仍由泛音列决定」依管乐器声学
   - 「长号的基本形制自 15 世纪的萨克布特（sackbut）以来变化极小，是最古老的仍在使用中的管乐器之一」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -239,7 +240,6 @@ source_level: B
 再往下是铜管组的低音基础 [[instrument:tuba|大号]]。
 
 三者可用于比较滑管、阀门与不同号嘴/管形的组合；现代圆号有阀门，不属于“无阀门”的第三条路。
-
 :::
 
 ::: en

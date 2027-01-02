@@ -30,11 +30,12 @@ sources:
   - 「中音竖笛（F 调）音域约 F4–G6」依通行配器资料
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「气流由哨嘴的固定通道导向棱边发声 —— 属边棱音，但激振方式与长笛不同」依 Hornbostel–Sachs 分类与管乐器声学
   - 「竖笛在巴洛克时期是标准独奏乐器，18 世纪后衰落，20 世纪由古乐运动与音乐教育复兴」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,7 +52,7 @@ source_level: B
 | **所属族** | 西洋 · 木管（哨嘴族）· 也是早期乐器 |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，竖笛不在其中 |
 
-> ⚠️ 一个概念上的要点："边棱音"不是一种乐器，而是一类激振方式。
+> 注意： 一个概念上的要点："边棱音"不是一种乐器，而是一类激振方式。
 > [[instrument:flute|长笛]]和竖笛都靠"气流切过棱边"发声，但气流的形成方式不同：
 > 长笛由嘴唇塑造（可塑性强、难度高），竖笛由哨嘴的固定通道塑造（稳定、易响）。
 > 所以两者音色的可控范围差别很大 —— 同一个声学原理，两种人机接口。
@@ -233,7 +234,6 @@ source_level: B
 这三件放在一起，就把"无簧木管"这条最古老的支线讲完了。之后木管组讲完 ——
 想看木管与铜管的交界，就要进入铜管组；想看它与弦乐的关系，
 [[instrument:flute|长笛]]那一页里有最直接的对照。
-
 :::
 
 ::: en
@@ -251,7 +251,7 @@ That single difference decides everything about it: **very easy to sound, limite
 | **Family** | Western · Woodwinds (duct family) · also an early instrument |
 | **Bayin** | Not applicable — a Chinese system; the recorder is outside it |
 
-> ⚠️ One conceptual point: "edge-tone" is not an instrument but a way of driving one.
+> 注意： One conceptual point: "edge-tone" is not an instrument but a way of driving one.
 > The [[instrument:flute|flute]] and the recorder both sound by having a jet cut against an edge, but the
 > jet is formed differently: on a flute by the lips (highly controllable, hard to learn), on a recorder
 > by a fixed duct (stable, easy to sound). So the two differ enormously in how far their colour can be

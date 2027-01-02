@@ -14,11 +14,12 @@ order: 2
 sources:
   - 本页为路径导航，链接目标为已发布条目（2026-12-01 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -63,7 +64,6 @@ source_level: B
 更可靠的判断来自可复现的小测：隔天再奏同一段、换一个起点进入、把速度降一档再升回来、录下来与参考对照。能稳定复现，才算真正进入下一步。
 
 每次进入新阶段前，不妨用同一段陌生谱例做一次小测：能否在慢速下稳定读谱、打拍并奏完，再逐步提速；把结果写进练习记录，比凭“今天手感不错”更能判断下一步该加什么。
-
 :::
 
 ::: en
@@ -104,5 +104,4 @@ About 6–8 weeks at 3–4 hours a week. Use lessons 1–6 in the [course catalo
 ## Common misconceptions
 
 First, being able to play one piece is not the same as having mastered the instrument: a memorised routine can still fail under a new key, tempo or unfamiliar melody. Second, practice time is not progress: half an hour repeating a fluent passage is usually worth less than ten focused minutes on two hard spots. Third, ignoring listening feedback hides tension, dragging and uneven tone; a small reproducible test — return the next day, start from a different point, drop and restore tempo, or record against a reference — is a more reliable gate.
-
 :::

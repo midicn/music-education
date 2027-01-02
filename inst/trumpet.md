@@ -34,11 +34,12 @@ sources:
   - 「音域记谱 F♯3–C6（实音 E3–B♭5）」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「铜管靠嘴唇振动（唇鸣）发声，音高由管长与泛音列共同决定；活塞延长管长以补齐泛音列之间的音」依管乐器声学
   - 『库内标题含 cornet 的曲目多指文艺复兴的 cornetto（科尔内管），与本族的活塞短号不是同一件乐器』依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -55,7 +56,7 @@ source_level: B
 | **所属族** | 西洋 · 铜管（小号族） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，小号不在其中 |
 
-> ⚠️ 一个概念上的要点：铜管与木管的分界在"什么在振动"，不在"什么材料"。
+> 注意： 一个概念上的要点：铜管与木管的分界在"什么在振动"，不在"什么材料"。
 > 长笛是金属的，但属木管；[[instrument:serpent|蛇形号]]是木头的，却属铜管（靠嘴唇吹）。
 > 判据只有一条：振源是空气柱（木管）还是嘴唇（铜管）。
 > 小号是铜管的典型：它的音色、它的灵活性、它的难度，全都从"嘴唇当簧片"这一条推出来。
@@ -174,7 +175,7 @@ source_level: B
 ## 音域
 
 ```range
-{"range":"E3–B♭5","written":"F♯3–C6","caption":"小号的记谱音域与实音音域","caption_en":"The trumpet: notated range above, sounding range below","note":"⚠️ 降 B 调小号是移调乐器 —— 记谱比实音高大二度。谱面写 F♯3–C6，实际出声 E3–B♭5。高音区可再上探，但需要极强的唇部控制。"}
+{"range":"E3–B♭5","written":"F♯3–C6","caption":"小号的记谱音域与实音音域","caption_en":"The trumpet: notated range above, sounding range below","note":"注意： 降 B 调小号是移调乐器 —— 记谱比实音高大二度。谱面写 F♯3–C6，实际出声 E3–B♭5。高音区可再上探，但需要极强的唇部控制。"}
 ```
 
 - 降 B 小号谱面比实音高大二度：写 C4 响 B♭3，写 F♯3 响 E3。
@@ -242,7 +243,7 @@ source_level: B
   巴洛克小号（[[instrument:natural-trumpet|自然小号]]）则完全没有活塞。
 - "短号就是小号。" 同一族、同一套指法，但圆锥度更大、号嘴更深 →
   音色明显更柔。这是"管形决定音色"的典型例证。
-- "铜管族的 cornet 就是短号。" ⚠️ 历史上的 cornetto（科尔内管）是另一件乐器：
+- "铜管族的 cornet 就是短号。" 注意： 历史上的 cornetto（科尔内管）是另一件乐器：
   文艺复兴的木制（或骨制）管，靠指孔取音，不是活塞铜管。
   曲目单里看到 "cornet" 要先判断是哪一个 —— 名字相同不等于乐器相同。
 
@@ -265,7 +266,6 @@ source_level: B
 想换一个层次看铜管，就去看 [[instrument:trombone|长号]]：
 它不用活塞，而是用滑管连续改变管长 —— 铜管三层次里"管长改变方式"的另一极。
 
-
 > 所属路径：[全站学习路径中心 · 8 条跨站路线](https://midicn.com/learning-paths/)
 :::
 
@@ -283,7 +283,7 @@ A fixed tube offers resonances that the lips and air can select. Valves add tubi
 | **Family** | Western · Brass (trumpet family) |
 | **Bayin** | Not applicable — a Chinese system; the trumpet is outside it |
 
-> ⚠️ One conceptual point: the brass/woodwind line is drawn by what vibrates, not by material.
+> 注意： One conceptual point: the brass/woodwind line is drawn by what vibrates, not by material.
 > A flute is metal but a woodwind; a [[instrument:serpent|serpent]] is wood but brass (blown with the lips).
 > The only test: is the source an air column (woodwind) or the lips (brass)?
 > The trumpet is the archetype — its colour, its agility and its difficulty all follow from "the lips as
@@ -405,7 +405,7 @@ This mechanism is the key to all brass:
 ## Range
 
 ```range
-{"range":"E3–B♭5","written":"F♯3–C6","caption":"小号的记谱音域与实音音域","caption_en":"The trumpet: notated range above, sounding range below","note":"⚠️ 降 B 调小号是移调乐器 —— 记谱比实音高大二度。谱面写 F♯3–C6，实际出声 E3–B♭5。高音区可再上探，但需要极强的唇部控制。"}
+{"range":"E3–B♭5","written":"F♯3–C6","caption":"小号的记谱音域与实音音域","caption_en":"The trumpet: notated range above, sounding range below","note":"注意： 降 B 调小号是移调乐器 —— 记谱比实音高大二度。谱面写 F♯3–C6，实际出声 E3–B♭5。高音区可再上探，但需要极强的唇部控制。"}
 ```
 
 - B♭ trumpet sounds a major second below written pitch: C4 sounds B♭3 and F♯3 sounds E3.
@@ -475,7 +475,7 @@ Trumpet, cornet and flugelhorn in the same key can share basic fingerings. Bore 
   [[instrument:natural-trumpet|natural trumpet]] has no valves at all.
 - "A cornet is a trumpet." Same family, same fingerings, but more conical with a deeper cup — audibly
   softer. A textbook case of bore deciding colour.
-- "The family's 'cornet' means the valved cornet." ⚠️ **The historical cornetto is a different
+- "The family's 'cornet' means the valved cornet." 注意： **The historical cornetto is a different
   instrument: a Renaissance wooden (or bone) pipe with finger holes**, not a valved brass.
   Seeing "cornet" on a programme, check which one — the same name is not the same instrument.
 

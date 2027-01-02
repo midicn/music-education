@@ -26,11 +26,12 @@ order: 321
 sources:
   - "依据 music-education 音乐史站点条目与通识阅读整理（2027-01-01）。"
   - "历史分期与作品信息以各专史条目与来源为准；本页为学习路线，不替代原始资料。"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh
@@ -120,8 +121,8 @@ AI 音乐不是音乐史的终结，而是又一层工具变化：它改变了�
 
 按[乐理 30 天听辨计划](https://theo.midicn.com/hubs/hub-theory-30-days/)把听辨落到每天；想了解今天怎么做音乐，读[AI 音乐学习路线图](https://ai.midicn.com/hubs/hub-ai-music-roadmap/)。
 
-
 本站入口：[音乐史分站首页](../../)。
+:::
 
 ::: en
 Music history is not a list of years to memorise. It is a line tracing how sound was written down, performed, recorded, copied and now generated. This timeline uses ten stages, each with one core question, one listening focus and links into midicn.
@@ -180,5 +181,5 @@ After digital and streaming, as a new production layer affecting every style rat
 
 Turn listening into daily practice with the [30-day theory plan](https://theo.midicn.com/hubs/hub-theory-30-days/), or learn today's production with the [AI music roadmap](https://ai.midicn.com/hubs/hub-ai-music-roadmap/).
 
-
 On this station: [Music History home](../../).
+:::

@@ -29,11 +29,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「铙钹属**体鸣**乐器 —— 合金材料本身整体振动，没有膜、没有空气柱」依 Hornbostel–Sachs 分类
   - 「无固定音高，但不同尺寸与厚度有相对的音高感（小的偏高、大的偏低）」依乐器制作通识
   - 「常见形态：两片对击（对镲 / crash）、单面吊击（吊镲 / ride）、踩镲（hi-hat）」依通行打击乐惯例
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -119,6 +120,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:snare-drum]]、[[instrument:gong]]、[[instrument:drum-kit]]、[[instrument:triangle]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 铙钹 |
+| 英文名 | Cymbals |
+| 站内分类 | I4 |
+| 一句话 | 金属薄片对击或用槌击奏，通过形制、击打与止音改变效果 |
 :::
 
 ::: en
@@ -204,4 +214,13 @@ Unpitched. Size and weight only give a relative sense of height: a hi-hat is usu
 ## Related entries
 
 See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:snare-drum]], [[instrument:gong]], [[instrument:drum-kit]], [[instrument:triangle]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 铙钹 |
+| English name | Cymbals |
+| Site category | I4 |
+| In one line | Metal plates played together or struck with beaters, shaped by construction, strokes and damping |
 :::

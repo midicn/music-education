@@ -25,11 +25,12 @@ instances:
 sources:
   - 和弦为三个或以上音同时发声、按三度叠置构成，属和声学通则
   - 三度叠置以外的音群（如四度叠置、音块）属近现代用法，为通行和声学表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

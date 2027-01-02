@@ -13,36 +13,28 @@ order: 972
 sources:
   - 站内术语互证：艺人版税、唱片公司（2026-12-31 核对）。
   - 规范条目及其所列来源均可在 gloss 站原始页面复核。
-updated: 2026-12-31
+updated: 2027-01-02
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
+content_type: view
+source_level: C
 ---
 
 ::: zh
-## 术语辨析
+| 词条 | 释义 |
+|---|---|
+| [艺人版税](../../artist-royalty/) | 唱片公司按录音收入付给艺人的分成 |
+| [唱片公司](../../record-label/) | 签约艺人、出资做录音并通常持有母带的公司 |
 
-本页对照两个已有术语条目：[艺人版税](../../artist-royalty/) 与 [唱片公司](../../record-label/)。前者指：唱片公司按录音收入付给艺人的分成；后者指：签约艺人、出资做录音并通常持有母带的公司。两词在相近语境中常被混用，先把各自的定义边界分开，再谈联系，能避免把相邻概念当成同义词。
-
-## 容易混淆的地方
-
-艺人版税的核心落在“唱片公司按录音收入付给艺人的分成”，而唱片公司的核心落在“签约艺人、出资做录音并通常持有母带的公司”。判断一句话该用哪一个词时，先问它描述的是哪一层对象、哪一种听感或哪一种做法：若句子谈的是前者定义中的对象，就不要因为语境相近换成后者；反过来也一样。两者可以同时出现在一段音乐里，但它们的解释任务不同。
-
-## 使用建议
-
-读条目或写听后感时，先分别用一句话复述两者，再回到规范条目核对来源与限定。若你发现两个定义在某个具体作品上发生冲突，先把冲突写下来，再查各自条目列出的资料与适用范围，而不是用其中一个词覆盖另一个词。本页只做站内互证，不替代规范条目。
+判断用「艺人版税」还是「唱片公司」：句子描述“唱片公司按录音收入付给艺人的分成”时用前者，描述“签约艺人、出资做录音并通常持有母带的公司”时用后者。同一段音乐可以先后出现两者，但每次使用都要指向各自修饰的对象。完整定义与来源见词条页。
 :::
 
 ::: en
-## Distinction
+| Term | Definition |
+|---|---|
+| [Artist Royalty](../../artist-royalty/) | The share of recording income a label pays to the recording artist |
+| [Record Label](../../record-label/) | A company that signs artists, funds recordings and usually owns the masters |
 
-This page compares two existing glossary entries: [艺人版税](../../artist-royalty/) and [唱片公司](../../record-label/). The first means: The share of recording income a label pays to the recording artist. The second means: A company that signs artists, funds recordings and usually owns the masters. Use the two definitions to separate their boundaries before relating them.
-
-## Common confusion
-
-Read each canonical entry in full, write one sentence for each term, then return to the cited sources and scope. This page is an internal cross-reference, not a replacement for the canonical entries.
-
-## Using this contrast
-
-When checking a sentence, first decide which layer of object, listening impression or practice it describes; then verify the claim against the canonical entry and its cited sources instead of treating the two terms as interchangeable.
+Choose “Artist Royalty” when the sentence describes “The share of recording income a label pays to the recording artist”; choose “Record Label” when it describes “A company that signs artists, funds recordings and usually owns the masters”. Both can appear in one passage, but each word must point to the object it actually qualifies. Full definitions and sources are on the entry pages.
 :::

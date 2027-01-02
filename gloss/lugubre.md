@@ -17,11 +17,12 @@ links:
   - "[[glossary:tempo]]"
 sources:
   - lugubre 的表情含义，参 The New Grove Dictionary of Music and Musicians, "Expression"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -30,6 +31,8 @@ source_level: C
 它描述乐段的性格，并不规定固定速度、力度或音区。演奏应结合已有的节奏、力度与连断记号，不宜把它解释为比 mesto 或 doloroso 更高一级的悲伤。
 
 深入阅读 → [[glossary:doloroso]]
+
+在安魂曲、葬礼进行曲或悲歌段落中，它常与低音区、缓慢和声和小调色彩结合；演奏应保持肃穆的线条，不必额外添加夸张效果。
 :::
 
 ::: en

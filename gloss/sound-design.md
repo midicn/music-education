@@ -17,11 +17,12 @@ links:
   - "[[glossary:reverb]]"
 sources:
   - 声音设计的流程，参 David Sonnenschein, Sound Design — The Expressive Power of Music, Voice and Sound Effects in Cinema 与通行游戏音频教材
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

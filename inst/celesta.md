@@ -31,11 +31,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「钢片琴属**体鸣**的有音高乐器 —— 振动体是钢片；键盘只是触发机构」依 Hornbostel–Sachs 分类
   - 「常见音域 C3–C8（五组）」依通行乐器资料
   - 「1886 年由法国乐器制造者 Auguste Mustel 定型」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -157,6 +158,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:glockenspiel]]、[[instrument:tubular-bells]]、[[instrument:vibraphone]]、[[instrument:timpani]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 钢片琴 |
+| 英文名 | Celesta |
+| 站内分类 | I4 |
+| 一句话 | 键盘驱动击槌敲击金属片，可用踏板控制余音的体鸣乐器 |
 :::
 
 ::: en
@@ -278,4 +288,13 @@ Keyboard size and range vary by model, and celesta parts normally sound an octav
 ## Related entries
 
 See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:glockenspiel]], [[instrument:tubular-bells]], [[instrument:vibraphone]], [[instrument:timpani]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 钢片琴 |
+| English name | Celesta |
+| Site category | I4 |
+| In one line | A keyboard idiophone with hammers striking metal plates and a pedal controlling the decay |
 :::

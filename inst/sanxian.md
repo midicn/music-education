@@ -37,18 +37,19 @@ sources:
   - 「乐队中大三弦定弦多为 G · d · g，常用音域 G–d²，最高可到 d³；音域约三个八度」依通行资料
   - 「中国三弦传入琉球后发展为**三线**，三线传入日本后发展为**三味线**」依通行资料
   - 「三弦属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 三弦身上有一个特别干净的事实：
 **它的音箱长得像鼓，因为它本来就是从一只鼓变来的。**
 
-> ⚠️ **出身史：一次"给打击乐器装上弦"的改造。**
+> 注意： **出身史：一次"给打击乐器装上弦"的改造。**
 > 公元前 214 年，秦修长城。服役的人把一种**有柄的小摇鼓（鼗）**——
 > 就是那种转着手柄、两侧小珠敲鼓面的拨浪鼓 —— **在鼓面上拴了丝弦**。
 > 于是有了一件圆形 · 皮面 · 长柄 · 可以弹拨的东西，当时叫「弦鼗」。
@@ -291,13 +292,12 @@ source_level: B
 接下来换到拉弦：[[instrument:banhu|板胡]]。
 它与[[instrument:erhu|二胡]]只差一件事：共鸣体的那块皮，换成了木板 ——
 而仅仅换掉一块材料，就换出了一整类戏曲的嗓音。
-
 :::
 
 ::: en
 One fact about the sanxian is unusually clean: **its body looks like a drum because it came from one.**
 
-> ⚠️ **A matter of parentage: an operation that put strings on a percussion instrument.**
+> 注意： **A matter of parentage: an operation that put strings on a percussion instrument.**
 > In 214 BCE, work gangs were building the Great Wall. Some of the labourers took a **small handled rattle drum
 > (**tao**)** — the kind you spin while two beads strike the heads — and **tied silk strings across its face**.
 > The result was a round, skin-faced, long-handled thing that could be plucked, called a xian-tao.

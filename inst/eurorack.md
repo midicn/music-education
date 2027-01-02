@@ -33,11 +33,12 @@ sources:
  - **DIY 精神的谱系** —— 「**1975 年 Serge Tcherepnin 以成本价把模块卖给同学与音乐人——Serge 系统开创『patch 即乐器』与穿越零点 FM，其亲民定价是现代 DIY Eurorack 精神的直系前身**」依专题类资料
  - **复兴的时间线** —— 「**2010s：Eurorack 复兴**（Make Noise · Mutable Instruments 等）」；「**从 1990 年代中期的 humble beginnings 到今天深受喜爱的地位，Eurorack 合成器已牢固确立为重要的当代乐器**」；「**从地下冒出来，独立世界 of Eurorack 一直是让 live、硬件为本的电子音乐保持繁荣与必要的革命性力量**」依专题类资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Eurorack 模块属**电鸣**（Electrophone · 模块化电压控制合成系统的现代形态）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -89,7 +90,7 @@ Doepfer 在 1980 年代初做 voice card 模块系统，1982 年完成。第二�
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="344" fill="#E8C547"> 「一半的乐趣是选模块，另一半是发现接线的方式」</text>
- <text x="20" y="364" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="364" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -114,8 +115,6 @@ Doepfer 在 1980 年代初做 voice card 模块系统，1982 年完成。第二�
 {"type":"instrument","gm":"Pad 4 (choir)","synth":"bowed","phrase":["C3","E3","G3","B3","C4","D4","E4"],"label":"七千种可能的其中一种（借合唱垫近似）","label_en":"One of seven thousand possibilities (a choir pad stands in)","hint":"Eurorack 的任何一段声音都只是「七千个模块的某一种接法」——这条合唱垫采样也不例外。真实 Eurorack 的两样特征这里听不出来：一是系统由你亲手搭成（同一个机箱换两块模块就是另一种乐器）；二是 patch 线的物理性——那条 「一半的乐趣是发现接线的方式」的乐趣，在固定采样里没有位置。","hint_en":"Any Eurorack sound is merely 「one wiring of seven thousand modules」 — this choir pad included. Two things are absent here: the system is built by your own hands（swap two modules and the same case is another instrument）, and the physicality of patch cords — the joy of 「discovering how to wire them」 has no place in a fixed sample."}
 ```
 
-
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 电鸣（Electrophone · 模块化电压控制合成系统的现代形态）· 3U/HP 规格 · 开放标准 |
@@ -126,6 +125,15 @@ Doepfer 在 1980 年代初做 voice card 模块系统，1982 年完成。第二�
 ## 相关条目
 
 进一步对照：[[instrument:voltage-control]]、[[instrument:moog-modular]]、[[instrument:minimoog]]、[[instrument:roland-juno]]、[[concept:timbre]]、[[concept:pitch]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 模块化与 Eurorack |
+| 英文名 | Modular and Eurorack |
+| 站内分类 | I11 |
+| 一句话 | 一个尺寸标准催生的生态系统 —— 1996 年公开规格，七千个模块的百花齐放 |
 :::
 
 ::: en
@@ -177,7 +185,7 @@ This time he gave the spec away. Thirteen years separate being left behind by a 
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="344" fill="#E8C547"> 「一半的乐趣是选模块，另一半是发现接线的方式」</text>
- <text x="20" y="364" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="364" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -202,8 +210,6 @@ Freedom has a bill: too much choice, cluttered systems, ergonomics worse than 5U
 {"type":"instrument","gm":"Pad 4 (choir)","synth":"bowed","phrase":["C3","E3","G3","B3","C4","D4","E4"],"label":"七千种可能的其中一种（借合唱垫近似）","label_en":"One of seven thousand possibilities (a choir pad stands in)","hint":"Eurorack 的任何一段声音都只是「七千个模块的某一种接法」——这条合唱垫采样也不例外。真实 Eurorack 的两样特征这里听不出来：一是系统由你亲手搭成（同一个机箱换两块模块就是另一种乐器）；二是 patch 线的物理性——那条 「一半的乐趣是发现接线的方式」的乐趣，在固定采样里没有位置。","hint_en":"Any Eurorack sound is merely 「one wiring of seven thousand modules」 — this choir pad included. Two things are absent here: the system is built by your own hands（swap two modules and the same case is another instrument）, and the physicality of patch cords — the joy of 「discovering how to wire them」 has no place in a fixed sample."}
 ```
 
-
-
 | Class | Assignment |
 |---|---|
 | HS class | Electrophone（the modern form of modular voltage-controlled systems）· 3U/HP spec · open standard |
@@ -214,4 +220,13 @@ Freedom has a bill: too much choice, cluttered systems, ergonomics worse than 5U
 ## Related entries
 
 See also: [[instrument:voltage-control]], [[instrument:moog-modular]], [[instrument:minimoog]], [[instrument:roland-juno]], [[concept:timbre]], [[concept:pitch]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 模块化与 Eurorack |
+| English name | Modular and Eurorack |
+| Site category | I11 |
+| In one line | One size standard grew an ecosystem — the open spec of 1996 and its seven thousand modules |
 :::

@@ -19,11 +19,12 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,23 +52,9 @@ source_level: B
 {"type":"instrument","gm":"Dulcimer","synth":"struck","phrase":["D4","E4","G4","A4","C5","D5","C5","A4","G4"],"label":"扬琴的琴竹击弦（洋琴近似）","label_en":"Yangqin hammers, dulcimer approximation","hint":"钦巴龙与扬琴同为击弦，听双音的饱满与轮音的密；扬琴用竹槌，音头更软一点","hint_en":"The dulcimer and yangqin are both struck; hear the full double stops and dense tremolo. Bamboo hammers give the yangqin a softer attack"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《扬琴传统》音色参照可对照[[instrument:yangqin]]。条目附带的 3 条曲库参照（essen-000028、chinafolk-006130、essen-000231）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-理解《扬琴传统》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
-
-先用一句话定位本页：扬琴以琴竹击弦，明末自海路入粤，成了广东音乐与琴书的骨架。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-要把《扬琴传统》里的器乐色彩听具体，可以对照[[instrument:yangqin|扬琴]]：改两次才算中国人：先改工具，再改名字。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
-
-条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-读《扬琴传统》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[instrument:yangqin]]
 :::
 
 ::: en
@@ -94,22 +81,4 @@ The yangqin is often assumed to be Chinese in origin, or confused with the xylop
 ```audiolab
 {"type":"instrument","gm":"Dulcimer","synth":"struck","phrase":["D4","E4","G4","A4","C5","D5","C5","A4","G4"],"label":"Yangqin hammers, dulcimer approximation","label_en":"Yangqin hammers, dulcimer approximation","hint":"The dulcimer and yangqin are both struck; hear the full double stops and dense tremolo. Bamboo hammers give the yangqin a softer attack","hint_en":"The dulcimer and yangqin are both struck; hear the full double stops and dense tremolo. Bamboo hammers give the yangqin a softer attack"}
 ```
-
-## Verification notes
-
-For The Yangqin Tradition, timbre references include [[instrument:yangqin]]. The 3 catalogue references (essen-000028, chinafolk-006130, essen-000231) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-After reading the overview of The Yangqin Tradition, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
-
-One sentence fixes the subject: Struck with bamboo hammers, the yangqin came by sea to Guangdong in the late Ming and became the frame of Cantonese music and ballad singing. Every reference below serves that sentence rather than opening a different topic.
-
-To hear the instrumental colour of The Yangqin Tradition concretely, compare [[instrument:yangqin|Yangqin (hammered dulcimer)]]: Two edits to become Chinese — first the hammer, then the name. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
-
-The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-When reading The Yangqin Tradition, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

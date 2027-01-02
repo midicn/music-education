@@ -22,11 +22,12 @@ instances:
 sources:
   - Garry Sharpe-Young, Metal, The Definitive Guide（Jawbone Press, 2007），用于核对伯明翰场景与年代
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Heavy Metal，用于交叉核对风格边界
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -50,13 +51,9 @@ Black Sabbath 的 Tony Iommi 用降调与三全音写下模板，Ozzy Osbourne �
 {"type":"instrument","gm":"Distortion Guitar","synth":"plucked","phrase":["E2","E2","F2","E2","Bb2","Bb2","A2","E2"],"label":"三全音的低音反复","label_en":"A low tritone circling back","hint":"听 E 与降 B 之间的距离，再回到主音","hint_en":"Hear the distance between E and B flat before the return to the root"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《末日金属》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:timbre]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 3 条曲库参照（groove-000457、groove-000687、cyberhymnal-000192）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:contemporary]]、[[glossary:timbre]]、[[instrument:electric-guitar]]、[[instrument:drum-kit]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:contemporary]]、[[glossary:timbre]]、[[instrument:electric-guitar]]、[[instrument:drum-kit]]
 :::
 
 ::: en
@@ -79,13 +76,4 @@ The common claim is that Black Sabbath called themselves doom, when the label wa
 ```audiolab
 {"type":"instrument","gm":"Distortion Guitar","synth":"plucked","phrase":["E2","E2","F2","E2","Bb2","Bb2","A2","E2"],"label":"A low tritone circling back","hint":"Hear the distance between E and B flat before the return to the root"}
 ```
-
-## Verification notes
-
-For Doom Metal, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:timbre]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 3 catalogue references (groove-000457, groove-000687, cyberhymnal-000192) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:contemporary]], [[glossary:timbre]], [[instrument:electric-guitar]], [[instrument:drum-kit]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

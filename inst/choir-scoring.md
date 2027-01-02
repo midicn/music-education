@@ -33,11 +33,12 @@ instances:
 sources:
   - "American Choral Directors Association — High School SATB Honor Choir Files. https://acda.org/conferences/honorchoirs/high-school-satb-honor-choir-files"
   - "Robert Duff and Brandeis Chamber Singers — Chamber Singers Learning Module 2：Coro Spezzati (2020). https://scholarworks.brandeis.edu/esploro/outputs/activity/Chamber-Singers-Learning-Module-2-Coro/9924126024701921"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -94,10 +95,18 @@ Alto、Tenor 等在这里首先是乐谱声部名称。实际分配要结合歌�
 
 今天写双合唱，可以让 A 组提出一句、B 组回答，再让两组同时进入。距离较远时，指挥视线、声音延迟与混响都会影响齐奏；因此位置也是排练安排的一部分，不是把音箱声像旋钮向左右转即可替代。
 
-
 ## 相关条目
 
 进一步对照：[[instrument:voice-types]]、[[instrument:voice]]、[[instrument:popular-voice]]、[[instrument:vocal-production]]、[[concept:timbre]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 合唱编制 |
+| 英文名 | Choir scoring |
+| 站内分类 | I13 |
+| 一句话 | 从SATB到分部与双合唱，按音区、声部线条、人数和空间安排合唱 |
 :::
 
 ::: en
@@ -157,4 +166,13 @@ A modern double-choir passage can let group A state a phrase, group B answer, an
 ## Related entries
 
 See also: [[instrument:voice-types]], [[instrument:voice]], [[instrument:popular-voice]], [[instrument:vocal-production]], [[concept:timbre]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 合唱编制 |
+| English name | Choir scoring |
+| Site category | I13 |
+| In one line | Arrange choral registers, lines, numbers and placement, from SATB to divisi and double choir |
 :::

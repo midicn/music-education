@@ -34,11 +34,12 @@ sources:
   - "Metropolitan Opera — Opera History Tour Guide. https://www.metopera.org/user-information/nightly-met-opera-streams/week-34/opera-history-tour-guide/"
   - "Manuel García — Hints on Singing, translated by Beata García; London：E. Ascherberg, 1894. https://books.google.com/books?id=4-s5AAAAIAAJ"
   - "Library of Congress — Giuseppe Verdi and Italian Opera. https://www.loc.gov/exhibits/night-at-the-opera/giuseppe-verdi-and-italian-opera.html"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -89,7 +90,16 @@ Bel canto 通常译作“美声”。这个名称既可指意大利歌唱传统�
 
 试听用于熟悉旋律轮廓。要比较美声演唱，应选同一段真实录音，关注连贯、装饰的节奏、同一长音的动态与歌词重音。不能从一条 GM 人声或民歌记谱 MIDI 判定某位歌手采用了美声技术。
 
-## 近亲与听例对照
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 美声 |
+| 英文名 | Bel canto |
+| 站内分类 | I13 |
+| 一句话 | 意大利声乐传统与歌剧风格，重视连贯、均匀、灵活以及歌词表达 |
+
+## 近亲条目对照
 
 《美声》的主体部分已经把形制、发声与听赏展开；这一段只把文中涉及的近亲条目和曲库试听放回可核对的位置。它们不是额外的风格结论，而是帮助读者分清：哪些特征来自这件乐器本身的结构，哪些来自演奏场合或录音选择。
 
@@ -98,6 +108,8 @@ Bel canto 通常译作“美声”。这个名称既可指意大利歌唱传统�
 把[[instrument:vocal-production|发声原理]]与本条并看：肺部气流支持声带振动，声道共鸣进一步改变音色。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
 
 把[[instrument:voice-types|声部分类]]与本条并看：综合音域、常用音区、换声、音色与灵活度，为歌手选择适合的声部和曲目。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
+
+## 听例与核对说明
 
 条目卡片的曲库编号为 chinafolk-000625、chinafolk-000950、chinafolk-000850；这些是用于试听与核对的样本编号，不是对作品归属或完整演奏传统的判断。听时先核对音色与音区，再回到正文的形制说明，避免让一段样本替整件乐器下定义。
 
@@ -152,7 +164,16 @@ Terms such as covered tone, chest voice and head voice vary between teaching sys
 
 The demonstration clarifies the melodic outline. Compare actual recordings of the same passage for connection, ornamental rhythm, the dynamics of sustained notes and textual emphasis. A GM voice or folk-song MIDI cannot establish that a real performer uses bel-canto technique.
 
-## Relatives and listening examples
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 美声 |
+| English name | Bel canto |
+| Site category | I13 |
+| In one line | An Italian vocal tradition and operatic style emphasising connected tone, evenness, agility and textual expression |
+
+## Relative entries
 
 The main sections on Bel canto already cover construction, sound production and listening. This short note only puts the related entries and catalogue examples into checkable positions. They are not extra verdicts about style; they help separate features that follow from the instrument's own construction from choices made by performers or recording practice.
 
@@ -161,6 +182,8 @@ Set [[instrument:voice|The human voice]] beside this entry: Airflow powers vocal
 Set [[instrument:vocal-production|How the voice works]] beside this entry: Air from the lungs supports vocal-fold vibration, with vocal-tract resonance further shaping the sound. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
 
 Set [[instrument:voice-types|Voice classification]] beside this entry: Range, tessitura, register transitions, timbre and agility help match singers with parts and repertoire. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
+
+## Listening samples and verification
 
 The catalogue IDs on the entry card are sample references for listening and checking, not a judgement about attribution or a complete performance tradition. Check timbre and register first, then return to the construction notes in the text rather than letting one clip define the whole instrument.
 

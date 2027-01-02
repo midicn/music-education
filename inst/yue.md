@@ -30,15 +30,15 @@ sources:
  - **籥舞（文舞）**：《诗经 · 邶风 · 简兮》「**左手执籥，右手秉翟**」；郑笺：「**籥舞，文乐也**」（与「万舞」的武乐相对）；《礼记 · 仲尼燕居》「《夏籥》序兴」；《周礼 · 春官 · **籥师**》「掌教国子**舞羽龡籥**」；《诗经 · 小雅》「以雅以南，**以籥不僭**」「**籥舞笙鼓**，乐既和奏」；传说禹时乐舞《大夏》以籥伴奏；《春秋 · 宣公八年》「万入**去籥**」依古籍资料
  - **形义引申**：「因竹『龠』**中空**，由此引申指『古量器』」；「部内构形显示为**编管排箫状**，上端有倒『口』字形符号，**反映口吹演奏特征**」；「『品』表示乐器的管孔，**仑是按顺序排列之义**」依文字学资料
  - 「龠属于八音中的**竹**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 字典给这个字的第一个身份是乐器，第二个就是量器。龠，乐之竹管；量者，龠、合、升、斗、斛。同一根竹管，一头吹得响，一头量得米。
 
 | 项 | 内容 |
@@ -92,7 +92,7 @@ source_level: B
  <text x="476" y="310" text-anchor="middle" font-size="10" fill="#6E6A64">籥 通「钥（鑰）」</text>
  <text x="476" y="330" text-anchor="middle" font-size="10" fill="#E8C547">开锁</text>
  <text x="20" y="362" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">四个义项的考古学共同点：都要求一根"中空、直、刚性"的竹管 —— 字形里那根管子，一直没变。</text>
- <text x="20" y="384" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 图为字义示意；「橐龠」是风箱上的鼓风管，与乐器龠是同一字的不同用法。</text>
+ <text x="20" y="384" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 图为字义示意；「橐龠」是风箱上的鼓风管，与乐器龠是同一字的不同用法。</text>
 </svg>
 ```
 
@@ -152,7 +152,7 @@ source_level: B
  <text x="20" y="328" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">汉儒说三孔、毛传郑笺说六孔、《博雅》说七孔、郭沫若说编管 —— 四说并存。</text>
  <text x="20" y="350" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">而三种说法里最要紧的一句是：「依然缺少明确的出土文物的证明，故也无定论。」</text>
  <text x="20" y="372" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64"> 「吹籥短，三孔；舞籥长，六孔」—— 也许"矛盾"来自它本来是两种用法的一件东西。</text>
- <text x="20" y="394" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 三种形制均为示意；这一条不替任何一说站台。</text>
+ <text x="20" y="394" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 三种形制均为示意；这一条不替任何一说站台。</text>
 </svg>
 ```
 
@@ -169,7 +169,7 @@ source_level: B
 ## 黄钟之龠与籥舞
 
 ```audiolab
-{"type":"instrument","gm":"Pan Flute","synth":"blown","phrase":["A4","B4","C5","D5"],"label":"占位示意：三孔能发出的音很少（借排箫音色）","label_en":"A placeholder: a three-holed pipe sounds very few notes (pan flute standing in)","hint":"⚠️ 这一条没有真实音源：龠无出土实证、无实测音高，形制还在三说之间 —— 通用音色表里也没有它。此处借「Pan Flute」给出「很少几个音」的示意，只为说明「三孔之物能发之音本就有限」，不代表实物","hint_en":"⚠️ There is no real source here: the yue has no excavated proof and no measured pitches. General MIDI has none either; the pan flute is a stand-in for 'a three-holed thing sounds very few notes' — not a rendition."}
+{"type":"instrument","gm":"Pan Flute","synth":"blown","phrase":["A4","B4","C5","D5"],"label":"占位示意：三孔能发出的音很少（借排箫音色）","label_en":"A placeholder: a three-holed pipe sounds very few notes (pan flute standing in)","hint":"注意： 这一条没有真实音源：龠无出土实证、无实测音高，形制还在三说之间 —— 通用音色表里也没有它。此处借「Pan Flute」给出「很少几个音」的示意，只为说明「三孔之物能发之音本就有限」，不代表实物","hint_en":"注意： There is no real source here: the yue has no excavated proof and no measured pitches. General MIDI has none either; the pan flute is a stand-in for 'a three-holed thing sounds very few notes' — not a rendition."}
 ```
 
 汉代人拿黄钟律管装黍米，装满一千二百粒，就是一龠。容量单位从这里起步，长成合、升、斗、斛。李商隐写太仓，问龠合斗斛何以用铜，答的是寒暑暴露而不改其容。
@@ -178,6 +178,18 @@ source_level: B
 
 一个字从乐器走到粮仓，再走到钥匙孔，靠的不是引申，是中空。
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 龠 |
+| 英文名 | Yue |
+| 站内分类 | I7 |
+| 一句话 | 一个字的四个身份：乐器 · 量器 · 橐龠 · 钥匙 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -235,7 +247,7 @@ Four things share one character, and the common property is hollowness: not bran
  <text x="476" y="310" text-anchor="middle" font-size="10" fill="#6E6A64">籥 = 鑰 "key"</text>
  <text x="476" y="330" text-anchor="middle" font-size="10" fill="#E8C547">to open a lock</text>
  <text x="20" y="362" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The common requirement of all four: a hollow, straight, rigid bamboo tube — the tube in the glyph never changed.</text>
- <text x="20" y="384" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic of meanings only; tuoyue is the bellows pipe, same character in another use.</text>
+ <text x="20" y="384" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic of meanings only; tuoyue is the bellows pipe, same character in another use.</text>
 </svg>
 ```
 
@@ -295,7 +307,7 @@ One detail may reconcile them: old texts describe a short pipe for blowing and a
  <text x="20" y="328" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Han scholars say three holes, Mao and Zheng say six, the Guangya says seven, Guo Moruo says bound tubes.</text>
  <text x="20" y="350" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">And the decisive line: "there is still no clear proof from excavated objects — therefore nothing is settled."</text>
  <text x="20" y="372" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64"> Blowing yue: short, three holes; dancing yue: long, six — two uses, not a contradiction.</text>
- <text x="20" y="394" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ All three forms are schematic; this page takes no side.</text>
+ <text x="20" y="394" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： All three forms are schematic; this page takes no side.</text>
 </svg>
 ```
 
@@ -312,7 +324,7 @@ Drawing what is unknown beats a handsome fake range. If the three-hole reading h
 ## The pipe that measured a country
 
 ```audiolab
-{"type":"instrument","gm":"Pan Flute","synth":"blown","phrase":["A4","B4","C5","D5"],"label":"占位示意：三孔能发出的音很少（借排箫音色）","label_en":"A placeholder: a three-holed pipe sounds very few notes (pan flute standing in)","hint":"⚠️ 这一条没有真实音源：龠无出土实证、无实测音高，形制还在三说之间 —— 通用音色表里也没有它。此处借「Pan Flute」给出「很少几个音」的示意，只为说明「三孔之物能发之音本就有限」，不代表实物","hint_en":"⚠️ There is no real source here: the yue has no excavated proof and no measured pitches. General MIDI has none either; the pan flute is a stand-in for 'a three-holed thing sounds very few notes' — not a rendition."}
+{"type":"instrument","gm":"Pan Flute","synth":"blown","phrase":["A4","B4","C5","D5"],"label":"占位示意：三孔能发出的音很少（借排箫音色）","label_en":"A placeholder: a three-holed pipe sounds very few notes (pan flute standing in)","hint":"注意： 这一条没有真实音源：龠无出土实证、无实测音高，形制还在三说之间 —— 通用音色表里也没有它。此处借「Pan Flute」给出「很少几个音」的示意，只为说明「三孔之物能发之音本就有限」，不代表实物","hint_en":"注意： There is no real source here: the yue has no excavated proof and no measured pitches. General MIDI has none either; the pan flute is a stand-in for 'a three-holed thing sounds very few notes' — not a rendition."}
 ```
 
 Han officials filled the yellow-bell pitch pipe with millet: twelve hundred grains, one yue. The unit of capacity grows from there into ge, sheng, dou and hu. Li Shangyin asks why granary measures are bronze, and answers that bronze keeps its volume through heat and frost.
@@ -320,4 +332,17 @@ Han officials filled the yellow-bell pitch pipe with millet: twelve hundred grai
 In Zhou ritual it was also a dance prop: pipe in the left hand, pheasant plume in the right, the civil dance, while the martial dance carries shields and axes. A master of the yue taught it, and the annals record the pipe withdrawn when the martial dance entered.
 
 The character travels from instrument to granary to keyhole because it is hollow, not because it is poetic.
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 龠 |
+| English name | Yue |
+| Site category | I7 |
+| In one line | One character, four identities — instrument, measure, bellows, key |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

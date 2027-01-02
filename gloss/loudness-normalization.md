@@ -17,11 +17,12 @@ links:
   - "[[glossary:true-peak-limiter]]"
 sources:
   - 平台响度归一与目标值，参通行母带教材
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

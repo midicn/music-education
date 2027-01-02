@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 上一课你学了录音。这一课讲**DAW**（数字音频工作站）：把录音放进工程、分轨道、编辑、混音。DAW 是现代音乐制作的"工作室"，不会 DAW 就像不会用打印机。
 
 ## 这节课你将学到
@@ -79,7 +79,7 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [用 AI 出 Demo](../../scene-ai-demo/)
 - [乐队排练与分轨](../../scene-band-rehearsal/)
@@ -92,11 +92,9 @@ source_level: B
 - [免费与付费的差别](../../start/free-vs-paid/)
 - [想写歌、做编曲，从哪入手](../../start/goal-make-music/)
 - [钢琴、电钢还是键盘](../../start/piano-vs-keyboard/)
-
-
+:::
 
 ::: en
-
 In lesson twenty-eight you learned recording. This lesson covers the **DAW** (digital audio workstation): putting recordings into a session, splitting tracks, editing, mixing. A DAW is the "studio" of modern music production; not knowing DAW is like not knowing a printer.
 
 ## What you will learn in this lesson
@@ -165,5 +163,4 @@ The concepts in “Lesson 29 · DAW Introduction” recur in the scenarios and s
 - [Free vs Paid — What You Are Really Buying](../../start/free-vs-paid/)
 - [Want to Write and Arrange Music? Start Here](../../start/goal-make-music/)
 - [Acoustic Piano, Digital Piano or Keyboard?](../../start/piano-vs-keyboard/)
-
-
+:::

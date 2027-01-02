@@ -26,11 +26,12 @@ sources:
   - The Garland Encyclopedia of World Music (Routledge), volumes on Africa and Asia.
   - The Metropolitan Museum of Art, Heilbrunn Timeline of Art History, essays on ancient musical instruments.
   - 湖北省博物馆《曾侯乙墓》考古报告，文物出版社。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

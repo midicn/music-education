@@ -24,11 +24,12 @@ instances:
 sources:
   - 音区与音域的定义、谱号与加线的记法、各乐器音域的层级划分，属通行乐理与配器常识
   - 行文为原创，未采用参考源句式
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -53,7 +54,6 @@ source_level: B
 这三种形态说明音区与音色是绑在一起的：说"这段用哪件乐器"，其实是同时决定了音色和音区。
 反过来，一件乐器在它的极端音区里，音色也常常会变成另一副样子 —— 低音区的长笛像气声，
 高音区的大提琴会变薄，这些都不是"音不准"，而是构造带来的必然。
-
 
 ## 图示：音区与谱号的关系
 
@@ -114,7 +114,6 @@ source_level: B
 ## 相关条目与对照
 
 [[concept:pitch|音高]]；[[concept:octave|八度]]；[[concept:clef|谱号]]；[[concept:staff|五线谱]]；[[concept:timbre|音色]]。
-
 :::
 
 ::: en
@@ -142,7 +141,6 @@ These three shapes show that register and timbre are tied together: choosing whi
 passage decides the timbre and the register at the same time. Conversely, an instrument at the extremes of its
 own range usually becomes a different animal — a low flute turns breathy, a high cello thins out. None of that
 is "out of tune"; it is the construction showing through.
-
 
 ## Diagram: register and clef
 
@@ -205,5 +203,4 @@ away.
 ## Related entries and comparisons
 
 [[concept:pitch|音高]]；[[concept:octave|八度]]；[[concept:clef|谱号]]；[[concept:staff|五线谱]]；[[concept:timbre|音色]]。
-
 :::

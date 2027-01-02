@@ -23,11 +23,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Notation".
   - Richard Taruskin, The Oxford History of Western Music, vol. 1 (Oxford University Press).
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -54,30 +55,6 @@ source_level: B
 ## 相关
 
 这条线穿过[[period:medieval]]与[[period:renaissance]]，术语见[[glossary:rhythm]]，乐器落到[[instrument:organ]]。
-
-## 延伸核对
-
-《记谱法三千年》时间坐标落在[[period:medieval]]、[[period:renaissance]]；延伸对照围绕[[glossary:rhythm]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（pdmx-000303、pdmx-000064、pdmx-000540、atepp-002766）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《记谱法三千年》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：从纽姆谱到五线谱，记谱如何把声音变成可复制的文本。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-历史背景不是装饰。[[period:medieval|中世纪音乐]]的坐标是：从圣咏到复调，教堂、记谱与最早的作曲家如何塑造西方音乐的起点。读《记谱法三千年》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
-
-时间坐标先摆正：[[period:renaissance|文艺复兴音乐]]——声部平等、模仿与印刷术，如何让音乐从教堂走向宫廷与市镇。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
-
-容易混淆的地方在[[glossary:rhythm|节奏]]：声音在时间里的长短与重音组织。读《记谱法三千年》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-要把《记谱法三千年》里的器乐色彩听具体，可以对照[[instrument:organ|管风琴]]：用键盘控制气阀、让气流进入音管的气鸣乐器，音可无限持续。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
-
-条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Notation"”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-读《记谱法三千年》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -104,28 +81,4 @@ Begin with a chant and hear memory working through contour and cadence. Then hea
 ## Related
 
 This line runs through [[period:medieval]] and [[period:renaissance]], with [[glossary:rhythm]] and [[instrument:organ]].
-
-## Verification notes
-
-For Three Thousand Years of Notation, its time coordinate is [[period:medieval]], [[period:renaissance]]; further reading centres on [[glossary:rhythm]]; timbre references include [[instrument:organ]]. The 4 catalogue references (pdmx-000303, pdmx-000064, pdmx-000540, atepp-002766) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-After reading the overview of Three Thousand Years of Notation, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
-
-One sentence fixes the subject: From neumes to staff notation, how writing turned sound into a text that could travel. Every reference below serves that sentence rather than opening a different topic.
-
-Historical context is not decoration. The coordinate for [[period:medieval|Medieval Music]] is: From plainchant to polyphony, the church, notation and the first named composers shaped Western music's beginnings. Read it beside the dates and places in Three Thousand Years of Notation; the timeline separates conditions already present at the time from influences that formed only later.
-
-Historical context is not decoration. The coordinate for [[period:renaissance|Renaissance Music]] is: Equal voices, imitation and music printing carried music from church to court and town. Read it beside the dates and places in Three Thousand Years of Notation; the timeline separates conditions already present at the time from influences that formed only later.
-
-At the level of terms, keep [[glossary:rhythm|Rhythm]] distinct: How durations and accents are organised in time. Find one concrete occurrence in Three Thousand Years of Notation, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-[[instrument:organ|Organ]] supplies a checkable point of timbre: Keys open valves that admit air into pipes — an aerophone whose notes can sustain indefinitely. Take that description into Three Thousand Years of Notation and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-When reading Three Thousand Years of Notation, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

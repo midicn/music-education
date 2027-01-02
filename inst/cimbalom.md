@@ -31,11 +31,12 @@ sources:
   - 「1874 年由布达佩斯的 József Schunda 改造定型：加四条腿、加阻尼踏板、扩展到四个八度」依通行乐器史
   - 「阻尼踏板按下时抬起全部毡垫，使弦自由振动」属该乐器制动机制，依通行演奏资料
   - 音域数据依通行乐器词典与制琴资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -180,6 +181,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:scale]]、[[concept:register]]、[[concept:timbre]]、[[concept:interval]]、[[instrument:santur]]、[[instrument:piano]]、[[instrument:harp]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 钦巴龙 |
+| 英文名 | Cimbalom |
+| 站内分类 | I1 |
+| 一句话 | 匈牙利音乐会扬琴：加腿、加踏板、全半音、四个八度，1874 年被"工程化" |
 :::
 
 ::: en
@@ -320,4 +330,13 @@ The attack is more solid than a santur's, the beater tips often wrapped in cotto
 ## Related entries
 
 See also: [[concept:scale]], [[concept:register]], [[concept:timbre]], [[concept:interval]], [[instrument:santur]], [[instrument:piano]], [[instrument:harp]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 钦巴龙 |
+| English name | Cimbalom |
+| Site category | I1 |
+| In one line | The Hungarian concert hammered dulcimer — legs, a damper pedal, fully chromatic, four octaves, engineered in 1874 |
 :::

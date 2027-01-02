@@ -27,11 +27,12 @@ instances:
 sources:
   - "https://www.rogerlinndesign.com/about/about-museum"
   - "https://www.rogerlinndesign.com/about/roger-faq"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -69,7 +70,16 @@ LinnDrum 是 Linn Electronics 在1982年推出的采样鼓机，接续 LM-1。�
 
 先保持速度和音符相同，只更换鼓声；再固定声音，只修改节奏。最后回到整首音乐，检查底鼓与贝斯、军鼓与重拍的关系。这样能分清变化来自声音、时间安排还是配器，避免把所有效果都归给“复古”。
 
-## 近亲与听例对照
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | LinnDrum |
+| 英文名 | The LinnDrum |
+| 站内分类 | I11 |
+| 一句话 | 1982年推出的采样鼓机，以音序器编排鼓声，并可调整部分音色与混音 |
+
+## 近亲条目对照
 
 《LinnDrum》的主体部分已经把形制、发声与听赏展开；这一段只把文中涉及的近亲条目和曲库试听放回可核对的位置。它们不是额外的风格结论，而是帮助读者分清：哪些特征来自这件乐器本身的结构，哪些来自演奏场合或录音选择。
 
@@ -78,6 +88,8 @@ LinnDrum 是 Linn Electronics 在1982年推出的采样鼓机，接续 LM-1。�
 把[[instrument:tr-909|TR-909]]与本条并看：一个箱子里的两种介质 —— 下班后的办公室录出了 techno 的心跳。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
 
 把[[instrument:midi-controller|MIDI 控制器]]与本条并看：发送音符、力度与控制消息，驱动外部或软件乐器。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
+
+## 听例与核对说明
 
 条目卡片的曲库编号为 chinafolk-000533、chinafolk-005954、chinafolk-000653；这些是用于试听与核对的样本编号，不是对作品归属或完整演奏传统的判断。听时先核对音色与音区，再回到正文的形制说明，避免让一段样本替整件乐器下定义。
 
@@ -119,7 +131,16 @@ Use the MIDI examples below to inspect onsets, durations and velocities. The sel
 
 Keep timing fixed while replacing sounds, then keep the sounds while changing timing. Finally check kick against bass and snare against the main pulse in the arrangement. This separates sound choice, sequencing and scoring instead of attributing every difference to a vintage label.
 
-## Relatives and listening examples
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | LinnDrum |
+| English name | The LinnDrum |
+| Site category | I11 |
+| In one line | A sampling drum machine released in 1982, with sequencing and controls for selected sounds and their balance |
+
+## Relative entries
 
 The main sections on The LinnDrum already cover construction, sound production and listening. This short note only puts the related entries and catalogue examples into checkable positions. They are not extra verdicts about style; they help separate features that follow from the instrument's own construction from choices made by performers or recording practice.
 
@@ -128,6 +149,8 @@ Set [[instrument:tr-808|The TR-808]] beside this entry: Drums sung by out-of-spe
 Set [[instrument:tr-909|The TR-909]] beside this entry: Two media in one box — the office after hours recorded techno's heartbeat. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
 
 Set [[instrument:midi-controller|The MIDI controller]] beside this entry: Sending note, velocity and control messages to hardware or software instruments. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
+
+## Listening samples and verification
 
 The catalogue IDs on the entry card are sample references for listening and checking, not a judgement about attribution or a complete performance tradition. Check timbre and register first, then return to the construction notes in the text rather than letting one clip define the whole instrument.
 

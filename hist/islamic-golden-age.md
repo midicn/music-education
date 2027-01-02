@@ -26,11 +26,12 @@ sources:
   - Habib Hassan Touma, The Music of the Arabs, Hal Leonard.
   - The Garland Encyclopedia of World Music, Volume 6：The Middle East, Routledge.
   - The Metropolitan Museum of Art, "The Arts of Islam" collection, essays on music and instruments.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

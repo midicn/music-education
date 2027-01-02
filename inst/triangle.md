@@ -29,15 +29,15 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「三角铁属**体鸣**乐器 —— 钢棒本身整体振动，没有膜、没有空气柱」依 Hornbostel–Sachs 分类
   - https://www.acs.psu.edu/drussell/Demos.html · 「无固定音高；但泛音高度集中，听起来有相对明确的音高感（通常记在极高的音区）」依乐器声学与配器通识
   - 「三角铁的音量在管弦乐里出人意料地大 —— 它常能穿透整个乐队」依配器通识
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 整个乐队都在响，那一声叮还在
 
 排练到最后一句，指挥让所有人停下来，只留三角铁。一根钢棒弯成三角形，一角没有合上，用绳吊在架子上，小金属棒一碰，声音穿过整支乐队。它体积最小，穿透力却排在打击乐前列。
@@ -117,10 +117,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:cymbals]]、[[instrument:glockenspiel]]、[[instrument:gong]]、[[instrument:anvil]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 三角铁 |
+| 英文名 | Triangle |
+| 站内分类 | I4 |
+| 一句话 | 一根弯成三角的钢棒，体鸣乐器里音色最亮、泛音最集中的一件 |
 :::
 
 ::: en
-
 ## The whole band is playing, and the ping is still there
 
 At the last bar of a rehearsal the conductor stops everyone but the triangle. A steel rod bent into a triangle, one corner left open, hangs from a frame on a string; a small metal beater touches it and the sound crosses the orchestra. It is the smallest thing on stage and one of the most penetrating.
@@ -200,4 +208,13 @@ Cup it in the hand and the ring disappears, leaving a tick; let it hang and the 
 ## Related entries
 
 See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:cymbals]], [[instrument:glockenspiel]], [[instrument:gong]], [[instrument:anvil]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 三角铁 |
+| English name | Triangle |
+| Site category | I4 |
+| In one line | A steel rod bent into a triangle — the brightest, most focused idiophone |
 :::

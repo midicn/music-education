@@ -36,15 +36,15 @@ sources:
  - **MIDI 2.0（2019/2020）** —— 「**MIDI 2.0 增强了双向通信与表现力，同时支持便携无线型号**」—— **双向：MIDI 1.0 是「我发你收」，MIDI 2.0 的设备可以互相「介绍自己」**
  - **意大利的独奏传奇（Baglioni 1986）** —— 「**在意大利，MIDI 因 1986 年 Claudio Baglioni 的体育场巡演而获得特别知名度——艺术家以创新方式利用这项技术独自在舞台上表演，没有乐队也没有伴奏**」—— **一个人 + 一套 MIDI = 一支乐队：控制与发声分离的最早大规模舞台证明**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「MIDI 控制器属**电鸣**系统的控制端（本身不发声——**HS 分类之外的「元乐器」**）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 一件不发声的乐器
 
 1990 年代，键盘开始拆成两半：一半是键，一半是声音。按下不发声音，只发一条消息——哪个音、多用力、按了多久。声音住在别处，可能是一台音源，也可能是另一台电脑。
@@ -73,7 +73,7 @@ MIDI 2.0 在2020年推出，并继续重视与MIDI 1.0设备的兼容。协议�
 
 1986 年，Claudio Baglioni 在意大利的体育场巡演里一个人带一套 MIDI 上台，没有乐队也没有伴奏。那是控制与发声分离之后最早的大规模舞台证明。
 
-### HS 分类
+## HS 分类
 
 | 项 | 内容 |
 |---|---|
@@ -128,7 +128,7 @@ MIDI 2.0 在2020年推出，并继续重视与MIDI 1.0设备的兼容。协议�
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="330" fill="#E8C547"> USB MIDI（1999）嵌入 Audio Class → 平价控制器崛起（Keystation · MPK Mini <$200）</text>
  <text x="20" y="350" font-size="10" fill="#A9A49B"> Baglioni 1986 意大利体育场巡演：一个人 + 一套 MIDI = 一支乐队（分离的最早舞台证明）</text>
- <text x="20" y="370" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="370" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -141,8 +141,21 @@ MIDI 2.0 在2020年推出，并继续重视与MIDI 1.0设备的兼容。协议�
 {"type":"instrument","gm":"Lead 8 (bass + lead)","synth":"bowed","phrase":["C4","E4","G4","C5","G4","E4","C4"],"label":"同一组音符触发的合成音色","label_en":"A synthesizer sound triggered by one note sequence","hint":"本例用C–E–G的音名短句触发接收端音色。MIDI负责传递音符等消息，接收端才把消息变成声音；实际连接还要分别检查输入路由和音频输出。","hint_en":"A C–E–G-based phrase triggers the receiving sound. MIDI carries note and other messages; the receiver turns them into audio. In a real setup, check MIDI routing and audio output separately."}
 ```
 
-::: en
+## 条目速览
 
+| 项目 | 内容 |
+|---|---|
+| 中文名 | MIDI 控制器 |
+| 英文名 | The MIDI controller |
+| 站内分类 | I11 |
+| 一句话 | 发送音符、力度与控制消息，驱动外部或软件乐器 |
+
+## 相关条目
+
+进一步对照：[[instrument:voltage-control|电压控制]]、[[instrument:dx7-fm|DX7 与 FM 合成]]、[[instrument:music-workstation|音乐工作站]]、[[concept:pitch|音高]]。
+:::
+
+::: en
 ## An instrument that makes no sound
 
 In the 1990s the keyboard split in two: one half keys, the other half sound. You press and nothing sounds; a message leaves instead, saying which note, how hard, how long. Before that, playing and sounding had never been separate: keys were tied to strings, reeds, oscillators, and the sound had to happen at the press. The controller cut the tie and turned keys into telephone keys. It sits outside the bayin: there is no vibrating body to sort.
@@ -165,7 +178,7 @@ A dedicated MIDI controller sends note, velocity and control messages and usuall
 
 In 1986 Claudio Baglioni toured Italian stadiums alone with a MIDI rig, no band and no backing track: the first large-scale proof on stage that control and sound could live apart.
 
-### HS class
+## HS class
 
 | Item | Content |
 |---|---|
@@ -220,7 +233,7 @@ In 1986 Claudio Baglioni toured Italian stadiums alone with a MIDI rig, no band 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="330" fill="#E8C547"> USB MIDI（1999）嵌入 Audio Class → 平价控制器崛起（Keystation · MPK Mini <$200）</text>
  <text x="20" y="350" font-size="10" fill="#A9A49B"> Baglioni 1986 意大利体育场巡演：一个人 + 一套 MIDI = 一支乐队（分离的最早舞台证明）</text>
- <text x="20" y="370" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="370" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -232,4 +245,17 @@ In 1986 Claudio Baglioni toured Italian stadiums alone with a MIDI rig, no band 
 ```audiolab
 {"type":"instrument","gm":"Lead 8 (bass + lead)","synth":"bowed","phrase":["C4","E4","G4","C5","G4","E4","C4"],"label":"同一组音符触发的合成音色","label_en":"A synthesizer sound triggered by one note sequence","hint":"本例用C–E–G的音名短句触发接收端音色。MIDI负责传递音符等消息，接收端才把消息变成声音；实际连接还要分别检查输入路由和音频输出。","hint_en":"A C–E–G-based phrase triggers the receiving sound. MIDI carries note and other messages; the receiver turns them into audio. In a real setup, check MIDI routing and audio output separately."}
 ```
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | MIDI 控制器 |
+| English name | The MIDI controller |
+| Site category | I11 |
+| In one line | Sending note, velocity and control messages to hardware or software instruments |
+
+## Related entries
+
+进一步对照：[[instrument:voltage-control|电压控制]]、[[instrument:dx7-fm|DX7 与 FM 合成]]、[[instrument:music-workstation|音乐工作站]]、[[concept:pitch|音高]]。
 :::

@@ -31,11 +31,12 @@ sources:
   - 「销钉或纸卷记录的是**在什么时刻动哪一根齿或哪一个键**（动作），不是声音本身」依机械乐器通识
   - 「自动钢琴的纸卷可以记录力度与速度，因此能重放一次具体的演奏」依纸卷自动钢琴的通行描述
   - 「20 世纪上半叶起被留声机与广播排挤出主流市场；其思路延续到后来的音序器与 MIDI」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -44,7 +45,7 @@ source_level: B
 **自动演奏乐器是这一类目里唯一的例外** —— 它不是一件乐器，而是一类装置：
 它把"演奏"这件事本身存下来，再让它自己发生。
 
-> ⚠️ 它回答的是一个全新的问题：演奏能不能被保存？
+> 注意： 它回答的是一个全新的问题：演奏能不能被保存？
 > 在此之前，人类能保存的只有乐谱 —— 而乐谱保存的是指令，
 > 每一次演奏仍然是一次性的，弹完就没了。
 >
@@ -231,7 +232,7 @@ source_level: B
 | **机械乐队** | 销钉筒 / 纸卷 | 视形制 | 多件乐器同时被机械驱动 |
 | **钟塔与教堂装置** | 销钉筒 + 钟 | 极少更换 | 这一族**最早的形态** |
 
-⚠️ 把三个容易混的名字一次分清（判据永远只有一条：什么在振动，谁决定音高）：
+注意： 把三个容易混的名字一次分清（判据永远只有一条：什么在振动，谁决定音高）：
 
 | 中文名 | 实际所指 | 什么在振动 | 谁决定音高 |
 |---|---|---|---|
@@ -289,7 +290,6 @@ source_level: B
 下一批是一次整体换轨：
 [[instrument:guqin|中国八音]]——不是"欧美的另一批乐器"，而是另一套完全不同的分类体系（金 · 石 · 土 · 革 · 丝 · 木 · 匏 · 竹）。
 它要回答一个问题：同一批器物，用「什么在振动」分，和用「用什么材料做」分，会得到两张多么不同的地图？
-
 :::
 
 ::: en
@@ -299,7 +299,7 @@ comes into being **at that moment**.
 **Mechanical instruments are the one exception in this group** — they are not an instrument but **a class of
 devices: they store the act of playing itself and then let it happen on its own.**
 
-> ⚠️ They answer an entirely new question: can a performance be preserved?
+> 注意： They answer an entirely new question: can a performance be preserved?
 > Before this, the only thing that could be preserved was notation — and notation preserves instructions;
 > each performance was still a one-off, gone as soon as it ended.
 >
@@ -488,7 +488,7 @@ Four cues:
 | **Mechanical band** | barrel / paper roll | depends on model | several instruments driven at once |
 | **Tower and church devices** | pinned barrel + bells | rarely | the **earliest form** of this family |
 
-⚠️ Four confusing names settled at once (the only test: what vibrates, and who decides the pitch):
+注意： Four confusing names settled at once (the only test: what vibrates, and who decides the pitch):
 
 | Name | What it actually is | What vibrates | Who sets the pitch |
 |---|---|---|---|

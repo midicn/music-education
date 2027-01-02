@@ -17,11 +17,12 @@ links:
   - "[[glossary:mixdown]]"
 sources:
   - 分轨母带流程，参 Bob Katz, Mastering Audio 与 Bobby Owsinski, The Mixing Engineer's Handbook
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

@@ -29,15 +29,15 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「鞭响器属**体鸣**的无音高乐器 —— 木板本身振动」依 Hornbostel–Sachs 分类
   - https://www.acs.psu.edu/drussell/Demos.html · 「声音极短、极尖，几乎没有余音 —— 因此只能作"点"，不能作"层"」依乐器声学
   - 「常用于标记强拍或制造突然的冲击；在管弦乐里也可模仿鞭声」依通行配器惯例
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 两块硬木板夹在指间，一合，声音就没了。鞭响器只响这一下：短、尖、干，前后都不留东西。
 
 | 分类 | 归属 |
@@ -112,10 +112,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:anvil]]、[[instrument:claves]]、[[instrument:castanets]]、[[instrument:woodblock]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 鞭响器 |
+| 英文名 | Whip |
+| 站内分类 | I4 |
+| 一句话 | 两块木板对拍出清脆一响的体鸣乐器，常用来标记强拍 |
 :::
 
 ::: en
-
 Two hardwood boards come together between the fingers and the sound is already over. That is all the whip does: sharp, dry, with nothing on either side of it.
 
 | Classification | Value |
@@ -190,4 +198,13 @@ Five instruments, different materials, much the same magnitude; what separates t
 ## Related entries
 
 See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:anvil]], [[instrument:claves]], [[instrument:castanets]], [[instrument:woodblock]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 鞭响器 |
+| English name | Whip |
+| Site category | I4 |
+| In one line | Two boards slapped together for one sharp crack — a marker of downbeats |
 :::

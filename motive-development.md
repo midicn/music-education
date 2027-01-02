@@ -25,11 +25,12 @@ sources:
   - 勋伯格《作曲基本原理》，人民音乐出版社，关于动机与展开的章节
   - 吴祖强《曲式与作品分析》，人民音乐出版社，主题发展与变奏部分
   - Hindemith, The Craft of Musical Composition, 关于动机转化的论述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

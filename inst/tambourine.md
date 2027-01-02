@@ -29,15 +29,15 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「铃鼓主体属**膜鸣**（框架鼓），同时其钹片属**体鸣** —— 一件乐器同时包含两类振动体」依 Hornbostel–Sachs 分类与乐器声学
   - 「无固定音高」依分类
   - 「两种基本用法：摇动（钹片发声）与击打鼓面（膜发声）」依通行打击乐惯例
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 一只手把铃鼓举到肩高，手腕一抖，一圈铜片沙沙响成一片。手翻过来，指节落在鼓皮上，出来一个短促的嗒。
 
 | 项 | 内容 |
@@ -122,6 +122,18 @@ source_level: B
 
 在整场演出里它可能只摇不敲。那层沙沙一直在，你留意到它，往往是因为它忽然停了。
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 铃鼓 |
+| 英文名 | Tambourine |
+| 站内分类 | I4 |
+| 一句话 | 框架鼓加一圈小钹片 —— 一件乐器同时横跨膜鸣与体鸣 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -209,4 +221,17 @@ Frame drums turn up across the Middle East, the Mediterranean and India; the jin
 ```
 
 In a whole set it may only ever be shaken, never struck. The shiver is there the entire time, and you notice it when it stops.
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 铃鼓 |
+| English name | Tambourine |
+| Site category | I4 |
+| In one line | A frame drum with a ring of jingles — one instrument straddling both percussion classes |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

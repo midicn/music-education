@@ -25,11 +25,12 @@ instances:
 sources:
  - 「坠胡属八音中的**丝**」依通行资料
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -120,7 +121,7 @@ source_level: B
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="330">三次动作全是"替换"：弹拨改拉奏 · 琴鼓改琴筒 · 伴奏改主奏 —— 骨架子一直没换</text>
  <text x="20" y="352" fill="#E8C547">这就是它最省事的地方：不用重造一件乐器，只要把三样东西换掉。</text>
- <text x="20" y="374">⚠️ 示意图：琴筒与弓的位置按文字描述示意，非实物比例；「三类形制」的差别在琴筒，不在杆与弓子。</text>
+ <text x="20" y="374">注意： 示意图：琴筒与弓的位置按文字描述示意，非实物比例；「三类形制」的差别在琴筒，不在杆与弓子。</text>
  </g>
 </svg>
 ```
@@ -152,12 +153,12 @@ source_level: B
 |---|---|---|
 | **曲胡** | 细而长 | 约 **8 cm** · 约 **14 cm** |
 | 坠胡（本条目所称） | 短而粗 | 约 11 cm · 约 6.8 cm |
-| **坠琴 · 坠子** | 各有称呼与形制差异 | 来源未给具体尺寸 ⚠️ |
+| **坠琴 · 坠子** | 各有称呼与形制差异 | 来源未给具体尺寸 注意： |
 
  这一条本身就是很好的"分类学"教训：分类的依据不是"像什么"，而是"哪一部分不一样"。
 三件东西共用一副骨架，就只在琴筒这一个零件上分岔 —— 所以本地人干脆按琴筒给它们起名。
 
-⚠️ 别名也容易混：坠胡又称曲胡 · 二弦（有些资料混用），正文以「坠胡」为主称，
+注意： 别名也容易混：坠胡又称曲胡 · 二弦（有些资料混用），正文以「坠胡」为主称，
 另名并列于别名字段 —— 这正是"一把乐器有三个名字"的地方（对照札木聂的 ㊾「名字是一句评价」）。
 
 ## 它真正的本事：像嗓子
@@ -226,7 +227,7 @@ source_level: B
  <text x="360" y="172" fill="#E8C547">一根弦奏旋律</text>
  <text x="360" y="196" fill="#6E6A64">「双弦演奏手法」</text>
  <text x="360" y="216" fill="#6E6A64">—— 这是伴奏乐器的活法</text>
- <text x="20" y="300" fill="#6E6A64">⚠️ 示意图：弦距、琴筒比例与弓的位置按文字描述绘制，非实物比例。</text>
+ <text x="20" y="300" fill="#6E6A64">注意： 示意图：弦距、琴筒比例与弓的位置按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -270,7 +271,6 @@ source_level: B
 上一页看[[instrument:gehu|革胡]]为民族乐队试了一枚低音棋子，
 这一页看一件乐器怎么为了贴住一个人的嗓子，把自己从弹拨改成拉奏、
 把鼓改成筒 —— 两种完全不同的"为谁而生"：一个为编制，一个为唱腔。
-
 :::
 
 ::: en
@@ -342,7 +342,7 @@ applied the same trick once more and made the zhuihu the quju's lead instrument.
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="330">All three moves are replacements: plucked to bowed · drum to sound box · backing to lead</text>
  <text x="20" y="352" fill="#E8C547">The skeleton was never rebuilt — three parts were swapped.</text>
- <text x="20" y="374">⚠️ Schematic: positions follow the text, not to scale; the three kinds differ in the body.</text>
+ <text x="20" y="374">注意： Schematic: positions follow the text, not to scale; the three kinds differ in the body.</text>
  </g>
 </svg>
 ```
@@ -447,7 +447,7 @@ Range: about two and a half octaves (a–d³), tuned a–d¹ (a fourth apart).
  <text x="242" y="210" font-size="9.5" fill="#E8C547">horsehair bow</text>
  <text x="356" y="176" font-size="9.5" fill="#E8C547">one string accompanies</text>
  <text x="356" y="198" font-size="9.5" fill="#E8C547">one string sings</text>
- <text x="20" y="322" font-family="system-ui,sans-serif" font-size="10.5" fill="#6E6A64">⚠️ Schematic: string spacing, body proportions and bow position are drawn from the text, not to scale.</text>
+ <text x="20" y="322" font-family="system-ui,sans-serif" font-size="10.5" fill="#6E6A64">注意： Schematic: string spacing, body proportions and bow position are drawn from the text, not to scale.</text>
 </svg>
 ```
 ```audiolab

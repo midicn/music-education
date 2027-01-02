@@ -14,11 +14,12 @@ order: 4
 sources:
   - 本页为路径导航，链接目标为已发布条目（2026-12-01 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -63,7 +64,6 @@ source_level: B
 更稳妥的做法是把每次交付拆成确认点：需求、样稿、修改轮次、终稿与归档。每个确认点都留下书面记录，既能保护合作关系，也能让下一单复用流程。
 
 在报价与排期表里预留审听、修改与归档时间，并明确每一轮反馈的截止点；这样既能减少无限返工，也能让客户知道下一步会收到什么。
-
 :::
 
 ::: en
@@ -104,5 +104,4 @@ Project-paced; plan one 6–8 week review cycle. Focus on lessons 28–32 in the
 ## Common misconceptions
 
 First, a finished piece is not a professional delivery: whether the client receives openable projects, stems, notes and licensing paperwork often decides acceptance before mix polish does. Second, gear upgrades are not skill upgrades; until room acoustics, monitoring calibration and asset management are stable, expensive equipment only amplifies existing judgement errors. Third, unbounded scope and revision rounds consume margin and scramble versions. Split each job into written checkpoints — brief, sample, revision rounds, final and archive — and leave time for review and handover in the quote.
-
 :::

@@ -20,11 +20,12 @@ instances:
 sources:
   - 音乐训练与大脑结构/功能变化为神经科学中的通行研究方向；「莫扎特效应」的原始研究未能稳定重复，已被广泛视为过度解读，如实分级表述
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

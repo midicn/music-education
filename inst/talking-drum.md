@@ -26,11 +26,12 @@ instances:
 sources:
   - "https://music.si.edu/object-day/iya-ilu-dundun-mother-talking-drum"
   - "https://pmc.ncbi.nlm.nih.gov/articles/PMC8173200/"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -67,7 +68,16 @@ HS 分类：膜鸣；鼓膜受击振动，压力通过绳索改变其张力。
 
 先跟随一个短句的高低走向，再听重复处是否改变节奏或延长某个音。把独奏、合奏中的领奏和与歌声呼应分开观察。若要解释某段鼓语的含义，应引用演奏者或相关语言社群的说明，不凭听感编译。下方MIDI适合观察节奏与音符安排，不承担传统鼓语翻译。
 
-## 近亲与听例对照
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 说话鼓 |
+| 英文名 | The talking drum |
+| 站内分类 | I12 |
+| 一句话 | 通过挤压绳索改变鼓膜张力，以音高走向和节奏模仿声调语言的部分特征 |
+
+## 近亲条目对照
 
 《说话鼓》的主体部分已经把形制、发声与听赏展开；这一段只把文中涉及的近亲条目和曲库试听放回可核对的位置。它们不是额外的风格结论，而是帮助读者分清：哪些特征来自这件乐器本身的结构，哪些来自演奏场合或录音选择。
 
@@ -76,6 +86,8 @@ HS 分类：膜鸣；鼓膜受击振动，压力通过绳索改变其张力。
 把[[instrument:djembe|金贝鼓]]与本条并看：五语对照：djembe · Djembe · djembé。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
 
 把[[instrument:mbira|姆比拉（拇指琴）]]与本条并看：以手指拨动金属簧片发声的非洲体鸣乐器，布局、调弦和文化用途依传统而异。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
+
+## 听例与核对说明
 
 条目卡片的曲库编号为 chinafolk-002261、chinafolk-005813、chinafolk-002739；这些是用于试听与核对的样本编号，不是对作品归属或完整演奏传统的判断。听时先核对音色与音区，再回到正文的形制说明，避免让一段样本替整件乐器下定义。
 
@@ -116,7 +128,16 @@ The available pitches depend on drum size, heads, tuning and pressure. Relative 
 
 Follow the contour of one short phrase, then notice rhythmic changes on repetition. Distinguish solo passages, ensemble leadership and responses to singing. For a phrase’s meaning, consult the performer or relevant language community rather than inventing a translation by ear. The MIDI examples can illustrate note and rhythm organisation, not translate traditional drum speech.
 
-## Relatives and listening examples
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 说话鼓 |
+| English name | The talking drum |
+| Site category | I12 |
+| In one line | Pressure on tension cords changes drumhead tension, allowing pitch contours and rhythms to imitate aspects of tonal speech |
+
+## Relative entries
 
 The main sections on The talking drum already cover construction, sound production and listening. This short note only puts the related entries and catalogue examples into checkable positions. They are not extra verdicts about style; they help separate features that follow from the instrument's own construction from choices made by performers or recording practice.
 
@@ -125,6 +146,8 @@ Set [[instrument:dunun|The dunun (Mande bass drums)]] beside this entry: One wor
 Set [[instrument:djembe|Djembe]] beside this entry: The djembe, a West African goblet drum, in five languages — djembe, Djembe, djembé. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
 
 Set [[instrument:mbira|The mbira (thumb piano)]] beside this entry: An African lamellophone played by plucking metal tines, with layout, tuning and cultural use varying by tradition. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
+
+## Listening samples and verification
 
 The catalogue IDs on the entry card are sample references for listening and checking, not a judgement about attribution or a complete performance tradition. Check timbre and register first, then return to the construction notes in the text rather than letting one clip define the whole instrument.
 

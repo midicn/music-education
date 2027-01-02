@@ -32,12 +32,13 @@ sources:
   - 「次中音萨克斯为降 B 调移调乐器，记谱比实音高大九度（一个八度 + 大二度）」依通行配器资料
   - 「音域记谱 B♭3–F♯6（实音 A♭2–E5）」依通行配器资料
   - 「大乐队萨克斯声部的标准编制为两支中音 + 两支次中音 + 一支上低音」依通行爵士编制惯例
-  - ⚠️ 库内标题可确认为次中音萨克斯的曲目很少 —— 本条另给**同族其他支**的曲目作音色对照，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内标题可确认为次中音萨克斯的曲目很少 —— 本条另给**同族其他支**的曲目作音色对照，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -54,7 +55,7 @@ source_level: B
 | **所属族** | 西洋 · 木管（萨克斯族 · 次中音支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，次中音萨克斯不在其中 |
 
-> ⚠️ **一个概念上的要点**：**同是降 B 调，萨克斯族里也有两种偏移。**
+> 注意： **一个概念上的要点**：**同是降 B 调，萨克斯族里也有两种偏移。**
 > [[instrument:soprano-saxophone|高音萨克斯]]记谱比实音高大二度，
 > 次中音萨克斯记谱比实音高大九度（= 高音萨克斯的偏移再加一个八度）。
 > 两者的谱面完全一样（都是 B♭3–F♯6），差别只在实际出声低了整整一个八度。
@@ -135,7 +136,7 @@ source_level: B
 ## 音域
 
 ```range
-{"range":"A♭2–E5","written":"B♭3–F♯6","common":"A♭2–C5","caption":"次中音萨克斯的记谱音域与实音音域","caption_en":"The tenor saxophone: notated range above, sounding range below","note":"⚠️ 次中音萨克斯是降 B 调移调乐器 —— 记谱比实音高大九度（一个八度 + 大二度）。谱面写 B♭3–F♯6，实际出声 A♭2–E5。"}
+{"range":"A♭2–E5","written":"B♭3–F♯6","common":"A♭2–C5","caption":"次中音萨克斯的记谱音域与实音音域","caption_en":"The tenor saxophone: notated range above, sounding range below","note":"注意： 次中音萨克斯是降 B 调移调乐器 —— 记谱比实音高大九度（一个八度 + 大二度）。谱面写 B♭3–F♯6，实际出声 A♭2–E5。"}
 ```
 
 - 带高 F♯ 键时，谱面 B♭3–F♯6 对应实音 A♭2–E5；其他配置的上限需另查。
@@ -221,7 +222,6 @@ source_level: B
 
 想回到族内的"高"端，就去看 [[instrument:soprano-saxophone|高音萨克斯]]；
 想把族内四支一次看全，[[instrument:alto-saxophone|中音]] 那一页有完整的音域阶梯图。
-
 :::
 
 ::: en
@@ -239,7 +239,7 @@ plus a major second) — exactly the same as the [[instrument:bass-clarinet|bass
 | **Family** | Western · Woodwinds (saxophone family, tenor branch) |
 | **Bayin** | Not applicable — a Chinese system; the tenor saxophone is outside it |
 
-> ⚠️ **One conceptual point**: **the saxophone family uses two different shifts even among its B♭
+> 注意： **One conceptual point**: **the saxophone family uses two different shifts even among its B♭
 > members.** The [[instrument:soprano-saxophone|soprano]] is written a **major second** above sounding;
 > the tenor is written a major ninth above (the soprano's shift plus an octave). Their **pages are
 > identical (both B♭3–F♯6); the difference is that one sounds a full octave lower**.
@@ -320,7 +320,7 @@ Why is the solo usually a tenor? Three reasons:
 ## Range
 
 ```range
-{"range":"A♭2–E5","written":"B♭3–F♯6","common":"A♭2–C5","caption":"次中音萨克斯的记谱音域与实音音域","caption_en":"The tenor saxophone: notated range above, sounding range below","note":"⚠️ 次中音萨克斯是降 B 调移调乐器 —— 记谱比实音高大九度（一个八度 + 大二度）。谱面写 B♭3–F♯6，实际出声 A♭2–E5。"}
+{"range":"A♭2–E5","written":"B♭3–F♯6","common":"A♭2–C5","caption":"次中音萨克斯的记谱音域与实音音域","caption_en":"The tenor saxophone: notated range above, sounding range below","note":"注意： 次中音萨克斯是降 B 调移调乐器 —— 记谱比实音高大九度（一个八度 + 大二度）。谱面写 B♭3–F♯6，实际出声 A♭2–E5。"}
 ```
 
 - With a high-F♯ key, written B♭3–F♯6 corresponds to sounding A♭2–E5; check other configurations separately.

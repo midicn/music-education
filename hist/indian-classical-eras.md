@@ -26,11 +26,12 @@ sources:
   - The Garland Encyclopedia of World Music, Volume 5：South Asia, Routledge.
   - Walter Kaufmann, The Ragas of North India, Indiana University Press.
   - Bharata Muni, Natyashastra, translated editions (The Art of Theatre).
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

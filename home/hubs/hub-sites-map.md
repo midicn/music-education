@@ -14,11 +14,12 @@ order: 307
 sources:
   - 分站职责依据统一站点注册表与当前发布页面整理（2026-11-02）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -62,7 +63,6 @@ source_level: B
 - 回到[首页](../../)
 
 若想按学习阶段而不是按站点查找，可从[学习路径](../../paths/index/)进入。
-
 :::
 
 ::: en

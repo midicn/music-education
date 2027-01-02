@@ -25,11 +25,12 @@ instances:
 sources:
   - 练耳的四个层次（关系 / 结构 / 功能 / 预听）与常用方法（结合乐器 · 视唱 · 听写 · 分析真实作品），为通行视唱练耳教学表述
   - 练耳不等于绝对音高训练；相对音高能力可通过训练获得，为音乐心理学通行研究结论
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

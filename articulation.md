@@ -24,11 +24,12 @@ instances:
 sources:
   - 演奏法记号（连奏 / 断奏 / 顿音 / 重音 / 保持音）及其在不同乐器上的实现（弓法 / 吐音），为通行记谱与演奏教学表述
   - 演奏法记号的实际处理随时代与乐器变化，为历史演奏法通行研究结论
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

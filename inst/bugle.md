@@ -31,11 +31,12 @@ sources:
   - 「只能用一条管子的泛音列；军号令实际只用主三和弦上的几个音（含八度）」依军乐与乐器通识
   - 「号令的区别主要来自**音的顺序与长短（节奏型）**，而不是音高数量」依信号乐器的通行描述
   - 「18 世纪后期在英军中出现并逐步取代部分鼓笛职能，19 世纪各国军队普遍采用」依军乐史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -45,7 +46,7 @@ source_level: B
 
 于是问题也跟着换了：
 
-> ⚠️ **一件只会几个音的乐器，凭什么能指挥一支军队？**
+> 注意： **一件只会几个音的乐器，凭什么能指挥一支军队？**
 > 因为它传的不是"内容"，而是"类别"。
 >
 > 号令要做的不是表达，而是在各种恶劣条件下都不被听错：
@@ -255,7 +256,6 @@ source_level: B
 摇柄、滚筒、打孔纸卷替人记住并执行音乐。
 它要回答的问题是整批里最尖锐的一个：
 当机器会演奏了，乐器还是不是"乐器"？
-
 :::
 
 ::: en
@@ -265,7 +265,7 @@ barracks.**
 
 And with it the question changes:
 
-> ⚠️ **If an instrument knows only a few notes, how can it command an army?**
+> 注意： **If an instrument knows only a few notes, how can it command an army?**
 > Because what it transmits is **a category, not a content**.
 >
 > A call does not exist to express; it exists to be impossible to mishear under bad conditions: wind, rain,

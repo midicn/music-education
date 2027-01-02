@@ -17,11 +17,12 @@ links:
   - "[[glossary:bit-depth]]"
 sources:
   - 数字余量与峰值表，参 Bob Katz, Mastering Audio 与 Huber & Runstein, Modern Recording Techniques
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

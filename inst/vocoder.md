@@ -31,15 +31,15 @@ sources:
  - **CHER 1998 与 Auto-Tune 的滥用** —— 「**重度应用把人声锁到最近的半音太快，把歌手的音高规训到不自然的机器完美——常被误认为声码器效果，合成的 Auto-Tune 摆音由 Cher 的 1998 年金曲 Believe 推广，此后被 Kanye West · T-Pain · Will.i.am 使用（可以说过度使用）**」—— **对照 TB-303（缺陷成签名）：**「**Auto-Tune 的「过度修正」也是缺陷成签名——但它是「软件缺陷」而非「硬件缺陷」**
  - **Daft Punk** —— 「**Daft Punk 用声码器人格化他们的『唱歌机器人』形象，在音乐上融合人声与合成器——不过法国组合常用 talkbox——经管子说话的物理盒子来创造类声码器效果**」—— **连「机器人形象」本身都可以是 talkbox 演的：眼见耳听都未必为实**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「声码器属**电鸣**系统的效果端（**不独立发声——寄生在音源上**）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 电台里那个声音，气声在，齿音在，辅音清清楚楚，可音高是平的，像有人躲在你嗓子里替你唱。这是声码器最容易被认出来的样子：形状是你的，音高不是。
 
 | 项 | 内容 |
@@ -91,7 +91,7 @@ source_level: B
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="318" fill="#E8C547"> Cher《Believe》（1998）：Auto-Tune 过度修正成签名 —— 软件版「缺陷成签名」（303 花 7 年，Believe 花 1 年）</text>
  <text x="20" y="338" font-size="10" fill="#A9A49B"> Daft Punk 的「唱歌机器人」常用 talkbox 演的 —— 眼见耳听都未必为实</text>
- <text x="20" y="358" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="358" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -131,10 +131,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:theremin]]、[[instrument:hammond-organ]]、[[instrument:midi-controller]]、[[concept:timbre]]、[[concept:pitch]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 声码器 |
+| 英文名 | The vocoder |
+| 站内分类 | I11 |
+| 一句话 | 从战时密码到机器人的歌喉 —— 一个发明在两个世界里的两种命运 |
 :::
 
 ::: en
-
 The voice on the radio has breath in it, teeth in it, clean consonants — and a flat pitch, as if someone were singing from inside your throat. That is the vocoder's signature: your shape, someone else's pitch.
 
 | Item | Content |
@@ -186,7 +194,7 @@ The voice on the radio has breath in it, teeth in it, clean consonants — and a
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="318" fill="#E8C547"> Cher《Believe》（1998）：Auto-Tune 过度修正成签名 —— 软件版「缺陷成签名」（303 花 7 年，Believe 花 1 年）</text>
  <text x="20" y="338" font-size="10" fill="#A9A49B"> Daft Punk 的「唱歌机器人」常用 talkbox 演的 —— 眼见耳听都未必为实</text>
- <text x="20" y="358" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="358" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -226,4 +234,13 @@ The three are distinct. The vocoder moves a spectrum: two inputs, one new sound.
 ## Related entries
 
 See also: [[instrument:theremin]], [[instrument:hammond-organ]], [[instrument:midi-controller]], [[concept:timbre]], [[concept:pitch]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 声码器 |
+| English name | The vocoder |
+| Site category | I11 |
+| In one line | From wartime cipher to the robot's singing voice — one invention, two destinies |
 :::

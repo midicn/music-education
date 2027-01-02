@@ -33,11 +33,12 @@ sources:
   - 「音域记谱 F♯2–C6（实音 B1–F5）」依通行配器资料
   - 「右手在喇叭口内靠手塞改变音色与音准，历史上曾用于改变音高」依乐器史与演奏通识
   - https://www.acs.psu.edu/drussell/Demos.html · 「管越长泛音列越密，音准容错越小 —— 这是圆号音准难的根本原因」依管乐器声学
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -130,7 +131,7 @@ source_level: B
 ## 音域
 
 ```range
-{"range":"B1–F5","written":"F♯2–C6","common":"B1–C4","caption":"圆号的记谱音域与实音音域","caption_en":"The horn: notated range above, sounding range below","note":"⚠️ F 调圆号是移调乐器 —— 记谱比实音高纯五度。谱面写 F♯2–C6，实际出声 B1–F5。实音音域约三个半八度，是铜管组里最宽的之一。"}
+{"range":"B1–F5","written":"F♯2–C6","common":"B1–C4","caption":"圆号的记谱音域与实音音域","caption_en":"The horn: notated range above, sounding range below","note":"注意： F 调圆号是移调乐器 —— 记谱比实音高纯五度。谱面写 F♯2–C6，实际出声 B1–F5。实音音域约三个半八度，是铜管组里最宽的之一。"}
 ```
 
 - 本页以实音 B1–F5 作宽范围示意，两端并非所有演奏者的舒适区。
@@ -217,7 +218,6 @@ source_level: B
 
 再往下就是铜管组的低音基础：[[instrument:tuba|大号]]，
 以及它之前的几件历史乐器（[[instrument:ophicleide|奥菲克莱德号]] · [[instrument:serpent|蛇形号]]）。
-
 :::
 
 ::: en
@@ -310,7 +310,7 @@ Using the B♭ side of a double horn for some high notes can reduce the risk of 
 ## Range
 
 ```range
-{"range":"B1–F5","written":"F♯2–C6","common":"B1–C4","caption":"圆号的记谱音域与实音音域","caption_en":"The horn: notated range above, sounding range below","note":"⚠️ F 调圆号是移调乐器 —— 记谱比实音高纯五度。谱面写 F♯2–C6，实际出声 B1–F5。实音音域约三个半八度，是铜管组里最宽的之一。"}
+{"range":"B1–F5","written":"F♯2–C6","common":"B1–C4","caption":"圆号的记谱音域与实音音域","caption_en":"The horn: notated range above, sounding range below","note":"注意： F 调圆号是移调乐器 —— 记谱比实音高纯五度。谱面写 F♯2–C6，实际出声 B1–F5。实音音域约三个半八度，是铜管组里最宽的之一。"}
 ```
 
 - This page shows sounding B1–F5 as a broad compass; its extremes are not equally comfortable for every player.

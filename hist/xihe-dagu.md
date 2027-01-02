@@ -20,11 +20,12 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 曲种与板式条目核对，未引用
   - 《中国曲艺音乐集成》编辑委员会编，中国曲艺音乐集成（中国 ISBN 中心）— 唱腔与伴奏核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,13 +53,9 @@ source_level: B
 
 常见误解是从名字猜想西河在山西或陕西。西河指天津人眼中的子牙河一带，艺人多出自河北河间；它与京韵大鼓同属鼓词系统，但板式、语音与主奏都不同，也不是只唱武段子。西河大鼓的书目以长篇为主，短段只是垫场；听时注意三弦与四胡的分工，一个弹骨架，一个拉长音。西河大鼓的书目以袍带与公案为主，人物多、线索杂，听长篇要先记住几个主角。
 
-## 延伸核对
+### 关联条目
 
-《西河大鼓》音色参照可对照[[instrument:sanxian]]、[[instrument:sihu]]。条目附带的 3 条曲库参照（chinafolk-002718、chinafolk-003188、chinafolk-002972）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[instrument:sanxian]]、[[instrument:sihu]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[instrument:sanxian]]、[[instrument:sihu]]
 :::
 
 ::: en
@@ -85,13 +82,4 @@ Begin with Hebei Wang Erjie sifu, a long wife-waiting piece that shows slow-boar
 ## Common misunderstandings
 
 The name leads people to place xihe in Shanxi or Shaanxi. Xihe refers to the Ziya River as Tianjin people saw it, and the artists came largely from Hejian in Hebei; it shares the drum-song family with jingyun dagu but differs in boards, speech and lead instrument, and is not only martial tales.
-
-## Verification notes
-
-For Xihe Dagu, timbre references include [[instrument:sanxian]], [[instrument:sihu]]. The 3 catalogue references (chinafolk-002718, chinafolk-003188, chinafolk-002972) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[instrument:sanxian]], [[instrument:sihu]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

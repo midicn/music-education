@@ -22,15 +22,15 @@ instances:
 sources:
   - 凹面定音、音区浅沟与 1992 年国家乐器，参通行制琴与官方资料；早期发展并录多位制作者，不归功于单一人
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 钢鼓是少数能指出年代的乐器：20 世纪 30–40 年代，特立尼达和多巴哥的乐手把废油桶敲凹、分出音区、调成半音阶。
 
 ## 主线：油桶凹面成为音板
@@ -103,7 +103,6 @@ source_level: B
 :::
 
 ::: en
-
 The steel drum is one of the few instruments whose invention can be dated: in the 1930s–40s, musicians in Trinidad and Tobago hammered discarded oil drums into concave surfaces, marked out note zones and tuned them chromatically.
 
 ## The main line: the concave face becomes the soundboard

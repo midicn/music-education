@@ -35,18 +35,19 @@ sources:
   - 「箫在汉代称『竖篴』，初为四孔，西汉增至五孔，西晋乐工列和与荀勖改为六孔；形制至清代完全定型」依通行资料
   - 「闽南与中国台湾的南音洞箫（尺八）是 14 世纪传入日本、演化为日本尺八的原型」依通行资料
   - 「箫属于八音中的**竹**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 箫与[[instrument:dizi|笛子]]的关系，是这一批里最干净的一组对照：
 **同一根竹管、同一种边棱音、同样是六个孔** —— 只差三件事。
 
-> ⚠️ **三件事里，只有一件是可以当场拿掉的。**
+> 注意： **三件事里，只有一件是可以当场拿掉的。**
 > | 差别 | 笛子 | **箫** | 能当场改吗 |
 > |---|---|---|---|
 > | 吹法 | **横吹** | 竖吹（端吹） | 不能 |
@@ -218,7 +219,7 @@ source_level: B
 | 远古 | 与骨哨 · 骨笛同源；目前已知最早的箫为**鸟骨制，约公元前 6000 年** |
 | 秦汉 | 单管竖吹者称「**竖篴**」（篴即笛）；相传源自四川 · 甘肃一带的**羌笛**（羌族乐器），公元前 1 世纪传入黄河流域 |
 | 西汉—西晋 | 竖篴初为**四孔** → 西汉增至**五孔** → 西晋乐工列和与荀勖改为**六孔**，奠定现代形制基础 |
-| **秦汉至唐** | ⚠️ **这一时期「箫」指的是编管的排箫**；单管竖吹的这件乐器当时叫「篴」 |
+| **秦汉至唐** | 注意： **这一时期「箫」指的是编管的排箫**；单管竖吹的这件乐器当时叫「篴」 |
 | 唐代 | 横笛流行之后，**竖吹者才开始专称「箫」** —— 《尚书》里的"箫韶"指的其实是排箫 |
 | 宋元—明清 | 宋代称"箫管"；**明代正式定名"箫"**；清代《律吕正义后编》记其长约一尺八寸，**形制完全定型** |
 | 明清—近代 | 出现**紫竹洞箫 · 九节箫 · 黑漆九节箫**等品种；用于独奏 · 琴箫合奏 · 丝竹 · 戏曲伴奏 |
@@ -268,14 +269,13 @@ source_level: B
 它同样是竹木管身，但发声体是双簧，而且它把"社会出身"这条线推到了另一端：
 从宫廷雅乐走向民间婚丧 ——
 一件乐器能有多"响"，往往和它被用在什么场合直接相关。
-
 :::
 
 ::: en
 The xiao's relationship with the [[instrument:dizi|dizi]] is the cleanest comparison in this batch: **one bamboo
 tube, one edge-tone principle, six holes each** — and only three differences.
 
-> ⚠️ **Of the three, only one can be removed on the spot.**
+> 注意： **Of the three, only one can be removed on the spot.**
 > | Difference | Dizi | **Xiao** | Changeable live? |
 > |---|---|---|---|
 > | Way of blowing | **transverse** | **end-blown** | no |
@@ -450,7 +450,7 @@ membrane there?**
 | prehistory | shares its ancestry with bone whistles and bone flutes; the earliest known xiao is **of bird bone, c. 6000 BCE** |
 | Qin–Han | the single end-blown tube is called **shudi (篴, "di")**; traditionally traced to the **Qiang flute** of what is now Sichuan and Gansu, reaching the Yellow River valley in the 1st century BCE |
 | Western Han–Western Jin | four holes at first → **five** in the Western Han → **six** set by the Jin musicians Lie He and Xun Xu, which fixed the modern layout |
-| **Qin–Tang** | ⚠️ **in this period "xiao" means the panpipe** (a multi-tube instrument); the single end-blown tube is called **di** |
+| **Qin–Tang** | 注意： **in this period "xiao" means the panpipe** (a multi-tube instrument); the single end-blown tube is called **di** |
 | Tang | after the transverse flute becomes popular, **the end-blown instrument takes over the name "xiao"** — the "xiao" of the **Book of Documents** was in fact a panpipe |
 | Song–Ming–Qing | called **xiaoguan** in the Song; **formally named "xiao" in the Ming**; by the Qing its dimensions are fixed |
 | Ming–modern | varieties appear — purple-bamboo dongxiao, nine-node xiao, black-lacquered nine-node xiao — for solo, qin duet, sizhu and opera |

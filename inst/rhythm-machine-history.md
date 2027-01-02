@@ -33,11 +33,12 @@ sources:
  - **发明人互评（两大宗师的耳朵）** —— **J.J. Cale 对 Rhythm Ace**：「**An old Japanese drum box that went bomp-chink, bomp-chink.（一台老日本鼓盒，砰-叮、砰-叮）**」； **Roger Linn 对 TR-808**：「**It sounded like crickets.（听起来像蟋蟀）**」—— **对照 808 条（LinnDrum 立场「录来的真实」）**：**发明人互评都是「贬」——但两个「贬」都被舞池翻案**
  - **一句话总结** —— 「**Human creativity often thrives on technological flaws.**（人的创造力常在技术缺陷上繁荣）」——**六步长路的总纲**：**Rhythmicon 的「失败」· Sideman 的「土气」· Rhythm King 的「限制」· 808 的「假」——每一步的缺陷都是下一步的燃料**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「节奏机属**电鸣**（Electrophone · 预置/可编程节奏发生器）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -209,7 +210,7 @@ J.J. Cale 对 Rhythm Ace：「An old Japanese drum box that went bomp-chink, bom
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="322" fill="#E8C547"> 可编程的黎明：Eko 矩阵（1972）· PAiA（1975）· CR-78（1978 微处理器）—— 「俗气盒子→创作工具」的翻身</text>
  <text x="20" y="342" font-size="10" fill="#A9A49B"> Sly Stone「Family Affair」（1971）—— 第一首带鼓机音轨的冠军单曲；发明人互评：「砰-叮」vs「蟋蟀」都被舞池翻案</text>
- <text x="20" y="362" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="362" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -401,7 +402,7 @@ every 「off-label」 use pushed it toward a higher proper one.
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="322" fill="#E8C547"> 可编程的黎明：Eko 矩阵（1972）· PAiA（1975）· CR-78（1978 微处理器）—— 「俗气盒子→创作工具」的翻身</text>
  <text x="20" y="342" font-size="10" fill="#A9A49B"> Sly Stone「Family Affair」（1971）—— 第一首带鼓机音轨的冠军单曲；发明人互评：「砰-叮」vs「蟋蟀」都被舞池翻案</text>
- <text x="20" y="362" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="362" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```

@@ -26,11 +26,12 @@ sources:
   - "https://hybrid-pedagogy.github.io/openmusictheory/triads.html"
   - 八声音阶 = 全音与半音交替排列、每八度八个音，属乐理通则
   - 该音阶由两条减七和弦叠合而成、常见于俄罗斯乐派与爵士，为通行理论表述
-updated: 2026-12-16
+updated: 2027-01-02
 reviewed_on: 2026-12-16
 next_review: 2027-06-14
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

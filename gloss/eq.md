@@ -18,11 +18,12 @@ links:
 sources:
   - "https://www.izotope.com/community/blog/7-tips-for-using-subtractive-eq-when-mixing-audio"
   - EQ 的类型与参数，参通行录音教材（如 Huber & Runstein, Modern Recording Techniques）与 The New Grove Dictionary of Music and Musicians, "Equalization"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

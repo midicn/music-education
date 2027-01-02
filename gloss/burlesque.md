@@ -16,11 +16,12 @@ links:
   - "[[glossary:operetta]]"
 sources:
   - 滑稽歌舞秀的戏仿传统、英国巡演与美国脱衣舞转向，参 The New Grove Dictionary of Music and Musicians, "Burlesque"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

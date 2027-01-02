@@ -25,11 +25,12 @@ sources:
   - **"方言"：形制与指法的地域分化**：「**共鸣箱形态随地域分化**：**西部梨形长颈款**音域宽广，多为 **14—17 个音品**，适配复杂独奏；**中南部铲形短颈款**音品较少，多为 **7—9 品**，简约轻便，更贴合游牧生活」；「演奏风格更具地域个性：**东部多用食指与拇指弹拨，节奏明快利落；西部以全指演奏，持续音与旋律交织，层次浑厚**」依展陈资料
   - **奎依（器乐曲）与题材**：「**七千余首『奎依』独奏曲目，分为自然景致与英雄史诗两类**，是民族记忆的声音载体」；「流传在民间的冬不拉乐曲达 200 多首，其中**以马为题材的乐曲最多**。其次为描写**狩猎生活 · 歌颂美丽山河**和反映**青年男女爱情生活**的乐曲」；代表曲目有《**黄河**》《**白天鹅**》《**千里马**》《**黄骠马**》等依展陈资料与出版资料
   - 「冬不拉属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -81,7 +82,7 @@ source_level: B
   </g>
   <text x="20" y="336" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">演奏时把琴斜置于怀中；基本手法是「弹」与「挑」——弹用于重拍，挑用于轻拍。</text>
   <text x="20" y="358" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">定弦常用 d · g 与 c · g 两种，各有一个名字：「索勒勃绕」与「奥恩勃绕」。</text>
-  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：按瓢形款绘制，铲形 / 三角 / 椭圆的形制见另图。</text>
+  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：按瓢形款绘制，铲形 / 三角 / 椭圆的形制见另图。</text>
 </svg>
 ```
 
@@ -125,7 +126,7 @@ source_level: B
     <text x="524" y="288" text-anchor="middle">椭圆形 → 「江布尔冬不拉」</text>
     <text x="524" y="306" text-anchor="middle">（以民间阿肯江布尔命名）</text>
   </g>
-  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 三种形制按文字描述绘制，不按实物比例；东 / 西部的指法之别见正文。</text>
+  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 三种形制按文字描述绘制，不按实物比例；东 / 西部的指法之别见正文。</text>
   <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">三栏都是"冬不拉"—— 但它们的形状 · 品位与指法，说的是不同的地方。</text>
 </svg>
 ```
@@ -153,6 +154,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:pitch]]、[[instrument:dutar]]、[[instrument:tanbur]]、[[instrument:rewapu]]、[[instrument:erhu]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 冬不拉 |
+| 英文名 | Dombra |
+| 站内分类 | I8 |
+| 一句话 | 两弦上的草原 —— 以及一件乐器也有"方言" |
 :::
 
 ::: en
@@ -204,7 +214,7 @@ The strings divide too: the outer carries the melody and the inner supports with
   </g>
   <text x="20" y="336" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Held across the chest; the strokes are "pluck" and "flick" — pluck on strong beats, flick on weak.</text>
   <text x="20" y="358" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Common tunings d · g and c · g each have a name of their own: "sol-burau" and "on-burau."</text>
-  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ A ladle-shaped model; the spade, triangular and oval forms appear in the next figure.</text>
+  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： A ladle-shaped model; the spade, triangular and oval forms appear in the next figure.</text>
 </svg>
 ```
 
@@ -248,7 +258,7 @@ Two forms are named after people: the triangular Abai dombra, after the poet Aba
     <text x="524" y="288" text-anchor="middle">Oval → "Zhambyl dombra"</text>
     <text x="524" y="306" text-anchor="middle">(after the akyn Zhambyl)</text>
   </g>
-  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Shapes drawn after the text, not to scale; east/west fingering differences are described in the prose.</text>
+  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Shapes drawn after the text, not to scale; east/west fingering differences are described in the prose.</text>
   <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">All three are "dombras" — but their shapes, frets and fingerings speak of different places.</text>
 </svg>
 ```
@@ -276,4 +286,13 @@ The instrument was altered in the twentieth century: more frets, steel strings, 
 ## Related entries
 
 See also: [[concept:pitch]], [[instrument:dutar]], [[instrument:tanbur]], [[instrument:rewapu]], [[instrument:erhu]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 冬不拉 |
+| English name | Dombra |
+| Site category | I8 |
+| In one line | The steppe on two strings — and how one instrument speaks in dialects |
 :::

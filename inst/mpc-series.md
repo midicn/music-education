@@ -34,15 +34,15 @@ sources:
  - **J Dilla：把 MPC 弹成乐器的极致** —— 「**在最受尊敬的 beatmaker 之中，J Dilla 也在早期 MPC60 上大量工作，后转 MPC3000**」—— **J Dilla 的「off-grid」演奏（故意不量化）把 MPC swing 的「机器人性化」推到了反面——他不修节拍，他让节拍呼吸**（对照 909 的 shuffle 旋钮：**Dilla 用手指做出了旋钮做不出的摇摆**）
  - **从 Renaissance 到 standalone（2010s）** —— 「电脑时代的 DAW 崛起后，standalone 硬件逐渐被软件与控制器掩盖——五年间隔后，**MPC Renaissance（2012）标记了重大转向：复古垫硬件 + 专用 MPC 软件**」；「**MPC Live 与 MPC X（2017）引入了产品线的新时代——standalone 设备把经典机器的 hands-on 手感与现代触屏控制合并——免去电脑**」依专题类资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「MPC 属**电鸣**（Electrophone · 12/16-bit 采样回放 + MIDI 音序 + 力度垫）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 十六个垫子，用巴掌打
 
 1988 年，Akai 请来 Roger Linn 设计一台新机器。他把十六个橡胶垫排成四乘四，每个垫子感应力度。鼓不用敲，用巴掌打。
@@ -69,7 +69,7 @@ Linn 是 LinnDrum 的创造者，硬件交给 David Cockerell——EMS 的联合
 
 用的人名单就是 hip-hop 制作的名人堂：DJ Premier、Pete Rock、Marley Marl 用 MPC60，Kanye West、MF DOOM 用 2000XL，Dr. Dre 用 3000。J Dilla 先在 60 上大量工作，后来转到 3000，故意不量化，让节拍呼吸——那是旋钮做不出的摇摆，只能用手做出来。
 
-### HS 分类
+## HS 分类
 
 | 项 | 内容 |
 |---|---|
@@ -118,7 +118,7 @@ Linn 是 LinnDrum 的创造者，硬件交给 David Cockerell——EMS 的联合
  <text x="20" y="336" font-size="10" fill="#A9A49B"> 用户谱系：DJ Premier · Pete Rock · J Dilla · Kanye · MF DOOM · Dr. Dre —— hip-hop 制作的名人堂本身</text>
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
- <text x="20" y="358" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="358" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -131,8 +131,21 @@ Linn 是 LinnDrum 的创造者，硬件交给 David Cockerell——EMS 的联合
 {"type":"instrument","gm":"Melodic Tom","synth":"perc","phrase":["C2","D2","E2","G2","C2","E2","G2","C3"],"label":"打击短句（GM旋律通通鼓近似）","label_en":"Percussive phrase — GM Melodic Tom approximation","hint":"这段短句用同一种打击音色按不同音高排列，可先分辨起音与间隔。下方鼓组MIDI提供真实的力度变化；本段不复刻MPC硬件的位深、滤波或摇摆设置。","hint_en":"One percussive sound is arranged at different pitches to compare attacks and spacing. The drum MIDI below supplies varying velocities; this phrase does not recreate MPC bit depth, filtering or swing settings."}
 ```
 
-::: en
+## 条目速览
 
+| 项目 | 内容 |
+|---|---|
+| 中文名 | MPC 系列 |
+| 英文名 | The MPC series |
+| 站内分类 | I11 |
+| 一句话 | 结合采样回放、力度垫与音序器，用手指编排节拍 |
+
+## 相关条目
+
+进一步对照：[[concept:rhythm|节奏]]。
+:::
+
+::: en
 ## Sixteen pads, played with the palm
 
 In 1988 Akai hired Roger Linn to design a new machine. He laid out sixteen rubber pads in a four-by-four grid, each velocity-sensitive. Drums were no longer struck; they were slapped.
@@ -157,7 +170,7 @@ The 1994 MPC3000 was Linn's last design, 16-bit, 44.1kHz stereo, 32 voices. Then
 
 The user list is a hip-hop hall of fame: DJ Premier, Pete Rock and Marley Marl on the 60, Kanye West and MF DOOM on the 2000XL, Dr. Dre on the 3000. J Dilla worked on the 60 before moving to the 3000 and deliberately refused to quantise, letting the beat breathe. No knob makes that sway; only hands do.
 
-### HS class
+## HS class
 
 | Item | Content |
 |---|---|
@@ -206,7 +219,7 @@ The user list is a hip-hop hall of fame: DJ Premier, Pete Rock and Marley Marl o
  <text x="20" y="336" font-size="10" fill="#A9A49B"> 用户谱系：DJ Premier · Pete Rock · J Dilla · Kanye · MF DOOM · Dr. Dre —— hip-hop 制作的名人堂本身</text>
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
- <text x="20" y="358" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="358" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -218,4 +231,17 @@ The user list is a hip-hop hall of fame: DJ Premier, Pete Rock and Marley Marl o
 ```audiolab
 {"type":"instrument","gm":"Melodic Tom","synth":"perc","phrase":["C2","D2","E2","G2","C2","E2","G2","C3"],"label":"打击短句（GM旋律通通鼓近似）","label_en":"Percussive phrase — GM Melodic Tom approximation","hint":"这段短句用同一种打击音色按不同音高排列，可先分辨起音与间隔。下方鼓组MIDI提供真实的力度变化；本段不复刻MPC硬件的位深、滤波或摇摆设置。","hint_en":"One percussive sound is arranged at different pitches to compare attacks and spacing. The drum MIDI below supplies varying velocities; this phrase does not recreate MPC bit depth, filtering or swing settings."}
 ```
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | MPC 系列 |
+| English name | The MPC series |
+| Site category | I11 |
+| In one line | Sample playback, velocity-sensitive pads and sequencing for finger-played beat production |
+
+## Related entries
+
+进一步对照：[[concept:rhythm|节奏]]。
 :::

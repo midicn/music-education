@@ -25,11 +25,12 @@ alias:
 order: 690
 sources:
   - "midicn 音频导读第一季（2027-01-01），文字稿为原创，背景音乐来自 Studio batch-01 开放曲目。"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh
@@ -100,6 +101,7 @@ source_level: "B"
 ### 可以转载或引用这些音频吗？
 
 原创文字稿依 CC BY 4.0，可注明来源后引用；音频中的背景音乐受各自模型许可约束，整段音频的再分发请先核对每集署名与 Studio 开放包许可。开发或教学用途可直接使用只读 API 获取元数据，但 API 不授予音频再分发权。
+:::
 
 ::: en
 The main-site index and aggregation entry for twenty audio-guide episodes. Each episode's full script, audio and transcript now lives on its topic subdomain; midicn.com keeps only this catalogue, the podcast RSS feed and the read-only API. Episodes are three to five minutes each and explain one music-production, theory or AI-music question at a time.
@@ -160,3 +162,4 @@ Season one focuses on twenty Mandarin episodes; English pages offer takeaways an
 ### Can I repost the audio?
 
 Original scripts are CC BY 4.0 with attribution. Background music follows each model licence, and redistributing the full mixed audio depends on the per-episode attribution and Studio bundle terms. The API grants metadata access, not audio redistribution.
+:::

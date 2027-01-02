@@ -15,11 +15,12 @@ links:
   - "[[glossary:opus]]"
 sources:
   - 李斯特 S. 号与拉贝 R. 号的关系，参 The New Grove Dictionary of Music and Musicians, "Liszt, Franz"；目录本体参 Humphrey Searle, The Music of Liszt（1966）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

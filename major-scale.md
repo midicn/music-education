@@ -25,11 +25,12 @@ instances:
 sources:
   - 大调音阶的音程结构（全全半全全全半）与调号推导规则，属乐理通则
   - 大调音阶共 15 个调号写法（含等音调）为通行表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

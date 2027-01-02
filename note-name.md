@@ -24,11 +24,12 @@ instances:
 sources:
   - 字母音名、唱名体系、中国十二律名的名称与排列，属通行乐理与律学常识
   - 唱名法（首调 / 固定调）的区分依通行教学体系表述。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

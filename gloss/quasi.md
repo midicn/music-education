@@ -17,11 +17,12 @@ links:
   - "[[glossary:tempo]]"
 sources:
   - quasi 作为体裁/性格修饰语的用法，参 The New Grove Dictionary of Music and Musicians, "Quasi"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

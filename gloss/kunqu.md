@@ -16,11 +16,12 @@ links:
   - "[[glossary:gongchepu]]"
 sources:
   - 昆曲的声腔源流、水磨调、曲牌体与笛子主奏，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

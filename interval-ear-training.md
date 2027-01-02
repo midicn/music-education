@@ -24,11 +24,12 @@ instances:
 sources:
   - 听辨训练的顺序（单音→音程→和弦→调性）与锚点曲法，属通行视唱练耳教学体系
   - 音数比较法与本条给出的练习设计为原创整理
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

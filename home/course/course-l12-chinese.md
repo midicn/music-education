@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 前面十一课用的都是西方体系（大小调、功能性和声）。这一课回到中国音乐的 own 体系——**宫商角徵羽、工尺谱、五声性旋律**。中国音乐不是"西方音乐的另一种"，它有自己的逻辑。
 
 ## 这节课你将学到
@@ -77,16 +77,14 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [学校音乐作业](../../scene-school-project/)
 - [想了解音乐史，从哪开始](../../start/goal-history/)
 - [想研究音乐，从哪入手](../../start/goal-research/)
-
-
+:::
 
 ::: en
-
 The previous eleven lessons used the Western system (major/minor, functional harmony). This lesson returns to Chinese music's own system — **gong shang jue zhi yu, gongche notation, pentatonic melody**. Chinese music is not "another kind of Western music"; it has its own logic.
 
 ## What you will learn in this lesson
@@ -145,5 +143,4 @@ The concepts in “Lesson 12 · Chinese Musical Elements” recur in the scenari
 - [A School Music Project](../../scene-school-project/)
 - [Want to Explore Music History?](../../start/goal-history/)
 - [Want to Study Music Seriously?](../../start/goal-research/)
-
-
+:::

@@ -29,15 +29,15 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「钟琴属**体鸣**的有音高乐器」依 Hornbostel–Sachs 分类
   - 「常见音域 G5–C8（两至三组，另有一种音域更低的音乐会钟琴）」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「钢条极薄且硬，因此高次泛音丰富、音量穿透力强，是打击乐里最亮的一件」依乐器声学
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 一层薄钢
 
 钟琴的全部结构就是一片片钢条：薄、硬，架在支架上，下面没有长长的共鸣管。马林巴靠管子把声音养厚，钟琴不给声音留这条路。能量全被推到高频，于是它成了打击乐里最亮、最通透的一件。
@@ -114,6 +114,18 @@ G5 到 C8，比[[instrument:xylophone|木琴]]还高。常用区 G5 到 G7，管
 {"type":"instrument","gm":"Glockenspiel","synth":"metal","phrase":["C6","E6","G6","C7","E7","G7"],"label":"钟琴的常用区：C6 到 G7","label_en":"The glockenspiel's working register — C6 up to G7","hint":"注意音色的通透与「冷」 —— 所有能量都在高频，所以它极亮也极穿透","hint_en":"Hear the transparent, cool brightness — all the energy is high, so it cuts through anything."}
 ```
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 钟琴 |
+| 英文名 | Glockenspiel |
+| 站内分类 | I4 |
+| 一句话 | 钢条琴，体鸣乐器里最亮最通透的一件 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -194,4 +206,16 @@ Mozart's Magic Flute calls for a keyboard glockenspiel, not the framed instrumen
 {"type":"instrument","gm":"Glockenspiel","synth":"metal","phrase":["C6","E6","G6","C7","E7","G7"],"label":"钟琴的常用区：C6 到 G7","label_en":"The glockenspiel's working register — C6 up to G7","hint":"注意音色的通透与「冷」—— 所有能量都在高频，所以它极亮也极穿透","hint_en":"Hear the transparent, cool brightness — all the energy is high, so it cuts through anything."}
 ```
 
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 钟琴 |
+| English name | Glockenspiel |
+| Site category | I4 |
+| In one line | Steel bars — the brightest, most transparent idiophone |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

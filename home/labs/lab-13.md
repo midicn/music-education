@@ -4,8 +4,8 @@ site: home
 cat: LAB
 title: 拆歌实验室：电影悬疑配乐
 title_en: Song Lab: Suspense Film Scoring
-summary: 拆歌：动机、音色与紧张度曲线｜站点：hist/theo/inst/prod/ai
-summary_en: Core question: 动机、音色与紧张度曲线; sites: hist/theo/inst/prod/ai
+summary: 拆歌：动机、音色与紧张度曲线
+summary_en: Core question: Motive, timbre and a tension curve
 level: page
 tags: [拆歌, 实验室, 听辨]
 tags_en: [song lab, analysis, listening]
@@ -14,85 +14,46 @@ order: 613
 sources:
   - 依据全站内容提升总规划（出版级定稿）附录 D 与各站已发布条目整理（2026-12-31）。
   - 关联条目的标题、摘要与链接可在对应站点页面核对。
-updated: 2026-12-31
+updated: 2027-01-02
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
+content_type: lab
+source_level: B
 ---
 
 ::: zh
-## 为什么拆这个作品或主题
+## 听点
 
-拆歌实验室不是写作品简介，而是带着一个可以回答的问题去听：电影悬疑配乐的核心问题是「动机、音色与紧张度曲线」。把这个问题写在纸上，每次听只验证一小段，最后用结构图、听点笔记和一次制作复做来回答它。串联站点为 hist/theo/inst/prod/ai。
+低音持续音怎样托住画面；高频泛音或颤音从哪里开始加压；音乐是在剧情揭示前还是之后给答案。
 
-## 先听什么：三个听点
+## 拆解任务
 
-第一遍只听整体轮廓：从哪里开始、在哪里发生变化、结尾如何收束。第二遍盯住核心材料，例如主导动机、固定节奏型或反复出现的和声进行，记下它出现的位置与变化。第三遍听音色与空间：哪些乐器进入、哪些退出，力度和密度怎样推动段落。每遍只做一件事，避免一边听一边查资料。
+为一段 30 秒无声画面写两层声音：一层持续低音，一层高频点状音，标出唯一一次上升的时间点。
 
-## 结构与编配拆解
+## 参考资料
 
-把作品或主题画成时间轴，标出段落边界、核心材料再现和配器变化；在时间轴下面写两行解释：这段为什么需要变化，变化由旋律、和声、节奏还是音色承担。若使用乐谱或可靠资料核对，要把听辨推测与谱面事实分开标注，避免把印象当成结论。
+### 返回索引
 
-## 制作复做与自测
-
-选择一个最小可完成单元——例如 8 小节、30 秒片段或一个循环——复做它的节奏、低音与织体，不必复刻全部细节。完成后回答：复做版本与参考版本最明显的两处差异是什么？如果只能改一个参数，你会改什么？这说明该作品的核心手法是什么？
-
-## 可核查资料与延伸阅读
-
-- [音色选择](https://ai.midicn.com/instrumental-timbres-ai/) — 采样、合成与生成音色各有所长，选错是角色错位而非音质问题。
-- [铜管组合](https://prod.midicn.com/brass-choir/) — 铜管写作的核心是气息、泛音列与齐奏的整齐度。
-- [加厚与加倍](https://prod.midicn.com/doubling-and-thickening/) — 加倍让线条变厚，也可能让音色变糊，关键在音区与数量。
-- [音色的戏剧性](https://prod.midicn.com/dramatic-timbre/) — 同一主题换一件乐器，人物与处境就变了。
-- [音色](https://theo.midicn.com/timbre/) — 同一个音高，音色由分音的强弱分布与起音的形状决定
-- [环境音乐](https://hist.midicn.com/ambient/) — 把音色、空间与时间放到前景的音乐，可以分心听，也可以一直听下去
-- [第 6 课 · 风格、配器与参考](https://ai.midicn.com/course-l06-reference-division/) — 用参考曲替代风格标签，文字定骨架、参考音频给质感。
-- [描述配器](https://ai.midicn.com/describing-instrumentation/) — 说清谁在演奏、怎么演奏、占多大比重，比说丰富有用得多。
-
-## 实验室交付单
-
-- 一张标有段落与时间点的结构图（或文字时间轴）。
-- 三条听点笔记，每条包含“听到了什么”与“证据在哪一段”。
-- 一份最小复做记录：版本、参数、听感差异与下一步修改。
-- 一段 150 字结论，直接回答核心问题，不写成泛泛的作品赞美。
-
-站内对照：[知识地图](../../hubs/hub-sites-map/)、[学习路径](../../paths/index/)、[课程总目录](../../course/course-index/)。
-
+[拆歌实验室索引](../index/)
 :::
 
 ::: en
-## Why this lab exists
 
-This lab asks one answerable question about Suspense Film Scoring: 动机、音色与紧张度曲线. Listen in short focused passes, then answer with a structure map, listening notes and a small production rebuild. Sites: hist/theo/inst/prod/ai.
+## Listening cues
 
-## Three listening passes
+How a bass drone anchors the image; where high harmonics or tremolo begin to add pressure; whether music answers before or after the reveal.
 
-1. Outline: where it begins, where it changes and how it closes.
-2. Core material: track the main motive, rhythm pattern or harmonic loop and note each change.
-3. Timbre and space: which instruments enter or leave, and how density and dynamics shape the sections.
+## Task
 
-## Structure and arrangement
-
-Draw a timeline with section boundaries, returns of the core material and orchestration changes. Separate what you heard from what a score or source confirms.
-
-## Rebuild and self-check
-
-Recreate a small unit (eight bars, 30 seconds or one loop) and compare it with the reference. Name the two clearest differences and what single parameter you would change next.
+For a 30-second silent clip, make two layers — a bass drone and high pointillistic tones — and mark the single moment of rise.
 
 ## Resources
 
-- [Choosing Instrumental Timbres](https://ai.midicn.com/instrumental-timbres-ai/) — Sampled, synthesized and generated timbres each have a job; the wrong choice is a casting error, not a quali…
-- [The Brass Choir](https://prod.midicn.com/brass-choir/) — Brass writing turns on breath, the harmonic series and the precision of unison.
-- [Doubling and Thickening](https://prod.midicn.com/doubling-and-thickening/) — Doubling thickens a line and can also blur it; register and numbers decide which.
-- [Timbre as Drama](https://prod.midicn.com/dramatic-timbre/) — Change the instrument under a theme and the character, the situation, changes with it.
-- [Timbre](https://theo.midicn.com/timbre/) — At the same pitch, timbre comes from how strong each partial is and how the attack is shaped
-- [Ambient](https://hist.midicn.com/ambient/) — Music that puts timbre, space and time in front, meant to be heard closely or ignored entirely
-- [Lesson 6 · Style, Instrumentation and Reference](https://ai.midicn.com/course-l06-reference-division/) — Replace style tags with reference tracks: text sets the skeleton, reference adds texture.
-- [Describing Instrumentation](https://ai.midicn.com/describing-instrumentation/) — Say who plays, how they play and how much space they take, which beats saying rich.
-
-## Lab deliverable
-
-- A structure map with timestamps or section markers.
-- Three listening notes tied to evidence in the piece.
-- A rebuild log with version, settings, perceived differences and next step.
-- A 150-word answer to the core question.
+- [Choosing Instrumental Timbres](https://ai.midicn.com/instrumental-timbres-ai/)
+- [The Brass Choir](https://prod.midicn.com/brass-choir/)
+- [Doubling and Thickening](https://prod.midicn.com/doubling-and-thickening/)
+- [Timbre as Drama](https://prod.midicn.com/dramatic-timbre/)
+- [Timbre](https://theo.midicn.com/timbre/)
+- [Ambient](https://hist.midicn.com/ambient/)
 :::

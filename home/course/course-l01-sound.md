@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 欢迎来到音乐课。这门课从零起步：你不需要任何乐理基础，只要带着一双耳朵。第一课我们不急着读谱，先把**声音这件事**看清楚——你每天听到的所有音乐，说到底就是一件事：**东西在振动，振动传到你耳朵里**。
 
 ## 这节课你将学到
@@ -86,7 +86,7 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [播客片头](../../scene-podcast-intro/)
 - [短视频背景乐](../../scene-short-video/)
@@ -99,11 +99,9 @@ source_level: B
 - [为什么要慢练](../../start/slow-practice/)
 - [「我有没有天赋」：一个问错的问题](../../start/talent-myth/)
 - [「音乐天赋」到底是什么](../../start/talent-what-is-it/)
-
-
+:::
 
 ::: en
-
 Welcome to the music course. This course starts from zero: no theory background needed, just your ears. In lesson one we do not rush into reading scores — we first look clearly at **what sound is**. Every piece of music you have ever heard comes down to one thing: **something vibrates, and the vibration reaches your ear**.
 
 ## What you will learn in this lesson
@@ -179,4 +177,4 @@ The concepts in “Lesson 1 · What Sound Is” recur in the scenarios and start
 - [Why Practise Slowly?](../../start/slow-practice/)
 - [Do I Have Talent?" — The Wrong Question](../../start/talent-myth/)
 - [What Is "Musical Talent", Really?](../../start/talent-what-is-it/)
-
+:::

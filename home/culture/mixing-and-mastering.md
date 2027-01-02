@@ -21,11 +21,12 @@ instances:
 sources:
   - 混音与母带工序职能的通识性介绍；具体技术标准、交付规格与平台要求不在这里展开
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -213,4 +214,3 @@ Below are five notes. **Imagine first treating them as ten tracks stacked (every
 - Who makes these decisions: [roles in the studio](../studio-roles/).
 - The knock-on effect of level: [loudness normalisation](../loudness-normalization/).
 :::
-

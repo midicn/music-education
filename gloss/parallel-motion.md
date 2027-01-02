@@ -17,11 +17,12 @@ links:
   - "[[glossary:voice-leading]]"
 sources:
   - 平行五度/八度的限制与例外，参 The New Grove Dictionary of Music and Musicians, "Voice leading" 与 "Parallel fifths"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

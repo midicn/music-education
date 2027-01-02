@@ -31,16 +31,16 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 「十八组弦（每组四根同音）、左右两组各九个可移动的桥（kharak）、三个音区（低音组 E3–F4 / 中音组 E4–F5 / 高音组 E5–F6）、总音域 E3–F6」依通行乐器学与制琴资料
   - 「低音组用铜或青铜缠弦，中高音组用钢弦」「用两根轻木槌 mezrab 敲击，槌头可覆毡或棉」依通行资料
   - 定音以 C 与 G 为基准、可移动的桥用于取得波斯古典音乐的四分之一音，依通行演奏传统
-  - ⚠️ 库内没有可确认为桑图尔的曲目 —— 本条给出的是**同族（板箱弦乐器）**曲目，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内没有可确认为桑图尔的曲目 —— 本条给出的是**同族（板箱弦乐器）**曲目，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 两根木槌夹在拇指、食指与中指之间，握法像握笔。槌头落在钢弦上，声音不是一下就没了——同一组的另外三根、别处同音的弦都跟着振，一个音听起来像一小片。
 
 琴是一张等腰梯形的木箱：靠人的一边宽约九十厘米，另一端收窄到三十五厘米，箱高六到十厘米。宽端弦长、窄端弦短，低音不必靠加粗弦来做。
@@ -179,7 +179,7 @@ source_level: B
 
 Habib Hasan Touma 认为巴比伦石刻上那件横放、用棍敲的弦乐器，是竖琴、扬琴、羽管键琴、卡农琴与钦巴龙的共同祖先。细节还有争论，但他点对了一件事：弦横着放、被敲，这个思路比有几根弦重要得多。
 
-### HS 分类
+## HS 分类
 
 HS 分类：弦鸣（Chordophone）· 击弦 · 板箱共鸣，无颈无指板 · 八音：不适用，周代八音是中国乐器的体系，桑图尔不在其中。
 
@@ -189,7 +189,6 @@ HS 分类：弦鸣（Chordophone）· 击弦 · 板箱共鸣，无颈无指板 �
 :::
 
 ::: en
-
 Two light hammers, held like a pen between thumb and two fingers. The tip lands on a steel string and the note does not stop: the other three of its course, and distant unisons, ring too. One note sounds like a patch of sound.
 
 The body is an isosceles trapezoid, about 90 cm across the player's side, narrowing to 35 cm, 6 to 10 cm deep. The taper makes bass strings longer without heavier wire.
@@ -327,7 +326,7 @@ The Hungarian cimbalom, the Chinese yangqin, the Indian santoor and the Western 
 
 Habib Hasan Touma argued that the instrument on Babylonian reliefs, held flat and struck, is the common ancestor of the harp, yangqin, harpsichord, qanun and cimbalom. The details are debated; what he got right is that flat strings being struck matters more than how many there are.
 
-### HS class
+## HS class
 
 HS class: Chordophone · struck · box resonator, no neck or fingerboard · Bayin: not applicable, the eight categories are a Chinese system.
 

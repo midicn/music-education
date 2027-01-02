@@ -30,11 +30,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「手风琴属**气鸣**乐器（自由簧）」依 Hornbostel–Sachs 分类
   - 「常见音域 F3–A6，视形制与键数而定」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「**风箱的推拉速度快慢直接改变气流强度，因此演奏者能实时控制音量** —— 并在推与拉之间做不同的音色处理」依乐器声学与演奏通识
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,7 +53,7 @@ source_level: B
 | **所属族** | 西洋 · 键盘（自由簧支系）· 同时是**世界乐器** |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，手风琴不在其中 |
 
-> ⚠️ 一个概念上的要点："力度从哪来"，在这三件自由簧乐器上是三个不同的答案。
+> 注意： 一个概念上的要点："力度从哪来"，在这三件自由簧乐器上是三个不同的答案。
 > - [[instrument:organ|管风琴]]：气流由机械鼓风 → 单键压力通常不直接控制响度；整体力度可由音栓组合与表情箱等装置调节。
 > - [[instrument:harmonium|簧风琴]]：气流由脚踏 → 力度有限可控。
 > - 手风琴：气流由左臂推拉 → 力度完全可控，而且能做出极细的渐强渐弱。
@@ -241,7 +242,6 @@ source_level: B
 自由簧一族只剩 [[instrument:harmonica|口琴]] ——
 它把"便携"推到极致：供气方式从"手臂"变成了"呼吸"。
 三件放在一起，就构成"同一原理、三种送气方式、三种表现力"的完整对照。
-
 :::
 
 ::: en
@@ -259,7 +259,7 @@ the relationship between arm pressure and sound differs from the stop and swell 
 | **Family** | Western · Keyboard (free-reed branch) · also a **world instrument** |
 | **Bayin** | Not applicable — a Chinese system; the accordion is outside it |
 
-> ⚠️ **One conceptual point**: **"where does the dynamics come from?" has three different answers among these
+> 注意： **One conceptual point**: **"where does the dynamics come from?" has three different answers among these
 > aerophones.**
 > - [[instrument:organ|Organ]]: air from a mechanical blower → key pressure normally does not set loudness directly; stops and, where fitted, a swell box provide other controls.
 > - [[instrument:harmonium|Harmonium]]: air from the foot → limited dynamic control.

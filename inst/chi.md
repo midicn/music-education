@@ -32,11 +32,12 @@ sources:
   - **现代复原**：「现代根据出土实物仿制的『**雁飞篪**』通过增设音孔扩展音域，兼具箫笛音色特征」；「当代亦有**天坛神乐署**等机构依据文献并运用现代材料（如 PPR 管）成功复原篪」；「2023 年，电影《**封神第一部**》中伯邑考演奏篪的情节」；另据辞书，「篪原是一种汉族民间乐器」依报刊与辞书资料
   - 「篪与笛应是**读音相近而形制有异**的同类乐器」（汉代）；篪的异体写法有「箎 · 竾」依乐器资料
   - 「篪属于八音中的**竹**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -95,7 +96,7 @@ source_level: B
     <text x="290" y="330" text-anchor="middle">五个指孔「并列外出」—— 与吹孔 · 出音孔呈 90 度</text>
   </g>
   <text x="20" y="358" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">手型也不同：演奏笛是一手心朝外 · 一手心朝内；演奏篪，两只手心都要朝里。</text>
-  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：曾侯乙篪为七孔（一孔上出 · 五孔并列 · 一孔内出）；此处按通行六孔形制示意。</text>
+  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：曾侯乙篪为七孔（一孔上出 · 五孔并列 · 一孔内出）；此处按通行六孔形制示意。</text>
 </svg>
 ```
 
@@ -143,7 +144,7 @@ source_level: B
     <text x="575" y="192" text-anchor="middle" fill="#E8C547">今天</text>
     <text x="575" y="170" text-anchor="middle">雁飞篪 · 神乐署复原</text>
   </g>
-  <text x="20" y="330" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意：同一时期的记载口径不一（如元代宫廷雅乐 37 种乐器中含篪），此处只取代表节点。</text>
+  <text x="20" y="330" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意：同一时期的记载口径不一（如元代宫廷雅乐 37 种乐器中含篪），此处只取代表节点。</text>
   <text x="20" y="352" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">对照管子：那件从教坊"下沉"到民间吹歌会，于是活到今天；篪没有下沉 —— 它一直留在体制里。</text>
   <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">1957 年曲阜孔庙拍下的那张"乐生吹篪"照片，是它最后一次以活体出现。</text>
 </svg>
@@ -164,6 +165,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:timbre]]、[[instrument:xun]]、[[instrument:dizi]]、[[instrument:xiao]]、[[instrument:paixiao]]、[[instrument:guanzi]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 篪 |
+| 英文名 | Chi |
+| 站内分类 | I7 |
+| 一句话 | 有底之笛：与笛的区别，只是一个「底」字 |
 :::
 
 ::: en
@@ -220,7 +230,7 @@ A dizi beside a chi looks like a twin. The whole difference is one word: the foo
     <text x="290" y="330" text-anchor="middle">five finger-holes "outward" — at 90° to blow-hole and vent</text>
   </g>
   <text x="20" y="358" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The hands differ too: the dizi takes one palm out, one in; the chi takes both palms inward.</text>
-  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: Zeng Hou Yi's pipes had seven holes; drawn here in the common six-hole form.</text>
+  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: Zeng Hou Yi's pipes had seven holes; drawn here in the common six-hole form.</text>
 </svg>
 ```
 
@@ -268,7 +278,7 @@ Wu Zixu, fleeing with nothing to eat, played the chi and begged in the market of
     <text x="575" y="192" text-anchor="middle" fill="#E8C547">today</text>
     <text x="555" y="170" text-anchor="middle">Yanfei chi · rebuilt</text>
   </g>
-  <text x="20" y="330" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: period records differ; representative nodes only.</text>
+  <text x="20" y="330" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: period records differ; representative nodes only.</text>
   <text x="20" y="352" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Compare the guanzi: it sank into folk wind bands and lives today; the chi never sank.</text>
   <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The 1957 photo of a Confucian-temple musician playing the chi is its last appearance as a living thing.</text>
 </svg>
@@ -289,4 +299,13 @@ Listen for the thickness a stopped end adds. Beside the dizi it loses brightness
 ## Related entries
 
 See also: [[concept:timbre]], [[instrument:xun]], [[instrument:dizi]], [[instrument:xiao]], [[instrument:paixiao]], [[instrument:guanzi]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 篪 |
+| English name | Chi |
+| Site category | I7 |
+| In one line | The flute with a stopped end — one word apart from the dizi |
 :::

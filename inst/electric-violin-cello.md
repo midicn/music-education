@@ -31,11 +31,12 @@ sources:
  - https://www.yamaha.com/en/musical_instrument_guide/ · **电大提琴与现代** —— 「Pfeil 也构想了几件电弦乐器，包括一把 cello，用磁拾音」；「Stroh 把设计扩展到 viola、cello 甚至 double bass，统称 Stroviols」； **现代对照**：「Yamaha Silent Violin 与 1930 年 Makhonine 的无琴身提琴的相似」——**六十年，同一个答案被两次给出：把琴身拿掉，声音就有了自由**；MIDI 小提琴（Zeta 等）把弓速/压力变成 MIDI；五弦、六弦、七弦扩展音域—— **电提琴的尽头是「什么都行」：没有标准形制，因为琴身已经不在**
  - **对照「去身体化」谱系（auto-tune 条）** —— Auto-Tune 去掉了**歌者**的身体（音高被直接挪位），电小提琴去掉了**琴**的身体（共鸣被交给拾音器与音箱）—— **两条去身体化的路线在同一时代完成：一个让「唱」不再需要嗓子，一个让「提琴」不再需要琴身。而 talk box 条的口腔滤波提醒我们：也有反方向的——把身体接回去**
  - **用户谱系** —— Jean-Luc Ponty（fusion 小提琴）· Mahavishnu Orchestra 的 Jerry Goodman · Tom Waits · They Might Be Giants（《I Can Hear You》——在爱迪生实验室的蜡筒上录，用 Stroh 提琴）· Shakira 巡演（Una Palliser）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -156,8 +157,6 @@ Pfeil 设想过电大提琴，Stroh 把设计扩到中提琴、大提琴、低�
 {"type":"instrument","gm":"Violin","phrase":["G3","B3","D4","G4","B4","D5","G5"],"label":"电小提琴的弦：电磁拾音的提琴声（借小提琴音色近似）","label_en":"The electric violin's string — a transduced violin (violin sample stands in)","hint":"电小提琴的本质是「琴身的消失」——这条小提琴采样取其「弦乐质感」，但它最标志的特征在这里听不出来：一是琴身已从共鸣体退化为挂件——声音是拾音器「读」出来的，不是木头「养」出来的；二是动机不在音乐厅——蜡筒只录 100–2,500Hz 的窄带、球场听不见原声，所以提琴先被送进录音棚和体育场；三是终点之一是「无声」——静音提琴用耳机还声：房间里万籁无声，耳机里万籁有声（对照电鼓的「acoustic feel without acoustic noise」，电提琴早说了八十年）。","hint_en":"The electric violin's essence is 「the disappearing body」 — this violin sample takes the string timbre, but the signature is absent: the body has degraded from resonator to fitting — the sound is read out by a pickup, not raised by wood; the motive was never the concert hall — the wax cylinder captured only a 100–2,500Hz slice and stadiums couldn't hear acoustics, so the violin went first to studios and arenas; and one endpoint is silence — the silent violin returns sound to headphones: silence in the room, all the sound in the headphones (against the electric drum's 「acoustic feel without acoustic noise」, the electric violin said it eighty years earlier)."}
 ```
 
-
-
 | HS 分类 | 归属 |
 |---|---|
 | **HS 分类** | **电鸣弦乐器**（弦振动 → 电磁/压电拾音 → 放大发声；琴身从共鸣体退化为挂件）· Stroh 一支为**机械放大**（膜 + 号筒），严格说是电声前夜 |
@@ -167,6 +166,15 @@ Pfeil 设想过电大提琴，Stroh 把设计扩到中提琴、大提琴、低�
 ## 相关条目
 
 进一步对照：[[instrument:violin]]、[[instrument:cello]]、[[instrument:electric-guitar]]、[[instrument:theremin]]、[[instrument:electronic-drums]]、[[concept:timbre]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 电小提琴与电大提琴 |
+| 英文名 | The electric violin and cello |
+| 站内分类 | I11 |
+| 一句话 | 琴身的消失 —— 共鸣箱被一块块拆掉，声音交给了电 |
 :::
 
 ::: en
@@ -279,8 +287,6 @@ Listen for what is missing rather than for resemblance: the wooden colour is gon
 {"type":"instrument","gm":"Violin","phrase":["G3","B3","D4","G4","B4","D5","G5"],"label":"电小提琴的弦：电磁拾音的提琴声（借小提琴音色近似）","label_en":"The electric violin's string — a transduced violin (violin sample stands in)","hint":"电小提琴的本质是「琴身的消失」——这条小提琴采样取其「弦乐质感」，但它最标志的特征在这里听不出来：一是琴身已从共鸣体退化为挂件——声音是拾音器「读」出来的，不是木头「养」出来的；二是动机不在音乐厅——蜡筒只录 100–2,500Hz 的窄带、球场听不见原声，所以提琴先被送进录音棚和体育场；三是终点之一是「无声」——静音提琴用耳机还声：房间里万籁无声，耳机里万籁有声（对照电鼓的「acoustic feel without acoustic noise」，电提琴早说了八十年）。","hint_en":"The electric violin's essence is 「the disappearing body」 — this violin sample takes the string timbre, but the signature is absent: the body has degraded from resonator to fitting — the sound is read out by a pickup, not raised by wood; the motive was never the concert hall — the wax cylinder captured only a 100–2,500Hz slice and stadiums couldn't hear acoustics, so the violin went first to studios and arenas; and one endpoint is silence — the silent violin returns sound to headphones: silence in the room, all the sound in the headphones (against the electric drum's 「acoustic feel without acoustic noise」, the electric violin said it eighty years earlier)."}
 ```
 
-
-
 | HS class | Assignment |
 |---|---|
 | **HS class** | **electrophone chordophones** (string vibration → magnetic/piezo transduction → amplification; the body degrades from resonator to fitting) — the Stroh line is **mechanical amplification** (membrane + horn), strictly the eve of the electric era |
@@ -290,4 +296,13 @@ Listen for what is missing rather than for resemblance: the wooden colour is gon
 ## Related entries
 
 See also: [[instrument:violin]], [[instrument:cello]], [[instrument:electric-guitar]], [[instrument:theremin]], [[instrument:electronic-drums]], [[concept:timbre]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 电小提琴与电大提琴 |
+| English name | The electric violin and cello |
+| Site category | I11 |
+| In one line | The disappearing body — the resonance box dismantled piece by piece, the sound handed to electricity |
 :::

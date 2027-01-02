@@ -32,11 +32,12 @@ sources:
  - **V-Drums 的研发年表（配件生态的完整性）** —— 「**1998 KD-120：第一款网状底鼓触发器 · 2001 CY-14C/CY-15R：第一款镲面镲边独立感应的电子镲 · 2004 VH-12：第一款上下浮动的 V-踩镲 · 2007 HD-1：家用一体化 · 2008 RMP-12：行进打击 · 2011 Friend Jam：鼓手社交网络应用**」—— **一套电鼓不是一件乐器，是一个生态**（**对照 workstation：**「**箱子装下一切」的逻辑扩展到了鼓**）
  - **一句话总结（Roland 自己的）** —— 「**V-Drums 将成为鼓手的电吉他——允许安静练习与无限的音色可能性。无需调音，一根 MIDI 线简化录音——革命化鼓组的理念**」—— **「鼓手的电吉他」：**「**对照电吉他条（吉他的电声化改写了它的命运）——电鼓的愿景正是对鼓做同一件事**」
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「电鼓属**电鸣**（Electrophone · 触发器 + 音源模块的电子打击乐系统）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -80,7 +81,7 @@ source_level: B
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="304" fill="#E8C547"> 「V-Drums 将成为鼓手的电吉他」—— 安静练习 · 无限音色 · 无需调音 · 一根 MIDI 线</text>
  <text x="20" y="324" font-size="10" fill="#A9A49B"> 「近 40 年创新 → 世界上最大的鼓公司」—— 失败品仓库（808/303/909）的正面成就</text>
- <text x="20" y="344" font-size="10" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="344" font-size="10" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -105,8 +106,6 @@ Roland 把这套东西说成鼓手的电吉他：安静练习，音色无限，�
 {"type":"instrument","gm":"Synth Drum","synth":"bowed","phrase":["C1","C1","C1","C1"],"label":"电鼓的网面击打：原声手感无原声噪音（借合成鼓近似）","label_en":"Mesh-head hits — acoustic feel without acoustic noise (a synth drum stands in)","hint":"电鼓的本质是「触发器+音源」——这条合成鼓采样取其 kick 的骨架。真实电鼓的三样特征这里听不出来：一是网状鼓皮的手感（双层 45 度织纹——蹦床的灵感）；二是位置感应（击打中心与边缘音色不同）；三是它作为「鼓手的电吉他」的定位——安静练习+无限音色+无需调音。","hint_en":"The electronic drum's essence is 「trigger + module」 — this synth drum sample takes the kick's skeleton. Three things are absent: the mesh-head feel（two plies at 45 degrees — the trampoline inspiration）, positional sensing（center and edge strikes sound different）, and its positioning as 「the electric guitar for drummers」 — silent practice, unlimited sounds, no tuning."}
 ```
 
-
-
 | 分类 | 归属 |
 |---|---|
 | **HS 分类** | **电鸣**（Electrophone · 触发器 + 音源模块的电子打击乐系统）· **网状鼓皮 · COSM 建模** |
@@ -117,6 +116,15 @@ Roland 把这套东西说成鼓手的电吉他：安静练习，音色无限，�
 ## 相关条目
 
 进一步对照：[[instrument:tr-808]]、[[instrument:tr-909]]、[[instrument:piano]]、[[instrument:midi-controller]]、[[concept:articulation]]、[[concept:pitch]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 电鼓 |
+| 英文名 | Electronic drums |
+| 站内分类 | I11 |
+| 一句话 | 蹦床上的网 —— 一位设计师在 DIY 超市里找到了鼓皮的未来 |
 :::
 
 ::: en
@@ -160,7 +168,7 @@ Rim shots were the sticking point. Playing a prototype upside down one day, they
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="304" fill="#E8C547"> 「V-Drums 将成为鼓手的电吉他」—— 安静练习 · 无限音色 · 无需调音 · 一根 MIDI 线</text>
  <text x="20" y="324" font-size="10" fill="#A9A49B"> 「近 40 年创新 → 世界上最大的鼓公司」—— 失败品仓库（808/303/909）的正面成就</text>
- <text x="20" y="344" font-size="10" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="344" font-size="10" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -185,8 +193,6 @@ Roland described the aim as the electric guitar for drummers: quiet practice, un
 {"type":"instrument","gm":"Synth Drum","synth":"bowed","phrase":["C1","C1","C1","C1"],"label":"电鼓的网面击打：原声手感无原声噪音（借合成鼓近似）","label_en":"Mesh-head hits — acoustic feel without acoustic noise (a synth drum stands in)","hint":"电鼓的本质是「触发器+音源」——这条合成鼓采样取其 kick 的骨架。真实电鼓的三样特征这里听不出来：一是网状鼓皮的手感（双层 45 度织纹——蹦床的灵感）；二是位置感应（击打中心与边缘音色不同）；三是它作为「鼓手的电吉他」的定位——安静练习+无限音色+无需调音。","hint_en":"The electronic drum's essence is 「trigger + module」 — this synth drum sample takes the kick's skeleton. Three things are absent: the mesh-head feel（two plies at 45 degrees — the trampoline inspiration）, positional sensing（center and edge strikes sound different）, and its positioning as 「the electric guitar for drummers」 — silent practice, unlimited sounds, no tuning."}
 ```
 
-
-
 | Class | Assignment |
 |---|---|
 | **HS class** | **Electrophone**（triggers + sound modules — an electronic percussion system）· **mesh heads · COSM modeling** |
@@ -197,4 +203,13 @@ Roland described the aim as the electric guitar for drummers: quiet practice, un
 ## Related entries
 
 See also: [[instrument:tr-808]], [[instrument:tr-909]], [[instrument:piano]], [[instrument:midi-controller]], [[concept:articulation]], [[concept:pitch]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 电鼓 |
+| English name | Electronic drums |
+| Site category | I11 |
+| In one line | The mesh on a trampoline — a designer found the future of drumheads in a DIY store |
 :::

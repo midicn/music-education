@@ -23,11 +23,12 @@ instances:
 sources:
   - 旋律小调上行为升第 6、7 级、下行还原为自然小调，为通行乐理表述
   - 该做法源于避免和声小调的增二度、同时保留升 7 级的导音功能
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

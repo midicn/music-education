@@ -14,11 +14,12 @@ order: 3
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-11-30 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,8 +58,7 @@ demo 阶段最常见的返工，是音乐进引擎时循环点不对、名字对
 - [第 29 课 · DAW 入门](../course/course-l29-daw/)
 - [第 30 课 · 混音概念](../course/course-l30-mixing/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
-
-
+:::
 
 ::: en
 The most underrated rework in a demo build happens when the programmer wires your music into the engine and finds broken loop points and mismatched names.
@@ -96,5 +96,4 @@ To build the foundations behind “Audio for a Game Demo”, work through the ma
 - [Lesson 29 · DAW Introduction](../course/course-l29-daw/)
 - [Lesson 30 · Mixing Concepts](../course/course-l30-mixing/)
 - [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
-
-
+:::

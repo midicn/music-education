@@ -34,11 +34,12 @@ sources:
  - **HS-60 与 Alpha Juno（家族支线）** —— 「Juno-106 还有个更便宜的化身 **HS-60——带内置扬声器的 hobbyist 版**」；「**1986 Alpha Juno 换成薄膜按键 + Alpha Dial**（编程更费劲，可配 PG-300 程序器恢复滑杆控制）」；「Alpha Juno 2 加**外部存储卡槽**与**力度/触后**」；「**声音不如初代暖，但在 jungle、rave、hardcore 音乐的语境里仍常见**」
  - **复刻（2019 JU-06A / JUNO-X）** —— 「**2019 JU-06A：结合 60 与 106 之长**——106 的高通滤波、60 的包络可控 PWM、两者独特的滤波行为，面板即切」；「**忠实于复古 JUNO 的还有那传奇合唱的旋涡声——连可爱的（幸好可调的）噪声都忠实重制**」；「**JUNO-X：三台 Juno 合一** + ZEN-Core 引擎 + Super Saw 增强」—— **连噪声都被复刻：**「**不完美到被复刻的程度，就不再是缺陷而是身份**」
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Juno 系列属**电鸣**（Electrophone · DCO 数字控制振荡 + 模拟滤波放大——**混合架构**）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -204,7 +205,7 @@ Minimoog 的性格是「不精确」，Juno 的性格是「永远在调上」。
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="342" fill="#E8C547"> 竞争逼出改进：Polysix 有存储而 Juno-6 没有 → 迅速加入 → Juno-60（市场是硬件的第二设计师）</text>
- <text x="20" y="362" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="362" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -394,7 +395,7 @@ both characters survive today, because players need both.
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="342" fill="#E8C547"> 竞争逼出改进：Polysix 有存储而 Juno-6 没有 → 迅速加入 → Juno-60（市场是硬件的第二设计师）</text>
- <text x="20" y="362" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="362" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```

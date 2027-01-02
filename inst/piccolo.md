@@ -29,12 +29,13 @@ sources:
   - 「短笛为 C 调移调乐器，记谱比实音低一个八度」依通行配器资料
   - 「音域记谱 D5–C8（实音 D6–C9）」依通行配器资料
   - 「短笛的军乐队传统来自军笛（fife）」依乐器史
-  - ⚠️ 库内标题可确认为短笛的曲目只有 1 条 —— 另两条取自**编制里含短笛**的标准管乐团作品，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内标题可确认为短笛的曲目只有 1 条 —— 另两条取自**编制里含短笛**的标准管乐团作品，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,7 +53,7 @@ source_level: B
 | **所属族** | 西洋 · 木管（长笛族） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，短笛不在其中 |
 
-> ⚠️ 一个概念上的要点：短笛是移调乐器，但方向和低音提琴正好相反。
+> 注意： 一个概念上的要点：短笛是移调乐器，但方向和低音提琴正好相反。
 > 低音提琴记谱比实音高一个八度（往上写省下加线）；短笛记谱比实音低一个八度（往下写省上加线）。
 > 两者都在做同一件事：让谱面落在五线谱读得出来的范围内。
 > 所以看到一个"看起来正常"的音，先问一句：这件乐器是移调的吗？
@@ -125,7 +126,7 @@ C 调短笛的常见实音范围是 D5–C8，通常用高音谱号低八度书�
 ## 音域
 
 ```range
-{"range":"D5–C8","written":"D4–C7","common":"G5–C7","caption":"短笛的记谱音域与实音音域","caption_en":"The piccolo: notated range above, sounding range below","note":"⚠️ 短笛是移调乐器 —— 记谱比实音低一个八度。上面一行是记谱，下面一行是实际听到的音高。谱面写 D4–C7，实际出声 D5–C8。"}
+{"range":"D5–C8","written":"D4–C7","common":"G5–C7","caption":"短笛的记谱音域与实音音域","caption_en":"The piccolo: notated range above, sounding range below","note":"注意： 短笛是移调乐器 —— 记谱比实音低一个八度。上面一行是记谱，下面一行是实际听到的音高。谱面写 D4–C7，实际出声 D5–C8。"}
 ```
 
 - 常见实音范围 D5–C8，对应记谱 D4–C7。
@@ -187,7 +188,6 @@ C 调短笛的常见实音范围是 D5–C8，通常用高音谱号低八度书�
 把管加长、加粗，会得到一件什么样的乐器？
 
 另一组对照是 [[instrument:oboe|双簧管]]：短笛由气流激励，双簧管由双簧片激励，二者都需要演奏者主动控制音准和音色。
-
 :::
 
 ::: en
@@ -207,7 +207,7 @@ notation**.
 | **Family** | Western · Woodwinds (flute family) |
 | **Bayin** | Not applicable — a Chinese system; the piccolo is outside it |
 
-> ⚠️ One conceptual point: the piccolo is a transposing instrument, and in the opposite direction
+> 注意： One conceptual point: the piccolo is a transposing instrument, and in the opposite direction
 > from the double bass. The double bass is written an octave above sounding (to save ledger lines at the
 > bottom); the piccolo is written an octave below sounding (to save them at the top). Both do the same
 > job: keep the page inside a clef a player can read.
@@ -281,7 +281,7 @@ Which is why a piccolo player reads what looks like ordinary flute music and pro
 ## Range
 
 ```range
-{"range":"D5–C8","written":"D4–C7","common":"G5–C7","caption":"短笛的记谱音域与实音音域","caption_en":"The piccolo: notated range above, sounding range below","note":"⚠️ 短笛是移调乐器 —— 记谱比实音低一个八度。上面一行是记谱，下面一行是实际听到的音高。谱面写 D4–C7，实际出声 D5–C8。"}
+{"range":"D5–C8","written":"D4–C7","common":"G5–C7","caption":"短笛的记谱音域与实音音域","caption_en":"The piccolo: notated range above, sounding range below","note":"注意： 短笛是移调乐器 —— 记谱比实音低一个八度。上面一行是记谱，下面一行是实际听到的音高。谱面写 D4–C7，实际出声 D5–C8。"}
 ```
 
 - A common sounding range is D5–C8, corresponding to written D4–C7.

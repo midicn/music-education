@@ -1,5 +1,4 @@
 ---
-
 id: culture/oral-vs-written
 
 site: home
@@ -44,32 +43,22 @@ sources:
 
   - 涉及的曲目均标注来源与许可档位，可在线试听
 
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
-
-
 ::: zh
-
 「音乐可以用两种方式保存：写在纸上，或存在人的脑子里与手上」 这句常被简化成"口传 vs 谱传"的二元对立。真实情况更像**两条并行了几百年的路**，各有不可替代之处。
-
-
 
 ## 谱保存了什么，没保存什么
 
-
-
 一份工整的乐谱能精确保存：**音高、时值、某些织体与曲式线索。**
 
-
-
 它保存不了的（除非极度冗长的标注）：
-
-
 
 - **怎么起音**（连音、拨弦、揉弦）；
 
@@ -79,19 +68,11 @@ source_level: C
 
 - 在什么场合、按什么速度——尤其没有速度记号的谱。
 
-
-
 结果：一首"照谱弹"的老歌，常常听起来像另一个作品。
-
-
 
 ## 口传保存了什么
 
-
-
 口传看似"不精确"，但它保存的是另一整套东西：
-
-
 
 - 乐句与呼吸的组织方式（在哪里吸气、哪里推向高点）；
 
@@ -101,19 +82,11 @@ source_level: C
 
 - 以及最关键的：如何即兴（怎么在骨架上加花而不散）。
 
-
-
 这两种保存方式，传的是不同的东西。 用"精确/不精确"比较它们，等于用同一把尺子量两件不同的家具。
-
-
 
 ## 为什么口传常常"变"
 
-
-
 一个常见误解：口传 = 走样 = 不好。实际规律相反：
-
-
 
 - 口传传的是可变曲目——每次演出都是"这一次"的版本；
 
@@ -121,45 +94,25 @@ source_level: C
 
 - 谱传传的是固定曲目——演奏者之间差异变小，曲目本身更稳定。
 
-
-
 两种传统里都有伟大的音乐。差别在你想要什么。
-
-
 
 ## 交汇点：变体谱与数字录音
 
-
-
 有趣的是，交汇正在发生：
-
-
 
 - 变体谱（每位演奏者一份修订谱）在手抄时代就存在——18 世纪英国歌本里满是这种"私人版本"（见上方第二个实例）；
 
 - 数字音频介于两者之间：它比口传精确（每次听完全一样），却比谱携带更多信息（音色、力度、细微的时值）。
 
-
-
 这三者的关系仍在被讨论——录音会不会让口传的"每次不同"消失，本身就是田野里的热点问题（见[录音如何改变民间音乐](../recording-changes-folk/)）。
-
-
 
 ## 给学习者的一个实感
 
-
-
 如果你在"照谱弹"和"跟人学"之间摇摆——它们不是对立的两派。谱给你骨架跟人给你血肉，两条路都要走，只是顺序不同。
-
-
 
 ## 听一听：一个"每次都该不一样"的乐句
 
-
-
 听一段变奏式的乐句——口传里，这一段每次都会长出新的花样。听出它"可变"的地方。
-
-
 
 ```audiolab
 
@@ -167,11 +120,7 @@ source_level: C
 
 ```
 
-
-
 ## 下一步
-
-
 
 - 谱的基本单位：[[concept:staff|五线谱]]。
 
@@ -180,28 +129,16 @@ source_level: C
 - 变体机制：[[concept:improvisation|即兴]]。
 
 - 交汇点的另一端：[开放音乐数据与许可](../open-music-data-license/)——数据也分"精确"与"携带语境"两类。
-
 :::
 
-
-
 ::: en
-
 "Music can be preserved in two ways — on paper, or in people's heads and hands." This gets flattened into an "oral vs written" binary. Reality is closer to **two roads running side by side for centuries**, each irreplaceable.
-
-
 
 ## What a score keeps, and what it drops
 
-
-
 A clean score precisely preserves: **pitch, duration, some texture and formal clues.**
 
-
-
 What it drops (unless annotated at exhausting length):
-
-
 
 - **How to attack** (legato, pluck, vibrato);
 
@@ -211,19 +148,11 @@ What it drops (unless annotated at exhausting length):
 
 - In what occasion, at what tempo — especially with no metronome mark.
 
-
-
 **Result: a "strictly from the score" old song often sounds like a different piece.**
-
-
 
 ## What oral transmission keeps
 
-
-
 Oral transmission seems "imprecise", but it keeps a different set:
-
-
 
 - How phrases and breath are organised (where to inhale, where to push to the peak);
 
@@ -233,19 +162,11 @@ Oral transmission seems "imprecise", but it keeps a different set:
 
 - And crucially: how to improvise — decorating a skeleton without collapsing it.
 
-
-
 The two routes transmit different things. Comparing them on "accuracy" measures two different chairs with one ruler.
-
-
 
 ## Why oral versions "change"
 
-
-
 A common misreading: oral = drift = worse. The actual rule is the opposite:
-
-
 
 - Oral tradition transmits variable pieces — every performance is "this time's" version;
 
@@ -253,45 +174,25 @@ A common misreading: oral = drift = worse. The actual rule is the opposite:
 
 - Written tradition transmits fixed pieces — less variation between players, more stability in the repertoire.
 
-
-
 Great music exists in both. The difference is what you want.
-
-
 
 ## Where they meet: variant scores and digital audio
 
-
-
 The interesting convergence is under way:
-
-
 
 - Variant scores (one revised copy per player) existed in manuscript times — 18th-century British songbooks are full of such "private versions" (see the second example above);
 
 - Digital audio sits between: more precise than oral (identical every hearing) yet carrying more than notation (timbres, dynamics, minute timing).
 
-
-
 How these three relate is still debated — whether recording will erase the oral "different every time" is itself a fieldwork hot spot (see [how recording changes folk music](../recording-changes-folk/)).
-
-
 
 ## A felt sense for learners
 
-
-
 If you swing between "play from the score" and "learn from someone" — they are not rival camps. A score gives you skeleton, a person gives you flesh; you need both, only the order differs.
-
-
 
 ## Listen: a phrase that should change each time
 
-
-
 Hear a phrase with a variation built in — in oral tradition, this grows new flourishes every time. Hear where it wants to vary.
-
-
 
 ```audiolab
 
@@ -299,11 +200,7 @@ Hear a phrase with a variation built in — in oral tradition, this grows new fl
 
 ```
 
-
-
 ## Next
-
-
 
 - The score's basic unit: [[concept:staff|Staff]].
 
@@ -312,6 +209,4 @@ Hear a phrase with a variation built in — in oral tradition, this grows new fl
 - The variation mechanism: [[concept:improvisation|Improvisation]].
 
 - The other end of the convergence: [open music data and licensing](../open-music-data-license/) — data also splits into "precise" and "context-carrying".
-
 :::
-

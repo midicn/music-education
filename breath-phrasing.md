@@ -24,11 +24,12 @@ instances:
 sources:
   - 旋律呼吸的常见信号（长音、休止、终止式）为旋律与演唱实践通行表述
   - 声乐呼吸长度对旋律写作的约束（"可唱性"）为歌曲写作通则
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

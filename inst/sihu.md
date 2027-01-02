@@ -23,24 +23,25 @@ instances:
  - chinafolk-000887 | 《两条竹子直梆梆》 —— 「两」：**四根弦不是四个音，是两组同音** —— 1·3 弦同度、2·4 弦同度，弓毛分两股同时拉响（**C3 · 仅限学习研究**）
  - chinafolk-003924 | 《赶路》 —— 「路」：四胡「流行于**蒙古国东部与中国内蒙古 · 东北和华北**」，是**走路、赶路时的乐器**（**C3 · 仅限学习研究**）
 sources:
- - **名字与"矛盾"（一把弓，两个声部）**：「**四胡，因张 4 根弦故名**，亦称作**四股子 · 二夹弦**」；⚠️ 但**四根弦只发两个音**：「其中 **1、3 弦为同度音**，**2、4 弦为同度音**，**两组弦**以**四或五度**定弦」—— **名字没撒谎（确实是四根弦），但"四"和"音"是两回事**
+ - **名字与"矛盾"（一把弓，两个声部）**：「**四胡，因张 4 根弦故名**，亦称作**四股子 · 二夹弦**」；注意： 但**四根弦只发两个音**：「其中 **1、3 弦为同度音**，**2、4 弦为同度音**，**两组弦**以**四或五度**定弦」—— **名字没撒谎（确实是四根弦），但"四"和"音"是两回事**
  - **一把弓两股毛（最该记住的一条）**：「**鬃弓分作两股**夹入其间，**同时拉响两组弦**」；「**弓毛的两股马尾分别穿过一、二弦和三、四弦的中间**，**弓子向外靠就是拉外弦，向内靠就是拉内弦**」—— **这不是"四根弦各拉各的"，而是一支弓同时出声**
- - **弓长有出入**：「**琴弓长 75 厘米**、马尾分成两股」（另一来源记 60 厘米）—— ⚠️ **各家数据有出入，这一条不硬取单一数字**
+ - **弓长有出入**：「**琴弓长 75 厘米**、马尾分成两股」（另一来源记 60 厘米）—— 注意： **各家数据有出入，这一条不硬取单一数字**
  - **形制（与二胡同源而加粗加长）**：「源于古代**奚琴**，蒙古族称其为**胡尔 · 朝勒**或**四弦**，《**律吕正义后编**》则称之『**提琴**』」；形制「与**二胡相同**，琴杆用红木或乌木制，**略长而粗**，置**四轴**，琴头**平顶无饰**，琴筒为木制，有**圆筒形 · 六角形 · 八角形**之分，**一端蒙以羊皮或蟒皮**」
  - **定弦（三种，与嗓音有关——最实用的一段）**：四胡分四根弦为**外弦**（1·3 同度）与**内弦**（2·4 同度），里外音程关系为**纯五度**；**蒙古高音四胡**定弦外弦 **a¹ · 内弦 d²**；**二人台四胡**定弦外弦 **g¹ · 内弦 c²**；**蒙古中音四胡**（老艺人"丝弦坐唱"用）外弦 **#f¹ · 内弦 b¹**； **「定弦 … 主要考虑嗓音的高度 … 都是为了演唱的便捷而服务」**
- - **"顶弦"与"按弦"两种技法**：蒙汉艺人在**"按弦"**之外，蒙古族老艺人会使用一种「**顶弦**」的特殊技法；⚠️ 形制差异（蒙古四胡琴弦离琴杆**距离远**，二人台四胡**不需要**）**源于这一技法差异**（影响琴轴变化与琴码位置）
- - **地域分布（一件"走路"的乐器）**：四胡「流行于**蒙古国东部**与**中国内蒙古 · 东北和华北**各省、区」；⚠️ 属地按来源原样记录
+ - **"顶弦"与"按弦"两种技法**：蒙汉艺人在**"按弦"**之外，蒙古族老艺人会使用一种「**顶弦**」的特殊技法；注意： 形制差异（蒙古四胡琴弦离琴杆**距离远**，二人台四胡**不需要**）**源于这一技法差异**（影响琴轴变化与琴码位置）
+ - **地域分布（一件"走路"的乐器）**：四胡「流行于**蒙古国东部**与**中国内蒙古 · 东北和华北**各省、区」；注意： 属地按来源原样记录
  - **伴奏对象（跨度极大）**：为**京韵大鼓 · 西河大鼓 · 天津时调 · 湖北小曲 · 绍兴莲花落**等说唱，以及**二人台 · 曲剧 · 皮影**等戏曲伴奏
  - **蒙古族与汉族共同乐器**：四胡「源于古代**奚琴**，乃**蒙古族和汉族的共同乐器**」；亦为「**二人台**」的主要伴奏乐器之一（与**笛子 · 扬琴**并列，另辅以梆子与四块瓦）
  - **代表曲目**：**《赶路》 · 《八音》 · 《莫德列马》**
  - **二人台与长调（非遗背景）**：二人台「因演出内容皆以**两人对歌对舞**而命名」，主要伴奏乐器包括**笛子 · 四胡 · 扬琴**，另辅以**梆子和四块瓦**等敲击乐器以加强节奏感；**2006 年被列入中国第一批《国家级非物质文化遗产名录》**依中国香港康乐及文化事务署「民族音乐巡迴展览·内蒙古篇」资料
- - ⚠️ **别名与族源提醒**：「四胡」虽名含"胡"，但其蒙古语名为**胡尔 · 朝勒**，而汉语旧籍《**律吕正义后编**》称之为「**提琴**」—— **三套名字并存，本身就是"这件乐器跨越两种语言传统"的证据**
+ - 注意： **别名与族源提醒**：「四胡」虽名含"胡"，但其蒙古语名为**胡尔 · 朝勒**，而汉语旧籍《**律吕正义后编**》称之为「**提琴**」—— **三套名字并存，本身就是"这件乐器跨越两种语言传统"的证据**
  - 「四胡属八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -126,7 +127,7 @@ source_level: B
  <text x="20" y="260" fill="#F0997B">「2 · 4 弦为同度音」</text>
  <text x="20" y="290" fill="#E8C547">「弓子向外靠就是拉外弦，</text>
  <text x="20" y="308" fill="#E8C547">向内靠就是拉内弦」</text>
- <text x="20" y="378">⚠️ 示意图：按文字描述绘制的穿弦关系，非实物比例；外弦 = 1·3 弦，内弦 = 2·4 弦。</text>
+ <text x="20" y="378">注意： 示意图：按文字描述绘制的穿弦关系，非实物比例；外弦 = 1·3 弦，内弦 = 2·4 弦。</text>
  </g>
 </svg>
 ```
@@ -200,7 +201,7 @@ source_level: B
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="292" fill="#E8C547">「主要是考虑嗓音的高度…… 为演唱的便捷而服务」</text>
- <text x="20" y="314">⚠️ 示意图：三行音高位置按来源给出的定弦示意，非按十二平均律精确刻度；</text>
+ <text x="20" y="314">注意： 示意图：三行音高位置按来源给出的定弦示意，非按十二平均律精确刻度；</text>
  <text x="20" y="336">各地方、各剧种的定弦还会有出入，此处只取来源列出的三种。</text>
  </g>
 </svg>
@@ -210,7 +211,7 @@ source_level: B
 
 四胡的演奏技法有一条很少被外行知道：蒙汉艺人除了都会的"按弦"，蒙古族老艺人还会一种"顶弦"技法。
 
-⚠️ 而这件事还反过来影响乐器的形制：
+注意： 而这件事还反过来影响乐器的形制：
 
 > 形制的差异（第3 · 4 点）源于这一技法差异 ——
 > 「蒙古四胡的琴弦离琴杆的距离远，而二人台四胡则不需要」；
@@ -221,7 +222,7 @@ source_level: B
 这一条则是"指法怎么用，琴就怎么定尺寸"。
 
 ```range
-{"range":"G4–D5","common":"G4–C5","caption":"四胡的定弦（按二人台四胡外弦 g¹ · 内弦 c² 示意；里外相差纯五度）","caption_en":"Sihu tuning (illustrated with the Inner Mongolian er ren tai tuning g¹–c², a perfect fifth apart)","note":"四胡属拉弦弦鸣乐器（弓擦 · 四弦 · 四轴）。四根弦分为两组：第 1·3 弦同度为外弦，第 2·4 弦同度为内弦，两组之间为纯五度。⚠️ 各路定弦不同：蒙古高音四胡 a¹–d² · 二人台四胡 g¹–c² · 蒙古中音四胡 #f¹–b¹。本图按二人台四胡取 G4–D5 示意；组内两弦同度，故实际发两个音。记谱即实音。"}
+{"range":"G4–D5","common":"G4–C5","caption":"四胡的定弦（按二人台四胡外弦 g¹ · 内弦 c² 示意；里外相差纯五度）","caption_en":"Sihu tuning (illustrated with the Inner Mongolian er ren tai tuning g¹–c², a perfect fifth apart)","note":"四胡属拉弦弦鸣乐器（弓擦 · 四弦 · 四轴）。四根弦分为两组：第 1·3 弦同度为外弦，第 2·4 弦同度为内弦，两组之间为纯五度。注意： 各路定弦不同：蒙古高音四胡 a¹–d² · 二人台四胡 g¹–c² · 蒙古中音四胡 #f¹–b¹。本图按二人台四胡取 G4–D5 示意；组内两弦同度，故实际发两个音。记谱即实音。"}
 ```
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["G4","B4","C5","D5","C5","B4","G4"],"label":"一弓两音：g¹–c² 上的几句（借提琴音色近似）","label_en":"Two pitches from one bow: a phrase on g¹–c² (a fiddle stands in)","hint":"四胡是黎族以外的多族弓拉弦鸣乐器，蒙古语称胡尔·朝勒，源于古代奚琴，汉语旧籍称提琴；与汉族胡琴同源共用，最标志性的特点是一把弓的弓毛分成两股同时拉响两组弦。通用音色表里没有四胡 —— 这里借同属西洋弓弦思路的「Fiddle」近似：两者都是中音区两弦弓擦乐器，都能拉柔和长线条。真实四胡的四根弦（两组同音）与弓毛两股同时发声的特征，这条单声部试听件里听不出来。","hint_en":"The sihu is a bowed chordophone of several peoples; the Mongolian name is 胡尔·朝勒, it derives from the ancient xiqin, and old Chinese sources call it 提琴. Its most distinctive feature is that the bow hair splits into two strands so both string groups sound together. General MIDI has no sihu, so a fiddle stands in — both are mid-range two-string bowed instruments sustaining soft lines. The sihu's four strings (two pitch groups) and double-strand bow are not audible in this single-part sample."}
@@ -258,7 +259,7 @@ source_level: B
 多两组弦，杆要更粗（容纳四轴）；要两组同音共振，杆与筒要更长。
 和革胡"为补低音而横置"是同一个逻辑 —— 形制是被"它要干什么"逼出来的。
 
-⚠️ 一处诚实的不确定：弓长资料有出入 ——
+注意： 一处诚实的不确定：弓长资料有出入 ——
 一类记「琴弓长 75 厘米、马尾分成两股」，另一类记「弓长 60 厘米」。
  这一条不硬取单一数字：两处都可能是不同形制或不同测量口径。
 
@@ -316,7 +317,6 @@ source_level: B
 上一页看[[instrument:yehu|椰胡]]为当配角主动降了八度；
 这一页看[[instrument:zhuihu|坠胡]]和椰胡反复讲的同一件事，在四胡身上变成了"三种定弦" ——
  整条拉弦段，其实一直在写同一个道理：乐器的音高，是被一段唱腔决定的。
-
 :::
 
 ::: en
@@ -365,7 +365,7 @@ it really does have four strings. But the next layer is better: **four strings, 
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="292" fill="#E8C547">「主要是考虑嗓音的高度…… 为演唱的便捷而服务」</text>
- <text x="20" y="316">⚠️ Schematic: pitch positions follow the tunings given by the sources;</text>
+ <text x="20" y="316">注意： Schematic: pitch positions follow the tunings given by the sources;</text>
  <text x="20" y="338">they are not drawn to an equal-tempered scale.</text>
  </g>
 </svg>
@@ -418,7 +418,7 @@ instrument — it is a property of the human voice.** This is the same thread as
 a sung line.**
 
 ```range
-{"range":"G4–D5","common":"G4–C5","caption":"四胡的定弦（按二人台四胡外弦 g¹ · 内弦 c² 示意；里外相差纯五度）","caption_en":"Sihu tuning (illustrated with the Inner Mongolian er ren tai tuning g¹–c², a perfect fifth apart)","note":"四胡属拉弦弦鸣乐器（弓擦 · 四弦 · 四轴）。四根弦分为两组：第 1·3 弦同度为外弦，第 2·4 弦同度为内弦，两组之间为纯五度。⚠️ 各路定弦不同：蒙古高音四胡 a¹–d² · 二人台四胡 g¹–c² · 蒙古中音四胡 #f¹–b¹。本图按二人台四胡取 G4–D5 示意；组内两弦同度，故实际发两个音。记谱即实音。"}
+{"range":"G4–D5","common":"G4–C5","caption":"四胡的定弦（按二人台四胡外弦 g¹ · 内弦 c² 示意；里外相差纯五度）","caption_en":"Sihu tuning (illustrated with the Inner Mongolian er ren tai tuning g¹–c², a perfect fifth apart)","note":"四胡属拉弦弦鸣乐器（弓擦 · 四弦 · 四轴）。四根弦分为两组：第 1·3 弦同度为外弦，第 2·4 弦同度为内弦，两组之间为纯五度。注意： 各路定弦不同：蒙古高音四胡 a¹–d² · 二人台四胡 g¹–c² · 蒙古中音四胡 #f¹–b¹。本图按二人台四胡取 G4–D5 示意；组内两弦同度，故实际发两个音。记谱即实音。"}
 ```
 
 ## "Pinging" and "stopping": two hands, one instrument
@@ -458,7 +458,7 @@ groups need a thicker neck for four pegs, and a longer neck and body for two uni
 resonate. **The same logic as the gehu, which lay horizontal to supply the bass — form is
 forced by what the instrument has to do.**
 
-⚠️ One honest uncertainty on this page: the bow length differs across sources — one gives
+注意： One honest uncertainty on this page: the bow length differs across sources — one gives
 「琴弓长 75 厘米」 with the hair split in two, another gives 60 cm. This page deliberately
 does not pick one figure: both may describe different forms or different measuring
 conventions.
@@ -532,8 +532,6 @@ the zhuihu and the yehu's recurring point turning into three different tunings �
 this whole bowed-string section, the same idea keeps returning: the pitch of an instrument is
 decided by a sung line.**
 
-
-
 ```svg
 <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How the sihu sounds two pitches with one bow: four strings numbered one to four, strings one and three sounding the same pitch as the outer pair, strings two and four sounding the same pitch as the inner pair, and the bow hair split into two strands passing between strings one and two and between strings three and four so that both groups sound together">
  <g font-family="system-ui,sans-serif" font-size="11.5" fill="#A9A49B">
@@ -577,7 +575,7 @@ decided by a sung line.**
  <text x="20" y="216" fill="#F0997B">「2 · 4 are unison」</text>
  <text x="20" y="246" fill="#E8C547">「outward draws the outer pair,</text>
  <text x="20" y="264" fill="#E8C547">inward draws the inner one」</text>
- <text x="20" y="378">⚠️ Schematic: string-bow crossings follow the text, not to scale.</text>
+ <text x="20" y="378">注意： Schematic: string-bow crossings follow the text, not to scale.</text>
  </g>
 </svg>
 ```

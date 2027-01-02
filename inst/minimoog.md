@@ -35,15 +35,15 @@ sources:
  - **2016 复产（30 年后）** —— 「**2016 年 Moog 宣布 Minimoog Model D 全速复产——超过 30 年后**；每月少量；**$3,749**」；「**保留原始电路板布局与通孔设计，军规精密电阻与定制重制晶体管**」；新增「**Fatar 键床（力度+触后）· 专用模拟 LFO · CV 输出（pitch/gate/velocity/aftertouch）· 基础 MIDI · mixer overload 改装**（输出自动回授进外部音频输入——**即时过驱**）」依专题类资料
  - **市场的一课（Moog 的商业判断力）** —— 「Moog 意识到模块化对普通音乐家太复杂太昂贵，**如果通过传统音乐零售商销售可能会失败**」；「与工程师 **Jim Scott · Bill Hemsath · Chad Hunt** 合作设计**压缩、便携、经济实惠且易用的合成器**；三个原型后，**1970 年夏推出 Minimoog Model D**」；「所有模块连接**出厂硬接线**、模块类型与数目固定——**大幅简化制造、极大削减成本**」；「**截止 1981 年全世界售出 13,000 台**」； **尽管大获成功，「Minimoog 也不足以治愈 Moog 的财务困境——1971 年 Bob 把公司卖给了竞争对手经销商」**（ **造出传奇与公司活下去，是两件事**）
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Minimoog 属**电鸣**（Electrophone · 电子振荡 + 电压控制 · 预接线硬线合成器）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 一堵墙，折成一台琴
 
 1969 年，Moog 的模块化卖得不好，多数机器被大学买走，乐手很少。第二年夏天，一台十二三公斤、44 键、不用接线的琴进了零售店，叫 Minimoog Model D。
@@ -70,7 +70,7 @@ source_level: B
 
 Stevie Wonder 用它铺贝斯线，Kraftwerk 在 Autobahn 上用它点火，Gary Numan 用它换掉现场乐队的吉他，Dr. Dre 用它做出 G-Funk 的底色。2016 年 Moog 复产 Model D，三千七百四十九美元，保留原电路板与通孔，另加力度键床、CV 输出与基础 MIDI。当年那个过载失误被做成开关，交给用户。
 
-### HS 分类
+## HS 分类
 
 | 项 | 内容 |
 |---|---|
@@ -119,7 +119,7 @@ Stevie Wonder 用它铺贝斯线，Kraftwerk 在 Autobahn 上用它点火，Gary
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="350" fill="#E8C547"> 2016 复产：军规电阻 · 重制晶体管 · overload 改装把当年的失误做成开关</text>
- <text x="20" y="368" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="368" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -132,8 +132,21 @@ Stevie Wonder 用它铺贝斯线，Kraftwerk 在 Autobahn 上用它点火，Gary
 {"type":"instrument","gm":"Synth Bass 1","synth":"bowed","phrase":["C2","C2","G2","C3","G2","C2","C2"],"label":"招牌 bass：肥厚直接的单音（借 GM Synth Bass 近似）","label_en":"The signature bass — fat, direct, one note at a time (GM Synth Bass stands in)","hint":"Minimoog 的招牌是 bass——这条 GM Synth Bass 采样取其「肥厚直接」。真实 Model D 的两样特征这里听不出来：一是振荡器漂移（电源不稳造成的永不完全同步——「肥厚」的来源）；二是梯形滤波器被轻微过驱后的「砂砾」。而它的第三重身份——单音、44 键、不弹和弦——恰恰是这个采样最忠实的部分：一个音，一个音，又一个音。","hint_en":"The Minimoog's signature is the bass — this GM Synth Bass sample takes its fat directness. Two things are absent: the oscillator drift (an unstable PSU, never fully in sync — the source of the fatness) and the grit of the ladder filter pushed slightly over. Its third identity — monophonic, 44 keys, no chords — is the most faithful part of this sample: one note, one note, one note."}
 ```
 
-::: en
+## 条目速览
 
+| 项目 | 内容 |
+|---|---|
+| 中文名 | Minimoog |
+| 英文名 | Minimoog |
+| 站内分类 | I11 |
+| 一句话 | 把一堵墙折成一台琴 —— 两个「失误」成了招牌，便携把合成器带上舞台 |
+
+## 相关条目
+
+进一步对照：[[instrument:moog-modular|Moog 模块化合成器]]、[[instrument:prophet-5|Prophet-5]]、[[concept:timbre|音色]]、[[concept:register|音区]]。
+:::
+
+::: en
 ## A wall, folded into one instrument
 
 By 1969 Moog's modular systems were selling badly: more sat in universities than in musicians' hands. The next summer a twelve-kilo, 44-key, pre-wired instrument reached retail, the Minimoog Model D. It folded a wall into one keyboard: oscillators, mixer, filter and amplifier drawn left to right, no patch cords. For the first time a synthesizer belonged to players rather than institutions.
@@ -152,7 +165,7 @@ It plays one note at a time, and that is focus rather than limitation: an instru
 
 Stevie Wonder used it for basslines, Kraftwerk lit Autobahn with it, Gary Numan replaced his guitars with it, Dr. Dre built G-Funk on it. In 2016 Moog reissued the Model D at 3,749 dollars, keeping the original layout and adding a velocity keybed, CV outputs and basic MIDI; the old overload became a switch handed to the player.
 
-### HS class
+## HS class
 
 | Item | Content |
 |---|---|
@@ -202,7 +215,7 @@ Stevie Wonder used it for basslines, Kraftwerk lit Autobahn with it, Gary Numan 
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="350" fill="#E8C547"> 2016 复产：军规电阻 · 重制晶体管 · overload 改装把当年的失误做成开关</text>
- <text x="20" y="368" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="368" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -214,4 +227,17 @@ Stevie Wonder used it for basslines, Kraftwerk lit Autobahn with it, Gary Numan 
 ```audiolab
 {"type":"instrument","gm":"Synth Bass 1","synth":"bowed","phrase":["C2","C2","G2","C3","G2","C2","C2"],"label":"招牌 bass：肥厚直接的单音（借 GM Synth Bass 近似）","label_en":"The signature bass — fat, direct, one note at a time (GM Synth Bass stands in)","hint":"Minimoog 的招牌是 bass——这条 GM Synth Bass 采样取其「肥厚直接」。真实 Model D 的两样特征这里听不出来：一是振荡器漂移（电源不稳造成的永不完全同步——「肥厚」的来源）；二是梯形滤波器被轻微过驱后的「砂砾」。而它的第三重身份——单音、44 键、不弹和弦——恰恰是这个采样最忠实的部分：一个音，一个音，又一个音。","hint_en":"The Minimoog's signature is the bass — this GM Synth Bass sample takes its fat directness. Two things are absent: the oscillator drift (an unstable PSU, never fully in sync — the source of the fatness) and the grit of the ladder filter pushed slightly over. Its third identity — monophonic, 44 keys, no chords — is the most faithful part of this sample: one note, one note, one note."}
 ```
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | Minimoog |
+| English name | Minimoog |
+| Site category | I11 |
+| In one line | A wall folded into one instrument — two 「mistakes」 became the signature, and portability took the synth on stage |
+
+## Related entries
+
+进一步对照：[[instrument:moog-modular|Moog 模块化合成器]]、[[instrument:prophet-5|Prophet-5]]、[[concept:timbre|音色]]、[[concept:register|音区]]。
 :::

@@ -25,11 +25,12 @@ sources:
   - https://musescore.org/en/print/book/export/html/278625
   - 变音记号共五种（升 / 降 / 还原 / 重升 / 重降），作用于本小节内同高度的音，为记谱法通则
   - 等音写作（重升 / 重降的使用）与和声意义的关联，为通行乐理与记谱规范表述
-updated: 2026-11-03
+updated: 2027-01-02
 reviewed_on: 2026-11-03
 next_review: 2027-05-02
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

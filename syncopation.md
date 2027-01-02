@@ -24,11 +24,12 @@ instances:
 sources:
   - 切分的常见实现（弱拍起音并跨过强拍、休止占强拍、重音记号移位）与"违背重音周期"的定义，属乐理通则
   - 切分与复节奏/交错节奏的区别（单一周期错位 vs 两个周期并存），为通行乐理表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

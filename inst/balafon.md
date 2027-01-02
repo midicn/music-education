@@ -24,15 +24,15 @@ instances:
 sources:
  - 对照线 ——**kora**：同为 griot 家传乐器，但科拉琴存的是「版本」（靠家族与记忆），巴拉风存的是「节奏型与调式」（靠师徒与村落）——**两种家传乐器，一个存谱，一个存型**；**mbira**：同为击鸣，但姆比拉无键无弦（靠指与共鸣片），巴拉风有键有音阶（靠有序的半音与调式）——**一个把音高当作召唤的媒介，一个把音高当作可演奏的序列**；**marimba**：形制几乎相同、起源相互独立（南方非洲与南美的马林巴 vs 西非的巴拉风）——**人类的乐器史里，重复发明是常态**；**dunun**：西方伪名 vs 动作名，两种「把动词当器物名」的错位方向相反；**gong**：中国锣靠金属体自身的余音，巴拉风靠葫芦腔与膜的耦合——**两种把「延音」做到极致的办法：一个大而空，一个小而蒙**；**八音里的「锣」与这里的「葫芦膜」都是「让一个音在敲完之后继续活着」的两种方案**
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 在马林加语里，balafon 不是一件东西的名字，是一个动作的名字。「弹这架琴」这件事叫 balafon，琴本身叫 bala。
 
 ## 名字是一个动词
@@ -121,8 +121,7 @@ bala 是琴，fô 是弹，合起来是「弹 bala」。今天英语里通用的
 
 下次听见那层嗡嗡，你就知道：木头敲响之后，是一只蜘蛛的卵壳在替它把声音多留一会儿。
 
-
-### HS 分类
+## HS 分类
 
 HS 分类：体鸣（Idiophone）· 敲击 · 木条配葫芦共鸣 · 有固定音高，可重新调音。
 
@@ -132,7 +131,6 @@ HS 分类：体鸣（Idiophone）· 敲击 · 木条配葫芦共鸣 · 有固定
 :::
 
 ::: en
-
 In Malinké, balafon is not the name of a thing but of an action. The instrument is bala.
 
 ## The name is a verb
@@ -219,8 +217,7 @@ Sets of three are common in Guinea and Mali; Cameroon has a six-piece komenchang
 {"type":"instrument","gm":"Xylophone","label":"木头敲出的嗡嗡声 —— 蜘蛛卵壳膜撑起的鼻音","label_en":"A hum struck from wood — the nasal tone held up by a spider's egg-case membrane","hint":"巴拉风的听辨点：木键敲下去是干脆的一声，但底下始终垫着一层不会停的鼻音嗡嗡——那是每个葫芦共鸣器口上蒙着的薄膜（最早是蜘蛛卵壳的膜）被带动出来的。盯住这层嗡：没有它的版本就是马林巴（葫芦筒不蒙膜，声音干净）。再听同一架琴既能像风琴一样厚实，也能像钢片琴一样清亮——差别只在葫芦的大小排列与键数（十七到二十一键，四声·五声·七声各成一种调式）。","hint_en":"What to listen for in the balafon: the wooden key strikes dry, but a continuous nasal hum never stops underneath — that is the membrane over each calabash (originally a spider's egg case) being set into motion. Watch for that buzz: without it the instrument is a marimba (unmembraned gourds, clean sound). Then hear how the same instrument can sound thick like an organ or bright like a celesta, depending only on the arrangement of gourds and the key count (seventeen to twenty-one keys, in tetatonic, pentatonic or heptatonic scales)."}
 ```
 
-
-### HS class
+## HS class
 
 HS class: Idiophone · struck · wooden keys over gourd resonators · definite pitch, re-tunable.
 

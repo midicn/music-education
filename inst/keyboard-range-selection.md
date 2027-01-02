@@ -33,11 +33,12 @@ sources:
   - "https://midi.org/specs"
   - 音域写法依科学音高记号：中央 C 为 C4，相邻八度数字加一
   - 「钢琴 88 键，音域 A0–C8」依通行制琴规格，作为键盘族的公共标尺
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -24,11 +24,12 @@ instances:
 sources:
  - 「卡龙属于八音中的**丝**」依通行资料
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -75,7 +76,7 @@ source_level: B
  </g>
  <text x="20" y="336" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">面板左右两侧分别置条码与活动码；琴左侧板置拴弦钉，右侧板置调弦钮。琴置于木架或桌上，前边略高、后边略低。</text>
  <text x="20" y="358" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">琴框用桑木 · 核桃木，面板与底板用松木；常见规格：前边长 42 · 后边长 72 · 宽 50 · 厚 13 厘米。</text>
- <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：弦组数与码位按文字描述压缩绘制，非实物比例。</text>
+ <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：弦组数与码位按文字描述压缩绘制，非实物比例。</text>
 </svg>
 ```
 
@@ -115,12 +116,12 @@ source_level: B
  <text x="476" y="336" text-anchor="middle" fill="#E8C547">转调办法：加半音装置 · 401 / 501 型（改琴）</text>
  </g>
  <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64"> 同样的形状问题，两种成本观：一个花在手上，一个花在乐器上。</text>
- <text x="20" y="386" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 两图只示"形制与办法"，不按实际比例；扬琴见另一页。</text>
+ <text x="20" y="386" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 两图只示"形制与办法"，不按实际比例；扬琴见另一页。</text>
 </svg>
 ```
 
 ```range
-{"range":"G3–A5","caption":"卡龙的音域（通行形制：G—a²）","caption_en":"Kalong range — the standard model, G to a²","note":"卡龙属弹拨弦鸣乐器。最低音定弦为 G 或 c，按七声音阶排列，音域 G—a²（约两个八度余）；1970 年代改革型（张二十二对弦 · 加大音箱 · 最低音 d）音域 d—d³，约三个八度；另有记改革的 22 组弦卡龙音域为 c—e³。⚠️ 卡龙常按所奏乐曲的调式音阶定弦，实际音域随定弦而变。本图按通行形制取 G3–A5 示意。记谱即实音。"}
+{"range":"G3–A5","caption":"卡龙的音域（通行形制：G—a²）","caption_en":"Kalong range — the standard model, G to a²","note":"卡龙属弹拨弦鸣乐器。最低音定弦为 G 或 c，按七声音阶排列，音域 G—a²（约两个八度余）；1970 年代改革型（张二十二对弦 · 加大音箱 · 最低音 d）音域 d—d³，约三个八度；另有记改革的 22 组弦卡龙音域为 c—e³。注意： 卡龙常按所奏乐曲的调式音阶定弦，实际音域随定弦而变。本图按通行形制取 G3–A5 示意。记谱即实音。"}
 ```
 
 ## 麦盖提的岗位
@@ -133,8 +134,6 @@ source_level: B
 {"type":"instrument","gm":"Dulcimer","synth":"plucked","phrase":["G3","C4","D4","G4","C5","G4","D4"],"label":"清脆铮铮：七声音阶上的几句（借德西马近似）","label_en":"Clear and chime-like — a few notes on the diatonic tuning (dulcimer standing in)","hint":"卡龙是梯形多弦弹拨，通用音色表里没有它 —— 这里借同为梯形多弦的「Dulcimer」近似；但请记住差别：真实的卡龙是「拨」出来的，还有左手的揉弦器专门做滑音 · 颤音","hint_en":"A trapezoid zither with many strings; General MIDI has no kalong, so the dulcimer stands in — but note the difference: the real one is plucked, with a metal slider in the left hand for slides and shakes."}
 ```
 
-
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 弦鸣（Chordophone）· 弹拨 · 有固定音高 |
@@ -145,6 +144,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:pitch]]、[[concept:timbre]]、[[instrument:yangqin]]、[[instrument:dutar]]、[[instrument:tanbur]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 卡龙 |
+| 英文名 | Kalong |
+| 站内分类 | I8 |
+| 一句话 | 同一张梯形 —— 一个改弦，一个改琴 |
 :::
 
 ::: en
@@ -191,7 +199,7 @@ It rests on a stand tilted towards the player. The right hand plucks with a wood
  </g>
  <text x="20" y="336" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Bar and movable bridges either side; hitch pins left, pegs right. The stand tilts it forward.</text>
  <text x="20" y="358" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Frame of mulberry and walnut, face and back of pine; about 42 cm front, 72 cm back, 50 cm wide, 13 cm deep.</text>
- <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: courses and bridges compressed from the text; not to scale.</text>
+ <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: courses and bridges compressed from the text; not to scale.</text>
 </svg>
 ```
 
@@ -231,7 +239,7 @@ That is the cheapest possible answer — if hands can retune, leave the structur
  <text x="476" y="336" text-anchor="middle" fill="#E8C547">Key solved by rebuilding the instrument</text>
  </g>
  <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64"> Same shape problem, two views of cost: one pays with the hands, one pays with the instrument.</text>
- <text x="20" y="386" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Both drawn to show form and method, not to scale; see the yangqin's own page.</text>
+ <text x="20" y="386" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Both drawn to show form and method, not to scale; see the yangqin's own page.</text>
 </svg>
 ```
 
@@ -242,14 +250,12 @@ In the meshrep, the kalong accompanies the Twelve Muqam and is a chief instrumen
 It is not only local: Turkey, the Arab countries and Uzbekistan have cousins under the name qanun. It reached the interior with the Mongol campaigns and was written down as the seventy-two-string pipa; in the Qing court's Muslim ensemble it was the karnai. In 2007 its making was listed as a regional intangible heritage.
 
 ```range
-{"range":"G3–A5","caption":"卡龙的音域（通行形制：G—a²）","caption_en":"Kalong range — the standard model, G to a²","note":"卡龙属弹拨弦鸣乐器。最低音定弦为 G 或 c，按七声音阶排列，音域 G—a²（约两个八度余）；1970 年代改革型（张二十二对弦 · 加大音箱 · 最低音 d）音域 d—d³，约三个八度；另有记改革的 22 组弦卡龙音域为 c—e³。⚠️ 卡龙常按所奏乐曲的调式音阶定弦，实际音域随定弦而变。本图按通行形制取 G3–A5 示意。记谱即实音。"}
+{"range":"G3–A5","caption":"卡龙的音域（通行形制：G—a²）","caption_en":"Kalong range — the standard model, G to a²","note":"卡龙属弹拨弦鸣乐器。最低音定弦为 G 或 c，按七声音阶排列，音域 G—a²（约两个八度余）；1970 年代改革型（张二十二对弦 · 加大音箱 · 最低音 d）音域 d—d³，约三个八度；另有记改革的 22 组弦卡龙音域为 c—e³。注意： 卡龙常按所奏乐曲的调式音阶定弦，实际音域随定弦而变。本图按通行形制取 G3–A5 示意。记谱即实音。"}
 ```
 
 ```audiolab
 {"type":"instrument","gm":"Dulcimer","synth":"plucked","phrase":["G3","C4","D4","G4","C5","G4","D4"],"label":"清脆铮铮：七声音阶上的几句（借德西马近似）","label_en":"Clear and chime-like — a few notes on the diatonic tuning (dulcimer standing in)","hint":"卡龙是梯形多弦弹拨，通用音色表里没有它 —— 这里借同为梯形多弦的「Dulcimer」近似；但请记住差别：真实的卡龙是「拨」出来的，还有左手的揉弦器专门做滑音 · 颤音","hint_en":"A trapezoid zither with many strings; General MIDI has no kalong, so the dulcimer stands in — but note the difference: the real one is plucked, with a metal slider in the left hand for slides and shakes."}
 ```
-
-
 
 | Classification | Value |
 |---|---|
@@ -261,4 +267,13 @@ It is not only local: Turkey, the Arab countries and Uzbekistan have cousins und
 ## Related entries
 
 See also: [[concept:pitch]], [[concept:timbre]], [[instrument:yangqin]], [[instrument:dutar]], [[instrument:tanbur]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 卡龙 |
+| English name | Kalong |
+| Site category | I8 |
+| In one line | The same trapezoid — one retunes, the other rebuilds |
 :::

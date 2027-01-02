@@ -38,17 +38,17 @@ sources:
  - 「**小锣上场（台令台）**：节奏**舒缓轻柔**，**书生 · 青衣 · 文职官员**从容出场，悠闲踱步多用这个点子」；「**大锣上场（仓仓才仓）**：顿挫有力，**武将登场 · 大人物亮相**，用来塑造威严气场」依通行戏曲资料
  - 「**冷锤**（单声大锣）：猛然一声锣，随即静止 —— 台上人物猛然吃惊 · 听闻噩耗 · 瞬间定格，全靠这一锤定住情绪；**住头**：锣鼓整齐收束，一段唱 · 一段表演宣告完结」依通行戏曲资料
  - 「内行说**「鼓板难于唱腔」**；优秀的鼓师**提前预判人物情绪，用锣鼓带着演员入戏**；**演员未动，锣鼓先行蓄势**」依通行戏曲资料
- - 「锣鼓经对应的口诀用字在**京剧 · 昆剧 · 粤剧**里并不相同（如粤剧的大锣字作「旁」· 小锣字作「昌」/「叮」）」依通行资料 —— ⚠️ **同一套乐器的"字"是分剧种的**
+ - 「锣鼓经对应的口诀用字在**京剧 · 昆剧 · 粤剧**里并不相同（如粤剧的大锣字作「旁」· 小锣字作「昌」/「叮」）」依通行资料 —— 注意： **同一套乐器的"字"是分剧种的**
  - 「小锣属于八音中的**金**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 书生上场，锣先响：台——令——台。三声，节奏松。换成武将，同一块台板上响的是仓仓才仓，顿挫、硬。一轻一重之间，角色是谁已经说清楚了。
 
 | 分类 | 归属 |
@@ -175,10 +175,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:rhythm]]、[[concept:gongchepu]]、[[concept:timbre]]、[[instrument:daluo]]、[[instrument:naobo]]、[[instrument:bangu]]、[[instrument:gong]]、[[instrument:jinghu]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 小锣 |
+| 英文名 | Xiaoluo (small gong) |
+| 站内分类 | I10 |
+| 一句话 | 武场里最小的锣 —— 它的名字是汉字「台」 |
 :::
 
 ::: en
-
 A scholar walks on and the gong speaks first: tai — ling — tai, unhurried. Send on a general and the stage hears cang cang cai cang, blunt and heavy. The character is identified before he speaks.
 
 | Classification | Value |
@@ -305,4 +313,13 @@ What decides the job is often not volume but the hold: the cord-hung swings, the
 ## Related entries
 
 See also: [[concept:rhythm]], [[concept:gongchepu]], [[concept:timbre]], [[instrument:daluo]], [[instrument:naobo]], [[instrument:bangu]], [[instrument:gong]], [[instrument:jinghu]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 小锣 |
+| English name | Xiaoluo (small gong) |
+| Site category | I10 |
+| In one line | The smallest gong in the percussion section — and its name is one character |
 :::

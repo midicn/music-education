@@ -35,15 +35,15 @@ sources:
  - 「半坡与荆村遗址出土陶埙的测音分析发现其音程结构为**小三度**；黄翔鹏指出小三度在民族音阶发展过程中占重要位置」依音乐考古资料
  - 「埙在八音中属**土音**；《诗经·小雅》有『伯氏吹埙，仲氏吹篪』」依文献 — **埙属于八音中的土**
  - **复原线依专题与非遗资料**：「清朝时期，埙的传承**已经断代**」，直隶人**吴浔源**「复制出**殷代五音孔梨形陶埙**传世」，著《**棠湖埙谱**》——「**发现最早也是唯一正式刊行的埙专用乐谱**」；20 世纪 30 年代末**曹正**制仿古陶埙；**陈重**设计**九孔陶埙**（宜兴紫陶，「标志着中国古埙重新获得了生机」）；**赵良山**（红木十孔埙）1983 年在《**编钟乐舞**》奏《**哀郢**》「仅仅一分钟……轰动中国乃至世界乐坛」（「**中国古埙第一人**」）；1984 年**杜次文**在**洛杉矶奥运会开幕式**奏《**楚歌**》——「**埙乐首次登上世界舞台**」；1993 年**刘宽忍**与**贾平凹**出版埙乐专辑、**张荣华**新工艺「可奏出完整而准确的十二平均律」；1997 年**张维良**第一张埙 CD《**问天**》
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 把一只九孔埙托在掌心，重量出乎意料：同样大小的笛子轻得像一节空管，它却像一块压手的卵石。
 
 | 项 | 内容 |
@@ -140,6 +140,18 @@ source_level: B
 
 下次听见一段像风穿过空瓶子的旋律，先别急着说它悲。它只是把孔开在了土上。
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 埙 |
+| 英文名 | Xun |
+| 站内分类 | I7 |
+| 一句话 | 陶土烧成的腔体乐器 —— 音高由"腔的容积与开口面积"决定，与管长无关 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -237,4 +249,17 @@ The Book of Rites calls the xun the sound of early autumn, and the image is exac
 The line broke once. By the Qing the craft had died, until Wu Xunyuan copied a Shang five-hole pear-shaped xun and left the Tanghu Xunpu, the only xun manual printed. In 1979 Chen Zhong made the first eight-hole xun playable on stage. Resin instruments are cheap now; intonation is not.
 
 Next time a melody goes by like wind over an empty bottle, hold off on calling it sad.
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 埙 |
+| English name | Xun |
+| Site category | I7 |
+| In one line | A fired-clay vessel instrument whose pitch comes from cavity volume and open area, not from any tube length |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

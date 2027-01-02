@@ -31,15 +31,15 @@ sources:
   - "https://www.nidcd.nih.gov/health/taking-care-your-voice"
   - "https://www.nidcd.nih.gov/health/hoarseness"
   - "https://www.asha.org/practice-portal/clinical-topics/voice-disorders/"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 嗓音保护关系到说话、歌唱与工作中的发声需求。嘶哑、发声费力、喉部不适或原本容易的高音突然变难，都是需要留意的变化；这些表现不等于已经确诊声带小结或息肉。
 
 ## 先调整负荷
@@ -81,14 +81,21 @@ NIDCD 建议嘶哑超过三周时就医，尤其没有感冒或流感时。若�
 
 记下何时开始、持续多久、近期用声量、是否伴随感染或反流症状，以及休息后是否改善，会比给自己贴病名更有帮助。恢复过程以日常功能和专业评估为依据，不以“重新唱到最高音”作为唯一标准。
 
-
 ## 相关条目
 
 进一步对照：[[instrument:voice]]、[[instrument:vocal-production]]、[[instrument:children-voice]]、[[instrument:vocal-recording]]、[[concept:timbre]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 嗓音保护 |
+| 英文名 | Vocal health and voice care |
+| 站内分类 | I13 |
+| 一句话 | 识别嗓音疲劳和持续嘶哑，调整用声负荷，并按症状寻求专业评估 |
 :::
 
 ::: en
-
 Voice care supports speaking, singing and occupational needs. Hoarseness, increased effort, discomfort or newly difficult high notes deserve attention. These changes do not by themselves diagnose nodules or polyps.
 
 ## Adjust the load
@@ -133,4 +140,13 @@ Note onset, duration, recent vocal demands, associated illness or reflux symptom
 ## Related entries
 
 See also: [[instrument:voice]], [[instrument:vocal-production]], [[instrument:children-voice]], [[instrument:vocal-recording]], [[concept:timbre]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 嗓音保护 |
+| English name | Vocal health and voice care |
+| Site category | I13 |
+| In one line | Recognise vocal fatigue and persistent hoarseness, adjust vocal load and seek assessment when needed |
 :::

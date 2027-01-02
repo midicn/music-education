@@ -25,11 +25,12 @@ sources:
   - 古典时期四乐章的标准布局（快板 / 慢乐章 / 舞曲或谐谑曲 / 快板）与各乐章常用曲式，为曲式学通行表述
   - 大型作品的三条组织原则（速度弧线 / 调性布局 / 主题联系）为通行分析框架
   - Kostka, Tonal Harmony — 曲式相关章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -29,11 +29,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「响板属**体鸣**乐器，无固定音高 —— 两片木壳互击，材料本身振动」依 Hornbostel–Sachs 分类
   - https://www.acs.psu.edu/drussell/Demos.html · 「凹腔形状使其发声清脆而有穿透力，与实心的敲击棒音色明显不同」依乐器声学
   - 「西班牙传统中常成对使用（一手一对），并有专门的滚奏技法（carretilla）」依西班牙音乐传统
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -91,9 +92,22 @@ source_level: B
 
 地中海的 krotala 是它的远祖，中世纪的欧洲用木制拍板伴舞，18 到 19 世纪西班牙定下了成对持握的形制与滚奏技法。19 世纪它随西班牙题材进入管弦乐，《卡门》里就有。弗拉门戈、西班牙古典与流行编曲今天都还在用它；在管弦乐舞台上，它多半只代表一个词：西班牙。它进管弦乐靠的是舞曲，不是交响写法，谱面上常只写"响板"，具体节奏留给演奏者。
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 响板 |
+| 英文名 | Castanets |
+| 站内分类 | I4 |
+| 一句话 | 成对凹壳碰击发声，通过手指顺序和开合控制节奏 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
+
 ## Two pieces of wood, one cavity
 
 Two pieces of hardwood click in a palm and a dancer's feet land on that click. Castanets look easy, two bits of wood, but there is no stand and no stick: the instrument sits in the hand, and the hand is at once support, control and damper. The material is almost the same as the claves; the difference is whether the shell was hollowed. Ebony or rosewood: the harder the wood, the cleaner the click, and a pair is sold matched.
@@ -147,4 +161,17 @@ Castanets have no fixed pitch; timing, finger sequence, opening and damping shap
 ## From the Mediterranean to the opera house
 
 The krotala of the Mediterranean is a distant ancestor; medieval Europe used wooden clappers for dance; Spain settled the paired hold and the roll in the eighteenth and nineteenth centuries. The orchestra took them up for Spanish subjects, Carmen among them. Flamenco, Spanish classical music and pop arranging still use them, and on an orchestral stage they mostly spell one word: Spain. They entered the orchestra through dance rather than symphonic writing, and a score often says only castanets, leaving the rhythm to the player.
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 响板 |
+| English name | Castanets |
+| Site category | I4 |
+| In one line | Paired concave shells, with rhythm controlled by finger sequence and opening |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

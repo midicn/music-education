@@ -21,11 +21,12 @@ instances:
 sources:
   - 视唱练耳教学方法的通识性介绍；具体课程体系与考试要求因地区与机构而异，不作完整比较
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -177,4 +178,3 @@ Below are just two notes, a major third apart. First name the interval, then try
 - What it is for: [[concept:melody-ear-training|Hearing melody]].
 - Daily routine: [[concept:practice-method|Practice method]].
 :::
-

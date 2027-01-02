@@ -17,11 +17,12 @@ links:
   - "[[glossary:interval]]"
 sources:
   - 音色由分音结构、包络与噪声成分共同决定的通行表述（参 The New Grove Dictionary of Music and Musicians, "Timbre"；ANSI 声学术语）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

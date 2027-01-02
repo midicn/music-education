@@ -30,15 +30,15 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「颤音琴属**体鸣**的有音高乐器」依 Hornbostel–Sachs 分类
   - 「常见音域 F3–F6（三组）」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「共鸣管内的旋转阀周期性遮挡管口，产生的是**音量（振幅）周期性变化**，即 tremolo；不是音高颤动（vibrato）」依乐器声学
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 电机一转，声音开始闪
 
 颤音琴的马达在琴箱下面，一根皮带带着所有共鸣管里的阀片同时旋转。阀片周期性挡住管口，音量一涨一落，听起来像音在闪。转速可以调，慢的时候像呼吸，快的时候像电流。关闭马达后，周期性的音量起伏停止，但铝合金琴条、共鸣管和踏板的作用仍在，乐器仍是颤音琴。
@@ -148,10 +148,18 @@ vibrato 是音高在抖，弦乐与歌声用它；tremolo 是音量在抖，颤�
 ## 相关条目
 
 进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:marimba]]、[[instrument:glockenspiel]]、[[instrument:xylophone]]、[[instrument:tubular-bells]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 颤音琴 |
+| 英文名 | Vibraphone |
+| 站内分类 | I4 |
+| 一句话 | 金属琴条配共鸣管、旋转阀和踏板，电机可产生周期性音量变化 |
 :::
 
 ::: en
-
 ## The motor turns, and the sound begins to flicker
 
 Under the frame a belt drives every vane in every resonator tube at once. The vanes cover the tube mouths in turn, the volume rises and falls, and the note seems to flicker. With the motor off, the periodic volume modulation stops; the aluminium bars, resonators and damper pedal still function, and the instrument remains a vibraphone.
@@ -261,4 +269,13 @@ In 1916 the American Herman Winterhoff added resonator tubes and rotating vanes 
 ## Related entries
 
 See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:marimba]], [[instrument:glockenspiel]], [[instrument:xylophone]], [[instrument:tubular-bells]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 颤音琴 |
+| English name | Vibraphone |
+| Site category | I4 |
+| In one line | Metal bars, resonators, rotating vanes and a damper pedal, with motor-driven amplitude modulation |
 :::

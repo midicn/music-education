@@ -31,11 +31,12 @@ instances:
 sources:
   - 对照线 —— **shougu（维吾尔手鼓 · 达卜）**：**最直接的东支** —— 维吾尔语叫 dap，**框内侧钉挂钩挂三十余枚小铁环**，**无固定音高**，HS 211.311 与本页同格；**pandero（潘德罗）**：**框鼓里的另一极** —— 小钹装在框的外沿且**被敲响**，达夫鼓的环挂在框的内面且**被摇响**；**tambourine（铃鼓）**：**一整套小钹的极端形态**；**talking-drum（说话鼓）**：**用音高说话**，达夫鼓**用余响说话**；**djembe · dunun · balafon · atumpan**：**只有一层膜**的打击乐；**ney · oud · santur · tanbur**：**同一个中东与中亚音乐圈里的邻居**。
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -141,10 +142,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:shougu]]、[[instrument:pandero]]、[[instrument:tambourine]]、[[instrument:talking-drum]]、[[instrument:dunun]]、[[instrument:djembe]]、[[instrument:balafon]]、[[instrument:atumpan]]、[[instrument:santur]]、[[instrument:oud]]、[[instrument:ney]]、[[instrument:tanbur]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 达夫鼓 |
+| 英文名 | The daf |
+| 站内分类 | I12 |
+| 一句话 | 一件乐器，两套发声原理 —— 膜被敲、环被摇 |
 :::
 
 ::: en
-
 A frame drum with a skin looks ordinary until you look inside the hoop: a ring of jingles hangs on the inner wall, and it is never struck.
 
 The membrane gives points — bass, open strokes, finger attacks. The rings give surface — rustle, texture, accents, transitions. That is why one drum sounds like several.
@@ -247,4 +256,13 @@ It carries zikr chanting and sema whirling, and it travelled: the Arabs took it 
 ## Related entries
 
 See also: [[instrument:shougu]], [[instrument:pandero]], [[instrument:tambourine]], [[instrument:talking-drum]], [[instrument:dunun]], [[instrument:djembe]], [[instrument:balafon]], [[instrument:atumpan]], [[instrument:santur]], [[instrument:oud]], [[instrument:ney]], [[instrument:tanbur]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 达夫鼓 |
+| English name | The daf |
+| Site category | I12 |
+| In one line | One drum, two ways of sounding — the skin is struck, the rings are shaken |
 :::

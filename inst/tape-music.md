@@ -35,15 +35,15 @@ sources:
  - **Mellotron 的预言** —— 「**1948-04-23，他设想可以造一种乐器：通过一组预录事件提供管弦乐器的声音——Mellotron 最终实现了这个预言**」（ **采样器的祖先在 1948 年就被「预告」了**；与 hammond-organ/ondes-martenot 同期）
  - **发明人的晚年自白（其他条目少见的自我否定）** —— 「**『遗憾的是，我用了四十年才得出结论：Do-Re-Mi 之外没有路。我自认为是北方挣扎求路的探险者，但我没有找到路。没有路。路在我们身后。』**——Pierre Schaeffer，1995 年去世」→ ** pioneers 的最后一句常常不是总结成就，而是承认边界**（对照 he 音轮风琴创始人 Laurens Hammond 的「形状在发明之初就找到了」——两种截然相反的晚年）
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「磁带机与磁带音乐属**电鸣**（Electrophone · 声音以电-磁方式存储与还原；HS 将媒体播放类归入 electrophone/media）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 1948 年，巴黎一间广播电台的机房里，Pierre Schaeffer 把几段火车录音剪开、接上、倒过来放。他做出来的东西没有乐谱，只有几盘磁带。
 
 | 项 | 内容 |
@@ -55,7 +55,6 @@ source_level: B
 ## 剪开，接上，倒过来
 
 磁带本来是用来存声音的。具体音乐做的事，是把它当乐器演奏：剪接、循环、变速、倒放、叠录。五种操作，把一个存储介质变成了时间乐器。作曲的顺序也跟着倒了——从前是写谱、演奏、听到；现在先有录音，再处理，最后成作品。中间那两个人，乐谱和演奏者，第一次可以同时缺席。
-
 
 ```svg
 <svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The tape music machine: five operations — splicing, looping, speed change, reversal and mixing — turn a storage medium into a temporal instrument; below, the fork between Paris using recorded sound and Cologne using generated signals, and Schaeffer's first experiment removing the attack from a bell recording">
@@ -100,7 +99,7 @@ source_level: B
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="356" fill="#E8C547"> 「具体的」= 那台机车的汽笛本身，不是任何一个 C · 后世：sampling · dub · EDM</text>
- <text x="20" y="374" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="374" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -117,7 +116,6 @@ source_level: B
 
 巴黎用录来的声音，科隆用振荡器造出来的信号。Meyer-Eppler 在 1949 年的文章里把两条路分开，Stockhausen 两边都待过。1958 年，Varèse 的《电子音诗》在布鲁塞尔世博会上由四百只扬声器放出来。七十年后这条分岔还在：一边采样，一边合成。
 
-
 ```range
 {"range":"E0–C8","common":"C2–C7","caption":"磁带音乐的「音域」（声音对象无界 · 图示为可存储与还原的频段示意）","caption_en":"Tape music 「range」 (sound objects are unbounded · the storable, replayable band shown)","note":"磁带音乐设备属电鸣（磁存储与还原）。与传统乐器不同，磁带「音域」由两件事决定：一是录音媒介的频响（约 20 Hz–20 kHz 的可听域），二是声音对象的来源——任何可被录下的声音（劳动、仪式、机械、人声）都是素材。五种操作（剪接、循环、变速、倒放、混音）作用于时间而非音高：变速同时改变音高与时值，倒放反转包络。无固定演奏音域，图示仅示意频响范围。"}
 ```
@@ -131,10 +129,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:theremin]]、[[instrument:hammond-organ]]、[[instrument:ondes-martenot]]、[[instrument:electric-guitar]]、[[concept:timbre]]、[[concept:articulation]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 磁带音乐设备 |
+| 英文名 | Tape music machines |
+| 站内分类 | I11 |
+| 一句话 | 磁带把存储介质变成乐器 —— 作曲第一次始于声音本身，而非谱面 |
 :::
 
 ::: en
-
 In 1948, in a machine room at French radio, Pierre Schaeffer cut several recordings of trains apart, spliced them back together and played some of them backwards. What he made had no score, only reels of tape.
 
 | Item | Value |
@@ -146,7 +152,6 @@ In 1948, in a machine room at French radio, Pierre Schaeffer cut several recordi
 ## Cut, splice, reverse
 
 Tape was built to store sound. Musique concrète played the storage medium as an instrument: splice, loop, change speed, reverse, overdub. Five operations turn a storage device into an instrument of time. The order of composition reverses too. Once it was write, perform, hear; now a recording comes first, then processing, then the work. The two middle figures, the score and the performer, can both be absent.
-
 
 ```svg
 <svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The tape music machine: five operations — splicing, looping, speed change, reversal and mixing — turn a storage medium into a temporal instrument; below, the fork between Paris using recorded sound and Cologne using generated signals, and Schaeffer's first experiment removing the attack from a bell recording">
@@ -191,7 +196,7 @@ Tape was built to store sound. Musique concrète played the storage medium as an
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="356" fill="#E8C547"> 「具体的」= 那台机车的汽笛本身，不是任何一个 C · 后世：sampling · dub · EDM</text>
- <text x="20" y="374" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="374" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -208,7 +213,6 @@ That April he recorded bells and turned the volume knob down at the start of eac
 
 Paris worked with recorded sound; Cologne worked with signals from oscillators. Meyer-Eppler separated the two in a 1949 paper, and Stockhausen spent time on both sides. In 1958 Varèse's Poème électronique played through four hundred loudspeakers at the Brussels World's Fair. Seventy years on the fork is still there: sampling on one side, synthesis on the other.
 
-
 ```range
 {"range":"E0–C8","common":"C2–C7","caption":"磁带音乐的「音域」（声音对象无界 · 图示为可存储与还原的频段示意）","caption_en":"Tape music 「range」 (sound objects are unbounded · the storable, replayable band shown)","note":"磁带音乐设备属电鸣（磁存储与还原）。与传统乐器不同，磁带「音域」由两件事决定：一是录音媒介的频响（约 20 Hz–20 kHz 的可听域），二是声音对象的来源——任何可被录下的声音（劳动、仪式、机械、人声）都是素材。五种操作（剪接、循环、变速、倒放、混音）作用于时间而非音高：变速同时改变音高与时值，倒放反转包络。无固定演奏音域，图示仅示意频响范围。"}
 ```
@@ -222,4 +226,13 @@ In 1995, shortly before his death, Schaeffer admitted it had taken him forty yea
 ## Related entries
 
 See also: [[instrument:theremin]], [[instrument:hammond-organ]], [[instrument:ondes-martenot]], [[instrument:electric-guitar]], [[concept:timbre]], [[concept:articulation]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 磁带音乐设备 |
+| English name | Tape music machines |
+| Site category | I11 |
+| In one line | Tape turned a storage medium into an instrument — composition began with sound itself, not the score |
 :::

@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用儿童音乐教育实践整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -72,8 +73,7 @@ source_level: B
 - [第 22 课 · 弦乐](../../course/course-l22-strings/)
 - [第 25 课 · 打击乐](../../course/course-l25-percussion/)
 - [第 26 课 · 民族乐器](../../course/course-l26-folk/)
-
-
+:::
 
 ::: en
 The easiest way to get music education wrong is to treat it as "learning early". The real goal is different: **wire music together with fun, safety and company.** That connection lasts a lifetime.
@@ -118,5 +118,4 @@ For the starting question “Music with Kids at Home — Where to Start”, the 
 - [Lesson 22 · Strings](../../course/course-l22-strings/)
 - [Lesson 25 · Percussion](../../course/course-l25-percussion/)
 - [Lesson 26 · Folk Instruments](../../course/course-l26-folk/)
-
-
+:::

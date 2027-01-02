@@ -24,11 +24,12 @@ instances:
 sources:
   - 时值记号以比例关系（全 / 二 / 四 / 八 = 2 / 1 / 1/2 / 1/4）表示长短；绝对时长由速度决定，属记谱法通则
   - 附点、连线、休止符与谱号体系为通行记谱规范
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

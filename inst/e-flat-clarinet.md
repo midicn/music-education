@@ -30,12 +30,13 @@ sources:
   - 「高音单簧管为降 E 调移调乐器，记谱比实音低小三度（实音比谱面高小三度）」依通行配器资料
   - 「音域记谱 E3–G6（实音 G3–B♭6）」依通行配器资料
   - 「在管乐团中承担主旋律的高八度加强，在管弦乐中用于极端亮色」依通行配器惯例
-  - ⚠️ 库内没有标题可确认为高音单簧管的曲目 —— 本条给出的是**含该乐器的标准管乐团编制**与**同族单簧管曲目**，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内没有标题可确认为高音单簧管的曲目 —— 本条给出的是**含该乐器的标准管乐团编制**与**同族单簧管曲目**，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -50,7 +51,7 @@ source_level: B
 | **所属族** | 西洋 · 木管（单簧管族 · 高音支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，高音单簧管不在其中 |
 
-> ⚠️ **一个概念上的要点**：注意它的**记谱方向与低音单簧管相反**。
+> 注意： **一个概念上的要点**：注意它的**记谱方向与低音单簧管相反**。
 > 高音单簧管谱面写 C，实际出声高小三度（实音更高）；
 > [[instrument:bass-clarinet|低音单簧管]]谱面写 C，实际出声低大九度（实音更低）。
 > 而同族的标准单簧管谱面写 C、出声低大二度。
@@ -122,7 +123,7 @@ source_level: B
 ## 音域
 
 ```range
-{"range":"G3–B♭6","written":"E3–G6","caption":"高音单簧管的记谱音域与实音音域","caption_en":"The E-flat clarinet: notated range above, sounding range below","note":"⚠️ 降 E 调高音单簧管是移调乐器 —— 实音比谱面高小三度。谱面写 E3–G6，实际出声 G3–B♭6。高音区上限视演奏者指法而定。"}
+{"range":"G3–B♭6","written":"E3–G6","caption":"高音单簧管的记谱音域与实音音域","caption_en":"The E-flat clarinet: notated range above, sounding range below","note":"注意： 降 E 调高音单簧管是移调乐器 —— 实音比谱面高小三度。谱面写 E3–G6，实际出声 G3–B♭6。高音区上限视演奏者指法而定。"}
 ```
 
 - 常见最低记谱音 E3 发实音 G3。
@@ -143,7 +144,7 @@ source_level: B
 {"type":"instrument","gm":"Clarinet","synth":"reed","phrase":["G3","C4","F4","B♭4","F5"],"label":"高音单簧管的音区：实音 G3 到 F5","label_en":"The E-flat clarinet's register — sounding G3 up to F5","hint":"注意高频的紧凑与亮度 —— 通用音色表里没有高音单簧管，这里借单簧管音色近似","hint_en":"Hear the compact brightness. General MIDI has no E-flat clarinet, so a standard clarinet sample stands in."}
 ```
 
-> ⚠️ 关于试听：通用音色表（General MIDI）里没有高音单簧管。
+> 注意： 关于试听：通用音色表（General MIDI）里没有高音单簧管。
 > 上面播放的是单簧管音色，移到它的音区 —— 只能提示音区，不能替代真实音色。
 
 ## 演奏技法
@@ -197,7 +198,6 @@ source_level: B
 
 想比较"乐队里最亮的位置"这个角色，就去看 [[instrument:piccolo|短笛]]：
 同一种功能，另一种驱动方式。
-
 :::
 
 ::: en
@@ -213,7 +213,7 @@ It is the most assertive high woodwind in a wind band, and in an orchestra the i
 | **Family** | Western · Woodwinds (clarinet family, sopranino branch) |
 | **Bayin** | Not applicable — a Chinese system; the E♭ clarinet is outside it |
 
-> ⚠️ **One conceptual point**: note that its **transposition runs the opposite way from the bass clarinet**.
+> 注意： **One conceptual point**: note that its **transposition runs the opposite way from the bass clarinet**.
 > Written C on the E♭ clarinet sounds a minor third **higher**; written C on the
 > [[instrument:bass-clarinet|bass clarinet]] sounds a major ninth **lower**; and on the standard clarinet it
 > sounds a major second lower. All three are instruments in B♭ or E♭, yet **the size and direction of the
@@ -284,7 +284,7 @@ Its situation differs sharply between the two kinds of ensemble:
 ## Range
 
 ```range
-{"range":"G3–B♭6","written":"E3–G6","caption":"高音单簧管的记谱音域与实音音域","caption_en":"The E-flat clarinet: notated range above, sounding range below","note":"⚠️ 降 E 调高音单簧管是移调乐器 —— 实音比谱面高小三度。谱面写 E3–G6，实际出声 G3–B♭6。高音区上限视演奏者指法而定。"}
+{"range":"G3–B♭6","written":"E3–G6","caption":"高音单簧管的记谱音域与实音音域","caption_en":"The E-flat clarinet: notated range above, sounding range below","note":"注意： 降 E 调高音单簧管是移调乐器 —— 实音比谱面高小三度。谱面写 E3–G6，实际出声 G3–B♭6。高音区上限视演奏者指法而定。"}
 ```
 
 - The usual lowest written E3 sounds G3.
@@ -308,7 +308,7 @@ Four cues:
 {"type":"instrument","gm":"Clarinet","synth":"reed","phrase":["G3","C4","F4","B♭4","F5"],"label":"高音单簧管的音区：实音 G3 到 F5","label_en":"The E-flat clarinet's register — sounding G3 up to F5","hint":"注意高频的紧凑与亮度 —— 通用音色表里没有高音单簧管，这里借单簧管音色近似","hint_en":"Hear the compact brightness. General MIDI has no E-flat clarinet, so a standard clarinet sample stands in."}
 ```
 
-> ⚠️ On the audio: the General MIDI set has no E-flat clarinet. An ordinary clarinet sample,
+> 注意： On the audio: the General MIDI set has no E-flat clarinet. An ordinary clarinet sample,
 > moved into its register, is playing above — a hint of range, not the real colour.
 
 ## Playing techniques

@@ -17,11 +17,12 @@ links:
   - "[[glossary:diffusion]]"
 sources:
   - 吸声材料与频率特性，参 Everest & Pohlmann, Master Handbook of Acoustics
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

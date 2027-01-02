@@ -24,11 +24,12 @@ instances:
 sources:
   - 对照线（guanzi 条已写今制管子）——**筚篥是管子的「前世」**：同一条线，古形制（角→竹→木）与丝路传播在本条；guanzi 条讲现代管子与地方戏曲。羌笛也出自「羌胡」（何承天「必栗者，羌胡乐器名也」——筚篥与羌笛同出一个词根，却走向两极：**羌笛留在边塞当乡愁，筚篥进教坊当头管**。唢呐（另一件丝路来）走民间送葬，筚篥进宫廷领奏——**同一条丝路，两种命运**
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -109,6 +110,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:guanzi]]、[[instrument:qiangdi]]、[[instrument:suona]]、[[instrument:guqin-notation]]、[[concept:timbre]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 筚篥 |
+| 英文名 | The bili (ancient Guanzi) |
+| 站内分类 | I7 |
+| 一句话 | 本名是古龟兹语的译音，别名就是音色 —— 一件从丝路来的「悲凉之管」 |
 :::
 
 ::: en
@@ -189,4 +199,13 @@ The old form survives in the west: the Uyghur balaman is still reed, keeps the K
 ## Related entries
 
 See also: [[instrument:guanzi]], [[instrument:qiangdi]], [[instrument:suona]], [[instrument:guqin-notation]], [[concept:timbre]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 筚篥 |
+| English name | The bili (ancient Guanzi) |
+| Site category | I7 |
+| In one line | Its name is a transliteration of Kuchean; its aliases are its timbre — a pipe of sorrow from the Silk Road |
 :::

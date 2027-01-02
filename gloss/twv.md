@@ -15,11 +15,12 @@ links:
   - "[[glossary:hwv]]"
 sources:
   - 泰勒曼 TWV 与 TVWV 的分工，参 The New Grove Dictionary of Music and Musicians, "Telemann, Georg Philipp"；目录本体参 Martin Ruhnke, Telemann-Werke-Verzeichnis（1984）与 Werner Menke, Telemann-Vokalwerke-Verzeichnis（1982）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

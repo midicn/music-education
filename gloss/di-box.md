@@ -19,11 +19,12 @@ sources:
   - DI 盒的阻抗变换与平衡输出，参通行录音教材
   - https://www.radialeng.com/what-di-faq
   - https://www.radialeng.com/di-questions
-updated: 2026-11-03
+updated: 2027-01-02
 reviewed_on: 2026-11-03
 next_review: 2027-05-02
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -19,11 +19,12 @@ example_basis: 本文讨论录音响度或厅堂声场，MIDI 不含原录音的
 sources:
   - https://www.wengercorp.com/downloads/Acoustics_Primer_White_Paper_Wenger.pdf
   - https://www.arup.com/projects/stephen-a-schwarzman-centre-for-the-humanities/
-updated: 2026-11-03
+updated: 2027-01-02
 reviewed_on: 2026-11-03
 next_review: 2027-05-02
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -64,7 +65,6 @@ source_level: B
 在同一厅堂里比较不同座位时，还要把演出编制、观众人数与扩声开关一起记录，才能把座位差异与节目差异分开；若只交换了座位而其他条件不同，听到的变化不能全部归给厅堂。
 
 记录时把空场与满座、扩声开关和测量位置写在同一张表上，才能区分厅堂本身与使用状态带来的变化，也能为下一次选座和演出安排留下可复核的依据。
-
 :::
 
 ::: en
@@ -92,5 +92,4 @@ A MIDI synthesizer does not contain the original hall's impulse response and can
 ## Three questions for listening in the hall
 
 Pick only three checkable questions: whether back-row listeners can hear bow detail in soft strings, whether brass tuttis turn the low end to mud, and whether reverberation feels consistent between the rear stalls and the centre. Write down seat, ensemble and programme; recording the seat, occupancy, amplification state and measurement position in one table separates the hall itself from how it is being used.
-
 :::

@@ -21,11 +21,12 @@ instances:
 sources:
   - Grove Music Online, entry Tonic Sol-fa.
   - Bernarr Rainbow, The Land Without Music (Boydell Press).
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -63,10 +64,6 @@ source_level: B
 ## 相关条目
 
 这条转折属于[[period:romantic]]，术语见[[glossary:scale-degree]]与[[glossary:tonality]]。
-
-## 延伸核对
-
-《主音唱名法与大众识谱》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:scale-degree]]、[[glossary:tonality]]展开。条目附带的 3 条曲库参照（pdmx-001303、mutopia-001066、pdmx-002555）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -104,10 +101,4 @@ Begin with the New Britain tune of Amazing Grace, mostly stepwise, so that singi
 ## Related entries
 
 This turn belongs to [[period:romantic]]; see [[glossary:scale-degree]] and [[glossary:tonality]].
-
-## Verification notes
-
-For Tonic Sol-fa and Mass Sight-Singing, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:scale-degree]], [[glossary:tonality]]. The 3 catalogue references (pdmx-001303, mutopia-001066, pdmx-002555) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
 :::

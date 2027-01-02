@@ -33,12 +33,13 @@ sources:
   - 琴体尺寸取通行制琴数据：琴体长 508 毫米（Dreadnought 体型）、上腰宽 300、腰宽 273、下腰宽 400 毫米，弦长 645 毫米
   - https://www.oxfordmusiconline.com/grovemusic · 定弦 E–A–D–G–B–E 与「记谱比实音高一个八度」属通行乐器学常识
   - X 形音梁为钢弦吉他常用结构（19 世纪中叶起由 C. F. Martin 体系确立），扇形音梁为尼龙弦常用结构，依通行制琴史与工艺叙述
-  - ⚠️ 库内没有标题或作曲家可确认指向「民谣吉他」的曲目 —— 本条给出的 5 首是**吉他族**曲目（同族可对照），音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内没有标题或作曲家可确认指向「民谣吉他」的曲目 —— 本条给出的 5 首是**吉他族**曲目（同族可对照），音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -297,7 +298,6 @@ source_level: B
 往历史看 [[instrument:lute|鲁特琴]]（吉他的复弦祖先）。
 想听"小一号的同一件事"，去 [[instrument:ukulele|尤克里里]] ——
 只有四根弦，但定弦里藏着一个小反直觉。
-
 :::
 
 ::: en

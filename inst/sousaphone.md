@@ -29,11 +29,12 @@ sources:
   - 「音域与大号相同，约 D1–F4」依通行配器资料
   - 「1890 年代由 John Philip Sousa 与美国乐器制造商共同定型并推广」依乐器史
   - 「喇叭口朝前是行进乐队的关键设计 —— 让声音朝观众而不是朝地面」依乐器制作与行进乐队通识
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -50,7 +51,7 @@ source_level: B
 | **所属族** | 西洋 · 铜管（大号族 · 行进支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，苏萨号不在其中 |
 
-> ⚠️ 一个概念上的要点：同一套声学系统，换一种"人机接口"就变成另一件乐器。
+> 注意： 一个概念上的要点：同一套声学系统，换一种"人机接口"就变成另一件乐器。
 > 大号与苏萨号的管长、管径、活塞、音域全都相同 ——
 > 差别只在怎么扛、朝哪儿吹。但正是这两条决定了它们出现在完全不同的场合：
 > 音乐厅里用大号，行进时用苏萨号。
@@ -199,7 +200,6 @@ source_level: B
 铜管部分只剩最后一件：[[instrument:wagner-tuba|瓦格纳大号]] ——
 它用圆号的号嘴配大号式的管身，
 是"号嘴与管身可以分别选配"这条设计自由度的最好例证，也为整个铜管组收尾。
-
 :::
 
 ::: en
@@ -217,7 +217,7 @@ tuba — **the difference is not pitch but where the sound goes.**
 | **Family** | Western · Brass (tuba family, marching branch) |
 | **Bayin** | Not applicable — a Chinese system; the sousaphone is outside it |
 
-> ⚠️ One conceptual point: **the same acoustic system with a different interface becomes a different
+> 注意： One conceptual point: **the same acoustic system with a different interface becomes a different
 > instrument.** A tuba and a sousaphone share tube length, bore, valves and range — they differ only in **how
 > it is carried and where it points.** Yet those two facts put them in entirely different places:
 > a tuba in the concert hall, a sousaphone on the march.

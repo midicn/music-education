@@ -17,11 +17,12 @@ links:
   - "[[glossary:licensing]]"
 sources:
   - Creative Commons 许可条款与 CC0 的区别，参 Creative Commons 官方许可说明；不构成法律意见
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

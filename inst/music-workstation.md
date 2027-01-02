@@ -33,15 +33,15 @@ sources:
  - **House 与 rave 的两大预设** —— 「**M1 的两个预设被 90 年代 house 与 rave 音乐大量使用：『Piano16』与『Organ2』**」—— **对照 DX7 的 E.PIANO 1（1986 年冠军单曲的 40%）：**「**每一台王牌合成器都有一两支统治舞池的预设**」；「**Madonna 的 Vogue · Queen 的 Don't Try So Hard · 后来的 Beyoncé 与 Calvin Harris**」
  - **谱系与软件复刻** —— 「**M1 一直生产到 1995 年底——比它的后继 T 系列停产还久**」；「**Trinity → Triton（1999 · M1 之后 Korg 最成功）→ Kronos**」；「**Korg Legacy Collection 与 iM1 app 软件复刻**」—— **一条从 1988 到今天不断的血脉**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「工作站属**电鸣**（Electrophone · PCM 采样 + 减法处理 + 音序 + 效果的一体机）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 一个箱子，装下一间棚
 
 1988 年之前，做一首曲子要凑一屋子东西：合成器、鼓机、效果机架、音序器，各自一台，各自一套线。Korg M1 把这些塞进一台 61 键琴的背后，定价在职业乐手够得着的地方。
@@ -68,7 +68,7 @@ source_level: B
 
 这也是第一次，世界各地的民族音色作为标准配置出现。两个预设后来统治了舞池：Piano16 与 Organ2，Madonna 的 Vogue、Queen 的 Don't Try So Hard 都用过。M1 一直生产到 1995 年底，比后继的 T 系列还久。
 
-### HS 分类
+## HS 分类
 
 | 项 | 内容 |
 |---|---|
@@ -127,7 +127,7 @@ source_level: B
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="338" fill="#E8C547"> blown bottle：Athan Billias 在大清酒瓶上吹潘笛采样 —— 采样时代的音色设计是满世界找声音</text>
  <text x="20" y="358" font-size="10" fill="#A9A49B"> 第一次「世界音色」成标配 —— 非西方音色从特例变成默认</text>
- <text x="20" y="374" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="374" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -140,8 +140,21 @@ source_level: B
 {"type":"instrument","gm":"Pad 7 (halo)","synth":"bowed","phrase":["C3","G3","C4","E4","G4","C5","E5"],"label":"M1 的 Combi 垫：八种音色一齐起锚（借光环 pad 近似）","label_en":"The M1 Combi pad — eight timbres setting out together (a halo pad stands in)","hint":"M1 的招牌是 Combi——最多八个程序叠在键盘与力度分区上同时演奏。这条 GM Pad 7 采样取其「光环流动」的一面。真实工作站的 two 样特征这里听不出来：一是 8 轨音序器（一台琴里完成整首编曲）；二是那支在大清酒瓶上吹潘笛采来的 blown bottle 音色——采样时代的音色设计是满世界找声音。","hint_en":"The M1's signature is Combi — up to eight programs layered across keyboard and velocity zones at once. This GM Pad 7 takes its halo-flowing side. Two things are absent: the 8-track sequencer（a whole arrangement finished inside one keyboard）, and the blown-bottle timbre — a pan flute blown over a sake bottle, sampled. Sound design in the sampling era meant hunting the world for sound."}
 ```
 
-::: en
+## 条目速览
 
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 硬件工作站 |
+| 英文名 | The music workstation |
+| 站内分类 | I11 |
+| 一句话 | 一个箱子装下整个制作流程 —— M1 与它的 250,000 台 |
+
+## 相关条目
+
+进一步对照：[[instrument:midi-controller|MIDI 控制器]]、[[concept:timbre|音色]]。
+:::
+
+::: en
 ## One box, one studio
 
 Before 1988 a piece of music needed a room of equipment: a synth, a drum machine, an effects rack, a sequencer, each with cables. The Korg M1 put all of it behind one 61-key keyboard at a price a working player could reach. What made it matter was the combination, not any one feature; workstation became a category. It sits outside the bayin: it sorts no materials, only signals.
@@ -162,7 +175,7 @@ One sound in the library was blown: the designer Athan Billias played a pan flut
 
 It was also the first time instruments from around the world shipped as standard rather than as exotica. Two presets came to rule dance music: Piano16 and Organ2, heard on Madonna's Vogue and Queen's Don't Try So Hard. The M1 stayed in production until the end of 1995, longer than its successor.
 
-### HS class
+## HS class
 
 | Item | Content |
 |---|---|
@@ -221,7 +234,7 @@ It was also the first time instruments from around the world shipped as standard
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="338" fill="#E8C547"> blown bottle：Athan Billias 在大清酒瓶上吹潘笛采样 —— 采样时代的音色设计是满世界找声音</text>
  <text x="20" y="358" font-size="10" fill="#A9A49B"> 第一次「世界音色」成标配 —— 非西方音色从特例变成默认</text>
- <text x="20" y="374" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="374" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -233,4 +246,17 @@ It was also the first time instruments from around the world shipped as standard
 ```audiolab
 {"type":"instrument","gm":"Pad 7 (halo)","synth":"bowed","phrase":["C3","G3","C4","E4","G4","C5","E5"],"label":"M1 的 Combi 垫：八种音色一齐起锚（借光环 pad 近似）","label_en":"The M1 Combi pad — eight timbres setting out together (a halo pad stands in)","hint":"M1 的招牌是 Combi——最多八个程序叠在键盘与力度分区上同时演奏。这条 GM Pad 7 采样取其「光环流动」的一面。真实工作站的 two 样特征这里听不出来：一是 8 轨音序器（一台琴里完成整首编曲）；二是那支在大清酒瓶上吹潘笛采来的 blown bottle 音色——采样时代的音色设计是满世界找声音。","hint_en":"The M1's signature is Combi — up to eight programs layered across keyboard and velocity zones at once. This GM Pad 7 takes its halo-flowing side. Two things are absent: the 8-track sequencer（a whole arrangement finished inside one keyboard）, and the blown-bottle timbre — a pan flute blown over a sake bottle, sampled. Sound design in the sampling era meant hunting the world for sound."}
 ```
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 硬件工作站 |
+| English name | The music workstation |
+| Site category | I11 |
+| In one line | One box carrying the whole production chain — the M1 and its 250,000 siblings |
+
+## Related entries
+
+进一步对照：[[instrument:midi-controller|MIDI 控制器]]、[[concept:timbre|音色]]。
 :::

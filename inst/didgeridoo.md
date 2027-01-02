@@ -22,15 +22,15 @@ instances:
 sources:
   - 约尔努的 yidaki、阿纳姆地仪式与性别/社群规定，参 Yothu Yindi Foundation 等公开资料；各地差异并录
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 迪吉里杜管是澳大利亚原住民的长管：一根白蚁蛀空的桉树。人包上蜂蜡吹口，嘴唇一振，整根管子开始说话；没有指孔，也没有按键。
 
 ## 主线：白蚁先做，人后修
@@ -103,7 +103,6 @@ source_level: B
 :::
 
 ::: en
-
 The didgeridoo is an Aboriginal Australian instrument: a eucalyptus trunk hollowed by termites. The maker wraps beeswax around the mouth end, the player's lips set the tube speaking, and there are no finger holes and no keys.
 
 ## The main line: termites first, people second

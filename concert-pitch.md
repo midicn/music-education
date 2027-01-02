@@ -23,11 +23,12 @@ instances:
 sources:
   - A4 = 440 Hz 的国际标准由 1939 年伦敦国际会议建议、后经 ISO 16 确立，为公认事实
   - 1859 年法国确立 435 Hz、巴洛克时期常用 415 Hz，均为乐律史通行记载
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

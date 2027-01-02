@@ -33,15 +33,16 @@ sources:
   - 「曾侯乙编磬出土时大多已压碎粉化，完好的仅 9 枚（1980 年制成复制品）」依随州市政府文物资料
   - 「磬最早见于约 4000 年前的龙山文化遗址（山西襄汾陶寺），为天然大石片打制而成、带穿绳索孔，是最早悬挂的乐器；河南安阳武官村大墓出土商代虎纹大石磬」依考古资料
   - 「磬的形制演变：商代多为上弧下直的不等边三角形；西周至战国上为倨句形、下微弧；汉代以后上下均为倨句形」依考古资料
-  - ⚠️ **音高方向（2026-09-26 修正）**：「磬板**越大、越薄**，其振动发声**越低**；磬板**越小、越厚**，其振动发声**越高**」依板振动原理与《考工记》研究（板振动的频率正比于厚度）
+  - 注意： **音高方向（2026-09-26 修正）**：「磬板**越大、越薄**，其振动发声**越低**；磬板**越小、越厚**，其振动发声**越高**」依板振动原理与《考工记》研究（板振动的频率正比于厚度）
   - 「《考工记·磬氏》：**『已上则磨其旁，已下则磨其端』** —— 音过高就磨两个正面（相对变薄 → 降音），音过低就磨端面（相对变厚 → 升音）；唐贾公彦疏：**『凡乐器，厚则声清，薄则声浊』**」依文献
   - 「清代宫廷编磬**十六枚一组，大小同制，以磬体之薄厚区分音高**，声音由低到高，厚度依次递增」依清宫编磬资料
   - 「磬属于八音中的**石**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -49,7 +50,7 @@ source_level: B
 
 它和[[instrument:bianzhong|编钟]]是一对，两件合奏叫**「金石之声」**，《孟子》里的**「金声玉振」**后来也成了这个组合的名字：钟声起、磬声收。
 
-> ⚠️ 一块石头，音高怎么做出来？
+> 注意： 一块石头，音高怎么做出来？
 > 金属能熔，木头能削，皮能绷紧或放松。
 > 石头既不能熔，也不能加。改音高只剩磨掉一点。
 >
@@ -148,7 +149,7 @@ source_level: B
   减在哪里，决定音往哪走。《考工记·磬氏》：「已上则磨其旁，已下则磨其端」。
   音太高，磨正面变薄，降音；音太低，磨端面变厚，升音。
   唐贾公彦总结成八个字：「凡乐器，厚则声清，薄则声浊。」
-  ⚠️ 材料只减不增，音高仍可双向微调。
+  注意： 材料只减不增，音高仍可双向微调。
 
 这条不可逆留下了考古证据。
 曾侯乙编磬出土时，32 枚完好者只有 9 枚，其余多已压碎粉化。
@@ -255,7 +256,6 @@ source_level: B
 接下来按演奏方式铺量：吹管、弹拨、拉弦、打击。
 每一类里更专门的成员陆续补齐：箫、唢呐、筝、阮、板胡、云锣。
 最新的一条主线来自编磬：同一个目标，材料决定你能走哪条路，以及能不能回头。
-
 :::
 
 ::: en
@@ -265,13 +265,13 @@ It is the partner of the [[instrument:bianzhong|bianzhong]] — the ancients cal
 **"the voice of metal and stone"**, and the phrase **"metal sounding, jade ringing"** (from Mencius) later came to
 name this pairing: **the bell begins, the chime closes.**
 
-> ⚠️ **It forces the hardest question in this batch: how do you make a pitch in a piece of stone?**
+> 注意： **It forces the hardest question in this batch: how do you make a pitch in a piece of stone?**
 > Metal can be melted, wood carved, skin tightened or loosened — but stone **can neither be melted nor
 > added to. The only way to change its pitch is to grind some away.**
 >
 > Hence a property no other instrument here has: **a bianqing's tuning only ever subtracts — material can be ground
 > away and never added back.**
-> (⚠️ The pitch, though, can still move both ways: grind the faces to lower it, the ends to raise it — see the
+> (注意： The pitch, though, can still move both ways: grind the faces to lower it, the ends to raise it — see the
 > Kao Gong Ji section below.)
 >
 > | | Bianzhong | Bianqing |
@@ -374,7 +374,7 @@ This figure is the heart of the page, turning "material decides craft" into a di
   Kao Gong Ji records: "if too high, grind the faces; if too low, grind the ends." Grinding the two faces makes
   the slab relatively thinner → lower; grinding the ends makes it relatively thicker → higher. Jia Gongyan
   (Tang dynasty) summed it up as "thick, and the note is clear; thin, and the note is muddy."
-  ⚠️ Material only ever decreases — but pitch can still be tuned in both directions. That is quantitative
+  注意： Material only ever decreases — but pitch can still be tuned in both directions. That is quantitative
   command of plate vibration, two thousand years early.
 
 And that irreversibility left archaeological evidence: **of the 32 slabs of the Zeng Hou Yi bianqing, only 9

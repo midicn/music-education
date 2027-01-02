@@ -16,11 +16,12 @@ links:
   - "[[glossary:singspiel]]"
 sources:
   - 萨苏埃拉的宫廷起源、大小两种形态与民族舞曲，参 The New Grove Dictionary of Music and Musicians, "Zarzuela"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

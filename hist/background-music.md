@@ -22,11 +22,12 @@ instances:
 sources:
   - Grove Music Online 的 Background music 与 Satie 条目，用于核对家具音乐的概念
   - Joseph Lanza, Elevator Music（St. Martin's Press），用于核对缪扎克与公共空间配乐
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -64,14 +65,6 @@ source_level: B
 ## 相关条目
 
 这条转折属于 [[period:modern]]，音色与空间感见 [[glossary:timbre]]，广播把音乐送进日常，萨蒂的早期风格见 [[period:impressionist]]。
-
-## 延伸核对
-
-《背景音乐》时间坐标落在[[period:modern]]、[[period:impressionist]]；延伸对照围绕[[glossary:timbre]]展开。条目附带的 3 条曲库参照（pdmx-000373、giantmidi-003264、giantmidi-003313）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:modern]]、[[glossary:timbre]]、[[period:impressionist]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
 :::
 
 ::: en
@@ -109,13 +102,4 @@ Begin with Gymnopédie No. 1, slow, its harmony almost unchanging, with no thema
 ## Related entries
 
 The turn belongs to [[period:modern]], with colour and space at [[glossary:timbre]], radio carrying music into daily life, and Satie's early manner at [[period:impressionist]].
-
-## Verification notes
-
-For Background Music, its time coordinate is [[period:modern]], [[period:impressionist]]; further reading centres on [[glossary:timbre]]. The 3 catalogue references (pdmx-000373, giantmidi-003264, giantmidi-003313) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:modern]], [[glossary:timbre]], [[period:impressionist]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

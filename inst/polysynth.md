@@ -33,11 +33,12 @@ sources:
  - **multitimbral（多音色）与复音的关系** —— 「**多音色乐器永远复音，但复音乐器不一定多音色**」；「**有些多音色乐器允许用户指定每个音色保留或允许的复音数**」→ **对照大乐队里的「分谱」：multitimbral 是一个人指挥一个团**
  - **更早的原型** —— 「**Harald Bode 1937 年的 Warbo Formant Orguel 是声部分配复音合成器的原型（archetype of a voice-allocation polyphonic synthesizer）**」—— **比 Novachord（1939）还早两年；Bode 也是 1964 Moog 论文「built on the work of Bode」的那位 Bode**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「复音合成器属**电鸣**（Electrophone · 声部分配或倍频分频的多音合成）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -102,7 +103,7 @@ source_level: B
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="324" fill="#E8C547"> E-mu 暗线：Oberheim Poly 与 Prophet-5 都是与 Dave Rossum 合作开发 —— 两家对手，同一条暗河</text>
  <text x="20" y="344" font-size="10" fill="#A9A49B"> Bode 1937 Warbo Formant Orguel = 声部分配的原型 —— 也是 1964 Moog 论文的那位 Bode（一人两现）</text>
- <text x="20" y="364" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="364" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -142,6 +143,15 @@ Oberheim FVS-1 的办法更直接：四台 SEM 拼起来。SEM 本身就是一�
 ## 相关条目
 
 进一步对照：[[instrument:voltage-control]]、[[instrument:prophet-5]]、[[instrument:minimoog]]、[[instrument:ondes-martenot]]、[[concept:pitch]]、[[concept:harmonic-series]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 复音合成 |
+| 英文名 | Polyphonic synthesis |
+| 站内分类 | I11 |
+| 一句话 | 让合成器同时唱多个音 —— 分频的取巧与声部分配的正路 |
 :::
 
 ::: en
@@ -206,7 +216,7 @@ The price: each pitch name may sound only once at a time. Play C and then high C
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="324" fill="#E8C547"> E-mu 暗线：Oberheim Poly 与 Prophet-5 都是与 Dave Rossum 合作开发 —— 两家对手，同一条暗河</text>
  <text x="20" y="344" font-size="10" fill="#A9A49B"> Bode 1937 Warbo Formant Orguel = 声部分配的原型 —— 也是 1964 Moog 论文的那位 Bode（一人两现）</text>
- <text x="20" y="364" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="364" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -246,4 +256,13 @@ The digital years flattened the numbers: six voices by the mid-1980s, sixteen by
 ## Related entries
 
 See also: [[instrument:voltage-control]], [[instrument:prophet-5]], [[instrument:minimoog]], [[instrument:ondes-martenot]], [[concept:pitch]], [[concept:harmonic-series]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 复音合成 |
+| English name | Polyphonic synthesis |
+| Site category | I11 |
+| In one line | Making the synthesizer sing several notes at once — the octave divider's shortcut and the voice-allocation way |
 :::

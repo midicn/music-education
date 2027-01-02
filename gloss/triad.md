@@ -17,11 +17,12 @@ links:
   - "[[concept:seventh-chord]]"
 sources:
   - 三和弦的构成与四种性质，参 The New Grove Dictionary of Music and Musicians, "Triad"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

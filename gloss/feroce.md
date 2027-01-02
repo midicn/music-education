@@ -17,11 +17,12 @@ links:
   - "[[glossary:tempo]]"
 sources:
   - feroce 的表情含义，参 The New Grove Dictionary of Music and Musicians, "Expression"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -30,6 +31,8 @@ source_level: C
 节奏与音头的鲜明对比可能有助于表达这一性格，但它不允许失去音准、节奏或合奏平衡。具体的起音方式与音色要依乐器、力度和作品风格决定。
 
 深入阅读 → [[glossary:energico]]
+
+在十九世纪歌剧与管弦乐作品中，它常与急促节奏、强硬音头和铜管重音结合；合奏时仍要保持音准与节奏统一，不能把猛烈理解为粗糙。
 :::
 
 ::: en

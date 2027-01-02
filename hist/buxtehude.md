@@ -23,11 +23,12 @@ instances:
 sources:
   - 布克斯特胡德生平、吕贝克圣母教堂职位与 BuxWV 编号，参 The New Grove Dictionary of Music and Musicians, "Buxtehude, Dieterich"
   - 北德管风琴学派与巴赫 1705 年吕贝克之行，参通行布克斯特胡德研究；实例 why 为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,13 +58,9 @@ source_level: B
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["D3","A3","D4","F4","E4","D4","A3","D3"],"label":"布克斯特胡德：固定低音上的建筑","label_en":"Buxtehude: building over a ground bass","hint":"借管风琴近似：低音主题重复四次，每次高音都换一种走法。真正的帕萨卡利亚还要加上脚键盘，低音会更沉。","hint_en":"An organ stands in: the bass theme repeats four times while the upper voice changes its path each time. The real passacaglia adds pedals, and the floor of the sound drops lower."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《布克斯特胡德》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:passacaglia]]、[[glossary:cantata]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（pdmx-000951、mutopia-000583、mutopia-000579、giantmidi-002536）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:baroque]]、[[instrument:organ]]、[[glossary:passacaglia]]、[[glossary:cantata]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:baroque]]、[[instrument:organ]]、[[glossary:passacaglia]]、[[glossary:cantata]]
 :::
 
 ::: en
@@ -92,13 +89,4 @@ His pupils and listeners carried the North German manner onward; Bach's chorale 
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["D3","A3","D4","F4","E4","D4","A3","D3"],"label":"Buxtehude: building over a ground bass","label_en":"Buxtehude: building over a ground bass","hint":"An organ stands in: the bass theme repeats four times while the upper voice changes its path each time. The real passacaglia adds pedals, and the floor of the sound drops lower.","hint_en":"An organ stands in: the bass theme repeats four times while the upper voice changes its path each time. The real passacaglia adds pedals, and the floor of the sound drops lower."}
 ```
-
-## Verification notes
-
-For Dieterich Buxtehude, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:passacaglia]], [[glossary:cantata]]; timbre references include [[instrument:organ]]. The 4 catalogue references (pdmx-000951, mutopia-000583, mutopia-000579, giantmidi-002536) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:baroque]], [[instrument:organ]], [[glossary:passacaglia]], [[glossary:cantata]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

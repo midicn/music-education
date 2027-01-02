@@ -24,11 +24,12 @@ instances:
 sources:
   - 增/减音程的定义（在纯音程或大/小音程基础上再宽/窄一个半音），属乐理通则
   - 增四度与减五度音数相同（6 半音）、历史上有"音乐中的魔鬼"之称，为通行乐史记载
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -119,7 +120,6 @@ source_level: B
 ## 相关条目与对照
 
 [[concept:triad|三和弦]]；[[concept:interval|音程]]；[[concept:chord|和弦]]。
-
 :::
 
 ::: en
@@ -213,5 +213,4 @@ spelling — the clearest demonstration that names belong to notation while size
 ## Related entries and comparisons
 
 [[concept:triad|三和弦]]；[[concept:interval|音程]]；[[concept:chord|和弦]]。
-
 :::

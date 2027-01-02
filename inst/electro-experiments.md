@@ -34,11 +34,12 @@ sources:
  - **Novachord（1939 · 第一台商业化复音合成器）** —— 「Hammond 出品：**163 只真空管**、divide-down 振荡器链，**72 键全部同时发声**；每键九个可选真空管电路塑形波形 + 颤音系统；**空灵的弦乐般音色**」；「**1942 年因战时限制停产，只造了约 1000 台**」—— **Hammond 家族在音轮风琴之外，还悄悄造了第一台复音合成器**
  - **三次实验的「失败」各不相同** —— **Telharmonium**：**太大了**（物理失败——技术对了，时代没跟上）· **Trautonium**：**太特殊了**（市场失败——音色奇、乐器难、只有 Sala 会玩）· **Rhythmicon**：**太早了**（需求失败——那时没人需要节奏机）→ **而它们留下的零件**：音轮（→ Hammond）· 拉带（→ 特雷门/马特诺/Ondes 丝带）· 节奏机（→ drum machine）—— **失败的巨人没有白倒，每一具骨架都被后来者拆去用了**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Telharmonium 属**电机械**（音轮发电）；Trautonium 属**电鸣**（电子振荡 + 亚谐波）；Rhythmicon 属**电鸣**」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -105,7 +106,7 @@ source_level: B
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="330" fill="#E8C547"> Telharmonium 死于电话串音 ——「不知情的电话用户被陌生的电子音乐打断」</text>
  <text x="20" y="352" font-size="10" fill="#A9A49B"> Novachord（1939 · Hammond 出品）：第一台商业化复音合成器（163 真空管 · 72 键全复音）</text>
- <text x="20" y="370" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="370" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -132,8 +133,6 @@ source_level: B
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C3","E3","G3","C4","E4","G4","C5"],"label":"Telharmonium 式的正弦叠加（借暖垫音色近似）","label_en":"A Telharmonium-style sine stack (a warm pad stands in)","hint":"Telharmonium 无任何录音存世——这台 200 吨乐器的声音只存在于目击者的描述里：「非常清澈纯净」，大概指它产生的正弦音。这里借暖垫音色近似正弦叠加。真实早期实验的两样特征这条采样里听不出来：一是加法合成需要「当场」叠加谐波（拉杆/音栓式），二是 Trautonium 的亚音高非谐波音色（在谐波序列的另一半取音）。","hint_en":"No recording of the Telharmonium survives — the sound of the 200-ton instrument exists only in eyewitness prose: 「非常清澈纯净」, likely the sine tones it could produce. A warm pad stands in for the sine stack. Two things are absent here: additive synthesis mixing harmonics live (via stops or drawbars), and the Trautonium's subharmonic, non-harmonic timbre — pitched from the other half of the series."}
 ```
 
-
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 电鸣之下的电机械（Telharmonium 音轮发电）与电鸣（Trautonium/Rhythmicon 电子振荡） |
@@ -144,6 +143,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:theremin]]、[[instrument:hammond-organ]]、[[instrument:electric-guitar]]、[[instrument:ondes-martenot]]、[[concept:harmonic-series]]、[[concept:register]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 电声乐器早期实验 |
+| 英文名 | Early electro-acoustic experiments |
+| 站内分类 | I11 |
+| 一句话 | 三次失败的巨人 —— 200 吨的它、德国的它、第一台节奏机 |
 :::
 
 ::: en
@@ -210,7 +218,7 @@ No recording survives. Witnesses called the sound clear and pure, which is proba
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="330" fill="#E8C547"> Telharmonium 死于电话串音 ——「不知情的电话用户被陌生的电子音乐打断」</text>
  <text x="20" y="352" font-size="10" fill="#A9A49B"> Novachord（1939 · Hammond 出品）：第一台商业化复音合成器（163 真空管 · 72 键全复音）</text>
- <text x="20" y="370" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="370" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -237,8 +245,6 @@ Three failures, three kinds: too big, too special, too early. The tonewheels wen
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C3","E3","G3","C4","E4","G4","C5"],"label":"Telharmonium 式的正弦叠加（借暖垫音色近似）","label_en":"A Telharmonium-style sine stack (a warm pad stands in)","hint":"Telharmonium 无任何录音存世——这台 200 吨乐器的声音只存在于目击者的描述里：「非常清澈纯净」，大概指它产生的正弦音。这里借暖垫音色近似正弦叠加。真实早期实验的两样特征这条采样里听不出来：一是加法合成需要「当场」叠加谐波（拉杆/音栓式），二是 Trautonium 的亚音高非谐波音色（在谐波序列的另一半取音）。","hint_en":"No recording of the Telharmonium survives — the sound of the 200-ton instrument exists only in eyewitness prose: 「非常清澈纯净」, likely the sine tones it could produce. A warm pad stands in for the sine stack. Two things are absent here: additive synthesis mixing harmonics live (via stops or drawbars), and the Trautonium's subharmonic, non-harmonic timbre — pitched from the other half of the series."}
 ```
 
-
-
 | Class | Assignment |
 |---|---|
 | HS class | electrophone, sub-divided: electromechanical（the Telharmonium's tonewheels）and electrophone proper（the Trautonium's and Rhythmicon's electronic oscillation） |
@@ -249,4 +255,13 @@ Three failures, three kinds: too big, too special, too early. The tonewheels wen
 ## Related entries
 
 See also: [[instrument:theremin]], [[instrument:hammond-organ]], [[instrument:electric-guitar]], [[instrument:ondes-martenot]], [[concept:harmonic-series]], [[concept:register]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 电声乐器早期实验 |
+| English name | Early electro-acoustic experiments |
+| Site category | I11 |
+| In one line | Three magnificent failures — the 200-ton Telharmonium, the Trautonium, the Rhythmicon |
 :::

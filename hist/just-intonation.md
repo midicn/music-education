@@ -22,11 +22,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Just intonation".
   - J. Murray Barbour, Tuning and Temperament, A Historical Survey (Michigan State College Press).
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -55,30 +56,6 @@ source_level: B
 ## 相关
 
 音程的数学见[[glossary:interval]]，协和与不协和见[[glossary:consonance]]，这套听法在[[period:renaissance]]的声乐里最清楚，弦乐则把它带进[[instrument:violin]]的日常音准。
-
-## 延伸核对
-
-《纯律与自然音程》时间坐标落在[[period:renaissance]]；延伸对照围绕[[glossary:interval]]、[[glossary:consonance]]展开；音色参照可对照[[instrument:violin]]。条目附带的 3 条曲库参照（m21-000599、pdmx-000912、pdmx-002131）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《纯律与自然音程》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：用简单整数比调音，为什么听起来纯净却难以转调。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-[[glossary:interval|音程]]给出了一条听辨线索——两个音之间的距离，同时用度数与半音数两把尺子量。把它当作尺子量《纯律与自然音程》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-术语层面要分清[[glossary:consonance|协和与不协和]]：听起来「稳」与「需要解决」，但边界随时代移动。回到《纯律与自然音程》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-时间坐标先摆正：[[period:renaissance|文艺复兴音乐]]——声部平等、模仿与印刷术，如何让音乐从教堂走向宫廷与市镇。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
-
-乐器层面先看[[instrument:violin|小提琴]]：四根弦按纯五度定弦，是管弦乐队弦乐组的高音成员。放回《纯律与自然音程》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-读《纯律与自然音程》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -107,28 +84,4 @@ Begin with a Palestrina mass, where voices fuse the thirds. Then Tallis's forty-
 ## Related
 
 The mathematics is [[glossary:interval]], the judgement of sweetness [[glossary:consonance]]; the sound is clearest in [[period:renaissance]] vocal music, and strings carry it into intonation on the [[instrument:violin]].
-
-## Verification notes
-
-For Just Intonation, its time coordinate is [[period:renaissance]]; further reading centres on [[glossary:interval]], [[glossary:consonance]]; timbre references include [[instrument:violin]]. The 3 catalogue references (m21-000599, pdmx-000912, pdmx-002131) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-The article on Just Intonation already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
-
-One sentence fixes the subject: Tuning by simple integer ratios sounds pure, but makes free modulation difficult. Every reference below serves that sentence rather than opening a different topic.
-
-[[glossary:interval|Interval]] gives a listening cue: The distance between two notes, measured both in scale degrees and in semitones. Use it as a ruler on Just Intonation: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-[[glossary:consonance|Consonance and Dissonance]] gives a listening cue: "Stable" versus "needs resolving" — with a border that moves with history. Use it as a ruler on Just Intonation: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-Set the time coordinate first: [[period:renaissance|Renaissance Music]] — Equal voices, imitation and music printing carried music from church to court and town. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
-
-At the level of instruments, start with [[instrument:violin|Violin]]: A four-string bowed instrument tuned in fifths, the upper member of the orchestral strings. Placed inside the forces of Just Intonation, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-Returning to Just Intonation, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

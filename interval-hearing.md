@@ -24,11 +24,12 @@ instances:
 sources:
   - 调内音程听辨与孤立音程听辨的区别（前者以主音为参照、后者脱离脉络），为通行视唱练耳教学表述
   - 同一音程在不同调内位置承担不同功能，为通行和声学与练耳教学结论
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

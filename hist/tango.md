@@ -23,11 +23,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Tango（Oxford University Press），用于核对布宜诺斯艾利斯的年代与人物
   - Robert Farris Thompson, Tango, The Art History of Love（Pantheon Books, 2005），用于核对舞蹈与音乐的关系
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,29 +53,9 @@ source_level: B
 {"type":"instrument","gm":"Tango Accordion","synth":"reed","phrase":["D4","F4","A4","G4","F4","E4","D4","C#4","D4","F4","E4","D4"],"label":"探戈的切分旋律","label_en":"A tango syncopated line","hint":"听三加三加二的重音，句尾常突然收住","hint_en":"Hear the 3+3+2 accents and the sudden stop at the phrase end"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《探戈》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:tango]]展开；音色参照可对照[[instrument:bandoneon]]、[[instrument:violin]]。条目附带的 4 条曲库参照（pdmx-000087、pdmx-000206、pdmx-000107、pdmx-002158）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-理解《探戈》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
-
-先用一句话定位本页：布宜诺斯艾利斯的切分与拥抱，乐队用班多钮说话。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-时间坐标先摆正：[[period:modern|现代]]——1900–1945：调性被拆开，节奏与形式重新发明。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
-
-术语层面要分清[[glossary:tango|探戈]]：阿根廷—乌拉圭的城市舞曲，切分、顿挫、班多钮。回到《探戈》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-要把《探戈》里的器乐色彩听具体，可以对照[[instrument:bandoneon|班多钮]]：德制双音键钮方箱手风琴，却成了阿根廷探戈的国音。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
-
-[[instrument:violin|小提琴]]提供了一条可核对的音色坐标——四根弦按纯五度定弦，是管弦乐队弦乐组的高音成员。拿这条描述去听《探戈》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
-
-条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-读《探戈》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[period:modern]]、[[glossary:tango]]、[[instrument:bandoneon]]、[[instrument:violin]]
 :::
 
 ::: en
@@ -98,28 +79,4 @@ Tango is not Spanish flamenco, whose rhythm and instruments differ. It is not on
 ```audiolab
 {"type":"instrument","gm":"Tango Accordion","synth":"reed","phrase":["D4","F4","A4","G4","F4","E4","D4","C#4","D4","F4","E4","D4"],"label":"A tango syncopated line","label_en":"A tango syncopated line","hint":"Hear the 3+3+2 accents and the sudden stop at the phrase end","hint_en":"Hear the 3+3+2 accents and the sudden stop at the phrase end"}
 ```
-
-## Verification notes
-
-For Tango, its time coordinate is [[period:modern]]; further reading centres on [[glossary:tango]]; timbre references include [[instrument:bandoneon]], [[instrument:violin]]. The 4 catalogue references (pdmx-000087, pdmx-000206, pdmx-000107, pdmx-002158) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-The article on Tango already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
-
-One sentence fixes the subject: A syncopated dance of Buenos Aires, its bands speaking through the bandoneon. Every reference below serves that sentence rather than opening a different topic.
-
-Put Tango back into [[period:modern|Modern]]: 1900–1945: tonality was taken apart, and rhythm and form were reinvented. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
-
-At the level of terms, keep [[glossary:tango|Tango]] distinct: An Argentine-Uruguayan urban dance — syncopated, sharp, with bandoneon. Find one concrete occurrence in Tango, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-To hear the instrumental colour of Tango concretely, compare [[instrument:bandoneon|The bandoneon]]: A German square free-reed box with bisonoric buttons that became the voice of Argentine tango. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
-
-To hear the instrumental colour of Tango concretely, compare [[instrument:violin|Violin]]: A four-string bowed instrument tuned in fifths, the upper member of the orchestral strings. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
-
-The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-Returning to Tango, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

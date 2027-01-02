@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 前六课你学了弦乐、键盘、管乐、打击、民族乐器。这一课是阶段四收官：**把学的合起来听**——听一段音乐，说出"这是什么乐器在响"。音色听辨是"懂乐器"的验收。
 
 ## 这节课你将学到
@@ -82,17 +82,15 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [学音乐最常见的误区](../../start/common-myths/)
 - [怎么练才有效：把「练」拆成三个动作](../../start/deliberate-practice/)
 - [练习类应用怎么挑](../../start/practice-apps/)
 - [「音乐天赋」到底是什么](../../start/talent-what-is-it/)
-
-
+:::
 
 ::: en
-
 In the previous six lessons you learned strings, keyboards, winds, percussion and folk instruments. This lesson is the stage-four finale: **put it all together to listen** — hear a passage and say "what instrument is sounding". Timbre ear training is the "understand instruments" check.
 
 ## What you will learn in this lesson
@@ -157,5 +155,4 @@ The concepts in “Lesson 27 · Timbre Ear Training” recur in the scenarios an
 - [Practice That Works — Three Moves](../../start/deliberate-practice/)
 - [Choosing a Practice App](../../start/practice-apps/)
 - [What Is "Musical Talent", Really?](../../start/talent-what-is-it/)
-
-
+:::

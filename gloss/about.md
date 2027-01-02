@@ -16,6 +16,9 @@ sources:
   - 本站自订说明，据实描述这里的内容范围与编写约定
   - "https://en.wikipedia.org/wiki/Special:Search?search=About%20the%20Glossary · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 
+reviewed_on: 2026-12-31
+next_review: 2027-06-29
+freshness: current
 ---
 
 ::: zh

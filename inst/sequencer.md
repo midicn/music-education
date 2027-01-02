@@ -36,15 +36,15 @@ sources:
  - **ARP 1050：序列化音频（不只电压）** —— 「**ARP 2500 常配 1050 Mix-Sequencer——不同于只产生电压的当代音序器，**1050 也能序列化音频信号——**序列的每一步可以来自完全不同的声源**」；「**8 个位置可以顺序运行或拆成两个独立的四步音序器**；它那**垂直一列 8 个白色方形按钮会亮起指示活动步**」依专题类资料
  - **TR-808 的编程范式（1980 · 详见鼓机条）** —— 「**步进编程：用户在 16 步网格上一次一步输入图样，点按按钮放置声音 · 图样链接：最多 32 个图样链成歌 · accent track：一条独立的力度音序轨道 · 独立输出**」→ **「808 的步进输入工作流成了鼓编程的模板」**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「音序器属**电鸣**（Electrophone · 电压序列发生器）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 八只旋钮排成一行，旁边一只时钟。时钟每走一步，信号就落到下一只旋钮上，走到第八只，回到第一只。
 
 音乐就这样转起来了，没有人按键。演奏者做的事情是在开始之前把每只旋钮拧到一个电压——那一段短小的动机就此定下。
@@ -95,7 +95,7 @@ source_level: B
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="344" fill="#E8C547"> Kraftwerk Autobahn：motorik beats（120–130 BPM 重复 4/4）—— 无限循环第一次成为「公路」本身</text>
- <text x="20" y="364" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="364" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -132,7 +132,7 @@ Kraftwerk 在《Autobahn》里把循环开成了公路：120 到 130 BPM 的 4/4
 
 ARP 的 1050 更进一步：它序列的不只是电压，还有声音本身，每一步可以来自完全不同的声源。到 TR-808，十六步网格成了鼓编程的母语——点按钮放声音，图样串成歌。
 
-### HS 分类
+## HS 分类
 
 HS 分类：电鸣（Electrophone）· 电压序列发生器 · 步进机制 · CV 与门脉冲输出 · 八音：不适用，音序器在八音之外。
 
@@ -142,7 +142,6 @@ HS 分类：电鸣（Electrophone）· 电压序列发生器 · 步进机制 · 
 :::
 
 ::: en
-
 Eight knobs in a row, a clock beside them. Each pulse moves the signal on one knob; at the eighth it returns.
 
 The music runs with nobody at the keys. The player's work happens before: each knob turned to a voltage that sets a short repeating figure.
@@ -193,7 +192,7 @@ The music runs with nobody at the keys. The player's work happens before: each k
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="344" fill="#E8C547"> Kraftwerk Autobahn：motorik beats（120–130 BPM 重复 4/4）—— 无限循环第一次成为「公路」本身</text>
- <text x="20" y="364" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="364" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -230,7 +229,7 @@ Repetition goes stale, so players intervene. Under each step sits a three-way sw
 
 ARP's 1050 sequenced audio too, each step from a different source. By the TR-808 the sixteen-step grid was the mother tongue of drum programming: one button places a sound, patterns chain into a song.
 
-### HS class
+## HS class
 
 HS class: Electrophone · voltage sequence generator · step mechanism · CV and gate output · Bayin: not applicable.
 

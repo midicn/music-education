@@ -27,11 +27,12 @@ sources:
   - "https://hybrid-pedagogy.github.io/openmusictheory/triads.html"
   - 半减七和弦 = 减三和弦 + 小七度（三个音为小三度、小三度、大三度），属和声学通则
   - 大调 vii 级与小调 ii 级上自然产生半减七和弦，为通行和声学表述
-updated: 2026-12-16
+updated: 2027-01-02
 reviewed_on: 2026-12-16
 next_review: 2027-06-14
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

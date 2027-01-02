@@ -24,11 +24,12 @@ instances:
 sources:
   - 音程度数按音级名（含首尾）计数的定义，属乐理通则，各版教科书表述一致
   - 行文为原创，未采用参考源句式
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

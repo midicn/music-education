@@ -21,11 +21,12 @@ instances:
 sources:
   - 只讲榜单与奖项的「机制」不公布具体名次数据；机制描述来自公开资料与通行做法
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -30,15 +30,15 @@ sources:
   - 「1876 年为《尼伯龙根的指环》首演而造，由瓦格纳委托，通常由圆号手演奏」依乐器史
   - 「常以四支为一组（两支次中音 + 两支低音）使用」依通行配器惯例
   - 「号嘴与管身是铜管设计上可分别选配的两个部件 —— 瓦格纳大号是这个自由度的直接实证」依乐器制作通识
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 圆号手放下圆号，从架子上另取一件：号嘴还是那只漏斗形的，管子粗了一圈，喇叭口朝上张开。他没有换乐器，只换了一段管子。
 
 | 项 | 内容 |
@@ -145,10 +145,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:french-horn]]、[[instrument:tuba]]、[[instrument:euphonium]]、[[instrument:bass-trombone]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 瓦格纳大号 |
+| 英文名 | Wagner Tuba |
+| 站内分类 | I3 |
+| 一句话 | 圆号的号嘴配大号式的管身，为《尼伯龙根的指环》而造 |
 :::
 
 ::: en
-
 The horn player sets down his horn and takes another instrument from the rack: same funnel mouthpiece, a wider tube, a bell opening upward. He has not changed instruments. He has changed one length of pipe.
 
 | Item | Content |
@@ -255,4 +263,13 @@ General MIDI has no Wagner tuba, so a horn moved into its register is playing ab
 ## Related entries
 
 See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:french-horn]], [[instrument:tuba]], [[instrument:euphonium]], [[instrument:bass-trombone]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 瓦格纳大号 |
+| English name | Wagner Tuba |
+| Site category | I3 |
+| In one line | A horn mouthpiece on a tuba-like body — built for The Ring of the Nibelung |
 :::

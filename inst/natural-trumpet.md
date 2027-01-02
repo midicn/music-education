@@ -29,12 +29,13 @@ sources:
   - https://www.acs.psu.edu/drussell/Demos.html · 「自然小号只能吹出泛音列上的音，音高由唇部张力与气息选择泛音」依管乐器声学
   - 「巴洛克时期的高音技巧称 clarino，可上探至泛音列第 12 次以上」依乐器史与巴洛克演奏传统
   - 「19 世纪被活塞小号取代，20 世纪随古乐运动复兴」依乐器史
-  - ⚠️ 库内没有标题可确认为自然小号的曲目 —— 本条给出的是**巴洛克小号曲目**（现代小号演奏）作对照，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内没有标题可确认为自然小号的曲目 —— 本条给出的是**巴洛克小号曲目**（现代小号演奏）作对照，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,7 +52,7 @@ source_level: B
 | **所属族** | 西洋 · 铜管（小号族 · 早期支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，自然小号不在其中 |
 
-> ⚠️ **一个概念上的要点**："无阀门"不等于"不会吹"—— 它意味着"音只能从泛音列里挑"。
+> 注意： **一个概念上的要点**："无阀门"不等于"不会吹"—— 它意味着"音只能从泛音列里挑"。
 > 自然小号的高音区泛音密集，所以高音区反而音更多；
 > 低音区泛音稀少，只有几个音可用。
 > 这与现代铜管的直觉相反：对自然号来说，越高越好吹（音越多），越低越难（几乎没有音）。
@@ -166,7 +167,7 @@ source_level: B
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["C4","G4","C5","E5","G5","C6"],"label":"自然小号可用音的一例：C4 到 C6","label_en":"One set of natural trumpet notes — C4 up to C6","hint":"注意这些音都是泛音列上的点，中间没有半音 —— 现代小号演奏的巴洛克曲目用的是同一批音","hint_en":"These notes are points on the harmonic series, with no semitones between them — the same notes a modern trumpet uses for this repertoire."}
 ```
 
-> ⚠️ 关于试听：通用音色表（General MIDI）里没有自然小号。
+> 注意： 关于试听：通用音色表（General MIDI）里没有自然小号。
 > 上面播放的是现代小号音色，音高取自它可用的泛音列 ——
 > 音区与音高是对的，音色比真实的自然小号更亮更硬。
 
@@ -239,7 +240,6 @@ source_level: B
 它们的故事会解释为什么活塞最终赢了。
 
 想直接看结果，就去 [[instrument:tuba|大号]] —— 那条技术线的终点。
-
 :::
 
 ::: en
@@ -257,7 +257,7 @@ astonishing things inside it.
 | **Family** | Western · Brass (trumpet family, early branch) |
 | **Bayin** | Not applicable — a Chinese system; the natural trumpet is outside it |
 
-> ⚠️ **One conceptual point**: **"valveless" does not mean "unplayable" — it means "the notes can only be
+> 注意： **One conceptual point**: **"valveless" does not mean "unplayable" — it means "the notes can only be
 > chosen from the harmonic series". Partials crowd together high up, so the top register has more
 > notes**; the low register is sparse, with only a few.
 > The opposite of modern brass intuition: **on a natural instrument, higher is easier (more notes), lower is
@@ -374,7 +374,7 @@ Four cues:
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["C4","G4","C5","E5","G5","C6"],"label":"自然小号可用音的一例：C4 到 C6","label_en":"One set of natural trumpet notes — C4 up to C6","hint":"注意这些音都是泛音列上的点，中间没有半音 —— 现代小号演奏的巴洛克曲目用的是同一批音","hint_en":"These notes are points on the harmonic series, with no semitones between them — the same notes a modern trumpet uses for this repertoire."}
 ```
 
-> ⚠️ On the audio: the General MIDI set has no natural trumpet. A modern trumpet sample plays
+> 注意： On the audio: the General MIDI set has no natural trumpet. A modern trumpet sample plays
 > above, on notes drawn from the same series — **the register and pitch are right, the tone brighter and
 > harder than the real thing.**
 

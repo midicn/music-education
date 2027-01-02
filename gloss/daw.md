@@ -17,11 +17,12 @@ links:
   - "[[glossary:bit-depth]]"
 sources:
   - 数字音频工作站作为录音、编辑与混音宿主的功能划分，参 The New Grove Dictionary of Music and Musicians, "Computers and music" 与通行录音教材
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

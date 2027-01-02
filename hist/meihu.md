@@ -21,11 +21,12 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 剧种与曲牌条目核对，未引用
   - 《中国戏曲音乐集成》编辑委员会编，中国戏曲音乐集成（中国 ISBN 中心）— 唱腔与主奏核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -53,13 +54,9 @@ source_level: B
 
 常见误解是把眉户当作秦腔的别名，或以为它只说唱不化装。眉户是曲牌体，秦腔是板腔体，两者长期同台而唱腔不同；眉户在清代已化装演出，也演整本大戏，不只现代小戏。迷胡只是民间写法，不是指曲调让人迷糊；听时先数清一句有几个字，再听曲牌在哪一句换。
 
-## 延伸核对
+### 关联条目
 
-《眉户》延伸对照围绕[[glossary:qupai]]、[[glossary:banqiangti]]展开；音色参照可对照[[instrument:sanxian]]。条目附带的 3 条曲库参照（chinafolk-007073、chinafolk-007765、chinafolk-007327）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[glossary:qupai]]、[[instrument:sanxian]]、[[glossary:banqiangti]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[glossary:qupai]]、[[instrument:sanxian]]、[[glossary:banqiangti]]
 :::
 
 ::: en
@@ -86,13 +83,4 @@ Begin with Shaanxi Chang shang liang ge quzi jie xinjiao, a song about the pleas
 ## Common misunderstandings
 
 Meihu is often called another name for Qinqiang, or assumed to be unmounted storytelling. Meihu is qupai form and Qinqiang banqiang form; they shared stages for generations with different singing. Meihu was costumed theatre by the Qing and has full-length plays, not only modern shorts.
-
-## Verification notes
-
-For Meihu, further reading centres on [[glossary:qupai]], [[glossary:banqiangti]]; timbre references include [[instrument:sanxian]]. The 3 catalogue references (chinafolk-007073, chinafolk-007765, chinafolk-007327) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[glossary:qupai]], [[instrument:sanxian]], [[glossary:banqiangti]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

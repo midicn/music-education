@@ -26,11 +26,12 @@ sources:
   - Grove Music Online, entry "China：Song dynasty" (The New Grove Dictionary of Music and Musicians).
   - The Garland Encyclopedia of World Music, Volume 7：East Asia, Routledge.
   - 姜夔《白石道人歌曲》，宋代词乐文献。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

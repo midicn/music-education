@@ -40,13 +40,13 @@ sources:
   - 「《旧唐书·音乐志》（卷 29）「铜拔」条：**『铜拔，亦谓之铜盘，出自西戌及南蛮』** —— 关于锣的早期文献记载之一」依《旧唐书》
   - 「元代后渐入戏曲与民间音乐；明清成为**昆曲**重要伴奏乐器；**18 世纪末传入欧洲，1791 年法国作曲家戈赛克（Gossec）首次将其用于管弦乐**；中国的大锣传播到欧洲后，**成为交响乐队中唯一的中国乐器**」依通行音乐史资料
   - 「大锣属于八音中的**金**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
-
 
 ::: zh
 武将上场，大锣一响，整座戏院都知道该看谁。它从来不做旋律的活。
@@ -177,8 +177,15 @@ source_level: B
 
 进一步对照：[[concept:timbre]]、[[concept:articulation]]、[[instrument:gong]]、[[instrument:yunluo]]、[[instrument:bianzhong]]、[[instrument:tanggu]]、[[instrument:jinghu]]、[[instrument:suona]]。
 
-:::
+## 条目速览
 
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 大锣 |
+| 英文名 | Daluo (great gong) |
+| 站内分类 | I10 |
+| 一句话 | 一块有脐的铜盘 —— 它放弃了音高，换来的是八百米 |
+:::
 
 ::: en
 A general steps on stage, the gong sounds, and the house knows where to look. Melody was never its job. A bronze disc with a boss: a raised plate at the centre, a face sloping away, a rim drilled for a cord. No definite pitch — a job description, not a defect: it needs to carry, and carrying far is not sounding a clear note.
@@ -307,4 +314,12 @@ Which gong you pick is a dynamic marking for the next line. It is not the tam-ta
 
 See also: [[concept:timbre]], [[concept:articulation]], [[instrument:gong]], [[instrument:yunluo]], [[instrument:bianzhong]], [[instrument:tanggu]], [[instrument:jinghu]], [[instrument:suona]].
 
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 大锣 |
+| English name | Daluo (great gong) |
+| Site category | I10 |
+| In one line | A bossed bronze disc that gives up pitch and buys distance instead |
 :::

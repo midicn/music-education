@@ -22,11 +22,12 @@ instances:
 sources:
   - 福雷生平、巴黎音乐学院院长任期与作品编号，参 The New Grove Dictionary of Music and Musicians, "Fauré, Gabriel"
   - 《安魂曲》与法国艺术歌曲的体裁背景，参通行福雷研究；实例 why 为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -56,29 +57,9 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["F#4","A4","C#5","B4","A4","G#4","F#4","E4"],"label":"福雷的呼吸：乐句从弱拍起","label_en":"Fauré's breath: phrases begin off the beat","hint":"借钢琴近似：听第一音轻轻提起，重音落在后面。真正的艺术歌曲里，人声还会把法语的分句带进来。","hint_en":"A piano stands in: hear the first note lift quietly and the weight arrive later. In the real song a voice adds the phrasing of French."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《福雷》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:requiem]]、[[glossary:chamber-music]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（openscore-001329、mutopia-000793、musicnet-000265）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《福雷》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：把法国艺术歌曲与室内乐写得克制而精密的作曲家。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-把《福雷》放回[[period:romantic|浪漫主义]]：1820–1900：个性、钢琴与艺术歌曲把音乐推向表达。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
-
-[[glossary:requiem|安魂曲]]给出了一条听辨线索——为死者祈祷的弥撒，不是任何悼念音乐的统称。把它当作尺子量《福雷》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-容易混淆的地方在[[glossary:chamber-music|室内乐]]：小编制、一人一声部、没有指挥的器乐合奏。读《福雷》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-[[instrument:piano|钢琴]]提供了一条可核对的音色坐标——键盘击弦的弦鸣乐器，能靠触键控制力度，全音域乐器之一。拿这条描述去听《福雷》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
-
-条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-回看《福雷》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
+[[period:romantic]]、[[glossary:requiem]]、[[glossary:chamber-music]]、[[instrument:piano]]
 :::
 
 ::: en
@@ -107,28 +88,4 @@ Fauré pulled French music out of Wagner's shadow toward a light, precise direct
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["F#4","A4","C#5","B4","A4","G#4","F#4","E4"],"label":"Fauré's breath: phrases begin off the beat","label_en":"Fauré's breath: phrases begin off the beat","hint":"A piano stands in: hear the first note lift quietly and the weight arrive later. In the real song a voice adds the phrasing of French.","hint_en":"A piano stands in: hear the first note lift quietly and the weight arrive later. In the real song a voice adds the phrasing of French."}
 ```
-
-## Verification notes
-
-For Gabriel Fauré, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:requiem]], [[glossary:chamber-music]]; timbre references include [[instrument:piano]]. The 3 catalogue references (openscore-001329, mutopia-000793, musicnet-000265) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-Gabriel Fauré can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: The composer who made French song and chamber music precise and restrained. Every reference below serves that sentence rather than opening a different topic.
-
-Historical context is not decoration. The coordinate for [[period:romantic|Romantic]] is: 1820–1900: individuality, piano literature and the art song pushed music toward personal expression. Read it beside the dates and places in Gabriel Fauré; the timeline separates conditions already present at the time from influences that formed only later.
-
-At the level of terms, keep [[glossary:requiem|Requiem]] distinct: The Mass for the dead — not a general label for any music of mourning. Find one concrete occurrence in Gabriel Fauré, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-The easy confusion lies in [[glossary:chamber-music|Chamber Music]]: Small ensemble, one player per part, no conductor. While reading Gabriel Fauré, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
-
-At the level of instruments, start with [[instrument:piano|Piano]]: A keyboard-struck chordophone with touch-sensitive dynamics — one of the few full-range instruments. Placed inside the forces of Gabriel Fauré, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-When reading Gabriel Fauré, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

@@ -21,11 +21,12 @@ instances:
 sources:
   - 考级体系功能的通识性说明；不涉及任何具体机构体系的等级数量、通过率或政策细节
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -159,4 +160,3 @@ Below looks simple, but it presses three dimensions at once: **intonation (you o
 - How basics get standardised: [[concept:practice-method|Practice method]].
 - A path outside exams: [[concept:improvisation|Improvisation]].
 :::
-

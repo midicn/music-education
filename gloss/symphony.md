@@ -17,11 +17,12 @@ links:
   - "[[glossary:tone-poem]]"
 sources:
   - 交响曲的体裁形成、四乐章规范与十九世纪扩张，参 The New Grove Dictionary of Music and Musicians, "Symphony"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -30,6 +31,8 @@ source_level: C
 四个乐章提供性格与调性的对照：首乐章常用奏鸣曲式建立冲突，慢乐章转入抒情，第三乐章保留舞曲节拍，末乐章收束全曲。十九世纪以后规模扩张，贝多芬第九加入合唱，西贝柳斯第七把四章压成一章。听交响曲，先抓乐章之间速度与调性的关系。
 
 **常见误解**：把交响曲当成「放大的奏鸣曲」，或以为必须凑满四个乐章。单乐章、五乐章的作品都存在；决定体裁的是管弦乐队作为整体发声的构思，而不是乐章数目。
+
+站内对照：[[glossary:sonata-form|奏鸣曲式]]、[[glossary:concerto|协奏曲]]、[[glossary:sonata|奏鸣曲]]。
 :::
 
 ::: en

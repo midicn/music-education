@@ -24,11 +24,12 @@ instances:
 sources:
   - 谱号以字母形状得名（G / F / C 谱号），其卷曲或方块所指的线即该音所在，为记谱法通则
   - 高音谱号第二线为 G4、低音谱号第四线为 F3、中音谱号第三线为 C4，为通行记谱规范
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

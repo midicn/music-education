@@ -29,15 +29,15 @@ sources:
   - 「鼓组本身不是一件乐器，而是**多件打击乐器的组合** —— 之所以被视为一个整体，是因为由一个人同时演奏」依乐器史与通行认知
   - 「底鼓与踩镲用脚控制，其余用手持鼓棒击奏 —— 四肢分工是其技法的核心」依通行演奏惯例
   - 「20 世纪初随爵士乐在美国成型，此前各件分散在新奥尔良的行进乐队与剧场乐队里」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 一个人能同时够到什么
 
 鼓手坐下，右脚踩在底鼓踏板上，左脚压着踩镲，两手各一根鼓棒。这个坐姿就是鼓组的定义：把几件打击乐器收进四肢同时够得着的一圈范围里。
@@ -146,10 +146,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:snare-drum]]、[[instrument:bass-drum]]、[[instrument:cymbals]]、[[instrument:latin-percussion]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 爵士鼓组 |
+| 英文名 | Drum Kit |
+| 站内分类 | I4 |
+| 一句话 | 底鼓军鼓嗵鼓镲片组合成一套，由一个人用四肢同时演奏 |
 :::
 
 ::: en
-
 ## How far four limbs reach
 
 A drummer sits down: right foot on the kick pedal, left foot closing the hi-hat, a stick in each hand. The posture defines the instrument — a few drums gathered inside the reach of four limbs.
@@ -258,4 +266,13 @@ That is why the kit evolved alongside recording: double pedals, triggers and pad
 ## Related entries
 
 See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:snare-drum]], [[instrument:bass-drum]], [[instrument:cymbals]], [[instrument:latin-percussion]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 爵士鼓组 |
+| English name | Drum Kit |
+| Site category | I4 |
+| In one line | Kick, snare, toms and cymbals assembled into one set — played by a single person with four limbs |
 :::

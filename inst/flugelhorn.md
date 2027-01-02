@@ -29,16 +29,16 @@ sources:
   - 「降 B 调富鲁格号是移调乐器，记谱比实音高大二度；音域与小号相同」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「富鲁格号的圆锥度大于短号，号嘴更深，因此音色最柔最暗」依管乐器声学
   - 「在爵士里是常用的柔音色彩，在管乐团与铜管重奏里承担柔声部」依通行配器惯例
-  - ⚠️ 库内没有标题可确认为富鲁格号的曲目 —— 本条给出的是**同族小号曲目**作对照，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内没有标题可确认为富鲁格号的曲目 —— 本条给出的是**同族小号曲目**作对照，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 一把更粗的管子
 
 富鲁格号听起来像一支被磨圆了的小号，这不是错觉，是两个尺寸的选择。它和[[instrument:trumpet|小号]]、[[instrument:cornet|短号]]管长一样，指法一样，音域一样，区别只在管身的圆锥度和号嘴的深度。两个参数一起往柔和的方向推，音色就从亮变圆，再变暗。
@@ -125,7 +125,7 @@ source_level: B
 ## 音域
 
 ```range
-{"range":"E3–B♭5","written":"F♯3–C6","caption":"富鲁格号的记谱音域与实音音域","caption_en":"The flugelhorn: notated range above, sounding range below","note":"⚠️ 降 B 调富鲁格号是移调乐器 —— 记谱比实音高大二度。谱面写 F♯3–C6，实际出声 E3–B♭5 —— 与小号、短号完全相同。三兄弟的差别只在音色。"}
+{"range":"E3–B♭5","written":"F♯3–C6","caption":"富鲁格号的记谱音域与实音音域","caption_en":"The flugelhorn: notated range above, sounding range below","note":"注意： 降 B 调富鲁格号是移调乐器 —— 记谱比实音高大二度。谱面写 F♯3–C6，实际出声 E3–B♭5 —— 与小号、短号完全相同。三兄弟的差别只在音色。"}
 ```
 
 实音 E3 到 B♭5，与小号、短号完全一致。常用区 C4 到 C6，甜点在 C4 到 F4，爵士独奏大多停在那里。再往上，深号嘴的代价显出来，C6 以上比小号吃力。
@@ -142,6 +142,18 @@ source_level: B
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["E3","B3","E4","G4","B♭4","E5"],"label":"富鲁格号的常用区：E3 到 E5","label_en":"The flugelhorn's working register — E3 up to E5","hint":"注意比短号更柔更暗的音色 —— 通用音色表里没有富鲁格号，这里借小号音色近似","hint_en":"Hear a softer, darker tone than a cornet's. General MIDI has no flugelhorn, so a trumpet sample stands in."}
 ```
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 富鲁格号 |
+| 英文名 | Flugelhorn |
+| 站内分类 | I3 |
+| 一句话 | 圆锥度与号嘴深度都推到极端的小号族成员，音色最柔最暗 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -232,7 +244,7 @@ So the fingerings carry over and the breathing has to be relearned. A deep cup w
 ## Range
 
 ```range
-{"range":"E3–B♭5","written":"F♯3–C6","caption":"富鲁格号的记谱音域与实音音域","caption_en":"The flugelhorn: notated range above, sounding range below","note":"⚠️ 降 B 调富鲁格号是移调乐器 —— 记谱比实音高大二度。谱面写 F♯3–C6，实际出声 E3–B♭5 —— 与小号、短号完全相同。三兄弟的差别只在音色。"}
+{"range":"E3–B♭5","written":"F♯3–C6","caption":"富鲁格号的记谱音域与实音音域","caption_en":"The flugelhorn: notated range above, sounding range below","note":"注意： 降 B 调富鲁格号是移调乐器 —— 记谱比实音高大二度。谱面写 F♯3–C6，实际出声 E3–B♭5 —— 与小号、短号完全相同。三兄弟的差别只在音色。"}
 ```
 
 Sounding E3 to B♭5, identical to the trumpet and the [[instrument:cornet|cornet]]. The working register is C4 to C6, the sweet spot C4 to F4, where most jazz solos linger. Above that the deep cup exacts its price.
@@ -249,4 +261,16 @@ Wind bands and brass ensembles give it the soft part, though its volume is modes
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["E3","B3","E4","G4","B♭4","E5"],"label":"富鲁格号的常用区：E3 到 E5","label_en":"The flugelhorn's working register — E3 up to E5","hint":"注意比短号更柔更暗的音色 —— 通用音色表里没有富鲁格号，这里借小号音色近似","hint_en":"Hear a softer, darker tone than a cornet's. General MIDI has no flugelhorn, so a trumpet sample stands in."}
 ```
 
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 富鲁格号 |
+| English name | Flugelhorn |
+| Site category | I3 |
+| In one line | The trumpet family's softest member — the extreme of conical bore and deep cup |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

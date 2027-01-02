@@ -13,15 +13,15 @@ order: 950
 sources:
   - 本页为站内专题索引，链接目标均为已发布条目（2026-12-31 核对）。
   - 子条目由站内生成脚本写入并保留各自 sources 字段，可在对应页面逐条复核。
-updated: 2026-12-31
+updated: 2027-01-02
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 本页列出 20 个拆歌实验室，每个实验室围绕一个可回答的听辨问题组织听点、结构图与练习。
 
 - [拆歌实验室：贝多芬《第五交响曲》](../lab-01/) — 核心问题：四音动机如何组织整首作品；串联站点：hist/theo/inst/prod
@@ -44,11 +44,9 @@ source_level: B
 - [拆歌实验室：播客片头声音设计](../lab-18/) — 核心问题：品牌音色、人声清晰度与母带；串联站点：prod/ai/studio
 - [拆歌实验室：AI 生成人声歌曲拆解](../lab-19/) — 核心问题：歌词对齐、人声真实性与许可；串联站点：ai/theo/prod/studio
 - [拆歌实验室：Studio batch-01 代表主题复做](../lab-20/) — 核心问题：从主题、模型对比到 MV 的完整可复现流程；串联站点：studio/ai/hist/prod
-
 :::
 
 ::: en
-
 This page lists 20 song labs, each organised around an answerable listening question with cues, structure maps and practice.
 
 - [Song Lab: Beethoven's Fifth Symphony](../lab-01/) — Core question: 四音动机如何组织整首作品; sites: hist/theo/inst/prod
@@ -71,5 +69,4 @@ This page lists 20 song labs, each organised around an answerable listening ques
 - [Song Lab: Podcast Intro Sound Design](../lab-18/) — Core question: 品牌音色、人声清晰度与母带; sites: prod/ai/studio
 - [Song Lab: Deconstructing AI-Generated Vocal Songs](../lab-19/) — Core question: 歌词对齐、人声真实性与许可; sites: ai/theo/prod/studio
 - [Song Lab: Rebuilding a Studio batch-01 Theme](../lab-20/) — Core question: 从主题、模型对比到 MV 的完整可复现流程; sites: studio/ai/hist/prod
-
 :::

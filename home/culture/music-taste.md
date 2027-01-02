@@ -20,11 +20,12 @@ instances:
 sources:
   - 音乐品味与「接触效应」「社会认同」的关系为音乐社会学/心理学的常见框架；具体比例与群体差异因取样而异
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -22,15 +22,15 @@ instances:
 sources:
   - https://www.oxfordmusiconline.com/grovemusic · 太鼓的类属、nagado-daiko 与 shime-daiko 的皮钉与绳调、能乐与歌舞伎用法，参 Wikipedia "Taiko" 与 Grove "Taiko"；天岩户神话在正文标明为神话
   - https://www.oxfordmusiconline.com/grovemusic · 组太鼓与 Daihachi Oguchi、鬼太鼓座、鼓童的沿革，参 Grove "Taiko" 与团体公开资料；曲库无太鼓录音，实例取 C1 日本旋律作参照
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 「太鼓」不是一件乐器，而是日本鼓的统称：神社里的、能乐舞台上的、祭礼队伍里的，都叫太鼓。把它当成「一种日本大鼓」，就漏掉了它真正的结构——一类鼓，几套制度。
 
 ## 主线：一类鼓，几套制度
@@ -55,7 +55,7 @@ nagado 的皮缘用一排铆钉（byou）固定，音高在制鼓时大体定下
 2. 钉定音，绳调音：两种固定方式决定两种演奏生活。
 3. 从祭礼到组太鼓：听众从神变成观众，鼓点仍靠同一套身体动作。
 
-### HS 分类
+## HS 分类
 
 | HS 类 | 次级类型 | 所属族 | 关键特征 | 音域 | 制度 |
 |---|---|---|---|---|---|
@@ -91,11 +91,9 @@ nagado 的皮缘用一排铆钉（byou）固定，音高在制鼓时大体定下
 ```audiolab
 {"type":"instrument","gm":"Taiko Drum","synth":"perc","phrase":["D2","D2","A2","D3","A2","D2"],"label":"太鼓：低—高—回低","label_en":"Taiko: low, high, back to low","hint":"通用音色表里有 Taiko Drum，但它只是一只鼓的采样，不是一整类太鼓。低音代表长胴鼓的胴鸣，高音代表缔太鼓收紧的鼓面；真实的皮钉张力、桴落点的差别、多鼓合奏时的低频耦合，这条试听件给不了。","hint_en":"The General MIDI table does have a Taiko Drum, but it is a sample of one drum, not a whole class. The low note stands for the body sound of a long drum, the high note for a tightened shime-daiko; the real tack tension, the difference between centre and rim, and the low-frequency coupling of several drums are beyond this sample."}
 ```
-
 :::
 
 ::: en
-
 In Japanese, "taiko" is not one instrument but the word for drums as a class: the drum at a shrine, on the Noh stage, or in a festival procession. Treat it as "a kind of Japanese bass drum" and you miss the structure — one class, several institutions.
 
 ## The main line: a class, not an instrument
@@ -120,7 +118,7 @@ The Western bass drum is double-headed and aims at a mass of low frequency; a ta
 2. Tacks fix, ropes tune: two mountings produce two kinds of musical life.
 3. From festival to kumi-daiko: the listener changes from kami to audience, but the strokes remain the same body work.
 
-### HS classification
+## HS classification
 
 | HS class | Sub-type | Family | Key features | Compass | Institution |
 |---|---|---|---|---|---|

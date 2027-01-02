@@ -16,11 +16,12 @@ links:
   - "[[glossary:suspension]]"
 sources:
   - 十一和弦的叠置与音级冲突，参 The New Grove Dictionary of Music and Musicians, "Chord"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

@@ -30,15 +30,15 @@ sources:
   - https://www.acs.psu.edu/drussell/Demos.html · 「只能用一条管子的泛音列；实际可用的从**第 2 泛音**起（基音通常吹不出来），越往上音越密」依声学通识
   - https://www.acs.psu.edu/drussell/Demos.html · 「第 7 泛音比十二平均律上的同名音低约 31 音分」依声学计算（7 次谐波与平均律的固定偏差）
   - 「换调靠更换不同长度的接管（弯管）」依乐器史；加阀之后的圆号才获得完整半音阶
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 一段管子，别无其他
 
 猎号是一段金属圆锥管，一头号嘴，一头喇叭口。没有阀，没有指孔，没有滑管。弯成月牙形或者盘上几圈，只是为了好携带，管长一点没变，音也就一点没变。演奏者能改变的只有嘴唇的松紧。
@@ -134,6 +134,18 @@ source_level: B
 {"type":"instrument","gm":"French Horn","synth":"brass","phrase":["C3","G3","C4","E4","G4","B♭4"],"label":"猎号的可用音：C3 · G3 · C4 · E4 · G4 · B♭4","label_en":"The hunting horn's available notes — C3, G3, C4, E4, G4, B♭4","hint":"注意这是一串「跳进」：中间的音根本没有 —— 通用音色表里只有现代圆号，这里借它近似","hint_en":"Notice the leapfrogging: the notes in between simply do not exist. General MIDI has only a modern French horn, used here as a stand-in."}
 ```
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 猎号 |
+| 英文名 | Hunting Horn |
+| 站内分类 | I6 |
+| 一句话 | 没有阀、没有指孔的金属号 —— 只能用一条管子泛音列上的几个点 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -233,4 +245,16 @@ The instrument began as a communication device. Gathering, sighting and the kill
 {"type":"instrument","gm":"French Horn","synth":"brass","phrase":["C3","G3","C4","E4","G4","B♭4"],"label":"猎号的可用音：C3 · G3 · C4 · E4 · G4 · B♭4","label_en":"The hunting horn's available notes — C3, G3, C4, E4, G4, B♭4","hint":"注意这是一串「跳进」：中间的音根本没有 —— 通用音色表里只有现代圆号，这里借它近似","hint_en":"Notice the leapfrogging: the notes in between simply do not exist. General MIDI has only a modern French horn, used here as a stand-in."}
 ```
 
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 猎号 |
+| English name | Hunting Horn |
+| Site category | I6 |
+| In one line | A metal horn with no valves and no holes — it can only reach the few points of one tube's harmonic series |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

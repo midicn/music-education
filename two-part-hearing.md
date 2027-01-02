@@ -25,11 +25,12 @@ sources:
   - 《视唱练耳教程》第二册，人民音乐出版社，二声部与多声部听辨章节
   - 贾斯汀《对位法》，人民音乐出版社，二声部写作与声部独立部分
   - Hindemith, The Craft of Musical Composition, 关于两声部纵向结合的章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

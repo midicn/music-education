@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 上一课你学了 DAW。这一课讲**混音**：把多轨（人声/鼓/贝斯/其他）合成"能听的东西"。混音四件事：平衡、均衡、动态、空间——顺序对了才不白修。
 
 ## 这节课你将学到
@@ -81,7 +81,7 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [乐队排练与分轨](../../scene-band-rehearsal/)
 - [给客户交付成品](../../scene-client-delivery/)
@@ -94,11 +94,9 @@ source_level: B
 - [短视频背景乐](../../scene-short-video/)
 - [婚礼视频配乐](../../scene-wedding-video/)
 - [想写歌、做编曲，从哪入手](../../start/goal-make-music/)
-
-
+:::
 
 ::: en
-
 In lesson twenty-nine you learned the DAW. This lesson covers **mixing**: turning multitracks (vocal/drums/bass/other) into "something listenable". Four mixing things: balance, EQ, dynamics, space — in the right order or you waste effort.
 
 ## What you will learn in this lesson
@@ -169,5 +167,4 @@ The concepts in “Lesson 30 · Mixing Concepts” recur in the scenarios and st
 - [Music for Short Video](../../scene-short-video/)
 - [Scoring a Wedding Video](../../scene-wedding-video/)
 - [Want to Write and Arrange Music? Start Here](../../start/goal-make-music/)
-
-
+:::

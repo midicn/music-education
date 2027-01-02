@@ -17,11 +17,12 @@ links:
   - "[[glossary:dolce]]"
 sources:
   - appassionato 的表情含义与演奏传统，参 The New Grove Dictionary of Music and Musicians, "Appassionato"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -30,6 +31,8 @@ source_level: C
 可从乐句的推进、重音和动态对比理解。它没有固定的速度或音量要求；改变速度、延长音值或增加揉弦，应有谱面与风格依据。
 
 深入阅读 → [[glossary:espressivo]]
+
+它常出现在需要明显情绪推进的段落，例如奏鸣曲展开部或歌剧高潮；处理时应让张力来自乐句方向与层次，而不是一味加快或加重。
 :::
 
 ::: en

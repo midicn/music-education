@@ -21,11 +21,12 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与曲目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -53,27 +54,9 @@ source_level: B
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D4","F4","G4","A4","G4","F4","D4"],"label":"马头琴式的长音与滑奏","label_en":"Matouqin-style long notes and slides","hint":"听长音怎样保持，再听滑音如何连接句尾","hint_en":"Hear the sustained tone and the slide that links phrase ends"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《蒙古族长调》延伸对照围绕[[glossary:gongdiao]]、[[glossary:shange]]展开；音色参照可对照[[instrument:matouqin]]。条目附带的 3 条曲库参照（essen-008822、essen-008848、essen-008680）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-《蒙古族长调》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
-
-先用一句话定位本页：草原牧歌，字少腔长，诺古拉装饰与自由节奏是标志。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-要把《蒙古族长调》里的器乐色彩听具体，可以对照[[instrument:matouqin|马头琴]]：整个拉弦段唯一的例外 —— 它的弓不夹在弦之间。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
-
-[[glossary:gongdiao|宫调]]给出了一条听辨线索——中国传统音乐里调高与调式的合称。把它当作尺子量《蒙古族长调》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-术语层面要分清[[glossary:shange|山歌]]：在山野田间唱的歌，节奏自由、音调高亢，多即兴。回到《蒙古族长调》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与曲目核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-读《蒙古族长调》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[instrument:matouqin]]、[[glossary:gongdiao]]、[[glossary:shange]]
 :::
 
 ::: en
@@ -100,26 +83,4 @@ A common mistake is to treat long song as simply slow song. Its rhythm is free b
 ```audiolab
 {"type": "instrument", "gm": "Fiddle", "synth": "bowed", "phrase": ["D4", "F4", "G4", "A4", "G4", "F4", "D4"], "label": "Matouqin-style long notes and slides", "label_en": "Matouqin-style long notes and slides", "hint": "听长音怎样保持，再听滑音如何连接句尾", "hint_en": "Hear the sustained tone and the slide that links phrase ends"}
 ```
-
-## Verification notes
-
-For Mongolian Long Song, further reading centres on [[glossary:gongdiao]], [[glossary:shange]]; timbre references include [[instrument:matouqin]]. The 3 catalogue references (essen-008822, essen-008848, essen-008680) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-The article on Mongolian Long Song already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
-
-One sentence fixes the subject: The grassland long song of the Mongols, with few words, long melisma, nuglaa ornaments and free rhythm. Every reference below serves that sentence rather than opening a different topic.
-
-To hear the instrumental colour of Mongolian Long Song concretely, compare [[instrument:matouqin|Matouqin]]: The one exception in the whole bowed-string family — its bow does not sit between the strings. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
-
-At the level of terms, keep [[glossary:gongdiao|Gongdiao]] distinct: The Chinese concept pairing pitch level with modal colour. Find one concrete occurrence in Mongolian Long Song, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-[[glossary:shange|Shange (Mountain Songs)]] gives a listening cue: Open-air songs with free rhythm, high tessitura and improvised verses. Use it as a ruler on Mongolian Long Song: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-When reading Mongolian Long Song, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

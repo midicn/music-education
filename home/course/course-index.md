@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程目录，链接目标为已发布条目（2026-12-18 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 欢迎来到音乐课。这门课从零起步，目标是让你**从不知道走到专业**——相当于读完大学音乐课程的核心内容。五阶段 32 课，每课都有讲解、示意图、练习和验收，学完每一课你都能说出"我会了什么"。
 
 ## 课程目录
@@ -82,7 +82,6 @@ source_level: B
 :::
 
 ::: en
-
 Welcome to the music course. It starts from zero and aims to take you **from not knowing to advanced** — the core of a university music curriculum. Five stages, 32 lessons, each with explanation, diagrams, exercises and a self-check. After each lesson you can say "what I can do now".
 
 ## Course catalogue

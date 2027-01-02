@@ -25,11 +25,12 @@ sources:
   - 离调指某一级被短暂处理成临时主音，与转调以是否真正建立新中心区分，属和声学通则
   - 副属和弦与临时导音是造成离调的主要手段，为通行和声学表述
   - Kostka, Tonal Harmony — 声部进行与和声功能相关章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

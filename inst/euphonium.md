@@ -29,11 +29,12 @@ sources:
   - 「音域约 A1–B♭4」依通行配器资料
   - 「记谱惯例有两套：英式铜管乐队按降 B 调移调记谱；美式管乐团与独奏曲多用 C 调实音记谱」依通行惯例
   - 「名称源自希腊语，意为「悦耳的声音」」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,7 +52,7 @@ source_level: B
 | **所属族** | 西洋 · 铜管（大号族 · 中低音支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，上低音号不在其中 |
 
-> ⚠️ **一个概念上的要点**：同一件乐器可以有两套记谱惯例，取决于它在什么编制里。
+> 注意： **一个概念上的要点**：同一件乐器可以有两套记谱惯例，取决于它在什么编制里。
 > 英式铜管乐队按降 B 调移调记谱；美式管乐团与独奏曲多用 C 调实音记谱。
 > 这与[[instrument:tuba|大号]]的情况完全一样 —— 说明记谱惯例是"编制约定"，不是"乐器属性"。
 
@@ -141,7 +142,7 @@ source_level: B
 {"type":"instrument","gm":"Tuba","synth":"brass","phrase":["A1","A2","D3","A3","B♭3"],"label":"上低音号的常用区：A1 到 B♭3","label_en":"The euphonium's working register — A1 up to B♭3","hint":"注意比大号更灵活、更接近人声的音色 —— 通用音色表里没有独立的上低音号，这里借大号音色近似","hint_en":"Hear how much more flexible and voice-like it is than a tuba. General MIDI has no euphonium, so a tuba sample stands in."}
 ```
 
-> ⚠️ 关于试听：通用音色表（General MIDI）里没有独立的上低音号（只有 Tuba）。
+> 注意： 关于试听：通用音色表（General MIDI）里没有独立的上低音号（只有 Tuba）。
 > 上面播放的是大号音色，音区上移到它的常用范围 —— 只能提示音区，不能替代真实音色。
 
 ## 家族与近亲
@@ -186,7 +187,6 @@ source_level: B
 
 铜管组还剩两件：[[instrument:sousaphone|苏萨号]]（为行进而改造的大号）
 与 [[instrument:wagner-tuba|瓦格纳大号]]（号嘴与管身分别选配的实证）。
-
 :::
 
 ::: en
@@ -204,7 +204,7 @@ different characters: **the bass trombone gives a line an edge; the euphonium gi
 | **Family** | Western · Brass (tuba family, tenor-bass branch) |
 | **Bayin** | Not applicable — a Chinese system; the euphonium is outside it |
 
-> ⚠️ One conceptual point: **one instrument can carry two notation conventions, depending on the
+> 注意： One conceptual point: **one instrument can carry two notation conventions, depending on the
 > ensemble. British brass bands write it as a B♭ transposing** instrument; American wind bands and most
 > solo music use C at sounding pitch. Exactly as with the [[instrument:tuba|tuba]] — showing that
 > notation convention is an ensemble agreement, not a property of the instrument.
@@ -296,7 +296,7 @@ Four cues:
 {"type":"instrument","gm":"Tuba","synth":"brass","phrase":["A1","A2","D3","A3","B♭3"],"label":"上低音号的常用区：A1 到 B♭3","label_en":"The euphonium's working register — A1 up to B♭3","hint":"注意比大号更灵活、更接近人声的音色 —— 通用音色表里没有独立的上低音号，这里借大号音色近似","hint_en":"Hear how much more flexible and voice-like it is than a tuba. General MIDI has no euphonium, so a tuba sample stands in."}
 ```
 
-> ⚠️ On the audio: the General MIDI set has no separate euphonium (only Tuba). A tuba sample
+> 注意： On the audio: the General MIDI set has no separate euphonium (only Tuba). A tuba sample
 > moved up into its register is playing above — a hint of range, not the real colour.
 
 ## The family

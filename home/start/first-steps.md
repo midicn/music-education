@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用教学实践整理，不涉及外部数据引用
   - 涉及的旋律均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -64,13 +65,14 @@ source_level: B
 - [第 3 课 · 节奏与拍子](../../course/course-l03-rhythm/)
 - [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
 
-## 一页执行清单
+### 一页执行清单
 
 - 选一段 15–30 秒的短材料，标出拍点与最难的三个位置。
 - 每天用慢速完成一次完整演奏，并录下一遍用于次日对照。
 - 一周后只比较同一段落的可完成度与稳定度，不用“练了多久”替代结果。
 
 若连续几天都卡在同一处，先减小片段、降低速度或拆开左右手，而不是从头反复重来。
+:::
 
 ::: en
 Choose a small, finishable goal: recognising sections in a short piece, playing a melody, or writing eight bars in software. Different goals call for different knowledge and practice.
@@ -106,5 +108,4 @@ For the starting question “First Steps — Where to Begin with Music”, the l
 - [Lesson 1 · What Sound Is](../../course/course-l01-sound/)
 - [Lesson 3 · Rhythm and Metre](../../course/course-l03-rhythm/)
 - [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
-
-
+:::

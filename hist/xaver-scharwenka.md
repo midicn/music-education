@@ -23,11 +23,12 @@ instances:
 sources:
   - 沙尔文卡生平、波森出身与柏林音乐学院创办，参 The New Grove Dictionary of Music and Musicians, "Scharwenka, Franz Xaver"
   - 十九世纪波兰舞曲与柏林钢琴学派的背景，参通行沙尔文卡研究；实例 why 为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,13 +58,9 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","G4","F4","D4","B3","G3","C4","E4","G4","C5"],"label":"沙尔文卡的舞曲——重音落在第二拍","label_en":"Scharwenka's dance: the accent on the second beat","hint":"借钢琴近似，听三拍子里被强调的第二拍。真正的玛祖卡还会把重音移到第三拍，并加装饰。","hint_en":"A piano stands in: hear the second beat pressed in triple time. A real mazurka also shifts the accent to the third beat and adds ornament."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《沙尔文卡》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:polonaise]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-010717、giantmidi-010719、giantmidi-010727、giantmidi-010712）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:romantic]]、[[instrument:piano]]、[[glossary:polonaise]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:romantic]]、[[instrument:piano]]、[[glossary:polonaise]]
 :::
 
 ::: en
@@ -92,13 +89,4 @@ Scharwenka is remembered for two things. He was a leading organiser of piano tea
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["G3","B3","D4","G4","F4","D4","B3","G3","C4","E4","G4","C5"],"label":"Scharwenka's dance: the accent on the second beat","label_en":"Scharwenka's dance: the accent on the second beat","hint":"A piano stands in: hear the second beat pressed in triple time. A real mazurka also shifts the accent to the third beat and adds ornament.","hint_en":"A piano stands in: hear the second beat pressed in triple time. A real mazurka also shifts the accent to the third beat and adds ornament."}
 ```
-
-## Verification notes
-
-For Franz Xaver Scharwenka, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:polonaise]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-010717, giantmidi-010719, giantmidi-010727, giantmidi-010712) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:romantic]], [[instrument:piano]], [[glossary:polonaise]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

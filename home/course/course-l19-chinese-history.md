@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 前面听的都是西方史。这一课回到中国——**骨笛、编钟、燕乐、学堂乐歌**，中国音乐自己的两千年。它和西方是两套体系（五声、线谱/工尺、纵向/横向思维），这一课把中国脉络建起来。
 
 ## 这节课你将学到
@@ -81,15 +81,13 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [想了解音乐史，从哪开始](../../start/goal-history/)
 - [想研究音乐，从哪入手](../../start/goal-research/)
-
-
+:::
 
 ::: en
-
 All previous lessons were Western history. This lesson returns to China — **bone flutes, chime bells, court music, school songs**, two thousand years of Chinese music's own thread. It and the West are two systems (pentatonic, line/gongche notation, vertical/horizontal thinking); this lesson builds the Chinese thread.
 
 ## What you will learn in this lesson
@@ -151,5 +149,4 @@ The concepts in “Lesson 19 · History of Chinese Music” recur in the scenari
 
 - [Want to Explore Music History?](../../start/goal-history/)
 - [Want to Study Music Seriously?](../../start/goal-research/)
-
-
+:::

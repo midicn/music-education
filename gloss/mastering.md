@@ -17,11 +17,12 @@ links:
   - "[[glossary:stems]]"
 sources:
   - 母带工序与响度，参 Bob Katz, Mastering Audio 与通行母带教材
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

@@ -33,11 +33,12 @@ sources:
   - https://www.yamaha.com/en/musical_instrument_guide/ · **hybrid 钢琴与静音钢琴（两条反向的路）** —— 「**hybrid pianos：blending the physical mechanisms of acoustic pianos with advanced sound sampling——Kawai 旗舰 hybrid 高达 $55,000**」；「**Silent pianos：真钢的击弦机 + 静音练习（hammer bar 止住琴槌不击弦 + 耳机）**」；「**Yamaha Disklavier / Bösendorfer CEUS：用电磁螺线管与 MIDI 取代机械纸卷的自动钢琴**」→ **一条路是「电子的往真做」，另一条是「真的往电子加」——两条路在中间相遇**
   - **中国节点（2001）** —— 「**2001 年高校扩招，电钢琴进入专业音乐教室，推动教学普及**」；「**2015 年前后智能电钢爆发，适配网课、集体课、家庭练琴**」——**数码钢琴的「教学普及」在中国有明确的时间节点**
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「数字钢琴属**电鸣**（Electrophone · PCM 采样回放 + 共鸣建模）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -88,7 +89,7 @@ source_level: B
   <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
     <text x="20" y="330" fill="#E8C547">DX7 的 E.PIANO 1 替代 Rhodes —— 两次 digitisation，同一位主角（先「算」进预设，后「录」进采样）</text>
     <text x="20" y="350" font-size="10" fill="#A9A49B">hybrid 与静音：两条反向的路在中间相遇（Kawai hybrid $55,000 ｜ Silent Piano）</text>
-    <text x="20" y="370" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+    <text x="20" y="370" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
   </g>
 </svg>
 ```
@@ -122,6 +123,15 @@ Fender Rhodes 用音叉，温暖、边缘发糊，爵士融合与 R&B 的键盘�
 ## 相关条目
 
 进一步对照：[[instrument:dx7-fm]]、[[instrument:piano]]、[[instrument:hammond-organ]]、[[instrument:samplers]]、[[concept:timbre]]、[[concept:pitch]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 数字钢琴 |
+| 英文名 | The digital piano |
+| 站内分类 | I11 |
+| 一句话 | 两条技术线的合流 —— Rhodes 的舞台与 Clavinova 的客厅 |
 :::
 
 ::: en
@@ -172,7 +182,7 @@ A digital piano has no vibrating source. It plays a recording.
   <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
     <text x="20" y="330" fill="#E8C547">DX7 的 E.PIANO 1 替代 Rhodes —— 两次 digitisation，同一位主角（先「算」进预设，后「录」进采样）</text>
     <text x="20" y="350" font-size="10" fill="#A9A49B">hybrid 与静音：两条反向的路在中间相遇（Kawai hybrid $55,000 ｜ Silent Piano）</text>
-    <text x="20" y="370" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+    <text x="20" y="370" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
   </g>
 </svg>
 ```
@@ -206,4 +216,13 @@ After 2001, electric pianos arrived in Chinese music classrooms; around 2015, sm
 ## Related entries
 
 See also: [[instrument:dx7-fm]], [[instrument:piano]], [[instrument:hammond-organ]], [[instrument:samplers]], [[concept:timbre]], [[concept:pitch]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 数字钢琴 |
+| English name | The digital piano |
+| Site category | I11 |
+| In one line | Two technical lines converging — the Rhodes on stage, the Clavinova in the living room |
 :::

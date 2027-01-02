@@ -21,11 +21,12 @@ instances:
 sources:
   - Simon Reynolds, Energy Flash（Faber, 1998 及 2013 修订版），用于核对 Croydon 与 FWD>> 场景
   - The Cambridge Companion to Electronic Music, edited by Nick Collins and Julio d'Escrivan（Cambridge University Press, 2007），用于核对低频与半速节奏的写法
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -50,31 +51,9 @@ dubstep 不等于 2010 年代北美体育场里的 drop 音乐，那只是它的
 {"type":"rhythm","sig":"4/4","pattern":"h h","bpm":140,"cycles":4,"label":"半速的两拍骨架","hint":"一底鼓一军鼓跨四拍，听中间的空白"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《回响贝斯》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:sidechain]]展开；音色参照可对照[[instrument:samplers]]。条目附带的 3 条曲库参照（groove-000870、groove-000871、groove-000872）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:contemporary]]、[[instrument:samplers]]、[[glossary:sidechain]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
-
-## 听辨对照与版本说明
-
-理解《回响贝斯》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
-
-先用一句话定位本页：伦敦南郊的半速低音音乐，140 BPM 的鼓组、深潜的低频与大片留白。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-历史背景不是装饰。[[period:contemporary|当代]]的坐标是：1945 至今：序列、电子、极简与频谱并行的时代。读《回响贝斯》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
-
-乐器层面先看[[instrument:samplers|采样器]]：把世界录下来当乐器 —— 光笔与同义词词典。放回《回响贝斯》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-容易混淆的地方在[[glossary:sidechain|侧链]]：用一个信号触发另一个处理器，常用于压缩。读《回响贝斯》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-条目附带的 3 条曲库实例先要读清身份：它们是节奏型或片段，不是某个乐队的历史录音，也不是整首作品的替代。用它们核对速度、重音位置与留白，再把同一套耳朵带回本流派自己的唱片；示例只说明律动骨架，不替风格划定全部边界。
-
-资料边界也要交代：本条目已声明的依据以“Simon Reynolds, Energy Flash（Faber, 1998 及 2013 修订版），用于核对 Croydon 与 FWD>> 场景”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-回看《回响贝斯》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
+[[period:contemporary]]、[[instrument:samplers]]、[[glossary:sidechain]]
 :::
 
 ::: en
@@ -98,31 +77,4 @@ Dubstep is not the arena drop music of the 2010s, which is one branch of it. Nor
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"h h","bpm":140,"cycles":4,"label":"半速的两拍骨架","hint":"一底鼓一军鼓跨四拍，听中间的空白"}
 ```
-
-## Verification notes
-
-For Dubstep, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:sidechain]]; timbre references include [[instrument:samplers]]. The 3 catalogue references (groove-000870, groove-000871, groove-000872) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:contemporary]], [[instrument:samplers]], [[glossary:sidechain]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
-
-## Listening cross-references and version notes
-
-The article on Dubstep already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
-
-One sentence fixes the subject: South London's half-time bass music, built on 140 BPM drums, sunken low end and wide open space. Every reference below serves that sentence rather than opening a different topic.
-
-Put Dubstep back into [[period:contemporary|Contemporary]]: 1945 to today: serialism, electronics, minimalism and spectral music run in parallel. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
-
-[[instrument:samplers|Samplers]] supplies a checkable point of timbre: Recording the world as an instrument — pen and thesaurus. Take that description into Dubstep and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-At the level of terms, keep [[glossary:sidechain|Sidechain]] distinct: Using one signal to trigger a processor on another, most often a compressor. Find one concrete occurrence in Dubstep, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-The 3 catalogue examples attached to this entry need one caveat first: they are rhythmic patterns or fragments, not historical recordings by a band and not replacements for whole works. Use them to check tempo, accent placement and spacing, then take the same ears back to the genre's own records; an example shows a rhythmic frame, not the whole boundary of a style.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-When reading Dubstep, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

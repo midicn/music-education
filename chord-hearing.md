@@ -24,11 +24,12 @@ instances:
 sources:
   - 和弦听辨的三个层次（性质 / 转位 / 功能）与"功能优先"的训练次序，为通行视唱练耳教学表述
   - 功能听辨以调性中心为前提，为通行和声学与练耳教学结论
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

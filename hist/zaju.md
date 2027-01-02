@@ -22,11 +22,12 @@ instances:
 sources:
   - 臧懋循《元曲选》— 杂剧体制与剧目核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -54,29 +55,9 @@ source_level: B
 {"type":"instrument","gm":"Koto","synth":"plucked","phrase":["A3","C4","D4","E4","G4","A4","G4","E4","D4","C4","A3"],"label":"北曲的七声骨架（筝近似）","label_en":"A northern heptatonic frame, koto approximation","hint":"北曲用七声，一折一套宫调；筝只示音阶骨架，不是元杂剧唱腔。","hint_en":"Northern song uses seven notes and one mode per act. The koto shows only a scalar frame, not a Yuan aria."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《杂剧》延伸对照围绕[[glossary:qupai]]、[[glossary:gongdiao]]展开；音色参照可对照[[instrument:pipa]]、[[instrument:sanxian]]。条目附带的 3 条曲库参照（chinafolk-000167、chinafolk-008918、chinafolk-002620）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《杂剧》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：元杂剧是13世纪大都的北曲戏曲，四折一楔子，一折一宫调，一人主唱。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-容易混淆的地方在[[glossary:qupai|曲牌]]：有名字的曲调模板，同一曲牌可以填不同词、变出不同性格。读《杂剧》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-容易混淆的地方在[[glossary:gongdiao|宫调]]：中国传统音乐里调高与调式的合称。读《杂剧》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-[[instrument:pipa|琵琶]]提供了一条可核对的音色坐标——梨形四弦、六相二十四品的中国弹拨乐器 —— 它的名字描述的是"弹法"，不是乐器。拿这条描述去听《杂剧》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
-
-[[instrument:sanxian|三弦]]提供了一条可核对的音色坐标——三弦、无品的中国弹拨乐器 —— 它的琴鼓是一只鼓，那是出身留下的证据。拿这条描述去听《杂剧》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
-
-条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“臧懋循《元曲选》— 杂剧体制与剧目核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-读《杂剧》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[glossary:qupai]]、[[glossary:gongdiao]]、[[instrument:pipa]]、[[instrument:sanxian]]
 :::
 
 ::: en
@@ -103,28 +84,4 @@ Zaju is often taken as the ancestor of Peking opera. It is a Yuan northern drama
 ```audiolab
 {"type": "instrument", "gm": "Koto", "synth": "plucked", "phrase": ["A3", "C4", "D4", "E4", "G4", "A4", "G4", "E4", "D4", "C4", "A3"], "label": "A northern heptatonic frame, koto approximation", "label_en": "A northern heptatonic frame, koto approximation", "hint": "Northern song uses seven notes and one mode per act. The koto shows only a scalar frame, not a Yuan aria.", "hint_en": "Northern song uses seven notes and one mode per act. The koto shows only a scalar frame, not a Yuan aria."}
 ```
-
-## Verification notes
-
-For Zaju, Yuan Drama, further reading centres on [[glossary:qupai]], [[glossary:gongdiao]]; timbre references include [[instrument:pipa]], [[instrument:sanxian]]. The 3 catalogue references (chinafolk-000167, chinafolk-008918, chinafolk-002620) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-Zaju, Yuan Drama can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: Yuan zaju is the northern drama of thirteenth-century Dadu, built in four acts, one mode per act and a single singing role. Every reference below serves that sentence rather than opening a different topic.
-
-At the level of terms, keep [[glossary:qupai|Qupai]] distinct: A named tune template — one qupai, many texts and many moods. Find one concrete occurrence in Zaju, Yuan Drama, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-The easy confusion lies in [[glossary:gongdiao|Gongdiao]]: The Chinese concept pairing pitch level with modal colour. While reading Zaju, Yuan Drama, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
-
-[[instrument:pipa|Pipa]] supplies a checkable point of timbre: China's pear-shaped four-string lute — a name that describes a playing action, not an instrument. Take that description into Zaju, Yuan Drama and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-[[instrument:sanxian|Sanxian]] supplies a checkable point of timbre: China's three-string, fretless lute — its body is a drum, and that drum is the evidence of where it came from. Take that description into Zaju, Yuan Drama and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-When reading Zaju, Yuan Drama, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 上一课你会叠和弦了。这一课讲"调"——**调号**是谱号右边那排升降号，它告诉你"这是哪个调"。看懂调号，你才知道这首曲子围绕哪个音转。
 
 ## 这节课你将学到
@@ -75,15 +75,13 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [学校音乐作业](../../scene-school-project/)
 - [想学乐理，从哪开始](../../start/goal-theory/)
-
-
+:::
 
 ::: en
-
 In lesson seven you learned to stack chords. This lesson covers "keys" — the **key signature** is the row of sharps/flats right of the clef; it tells you "which key this is". Read the signature and you know which note the piece revolves around.
 
 ## What you will learn in this lesson
@@ -139,5 +137,4 @@ The concepts in “Lesson 8 · Keys and Key Signatures” recur in the scenarios
 
 - [A School Music Project](../../scene-school-project/)
 - [Want to Learn Music Theory? Start Here](../../start/goal-theory/)
-
-
+:::

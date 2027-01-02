@@ -17,11 +17,12 @@ links:
   - "[[glossary:yangqin]]"
 sources:
   - 各语种乐器名与形制，参《中国音乐词典》（人民音乐出版社）及 The New Grove Dictionary of Music and Musicians, "Yueqin"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

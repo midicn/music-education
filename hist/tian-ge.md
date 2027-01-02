@@ -22,11 +22,12 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与稻作区核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -54,27 +55,9 @@ source_level: B
 {"type":"rhythm","sig":"4/4","pattern":"h q q h q q h q q h q q","bpm":66,"label":"Water-lifting pulse of a rice-field song","label_en":"Water-lifting pulse of a rice-field song","hint":"每小节四拍，重音像脚踩水车的一下一顿，长句就架在这个律动上","hint_en":"Four beats to the bar, accented like each step on the water wheel, with the long phrase riding above it"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《田歌》延伸对照围绕[[glossary:shange]]、[[glossary:gong-shang-jue-zhi-yu]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（essen-001004、chinafolk-008705、chinafolk-008533、chinafolk-005489）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《田歌》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：江南稻作区的田间歌，车水、莳秧、耘稻时一领众和，句幅长而高亢。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-术语层面要分清[[glossary:shange|山歌]]：在山野田间唱的歌，节奏自由、音调高亢，多即兴。回到《田歌》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-要把《田歌》里的器乐色彩听具体，可以对照[[instrument:voice|人声]]：肺提供气流，声带产生有声音源，声道塑造元音与音色。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
-
-容易混淆的地方在[[glossary:gong-shang-jue-zhi-yu|宫商角徵羽]]：中国五声音阶的五个级名，不是五个固定音高。读《田歌》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-条目列出的 4 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与稻作区核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-读《田歌》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[glossary:shange]]、[[instrument:voice]]、[[glossary:gong-shang-jue-zhi-yu]]
 :::
 
 ::: en
@@ -101,26 +84,4 @@ A common mistake is to file field songs under mountain songs. Mountain songs bel
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"h q q h q q h q q h q q","bpm":66,"label":"Water-lifting pulse of a rice-field song","label_en":"Water-lifting pulse of a rice-field song","hint":"每小节四拍，重音像脚踩水车的一下一顿，长句就架在这个律动上","hint_en":"Four beats to the bar, accented like each step on the water wheel, with the long phrase riding above it"}
 ```
-
-## Verification notes
-
-For Rice-Field Work Songs, further reading centres on [[glossary:shange]], [[glossary:gong-shang-jue-zhi-yu]]; timbre references include [[instrument:voice]]. The 4 catalogue references (essen-001004, chinafolk-008705, chinafolk-008533, chinafolk-005489) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-The article on Rice-Field Work Songs already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
-
-One sentence fixes the subject: Songs of the Jiangnan rice fields, led and answered during water-lifting, transplanting and weeding, with long high phrases. Every reference below serves that sentence rather than opening a different topic.
-
-At the level of terms, keep [[glossary:shange|Shange (Mountain Songs)]] distinct: Open-air songs with free rhythm, high tessitura and improvised verses. Find one concrete occurrence in Rice-Field Work Songs, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-To hear the instrumental colour of Rice-Field Work Songs concretely, compare [[instrument:voice|The human voice]]: Airflow powers vocal-fold vibration, while the vocal tract shapes vowels and timbre. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
-
-[[glossary:gong-shang-jue-zhi-yu|Gong, Shang, Jue, Zhi, Yu]] gives a listening cue: The five degrees of the Chinese pentatonic scale — not five fixed pitches. Use it as a ruler on Rice-Field Work Songs: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-The 4 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-Returning to Rice-Field Work Songs, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

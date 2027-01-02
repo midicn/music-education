@@ -17,11 +17,12 @@ links:
 sources:
   - "https://chopin.nifc.pl/en/chopin/gatunki/11_nokturny"
   - 夜曲的起源、肖邦的二十一首与后续扩展，参 The New Grove Dictionary of Music and Musicians, "Nocturne"
-updated: 2026-11-02
+updated: 2027-01-02
 reviewed_on: 2026-11-02
 next_review: 2027-05-01
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

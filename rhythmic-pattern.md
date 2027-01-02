@@ -24,11 +24,12 @@ instances:
 sources:
   - 节奏型指反复出现的时值组合；固定音型（ostinato）为反复的节奏型（常带固定音高），属乐理通则
   - 节奏型与动机的区别在于是否包含音高信息，为通行乐理表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -4,8 +4,8 @@ site: home
 cat: PATH
 title: 短视频配乐与音响
 title_en: Music and Sound for Short Video
-summary: 跨站路径：home → prod → ai → studio｜验收：产出 3 …
-summary_en: Cross-site learning path across home → prod → ai → studio; final task: 产出 3 条 15–30 秒配乐并符合响度要求
+summary: "产出 3 条 15–30 秒配乐并符合响度要求。"
+summary_en: Produce three short-video sound beds with clear loudness and licence notes.
 level: page
 tags: [学习路径, 跨站, 路线]
 tags_en: [learning path, cross-site, route]
@@ -14,29 +14,24 @@ order: 510
 sources:
   - 依据全站内容提升总规划（出版级定稿）附录 C 与各站已发布条目整理（2026-12-31）。
   - 关联条目的标题、摘要与链接可在对应站点页面核对。
-updated: 2026-12-31
+updated: 2027-01-02
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
+content_type: path
+source_level: B
 ---
 
 ::: zh
-## 这条路径解决什么
+## 适合谁
 
-「短视频配乐与音响」是一条按顺序推进的跨站学习路线，主线覆盖 home → prod → ai → studio。它不要求先读完所有站点，而是把目标拆成“先建立概念、再动手练习、最后用作品验收”三个阶段。本页把分散在音乐百科、词典、乐器图鉴与制作站里的条目收在同一条线上，避免在站内来回跳转却没有产出。
+短视频配乐与音响面向希望按固定顺序完成一个小作品的读者。目标：产出 3 条 15–30 秒配乐并符合响度要求。验收不是自我感觉“看懂了”，而是把作品、记录或讲解交给他人检查；若无法完成，回到对应阶段补练，不要直接跳到下一阶段。
 
-## 终点验收
+## 结业作品
 
-学完这条路径，应当拿得出一个可检查的结果：产出 3 条 15–30 秒配乐并符合响度要求。验收不是自我感觉“看懂了”，而是把作品、记录或讲解交给他人检查；若无法完成，回到对应阶段补练，不要直接跳到下一阶段。
+产出 3 条 15–30 秒配乐并符合响度要求。验收不是自我感觉“看懂了”，而是把作品、记录或讲解交给他人检查；若无法完成，回到对应阶段补练，不要直接跳到下一阶段。
 
-## 分阶段推进
-
-1. 第一周先读路径里的基础概念条目，写下一句话说明本路径的核心问题，并标出自己最不熟悉的一个术语。
-2. 第二至四周按资源清单逐项学习，每读完一条就用自己的话写 3 行笔记，并完成一次听辨或操作练习。
-3. 第五至六周把知识放进一个小项目：围绕验收目标做草图、录音或分析，记录遇到的三个具体问题。
-4. 第七至八周完成终稿与复盘，按下面的自测清单核对；若时间不足，优先保留能够验收的一小段，而不是铺大摊子。
-
-## 资源与关联条目
+## 资源顺序
 
 - [专题导读 109：第 9 课 · 混音、母带、响度与交付格式及相邻条目](https://ai.midicn.com/guides/guide-109/) — 串联 第 9 课 · 混音、母带、响度与交付格式 等 5 个已有条目的学习导读
 - [第 9 课 · 混音、母带、响度与交付格式](https://ai.midicn.com/lab-l09-mix-master-delivery/) — 从分轨到可交付母带：先平衡后效果，按标准测响度与真峰值，按用途导出质检。
@@ -48,31 +43,21 @@ freshness: current
 - [混音与母带：成品的最后两道工序](../../culture/mixing-and-mastering/) — 混音是在平衡里做减法，母带是在约束里做妥协
 - [Ozone（母带）](https://prod.midicn.com/izotope-ozone/) — 一条现成的母带链，模块齐全，判断仍要自己做。
 
-## 自测与通关标准
+## 作品检查
 
-- 能否不看资料解释路径中的三个核心术语，并举出一个反例？
-- 能否指出资源之间先读什么、后读什么的理由，而不是按标题随机点开？
-- 验收作品是否包含可复核的过程记录（草稿、参数、听辨笔记或版本对比）？
-- 遇到超出本路径的问题时，是否知道去哪个站点继续查证，而不是凭印象下结论？
+把「产出 3 条 15–30 秒配乐并符合响度要求。验收不是自我感觉“看懂了”，而是把作品、记录或讲解交给他人检查；若无法完成，回到对应阶段补练，不要直接跳到下一阶段。」写成能打开的文件或录音，并在每条依据旁注明对应资源；如果某一步写不下去，回到上面的条目重新核对定义与例证。
 :::
 
 ::: en
-## What this path covers
+## Who it is for
 
-This path, “Music and Sound for Short Video”, is an ordered cross-site route across home → prod → ai → studio. It moves from core concepts through practice to a checkable final task, so you do not need to finish every site before starting.
+Music and Sound for Short Video is for readers who want a fixed sequence that ends in one small deliverable. Goal: Produce three short-video sound beds with clear loudness and licence notes.
 
-## Final check
+## Final project
 
-Produce: 产出 3 条 15–30 秒配乐并符合响度要求. Ask another person to check the result; if you cannot produce it, return to the relevant stage instead of skipping ahead.
+Produce three short-video sound beds with clear loudness and licence notes.
 
-## Suggested stages
-
-1. Week 1: read the introductory entries and state the central question in one sentence.
-2. Weeks 2-4: work through the resource list, writing three lines of notes and one listening or making exercise for each entry.
-3. Weeks 5-6: build a small project around the final check and record three concrete problems.
-4. Weeks 7-8: finish, review and complete the self-check below.
-
-## Core resources
+## Resources in order
 
 - [Study guide 109: Lesson 9 · Mixing, Mastering, Loudness and Delivery Formats and neighbouring entries](https://ai.midicn.com/guides/guide-109/) — A study guide connecting 5 published entries
 - [Lesson 9 · Mixing, Mastering, Loudness and Delivery Formats](https://ai.midicn.com/lab-l09-mix-master-delivery/) — From stems to deliverable master: balance before effects, measure loudness and true peak, export by use and…
@@ -84,10 +69,7 @@ Produce: 产出 3 条 15–30 秒配乐并符合响度要求. Ask another person
 - [Mixing and Mastering — The Last Two Steps](../../culture/mixing-and-mastering/) — Mixing is subtraction inside a balance; mastering is compromise inside constraints
 - [Ozone (Mastering)](https://prod.midicn.com/izotope-ozone/) — A ready-made mastering chain with all the modules, while the judgement stays yours.
 
-## Self-check
+## Check the project
 
-- Can you explain three core terms without looking them up and give a counterexample?
-- Can you justify the order of the resources?
-- Does your final piece include traceable process notes (sketch, parameters, listening notes or version comparison)?
-- Do you know which site to consult next when a question falls outside this path?
+Submit the project as an openable file or recording, citing the resource behind each decision. If a step stalls, return to the relevant entry and check its definition and example.
 :::

@@ -23,11 +23,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Trio, 用于核对钢琴三重奏的编制演变
   - Charles Rosen, Sonata Forms, 用于核对十八世纪键盘与弦乐的分工
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,29 +53,9 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["Eb4","G4","Bb4","Eb5","D5","Bb4","G4","F4"],"label":"钢琴在三重奏里的和声骨架","label_en":"The piano's harmonic frame in a trio","hint":"听钢琴的分解和弦怎样铺底，再想象小提琴在上方唱主题、大提琴在下方补低音","hint_en":"Hear the piano lay out broken chords, then imagine the violin singing above and the cello filling the bass below"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《钢琴三重奏》延伸对照围绕[[glossary:chamber-music]]展开；音色参照可对照[[instrument:piano]]、[[instrument:cello]]。条目附带的 4 条曲库参照（musicnet-000292、musicnet-000288、pdmx-000724、musicnet-000307）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《钢琴三重奏》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：钢琴、小提琴与大提琴，三条线谁都不能躲。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-[[glossary:chamber-music|室内乐]]给出了一条听辨线索——小编制、一人一声部、没有指挥的器乐合奏。把它当作尺子量《钢琴三重奏》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-乐器层面先看[[instrument:piano|钢琴]]：键盘击弦的弦鸣乐器，能靠触键控制力度，全音域乐器之一。放回《钢琴三重奏》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-乐器层面先看[[instrument:cello|大提琴]]：抱在膝间演奏的男中音弦乐器，音色最接近人声，独奏曲目从巴赫开始。放回《钢琴三重奏》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-乐器层面先看[[instrument:violin|小提琴]]：四根弦按纯五度定弦，是管弦乐队弦乐组的高音成员。放回《钢琴三重奏》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-读《钢琴三重奏》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[glossary:chamber-music]]、[[instrument:piano]]、[[instrument:cello]]、[[instrument:violin]]
 :::
 
 ::: en
@@ -98,28 +79,4 @@ A piano trio is not three pianos, since the piano is only one of the parts. Nor 
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["Eb4", "G4", "Bb4", "Eb5", "D5", "Bb4", "G4", "F4"], "label": "The piano's harmonic frame in a trio", "label_en": "The piano's harmonic frame in a trio", "hint": "听钢琴的分解和弦怎样铺底，再想象小提琴在上方唱主题、大提琴在下方补低音", "hint_en": "Hear the piano lay out broken chords, then imagine the violin singing above and the cello filling the bass below"}
 ```
-
-## Verification notes
-
-For Piano Trio, further reading centres on [[glossary:chamber-music]]; timbre references include [[instrument:piano]], [[instrument:cello]]. The 4 catalogue references (musicnet-000292, musicnet-000288, pdmx-000724, musicnet-000307) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-Piano Trio can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: Piano, violin and cello, three lines where nobody can hide. Every reference below serves that sentence rather than opening a different topic.
-
-[[glossary:chamber-music|Chamber Music]] gives a listening cue: Small ensemble, one player per part, no conductor. Use it as a ruler on Piano Trio: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-[[instrument:piano|Piano]] supplies a checkable point of timbre: A keyboard-struck chordophone with touch-sensitive dynamics — one of the few full-range instruments. Take that description into Piano Trio and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-At the level of instruments, start with [[instrument:cello|Cello]]: The baritone of the string family, held between the knees — its voice is the closest to a human one. Placed inside the forces of Piano Trio, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-At the level of instruments, start with [[instrument:violin|Violin]]: A four-string bowed instrument tuned in fifths, the upper member of the orchestral strings. Placed inside the forces of Piano Trio, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-When reading Piano Trio, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

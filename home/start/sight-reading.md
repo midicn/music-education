@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用视奏教学经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -78,8 +79,7 @@ source_level: B
 - [第 2 课 · 五线谱与谱号](../../course/course-l02-staff/)
 - [第 5 课 · 简谱与首调](../../course/course-l05-jianpu/)
 - [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
-
-
+:::
 
 ::: en
 Sight-reading — **performing a score the first time you see it** — is often treated as a talent. It is a set of teachable skills that most players never take apart.
@@ -130,5 +130,4 @@ For the starting question “How to Practise Sight-Reading”, the lessons below
 - [Lesson 2 · The Staff and the Clef](../../course/course-l02-staff/)
 - [Lesson 5 · Jianpu and Movable Do](../../course/course-l05-jianpu/)
 - [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
-
-
+:::

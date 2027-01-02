@@ -25,11 +25,12 @@ sources:
   - 《和声学教程》，人民音乐出版社，四部和声与声部进行章节
   - 贾斯汀《对位法》，人民音乐出版社，声部独立与中间声部部分
   - 勋伯格《和声学》，人民音乐出版社，关于声部进行与内声部的论述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

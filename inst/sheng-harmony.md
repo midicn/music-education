@@ -37,11 +37,12 @@ sources:
  - **音色的四个区（本段少见地分了四档）**：「笙的音色**明亮甜美**，**高音清脆透明，中音柔和丰满，低音浑厚低沉**，音量较大」； **而且它还有一层"调和"功能**：「在和其他乐器合奏的时候，能起到**调和乐队音色、丰富乐队音响**的作用」→ **大型的民族管弦乐队里，笙有时要用到高音、中音和低音三种笙** —— 和声乐器天生就分声部
  - **"和"的文化线**：「笙跨越三千年的生命轨迹，生动诠释了**『和』这一核心精神的永恒魅力**。它是礼乐文明中『**音声相和**』的技艺载体，是『**与人和**』『**与天和**』的文化象征」； 《诗经·小雅·鹿鸣》：「**我有嘉宾，鼓瑟吹笙。吹笙鼓簧，承筐是将**」依专题类资料
  - 「笙属八音中的**匏**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -268,7 +269,7 @@ source_level: B
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="316" fill="#E8C547"> 萨克斯《乐器史》开篇：「自由簧并非欧洲的发明。它来自中国这个自由簧的伟大故乡」</text>
  <text x="20" y="338"> 调音的工具是一滴蜡：簧舌粘蜡珠 · 大则音低 · 小则音高</text>
- <text x="20" y="360" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非严格比例。</text>
+ <text x="20" y="360" fill="#6E6A64">注意： 示意图：按文字描述绘制，非严格比例。</text>
  </g>
 </svg>
 ```
@@ -280,7 +281,6 @@ source_level: B
 ```audiolab
 {"type":"instrument","gm":"Harmonica","synth":"blown","phrase":["G3","C4","D4","G4","C5","E5","G5"],"label":"主音上叠一个五度（借口琴近似）","label_en":"A fifth stacked above the melody (a harmonica stands in)","hint":"通用音色表里没有笙，这里借口琴近似——而且这不是随手选的：口琴正是用笙的自由簧原理造出来的（1810 年以后那一支家族）。真实笙的三样特征这条单声部试听件里听不出来：一是吹吸皆鸣、乐句可以不断；二是传统和声的上五度、上八度、下四度可以同时叠响；三是「一簧一音」带来的复调能力。","hint_en":"General MIDI has no sheng, so a harmonica stands in — and not by accident: the harmonica is built on the sheng's free-reed principle (that 1810-onward family). Three things are absent in this single-part sample: sounding on both blow and draw so a phrase never breaks; the traditional harmony of a fifth, an octave or a fourth stacked above; and the polyphony that one-reed-per-note makes possible."}
 ```
-
 :::
 
 ::: en
@@ -501,7 +501,7 @@ Book of Songs.**
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="316" fill="#E8C547"> Sachs opens his History: 「the free reed is not a European invention — it comes from China」</text>
  <text x="20" y="338"> the tuning tool is a drop of wax: a bead on the tongue · big = low · small = high</text>
- <text x="20" y="360" fill="#6E6A64">⚠️ Schematic: drawn from the text, not to scale.</text>
+ <text x="20" y="360" fill="#6E6A64">注意： Schematic: drawn from the text, not to scale.</text>
  </g>
 </svg>
 ```

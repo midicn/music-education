@@ -30,11 +30,12 @@ sources:
   - 「音域约 G3–G5，视形制而不同」依通行乐器资料
   - 「只要轮子在转，弦就没有不响的时刻 → 没有真正的休止与断音」依乐器结构与演奏通识
   - 「中世纪与文艺复兴时期常见于舞曲与宗教场合；近代在法国中部等地的民间音乐中延续，20 世纪被民谣复兴运动重新带红」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -43,7 +44,7 @@ source_level: B
 
 上一条线的关键词是"**吹**"，这一条是"擦"：
 
-> ⚠️ 一个是把空气一直送进管子，一个是把弦一直擦响
+> 注意： 一个是把空气一直送进管子，一个是把弦一直擦响
 > [[instrument:portative-organ|便携管风琴]]靠一只手不停打气维持音管发声；
 > 手摇风琴靠一只手不停转摇柄，让涂了松香的木轮一直摩擦琴弦。
 >
@@ -263,7 +264,6 @@ source_level: B
 [[instrument:hunting-horn|猎号]]与[[instrument:bugle|号角]]都不用簧、不用指孔，
 只用一段管子里的泛音列。
 它们要回答的是：一件乐器能不能只会几个音，却仍然有用？
-
 :::
 
 ::: en
@@ -272,7 +272,7 @@ The hurdy-gurdy reaches the **same result** as the [[instrument:portative-organ|
 
 The previous thread's keyword was "**blow**", this one's is "rub":
 
-> ⚠️ One keeps feeding air into pipes; the other keeps rubbing a string
+> 注意： One keeps feeding air into pipes; the other keeps rubbing a string
 > The [[instrument:portative-organ|portative organ]] sustains its pipes with one hand pumping; the
 > hurdy-gurdy sustains its strings with one hand turning a crank, dragging a rosined wooden wheel across
 > them.

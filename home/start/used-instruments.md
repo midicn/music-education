@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用二手乐器交易经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -81,8 +82,7 @@ source_level: B
 - [第 23 课 · 键盘](../../course/course-l23-keys/)
 - [第 24 课 · 木管铜管](../../course/course-l24-winds/)
 - [第 25 课 · 打击乐](../../course/course-l25-percussion/)
-
-
+:::
 
 ::: en
 Musical instruments are one of the most normal second-hand categories: **they hold value well, many owners upgrade within a year or two, and older instruments are often underpriced**. But "cheap" does not automatically become "a good deal" — a checklist does that.
@@ -136,5 +136,4 @@ For the starting question “How to Shop for a Used Instrument”, the lessons b
 - [Lesson 23 · Keyboards](../../course/course-l23-keys/)
 - [Lesson 24 · Winds and Brass](../../course/course-l24-winds/)
 - [Lesson 25 · Percussion](../../course/course-l25-percussion/)
-
-
+:::

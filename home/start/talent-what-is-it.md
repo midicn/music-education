@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用音乐认知常识整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -75,8 +76,7 @@ source_level: B
 - [第 1 课 · 声音是什么](../../course/course-l01-sound/)
 - [第 13 课 · 和声听辨练习](../../course/course-l13-earing/)
 - [第 27 课 · 音色听辨练习](../../course/course-l27-timbre/)
-
-
+:::
 
 ::: en
 The last question was "do I have talent". This one goes deeper: **when people say "talent", what are they actually talking about?**
@@ -124,5 +124,4 @@ For the starting question “What Is "Musical Talent", Really?”, the lessons b
 - [Lesson 1 · What Sound Is](../../course/course-l01-sound/)
 - [Lesson 13 · Harmonic Ear Training](../../course/course-l13-earing/)
 - [Lesson 27 · Timbre Ear Training](../../course/course-l27-timbre/)
-
-
+:::

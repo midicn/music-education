@@ -27,11 +27,12 @@ sources:
   - **制度的两条时间线** —— 「Pope Benedict XIV attempted to ban the practice as early as 1748, but it was so entrenched, and so popular with audiences, that he eventually relented, fearing it would cause church attendance to drop」；「castration of young males was banned by law in 1870 (Italy)——so no young castrato was being accepted into the choir」；**一条「禁了但没禁成」的制度，和一条「禁成了但太晚了」的法律——中间夹着 Moreschi 的一代人（1870 年法律生效时，唱诗班里的阉伶成了最后的活化石）**
   - **童声的两种命运** —— 教堂传统（treble 声部 · 女声被禁后的替代 · 「belief in innocence and purity attached to the voice」）vs 民歌传统（牧童 · 劳动 · 一领众和里的童声部）；**现代童声合唱团（维也纳童声合唱团 · King's College Cambridge 的圣诞颂歌 · 巴黎木十字）把 treble 做成了五百年的机构——制度换了一种温柔的形式：不再切割身体，只租借窗口期的几年**；**Farinelli 传说**：「reportedly sang Philip V of Spain back to health——a voice as sweet as a flute……like a lark intoxicated with its own flight」——**传说与录音的差距，就是这个制度被文明化后的距离**
   - **变声期之后：voice-types 条的流动性最剧烈时刻** —— 声部在一年多里重新洗牌（「a singer's Fach can evolve」的童年版本）；**破音（cracking）不是失误，是生长超过控制的生理时差——其他条目所有乐器里，只有人声会「自己换一件」；而 countertenor（voice-types 条）是这次换件的现代出口：不再切身体，只练假声**
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -130,7 +131,16 @@ Alessandro Moreschi（1858–1922），最后一个阉伶。约 1865 年手术�
 {"type":"instrument","gm":"Voice Oohs","phrase":["C4","E4","G4","C5","E5","G5","C6"],"label":"童声的窗口：高音区人声（借女声嘟近似童声）","label_en":"The window — a high voice (voice oohs stand in for the treble)","hint":"童声的本质是「窗口期」——这条高音区人声取其「童声/女声的高音质感」，但童声最标志的三个特征在这里听不出来：一是「未经训练」——童声的音色是硬件未长成的自然产物，不是技巧的产物；二是窗口期的短暂——变声期男声带 +63%（17.35 → 28.92mm），这条声音只有几年寿命；三是它的两种命运——教堂 treble（制度：从阉伶到童声合唱团）与民歌牧童（自然使用），同一声部在两种文明里的位置天差地别。","hint_en":"The children's voice's essence is 「the window」 — this high voice takes the treble/soprano texture, but its three signatures are absent: it is untrained — the timbre is a natural product of immature hardware, not technique; the window is brief — at puberty male folds grow +63% (17.35 → 28.92mm), so this sound has only a few years of life; and its two fates — the church treble (institutional: from castrati to boys' choirs) and the folk herd-boy (natural use) — the same voice part in wildly different civilizational positions."}
 ```
 
-## 近亲与听例对照
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 童声与变声期 |
+| 英文名 | Children's voices and the voice break |
+| 站内分类 | I13 |
+| 一句话 | 声音的窗口期 —— 每个必然经历又必然失去的声部 |
+
+## 近亲条目对照
 
 《童声与变声期》的主体部分已经把形制、发声与听赏展开；这一段只把文中涉及的近亲条目和曲库试听放回可核对的位置。它们不是额外的风格结论，而是帮助读者分清：哪些特征来自这件乐器本身的结构，哪些来自演奏场合或录音选择。
 
@@ -139,6 +149,8 @@ Alessandro Moreschi（1858–1922），最后一个阉伶。约 1865 年手术�
 把[[instrument:voice-types|声部分类]]与本条并看：综合音域、常用音区、换声、音色与灵活度，为歌手选择适合的声部和曲目。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
 
 把[[concept:pitch|音高]]与本条并看：耳朵对频率的排序，不是频率本身。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
+
+## 听例与核对说明
 
 条目卡片的曲库编号为 chinafolk-000677、chinafolk-005502、chinafolk-000775；这些是用于试听与核对的样本编号，不是对作品归属或完整演奏传统的判断。听时先核对音色与音区，再回到正文的形制说明，避免让一段样本替整件乐器下定义。
 
@@ -234,7 +246,16 @@ Two paths remain: the treble of church and concert hall, renting the window year
 {"type":"instrument","gm":"Voice Oohs","phrase":["C4","E4","G4","C5","E5","G5","C6"],"label":"童声的窗口：高音区人声（借女声嘟近似童声）","label_en":"The window — a high voice (voice oohs stand in for the treble)","hint":"童声的本质是「窗口期」——这条高音区人声取其「童声/女声的高音质感」，但童声最标志的三个特征在这里听不出来：一是「未经训练」——童声的音色是硬件未长成的自然产物，不是技巧的产物；二是窗口期的短暂——变声期男声带 +63%（17.35 → 28.92mm），这条声音只有几年寿命；三是它的两种命运——教堂 treble（制度：从阉伶到童声合唱团）与民歌牧童（自然使用），同一声部在两种文明里的位置天差地别。","hint_en":"The children's voice's essence is 「the window」 — this high voice takes the treble/soprano texture, but its three signatures are absent: it is untrained — the timbre is a natural product of immature hardware, not technique; the window is brief — at puberty male folds grow +63% (17.35 → 28.92mm), so this sound has only a few years of life; and its two fates — the church treble (institutional: from castrati to boys' choirs) and the folk herd-boy (natural use) — the same voice part in wildly different civilizational positions."}
 ```
 
-## Relatives and listening examples
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 童声与变声期 |
+| English name | Children's voices and the voice break |
+| Site category | I13 |
+| In one line | The window — the voice part everyone passes through and everyone loses |
+
+## Relative entries
 
 The main sections on Children's voices and the voice break already cover construction, sound production and listening. This short note only puts the related entries and catalogue examples into checkable positions. They are not extra verdicts about style; they help separate features that follow from the instrument's own construction from choices made by performers or recording practice.
 
@@ -243,6 +264,8 @@ Set [[instrument:voice|The human voice]] beside this entry: Airflow powers vocal
 Set [[instrument:voice-types|Voice classification]] beside this entry: Range, tessitura, register transitions, timbre and agility help match singers with parts and repertoire. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
 
 Set [[concept:pitch|Pitch]] beside this entry: The ear's ordering of frequency — not frequency itself. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
+
+## Listening samples and verification
 
 The catalogue IDs on the entry card are sample references for listening and checking, not a judgement about attribution or a complete performance tradition. Check timbre and register first, then return to the construction notes in the text rather than letting one clip define the whole instrument.
 

@@ -17,11 +17,12 @@ links:
   - "[[glossary:preamp]]"
 sources:
   - 音箱模拟与箱体脉冲的通行做法，参通行录音教材
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

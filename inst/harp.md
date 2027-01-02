@@ -33,16 +33,16 @@ sources:
   - 音乐会踏板竖琴取通行制琴数据：47 根弦、音域 C♭1–G♯7（六个半八度），弦长从约 1,470 毫米（最低）递减到 69 毫米（最高）
   - https://www.oxfordmusiconline.com/grovemusic · 「七个踏板分别控制 D C B 与 E F G A 七个音名，每个踏板三档（降／还原／升）」属通行乐器学常识，各版乐器词典表述一致
   - 「弦按降 C 大调自然音阶排列，八度内只有七个音，靠踏板取得全部半音」依通行竖琴演奏法与制琴规范
-  - ⚠️ 库内没有标题或作曲家可确认为竖琴的曲目 —— 本条给出的是**同族拨弦曲目**，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内没有标题或作曲家可确认为竖琴的曲目 —— 本条给出的是**同族拨弦曲目**，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 四十七根弦，一个三角
 
 这里介绍音乐会常用的双动踏板竖琴。它通常有 47 根弦，以手指拨奏，没有按弦指板。七个踏板通过琴颈内的机械装置转动带销圆盘，夹住琴弦、缩短有效振动长度，使同名弦由降音升到还原、再升到升音；不是靠把弦越拉越紧来换半音。
@@ -232,7 +232,6 @@ source_level: B
 :::
 
 ::: en
-
 ## Forty-seven strings on a triangle
 
 This page describes the double-action concert pedal harp, commonly with 47 strings, plucked by the fingers and without a fingerboard. Seven pedals operate mechanisms in the neck that rotate pinned discs, shorten vibrating string length and raise a note from flat to natural to sharp. Semitone changes do not work by progressively tightening the strings.

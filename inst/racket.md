@@ -30,11 +30,12 @@ sources:
   - 「低音形制音域约 C2–G3，视形制与制作者而不同；成套制作，另有更低的低音形制」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「风帽限制超吹，因此单件只负责较窄的一段音区，其余音区交给成套的其他尺寸」依乐器史与声学通识
   - 「德文别称 Wurstfagott（字面即「香肠巴松」）」依通行乐器文献
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -42,7 +43,7 @@ source_level: B
 同样**双簧 + 圆锥管 + 风帽**，同样的"闷、不能做力度"，
 但它多解决了一个纯粹是**空间**的难题 ——
 
-> ⚠️ **外形尺寸与音区本应是绑死的**
+> 注意： **外形尺寸与音区本应是绑死的**
 > 一件管乐器的音有多低，取决于管内空气柱有多长。
 > 想发低音，就得有长管；而人的胳膊只有那么长。
 >
@@ -240,7 +241,6 @@ source_level: B
 [[instrument:theorbo|西奥伯琴]]要为通奏低音做一件"脖子特别长的[[instrument:lute|鲁特琴]]"，
 而[[instrument:portative-organ|便携管风琴]]要把一整台管风琴背在身上走。
 两件都问同一个问题：为了让一件乐器"能带走"，你会牺牲什么？
-
 :::
 
 ::: en
@@ -248,7 +248,7 @@ The racket is the [[instrument:crumhorn|crumhorn]]'s **bass brother**: the same 
 wind cap**, the same covered, undynamic character — but it solves one additional problem that is purely about
 **space**.
 
-> ⚠️ **Physical size and register ought to be locked together**
+> 注意： **Physical size and register ought to be locked together**
 > How low a wind instrument sounds depends on **how long its air column is**.
 > Low notes need a long bore; and a player's arms are only so long.
 >

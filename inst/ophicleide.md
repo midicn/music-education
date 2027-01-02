@@ -30,11 +30,12 @@ sources:
   - 「名称源自希腊语 ophis（蛇）+ kleis（键），即「带键的蛇形号」」依乐器史
   - 「19 世纪初出现，19 世纪后期被大号取代」依乐器史
   - 「在活塞出现之前，'一孔一键'的取音方式在低音区反应迟钝、密封困难，这是它被淘汰的直接原因」依乐器制作与演奏通识
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,7 +52,7 @@ source_level: B
 | **所属族** | 西洋 · 铜管（早期支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，奥菲克莱德号不在其中 |
 
-> ⚠️ 一个概念上的要点："有键"与"有活塞"是两种完全不同的技术。
+> 注意： 一个概念上的要点："有键"与"有活塞"是两种完全不同的技术。
 > - 键系：一个键开一个孔 → 想覆盖全部半音就需要很多键，
 >   而每个键都要密封、都要手指够到 → 指法复杂、反应迟钝。
 > - 活塞：一个手指动作接入一整段管子 → 指法与木管一样简洁 → 反应快、密封可靠。
@@ -172,7 +173,7 @@ source_level: B
 {"type":"instrument","gm":"Tuba","synth":"brass","phrase":["C2","G2","C3","E3","G3"],"label":"奥菲克莱德号的常用区：C2 到 G3","label_en":"The ophicleide's working register — C2 up to G3","hint":"注意比大号更硬更亮的低音 —— 通用音色表里没有奥菲克莱德号，这里借大号音色近似","hint_en":"Hear a harder, brighter low end than a tuba's. General MIDI has no ophicleide, so a tuba sample stands in."}
 ```
 
-> ⚠️ 关于试听：通用音色表（General MIDI）里没有奥菲克莱德号。
+> 注意： 关于试听：通用音色表（General MIDI）里没有奥菲克莱德号。
 > 上面播放的是大号音色 —— 音区对了，但它那种更硬、更有边缘的音色听不到。
 
 ## 演奏技法
@@ -238,7 +239,6 @@ source_level: B
 
 铜管部分还剩最后一件特殊乐器：[[instrument:wagner-tuba|瓦格纳大号]]。
 它值得单独看，因为它是"号嘴与管身可以分别选配"这条设计自由度的最好例证。
-
 :::
 
 ::: en
@@ -257,7 +257,7 @@ why valves mattered.
 | **Family** | Western · Brass (early branch) |
 | **Bayin** | Not applicable — a Chinese system; the ophicleide is outside it |
 
-> ⚠️ One conceptual point: "keyed" and "valved" are completely different technologies.
+> 注意： One conceptual point: "keyed" and "valved" are completely different technologies.
 > - Keys: one key opens one hole → covering every semitone needs many keys, each of which must
 >   seal and be reachable → complex fingering, slow response.
 > - Valves: one finger movement switches in a whole length of tube → fingering as simple as a
@@ -380,7 +380,7 @@ Four cues:
 {"type":"instrument","gm":"Tuba","synth":"brass","phrase":["C2","G2","C3","E3","G3"],"label":"奥菲克莱德号的常用区：C2 到 G3","label_en":"The ophicleide's working register — C2 up to G3","hint":"注意比大号更硬更亮的低音 —— 通用音色表里没有奥菲克莱德号，这里借大号音色近似","hint_en":"Hear a harder, brighter low end than a tuba's. General MIDI has no ophicleide, so a tuba sample stands in."}
 ```
 
-> ⚠️ On the audio: the General MIDI set has no ophicleide. A tuba sample plays above — the
+> 注意： On the audio: the General MIDI set has no ophicleide. A tuba sample plays above — the
 > register is right, but the harder, edgier tone is absent.
 
 ## Playing techniques

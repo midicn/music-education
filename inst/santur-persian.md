@@ -26,15 +26,15 @@ instances:
 sources:
  - 对照线 ——**santur（中国八音族的板箱击弦条目）**： **同一件乐器的两个视角**：那一条讲「形制与家族」（梯形扁箱 · 十八组弦 · 两组九个桥 · 击弦家族的谱系与出口），这一条讲「**它为什么必须带好几把琴上台**」；**cimbalom（钦巴龙）**： **同族最彻底的一次工程化**——加腿、加踏板、加到全半音，**把桑图尔「搬琴换调」的麻烦一次解决掉**（ **整部图鉴里最清楚的一次「机械如何替人干活」：桑图尔用搬琴解决换调，钦巴龙用踏板解决换调**）；**yangqin（扬琴）**： **中国八音族里的近亲**——同为击弦板箱，但**中国的扬琴改的是「琴竹」**（竹制琴竹 · 铜弦 · 更宽音域），**桑图尔改的是「琴桥」**（可移动 kharak）， **一个改击弦工具，一个改定音机构——同一族的两条分工**；**qanun（卡农琴）**： **同样服务马卡姆，但取微分音的路径相反**——卡农琴用铜片杠杆实时轻压弦身，桑图尔用木桥在调音时改弦长（ **卡农琴在演奏中改音高，桑图尔在演奏前改音高**）；**oud（乌德琴）**： **同一套马卡姆音阶的三种解法之第一**——人手现场找位置；**ney（奈伊笛）**： **第三种解法**——口型与吹奏角度； **桑图尔是「第四种」：换一把琴**；**tanbur（弹布尔）**： **同为波斯—中亚世界的乐器，却是「弦鸣 · 拨弦」**—— **同一个地理文化圈里，一件击弦一件拨弦，凑成一条完整的对照线**。
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 上台以前，桑图尔演奏者要调好几把琴，一把只对一个马卡姆。换调在别的乐器上是手上的事——乌德琴挪手指，卡农琴扳铜片，奈伊换一支笛；在这里是琴上的事：弦要重调，桥要重摆。
 
 所以他的琴凳旁边放着三把、四把桑图尔，每一把都为一个调预先调好。
@@ -142,7 +142,6 @@ HS 分类：弦鸣（Chordophone · 314.122-4 板箱齐特琴 · 槌击）· 有
 :::
 
 ::: en
-
 Before a concert the santur player tunes several instruments, each to one maqam. Elsewhere a change of mode is a matter for the hands: the oud shifts a finger, the qanun flips a lever, the ney takes another pipe. Here it is the instrument: strings retuned, bridges moved.
 
 So three or four santurs wait beside the bench, each prepared for one mode.

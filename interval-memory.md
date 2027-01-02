@@ -25,11 +25,12 @@ sources:
   - 《视唱练耳教程》第一册，人民音乐出版社，音程听辨与音程记忆章节
   - 李重光《音乐理论基础》，人民音乐出版社，音程分类与识别部分
   - Seashore, C. E., The Psychology of Musical Talent, 关于音高与音程记忆的实验章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

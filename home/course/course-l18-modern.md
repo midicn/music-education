@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 上一课你听了浪漫的情感扩张。这一课音乐"爆炸"了——**二十世纪至今**：德彪西的印象派色彩、爵士的即兴、流行的工业化、电子的声音实验。音乐语言彻底多样化，"什么都能是音乐"。
 
 ## 这节课你将学到
@@ -79,16 +79,14 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [想了解音乐史，从哪开始](../../start/goal-history/)
 - [想听懂爵士乐，从哪开始](../../start/goal-jazz/)
 - [在线资源怎么挑](../../start/online-resources/)
-
-
+:::
 
 ::: en
-
 In lesson seventeen you heard Romantic emotional expansion. This lesson music "explodes" — the **twentieth century to now**: Debussy's impressionist colour, jazz improvisation, pop industrialisation, electronic sound experiments. Musical language diversifies completely — "anything can be music".
 
 ## What you will learn in this lesson
@@ -149,5 +147,4 @@ The concepts in “Lesson 18 · Twentieth Century to Now” recur in the scenari
 - [Want to Explore Music History?](../../start/goal-history/)
 - [Want to Get into Jazz?](../../start/goal-jazz/)
 - [Choosing Online Music Resources](../../start/online-resources/)
-
-
+:::

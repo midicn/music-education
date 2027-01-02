@@ -14,11 +14,12 @@ order: 5
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -56,11 +57,12 @@ source_level: B
 - [第 30 课 · 混音概念](../course/course-l30-mixing/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
 
-## 交付前自检
+### 交付前自检
 
 - 是否先检查磁带或旧载体的霉变、折断与设备磁头状态，再上机播放？
 - 是否以最高可行采样率与安全电平备份原始转录，并保留未处理副本？
 - 是否记录降噪、均衡与修复步骤，方便区分原始声音和处理结果？
+:::
 
 ::: en
 Hiss, wow and dropouts on an old tape are physical facts, not software bugs. **The harder you clean, the more of the original you lose**, so the skill here is knowing where to stop.
@@ -96,5 +98,4 @@ To build the foundations behind “Restoring an Old Tape”, work through the ma
 - [Lesson 28 · Recording Basics](../course/course-l28-recording/)
 - [Lesson 30 · Mixing Concepts](../course/course-l30-mixing/)
 - [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
-
-
+:::

@@ -34,15 +34,15 @@ instances:
 sources:
   - "UNSW — Voice Acoustics：an introduction. https://www.phys.unsw.edu.au/jw/voice.html"
   - "NIDCD — Taking Care of Your Voice. https://www.nidcd.nih.gov/health/taking-care-your-voice"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 人声由呼吸、喉部发声和声道调节共同产生。它既能唱出持续音高，也能通过元音、辅音和语调传递语言；无词歌唱、哼鸣和气声则展示了其他用法。
 
 | 说明 | 内容 |
@@ -88,7 +88,18 @@ MIDI 保存的是音符、时值、力度等演奏信息，播放时由音源发
 
 歌唱时若出现持续嘶哑、疼痛或明显疲劳，应减少负荷并查明原因，参见 [[instrument:vocal-health|嗓音保护]]。
 
+## 条目速览
 
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 人声 |
+| 英文名 | The human voice |
+| 站内分类 | I13 |
+| 一句话 | 肺提供气流，声带产生有声音源，声道塑造元音与音色 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -138,4 +149,16 @@ MIDI stores performance information such as notes, durations and velocities; a s
 
 Persistent hoarseness, pain or marked fatigue calls for reduced load and assessment of the cause; see [[instrument:vocal-health|vocal health]].
 
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 人声 |
+| English name | The human voice |
+| Site category | I13 |
+| In one line | Airflow powers vocal-fold vibration, while the vocal tract shapes vowels and timbre |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

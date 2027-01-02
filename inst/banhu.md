@@ -35,15 +35,15 @@ sources:
   - 「由于板胡的音色个性太强，不易与二胡系列的拉弦乐器融和，故在乐队中板胡一般只作为特殊乐器声部使用，**没有编入常规编制之中**」依通行资料
   - 「秦腔原先以二股弦为主奏，两者皆为桐木板面，差异在琴弦材质（皮弦 vs 丝弦）；板胡因音色更宜表现而取代二股弦成为文场领衔」依戏曲资料
   - 「板胡属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 把二胡的蟒皮换掉，换上一块薄桐木板，声音立刻从说话变成了喊。板胡和二胡的差别就这么一点：同一族，同一副弓法，同样两根弦，只换了共鸣体上的一块材料。
 
 ## 只换了一块板
@@ -146,7 +146,6 @@ source_level: B
 
 一把琴被一种唱法造出来，这在乐器里不算常见。先有梆子腔那种唱，才需要这样一副嗓子。
 
-
 | 分类 | 归属 |
 |---|---|
 | **HS 分类** | **弦鸣**（Chordophone）· **擦弦** · 无品无指板 |
@@ -157,10 +156,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:timbre]]、[[concept:register]]、[[concept:articulation]]、[[instrument:erhu]]、[[instrument:jinghu]]、[[instrument:sanxian]]、[[instrument:ruan]]、[[instrument:guqin]]、[[instrument:pipa]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 板胡 |
+| 英文名 | Banhu |
+| 站内分类 | I9 |
+| 一句话 | 与二胡同族，只把共鸣体的皮换成了一块木板 —— 而这块板写进了它的名字里 |
 :::
 
 ::: en
-
 Replace the erhu's python skin with a thin paulownia board and the voice stops speaking and starts shouting. That is the whole difference: same family, same bowing, same two strings, one material changed.
 
 ## One board
@@ -263,7 +270,6 @@ The ruan is the opposite: it earns its place by blending, the banhu by refusing 
 
 An instrument built by a way of singing is not common. The singing came first; then it needed this voice.
 
-
 | Classification | Value |
 |---|---|
 | **HS class** | **Chordophone** · **rubbed** · fretless, no fingerboard |
@@ -274,4 +280,13 @@ An instrument built by a way of singing is not common. The singing came first; t
 ## Related entries
 
 See also: [[concept:timbre]], [[concept:register]], [[concept:articulation]], [[instrument:erhu]], [[instrument:jinghu]], [[instrument:sanxian]], [[instrument:ruan]], [[instrument:guqin]], [[instrument:pipa]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 板胡 |
+| English name | Banhu |
+| Site category | I9 |
+| In one line | The erhu's cousin, with its skin resonator replaced by a wooden board — a board that ended up in its name |
 :::

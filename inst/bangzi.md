@@ -39,17 +39,17 @@ sources:
  - 「**南梆子**又称**广东板**，广泛流行于南方地区；**多以花梨木制作，为长方形中空体，中间有一长方形音孔**；**以左手执梆，右手执一竹签或木槌敲击**；也用于**京剧高拨子**唱腔的伴奏」依通行乐器资料
  - 「**坠梆**又称**脚踏梆子**，用于**豫剧及河南坠子**；**外形如鸭蛋，梆与槌连为一体**；**通常绑于桌腿上，用脚控制木槌击梆发音**；**演奏者常由操坠琴者兼任**；分大 · 中 · 小三种，长度分别为 **13.5 · 11.5 · 10 厘米**，圆径分别为 9.5 · 8.5 · 5 厘米」依通行乐器资料
  - 「**秦梆**用于秦腔伴奏，**呈椭圆形，长 20 厘米**」依通行乐器资料
- - 「**2008 年，梆子（同州梆子）被列入第二批国家级非物质文化遗产名录**」依非遗名录（⚠️ 列入的是**剧种**，不是乐器本身）
+ - 「**2008 年，梆子（同州梆子）被列入第二批国家级非物质文化遗产名录**」依非遗名录（注意： 列入的是**剧种**，不是乐器本身）
  - 「梆子属于八音中的**木**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 两根硬木棒，一根二十五厘米，一根二十厘米，加起来没多少分量，却给一整个声腔起了名字：梆子腔。
 
 ## 两根棒
@@ -157,7 +157,6 @@ source_level: B
 
 今天河北梆、南梆子、坠梆、秦梆四型并存。同州梆子 2008 年进了第二批国家级非物质文化遗产名录——列进去的是剧种，不是这两根木头。
 
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 体鸣（Idiophone）· 互击（111.11 互击棒）· 无固定音高 |
@@ -175,10 +174,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:rhythm]]、[[concept:meter]]、[[instrument:bangu]]、[[instrument:banhu]]、[[instrument:xiaoluo]]、[[instrument:cymbals]]、[[instrument:gong]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 梆子 |
+| 英文名 | Bangzi (wooden clapper) |
+| 站内分类 | I10 |
+| 一句话 | 两根木棒，给一整个声腔起了名字 |
 :::
 
 ::: en
-
 Two hardwood sticks, one twenty-five centimetres long, one twenty, and a whole vocal genre is named after them: bangzi qiang.
 
 ## Two sticks
@@ -286,7 +293,6 @@ A lead can be swapped; a time-keeper cannot. Names go to the steadiest element, 
 
 Today the four types coexist. Tongzhou bangzi entered the second national intangible heritage list in 2008 — the genre, not the two sticks.
 
-
 | Classification | Value |
 |---|---|
 | HS class | Idiophone · concussion (111.11, concussion sticks) · no definite pitch |
@@ -297,4 +303,13 @@ Today the four types coexist. Tongzhou bangzi entered the second national intang
 ## Related entries
 
 See also: [[concept:rhythm]], [[concept:meter]], [[instrument:bangu]], [[instrument:banhu]], [[instrument:xiaoluo]], [[instrument:cymbals]], [[instrument:gong]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 梆子 |
+| English name | Bangzi (wooden clapper) |
+| Site category | I10 |
+| In one line | Two hardwood sticks that gave a whole vocal genre its name |
 :::

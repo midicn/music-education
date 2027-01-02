@@ -31,13 +31,14 @@ sources:
  - **音域**：「音域 **c¹—c²**」（约一个八度）；「筒音为 sol（G），孔音序 la · si · do · re · mi · fa」；「羌笛本身的结构决定了其**音域不宽，只有一个 8 度**，无法演奏汉笛的许多曲目」；另有记「筒音为 g¹，音域为一个 8 度，即 g¹ · a¹ · b¹ · c² · d² · e² · g² 共七个音」依阿坝州资料 · 非遗资料与乐器资料
  - **演奏技法**：「主要采用**鼓腮换气法**，**一口气可吹奏几分钟**，甚至整个一首曲调」；「还有**喉头颤音 · 手指的上下滑音**等技巧」；「演奏时竖吹，**口含双簧**，均以食指 · 中指和无名指轮流按孔，**通常左手在下，右手在上**」；「音色**清脆高亢**，并带有**悲凉之感**」，「常给人以**虚幻迷离 · 动人心魄**的感觉」依阿坝州资料与非遗资料
  - **曲目与非遗**：「常演奏的曲目有《**折柳词**》《**思念曲**》（又作思想曲）《**莎郎曲**》（二十世纪三十年代新增 · 含十多支短小曲调）等」；「有**十余首古老的曲牌**，乐曲内容相当广泛，主要是传达羌族人的**思念向往之情**」；「**2006 年 5 月 20 日，羌笛演奏及制作技艺经国务院批准列入第一批国家级非物质文化遗产名录**」；「由于羌族**没有文字**，其历史文化除了世代口传心授外，**羌笛也成为交流 · 传承民族文化的一种重要渠道**」依阿坝州资料与报刊资料
- - ⚠️ **术语口径**：有资料记为「单簧」·「自由簧」或「双管双簧」—— 分歧点在"算每管之簧还是算两管之簧"；这一条按可验证的实物描述：**每管一枚竹簧 · 两管同时发声**依资料整理
+ - 注意： **术语口径**：有资料记为「单簧」·「自由簧」或「双管双簧」—— 分歧点在"算每管之簧还是算两管之簧"；这一条按可验证的实物描述：**每管一枚竹簧 · 两管同时发声**依资料整理
  - 「羌笛属于八音中的**竹**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -48,7 +49,7 @@ source_level: B
 而它在现实里，是**四川阿坝山里的两支并排的竹管** ——
 全长 13–19 厘米，**双管 · 竖吹 · 每管一枚竹簧**，音域只有一个八度。
 
-> ⚠️ 而它身上最值得学的一件事，和声音无关，是岗位：
+> 注意： 而它身上最值得学的一件事，和声音无关，是岗位：
 > 羌笛从来没有正式进过宫廷。唐代的「十部乐」里没有它 ——
 > 它「只是边塞中所见的乐器」，是士兵与山民自娱自乐的那一件。
 >
@@ -99,7 +100,7 @@ source_level: B
  </g>
  <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">制作：选当地箭竹（俗称油竹）——杆直 · 筒圆 · 节长 · 头尾均匀 · 不易开裂；入冬前砍回，干透后削成方柱形。</text>
  <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">管身无节，全长 13–19 厘米；两管各开六孔，「孔距必须精确相等，否则音准不一」；完成后再涂漆 · 烙花 · 吊红绸带。</text>
- <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：孔数与缠线位置按常见形制，非实物比例。</text>
+ <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：孔数与缠线位置按常见形制，非实物比例。</text>
 </svg>
 ```
 
@@ -155,7 +156,7 @@ source_level: B
 - 而它最初的样子，可能比乐器更"能干"：「它既可以被当做吹奏的乐器，
  又可以被当做策马的鞭子，同时还是放牧时互相联络的工具，可谓『一笛三用』。」
  在草原上，它是乐器 · 鞭子和对讲机。
-- ⚠️ 还有一个口径要说明：在古代，「羌笛」有时是羌人吹管乐器的泛称
+- 注意： 还有一个口径要说明：在古代，「羌笛」有时是羌人吹管乐器的泛称
  （「包括哨振（边棱音）和簧振（单簧）两类」）—— 所以古诗里的"羌笛"未必等于今天这支双管竹笛。
 
 ## 它不在十部乐里
@@ -171,7 +172,7 @@ source_level: B
  而诗句里那个"怨杨柳"的"杨柳"，其实不是树 ——
 它是送别时唱的曲子《折杨柳》。
 而羌笛自己的传统曲牌里，正躺着一支《折柳词》。
-（⚠️ 两者是否为同一支曲，来源没有明说 —— 但"折柳"这个主题，
+（注意： 两者是否为同一支曲，来源没有明说 —— 但"折柳"这个主题，
 从唐诗一直活到了今天羌笛的曲牌表上。）
 
 它的曲牌不多，名字却都很羌笛：《折柳词》《思念曲》《莎郎曲》
@@ -216,7 +217,7 @@ source_level: B
  <text x="524" y="238" text-anchor="middle">2006 年列入第一批</text>
  <text x="524" y="266" text-anchor="middle">国家级非物质文化遗产</text>
  </g>
- <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 三者的"活法"不同，命运也不同：靠制度活着的（篪），制度一停就断；能下沉到生活的（管子 · 羌笛），一直活着。</text>
+ <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 三者的"活法"不同，命运也不同：靠制度活着的（篪），制度一停就断；能下沉到生活的（管子 · 羌笛），一直活着。</text>
  <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">羌笛最特别：它压根没"下沉"这回事 —— 它一开始就在生活里：放牧 · 劳动 · 说爱 · 自娱。</text>
  <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">而它今天仍在四川茂县 · 黑水一带被吹响 —— 「具有唐宋遗风的乐器」。</text>
 </svg>
@@ -235,15 +236,15 @@ source_level: B
 
 ## 常见误解
 
-- "羌笛就是羌族的竹笛。" ⚠️ 三个硬区别：双管（不是单管）· 簧管（每管一枚竹簧，
+- "羌笛就是羌族的竹笛。" 注意： 三个硬区别：双管（不是单管）· 簧管（每管一枚竹簧，
  不是边棱音）· 音域只有一个八度。
-- "诗里的羌笛就是今天这支。" ⚠️ 唐以前的「羌笛」有时是泛称（「包括哨振与簧振两类」）——
+- "诗里的羌笛就是今天这支。" 注意： 唐以前的「羌笛」有时是泛称（「包括哨振与簧振两类」）——
  古诗里的声音，未必等于今天阿坝山里的这支双管。
-- "双管是为了更响。" ⚠️ 反了：来源说两枚簧「不可能完全一样」，
+- "双管是为了更响。" 注意： 反了：来源说两枚簧「不可能完全一样」，
  于是「恰好呈现双音叠韵的效果」—— "不齐"才是它的音色签名。
-- "它没能进宫廷是件遗憾。" ⚠️ 它没去：唐代十部乐里没有它；它是边塞与山里的乐器。
+- "它没能进宫廷是件遗憾。" 注意： 它没去：唐代十部乐里没有它；它是边塞与山里的乐器。
  而 2006 年，它的演奏与制作技艺列入第一批国家级非物质文化遗产名录。
-- "一个八度太少了。" ⚠️ 来源自己写着「无法演奏汉笛的许多曲目」——
+- "一个八度太少了。" 注意： 来源自己写着「无法演奏汉笛的许多曲目」——
  而它要表达的是「思念 · 思乡 · 悲欢离合 · 哀怨缠绵」：一个八度，够了。
 
 ## 音色与听辨
@@ -292,7 +293,6 @@ source_level: B
 口腔的形状就是它的音箱。多民族共有的小乐器，也是这组吹管段的收尾。
 
 [[instrument:kouxian|口弦]]。
-
 :::
 
 ::: en
@@ -304,7 +304,7 @@ source_level: B
 In reality it is **two bamboo pipes side by side in the mountains of Aba, Sichuan** —
 13–19 cm long, double-piped, blown vertically, one bamboo reed per pipe, range one octave.
 
-> ⚠️ And its most instructive fact is not about sound but about post:
+> 注意： And its most instructive fact is not about sound but about post:
 > the Qiang flute never formally entered the palace. It is absent from the Tang court's "ten
 > ensembles" — it was "an instrument seen on the frontier," kept for **the soldiers' and villagers' own
 > amusement.**
@@ -358,7 +358,7 @@ In reality it is **two bamboo pipes side by side in the mountains of Aba, Sichua
  </g>
  <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Made of local arrow bamboo: straight, round, long-noded, even, hard to split; cut before winter, dried, squared.</text>
  <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Nodeless, 13–19 cm; six holes per pipe, "spacing must be exactly equal or the pitch will not match."</text>
- <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: hole count and bindings follow the common form, not to scale.</text>
+ <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: hole count and bindings follow the common form, not to scale.</text>
 </svg>
 ```
 
@@ -411,7 +411,7 @@ Its hardest historical record is Ma Rong's Rhapsody on the Long Flute (Eastern H
 - "added one to the four holes" — matching the record that Jing Fang added a hole in the 1st century.
 - And early on it was more than a musical instrument: "one flute, three uses" — an instrument,
  a horse whip, and a way for herders to signal one another.
-- ⚠️ One caveat: in antiquity "Qiang flute" could be a generic term for Qiang wind instruments
+- 注意： One caveat: in antiquity "Qiang flute" could be a generic term for Qiang wind instruments
  ("including both edge-blown and reed-blown kinds") — so the flute in Tang poems is not necessarily
  today's double pipe.
 
@@ -427,7 +427,7 @@ Its hardest historical record is Ma Rong's Rhapsody on the Long Flute (Eastern H
 
  And the "willows" it was said to complain of were not trees: 《折杨柳》 was the farewell tune.
 And in the Qiang flute's own repertoire there lies a piece called 《折柳词》 —
-(⚠️ the sources do not equate the two; but the "breaking willow" theme lived on from Tang verse to today's
+(注意： the sources do not equate the two; but the "breaking willow" theme lived on from Tang verse to today's
 tune list.)
 
 Its repertoire is small and all its own: Zheliu Ci · Longing · Shalang · Farewells —
@@ -471,7 +471,7 @@ Its repertoire is small and all its own: Zheliu Ci · Longing · Shalang · Fare
  <text x="524" y="238" text-anchor="middle">on the first national list</text>
  <text x="524" y="266" text-anchor="middle">of intangible heritage, 2006</text>
  </g>
- <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Continue to live on an institution and you die with it; keep a place in daily life and you go on living.</text>
+ <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Continue to live on an institution and you die with it; keep a place in daily life and you go on living.</text>
  <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The Qiang flute is the special case: it never "descended" — it began in daily life: herding, work, courtship.</text>
  <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">And it is still played around Maoxian and Heishui — "an instrument carrying Tang-Song airs."</text>
 </svg>
@@ -490,16 +490,16 @@ when a people has no script, an instrument can be its archive.
 
 ## Common misconceptions
 
-- "It is just the Qiang's bamboo flute." ⚠️ Three hard differences: double pipes · reed-driven
+- "It is just the Qiang's bamboo flute." 注意： Three hard differences: double pipes · reed-driven
  (one bamboo reed per pipe, not edge-blown) · range of one octave.
-- "The flute in the poems is this one." ⚠️ In antiquity "Qiang flute" was sometimes generic —
+- "The flute in the poems is this one." 注意： In antiquity "Qiang flute" was sometimes generic —
  the poetry's sound is not necessarily today's double pipe.
-- "Two pipes are for volume." ⚠️ The reverse: the two reeds "can never be perfectly identical," and
+- "Two pipes are for volume." 注意： The reverse: the two reeds "can never be perfectly identical," and
  that produces the "double tones folded together" — the mistuning is the signature.
-- "Its absence from court was a loss." ⚠️ It simply did not go: no place in the ten ensembles; it
+- "Its absence from court was a loss." 注意： It simply did not go: no place in the ten ensembles; it
  belonged to frontier and village. In 2006 its playing and making entered the **first national ICH
  list**.
-- "One octave is too little." ⚠️ The source itself says it "cannot play many of the Han flute's pieces" —
+- "One octave is too little." 注意： The source itself says it "cannot play many of the Han flute's pieces" —
  and what it carries is longing, homesickness, partings: one octave is enough.
 
 ## Timbre, and how to hear it

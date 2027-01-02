@@ -28,7 +28,7 @@ sources:
   - 「板鼓又名单皮 · 班鼓；**常与拍板由一人兼奏而得名**，并有「**单皮**」（一面蒙皮）和「**班鼓**」（过去戏班专用）之称，是**中国戏曲乐队中的指挥乐器**」依通行乐器资料
   - 「板鼓是**形体矮小的单面鼓**；鼓身用**色木 · 桦木 · 槐木 · 桑木 · 榉木或柚木**等硬质木料制作，**由 5 块较厚木板拼合而成**，鼓身直径 **25 厘米**，但**绝大部分是木质板面，中间振动发音的鼓面仅有 5~10 厘米**；**鼓膛呈八字形**，**鼓边高 9.5 厘米**」依通行乐器资料
   - 「鼓皮用**牛皮**，张紧于整个板面直到底边为止；**蒙皮的鼓膛部分又叫「鼓光」，是敲击发音部位**；**板鼓发音的高低，取决于鼓膛的大小和蒙皮的松紧**；为保持鼓皮的张力，所钉**鼓钉较多**，并在**底部箍以铁圈**」依通行乐器资料
-  - ⚠️ **方向性**：「**板鼓分为几种，鼓面大的音低，小的音高**；例如南方十番鼓中所用的板鼓鼓面较大，京剧和其它一些地方戏中所用的板鼓鼓面较小」依通行乐器资料
+  - 注意： **方向性**：「**板鼓分为几种，鼓面大的音低，小的音高**；例如南方十番鼓中所用的板鼓鼓面较大，京剧和其它一些地方戏中所用的板鼓鼓面较小」依通行乐器资料
   - 「鼓膛分大 · 中 · 小三种（**从外部量之鼓面直径均为 25 厘米 · 鼓边均高 9.5 厘米**）：**小膛**内膛直径 5 厘米 · 内膛高 11.5 厘米 · 下口直径 23.5 厘米，**发音高亢脆亮**，用于京剧等；**中膛** 8 厘米 · 11.2 厘米 · 24 厘米，用于越剧 · 陕北 · 山西；**大膛** 10 厘米 · 11 厘米 · 24.5 厘米，**发音宽亮淳厚**，用于十番鼓，可独奏快鼓段」依通行乐器资料
   - 「另有**干鼓**（鼓心直径约 5 厘米，**发音较高**，用于**京剧 · 评剧**等北方剧种）与**暴鼓**（鼓心直径约 10 厘米，**发音较低**，用于**秦腔 · 晋剧**等）之分」依通行乐器资料
   - 「音色**清脆明亮 · 坚实有力**，**穿透力与辨识度极强**；因鼓心面积小 · 鼓皮紧绷，**余音很短**，发音干脆利落。**击鼓心正中**时音色**最清脆响亮**；**击鼓心边缘**时稍显**柔和**；用鼓签侧面**刮击**鼓面产生「沙沙」声；用**左签压住**鼓面再击打则得**闷音**」依通行乐器资料
@@ -43,15 +43,15 @@ sources:
   - 「**拍板**又叫檀板 · 拍板，由**三块**宽约六公分 · 长约二十余公分的**红木或黄杨木**板制成，分二组；京剧等剧种用以**辅助单皮鼓指挥其他乐器**，主要用于**歌唱时按节拍**，由**司鼓兼管**；奏时**左手架板，以底板下面的棱碰击中板**；习惯上常与单皮鼓合称「**鼓板**」」依京剧乐器资料
   - 「**左手持檀板**，合击发出的「**板**」声对应乐谱的**强拍**；**右手持鼓签**敲击板鼓，通过**鼓心 · 鼓边**敲击差异发出「**眼**」「**花**」等音色，对应**次强拍与弱拍**」依通行戏曲资料
   - 「板鼓属于八音中的**革**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 一面二十五厘米的鼓，真正出声的只有中间那五到十厘米。其余全是厚木板——它像一块板上挖出来的小鼓。
 
 ## 一块板上挖出的小鼓
@@ -158,7 +158,6 @@ source_level: B
 {"type":"instrument","drum":37,"synth":"perc","phrase":[37,37,37,37],"label":"板鼓的一点：极短、极脆、没有余音","label_en":"One stroke of a bangu — extremely short, crisp, with no tail","hint":"注意那个「嗒」的起音之后几乎没有余音 —— 通用打击乐表里没有板鼓，这里借「Side Stick」近似；真实板鼓还要更脆、更集中，而且分鼓心与鼓边两种音色","hint_en":"Notice how the click leaves almost no tail behind it. General MIDI has no bangu, so Side Stick stands in. A real bangu is crisper and more focused still, and has separate centre and edge sounds."}
 ```
 
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 膜鸣（Membranophone）· 敲击 · 单面蒙皮 · 无固定音高（但音高感明确） |
@@ -176,10 +175,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:articulation]]、[[concept:tempo]]、[[concept:meter]]、[[instrument:tanggu]]、[[instrument:daluo]]、[[instrument:naobo]]、[[instrument:jinghu]]、[[instrument:muyu]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 板鼓 |
+| 英文名 | Bangu (Peking-opera drum) |
+| 站内分类 | I10 |
+| 一句话 | 一张只有五厘米在响的鼓 —— 它凭什么指挥整个戏班 |
 :::
 
 ::: en
-
 A drum twenty-five centimetres across, of which only the middle five to ten centimetres can sound. The rest is thick board. A small drum carved into a plank.
 
 ## A small drum inside a board
@@ -286,7 +293,6 @@ The small bore, five centimetres, is high and crackling, for Peking opera. The m
 {"type":"instrument","drum":37,"synth":"perc","phrase":[37,37,37,37],"label":"板鼓的一点：极短、极脆、没有余音","label_en":"One stroke of a bangu — extremely short, crisp, with no tail","hint":"注意那个「嗒」的起音之后几乎没有余音 —— 通用打击乐表里没有板鼓，这里借「Side Stick」近似；真实板鼓还要更脆、更集中，而且分鼓心与鼓边两种音色","hint_en":"Notice how the click leaves almost no tail behind it. General MIDI has no bangu, so Side Stick stands in. A real bangu is crisper and more focused still, and has separate centre and edge sounds."}
 ```
 
-
 | Classification | Value |
 |---|---|
 | HS class | Membranophone · struck · single-headed · no definite pitch (but a clear sense of pitch) |
@@ -297,4 +303,13 @@ The small bore, five centimetres, is high and crackling, for Peking opera. The m
 ## Related entries
 
 See also: [[concept:articulation]], [[concept:tempo]], [[concept:meter]], [[instrument:tanggu]], [[instrument:daluo]], [[instrument:naobo]], [[instrument:jinghu]], [[instrument:muyu]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 板鼓 |
+| English name | Bangu (Peking-opera drum) |
+| Site category | I10 |
+| In one line | A drum whose sounding area is five centimetres wide — and it conducts the whole company |
 :::

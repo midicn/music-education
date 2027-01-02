@@ -24,11 +24,12 @@ instances:
 sources:
   - 加音和弦 = 在完整三和弦上加入非三度叠置的音（如 add9 = 三和弦 + 九度），属和声学通则
   - 加音写法与"叠三度"的延伸和弦（九和弦）在构造上不同，为通行和声学表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -33,12 +33,13 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 定弦 E–A–D–G（纯四度）与"记谱比实音高一个八度"属通行乐器学常识，各版乐器词典表述一致
   - 全音指距的换算依弦长与频率关系逐条计算（小提琴 328 毫米得约 36 毫米、大提琴 690 毫米得约 75 毫米、低音提琴 1,050 毫米得约 115 毫米）
   - 血统上出自低音维奥尔（violone）而非小提琴家族的放大、以及德式与法式两种握弓，依通行乐器史叙述
-  - ⚠️ 库内标题或作曲家明确指向低音提琴的曲目只找到 4 首，本条已全部列出（数据集覆盖限制，非本条取舍）
-updated: 2026-12-18
+  - 注意： 库内标题或作曲家明确指向低音提琴的曲目只找到 4 首，本条已全部列出（数据集覆盖限制，非本条取舍）
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -201,7 +202,7 @@ source_level: B
 ## 音域
 
 ```range
-{"range":"E1–G4","written":"E2–G5","common":"E1–C3","caption":"低音提琴的记谱音域与实音音域","caption_en":"The double bass: notated range above, sounding range below","note":"⚠️ 低音提琴是移调乐器 —— 记谱比实音高一个八度。上面一行是记谱，下面一行是实际听到的音高。"}
+{"range":"E1–G4","written":"E2–G5","common":"E1–C3","caption":"低音提琴的记谱音域与实音音域","caption_en":"The double bass: notated range above, sounding range below","note":"注意： 低音提琴是移调乐器 —— 记谱比实音高一个八度。上面一行是记谱，下面一行是实际听到的音高。"}
 ```
 
 三个八度多一点。注意音域图上的两行：低音提琴是家族里唯一按移调记谱的成员 ——
@@ -317,7 +318,6 @@ source_level: B
 [[instrument:violin|小提琴]] 一节给出的是家族共同的形状与工艺，
 [[instrument:viola|中提琴]] 是"尺寸被迫妥协"的故事，这一条是"人改规则"的故事 ——
 三页合起来能看清一件事：乐器的形态是声学需求与人的身体讨价还价的结果。
-
 :::
 
 ::: en
@@ -466,7 +466,7 @@ slightly gliding continuity in fast bass lines comes from exactly this.
 ## Range
 
 ```range
-{"range":"E1–G4","written":"E2–G5","common":"E1–C3","caption":"低音提琴的记谱音域与实音音域","caption_en":"The double bass: notated range above, sounding range below","note":"⚠️ 低音提琴是移调乐器 —— 记谱比实音高一个八度。上面一行是记谱，下面一行是实际听到的音高。"}
+{"range":"E1–G4","written":"E2–G5","common":"E1–C3","caption":"低音提琴的记谱音域与实音音域","caption_en":"The double bass: notated range above, sounding range below","note":"注意： 低音提琴是移调乐器 —— 记谱比实音高一个八度。上面一行是记谱，下面一行是实际听到的音高。"}
 ```
 
 A little over three octaves. Note the two rows on the chart: the double bass is the only member of

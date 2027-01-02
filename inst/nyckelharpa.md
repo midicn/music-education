@@ -22,11 +22,12 @@ instances:
 sources:
   - https://www.oxfordmusiconline.com/grovemusic · 321.322-71、三旋律弦 + 一持续弦 + 12 共鸣弦、37 键三排，参 Grove "Nyckelharpa
   - 曲库无尼古赫帕录音，实例取 C1 瑞典 polska 旋律并说明
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -22,11 +22,12 @@ instances:
 sources:
   - 市场结构的通识性描述，不涉及具体平台、公司及数据
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -66,7 +67,6 @@ source_level: B
 - 当代语境下的中国音乐：[[period:contemporary|当代]]。
 
 把视线从平台榜单移回现场与地方电台，也能看到另一条市场脉络：票房、音乐节、乐器培训与地方演出共同支撑着长尾创作者。
-
 :::
 
 ::: en

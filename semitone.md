@@ -24,11 +24,12 @@ instances:
 sources:
   - 半音为最小音高单位、十二平均律下八度 = 12 半音，属乐理通则
   - 各音程的半音数表（一至八度）为通行表述，行文为原创
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -29,15 +29,15 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「风铃属**体鸣**的无音高乐器（个别形制有相对音高但不构成音阶）」依 Hornbostel–Sachs 分类
   - https://www.acs.psu.edu/drussell/Demos.html · 「管越短音越高，因此一排管可做出向上或向下的滑扫效果」依乐器声学
   - 「风触发时其节奏不由任何人控制 —— 这是打击乐里少见的"非演奏者决定"的乐器」依通行认知
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 屋檐下挂一排铜管，风一过，它们自己响起来，你并不知道下一声在什么时候。同一排管子，拿在手里用刮板一扫，又会变成一道往上滑的亮光。
 
 | 分类 | 归属 |
@@ -127,10 +127,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:rainstick]]、[[instrument:tubular-bells]]、[[instrument:gong]]、[[instrument:maracas]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 风铃 |
+| 英文名 | Wind Chimes |
+| 站内分类 | I4 |
+| 一句话 | 悬挂的金属管或竹管，余音成片；靠风触发时演奏者无法控制节奏 |
 :::
 
 ::: en
-
 A row of brass tubes under the eaves. The wind passes, they sound on their own, and you cannot say when the next comes. Sweep a beater across the row and it becomes a bright line sliding up.
 
 | Classification | Value |
@@ -220,4 +228,13 @@ An object that travels between ritual, instrument and furnishing is not relying 
 ## Related entries
 
 See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:rainstick]], [[instrument:tubular-bells]], [[instrument:gong]], [[instrument:maracas]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 风铃 |
+| English name | Wind Chimes |
+| Site category | I4 |
+| In one line | Hung metal or bamboo tubes that ring in sheets — and when the wind triggers them, nobody controls the rhythm |
 :::

@@ -13,36 +13,28 @@ order: 957
 sources:
   - 站内术语互证：吸声、低频陷阱（2026-12-31 核对）。
   - 规范条目及其所列来源均可在 gloss 站原始页面复核。
-updated: 2026-12-31
+updated: 2027-01-02
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
+content_type: view
+source_level: C
 ---
 
 ::: zh
-## 术语辨析
+| 词条 | 释义 |
+|---|---|
+| [吸声](../../absorption/) | 把声能转成热，减少反射与混响 |
+| [低频陷阱](../../bass-trap/) | 针对低频驻波的厚吸声结构，常置于墙角 |
 
-本页对照两个已有术语条目：[吸声](../../absorption/) 与 [低频陷阱](../../bass-trap/)。前者指：把声能转成热，减少反射与混响；后者指：针对低频驻波的厚吸声结构，常置于墙角。两词在相近语境中常被混用，先把各自的定义边界分开，再谈联系，能避免把相邻概念当成同义词。
-
-## 容易混淆的地方
-
-吸声的核心落在“把声能转成热，减少反射与混响”，而低频陷阱的核心落在“针对低频驻波的厚吸声结构，常置于墙角”。判断一句话该用哪一个词时，先问它描述的是哪一层对象、哪一种听感或哪一种做法：若句子谈的是前者定义中的对象，就不要因为语境相近换成后者；反过来也一样。两者可以同时出现在一段音乐里，但它们的解释任务不同。
-
-## 使用建议
-
-读条目或写听后感时，先分别用一句话复述两者，再回到规范条目核对来源与限定。若你发现两个定义在某个具体作品上发生冲突，先把冲突写下来，再查各自条目列出的资料与适用范围，而不是用其中一个词覆盖另一个词。本页只做站内互证，不替代规范条目。
+判断用「吸声」还是「低频陷阱」：句子描述“把声能转成热，减少反射与混响”时用前者，描述“针对低频驻波的厚吸声结构，常置于墙角”时用后者。同一段音乐可以先后出现两者，但每次使用都要指向各自修饰的对象。完整定义与来源见词条页。
 :::
 
 ::: en
-## Distinction
+| Term | Definition |
+|---|---|
+| [Absorption](../../absorption/) | Converting acoustic energy into heat to reduce reflections and shorten reverb |
+| [Bass Trap](../../bass-trap/) | Deep absorbers for low-frequency standing waves, usually placed across corners |
 
-This page compares two existing glossary entries: [吸声](../../absorption/) and [低频陷阱](../../bass-trap/). The first means: Converting acoustic energy into heat to reduce reflections and shorten reverb. The second means: Deep absorbers for low-frequency standing waves, usually placed across corners. Use the two definitions to separate their boundaries before relating them.
-
-## Common confusion
-
-Read each canonical entry in full, write one sentence for each term, then return to the cited sources and scope. This page is an internal cross-reference, not a replacement for the canonical entries.
-
-## Using this contrast
-
-When checking a sentence, first decide which layer of object, listening impression or practice it describes; then verify the claim against the canonical entry and its cited sources instead of treating the two terms as interchangeable.
+Choose “Absorption” when the sentence describes “Converting acoustic energy into heat to reduce reflections and shorten reverb”; choose “Bass Trap” when it describes “Deep absorbers for low-frequency standing waves, usually placed across corners”. Both can appear in one passage, but each word must point to the object it actually qualifies. Full definitions and sources are on the entry pages.
 :::

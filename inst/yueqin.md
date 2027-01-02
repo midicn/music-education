@@ -30,15 +30,15 @@ sources:
  - **东亚传播**：「月琴广泛出现在中国大陆 · 中国中国台湾 · 日本和越南」（引文按本站规范写法）；「我国的月琴在**唐代传入日本**，19 世纪 30 年代达到最盛时期，遍及一般人家。第二次世界大战时，月琴在日本被禁，战后才又恢复」；「日本和越南的月琴均于 19 世纪中期受到**清朝月琴**的影响」依乐器史资料
  - **改革**：「20 世纪 50 年代，改革制成**宽颈月琴**：长 67 厘米，**十八至二十四品**，音阶按十二平均律排列，可自由转调，定弦 g · d¹ · g¹ · d²，**音域 g—c⁴，三个多八度**，使用钢丝尼龙弦」；「八十年代制成**长杆月琴**：长 80 厘米，缚弦下移，增置弦码，音箱内横音梁间增置两条竖音梁，**三十品**，定弦 g · c¹ · g¹ · c²」；「在乐队中，月琴是高音乐器……声音比琵琶响亮，并带有**金属性质的铿锵声**」依乐器资料
  - 「月琴属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 琴身一尺出头，圆得像一面小鼓。弹它的人把拨子夹在拇指与食指之间，一挑，声音亮得能穿过整个戏班。
 
 | 项 | 内容 |
@@ -87,7 +87,7 @@ source_level: B
  </g>
  <text x="20" y="336" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">面板 · 背板用薄桐木，音箱边框与琴颈用紫檀一类硬木；音箱内有两道音梁 · 两个音柱。</text>
  <text x="20" y="358" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">通行规格：全长约 62 厘米 · 面径约 36 厘米 · 四弦两弦一组 · 五度定弦 · 音域两个八度。</text>
- <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：弦 · 品与比例未按实物。</text>
+ <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：弦 · 品与比例未按实物。</text>
 </svg>
 ```
 
@@ -125,7 +125,7 @@ source_level: B
  <text x="560" y="262" text-anchor="middle">宽颈 24 品 · 长杆 30 品</text>
  <text x="560" y="284" text-anchor="middle">可转调 · 三个多八度</text>
  </g>
- <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 前三个刻度是"形体"的变化，第四个才是"身份"的确认 —— 中间隔了一百多年。</text>
+ <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 前三个刻度是"形体"的变化，第四个才是"身份"的确认 —— 中间隔了一百多年。</text>
  <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">在中国中国台湾 · 日本 · 越南，"长颈的那一类"至今仍可算作月琴 —— 名字的边界，各地不同。</text>
  <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">对照「阮」页：那件留下了"名字"；这一件留下了"月亮"。</text>
 </svg>
@@ -153,6 +153,18 @@ source_level: B
 
 戏台上它要说得清楚，山里它要说得明白。
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 月琴 |
+| 英文名 | Yueqin (moon lute) |
+| 站内分类 | I8 |
+| 一句话 | 形如满月 —— 以及它"1950 年才独立"的故事 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -205,7 +217,7 @@ The neck is short, with eight or nine frets. That squat build favours the high r
  </g>
  <text x="20" y="336" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Thin paulownia face and back; hardwood (rosewood, sandalwood) rim and neck; two sound bars and two posts inside.</text>
  <text x="20" y="358" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Usual size: about 62 cm long, 36 cm across the face; four strings in two pairs, tuned in fifths; range two octaves.</text>
- <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: strings, frets and proportions not to scale.</text>
+ <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: strings, frets and proportions not to scale.</text>
 </svg>
 ```
 
@@ -243,7 +255,7 @@ Two reforms followed: wide-neck models reached eighteen to twenty-four frets in 
  <text x="545" y="262" text-anchor="middle">wide-neck 24; long-shaft 30</text>
  <text x="560" y="284" text-anchor="middle">modulates; three-plus octaves</text>
  </g>
- <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ The first three notches are changes of body; only the fourth confirms identity — a century apart.</text>
+ <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： The first three notches are changes of body; only the fourth confirms identity — a century apart.</text>
  <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">In Taiwan, China, Japan and Vietnam the long-necked type may still count as yueqin — borders differ.</text>
  <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Compare the ruan page: that one kept the name; this one kept the moon.</text>
 </svg>
@@ -270,4 +282,17 @@ Peking opera often gives it a single string. It is not there for harmony but for
 Villages use it too. Yi dancers court with it, Bai opera accompanies with it, Dong ensembles pair it with the sheng, and Sichuan storytelling calls the act singing the yueqin.
 
 On stage it must be clear; in the mountains, understood.
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 月琴 |
+| English name | Yueqin (moon lute) |
+| Site category | I8 |
+| In one line | Shaped like a full moon — and the year it was finally declared its own instrument |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

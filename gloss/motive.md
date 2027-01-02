@@ -18,11 +18,12 @@ links:
 sources:
   - "https://viva.pressbooks.pub/openmusictheory/chapter/foundational-concepts/"
   - 动机的定义、识别与变形手法，参 The New Grove Dictionary of Music and Musicians, "Motif"
-updated: 2026-11-02
+updated: 2027-01-02
 reviewed_on: 2026-11-02
 next_review: 2027-05-01
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

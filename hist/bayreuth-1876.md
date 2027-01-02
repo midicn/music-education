@@ -22,11 +22,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Bayreuth".
   - Richard Taruskin, The Oxford History of Western Music (Oxford University Press).
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -55,30 +56,6 @@ source_level: B
 ## 接着读
 
 这条转折属于[[period:romantic]]，连接[[glossary:opera]]、[[glossary:overture]]与[[instrument:french-horn]]。
-
-## 延伸核对
-
-《拜罗伊特1876》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]、[[glossary:overture]]展开；音色参照可对照[[instrument:french-horn]]。条目附带的 3 条曲库参照（pdmx-000293、pdmx-000354、pdmx-001254）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-理解《拜罗伊特1876》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
-
-先用一句话定位本页：瓦格纳建起节日剧院，让乐队沉入乐池、观众席变暗。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-时间坐标先摆正：[[period:romantic|浪漫主义]]——1820–1900：个性、钢琴与艺术歌曲把音乐推向表达。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
-
-术语层面要分清[[glossary:opera|歌剧]]：用歌唱演完的戏剧，乐队在乐池里推着剧情走。回到《拜罗伊特1876》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-术语层面要分清[[glossary:overture|序曲]]：歌剧或戏剧开演前的器乐，也能独立成篇。回到《拜罗伊特1876》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-乐器层面先看[[instrument:french-horn|圆号]]：管长近四米的盘绕铜管，漏斗形号嘴，铜管里音准最难的一件。放回《拜罗伊特1876》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Bayreuth"”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-读《拜罗伊特1876》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -107,28 +84,4 @@ Begin with the opening of Das Rheingold and hear how a sustained bass draws the 
 ## Read next
 
 This turn belongs to [[period:romantic]] and connects [[glossary:opera]], [[glossary:overture]] and [[instrument:french-horn]].
-
-## Verification notes
-
-For Bayreuth 1876, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]], [[glossary:overture]]; timbre references include [[instrument:french-horn]]. The 3 catalogue references (pdmx-000293, pdmx-000354, pdmx-001254) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-Bayreuth 1876 can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: Wagner's festival theatre hid the orchestra and darkened the hall, inventing the composer's festival. Every reference below serves that sentence rather than opening a different topic.
-
-Set the time coordinate first: [[period:romantic|Romantic]] — 1820–1900: individuality, piano literature and the art song pushed music toward personal expression. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
-
-At the level of terms, keep [[glossary:opera|Opera]] distinct: Drama carried entirely by singing, with an orchestra pushing the plot from the pit. Find one concrete occurrence in Bayreuth 1876, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-The easy confusion lies in [[glossary:overture|Overture]]: The instrumental opening to an opera or play — which can also stand alone. While reading Bayreuth 1876, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
-
-To hear the instrumental colour of Bayreuth 1876 concretely, compare [[instrument:french-horn|French Horn]]: The coiled horn with a funnel mouthpiece — the hardest brass to keep in tune. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
-
-The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-Returning to Bayreuth 1876, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

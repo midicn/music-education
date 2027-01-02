@@ -14,11 +14,12 @@ order: 1
 sources:
   - 本页为路径导航，链接目标为已发布条目（2026-12-01 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -54,7 +55,6 @@ source_level: B
 第三题不改变推荐结果，只提醒你按自己的排期读：每周一小时的清单，不要照抄每周十小时的。
 
 站内对照：[学习路径](../paths/index/)、[拆歌实验室](../labs/index/)、[课程总目录](../course/course-index/)。
-
 :::
 
 ::: en

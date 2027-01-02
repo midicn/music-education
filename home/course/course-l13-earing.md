@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 前十二课你学了和弦、调号、和声进行、曲式、织体、中国元素。这一课是阶段二收官：**把学的合起来听**——给一段音乐，分析它的和声语言。听辨是"懂和声"的验收。
 
 ## 这节课你将学到
@@ -80,18 +80,16 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [学音乐最常见的误区](../../start/common-myths/)
 - [怎么练才有效：把「练」拆成三个动作](../../start/deliberate-practice/)
 - [考级是不是必须](../../start/must-take-grading-tests/)
 - [练习类应用怎么挑](../../start/practice-apps/)
 - [「音乐天赋」到底是什么](../../start/talent-what-is-it/)
-
-
+:::
 
 ::: en
-
 In the previous twelve lessons you learned chords, keys, harmonic progressions, form, texture and Chinese elements. This lesson is the stage-two finale: **put it all together to listen** — given a piece, analyse its harmonic language. Ear training is the "understand harmony" check.
 
 ## What you will learn in this lesson
@@ -155,5 +153,4 @@ The concepts in “Lesson 13 · Harmonic Ear Training” recur in the scenarios 
 - [Must You Take Graded Exams?](../../start/must-take-grading-tests/)
 - [Choosing a Practice App](../../start/practice-apps/)
 - [What Is "Musical Talent", Really?](../../start/talent-what-is-it/)
-
-
+:::

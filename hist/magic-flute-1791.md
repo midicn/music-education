@@ -22,11 +22,12 @@ instances:
 sources:
   - Grove Music Online, entry "Zauberflöte, Die".
   - Maynard Solomon, Mozart, A Life (HarperCollins).
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -53,30 +54,6 @@ source_level: B
 ## 接着读
 
 这条转折属于 [[period:classical]]；体裁见 [[glossary:singspiel]] 与 [[glossary:aria]]，乐器见 [[instrument:flute]]。
-
-## 延伸核对
-
-《《魔笛》首演》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:singspiel]]、[[glossary:aria]]展开；音色参照可对照[[instrument:flute]]。条目附带的 3 条曲库参照（pdmx-000818、pdmx-002387、pdmx-001203）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-理解《《魔笛》首演》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
-
-先用一句话定位本页：1791年维也纳，德语歌唱剧把民间剧场变成启蒙寓言。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-时间坐标先摆正：[[period:classical|古典主义音乐]]——清晰的句法、奏鸣曲式与公共音乐会，如何把音乐变成市民的艺术。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
-
-[[glossary:singspiel|歌唱剧]]给出了一条听辨线索——德语歌唱剧，对白夹唱段，莫扎特用它写《魔笛》。把它当作尺子量《《魔笛》首演》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-术语层面要分清[[glossary:aria|咏叹调]]：歌剧里停下来抒情的一段独唱。回到《《魔笛》首演》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-乐器层面先看[[instrument:flute|长笛]]：横吹的无簧木管，气流与吹口边缘、管内空气柱耦合发声。放回《《魔笛》首演》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“Grove Music Online, entry "Zauberflöte, Die"”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-读《《魔笛》首演》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -103,28 +80,4 @@ Begin with a Magic Flute excerpt, where dialogue draws the audience in and the s
 ## Read next
 
 This turn belongs to [[period:classical]]; see [[glossary:singspiel]] and [[glossary:aria]], and [[instrument:flute]].
-
-## Verification notes
-
-For The Magic Flute Premiere, its time coordinate is [[period:classical]]; further reading centres on [[glossary:singspiel]], [[glossary:aria]]; timbre references include [[instrument:flute]]. The 3 catalogue references (pdmx-000818, pdmx-002387, pdmx-001203) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-The article on The Magic Flute Premiere already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
-
-One sentence fixes the subject: Vienna, 1791, where a German Singspiel turned a popular theatre into an Enlightenment fable. Every reference below serves that sentence rather than opening a different topic.
-
-Put The Magic Flute Premiere back into [[period:classical|Classical Music]]: Clear phrasing, sonata form and public concerts turned music into an art for the concert-going public. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
-
-[[glossary:singspiel|Singspiel]] gives a listening cue: German-language music drama with spoken dialogue, the form Mozart used for The Magic Flute. Use it as a ruler on The Magic Flute Premiere: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-At the level of terms, keep [[glossary:aria|Aria]] distinct: The solo number where opera stops to reflect. Find one concrete occurrence in The Magic Flute Premiere, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-At the level of instruments, start with [[instrument:flute|Flute]]: A reedless transverse woodwind whose air jet interacts with the embouchure edge and the air column. Placed inside the forces of The Magic Flute Premiere, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-Returning to The Magic Flute Premiere, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

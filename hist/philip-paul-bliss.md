@@ -22,11 +22,12 @@ instances:
 sources:
   - 布利斯生平、歌本与福音诗歌作品，参 The New Grove Dictionary of Music and Musicians, "Bliss, Philip Paul"
   - 十九世纪美国布道会音乐与《Gospel Songs》歌本，参通行美国宗教音乐研究；实例为管风琴或钢琴改编，说明为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -65,9 +66,9 @@ source_level: B
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["C4","E4","F4","G4","E4","C4","G3","C4"],"label":"A refrain that answers doubt","label_en":"A refrain that answers doubt","hint":"Organ stands in. The phrase climbs, then settles; that settling is the message.","hint_en":"Organ stands in. The phrase climbs, then settles; that settling is the message."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《菲利普·布利斯》时间坐标落在[[period:romantic]]；音色参照可对照[[instrument:organ]]、[[instrument:voice]]。条目附带的 3 条曲库参照（pdmx-002472、cyberhymnal-004088、cyberhymnal-000422）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+[[period:romantic]]、[[instrument:organ]]、[[instrument:voice]]
 :::
 
 ::: en
@@ -105,10 +106,4 @@ Bliss's songs kept being sung after his death, and It Is Well with My Soul becam
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["C4","E4","F4","G4","E4","C4","G3","C4"],"label":"A refrain that answers doubt","label_en":"A refrain that answers doubt","hint":"Organ stands in. The phrase climbs, then settles; that settling is the message.","hint_en":"Organ stands in. The phrase climbs, then settles; that settling is the message."}
 ```
-
-## Verification notes
-
-For Philip Paul Bliss, its time coordinate is [[period:romantic]]; timbre references include [[instrument:organ]], [[instrument:voice]]. The 3 catalogue references (pdmx-002472, cyberhymnal-004088, cyberhymnal-000422) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
 :::

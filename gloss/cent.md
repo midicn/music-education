@@ -21,11 +21,12 @@ sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., "Pitch"
   - 「J. Murray Barbour, Tuning and Temperament：A Historical Survey」
   - The Harvard Dictionary of Music, "Cent"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -20,11 +20,12 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 傩戏与端公戏条目核对，未引用
   - 《中国戏曲音乐集成》编辑委员会编，中国戏曲音乐集成（中国 ISBN 中心）— 唱腔与锣鼓核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,25 +53,9 @@ source_level: B
 
 常见误解是把傩戏等同于贵州一地的傩堂戏，或把它当成装神弄鬼的表演。傩戏分布在多省，各有唱腔与剧目；它是仪式与戏曲叠合的演出，有固定的班社、面具与传承，不是随意跳神。各地傩戏的剧目与面具都不同，不能拿一地的样子去套另一地；听时先找鼓，再找领唱。
 
-## 延伸核对
+### 关联条目
 
-《傩戏》音色参照可对照[[instrument:daluo]]、[[instrument:bangu]]。条目附带的 3 条曲库参照（chinafolk-003717、chinafolk-003712、chinafolk-008303）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《傩戏》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：傩戏从驱傩仪式而来，戴面具、锣鼓击节、一唱众和。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-[[instrument:daluo|大锣]]提供了一条可核对的音色坐标——一块有脐的铜盘 —— 它放弃了音高，换来的是八百米。拿这条描述去听《傩戏》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
-
-[[instrument:bangu|板鼓]]提供了一条可核对的音色坐标——一张只有五厘米在响的鼓 —— 它凭什么指挥整个戏班。拿这条描述去听《傩戏》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
-
-条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 傩戏与端公戏条目核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-读《傩戏》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[instrument:daluo]]、[[instrument:bangu]]
 :::
 
 ::: en
@@ -97,24 +82,4 @@ Begin with Hebei Tiaoshen, ritual song and dance, hearing how the drum drives th
 ## Common misunderstandings
 
 Nuo is often equated with Guizhou nuotang opera alone, or dismissed as superstition. It exists in many provinces with distinct tunes and plays; it is a performance where ritual and theatre overlap, with established troupes, masks and transmission, not random spirit dancing.
-
-## Verification notes
-
-For Nuo Opera, timbre references include [[instrument:daluo]], [[instrument:bangu]]. The 3 catalogue references (chinafolk-003717, chinafolk-003712, chinafolk-008303) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-The article on Nuo Opera already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
-
-One sentence fixes the subject: Nuo opera grew from exorcist ritual, masked, marked by gongs and drums, with one voice answered by many. Every reference below serves that sentence rather than opening a different topic.
-
-To hear the instrumental colour of Nuo Opera concretely, compare [[instrument:daluo|Daluo (great gong)]]: A bossed bronze disc that gives up pitch and buys distance instead. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
-
-At the level of instruments, start with [[instrument:bangu|Bangu (Peking-opera drum)]]: A drum whose sounding area is five centimetres wide — and it conducts the whole company. Placed inside the forces of Nuo Opera, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-Returning to Nuo Opera, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

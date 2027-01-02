@@ -45,15 +45,15 @@ sources:
  - 「主要流传于**鼓吹乐 · 吹打乐 · 佛教与道教音乐**：苏南吹打 · 十番鼓 · 十番锣鼓 · 福州十番 · 河北吹歌 · 山东鼓吹 · 山西鼓乐等」依通行资料
  - 「唐贾公彦疏《考工记》：**『凡乐器，厚则声清，薄则声浊』**」依文献
  - 「云锣属于八音中的**金**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 十面小铜锣挂在一个木架上，每面都不到手掌宽。敲下去，声音又小又清，像从很远的地方传回来。
 
 | 项 | 内容 |
@@ -164,7 +164,7 @@ source_level: B
 ## 只留下厚薄这一维
 
 ```range
-{"range":"A4–D6","pitches":["A4","B4","D5","E5","F♯5","G5","A5","C♯6","D6"],"caption":"传统十面云锣的常用音（以苏南十番鼓的一套为例）","caption_en":"The working notes of a traditional ten-gong yunluo (the Sunan shifangu set)","note":"云锣属体鸣乐器（金属小锣受击）。传统一套十面、常用九面；音位排列因地区与乐种而异，音域一般 g1–b2 或 a1–d3（一个多八度）。此处画的是苏南十番鼓所用的一套九个音：A4 · B4 · D5 · E5 · F♯5 · G5 · A5 · C♯6 · D6。⚠️ 它的音域不是「连续的一段」——十面锣就是十个音，图上点出的就是全部可用音，虚线框只表示边界。改革后的 29/36/38 音云锣按十二平均律定音，音域扩到三个八度（c1–c4），已可旋宫转调。记谱即实音。"}
+{"range":"A4–D6","pitches":["A4","B4","D5","E5","F♯5","G5","A5","C♯6","D6"],"caption":"传统十面云锣的常用音（以苏南十番鼓的一套为例）","caption_en":"The working notes of a traditional ten-gong yunluo (the Sunan shifangu set)","note":"云锣属体鸣乐器（金属小锣受击）。传统一套十面、常用九面；音位排列因地区与乐种而异，音域一般 g1–b2 或 a1–d3（一个多八度）。此处画的是苏南十番鼓所用的一套九个音：A4 · B4 · D5 · E5 · F♯5 · G5 · A5 · C♯6 · D6。注意： 它的音域不是「连续的一段」——十面锣就是十个音，图上点出的就是全部可用音，虚线框只表示边界。改革后的 29/36/38 音云锣按十二平均律定音，音域扩到三个八度（c1–c4），已可旋宫转调。记谱即实音。"}
 ```
 
 十面小锣的面径都在 8 厘米上下。这不是做不出大小不同的锣，是把尺寸这一维主动关掉了，剩下的只有厚薄。厚则声清，薄则声浊，唐代贾公彦疏《考工记》留下的八个字，说的正是板振动的频率正比于厚度。
@@ -185,6 +185,18 @@ source_level: B
 
 下次听鼓吹乐，留意架子上那排一闪一闪的小铜片。旋律的骨头，常常是它先点出来的。
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 云锣 |
+| 英文名 | Yunluo |
+| 站内分类 | I10 |
+| 一句话 | 把十个音装进一个架子 —— 打击乐器排成音阶之后多了一个维度 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -299,7 +311,7 @@ A large gong has no definite pitch and paints atmosphere. Here every note is nai
 ## One variable left
 
 ```range
-{"range":"A4–D6","pitches":["A4","B4","D5","E5","F♯5","G5","A5","C♯6","D6"],"caption":"传统十面云锣的常用音（以苏南十番鼓的一套为例）","caption_en":"The working notes of a traditional ten-gong yunluo (the Sunan shifangu set)","note":"云锣属体鸣乐器（金属小锣受击）。传统一套十面、常用九面；音位排列因地区与乐种而异，音域一般 g1–b2 或 a1–d3（一个多八度）。此处画的是苏南十番鼓所用的一套九个音：A4 · B4 · D5 · E5 · F♯5 · G5 · A5 · C♯6 · D6。⚠️ 它的音域不是「连续的一段」——十面锣就是十个音，图上点出的就是全部可用音，虚线框只表示边界。改革后的 29/36/38 音云锣按十二平均律定音，音域扩到三个八度（c1–c4），已可旋宫转调。记谱即实音。"}
+{"range":"A4–D6","pitches":["A4","B4","D5","E5","F♯5","G5","A5","C♯6","D6"],"caption":"传统十面云锣的常用音（以苏南十番鼓的一套为例）","caption_en":"The working notes of a traditional ten-gong yunluo (the Sunan shifangu set)","note":"云锣属体鸣乐器（金属小锣受击）。传统一套十面、常用九面；音位排列因地区与乐种而异，音域一般 g1–b2 或 a1–d3（一个多八度）。此处画的是苏南十番鼓所用的一套九个音：A4 · B4 · D5 · E5 · F♯5 · G5 · A5 · C♯6 · D6。注意： 它的音域不是「连续的一段」——十面锣就是十个音，图上点出的就是全部可用音，虚线框只表示边界。改革后的 29/36/38 音云锣按十二平均律定音，音域扩到三个八度（c1–c4），已可旋宫转调。记谱即实音。"}
 ```
 
 Every gong measures about 8 cm across, not for lack of other sizes but because size was switched off, leaving thickness. Thick gives clear, thin gives turbid, as the Tang commentary on the Rites of Zhou says; a plate's frequency rises with its thickness.
@@ -319,4 +331,17 @@ Carried by its handle and struck on the move, it is procession music, the count 
 Xi'an drum music joins two frames, handleless, one player striking both. Mallets come soft and hard: soft resembles a lightly struck bell, hard is bright.
 
 Next time a wind-and-drum band plays, watch the small bronze discs flickering on the frame. The skeleton of the melody is often theirs.
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 云锣 |
+| English name | Yunluo |
+| Site category | I10 |
+| In one line | Ten pitches on one frame — what a percussion instrument gains once it is laid out as a scale |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

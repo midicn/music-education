@@ -22,15 +22,15 @@ instances:
 sources:
   - https://www.oxfordmusiconline.com/grovemusic · 伽倻琴的十二弦、雁足、正乐与散调两类形制、弄弦技法，参 Wikipedia "Gayageum" 与 Grove "Kayagum"；《三国史记》所记嘉悉王与于勒的起源叙述在正文标明为传统叙述
   - 25 弦等现代改良型的弦制与七声定弦，参国立国乐院与国立国乐博物馆的乐器说明；曲库无伽倻琴录音，实例取 C1 韩国旋律与日本筝风格 MIDI 作参照
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 伽倻琴是朝鲜半岛的十二弦筝：一弦一雁足，右手拨，左手按。最要紧的不是「十二」这个数字，而是雁足可以移动——每根弦的音高都能重新安置；左手在雁足左侧按下去，音又能被推弯。
 
 ## 主线：十二弦，一弦一雁足
@@ -101,7 +101,6 @@ source_level: B
 :::
 
 ::: en
-
 The gayageum is Korea's twelve-string zither: one string to one movable bridge, plucked with the right hand and pressed with the left. The important number is not twelve but the movable bridge — every string's pitch can be reset, and a left-hand press to the left of a bridge bends it.
 
 ## The main line: twelve strings, one bridge each

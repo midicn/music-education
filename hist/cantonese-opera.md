@@ -22,11 +22,12 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -54,29 +55,9 @@ source_level: B
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["C5","D5","E5","G5","A5","G5","E5","D5","C5"],"label":"粤剧唱腔的骨架（提琴近似）","label_en":"Cantonese vocal frame, fiddle approximation","hint":"听五声走向与句尾下行，再想高胡怎样跟着人声走","hint_en":"Hear the pentatonic motion and falling endings, then how the gaohu follows the voice"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《粤剧》延伸对照围绕[[glossary:banqiangti]]展开；音色参照可对照[[instrument:gaohu]]、[[instrument:bangzi]]。条目附带的 3 条曲库参照（chinafolk-000568、chinafolk-000572、chinafolk-000541）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《粤剧》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：粤剧以梆黄为主体，融曲牌与粤语说唱，用高胡、扬琴和大锣大钹托起唱做。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-[[instrument:gaohu|高胡]]提供了一条可核对的音色坐标——它把整支乐队从"硬"弹成了"软"。拿这条描述去听《粤剧》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
-
-要把《粤剧》里的器乐色彩听具体，可以对照[[instrument:bangzi|梆子]]：两根木棒，给一整个声腔起了名字。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
-
-要把《粤剧》里的器乐色彩听具体，可以对照[[instrument:daluo|大锣]]：一块有脐的铜盘 —— 它放弃了音高，换来的是八百米。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
-
-术语层面要分清[[glossary:banqiangti|板腔体]]：戏曲唱腔的结构体制：一个基本腔调靠板式变化展开。回到《粤剧》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-读《粤剧》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[instrument:gaohu]]、[[instrument:bangzi]]、[[instrument:daluo]]、[[glossary:banqiangti]]
 :::
 
 ::: en
@@ -103,28 +84,4 @@ Cantonese opera is often confused with Yue opera from Zhejiang, or reduced to ac
 ```audiolab
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["C5","D5","E5","G5","A5","G5","E5","D5","C5"],"label":"Cantonese vocal frame, fiddle approximation","label_en":"Cantonese vocal frame, fiddle approximation","hint":"Hear the pentatonic motion and falling endings, then how the gaohu follows the voice","hint_en":"Hear the pentatonic motion and falling endings, then how the gaohu follows the voice"}
 ```
-
-## Verification notes
-
-For Cantonese Opera, further reading centres on [[glossary:banqiangti]]; timbre references include [[instrument:gaohu]], [[instrument:bangzi]]. The 3 catalogue references (chinafolk-000568, chinafolk-000572, chinafolk-000541) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-The article on Cantonese Opera already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
-
-One sentence fixes the subject: Cantonese opera builds on bangzi and erhuang, mixing fixed tunes and Cantonese narrative song with gaohu, yangqin and large gongs. Every reference below serves that sentence rather than opening a different topic.
-
-To hear the instrumental colour of Cantonese Opera concretely, compare [[instrument:gaohu|Gaohu]]: It turned a whole ensemble from hard to soft. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
-
-At the level of instruments, start with [[instrument:bangzi|Bangzi (wooden clapper)]]: Two hardwood sticks that gave a whole vocal genre its name. Placed inside the forces of Cantonese Opera, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-At the level of instruments, start with [[instrument:daluo|Daluo (great gong)]]: A bossed bronze disc that gives up pitch and buys distance instead. Placed inside the forces of Cantonese Opera, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-[[glossary:banqiangti|Banqiang Form]] gives a listening cue: A structural principle in Chinese opera, where one basic tune grows through metrical patterns. Use it as a ruler on Cantonese Opera: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-When reading Cantonese Opera, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

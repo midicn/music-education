@@ -23,11 +23,12 @@ sources:
   - "midicn 音频导读原创文字稿（2027-01-01），文字依 CC BY 4.0 许可。"
   - "背景音乐：《Synthwave·霓虹公路》 · Stable Audio 3 Medium Base（Stability AI Community），midicn Studio batch-01 开放曲目。"
   - "https://huggingface.co/stabilityai/stable-audio-3-medium-base"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh
@@ -79,11 +80,12 @@ source_level: "B"
 
 ### 这一集有英文音频吗？
 
-本集音频为普通话，英文页面提供英文要点摘要与延伸阅读；如需英文语音版本，可在后续季度扩展。
+普通话音频；英文页为要点摘要。
 
 ### 背景音乐可以单独下载吗？
 
 背景音乐来自 midicn Studio batch-01 开放曲目《Synthwave·霓虹公路》（Stable Audio 3 Medium Base，Stability AI Community），可在 [AI 音乐工坊](https://studio.midicn.com/) 的开放下载包中按该曲目的许可卡单独获取；用于其他作品时请遵守对应模型许可。
+:::
 
 ::: en
 This episode is narrated in Mandarin. English readers can use the takeaways, episode outline and further reading below; the Chinese page contains the full transcript. It lives on the hist.midicn.com subdomain as part of the Music History Timeline series.
@@ -105,8 +107,8 @@ Medieval chant, Renaissance polyphony, Baroque basso continuo and Classical sona
 
 ## Further reading
 
-- [音乐史时间线](https://hist.midicn.com/hubs/hub-music-history-timeline/)
-- [音乐的历史概览](https://hist.midicn.com/)
+- [A Music History Timeline: From Chant to Streaming and AI Music](https://hist.midicn.com/hubs/hub-music-history-timeline/)
+- [Music History overview](https://hist.midicn.com/)
 - [Topic hub on this station: music history timeline on this station](../../hubs/hub-music-history-timeline/)
 - [Season one index](https://midicn.com/audio-guides/) · [AI music roadmap](https://ai.midicn.com/hubs/hub-ai-music-roadmap/) · [Free music resources](https://midicn.com/hubs/hub-free-music-resources/)
 
@@ -123,3 +125,4 @@ This episode is narrated in Mandarin. The English page provides English takeaway
 ### Can I download the background music separately?
 
 The background track “Synthwave·霓虹公路” (Stable Audio 3 Medium Base, Stability AI Community) comes from the open Studio batch-01 bundle at [midicn Studio](https://studio.midicn.com/). Reuse is subject to that model's licence card.
+:::

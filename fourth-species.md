@@ -25,11 +25,12 @@ sources:
   - 第四类对位（切分对位）以延留音为核心：须经"准备—挂留—解决"三步，属对位学通则
   - 挂留和弦（sus2/sus4）即来源于延留音的和声化，为通行和声学表述
   - Kostka, Tonal Harmony — 对位与和声节奏相关章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

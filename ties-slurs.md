@@ -24,11 +24,12 @@ instances:
 sources:
   - 连音线（tie）合并同音高的两个音符为一个音；圆滑线（slur）表示不同音高间的连奏，为记谱法通则
   - 圆滑线在声乐中表示一字多音，为通行记谱规范
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

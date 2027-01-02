@@ -32,11 +32,12 @@ sources:
   - **效果器链（声音的「塑形」）**：「信号可以经一系列效果设备**塑形**」——「60 年代放大器内置**混响与颤音**」；「60 年代末，吉他手把**独立前级的增益调大**产生 **fuzz** 音色」；「**哇音踏板**让演奏者**用脚**调整音色控制」；典型单块效果「**立体声合唱 · fuzz · 哇音 · 镶边 · 压缩/延音 · 延迟 · 混响 · 相位偏移**」依专题类资料
   - **数字时代**：「**2002 年 Gibson 宣布第一把数字吉他**——内部完成模数转换，可用标准**以太网线**直连电脑，消除线缆噪声并为每根弦提供独立信号处理」；「**2003 年 Line 6 Variax** 用**压电拾音器**取代电磁拾音器，**内置电脑可建模多种乐器的声音**」依专题类资料
   - 「实心琴体抑制**高增益放大时的反馈啸叫**，并**显著延长琴弦振动的持续时间（延音）**」依专题类资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -101,7 +102,7 @@ source_level: B
 
   <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
     <text x="20" y="336" fill="#E8C547">实心琴体的动机不是音色，是消灭回授（Les Paul 的 log · 1941）—— 副产品：延音变长</text>
-    <text x="20" y="358" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+    <text x="20" y="358" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
   </g>
 </svg>
 ```
@@ -137,6 +138,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:theremin]]、[[instrument:classical-guitar]]、[[instrument:acoustic-guitar]]、[[instrument:double-bass]]、[[concept:timbre]]、[[concept:pitch]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 电吉他的发声原理 |
+| 英文名 | How the electric guitar makes sound |
+| 站内分类 | I11 |
+| 一句话 | 弦扰动磁场，线圈里长出电流 —— 共鸣箱退休，拾音器上岗 |
 :::
 
 ::: en
@@ -202,7 +212,7 @@ A wire moving in a magnetic field produces a current — that is how a bicycle d
 
   <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
     <text x="20" y="336" fill="#E8C547">实心琴体的动机不是音色，是消灭回授（Les Paul 的 log · 1941）—— 副产品：延音变长</text>
-    <text x="20" y="358" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+    <text x="20" y="358" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
   </g>
 </svg>
 ```
@@ -238,4 +248,13 @@ In 2002 Gibson announced a digital guitar that converted inside the instrument; 
 ## Related entries
 
 See also: [[instrument:theremin]], [[instrument:classical-guitar]], [[instrument:acoustic-guitar]], [[instrument:double-bass]], [[concept:timbre]], [[concept:pitch]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 电吉他的发声原理 |
+| English name | How the electric guitar makes sound |
+| Site category | I11 |
+| In one line | The string disturbs a magnetic field and a current grows in the coil — the soundbox retires, the pickup clocks in |
 :::

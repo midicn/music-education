@@ -23,11 +23,12 @@ instances:
 sources:
   - 沃尔夫生平、维也纳的评论写作与歌曲创作年表，参 The New Grove Dictionary of Music and Musicians 的 Wolf, Hugo 条目
   - 十九世纪德奥艺术歌曲与瓦格纳和声的关系，参通行艺术歌曲研究；实例说明为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,13 +58,9 @@ source_level: B
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["E4","F4","G4","B4","A4","G4","F#4","E4"],"label":"沃尔夫：一句话里的转调","label_en":"Wolf: a modulation inside one sentence","hint":"借合成人声唱一句，第三个音上方的和声忽然变了颜色。真正的歌曲里这个变化由钢琴完成，人声只是照旧说话。","hint_en":"A synth voice sings one phrase while the harmony above the third note changes colour. In the real songs the piano makes that change; the voice just keeps speaking."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《胡戈·沃尔夫》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:lied]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（openscore-000027、openscore-000062、openscore-000092、openscore-000257）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:romantic]]、[[instrument:voice]]、[[glossary:lied]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:romantic]]、[[instrument:voice]]、[[glossary:lied]]
 :::
 
 ::: en
@@ -92,13 +89,4 @@ His songs became required repertoire for singers and reopened the question of wh
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["E4","F4","G4","B4","A4","G4","F#4","E4"],"label":"Wolf: a modulation inside one sentence","label_en":"Wolf: a modulation inside one sentence","hint":"A synth voice sings one phrase while the harmony above the third note changes colour. In the real songs the piano makes that change; the voice just keeps speaking.","hint_en":"A synth voice sings one phrase while the harmony above the third note changes colour. In the real songs the piano makes that change; the voice just keeps speaking."}
 ```
-
-## Verification notes
-
-For Hugo Wolf, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:lied]]; timbre references include [[instrument:voice]]. The 4 catalogue references (openscore-000027, openscore-000062, openscore-000092, openscore-000257) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:romantic]], [[instrument:voice]], [[glossary:lied]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

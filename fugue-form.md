@@ -25,11 +25,12 @@ sources:
   - 赋格的段落逻辑（呈示段 / 中间段 / 结束段）与各段常见手法，属曲式分析通则
   - 与奏鸣曲式的对照（赋格不依赖调性对比而依赖素材层叠），为通行表述
   - Kostka, Tonal Harmony — 曲式相关章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

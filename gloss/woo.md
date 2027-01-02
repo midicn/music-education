@@ -18,11 +18,12 @@ links:
 sources:
   - "https://www.beethoven.de/de/work/view/6622377383297024/Konzert%20f%C3%BCr%20Violine%20und%20Orchester%20%28C-Dur%29%2C%20Fragment%20WoO%205?fromArchive=5066929207246848"
   - 贝多芬 WoO 编号与目录范围，参 The New Grove Dictionary of Music and Musicians, "Beethoven, Ludwig van"；目录本体参 Kinsky–Halm, Das Werk Beethovens（1955）
-updated: 2026-11-02
+updated: 2027-01-02
 reviewed_on: 2026-11-02
 next_review: 2027-05-01
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

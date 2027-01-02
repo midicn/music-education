@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用音乐史导览整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -85,8 +86,7 @@ source_level: B
 - [第 19 课 · 中国音乐史](../../course/course-l19-chinese-history/)
 - [第 12 课 · 中国音乐元素](../../course/course-l12-chinese/)
 - [第 21 课 · 音乐会听赏练习](../../course/course-l21-concert/)
-
-
+:::
 
 ::: en
 Music history is not a table of dates. It is a detective series — **every era has its own accent, and once you can hear the difference, the dates find their places on their own.**
@@ -144,5 +144,4 @@ For the starting question “Want to Explore Music History?”, the lessons belo
 - [Lesson 19 · History of Chinese Music](../../course/course-l19-chinese-history/)
 - [Lesson 12 · Chinese Musical Elements](../../course/course-l12-chinese/)
 - [Lesson 21 · Concert Listening Practice](../../course/course-l21-concert/)
-
-
+:::

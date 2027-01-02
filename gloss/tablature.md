@@ -16,11 +16,12 @@ links:
   - "[[glossary:clef]]"
 sources:
   - 指法谱的弦线记法与历史形态，参 The New Grove Dictionary of Music and Musicians, "Tablature"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

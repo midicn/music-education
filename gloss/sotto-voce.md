@@ -20,11 +20,12 @@ sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., "Tempo and tempo marks"
   - The Harvard Dictionary of Music, "Performance directions"
   - 通行乐理教材中的表情与奏法术语表
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

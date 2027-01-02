@@ -21,11 +21,12 @@ instances:
 sources:
   - The Cambridge Companion to Hip-Hop, edited by Justin A. Williams（Cambridge University Press, 2015），用于核对采样与器乐说唱的发展
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Hip Hop，用于交叉核对节奏与编制
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -50,27 +51,9 @@ lo-fi 嘻哈不是 1990 年代的旧流派，它是 2010 年代对旧声音的�
 {"type":"rhythm","sig":"4/4","pattern":"q s q s q s q s","bpm":78,"cycles":4,"label":"松垮的慢速鼓组","hint":"军鼓略早或略晚，像没有对齐的采样"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《低保真嘻哈》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:reverb]]展开；音色参照可对照[[instrument:mpc-series]]。条目附带的 3 条曲库参照（groove-000972、groove-000834、groove-000904）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《低保真嘻哈》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：把九十年代鼓组压低加噪的器乐说唱，做成可以循环一整天的背景。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-把《低保真嘻哈》放回[[period:contemporary|当代]]：1945 至今：序列、电子、极简与频谱并行的时代。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
-
-[[instrument:mpc-series|MPC 系列]]提供了一条可核对的音色坐标——结合采样回放、力度垫与音序器，用手指编排节拍。拿这条描述去听《低保真嘻哈》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
-
-容易混淆的地方在[[glossary:reverb|混响]]：模拟空间反射，让声音听起来在一个房间里。读《低保真嘻哈》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-条目附带的 3 条曲库实例先要读清身份：它们是节奏型或片段，不是某个乐队的历史录音，也不是整首作品的替代。用它们核对速度、重音位置与留白，再把同一套耳朵带回本流派自己的唱片；示例只说明律动骨架，不替风格划定全部边界。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-读《低保真嘻哈》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[period:contemporary]]、[[instrument:mpc-series]]、[[glossary:reverb]]
 :::
 
 ::: en
@@ -94,26 +77,4 @@ Lo-fi hip-hop is not a genre of the 1990s but a 2010s remaking of old sound. Nor
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q s q s q s q s","bpm":78,"cycles":4,"label":"松垮的慢速鼓组","hint":"军鼓略早或略晚，像没有对齐的采样"}
 ```
-
-## Verification notes
-
-For Lo-Fi Hip-Hop, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:reverb]]; timbre references include [[instrument:mpc-series]]. The 3 catalogue references (groove-000972, groove-000834, groove-000904) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-The article on Lo-Fi Hip-Hop already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
-
-One sentence fixes the subject: Instrumental rap that muffles and dirties 1990s drums into a loop you can leave running all day. Every reference below serves that sentence rather than opening a different topic.
-
-Put Lo-Fi Hip-Hop back into [[period:contemporary|Contemporary]]: 1945 to today: serialism, electronics, minimalism and spectral music run in parallel. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
-
-To hear the instrumental colour of Lo-Fi Hip-Hop concretely, compare [[instrument:mpc-series|The MPC series]]: Sample playback, velocity-sensitive pads and sequencing for finger-played beat production. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
-
-At the level of terms, keep [[glossary:reverb|Reverb]] distinct: Simulating reflections — putting a sound in a room. Find one concrete occurrence in Lo-Fi Hip-Hop, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-The 3 catalogue examples attached to this entry need one caveat first: they are rhythmic patterns or fragments, not historical recordings by a band and not replacements for whole works. Use them to check tempo, accent placement and spacing, then take the same ears back to the genre's own records; an example shows a rhythmic frame, not the whole boundary of a style.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-Returning to Lo-Fi Hip-Hop, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

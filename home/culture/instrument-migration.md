@@ -22,11 +22,12 @@ instances:
 sources:
   - 乐器传播的通识性介绍；具体传播路径与年代在不同乐器上差异很大，仅举已知常见的几条
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -142,4 +143,3 @@ Below is a plain diatonic column, the kind a keyboard instrument gives you easil
 - How variation happens: [[concept:improvisation|Improvisation]].
 - A local adaptation in the instrument guide: [[instrument:guqin|Guqin]].
 :::
-

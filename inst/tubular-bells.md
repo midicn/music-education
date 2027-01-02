@@ -30,11 +30,12 @@ sources:
   - 「常见音域 C4–F6（一组半），另有音域更宽的形制」依通行乐器资料
   - 「每根管有一个由制造者标定的敲击位置 —— 在那里击奏才得到正确音高」依乐器制作通识
   - 「**管越长 → 音越低**，与气鸣管乐器的方向一致」依金属壳体／管体振动原理
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -53,7 +54,7 @@ source_level: B
 | **所属族** | 西洋 · 打击（体鸣·琴条族的"管"支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，管钟不在其中 |
 
-> ⚠️ 一个概念上的要点："一管一音"与"一排管"是两件事。
+> 注意： 一个概念上的要点："一管一音"与"一排管"是两件事。
 > [[instrument:pan-flute|排箫]]也是"多管一音"，但它是气鸣乐器 —— 靠气流切边发声；
 > 管钟是体鸣乐器 —— 靠金属管本身振动发声。
 > 两者外形逻辑相似（按音高排列的管），但振动体完全不同。
@@ -194,7 +195,6 @@ source_level: B
 金属一类里还剩两件：[[instrument:celesta|钢片琴]]（键盘击奏的钢片，玻璃般）
 与 [[instrument:gong|锣]]（无音高、余音极长的合金盘）。
 锣会把打击批带出"有音高"的范围，进入"只用音色本身说话"的那一片。
-
 :::
 
 ::: en
@@ -213,7 +213,7 @@ requirement**.
 | **Family** | Western · Percussion (idiophone; "tube" branch of the bar family) |
 | **Bayin** | Not applicable — a Chinese system; tubular bells are outside it |
 
-> ⚠️ **One conceptual point**: "one note per tube" and "a row of tubes" are two separate matters.
+> 注意： **One conceptual point**: "one note per tube" and "a row of tubes" are two separate matters.
 > The [[instrument:pan-flute|pan flute]] is also "many tubes, one note each", but it is an aerophone —
 > driven by a cut jet; tubular bells are an idiophone — the metal tube itself vibrates.
 > The layout logic is similar (tubes in pitch order) but the vibrating body is entirely different.

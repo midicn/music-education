@@ -21,11 +21,12 @@ instances:
 sources:
   - 现场扩声原理的通识性介绍；具体设备型号、场地声学测量与工程规范不在这里展开
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -173,4 +174,3 @@ Below is one scale, but it invites you to imagine two situations: arriving at yo
 - Live versus studio: [live versus studio](../live-vs-studio/).
 - Where the sound comes from: [[concept:sound|Timbre]].
 :::
-

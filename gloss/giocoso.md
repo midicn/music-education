@@ -17,11 +17,12 @@ links:
   - "[[glossary:animato]]"
 sources:
   - giocoso 的表情含义与词源，参 The New Grove Dictionary of Music and Musicians, "Giocoso"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -30,6 +31,8 @@ source_level: C
 句法中的意外重音、停顿或对比可能体现诙谐效果；具体处理应依据谱面和作品风格。
 
 深入阅读 → [[glossary:grazioso]]
+
+在谐谑曲、喜歌剧与舞曲中，它常提示轻巧的发音、灵活的重音或出人意料的停顿；速度与力度仍要服从谱面上同时出现的标记。
 :::
 
 ::: en

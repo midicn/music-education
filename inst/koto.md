@@ -22,15 +22,15 @@ instances:
 sources:
   - https://www.oxfordmusiconline.com/grovemusic · 日本筝形制（十三弦 · 桐木 · 可移动柱 · 义甲）与平调子，参 Wikipedia 与 Grove 的 "Koto" 条目
   - https://www.oxfordmusiconline.com/grovemusic · 生田流 / 山田流、宫城道雄与十七弦低音筝，参 Grove 与 Adriaansz, The Kumuita and Danmono Traditions
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 日本筝把**音阶**做成可以拆装的硬件。十三根弦，每根弦下一个小柱子（**ji**）；移动柱子，空弦的音阶就换一套。右手拨弦，左手在柱左侧押弦升音。
 
 ## 主线：音阶摆在琴面上
@@ -61,7 +61,7 @@ source_level: B
 2. 右手拨、左手押：音高在拨响之后还能改。
 3. 十三弦不是限制：弦少，每根弦就要承担更多角色。
 
-### HS 分类
+## HS 分类
 
 | 项 | 内容 |
 |---|---|
@@ -99,7 +99,6 @@ source_level: B
 :::
 
 ::: en
-
 The koto turns **a scale** into hardware you can take apart: thirteen strings, a movable bridge (**ji**) under each. Move the bridges and the open strings form another scale; the right hand plucks with picks, the left presses left of a bridge.
 
 ## The main line: the scale sits on the soundboard
@@ -130,7 +129,7 @@ Its arrival from China via Korea is the common account; Yatsuhashi Kengyō is ho
 2. Pluck, then press: pitch can still change after the note sounds.
 3. Thirteen strings is not a limit: fewer strings make each one work harder.
 
-### HS classification
+## HS classification
 
 | Item | Content |
 |---|---|

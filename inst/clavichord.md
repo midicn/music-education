@@ -29,11 +29,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「击弦古钢琴属**弦鸣**乐器（键盘击弦）」依 Hornbostel–Sachs 分类
   - 「常见音域 C2–C6」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「铜片持续抵弦这一结构使其能做 Bebung（后触颤音）—— 按键后再改变压力即可让音高微动；但音量极小，只能在小房间内使用」依乐器声学与演奏通识
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,7 +52,7 @@ source_level: B
 | **所属族** | 西洋 · 键盘（击弦支系的"轻量版"）· 同时是**早期乐器** |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，击弦古钢琴不在其中 |
 
-> ⚠️ **一个概念上的要点**：**"能不能在按键之后继续改变声音"，是一种很少有人讨论的乐器属性。**
+> 注意： **一个概念上的要点**：**"能不能在按键之后继续改变声音"，是一种很少有人讨论的乐器属性。**
 > - [[instrument:piano|钢琴]]：击弦的槌**立刻离开** → 按键后无法再改变这个音。
 > - [[instrument:harpsichord|大键琴]]：拨子**立刻离开** → 同样无法。
 > - 击弦古钢琴：铜片一直抵住弦 → 按键后继续加压，可以让音高微动 → 得到颤音。
@@ -230,7 +231,6 @@ source_level: B
 键盘组还剩 4 条：[[instrument:organ|管风琴]] · [[instrument:harmonium|簧风琴]] ·
 [[instrument:accordion|手风琴]] · [[instrument:harmonica|口琴]]。
 后三件同属"自由簧"一类 —— 它们会与管风琴形成"同是气鸣，但发声体不同"的对照。
-
 :::
 
 ::: en
@@ -248,7 +248,7 @@ Among the three early keyboards it occupies a peculiar position: **it removes th
 | **Family** | Western · Keyboard (the "light" struck branch) · also an **early instrument** |
 | **Bayin** | Not applicable — a Chinese system; the clavichord is outside it |
 
-> ⚠️ **One conceptual point**: **"can you keep changing the sound after the key is down?" is an instrument
+> 注意： **One conceptual point**: **"can you keep changing the sound after the key is down?" is an instrument
 > property rarely discussed.**
 > - [[instrument:piano|Piano]]: the hammer **leaves at once** → nothing can change afterwards.
 > - [[instrument:harpsichord|Harpsichord]]: the plectrum **releases at once** → likewise.

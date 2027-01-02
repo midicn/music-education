@@ -16,11 +16,12 @@ links:
   - "[[glossary:banshi]]"
 sources:
   - 四平调与二黄相近而自成一格、一板一眼的形态及《贵妃醉酒》的用法，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

@@ -17,11 +17,12 @@ links:
   - "[[glossary:tonality]]"
 sources:
   - 教会调式与大小调的关系为通行乐理（参 The New Grove Dictionary of Music and Musicians, "Mode"）；raga 与 maqam 的规则性见 Grove 相应条目
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

@@ -25,11 +25,12 @@ sources:
   - 五度圈按纯五度依次排列十二个调，升号与降号顺序由此得出，属乐理通则
   - 近关系调（相差一个调号）与等音调在圈上的位置关系，为通行表述
   - Kostka, Tonal Harmony — 声部进行与和声功能相关章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

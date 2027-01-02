@@ -22,15 +22,15 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 形制、四主弦与四至五共鸣弦、1651 年最早存世乐器，参 Wikipedia "Hardanger fiddle" 与 Grove "Hardanger fiddle
   - https://www.oxfordmusiconline.com/grovemusic · scordatura、舞曲类型与哈尔沃森《Norske Viser og Dandse》（1895），参 Grove 与 Mutopia 条目说明
   - 曲库无哈丁费德尔录音，实例取哈尔沃森据挪威曲调编配的小提琴与钢琴版，逐条在 why 说明
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 主线：一把会自己回响的提琴
 
 哈丁费德尔（hardingfele）乍看是小提琴，但指板下还躺着**四到五根不演奏的弦**：不按不拉，只在正确音高出现时被动共振。普通小提琴给一条干净的线，它给一条**带余响的线**。
@@ -106,7 +106,6 @@ source_level: B
 :::
 
 ::: en
-
 ## The main line: a fiddle that answers itself
 
 A hardanger fiddle (hardingfele) looks like a violin, but **four or five more strings** lie under the fingerboard. They are never stopped or bowed; they ring only at the right pitch. A violin gives a clean line; the hardanger gives **a line with a tail of sound**.

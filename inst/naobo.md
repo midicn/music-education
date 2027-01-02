@@ -26,7 +26,7 @@ instances:
 sources:
  - 「铙与钹是**两种形制近似的乐器，通常统称为铙钹**；**铙的碗部较小**，**钹的碗部较大**」依通行乐器资料
  - 「**铙面薄而翘，帽小而顶平，帽径约当全径的 1/5~1/4；钹面厚而平，碗大而顶圆，碗径约当全径的 1/2**。故民间**将碗大的称钹，帽小的称铙**；大小相同的铙与钹，**铙音低于钹而余音较长**」依通行乐器资料
- - ⚠️ 另有一说从音色角度描述：「**铙的碗部较小，发音较响亮；钹的碗部较大，发音较浑厚**」—— 与上一条（铙音低 · 钹音高）角度不同，**两种说法并存**，此处如实并录
+ - 注意： 另有一说从音色角度描述：「**铙的碗部较小，发音较响亮；钹的碗部较大，发音较浑厚**」—— 与上一条（铙音低 · 钹音高）角度不同，**两种说法并存**，此处如实并录
  - 「铙钹由两个铜制圆盘组成，中间隆起，相击发声；古称**铜钹 · 铜盘 · 铜钵**；管弦乐团多用直径 35 厘米者，**我国京剧中最大的直径 60 厘米，最小的只有 5 厘米**」依通行乐器资料
  - 「铙钹是一对金属圆片，中间凸起，**各有一条钹巾系在中央**；演奏时**手持钹巾将两片对击**」依通行乐器资料
  - 「铙用**响铜**制成，呈圆片形，两面为一副，相击后发音，**音色清亮，带有深沉的水音**；**铙面直径常见 27–55 厘米，最大者达 68 厘米**，碗径 7 厘米以上，**重 1–2.5 公斤**」依通行乐器资料
@@ -40,15 +40,15 @@ sources:
  - 「京剧的**铙**主要有：**大铙**（直径约一尺半多，较水镲薄，中间隆起极小，**声音响而壮**）· **小镜**（北方称「**镲窝子**」）；京剧的**钹**主要有：**水钹**（也叫普钹 · 宫钹 · 齐钹 · 水镲 · 荷叶）· **吹打钹**（也叫**哑钹**，形似大铙而比大铙小，径约半尺）」依京剧乐器资料
  - 「**铙钹在佛教中常作为寺院法会所用的法器**；在闽南等地，由铙钹发展出的**「掷铙钹」**表演已被列入**省级非物质文化遗产**代表性项目名录」依通行资料
  - 「铙钹属于八音中的**金**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 两片铜，互相打
 
 打击乐器写到第七件，槌子终于可以放下。编钟、编磬、堂鼓、木鱼、云锣、大锣，都是手里握着东西去敲；铙钹不用槌，它是两片，互相打。
@@ -128,7 +128,7 @@ source_level: B
 </svg>
 ```
 
-### HS 分类
+## HS 分类
 
 | 项 | 内容 |
 |---|---|
@@ -158,8 +158,21 @@ source_level: B
 
 在戏台上它与大锣配对：锣给分量，钹给密度。京剧里大铙、小镜、水钹、吹打钹各有档位。寺院法会、舞狮舞龙都少不了它，闽南还把掷铙钹玩成了省级非遗的杂技。
 
-::: en
+## 条目速览
 
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 铙钹 |
+| 英文名 | Naobo (Chinese cymbals) |
+| 站内分类 | I10 |
+| 一句话 | 两片铜盘互相打 —— 打击一族的锤子在这里被拿掉了 |
+
+## 相关条目
+
+进一步对照：[[instrument:cymbals|钹]]、[[instrument:gong|锣]]、[[concept:timbre|音色]]。
+:::
+
+::: en
 ## Two discs striking each other
 
 Seven percussion entries in, the beater drops out. Six earlier entries depend on holding something and swinging it. The naobo does not: two pieces striking each other. One disc is a nao, the other a bo, and the difference is the boss: a small flat cap about a fifth of the width, or a large round bowl about half.
@@ -235,7 +248,7 @@ The first question is not metal or stone, nor pitched or unpitched, but whether 
 </svg>
 ```
 
-### HS class
+## HS class
 
 | Item | Content |
 |---|---|
@@ -260,4 +273,17 @@ How you close the discs decides the rest: flat clash is one complete impact, edg
 ```
 
 On stage it partners the daluo: the gong supplies weight, the cymbals density. Peking opera grades them into danao, xiaojing, shuibo and chuidabo.
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 铙钹 |
+| English name | Naobo (Chinese cymbals) |
+| Site category | I10 |
+| In one line | Two bronze discs striking each other — the beater drops out of the picture |
+
+## Related entries
+
+进一步对照：[[instrument:cymbals|钹]]、[[instrument:gong|锣]]、[[concept:timbre|音色]]。
 :::

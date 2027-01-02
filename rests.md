@@ -24,11 +24,12 @@ instances:
 sources:
   - 休止符的时值体系与音符一一对应；全休止符兼作整小节休止，为记谱法通则
   - 休止作为句读、期待与织体手段的功能，为通行演奏与作曲教学表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

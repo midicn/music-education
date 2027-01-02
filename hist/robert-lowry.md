@@ -22,11 +22,12 @@ instances:
 sources:
   - 劳里生平、牧职与赞美诗作品，参 The New Grove Dictionary of Music and Musicians, "Lowry, Robert"
   - 十九世纪美国浸信会与福音诗歌，参通行美国宗教音乐研究；实例为声乐或管风琴改编，说明为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -65,9 +66,9 @@ source_level: B
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["F4","F4","A4","C5","A4","G4","F4"],"label":"A tune that flows like a river","label_en":"A tune that flows like a river","hint":"Organ stands in. Four even phrases, almost no leaps; that is why a hall can sing it.","hint_en":"Organ stands in. Four even phrases, almost no leaps; that is why a hall can sing it."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《罗伯特·劳里》时间坐标落在[[period:romantic]]；音色参照可对照[[instrument:organ]]、[[instrument:voice]]。条目附带的 3 条曲库参照（mutopia-001149、cyberhymnal-005801、cyberhymnal-000807）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+[[period:romantic]]、[[instrument:organ]]、[[instrument:voice]]
 :::
 
 ::: en
@@ -105,10 +106,4 @@ Shall We Gather at the River is still sung at funerals and baptisms and has been
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["F4","F4","A4","C5","A4","G4","F4"],"label":"A tune that flows like a river","label_en":"A tune that flows like a river","hint":"Organ stands in. Four even phrases, almost no leaps; that is why a hall can sing it.","hint_en":"Organ stands in. Four even phrases, almost no leaps; that is why a hall can sing it."}
 ```
-
-## Verification notes
-
-For Robert Lowry, its time coordinate is [[period:romantic]]; timbre references include [[instrument:organ]], [[instrument:voice]]. The 3 catalogue references (mutopia-001149, cyberhymnal-005801, cyberhymnal-000807) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
 :::

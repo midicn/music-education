@@ -16,17 +16,20 @@ links:
   - "[[glossary:patetico]]"
 sources:
   - affettuoso 的含义与用法，参 The New Grove Dictionary of Music and Musicians, "Affettuoso"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
 **深情地（affettuoso）**意为带有感情、亲切或深情地演奏。它常与其他速度或表情标记搭配，并不单独规定拍速、音量或某一种触键与运弓方法。
 
 可从乐句的衔接、音色与力度变化理解其要求，具体处理取决于作品风格和谱面。相关术语见 [[glossary:espressivo]]。
+
+在声乐与器乐谱中，它常提示歌者或演奏者把音与音之间连成有语气的线条，而不是把每个音孤立处理。
 :::
 
 ::: en

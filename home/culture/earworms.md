@@ -21,11 +21,12 @@ instances:
 sources:
   - 耳虫的常见特征（简单循环、节奏轻快等）来自聚焦此现象的心理学研究综述；应对方法的有效程度不一，按证据强弱分级表述
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

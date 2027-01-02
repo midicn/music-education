@@ -34,11 +34,12 @@ sources:
   - 「改良形制：七孔笛可转五种调 · 九孔笛可演奏半音阶 · 十孔笛可奏十二个半音」依通行资料
   - 「河南舞阳贾湖出土的骨笛距今约九千年，是迄今发现最早的吹奏乐器之一；笛由竖吹变为横吹、由骨变为竹」依考古与乐器史
   - 「笛子属于八音中的**竹**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -157,6 +158,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:harmonic-series]]、[[concept:chromatic]]、[[concept:timbre]]、[[concept:register]]、[[instrument:guqin]]、[[instrument:erhu]]、[[instrument:pipa]]、[[instrument:flute]]、[[instrument:crumhorn]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 笛子 |
+| 英文名 | Dizi |
+| 站内分类 | I7 |
+| 一句话 | 常见形制有吹孔、膜孔与六个按音孔，笛膜参与形成音色 |
 :::
 
 ::: en
@@ -275,4 +285,13 @@ The bone flutes of Jiahu are about nine thousand years old, among the earliest p
 ## Related entries
 
 See also: [[concept:harmonic-series]], [[concept:chromatic]], [[concept:timbre]], [[concept:register]], [[instrument:guqin]], [[instrument:erhu]], [[instrument:pipa]], [[instrument:flute]], [[instrument:crumhorn]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 笛子 |
+| English name | Dizi |
+| Site category | I7 |
+| In one line | A common form has an embouchure hole, a membrane hole and six finger holes; the membrane contributes to timbre |
 :::

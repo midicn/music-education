@@ -29,11 +29,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「口琴属**气鸣**乐器（自由簧）」依 Hornbostel–Sachs 分类
   - 「十孔口琴的音域约 C4–C7；**吹与吸各自对应不同的音**，因此一个孔可以得到两个音」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「**弯音（bending）**：靠口腔与气流改变簧片振动状态，使音高下降，可得半音 —— 这是口琴最独特的技术」依乐器声学与演奏通识
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -50,7 +51,7 @@ source_level: B
 | **所属族** | 西洋 · 键盘（自由簧支系）· 同时是**世界乐器** |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，口琴不在其中 |
 
-> ⚠️ 一个概念上的要点："吹"与"吸"都发声，这在管乐器里极为少见。
+> 注意： 一个概念上的要点："吹"与"吸"都发声，这在管乐器里极为少见。
 > 长笛、竖笛、小号、萨克斯……几乎所有管乐器只在一个气流方向上发声。
 > 口琴打破了这一条，因为它的簧片是双向的：
 > 吹时一片簧开，吸时另一片簧开 —— 于是同一个孔可以给出两个音。
@@ -299,7 +300,6 @@ source_level: B
 接下来进入早期乐器一组：[[instrument:shawm|肖姆管]] · [[instrument:crumhorn|克鲁姆管]] ·
 [[instrument:racket|拉凯特管]] —— 三件都是"双簧 + 管身变化"的产物，
 正好可以看到同一个原理在不同形制上的三种解法。
-
 :::
 
 ::: en
@@ -316,7 +316,7 @@ So one instrument carries **two sets of notes**: **blow notes** and **draw notes
 | **Family** | Western · Keyboard (free-reed branch) · also a **world instrument** |
 | **Bayin** | Not applicable — a Chinese system; the harmonica is outside it |
 
-> ⚠️ One conceptual point: sounding on both blow and draw is extremely rare among wind instruments.
+> 注意： One conceptual point: sounding on both blow and draw is extremely rare among wind instruments.
 > Flute, recorder, trumpet, saxophone — almost every wind instrument sounds in one airflow direction only.
 > The harmonica breaks that rule because its reeds are two-directional: **blowing opens one reed, drawing
 > opens another** — so one hole yields two notes. Two consequences follow:

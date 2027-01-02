@@ -16,11 +16,12 @@ links:
   - "[[glossary:record-label]]"
 sources:
   - 数字发行与聚合服务，参通行音乐产业教材；不构成法律意见
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

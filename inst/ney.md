@@ -24,15 +24,15 @@ instances:
 sources:
  - 对照线 ——**oud（乌德琴）**： **同一套马卡姆音阶，两件中东乐器的微分音路径相反**——乌德琴用**手指**在无品板上找位置，奈伊笛用**口型与吹奏角度**在锐边上游刃， **一根手指的差别，划出两件乐器的性格**；**qanun（卡农琴）**： **第三种解法（机械杠杆）**——**人手 / 口型 / 杠杆：整部图鉴里最干净的一次「同一问题三种技术」**；**flute（西洋长笛）**： **奈伊笛是横吹长笛的祖先——今天长笛家族的源头在两河流域的芦苇丛**；**pan-flute（排箫）**： **「nai」这个词在罗马尼亚指的是排笛——**一件东方竖笛，在邻国变成了另一种形制的名字**；**voice（人声）**： **鲁米说笛身与人身都是「需要生命宽度的空心器物」—— **笛子的自述与人的自述，在中东诗歌里是同一件事**。
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 一根被切下来的芦苇
 
 一支奈伊笛是从芦苇荡里切下来的一段。截断、钻孔、把一端削出锐边，就成了。鲁米在十三世纪写它：笛身和人身都是空心的器物。笛子的哀怨是想回到被切下来的那片芦苇荡，正如人想回去。
@@ -71,7 +71,7 @@ source_level: B
 
 名字在各地变形：马格里布叫 gasba，信德省叫 narh，俾路支叫 nel。罗马尼亚的 nai 却指排箫，一件东方竖笛在邻国成了另一种形制的名字。英文 reed 既指芦苇也指簧片，于是它常被译成簧管——一个词的两义，在翻译里撞了车。
 
-### HS 分类
+## HS 分类
 
 | 项 | 内容 |
 |---|---|
@@ -140,8 +140,12 @@ source_level: B
 {"type":"instrument","gm":"Flute","label":"一根空芦苇的声音 —— 锐边切开气流的那一下","label_en":"The voice of a hollow reed — the instant the edge cuts the air","hint":"奈伊笛的听辨点：它没有簧片，也没有笛嘴——上下唇抵住一端削出的锐边，气流被那条边切开发声。所以它的音头有一种别的木管没有的「嘶」——先是一口气被切开的那一瞬，再是管身的共鸣。盯住那种半掩指孔的效果：手指不完全盖住孔时，音高会连续地滑一点点——这是它取得微分音的办法之一（另外两种是改变口腔形状、改变吹奏角度与力度）。若听到更宽、更亮、更「管乐」的音色，那是土耳其式加了金属或骨质吹嘴的版本；阿拉伯式直接吹锐边，音色更干、更近。","hint_en":"What to listen for in the ney: it has no reed and no mouthpiece —— the lips close on a bevelled edge and the breath is cut by that edge to make the sound. So the attack has a hiss no other woodwind has: first the instant the air is sliced, then the resonance of the tube. Watch for the effect of partly covered holes: with a finger only partly over a hole, the pitch slides continuously by a small amount — one of its routes to microtones (the others are reshaping the mouth and changing angle and breath pressure). And if the tone sounds broader and brighter, that is the Turkish version with its metal or horn mouthpiece; the Arabic form blows straight at the edge and sounds drier and closer."}
 ```
 
-::: en
+## 相关条目
 
+进一步对照：[[instrument:flute|长笛]]、[[instrument:shakuhachi|尺八]]、[[concept:articulation|发音法]]。
+:::
+
+::: en
 ## A reed that was cut away
 
 A ney is a length of reed cut from the bed, bored and bevelled at one end. Rumi wrote about it in the thirteenth century: pipe and body are both hollow vessels, and the flute's lament is a longing to return to the bed it was cut from. It is not sad like a flute; the flute itself is telling a story about separation.
@@ -183,7 +187,7 @@ Pitch marks an occasion rather than a taste. Pastoral players use shorter, highe
 
 The name shifts: gasba in the Maghreb, narh in Sindh, nel in Balochistan, while in Romania nai means the pan flute. English reed covers plant and tongue, so the instrument is often translated as a reed pipe.
 
-### HS class
+## HS class
 
 | Item | Content |
 |---|---|
@@ -250,4 +254,8 @@ The name shifts: gasba in the Maghreb, narh in Sindh, nel in Balochistan, while 
 ```audiolab
 {"type":"instrument","gm":"Flute","label":"一根空芦苇的声音 —— 锐边切开气流的那一下","label_en":"The voice of a hollow reed — the instant the edge cuts the air","hint":"奈伊笛的听辨点：它没有簧片，也没有笛嘴——上下唇抵住一端削出的锐边，气流被那条边切开发声。所以它的音头有一种别的木管没有的「嘶」——先是一口气被切开的那一瞬，再是管身的共鸣。盯住那种半掩指孔的效果：手指不完全盖住孔时，音高会连续地滑一点点——这是它取得微分音的办法之一（另外两种是改变口腔形状、改变吹奏角度与力度）。若听到更宽、更亮、更「管乐」的音色，那是土耳其式加了金属或骨质吹嘴的版本；阿拉伯式直接吹锐边，音色更干、更近。","hint_en":"What to listen for in the ney: it has no reed and no mouthpiece —— the lips close on a bevelled edge and the breath is cut by that edge to make the sound. So the attack has a hiss no other woodwind has: first the instant the air is sliced, then the resonance of the tube. Watch for the effect of partly covered holes: with a finger only partly over a hole, the pitch slides continuously by a small amount — one of its routes to microtones (the others are reshaping the mouth and changing angle and breath pressure). And if the tone sounds broader and brighter, that is the Turkish version with its metal or horn mouthpiece; the Arabic form blows straight at the edge and sounds drier and closer."}
 ```
+
+## Related entries
+
+进一步对照：[[instrument:flute|长笛]]、[[instrument:shakuhachi|尺八]]、[[concept:articulation|发音法]]。
 :::

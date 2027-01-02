@@ -18,11 +18,12 @@ sources:
   - LUFS 的加权与门限算法，参 ITU-R BS.1770-4（2015）；平台目标值参 EBU R 128 与各平台公开的响度归一化说明
   - https://tech.ebu.ch/files/live/sites/tech/files/shared/tech/tech3341v4_0.pdf
   - https://support.spotify.com/au/artists/article/loudness-normalization/
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

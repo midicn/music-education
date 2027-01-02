@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用键盘乐器选购经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -77,8 +78,7 @@ source_level: B
 - [第 22 课 · 弦乐](../../course/course-l22-strings/)
 - [第 23 课 · 键盘](../../course/course-l23-keys/)
 - [第 29 课 · DAW 入门](../../course/course-l29-daw/)
-
-
+:::
 
 ::: en
 "Piano or keyboard?" The answer depends first on **which thing you actually want**. The names sit close together; the design goals do not.
@@ -128,5 +128,4 @@ For the starting question “Acoustic Piano, Digital Piano or Keyboard?”, the 
 - [Lesson 22 · Strings](../../course/course-l22-strings/)
 - [Lesson 23 · Keyboards](../../course/course-l23-keys/)
 - [Lesson 29 · DAW Introduction](../../course/course-l29-daw/)
-
-
+:::

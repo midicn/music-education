@@ -23,11 +23,12 @@ instances:
 sources:
   - 半音阶由十二个半音按序排列构成，属乐理通则
   - 半音化的历史发展（从装饰到和声手段）为音乐史通行记载
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

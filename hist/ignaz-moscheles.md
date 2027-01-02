@@ -24,11 +24,12 @@ instances:
 sources:
   - 莫谢莱斯生平、伦敦与莱比锡教职，参 The New Grove Dictionary of Music and Musicians, "Moscheles, Ignaz"
   - 十九世纪钢琴练习曲与莱比锡音乐学院教学，参通行莫谢莱斯研究；实例说明为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -58,13 +59,9 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","D5","C5","G4","E4","C4"],"label":"莫谢莱斯：从一个动机长出的音型","label_en":"Moscheles: a figure grown from a motive","hint":"借钢琴近似：听开头的短动机怎样被拉长、翻转、加厚。真正的练习曲还要把这种生长放进固定的技术课题里。","hint_en":"A piano stands in: hear the opening motive stretched, turned and thickened. The real studies put that growth inside a fixed technical task."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《莫谢莱斯》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:etude]]展开；音色参照可对照[[instrument:piano]]。条目附带的 5 条曲库参照（giantmidi-005771、giantmidi-005770、giantmidi-005783、giantmidi-005786、giantmidi-005772）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:romantic]]、[[instrument:piano]]、[[glossary:etude]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:romantic]]、[[instrument:piano]]、[[glossary:etude]]
 :::
 
 ::: en
@@ -93,13 +90,4 @@ Moscheles pushed the study from finger gymnastics toward the themed character pi
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "E4", "G4", "C5", "D5", "C5", "G4", "E4", "C4"], "label": "Moscheles: a figure grown from a motive", "label_en": "Moscheles: a figure grown from a motive", "hint": "借钢琴近似：听开头的短动机怎样被拉长、翻转、加厚。真正的练习曲还要把这种生长放进固定的技术课题里。", "hint_en": "A piano stands in: hear the opening motive stretched, turned and thickened. The real studies put that growth inside a fixed technical task."}
 ```
-
-## Verification notes
-
-For Ignaz Moscheles, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:etude]]; timbre references include [[instrument:piano]]. The 5 catalogue references (giantmidi-005771, giantmidi-005770, giantmidi-005783, giantmidi-005786, giantmidi-005772) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:romantic]], [[instrument:piano]], [[glossary:etude]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

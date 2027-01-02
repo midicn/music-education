@@ -17,11 +17,12 @@ links:
   - "[[glossary:music-copyright]]"
 sources:
   - 同步权的定义与双层授权（词曲 + 录音），参 The New Grove Dictionary of Music and Musicians, "Copyright" 与通行影视音乐教材；不构成法律意见
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

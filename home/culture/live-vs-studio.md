@@ -21,11 +21,12 @@ instances:
 sources:
   - 现场与棚录差异的通识性讨论；不涉及具体唱片版本优劣的评价
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -187,4 +188,3 @@ Below is the same material as the other audiolabs. But notice: there is one into
 - Listening on stage: [live sound](../live-sound/).
 - How a recording came to be: [a history of recording](../recording-history/).
 :::
-

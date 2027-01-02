@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 上一课你听了管乐。这一课讲**打击乐**：定音鼓、军鼓、镲、马林巴——"敲/击/摇"发声的家族。打击乐是最古老的乐器（骨头就能敲），也是节奏的骨架。
 
 ## 这节课你将学到
@@ -79,7 +79,7 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [给孩子选第一件乐器](../../scene-first-instrument/)
 - [买什么乐器：按预算分级](../../start/budget-instrument/)
@@ -87,11 +87,9 @@ source_level: B
 - [想给孩子做音乐启蒙，从哪开始](../../start/goal-kids/)
 - [冷门乐器值得学吗](../../start/uncommon-instruments/)
 - [二手乐器怎么挑](../../start/used-instruments/)
-
-
+:::
 
 ::: en
-
 In lesson twenty-four you listened to winds. This lesson covers **percussion**: timpani, snare, cymbals, marimba — the family where "strike/hit/shake" makes sound. Percussion is the oldest instrument (a bone can strike) and the skeleton of rhythm.
 
 ## What you will learn in this lesson
@@ -155,5 +153,4 @@ The concepts in “Lesson 25 · Percussion” recur in the scenarios and startin
 - [Music with Kids at Home — Where to Start](../../start/goal-kids/)
 - [Are Uncommon Instruments Worth It?](../../start/uncommon-instruments/)
 - [How to Shop for a Used Instrument](../../start/used-instruments/)
-
-
+:::

@@ -21,11 +21,12 @@ instances:
 sources:
   - 音乐与自传体记忆、怀旧效应的研究为心理学常见观察；只描述机制方向不引具体统计
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

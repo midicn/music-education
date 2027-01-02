@@ -16,11 +16,12 @@ links:
   - "[[glossary:oratorio]]"
 sources:
   - 安魂弥撒的专用经文、末日经与历代作曲家对文本的取舍，参 The New Grove Dictionary of Music and Musicians, "Requiem"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

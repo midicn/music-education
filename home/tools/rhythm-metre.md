@@ -19,11 +19,12 @@ sources:
   - https://fundamentalsofmusictheory.umasscreate.net/unit-9/
   - 这一条为拍号听辨练习的说明；拍号与节奏型记号依据通用乐理记法
   - 实例均标注来源与许可档位，可在线试听；练习用的节拍由浏览器实时生成，非录音
-updated: 2026-11-03
+updated: 2027-01-02
 reviewed_on: 2026-11-03
 next_review: 2027-05-02
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

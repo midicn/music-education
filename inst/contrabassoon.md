@@ -28,12 +28,13 @@ sources:
   - 「低音巴松为 C 调移调乐器，记谱比实音高一个八度」依通行配器资料
   - 「音域记谱 B♭1–B♭4（实音 B♭0–B♭3）」依通行配器资料
   - 「最低音 B♭0 低于低音提琴的 E1，是管弦乐团里音最低的常规管乐器」依通行配器资料
-  - ⚠️ 库内没有标题可确认为低音巴松的曲目 —— 本条给出的是**同族巴松曲目**作音区对照，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内没有标题可确认为低音巴松的曲目 —— 本条给出的是**同族巴松曲目**作音区对照，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -50,7 +51,7 @@ source_level: B
 | **所属族** | 西洋 · 木管（双簧管族 · 倍低音支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，低音巴松不在其中 |
 
-> ⚠️ **一个概念上的要点**：它与[[instrument:piccolo|短笛]]构成一个精确的镜像。
+> 注意： **一个概念上的要点**：它与[[instrument:piccolo|短笛]]构成一个精确的镜像。
 > 短笛比族内本体高一个八度、记谱比实音低一个八度（为避免谱面顶上堆加线）；
 > 低音巴松比族内本体低一个八度、记谱比实音高一个八度（为避免谱面底下堆加线）。
 > 同一套逻辑，两个方向。 把这一对并排记住，木管移调记谱就再不会记混。
@@ -88,7 +89,7 @@ source_level: B
 ## 音域：乐团的最低音
 
 ```range
-{"range":"B♭0–B♭3","written":"B♭1–B♭4","common":"B♭0–F2","caption":"低音巴松的记谱音域与实音音域","caption_en":"The contrabassoon: notated range above, sounding range below","note":"⚠️ 低音巴松是移调乐器 —— 记谱比实音高一个八度。谱面写 B♭1–B♭4，实际出声 B♭0–B♭3。它的最低音 B♭0 比低音提琴的 E1 还低，是管弦乐团里音最低的常规管乐器。"}
+{"range":"B♭0–B♭3","written":"B♭1–B♭4","common":"B♭0–F2","caption":"低音巴松的记谱音域与实音音域","caption_en":"The contrabassoon: notated range above, sounding range below","note":"注意： 低音巴松是移调乐器 —— 记谱比实音高一个八度。谱面写 B♭1–B♭4，实际出声 B♭0–B♭3。它的最低音 B♭0 比低音提琴的 E1 还低，是管弦乐团里音最低的常规管乐器。"}
 ```
 
 ```svg
@@ -138,7 +139,7 @@ source_level: B
 {"type":"instrument","gm":"Bassoon","synth":"reed","phrase":["B♭1","B♭2","E2","A2","B♭2"],"label":"巴松音色近似：B♭1到B♭2","label_en":"Bassoon approximation — B♭1 to B♭2","hint":"这段实际音名为B♭1、B♭2、E2、A2、B♭2，并未播放B♭0。可比较低音短句的起音与延音；通用GM表中没有独立的低音巴松音色。","hint_en":"The actual notes are B♭1, B♭2, E2, A2 and B♭2; B♭0 is not played. Compare low-register attacks and sustain; standard GM has no separate contrabassoon program."}
 ```
 
-> ⚠️ 关于试听：通用音色表（General MIDI）里没有低音巴松。
+> 注意： 关于试听：通用音色表（General MIDI）里没有低音巴松。
 > 上面播放的是巴松音色，落在它的低音区 —— 只能提示音区，不能替代真实音色。
 
 ## 演奏技法
@@ -195,7 +196,6 @@ source_level: B
 木管这条线的下一组换的是驱动方式与管形的组合：
 [[instrument:alto-saxophone|萨克斯]]用单簧片驱动一根圆锥管 ——
 木管分类的两个维度在这里交叉，也解释了它为什么在管乐团与爵士里都那么通用。
-
 :::
 
 ::: en
@@ -213,7 +213,7 @@ sounding**, for exactly the reason the piccolo's is written an octave below.
 | **Family** | Western · Woodwinds (oboe family, contrabass branch) |
 | **Bayin** | Not applicable — a Chinese system; the contrabassoon is outside it |
 
-> ⚠️ **One conceptual point**: with the [[instrument:piccolo|piccolo]] it forms an exact **mirror image**.
+> 注意： **One conceptual point**: with the [[instrument:piccolo|piccolo]] it forms an exact **mirror image**.
 > The piccolo sits an **octave above** its family's standard and is written an octave below sounding (to
 > avoid ledger lines above the staff); the contrabassoon sits an octave below and is written an octave
 > above sounding (to avoid them below it). The same logic, two directions. Learn the pair and
@@ -252,7 +252,7 @@ Three points:
 ## Range: the orchestra's floor
 
 ```range
-{"range":"B♭0–B♭3","written":"B♭1–B♭4","common":"B♭0–F2","caption":"低音巴松的记谱音域与实音音域","caption_en":"The contrabassoon: notated range above, sounding range below","note":"⚠️ 低音巴松是移调乐器 —— 记谱比实音高一个八度。谱面写 B♭1–B♭4，实际出声 B♭0–B♭3。它的最低音 B♭0 比低音提琴的 E1 还低，是管弦乐团里音最低的常规管乐器。"}
+{"range":"B♭0–B♭3","written":"B♭1–B♭4","common":"B♭0–F2","caption":"低音巴松的记谱音域与实音音域","caption_en":"The contrabassoon: notated range above, sounding range below","note":"注意： 低音巴松是移调乐器 —— 记谱比实音高一个八度。谱面写 B♭1–B♭4，实际出声 B♭0–B♭3。它的最低音 B♭0 比低音提琴的 E1 还低，是管弦乐团里音最低的常规管乐器。"}
 ```
 
 ```svg
@@ -303,7 +303,7 @@ Four cues:
 {"type":"instrument","gm":"Bassoon","synth":"reed","phrase":["B♭1","B♭2","E2","A2","B♭2"],"label":"巴松音色近似：B♭1到B♭2","label_en":"Bassoon approximation — B♭1 to B♭2","hint":"这段实际音名为B♭1、B♭2、E2、A2、B♭2，并未播放B♭0。可比较低音短句的起音与延音；通用GM表中没有独立的低音巴松音色。","hint_en":"The actual notes are B♭1, B♭2, E2, A2 and B♭2; B♭0 is not played. Compare low-register attacks and sustain; standard GM has no separate contrabassoon program."}
 ```
 
-> ⚠️ On the audio: the General MIDI set has no contrabassoon. A bassoon sample, placed in its
+> 注意： On the audio: the General MIDI set has no contrabassoon. A bassoon sample, placed in its
 > low register, is sounding above — a hint of register, not the real colour.
 
 ## Playing techniques

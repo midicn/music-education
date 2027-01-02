@@ -22,11 +22,12 @@ instances:
 sources:
   - Grove Music Online, entry "Metronome".
   - Alexander Wheelock Thayer, The Life of Beethoven (rev. ed.).
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -53,30 +54,6 @@ source_level: B
 ## 接着读
 
 这条转折从 [[period:classical]] 进入 [[period:romantic]]；术语见 [[glossary:metronome-mark]] 与 [[glossary:tempo]]。
-
-## 延伸核对
-
-《节拍器问世 1815》时间坐标落在[[period:classical]]、[[period:romantic]]；延伸对照围绕[[glossary:metronome-mark]]、[[glossary:tempo]]展开。条目附带的 3 条曲库参照（atepp-004751、pdmx-000435、pdmx-000585）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《节拍器问世 1815》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：梅尔策尔的摆锤把速度变成每分钟的拍数，演奏从此有了可复制的刻度。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-时间坐标先摆正：[[period:classical|古典主义音乐]]——清晰的句法、奏鸣曲式与公共音乐会，如何把音乐变成市民的艺术。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
-
-时间坐标先摆正：[[period:romantic|浪漫主义]]——1820–1900：个性、钢琴与艺术歌曲把音乐推向表达。这页谈到的人物、作品与风格变化都落在这条时间线里；先知道前后相接的年代，再听某一支流怎样偏离主流，才不至于把后来的声音倒扣到更早的年代。
-
-[[glossary:metronome-mark|节拍器标记]]给出了一条听辨线索——谱首的 ♩=120 一类标记，规定每分钟的拍数。把它当作尺子量《节拍器问世 1815》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-[[glossary:tempo|速度]]给出了一条听辨线索——音乐的快慢，以及谱面上标记它的那些词。把它当作尺子量《节拍器问世 1815》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“Grove Music Online, entry "Metronome"”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-读《节拍器问世 1815》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -103,28 +80,4 @@ Begin with the first movement of the Hammerklavier Sonata, with a very fast half
 ## Read next
 
 This turn moves from [[period:classical]] into [[period:romantic]]; see [[glossary:metronome-mark]] and [[glossary:tempo]].
-
-## Verification notes
-
-For The Metronome of 1815, its time coordinate is [[period:classical]], [[period:romantic]]; further reading centres on [[glossary:metronome-mark]], [[glossary:tempo]]. The 3 catalogue references (atepp-004751, pdmx-000435, pdmx-000585) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-The Metronome of 1815 can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: Maelzel's pendulum turned tempo into beats per minute, giving performance a reproducible scale. Every reference below serves that sentence rather than opening a different topic.
-
-Put The Metronome of 1815 back into [[period:classical|Classical Music]]: Clear phrasing, sonata form and public concerts turned music into an art for the concert-going public. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
-
-Set the time coordinate first: [[period:romantic|Romantic]] — 1820–1900: individuality, piano literature and the art song pushed music toward personal expression. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
-
-[[glossary:metronome-mark|Metronome Mark]] gives a listening cue: A marking such as quarter note = 120 that fixes the number of beats per minute. Use it as a ruler on The Metronome of 1815: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-[[glossary:tempo|Tempo]] gives a listening cue: How fast the music goes — and the words a score uses to mark it. Use it as a ruler on The Metronome of 1815: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-Returning to The Metronome of 1815, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

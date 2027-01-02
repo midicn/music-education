@@ -23,15 +23,15 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 双排管、ira 与 arca 的分工、传统两人各持一排，参 Wikipedia "Siku (instrument)" 与 Grove "Siku"；原创
   - https://www.oxfordmusiconline.com/grovemusic · 安第斯排箫的材质、尺寸与 sikuri 合奏语境，参 Grove 与安第斯音乐研究通行叙述；印加之前的排箫实物与传说分开处理
   - 曲库无该乐器录音，实例取 C1 的玻利维亚 sikuri 曲调与安第斯旋律作参照，逐条在 why 说明
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 主线：两排才是一条音阶
 
 安第斯排箫（siku，西班牙语 zampoña）把管子分成**两排**，每排都不是完整音阶；旋律必须**在两排之间交替**。传统上两人各持一排，音符像接力一样传递。siku 的第一件事不是音色，而是**分工**。通用形制见 [[instrument:pan-flute|排箫]]；这一条只讲双排与合奏。
@@ -113,11 +113,9 @@ siku 流传在秘鲁、玻利维亚、智利北部、厄瓜多尔与阿根廷北
 1. 双排不是装饰：两排各自不完整，合起来才是音阶。
 2. 两个人一件乐器：ira 与 arca 的交替，把旋律变成接力。
 3. 合奏优先：sikuri 的音响是集体厚度，不是独奏炫技。
-
 :::
 
 ::: en
-
 ## The main line: one scale, two rows
 
 The siku (zampoña) splits its pipes into **two rows**. Neither is a full scale; a melody must **alternate between them**. Traditionally two players take one row each, ira and arca. Its first fact is **division of labour**, not timbre. Generic form: [[instrument:pan-flute|pan flute]]; this page is the Andean pairing.

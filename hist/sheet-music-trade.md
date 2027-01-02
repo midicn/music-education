@@ -22,11 +22,12 @@ instances:
 sources:
   - Grove Music Online 的 Publishing of music 条目，用于核对十九世纪出版商与版税制度
   - D. W. Krummel, Music Printing and Publishing（Macmillan），用于核对石版印刷与廉价谱的流通
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -64,10 +65,6 @@ source_level: B
 ## 相关条目
 
 这条转折属于 [[period:romantic]]，产业面见 [[glossary:music-publisher]] 与 [[glossary:music-copyright]]，更早的技术起点是彼特鲁奇的活字印刷。
-
-## 延伸核对
-
-《乐谱生意》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:music-publisher]]、[[glossary:music-copyright]]展开。条目附带的 3 条曲库参照（pdmx-000268、giantmidi-009383、pdmx-001631）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
 :::
 
 ::: en
@@ -105,10 +102,4 @@ Begin with the piano transcription of Casta Diva, the aria pressed into two hand
 ## Related entries
 
 The turn belongs to [[period:romantic]], with the industry at [[glossary:music-publisher]] and [[glossary:music-copyright]], and the earlier technical start in Petrucci's movable type.
-
-## Verification notes
-
-For The Sheet Music Trade, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:music-publisher]], [[glossary:music-copyright]]. The 3 catalogue references (pdmx-000268, giantmidi-009383, pdmx-001631) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
 :::

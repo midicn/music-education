@@ -11,7 +11,7 @@ tags: [法律, 版权]
 tags_en: [legal, copyright]
 alias: [Copyright, 版权, 侵权, DMCA, takedown]
 order: 94
-updated: 2026-12-31
+updated: 2027-01-02
 sources:
   - "https://creativecommons.org/licenses/by/4.0/"
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
@@ -19,6 +19,7 @@ reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -16,11 +16,12 @@ links:
   - "[[glossary:phase-check]]"
 sources:
   - 短延迟叠加与梳状滤波，参 Everest & Pohlmann, Master Handbook of Acoustics 与 Huber & Runstein, Modern Recording Techniques
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

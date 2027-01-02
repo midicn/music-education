@@ -17,11 +17,12 @@ links:
   - "[[glossary:balanced-connection]]"
 sources:
   - 跳线盘的正常/半正常接法，参通行录音教材
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

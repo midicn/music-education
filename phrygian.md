@@ -24,11 +24,12 @@ sources:
   - "https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/"
   - 弗里吉亚调式 = 自然小调降第 2 级；亦等于大调音阶自第 3 级起的排列，属乐理通则
   - 弗里吉亚在西班牙、巴尔干与弗拉门戈音乐中常见，为民族音乐学通行表述
-updated: 2026-11-02
+updated: 2027-01-02
 reviewed_on: 2026-11-02
 next_review: 2027-05-01
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -108,7 +109,6 @@ source_level: B
 ## 相关条目与对照
 
 [[concept:aeolian|爱奥尼亚调式]]；[[concept:dorian|多里亚调式]]；[[concept:scale|音阶]]。
-
 :::
 
 ::: en
@@ -189,5 +189,4 @@ exotic colour.
 ## Related entries and comparisons
 
 [[concept:aeolian|爱奥尼亚调式]]；[[concept:dorian|多里亚调式]]；[[concept:scale|音阶]]。
-
 :::

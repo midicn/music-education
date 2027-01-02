@@ -32,11 +32,12 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 定弦 C–G–D–A（比中提琴低一个八度）与音域范围属通行乐器学常识，各版乐器词典表述一致
   - 尾柱（endpin）19 世纪中叶起普及、以及它同时承担"固定琴身"与"耦合地板"两项功能，依通行制琴史与演奏史叙述
   - 谱号用法（低音谱号为主，高把位转次中音谱号或高音谱号）依通行记谱规范
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -318,7 +319,6 @@ source_level: B
 但它背负着尺寸问题），往下是 [[instrument:double-bass|低音提琴]]（家族里唯一改了定弦规则的一件）。
 想接概念的话，[[concept:melody|旋律]] 与 [[concept:register|音区]] 两节会解释
 "为什么中音区听起来像人声"。
-
 :::
 
 ::: en

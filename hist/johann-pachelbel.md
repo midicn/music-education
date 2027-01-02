@@ -23,11 +23,12 @@ instances:
 sources:
   - 帕赫贝尔生平、纽伦堡与埃尔福特任职及 P 编号，参 The New Grove Dictionary of Music and Musicians 的 Pachelbel 条
   - 南德管风琴传统与《阿波罗的六弦琴》1699 年印本，参通行巴洛克管风琴研究；实例说明为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -58,13 +59,9 @@ source_level: B
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["D3","A2","B2","F#2","G2","D2","G2","A2"],"label":"卡农的低音，八个音一遍遍回来","label_en":"The canon bass, eight notes returning again and again","hint":"这是《D 大调卡农》固定低音的前半。真实的曲子里三把小提琴在它上面依次进入，这里只有低音本身。","hint_en":"This is the first half of the ground bass of the Canon in D. In the piece three violins enter above it in turn; here you hear the bass alone."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《约翰·帕赫贝尔》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:chaconne]]展开；音色参照可对照[[instrument:organ]]。条目附带的 4 条曲库参照（mutopia-001330、pdmx-000910、giantmidi-006491、mutopia-001333）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:baroque]]、[[instrument:organ]]、[[glossary:chaconne]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:baroque]]、[[instrument:organ]]、[[glossary:chaconne]]
 :::
 
 ::: en
@@ -94,13 +91,4 @@ His chorale preludes are the most complete set of models before Bach. Bach's eld
 ```audiolab
 {"type": "instrument", "gm": "Harpsichord", "synth": "plucked", "phrase": ["D3", "A2", "B2", "F#2", "G2", "D2", "G2", "A2"], "label": "The canon bass, eight notes returning again and again", "label_en": "The canon bass, eight notes returning again and again", "hint": "这是《D 大调卡农》固定低音的前半。真实的曲子里三把小提琴在它上面依次进入，这里只有低音本身。", "hint_en": "This is the first half of the ground bass of the Canon in D. In the piece three violins enter above it in turn; here you hear the bass alone."}
 ```
-
-## Verification notes
-
-For Johann Pachelbel, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:chaconne]]; timbre references include [[instrument:organ]]. The 4 catalogue references (mutopia-001330, pdmx-000910, giantmidi-006491, mutopia-001333) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:baroque]], [[instrument:organ]], [[glossary:chaconne]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

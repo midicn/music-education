@@ -25,11 +25,12 @@ sources:
   - 勋伯格《作曲基本原理》，人民音乐出版社，关于重复与对比的章节
   - 吴祖强《曲式与作品分析》，人民音乐出版社，乐段结构与主题重复部分
   - 李重光《音乐理论基础》，人民音乐出版社，旋律与曲式基础部分
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

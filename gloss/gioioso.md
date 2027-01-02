@@ -17,11 +17,12 @@ links:
   - "[[glossary:tempo]]"
 sources:
   - gioioso 的表情含义，参 The New Grove Dictionary of Music and Musicians, "Expression"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -30,6 +31,8 @@ source_level: C
 与指向戏谑、游戏感的 giocoso 相比，它的常见译义偏向喜悦；实际演奏仍需结合句法和作品性格，而不是统一加快速度或加大音量。
 
 深入阅读 → [[glossary:giocoso]]
+
+在节庆、舞曲或协奏曲末乐章里，它常与明亮音色和清晰的节奏推动相配；演奏时应让喜悦感来自句法活力，而非一律提高音量。
 :::
 
 ::: en

@@ -23,11 +23,12 @@ sources:
   - https://www.rcmusic.com/learning/oscar-peterson-school-of-music/adult-programs
   - 方法性建议，综合通用成人音乐教学经验整理，不涉及外部数据引用
   - 涉及的旋律均标注来源与许可档位，可在线试听
-updated: 2026-12-17
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -81,8 +82,7 @@ source_level: B
 - [第 1 课 · 声音是什么](../../course/course-l01-sound/)
 - [第 29 课 · DAW 入门](../../course/course-l29-daw/)
 - [第 32 课 · 毕业项目](../../course/course-l32-capstone/)
-
-
+:::
 
 ::: en
 Let us take the question apart first: "Can adults still learn music well?" — **the answer depends on what you mean by "well".**
@@ -135,5 +135,4 @@ For the starting question “Can Adults Still Learn Music?”, the lessons below
 - [Lesson 1 · What Sound Is](../../course/course-l01-sound/)
 - [Lesson 29 · DAW Introduction](../../course/course-l29-daw/)
 - [Lesson 32 · Capstone Project](../../course/course-l32-capstone/)
-
-
+:::

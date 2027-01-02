@@ -29,11 +29,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「乐砧属**体鸣**的无音高乐器 —— 金属块本身振动」依 Hornbostel–Sachs 分类
   - 「打击乐谱上的乐砧常注明需要几个不同音高的砧（如高、中、低），以奏出简单的音型」依通行配器惯例
   - 「在歌剧与管弦乐里主要用于模仿冶炼、机械场景（如《游吟诗人》《莱茵的黄金》）」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -94,6 +95,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:whip]]、[[instrument:woodblock]]、[[instrument:gong]]、[[instrument:claves]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 乐砧 |
+| 英文名 | Anvil |
+| 站内分类 | I4 |
+| 一句话 | 真铁砧或仿制品制成的体鸣乐器，用于模仿冶炼与机械场景 |
 :::
 
 ::: en
@@ -154,4 +164,13 @@ Nineteenth-century opera put real sounds on stage — anvils, cannon, thunder �
 ## Related entries
 
 See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:whip]], [[instrument:woodblock]], [[instrument:gong]], [[instrument:claves]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 乐砧 |
+| English name | Anvil |
+| Site category | I4 |
+| In one line | A real or imitation anvil as an instrument — for smithies and machinery on stage |
 :::

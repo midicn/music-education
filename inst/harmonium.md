@@ -30,11 +30,12 @@ sources:
   - https://www.acs.psu.edu/drussell/Demos.html · 「**自由簧**指簧片在一个略大的框内自由振动，频率主要由簧片本身决定；这与木管的**拍簧**（簧片互相拍打）是两种不同机制」依管乐器声学
   - 「常见音域 C2–C6」依通行乐器资料
   - 「19 世纪在欧洲的家庭、小教堂与学校广泛使用；在印度成为常用乐器」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,7 +52,7 @@ source_level: B
 | **所属族** | 西洋 · 键盘（自由簧支系）· 同时是**世界乐器**（在印度尤为常见） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，簧风琴不在其中 |
 
-> ⚠️ 一个概念上的要点："自由簧"与木管的"拍簧"是两种不同的发声机制。
+> 注意： 一个概念上的要点："自由簧"与木管的"拍簧"是两种不同的发声机制。
 > - 自由簧（free reed）：簧片装在一个略大于它的框里，
 >   振动时不碰到框，频率主要由簧片本身的刚度与质量决定。
 >   → 簧风琴 · 手风琴 · 口琴 · 笙（中国的笙是自由簧的早期实例）。
@@ -239,7 +240,6 @@ source_level: B
 自由簧一族还剩 2 条：[[instrument:accordion|手风琴]]（手动风箱）与
 [[instrument:harmonica|口琴]]（嘴吹吸）。
 三件一起看，"同一个原理、三种送气方式"这条线就完整了。
-
 :::
 
 ::: en
@@ -256,7 +256,7 @@ That one difference produces a whole family of instruments (harmonium, accordion
 | **Family** | Western · Keyboard (free-reed branch) · also a **world instrument** (especially common in India) |
 | **Bayin** | Not applicable — a Chinese system; the harmonium is outside it |
 
-> ⚠️ **One conceptual point**: **a "free reed" and a woodwind's "beating reed" are two different
+> 注意： **One conceptual point**: **a "free reed" and a woodwind's "beating reed" are two different
 > mechanisms.**
 > - Free reed: the reed sits in a frame slightly larger than itself and vibrates without touching
 >   it; the frequency is set mainly by the reed's own stiffness and mass.

@@ -25,19 +25,20 @@ sources:
  - **出身（龟兹 · 音译名）**：「（筚篥）由古代**龟兹**人发明创造，**名称也是从古龟兹语 Pi-Li 的译音而来**，最早文献见于南朝何承天《篡文》『必栗者，羌胡乐器名也』」；「另有觱篥 · **悲篥**等称呼」；「公元 **383 年**，前秦将领**吕光**出征西域，带回一个龟兹乐队，『筚篥』这件乐器就此传入中原」（另有「汉代传入」「秦汉之际传入」之说，并存）；「由羊骨 · 羊角 · 牛角 · 鸟骨等兽骨作为原材料，到后来由竹子制作」依甘肃省文化博览局 · 央视与通行资料
  - **唐宋鼎盛**：「到了唐代，筚篥十分盛行，成为唐代**宫廷乐中的主要乐器**」；「隋九部乐 · 唐十部乐中的主要乐器」；「出现了**安万善 · 薛阳陶**等演奏家，**唐文宗亦善吹小管**（即筚篥）」；李颀《听安万善吹觱篥歌》「**南山截竹为觱篥，此乐本自龟兹出**」；白居易《小童薛阳陶吹觱篥歌》「**剪削干芦插寒竹，九孔漏声五音足**」「**下声乍坠石沉重，高声忽举云飘萧**」；宋「**头管**」——「它是唐宋时期宫廷教坊『**众器之首**』，被称为头管，是**领奏乐器**」；「宋以后，觱篥的主导功能**让位于笛**，逐渐成为民间乐器」依古籍与通行资料
  - **图像与东传**：「莫高窟 285 窟吹奏筚篥壁画」；「龟兹石窟壁画天宫伎乐……筚篥的形象和演奏方式都和史籍记录一致」；《宫乐图》 · 宋摹本《韩熙载夜宴图》中均有奏筚篥；「至今在日本奈良**正仓院**中，还保存着一支我国**唐代筚篥**」；「北魏时开凿的**云冈石窟**第二期雕塑中已有大量吹管的形象」依文物与美术资料
- - **名字链**：「必栗」（南朝最早）→「**觱篥 · 筚篥**」（唐中期以后固定为觱篥）→「**悲篥 · 悲栗**」（别称，被解为「最悲凉的乐器」）→「**头管**」（宋代名称，以位置命名）→「**管子**」（明清以来民间的白描名）；「在古代它曾称为『筚篥』或『**芦管**』」；⚠️ 另有一种**古代同名之「管」**：《说文》「管如箎，六孔」·《宋书》引蔡邕「管者，形长尺围寸，有孔无底，**其器今亡**」—— 古今两「管」不是同一件（今名系沿用古称）依通行资料
+ - **名字链**：「必栗」（南朝最早）→「**觱篥 · 筚篥**」（唐中期以后固定为觱篥）→「**悲篥 · 悲栗**」（别称，被解为「最悲凉的乐器」）→「**头管**」（宋代名称，以位置命名）→「**管子**」（明清以来民间的白描名）；「在古代它曾称为『筚篥』或『**芦管**』」；注意： 另有一种**古代同名之「管」**：《说文》「管如箎，六孔」·《宋书》引蔡邕「管者，形长尺围寸，有孔无底，**其器今亡**」—— 古今两「管」不是同一件（今名系沿用古称）依通行资料
  - **形制**：「现代管子主要由**管哨 · 侵子 · 圆柱形管身**三部分组成」；「**管哨**：发声核心，由芦苇或芦竹制成。小管哨用芦苇制作，一端用细钢丝扎住，另一端烙扁，直接插入管身上端；大管哨用芦竹制作，需要插入侵子中使用」；「**侵子**：**铜制锥形部件**，插入管身上端，用于固定大管哨，并**起到调节音高的作用**」；「**管身**：多采用**红木 · 檀木 · 乌木 · 花梨木**等硬质木料，也有部分使用竹制；呈圆柱形，上开**八个发音指孔（前七后一）**，上下管口通常套有金属锡圈或铜圈，既装饰又防裂」；《元史 · 礼乐志》「燕乐之器，头管制，**以竹为管，卷芦叶为首，七窍**」；《明会典》「头管，**以木为之**……以芦为哨」依通行乐器资料与史籍
- - **规格与音域**：「管子有大 · 中 · 小三种。管身长 18–24 厘米 · 内径 0.9–1.2 厘米」（另有记「大的长约 33 厘米，中的长约 24.5 厘米，小的长约 18 厘米」）；「**音域：小管 a¹—c⁴，中管 a—d³，大管 A—d²**」；另有口径：「（改良后）音域扩展为**两个八度又六个音**，加键管能演奏 12 个半音」「现代管子的音域已达到**两个半八度**」「中音 D 调管音域 ♯f¹–d³；低音 D 调管 A–d²」；⚠️ 各来源分档与调式口径不一；「大管比小管低四度」（另说低八度）依通行乐器资料
+ - **规格与音域**：「管子有大 · 中 · 小三种。管身长 18–24 厘米 · 内径 0.9–1.2 厘米」（另有记「大的长约 33 厘米，中的长约 24.5 厘米，小的长约 18 厘米」）；「**音域：小管 a¹—c⁴，中管 a—d³，大管 A—d²**」；另有口径：「（改良后）音域扩展为**两个八度又六个音**，加键管能演奏 12 个半音」「现代管子的音域已达到**两个半八度**」「中音 D 调管音域 ♯f¹–d³；低音 D 调管 A–d²」；注意： 各来源分档与调式口径不一；「大管比小管低四度」（另说低八度）依通行乐器资料
  - **双重性格与用途**：「管子音量较大，音色**高亢明亮 · 粗犷质朴**……**音质坚实，近人声**」；又「音色具有**悲凉 · 凄怆 · 深沉**的典型特征」，被称为「**最悲凉的乐器**」，别称「悲管」；「因其音色高亢嘹亮，胡人曾吹奏用以**惊扰马匹**」；民间谚语「**没有唢呐送不走的人，没有管子勾不住的魂**」；「在河北吹歌 · 山西八大套 · 山东鲁西南鼓吹乐 · 河南洛阳十盘音乐 · 陕西西安鼓吹乐 · 辽宁鼓乐等乐种中，管子都是**主奏乐器**，被誉为『**鼓吹乐之魂**』」；戏曲（河北梆子 · 评剧 · 豫剧）与宗教音乐（道教 · 佛教 · 智化寺京音乐）中亦居要位依通行乐器资料与央视资料
  - **《江河水》**：《辽南鼓乐》**笙管曲牌**（原名《江儿水》，元明南曲曲牌，本用于婚丧风俗）；「20 世纪 50 年代初，王石路 · 朱广庆 · 朱长安 · 谷新善……改编为**双管独奏曲**」（另有胡志厚改编为单管大管版本）；「1962 年 3 月，黄海怀在广州首届『羊城花会』上听到双管乐《江河水》……**移植成二胡独奏曲**」（1963 年上海之春获奖）；后用于音乐舞蹈史诗《东方红》；「70 年代以后，经二胡演奏家**闵惠芬**的激情演绎，《江河水》成为经典之作」；1977 年小泽征尔听完闵惠芬演奏「**拉出了人间悲切**」「连休止符也充满了音乐」；「双管……**近似人声呜咽哭泣**」依音乐文献与书目资料
  - **技巧**：「除了一般经常运用的颤音 · 滑音 · 溜音 · 吐音和花舌音外，还有特殊的**打音 · 跨音 · 涮音和齿音**等。除手指的技巧外，**哨子含在嘴里的深浅也决定着管子发音的高低**，吹奏时，利用口形的变化，还能**模拟出人声和各种动物的叫声**。运用**循环换气法**可不间歇地奏出长时值音型」；「用于河北吹歌 · 冀东吵子会 · 山西八大套 · 西安鼓乐等民间器乐合奏 · 民族乐队 · 戏曲乐队和宗教音乐」；「演奏技巧与唢呐大致相同，但其**用气较唢呐吃力**」依通行乐器资料
  - **品种与改革**：「大 · 中 · 小管及**双管**和**加键管**等种类」；「**双管**可同时演奏发出双音」；「大管比小管低四度」；改革后「加键管能演奏 12 个半音」，乐队常用「中音管 · 低音管和加键管」；传统乐曲有《万年欢》《放驴》《雁落沙滩》《柳青娘》《小二番》《拿鹅》等依通行乐器资料
  - 「管子属于八音中的**竹**（元明文献记『以竹为管』，后改木制）」依通行资料与史籍
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -98,7 +99,7 @@ source_level: B
  <text x="480" y="306" text-anchor="middle" font-size="10.5" fill="#6E6A64">另有加键管（可奏十二个半音）</text>
  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">管身多红木 · 檀木 · 乌木 · 花梨，两端套金属圈防裂；小管哨苇制、大管哨芦竹制。</text>
  <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">哨子含在嘴里的深浅决定音高；口形变化可模拟人声与动物叫声。</text>
- <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：孔数与比例未按实物；背面第七孔未画出。</text>
+ <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：孔数与比例未按实物；背面第七孔未画出。</text>
 </svg>
 ```
 
@@ -137,7 +138,7 @@ source_level: B
  <text x="560" y="284" text-anchor="middle">以「它是什么」命名</text>
  </g>
  <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">中途还有一次温柔的插曲：「悲篥 · 悲栗」—— 音译之上，又加进一个会意的「悲」字。</text>
- <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 另有一种古代同名之「管」（《说文》「管如箎，六管」），《宋书》记其「其器今亡」—— 古今两「管」不是同一件。</text>
+ <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 另有一种古代同名之「管」（《说文》「管如箎，六管」），《宋书》记其「其器今亡」—— 古今两「管」不是同一件。</text>
  <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">它借了那个亡佚古器的名字，而今天没人会把「管子」当成外来词。</text>
 </svg>
 ```
@@ -164,8 +165,6 @@ source_level: B
 {"type":"instrument","gm":"Shanai","synth":"reed","phrase":["A3","C4","D4","E4","A4","G4","E4"],"label":"近人声的一支：A3 上下（借唢呐音色示意）","label_en":"The voice-like pipe — around A3 (shanai standing in)","hint":"管子与唢呐同为双簧、音色同一家族 —— 通用音色表里没有管子，这里借「Shanai」近似；真实的管子用圆柱管身、比它更直更近人声，也更「悲」","hint_en":"Same double-reed family as the suona; no guanzi in General MIDI, so Shanai stands in. The real thing has a cylindrical bore — more direct, closer to a human voice, and sadder."}
 ```
 
-
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 气鸣（Aerophone）· 双簧 · 圆柱形管身 · 有固定音高 |
@@ -176,6 +175,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:suona]]、[[instrument:sheng]]、[[instrument:dizi]]、[[instrument:erhu]]、[[instrument:bianzhong]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 管子 |
+| 英文名 | Guanzi |
+| 站内分类 | I7 |
+| 一句话 | 从龟兹到中原：一个名字的落户史 |
 :::
 
 ::: en
@@ -232,7 +240,7 @@ Bodies are rosewood, sandalwood or ebony, ringed with metal; seven holes in fron
  <text x="480" y="306" text-anchor="middle" font-size="10.5" fill="#6E6A64">Keyed types play all twelve semitones</text>
  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Bodies in rosewood, sandalwood, ebony; metal rings guard the ends; small reeds are cane, large are bamboo-reed.</text>
  <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Reed depth in the mouth sets the pitch; lip-shape can imitate voices and animal calls.</text>
- <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: hole count and proportions indicative; rear hole not drawn.</text>
+ <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: hole count and proportions indicative; rear hole not drawn.</text>
 </svg>
 ```
 
@@ -269,7 +277,7 @@ In the Song it was called head pipe, a post more than a name: first among the co
  <text x="560" y="284" text-anchor="middle">named for what it is</text>
  </g>
  <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">One gentle detour mid-way: "beili" — a Chinese "sorrow" character folded into the transliteration.</text>
- <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ An older, unrelated "guan" also existed — the modern name borrows a dead word.</text>
+ <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： An older, unrelated "guan" also existed — the modern name borrows a dead word.</text>
  <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">It borrowed the dead instrument's name — and no one today hears "guanzi" as a foreign word.</text>
 </svg>
 ```
@@ -296,8 +304,6 @@ In 1962 the erhu player Huang Haihuai heard it in Guangzhou and transplanted it;
 {"type":"instrument","gm":"Shanai","synth":"reed","phrase":["A3","C4","D4","E4","A4","G4","E4"],"label":"近人声的一支：A3 上下（借唢呐音色示意）","label_en":"The voice-like pipe — around A3 (shanai standing in)","hint":"管子与唢呐同为双簧、音色同一家族 —— 通用音色表里没有管子，这里借「Shanai」近似；真实的管子用圆柱管身、比它更直更近人声，也更「悲」","hint_en":"Same double-reed family as the suona; no guanzi in General MIDI, so Shanai stands in. The real thing has a cylindrical bore — more direct, closer to a human voice, and sadder."}
 ```
 
-
-
 | Classification | Value |
 |---|---|
 | HS class | aerophone · double reed · cylindrical bore · definite pitch |
@@ -308,4 +314,13 @@ In 1962 the erhu player Huang Haihuai heard it in Guangzhou and transplanted it;
 ## Related entries
 
 See also: [[instrument:suona]], [[instrument:sheng]], [[instrument:dizi]], [[instrument:erhu]], [[instrument:bianzhong]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 管子 |
+| English name | Guanzi |
+| Site category | I7 |
+| In one line | From Kucha to the Central Plains — how an immigrant got its Chinese name |
 :::

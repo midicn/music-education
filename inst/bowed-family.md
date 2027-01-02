@@ -37,11 +37,12 @@ sources:
   - **一条贯穿全族的实用判据 · 弓压在哪一侧**：在正文里对照各家时，最容易忽略也最要紧的一句是 **"弓在弦外"** —— **它同时决定三件事**：**① 能奏几个音**（弦外 → 双音）· **② 手要不要管角度**（弦外 → 必須保持直角）· **③ 音色朝哪一边**（弦外 → 洪阔 · 低沉 · 豪放；弦内 → 柔和 · 清亮 · 内敛）
   - **收口 · 三句记住这一族**：**弓压在哪儿**（弦内九件 / 弦外四件）·**弦有几根**（一根到四根，或一根主奏 + 一排不被按的）· **音色从哪儿来**（蒙皮的位置 · 共鸣弦 · 一个可调件 · 弓的位置 · 或者直接换一套别人的弦）
   - 「拉弦乐器属八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -140,7 +141,7 @@ source_level: B
   <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
     <text x="20" y="336" fill="#E8C547">转调两条路：换弦（四胡四根 · 马头琴三定弦）｜ 换指法（萨它尔 18+5 品）</text>
     <text x="20" y="358">搬成熟方案：马头琴弓挪弦外 ｜ 艾捷克搬大提琴 ｜ 革胡横置</text>
-    <text x="20" y="378" fill="#6E6A64">⚠️ 示意图：按各条目已写事实归纳绘制，非严格比例。</text>
+    <text x="20" y="378" fill="#6E6A64">注意： 示意图：按各条目已写事实归纳绘制，非严格比例。</text>
   </g>
 </svg>
 ```
@@ -152,6 +153,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:erhu]]、[[instrument:matouqin]]、[[instrument:aijieke]]、[[instrument:saer]]、[[instrument:niutuiqin]]、[[instrument:sihu]]、[[concept:timbre]]、[[concept:register]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 拉弦乐器的弓法与韵味 |
+| 英文名 | Bow technique and character in the bowed strings |
+| 站内分类 | I9 |
+| 一句话 | 十三件拉弦乐器，弓压在哪儿、弦有几根、音从哪儿来 |
 :::
 
 ::: en
@@ -250,7 +260,7 @@ Bowing is not only pulling: long, short, linked, separate, stopped, struck, brok
   <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
     <text x="20" y="336" fill="#E8C547">Two routes: change strings (sihu 4 · matouqin 3) | change fingering (saer 18+5)</text>
     <text x="20" y="358">Borrow a finished solution: matouqin's bow outside ｜ the low aijieke's cello ｜ the gehu laid horizontal</text>
-    <text x="20" y="378" fill="#6E6A64">⚠️ Schematic: drawn from facts already stated in each entry, not to scale.</text>
+    <text x="20" y="378" fill="#6E6A64">注意： Schematic: drawn from facts already stated in each entry, not to scale.</text>
   </g>
 </svg>
 ```
@@ -262,4 +272,13 @@ Bowing is not only pulling: long, short, linked, separate, stopped, struck, brok
 ## Related entries
 
 See also: [[instrument:erhu]], [[instrument:matouqin]], [[instrument:aijieke]], [[instrument:saer]], [[instrument:niutuiqin]], [[instrument:sihu]], [[concept:timbre]], [[concept:register]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 拉弦乐器的弓法与韵味 |
+| English name | Bow technique and character in the bowed strings |
+| Site category | I9 |
+| In one line | Thirteen bowed strings: where the bow bears, how many strings, where the sound comes from |
 :::

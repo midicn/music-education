@@ -22,11 +22,12 @@ instances:
 sources:
   - 中国民间歌曲集成全国编辑委员会编，中国民间歌曲集成（中国 ISBN 中心）— 曲目与水域核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -54,13 +55,9 @@ source_level: B
 {"type":"rhythm","sig":"4/4","pattern":"h q q h q q h q q h q q","bpm":84,"label":"Call-and-answer pulse of a boatmen's song","label_en":"Call-and-answer pulse of a boatmen's song","hint":"每小节前两拍是领唱发令，后两拍是众人应和，重音落在桨位上","hint_en":"The first two beats are the call, the last two the crew's answer, accented on the stroke"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《川江号子》延伸对照围绕[[glossary:shange]]、[[glossary:gong-shang-jue-zhi-yu]]展开；音色参照可对照[[instrument:voice]]。条目附带的 4 条曲库参照（chinafolk-009512、chinafolk-009517、chinafolk-009544、chinafolk-009559）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[glossary:shange]]、[[glossary:gong-shang-jue-zhi-yu]]、[[instrument:voice]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[glossary:shange]]、[[glossary:gong-shang-jue-zhi-yu]]、[[instrument:voice]]
 :::
 
 ::: en
@@ -87,13 +84,4 @@ It is often said that these songs are all high and ringing. The calm-water calls
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"h q q h q q h q q h q q","bpm":84,"label":"Call-and-answer pulse of a boatmen's song","label_en":"Call-and-answer pulse of a boatmen's song","hint":"每小节前两拍是领唱发令，后两拍是众人应和，重音落在桨位上","hint_en":"The first two beats are the call, the last two the crew's answer, accented on the stroke"}
 ```
-
-## Verification notes
-
-For Chuan Jiang Boatmen's Songs, further reading centres on [[glossary:shange]], [[glossary:gong-shang-jue-zhi-yu]]; timbre references include [[instrument:voice]]. The 4 catalogue references (chinafolk-009512, chinafolk-009517, chinafolk-009544, chinafolk-009559) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[glossary:shange]], [[glossary:gong-shang-jue-zhi-yu]], [[instrument:voice]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

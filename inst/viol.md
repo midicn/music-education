@@ -30,16 +30,16 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 「低音维奥尔六弦定弦 D–G–C–E–A–d（四度夹三度），琴颈有 7 个可移动的肠弦品」依通行乐器学与早期音乐演奏惯例
   - 「文弓持于手心向上（下握）」、外凸弓杆、轻张力低音量，依通行乐器史叙述
   - https://www.oxfordmusiconline.com/grovemusic · 「维奥尔琴不是大提琴的前身」属乐器学界的通行结论（两者并行发展、来源不同），据此纠正常见说法
-  - ⚠️ 库内可确认为维奥尔琴的曲目只有 1 首（BWV 1027）—— 另两条取同代（16–17 世纪）独奏曲，本条已如实说明
-updated: 2026-12-18
+  - 注意： 库内可确认为维奥尔琴的曲目只有 1 首（BWV 1027）—— 另两条取同代（16–17 世纪）独奏曲，本条已如实说明
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 它和大提琴做过两百年同事
 
 16 世纪英国人的厅堂里，一箱维奥尔摆在那儿：高音、次中音各一把，低音两把，晚饭后合奏。同一时期，大提琴的祖先还在意大利的作坊里改型。维奥尔不是大提琴的前身，两者并行了两百多年，最后大提琴赢了，赢在音量。
@@ -181,7 +181,7 @@ source_level: B
 维奥尔的音乐以声部为单位。它在合奏里唱一条独立的线，有品让左手能同时按出和弦而音准可靠，写法更接近鲁特琴而不是大提琴。揉弦在它的传统里是偶尔的装饰，不是持续的美化，古乐运动今天恢复的正是这种克制。1948 年英国成立维奥尔琴协会，1991 年电影《世界的每一个早晨》把它带回公众视野。听它的时候别期待大提琴的厚度，听四条线怎么互相让路。
 
 ```audiolab
-{"type":"instrument","gm":"Cello","synth":"bowed","phrase":["D2","G2","C3","E3","A3","D4"],"label":"六根空弦：四度夹三度","label_en":"Six open strings — fourths with a third in the middle","hint":"⚠️ GM 音色表里没有维奥尔琴，这里借大提琴的采样；维奥尔更轻、更干、音量小得多，请按下握持弓、少揉弦的印象去听","hint_en":"The GM palette has no viol, so this borrows the cello; a viol is lighter, drier and far quieter — imagine an underhand bow and almost no vibrato."}
+{"type":"instrument","gm":"Cello","synth":"bowed","phrase":["D2","G2","C3","E3","A3","D4"],"label":"六根空弦：四度夹三度","label_en":"Six open strings — fourths with a third in the middle","hint":"注意： GM 音色表里没有维奥尔琴，这里借大提琴的采样；维奥尔更轻、更干、音量小得多，请按下握持弓、少揉弦的印象去听","hint_en":"The GM palette has no viol, so this borrows the cello; a viol is lighter, drier and far quieter — imagine an underhand bow and almost no vibrato."}
 ```
 
 ## 相关条目
@@ -190,7 +190,6 @@ source_level: B
 :::
 
 ::: en
-
 ## It was the cello's colleague for two hundred years
 
 In a sixteenth-century English hall a chest of viols stood ready: one treble, one tenor, two basses, played together after supper. The cello's ancestors were being rebuilt in Italian workshops at the same time. The viol is not the cello's ancestor; the two ran in parallel for two centuries, and the cello won on volume.
@@ -331,7 +330,7 @@ music by voice-part"; the beginner's core is "movable-fret intonation, early bow
 Viol music is written by part. In a consort the instrument sings one independent line; frets let the left hand stop chords with reliable intonation, and the writing sits closer to the lute than to the cello. Vibrato was an occasional ornament, not a continuous polish, and the early-music revival restored that restraint. The Viola da Gamba Society was founded in 1948, and the 1991 film Tous les matins du monde brought the sound back to a wide audience. Listen for how four lines make room for each other, not for cello weight.
 
 ```audiolab
-{"type":"instrument","gm":"Cello","synth":"bowed","phrase":["D2","G2","C3","E3","A3","D4"],"label":"六根空弦：四度夹三度","label_en":"Six open strings — fourths with a third in the middle","hint":"⚠️ GM 音色表里没有维奥尔琴，这里借大提琴的采样；维奥尔更轻、更干、音量小得多，请按下握持弓、少揉弦的印象去听","hint_en":"The GM palette has no viol, so this borrows the cello; a viol is lighter, drier and far quieter — imagine an underhand bow and almost no vibrato."}
+{"type":"instrument","gm":"Cello","synth":"bowed","phrase":["D2","G2","C3","E3","A3","D4"],"label":"六根空弦：四度夹三度","label_en":"Six open strings — fourths with a third in the middle","hint":"注意： GM 音色表里没有维奥尔琴，这里借大提琴的采样；维奥尔更轻、更干、音量小得多，请按下握持弓、少揉弦的印象去听","hint_en":"The GM palette has no viol, so this borrows the cello; a viol is lighter, drier and far quieter — imagine an underhand bow and almost no vibrato."}
 ```
 
 ## Related entries

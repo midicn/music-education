@@ -16,11 +16,12 @@ links:
   - "[[glossary:waltz]]"
 sources:
   - 船歌的威尼斯渊源、六拍子摇橹音型与肖邦、奥芬巴赫等作品，参 The New Grove Dictionary of Music and Musicians, "Barcarolle"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

@@ -24,11 +24,12 @@ instances:
 sources:
   - 速度术语的意大利语体系（largo / adagio / andante / moderato / allegro / presto）及其大致速度区间，属乐理通则
   - 节拍器数字标记由梅尔策尔于 19 世纪初推广；术语的实际速度随时代变化，为音乐史与历史演奏法通行研究结论
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -121,7 +122,7 @@ source_level: B
       术语说"气质"，数字说"频率" —— 前者是区间，后者是点
     </text>
     <text x="0" y="118" font-family="system-ui,sans-serif" font-size="11" fill="#C0504A">
-      ⚠️ 同一术语在不同时代的实际速度可能相差很大（巴洛克的 Adagio 远比 19 世纪慢）
+      注意： 同一术语在不同时代的实际速度可能相差很大（巴洛克的 Adagio 远比 19 世纪慢）
     </text>
     <text x="0" y="140" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">
       所以术语不是精确指令，而是"相对快慢 + 性格"的描述

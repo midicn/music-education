@@ -22,11 +22,12 @@ instances:
 sources:
   - 加布里埃尔生平、编集与福音诗歌作品，参 The New Grove Dictionary of Music and Musicians, "Gabriel, Charles Hutchinson"
   - 二十世纪初美国福音诗歌与唱诗班运动，参通行美国宗教音乐研究；实例为管风琴改编，说明为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -65,9 +66,9 @@ source_level: B
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["E4","E4","G4","A4","G4","E4","D4"],"label":"Verse turns into a refrain","label_en":"Verse turns into a refrain","hint":"Organ stands in. The verse walks; the refrain lifts.","hint_en":"Organ stands in. The verse walks; the refrain lifts."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《查尔斯·加布里埃尔》时间坐标落在[[period:modern]]；音色参照可对照[[instrument:organ]]、[[instrument:voice]]。条目附带的 3 条曲库参照（cyberhymnal-000274、cyberhymnal-000183、cyberhymnal-001791）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+[[period:modern]]、[[instrument:organ]]、[[instrument:voice]]
 :::
 
 ::: en
@@ -105,10 +106,4 @@ Gabriel's songs reached twentieth-century American ears through songbooks, choir
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["E4","E4","G4","A4","G4","E4","D4"],"label":"Verse turns into a refrain","label_en":"Verse turns into a refrain","hint":"Organ stands in. The verse walks; the refrain lifts.","hint_en":"Organ stands in. The verse walks; the refrain lifts."}
 ```
-
-## Verification notes
-
-For Charles H. Gabriel, its time coordinate is [[period:modern]]; timbre references include [[instrument:organ]], [[instrument:voice]]. The 3 catalogue references (cyberhymnal-000274, cyberhymnal-000183, cyberhymnal-001791) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
 :::

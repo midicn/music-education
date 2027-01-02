@@ -21,11 +21,12 @@ instances:
 sources:
   - Jeff Chang, Can't Stop Won't Stop（St. Martin's Press, 2005），用于核对纽约采样说唱与 1980 年代场景
   - The Cambridge Companion to Hip-Hop, edited by Justin A. Williams（Cambridge University Press, 2015），用于交叉核对制作技术与年代
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -50,31 +51,9 @@ boom-bap 不是老派说唱的同义词，1990 年代也有大量不这样做的
 {"type":"rhythm","sig":"4/4","pattern":"q s q s q s q s","bpm":90,"cycles":4,"label":"一沉一响的鼓组","hint":"底鼓与军鼓交替，军鼓落在二四拍，踩镲细碎"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《布姆巴普》时间坐标落在[[period:contemporary]]；音色参照可对照[[instrument:mpc-series]]、[[instrument:samplers]]。条目附带的 3 条曲库参照（groove-000596、groove-000598、groove-000723）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:contemporary]]、[[instrument:mpc-series]]、[[instrument:samplers]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
-
-## 听辨对照与版本说明
-
-理解《布姆巴普》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
-
-先用一句话定位本页：纽约的硬鼓与黑胶采样，底鼓与军鼓一沉一响，像鼓声的拟声词。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-把《布姆巴普》放回[[period:contemporary|当代]]：1945 至今：序列、电子、极简与频谱并行的时代。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
-
-要把《布姆巴普》里的器乐色彩听具体，可以对照[[instrument:mpc-series|MPC 系列]]：结合采样回放、力度垫与音序器，用手指编排节拍。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
-
-乐器层面先看[[instrument:samplers|采样器]]：把世界录下来当乐器 —— 光笔与同义词词典。放回《布姆巴普》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-条目附带的 3 条曲库实例先要读清身份：它们是节奏型或片段，不是某个乐队的历史录音，也不是整首作品的替代。用它们核对速度、重音位置与留白，再把同一套耳朵带回本流派自己的唱片；示例只说明律动骨架，不替风格划定全部边界。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-回看《布姆巴普》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
+[[period:contemporary]]、[[instrument:mpc-series]]、[[instrument:samplers]]
 :::
 
 ::: en
@@ -98,31 +77,4 @@ Boom bap is not a synonym for old-school rap, since plenty of 1990s records did 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q s q s q s q s","bpm":90,"cycles":4,"label":"一沉一响的鼓组","hint":"底鼓与军鼓交替，军鼓落在二四拍，踩镲细碎"}
 ```
-
-## Verification notes
-
-For Boom Bap, its time coordinate is [[period:contemporary]]; timbre references include [[instrument:mpc-series]], [[instrument:samplers]]. The 3 catalogue references (groove-000596, groove-000598, groove-000723) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:contemporary]], [[instrument:mpc-series]], [[instrument:samplers]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
-
-## Listening cross-references and version notes
-
-Boom Bap can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: New York's hard drums and vinyl samples, where kick and snare knock out a sound like the name itself. Every reference below serves that sentence rather than opening a different topic.
-
-Put Boom Bap back into [[period:contemporary|Contemporary]]: 1945 to today: serialism, electronics, minimalism and spectral music run in parallel. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
-
-At the level of instruments, start with [[instrument:mpc-series|The MPC series]]: Sample playback, velocity-sensitive pads and sequencing for finger-played beat production. Placed inside the forces of Boom Bap, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-[[instrument:samplers|Samplers]] supplies a checkable point of timbre: Recording the world as an instrument — pen and thesaurus. Take that description into Boom Bap and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-The 3 catalogue examples attached to this entry need one caveat first: they are rhythmic patterns or fragments, not historical recordings by a band and not replacements for whole works. Use them to check tempo, accent placement and spacing, then take the same ears back to the genre's own records; an example shows a rhythmic frame, not the whole boundary of a style.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-Returning to Boom Bap, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

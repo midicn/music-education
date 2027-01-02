@@ -26,15 +26,15 @@ instances:
 sources:
  - 对照线 ——**violin（小提琴）**： **取代它的那一把**——同属弓弦，却把音域从「一个八度多一点」放大到四个八度，也把「贴着脸唱」换成「站在台上独奏」；**cello（大提琴）**： **姿态的同族**——**底部那根撑地的铁刺**，大提琴换成了一根尾针；**erhu（二胡）**： **中国拉弦族的无品弓擦**——同样是手指直接按弦定音，差别在弓毛夹不夹在两弦之间；**yehu（椰胡）**： **形制最接近的一件**——椰壳挖成琴身 · 蒙桐木薄板 · 两弦 · 底托，与伊拉克 joza 的椰壳琴身同属一条「就地取材」的路；**oud（乌德琴）**： **同一片音乐里的另一种弓弦**——同一个马卡姆世界，一个用拨片、一个用弓；**ney（奈伊笛）**： **伊斯兰世界里的同场者**——道场里的声音不止一把琴；**tanbur（弹布尔）**： **波斯与中亚的长颈拨弦邻居**—— **拉弦段的总账在 [[instrument:bowed-family|拉弦乐器弓法与韵味]]**，**马头琴（matouqin）那一支的「弓毛在两弦外面擦奏」，正是拉巴卜「各家做法不同」的一个具体坐标**
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 拉巴卜站在地上。不是夹在下巴，也不是抱在怀里，而是靠琴底一根铁刺支着，人蹲下来拉。
 
 琴身是半个椰壳，或一只小圆木箱，正面蒙羊皮或羊皮纸。琴颈细长，头上一个弦轴箱，一到三根弦直接绷在颈上——没有指板，音准全靠手指按在哪里。
@@ -114,7 +114,7 @@ source_level: B
 ```
 
 ```audiolab
-{"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D3","A3","D4","E4"],"label":"一个八度多点的窄琴，却唱得像人","label_en":"A narrow fiddle of barely an octave that sings like a voice","hint":"GM 音色表里没有拉巴卜，这里借最接近的擦弦采样（Fiddle）示范，真实的拉巴卜比它窄得多也干得多。三处最该听出来的：一、「音域只有八度多一点」，旋律不会像小提琴那样一路往上跑，它在自己的窄带里来回——这是它被小提琴淘汰的物理原因；二、「像人声的音色」，薄而近，像有人贴着你在说话（伊朗歌手哈桑·埃格扎尔就是一边唱一边拉它）；三、「共鸣箱是蒙皮不是木板」，声音更干更哑，弓毛多用马尾也添了一层毛糙。⚠️ 弓毛究竟夹在两弦之间还是落在两弦之外，各家做法不同，试听时不必当成一种固定配置。","hint_en":"There is no rebab in the GM table, so this borrows the nearest bowed-string sample, Fiddle, while the real instrument is far narrower and far drier. Three things to listen for. First, the compass is barely an octave, so the line never climbs the way a violin's does; it circles inside a narrow band, and that narrowness is the physical reason the violin displaced it. Second, the tone is voice-like, thin and close, as if someone were speaking right beside you, and the Iranian singer Hassaan Egzaar both sang and played it. Third, the soundboard is skin rather than a wooden top, so the sound is drier and more muted, and the horsehair bow adds a layer of roughness. The bow hair may sit between the strings or outside them, and practice differs, so do not read the demo as one fixed setup."}
+{"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D3","A3","D4","E4"],"label":"一个八度多点的窄琴，却唱得像人","label_en":"A narrow fiddle of barely an octave that sings like a voice","hint":"GM 音色表里没有拉巴卜，这里借最接近的擦弦采样（Fiddle）示范，真实的拉巴卜比它窄得多也干得多。三处最该听出来的：一、「音域只有八度多一点」，旋律不会像小提琴那样一路往上跑，它在自己的窄带里来回——这是它被小提琴淘汰的物理原因；二、「像人声的音色」，薄而近，像有人贴着你在说话（伊朗歌手哈桑·埃格扎尔就是一边唱一边拉它）；三、「共鸣箱是蒙皮不是木板」，声音更干更哑，弓毛多用马尾也添了一层毛糙。注意： 弓毛究竟夹在两弦之间还是落在两弦之外，各家做法不同，试听时不必当成一种固定配置。","hint_en":"There is no rebab in the GM table, so this borrows the nearest bowed-string sample, Fiddle, while the real instrument is far narrower and far drier. Three things to listen for. First, the compass is barely an octave, so the line never climbs the way a violin's does; it circles inside a narrow band, and that narrowness is the physical reason the violin displaced it. Second, the tone is voice-like, thin and close, as if someone were speaking right beside you, and the Iranian singer Hassaan Egzaar both sang and played it. Third, the soundboard is skin rather than a wooden top, so the sound is drier and more muted, and the horsehair bow adds a layer of roughness. The bow hair may sit between the strings or outside them, and practice differs, so do not read the demo as one fixed setup."}
 ```
 
 没有指板，手指在弦上直接找位置，能按出来的音本来就不多。与其把琴做大、把音域做宽，不如把音色做成人声的样子——可靠记载夸的正是这一点。窄不是缺陷，是分工。
@@ -143,14 +143,12 @@ source_level: B
 
 被替代以后，活下来的往往不是形制，是它占的那个位置。道场要的是一把弓弦琴，不是一把小提琴。
 
-### HS 分类
+## HS 分类
 
 HS 分类：弦鸣（Chordophone）· 擦弦 · 尖杆琴（321.312）· 有固定音高 · 音域略多于一个八度。
-
 :::
 
 ::: en
-
 The rebab stands on the floor. Not under the chin, not in the lap: an iron spike under the body holds it up, cello-fashion, and the player crouches to bow it.
 
 The body is half a coconut shell or a small wooden box, faced with sheepskin or parchment. The neck is long and thin, ending in a pegbox; one to three strings run down it with no fingerboard, so pitch is wherever the finger lands.
@@ -230,7 +228,7 @@ The bow is far more curved than a violin's, strung with horsehair. Whether the h
 ```
 
 ```audiolab
-{"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D3","A3","D4","E4"],"label":"一个八度多点的窄琴，却唱得像人","label_en":"A narrow fiddle of barely an octave that sings like a voice","hint":"GM 音色表里没有拉巴卜，这里借最接近的擦弦采样（Fiddle）示范，真实的拉巴卜比它窄得多也干得多。三处最该听出来的：一、「音域只有八度多一点」，旋律不会像小提琴那样一路往上跑，它在自己的窄带里来回——这是它被小提琴淘汰的物理原因；二、「像人声的音色」，薄而近，像有人贴着你在说话（伊朗歌手哈桑·埃格扎尔就是一边唱一边拉它）；三、「共鸣箱是蒙皮不是木板」，声音更干更哑，弓毛多用马尾也添了一层毛糙。⚠️ 弓毛究竟夹在两弦之间还是落在两弦之外，各家做法不同，试听时不必当成一种固定配置。","hint_en":"There is no rebab in the GM table, so this borrows the nearest bowed-string sample, Fiddle, while the real instrument is far narrower and far drier. Three things to listen for. First, the compass is barely an octave, so the line never climbs the way a violin's does; it circles inside a narrow band, and that narrowness is the physical reason the violin displaced it. Second, the tone is voice-like, thin and close, as if someone were speaking right beside you, and the Iranian singer Hassaan Egzaar both sang and played it. Third, the soundboard is skin rather than a wooden top, so the sound is drier and more muted, and the horsehair bow adds a layer of roughness. The bow hair may sit between the strings or outside them, and practice differs, so do not read the demo as one fixed setup."}
+{"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["D3","A3","D4","E4"],"label":"一个八度多点的窄琴，却唱得像人","label_en":"A narrow fiddle of barely an octave that sings like a voice","hint":"GM 音色表里没有拉巴卜，这里借最接近的擦弦采样（Fiddle）示范，真实的拉巴卜比它窄得多也干得多。三处最该听出来的：一、「音域只有八度多一点」，旋律不会像小提琴那样一路往上跑，它在自己的窄带里来回——这是它被小提琴淘汰的物理原因；二、「像人声的音色」，薄而近，像有人贴着你在说话（伊朗歌手哈桑·埃格扎尔就是一边唱一边拉它）；三、「共鸣箱是蒙皮不是木板」，声音更干更哑，弓毛多用马尾也添了一层毛糙。注意： 弓毛究竟夹在两弦之间还是落在两弦之外，各家做法不同，试听时不必当成一种固定配置。","hint_en":"There is no rebab in the GM table, so this borrows the nearest bowed-string sample, Fiddle, while the real instrument is far narrower and far drier. Three things to listen for. First, the compass is barely an octave, so the line never climbs the way a violin's does; it circles inside a narrow band, and that narrowness is the physical reason the violin displaced it. Second, the tone is voice-like, thin and close, as if someone were speaking right beside you, and the Iranian singer Hassaan Egzaar both sang and played it. Third, the soundboard is skin rather than a wooden top, so the sound is drier and more muted, and the horsehair bow adds a layer of roughness. The bow hair may sit between the strings or outside them, and practice differs, so do not read the demo as one fixed setup."}
 ```
 
 With no fingerboard the finger stops the string directly; there are only so many places to stop it. Instead of a bigger body and a wider compass, it made its timbre resemble a voice — the quality the sources praise. Narrow is a division of labour.
@@ -266,8 +264,7 @@ Then it lost at home. Across the Arab world it gave way to the violin and the ke
 
 When an instrument is displaced, what survives is rarely the shape. It is the position. The lodge wanted a bowed string, not a violin.
 
-### HS class
+## HS class
 
 HS class: Chordophone · bowed · spike fiddle (321.312) · definite pitch · a compass barely over an octave.
-
 :::

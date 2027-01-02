@@ -29,15 +29,15 @@ sources:
   - 「拉丁打击组属**膜鸣 + 体鸣的组合**；与爵士鼓组的差别在于**多人各持一件**而非一人四肢操作」依通行认知
   - 「**clave** 在拉丁音乐里兼指两件乐器（敲击棒）与一种两小节的节奏型 —— 后者是整个乐队的时间参照」依民族音乐学
   - 「clave 节奏型有 son 与 rumba 两种基本形态」依通行拉丁音乐理论
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 一人一件，各管一层
 
 康加鼓手站着，双手交替；旁边的邦戈鼓手用指尖加花；天巴鼓手握着鼓棒；再往后是牛铃和刮响器。五个人，五件乐器，五个层次，谁也不指挥谁。把它们锁在一起的不是手势，是一个两小节的节奏型。
@@ -142,6 +142,18 @@ clave 这个词在拉丁音乐里有两个意思。一个是乐器：两根硬�
 {"type":"instrument","drum":62,"synth":"perc","phrase":[62,63,64,62,62,63,64,62],"label":"康加鼓的基本手法：开音与闷音","label_en":"Conga basics — open and muted tones","hint":"注意同一支鼓上的音色变化 —— 手法比乐器本身更决定声音","hint_en":"Hear the colour changes on one drum — technique matters more than the instrument."}
 ```
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 拉丁打击组 |
+| 英文名 | Latin Percussion |
+| 站内分类 | I4 |
+| 一句话 | 多件打击乐器由多人各持一件，靠一个共同的节奏型组织起来 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -250,4 +262,16 @@ It and the [[instrument:drum-kit|drum kit]] answer one need in two ways: the kit
 {"type":"instrument","drum":62,"synth":"perc","phrase":[62,63,64,62,62,63,64,62],"label":"康加鼓的基本手法：开音与闷音","label_en":"Conga basics — open and muted tones","hint":"注意同一支鼓上的音色变化 —— 手法比乐器本身更决定声音","hint_en":"Hear the colour changes on one drum — technique matters more than the instrument."}
 ```
 
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 拉丁打击组 |
+| English name | Latin Percussion |
+| Site category | I4 |
+| In one line | Several instruments, one per player, organised by a shared rhythmic pattern |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

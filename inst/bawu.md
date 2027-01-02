@@ -31,17 +31,17 @@ sources:
   - 传统用途：「彝族喜欢用**两支同调的巴乌齐奏或对奏**」；红河南岸彝族「常在集体歌舞活动中，用巴乌与竹笛 · 小三弦 · 月琴和**木叶**等乐器一起合奏……特别是未婚青年小伙子，常用巴乌来演奏情歌，**和姑娘『说话』**」；「既是青年男女传递爱意的『媒人乐器』，也是民族歌舞 · 说唱艺术不可少的伴奏乐器」依通行乐器资料
   - 近现代改革：「20 世纪 50 年代以来，音乐工作者对巴乌进行了一系列改良，研制出了**加键巴乌**和**双管巴乌**。加键巴乌扩大了音域和音量，**能转四个调**；双管巴乌则由两支形制 · 音高完全相同的巴乌并排组成，音域更宽，音色清脆明亮，音量也更大」；改革后的巴乌「还能调微……能奏出各种滑音 · 打音 · 吐音 · 颤音 · 飞指 · 抹音等技巧音」，「不仅可以演奏传统的地方风格曲目，还可**移植外国乐曲**，如日本的《北国之春》等」依乐器资料与云南乐器资料
   - 簧片归类：按簧管三分法（单簧 / 双簧 / **自由簧**），巴乌与**笙**同列**自由簧**；「**巴乌的簧片虽为硬质铜簧，由于做得很薄和舌端渐窄，振动受空气柱影响，兼具软簧性质。笙的铜簧也很薄，须与空气柱耦合振动。这两种乐器均为世所鲜见的特例**」；「**自体簧**的簧舌是从座板或管体本身割出，如巴乌 · 中国笙」依乐器分类资料
-  - ⚠️ **术语口径**：部分资料将巴乌写作「**单簧**气鸣乐器」—— 此处「单簧」指**一管一枚簧片**；按乐器分类的簧管三分法，它与笙同列**自由簧**依分类资料
+  - 注意： **术语口径**：部分资料将巴乌写作「**单簧**气鸣乐器」—— 此处「单簧」指**一管一枚簧片**；按乐器分类的簧管三分法，它与笙同列**自由簧**依分类资料
   - 「巴乌属于八音中的**竹** —— 以竹管制成」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 一截竹子，二十六到二十八厘米，上端用竹节或木塞堵住，下端敞着口，靠上端近节的一侧嵌一枚三角形的铜簧。这就是巴乌的全部家当。
 
 ## 一支竹子，一片铜簧
@@ -87,7 +87,7 @@ source_level: B
   </g>
   <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">三角形铜簧片嵌在「上端近节处的一侧」——全闭孔时发出基音，但「演奏时一般不使用」。</text>
   <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">哈尼族多用青竹，彝族多用细毛竹；改革中还有紫油木的「木管巴乌」（铜插口）。</text>
-  <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：管长与孔位未按比例，背面第 8 孔未画出。</text>
+  <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：管长与孔位未按比例，背面第 8 孔未画出。</text>
 </svg>
 ```
 
@@ -141,7 +141,7 @@ source_level: B
   </g>
   <text x="20" y="336" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">三则故事都出现了同一种句子：「用音乐代替说话」—— 这正是巴乌在民间最核心的身份。</text>
   <text x="20" y="358" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">而第一则最狠：它把"名字怎么来的"也一起解释了 —— 撷首去尾，两个恋人拼成一个词。</text>
-  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 传说为民间口传，同一母题在各地有不同版本；此处按通行记录转述。</text>
+  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 传说为民间口传，同一母题在各地有不同版本；此处按通行记录转述。</text>
 </svg>
 ```
 
@@ -177,7 +177,6 @@ source_level: B
 
 如今它在电影配乐里也听得到，一耳朵就能认出来。那点「泣诉」的底色，来自一枚很薄的铜簧。
 
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 气鸣（Aerophone）· 自由簧 · 簧管耦合 · 有固定音高 |
@@ -191,7 +190,6 @@ source_level: B
 :::
 
 ::: en
-
 A length of bamboo, twenty-six to twenty-eight centimetres, stopped at the top by a node or a plug, open at the bottom, with a triangular bronze reed set into one side.
 
 ## One bamboo, one reed
@@ -236,7 +234,7 @@ Short, thin pipes are blown vertically, the lips covering the reed; long, thick 
   </g>
   <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Reed set near the top node; all holes closed: the fundamental, "not used in playing".</text>
   <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Hani use green bamboo; Yi use fine moso; purple-wood "wooden bawu" also exists.</text>
-  <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: lengths and hole positions not to scale; the rear eighth hole not drawn.</text>
+  <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: lengths and hole positions not to scale; the rear eighth hole not drawn.</text>
 </svg>
 ```
 
@@ -290,7 +288,7 @@ Another Hani story leaves a brother and sister after the making of the world; he
   </g>
   <text x="20" y="336" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">All three stories share one sentence: "music instead of speech" — the bawu's core identity in the villages.</text>
   <text x="20" y="358" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">And the first even explains the name — two lovers spliced into one word.</text>
-  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Oral legends vary by place; told here after the common records.</text>
+  <text x="20" y="380" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Oral legends vary by place; told here after the common records.</text>
 </svg>
 ```
 
@@ -333,7 +331,6 @@ After the 1950s it was re-fitted: a keyed bawu modulating into four keys, a doub
 ```
 
 You can hear it in film scores now; the weeping under the tone comes from a very thin piece of bronze.
-
 
 | Classification | Value |
 |---|---|

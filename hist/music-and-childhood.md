@@ -21,11 +21,12 @@ instances:
 sources:
   - Grove Music Online 的 Lullaby 与 Children's music 条目，用于核对摇篮曲与儿童音乐的功能
   - 汉弗莱·卡彭特，《Secret Gardens》（Allen and Unwin，1985），用于核对19世纪童年观念与儿童文学
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,28 +53,6 @@ source_level: B
 ## 接着读
 
 童年音乐常借 [[glossary:character-piece]] 的标题，[[period:romantic]] 把它变成回忆，[[instrument:piano]] 则让儿童坐在琴凳上。
-
-## 延伸核对
-
-《童年与音乐》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:character-piece]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（essen-000505、atepp-005817、giantmidi-002159）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-理解《童年与音乐》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
-
-先用一句话定位本页：摇篮曲、儿童钢琴曲与游戏歌，把童年既写成记忆也写成大人的想象。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-把《童年与音乐》放回[[period:romantic|浪漫主义]]：1820–1900：个性、钢琴与艺术歌曲把音乐推向表达。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
-
-容易混淆的地方在[[glossary:character-piece|特性小品]]：一页篇幅抓一种性格，钢琴小品最典型的形态。读《童年与音乐》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-要把《童年与音乐》里的器乐色彩听具体，可以对照[[instrument:piano|钢琴]]：键盘击弦的弦鸣乐器，能靠触键控制力度，全音域乐器之一。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
-
-条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“Grove Music Online 的 Lullaby 与 Children's music 条目，用于核对摇篮曲与儿童音乐的功能”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-回看《童年与音乐》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -100,26 +79,4 @@ Hear whether the melody keeps falling, whether the accompaniment rocks like a ha
 ## Read next
 
 Childhood music often borrows the titles of [[glossary:character-piece]]; [[period:romantic]] turned it into memory, and the [[instrument:piano]] placed the child on the bench.
-
-## Verification notes
-
-For Music and Childhood, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:character-piece]]; timbre references include [[instrument:piano]]. The 3 catalogue references (essen-000505, atepp-005817, giantmidi-002159) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-Music and Childhood can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: Lullabies, children's piano pieces and game songs frame childhood as both memory and adult fantasy. Every reference below serves that sentence rather than opening a different topic.
-
-Put Music and Childhood back into [[period:romantic|Romantic]]: 1820–1900: individuality, piano literature and the art song pushed music toward personal expression. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
-
-[[glossary:character-piece|Character Piece]] gives a listening cue: A short piece built around a single character — the piano miniature at its most typical. Use it as a ruler on Music and Childhood: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-At the level of instruments, start with [[instrument:piano|Piano]]: A keyboard-struck chordophone with touch-sensitive dynamics — one of the few full-range instruments. Placed inside the forces of Music and Childhood, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-Returning to Music and Childhood, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

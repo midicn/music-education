@@ -26,11 +26,12 @@ sources:
   - "https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/"
   - 爱奥尼亚调式 = 自然小调（大调音阶自第 6 级起的排列），属乐理通则
   - 中世纪理论将调式归为八种（含正格与变格），后简化为六种，为通行乐史记载
-updated: 2026-12-16
+updated: 2027-01-02
 reviewed_on: 2026-12-16
 next_review: 2027-06-14
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -110,7 +111,6 @@ source_level: B
 ## 相关条目与对照
 
 [[concept:minor-scale|自然小调]]；[[concept:dorian|多里亚调式]]；[[concept:phrygian|弗里吉亚调式]]。
-
 :::
 
 ::: en
@@ -189,5 +189,4 @@ and Phrygian: raise the sixth, or lower the second, and the colour changes.
 ## Related entries and comparisons
 
 [[concept:minor-scale|自然小调]]；[[concept:dorian|多里亚调式]]；[[concept:phrygian|弗里吉亚调式]]。
-
 :::

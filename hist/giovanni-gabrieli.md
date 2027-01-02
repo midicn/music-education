@@ -22,11 +22,12 @@ instances:
 sources:
   - 加布里埃利生平、圣马可管风琴职位与作品编号，参 The New Grove Dictionary of Music and Musicians 的 Gabrieli 条
   - 威尼斯复合唱传统与《神圣交响曲》1597 年印本，参通行威尼斯音乐研究；实例说明为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,13 +58,9 @@ source_level: B
 {"type":"instrument","gm":"Trombone","synth":"brass","phrase":["G3","G3","C4","D4","E4","D4","C4","G3"],"label":"坎佐纳的短句，在两组之间抛接","label_en":"A canzona phrase tossed between two groups","hint":"借 Trombone 近似当年的萨克布特。真实的坎佐纳里这句会由另一组乐器接住并移高，像隔着一座教堂说话。","hint_en":"A Trombone stands in for the sackbut. In the real canzona another group answers the phrase a step higher, as if across the nave."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《乔瓦尼·加布里埃利》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:madrigal]]展开；音色参照可对照[[instrument:trombone]]。条目附带的 3 条曲库参照（giantmidi-005072、giantmidi-005073、pdmx-000962）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:baroque]]、[[glossary:madrigal]]、[[instrument:trombone]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:baroque]]、[[glossary:madrigal]]、[[instrument:trombone]]
 :::
 
 ::: en
@@ -93,13 +90,4 @@ He made space a compositional parameter. The later Venetian school and the churc
 ```audiolab
 {"type": "instrument", "gm": "Trombone", "synth": "brass", "phrase": ["G3", "G3", "C4", "D4", "E4", "D4", "C4", "G3"], "label": "A canzona phrase tossed between two groups", "label_en": "A canzona phrase tossed between two groups", "hint": "借 Trombone 近似当年的萨克布特。真实的坎佐纳里这句会由另一组乐器接住并移高，像隔着一座教堂说话。", "hint_en": "A Trombone stands in for the sackbut. In the real canzona another group answers the phrase a step higher, as if across the nave."}
 ```
-
-## Verification notes
-
-For Giovanni Gabrieli, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:madrigal]]; timbre references include [[instrument:trombone]]. The 3 catalogue references (giantmidi-005072, giantmidi-005073, pdmx-000962) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:baroque]], [[glossary:madrigal]], [[instrument:trombone]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

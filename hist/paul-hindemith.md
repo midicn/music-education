@@ -23,11 +23,12 @@ instances:
 sources:
   - 兴德米特生平、柏林教职与美国流亡，参 The New Grove Dictionary of Music and Musicians 的 Hindemith 条目
   - 《作曲技法》的调性理论与《音的游戏》的结构，参通行兴德米特研究；实例说明由本站撰写
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,13 +58,9 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","F4","Bb4","Eb5","D5","G4","C4","F4"],"label":"兴德米特：四度叠起来的和弦","label_en":"Hindemith: chords stacked in fourths","hint":"借钢琴近似他的和声，听四度堆叠的和弦仍然指回一个中心音。真正的奏鸣曲会在这个框架上加一条独立对位线。","hint_en":"A piano stands in for his harmony: hear fourths stacked into chords that still point to a centre. The real sonatas add an independent contrapuntal line on top of that frame."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《兴德米特》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:counterpoint]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（atepp-005565、atepp-005569、giantmidi-008768、giantmidi-008766）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:modern]]、[[instrument:piano]]、[[glossary:counterpoint]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:modern]]、[[instrument:piano]]、[[glossary:counterpoint]]
 :::
 
 ::: en
@@ -92,13 +89,4 @@ He turned "a composer must play and must write for amateurs" into a professional
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","F4","Bb4","Eb5","D5","G4","C4","F4"],"label":"Hindemith: chords stacked in fourths","label_en":"Hindemith: chords stacked in fourths","hint":"A piano stands in for his harmony: hear fourths stacked into chords that still point to a centre. The real sonatas add an independent contrapuntal line on top of that frame.","hint_en":"A piano stands in for his harmony: hear fourths stacked into chords that still point to a centre. The real sonatas add an independent contrapuntal line on top of that frame."}
 ```
-
-## Verification notes
-
-For Paul Hindemith, its time coordinate is [[period:modern]]; further reading centres on [[glossary:counterpoint]]; timbre references include [[instrument:piano]]. The 4 catalogue references (atepp-005565, atepp-005569, giantmidi-008768, giantmidi-008766) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:modern]], [[instrument:piano]], [[glossary:counterpoint]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

@@ -22,11 +22,12 @@ instances:
 sources:
   - David H. Rosenthal, Hard Bop（Oxford University Press, 1992），用于核对纽约场景与唱片
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Hard bop，用于交叉核对风格与人物
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,13 +52,9 @@ source_level: B
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["C4","Eb4","F4","G4","Bb4","G4","F4","Eb4","C4"],"label":"布鲁斯味的硬波普主题","label_en":"A hard-bop head with a blues accent","hint":"听短句落在蓝调音上，句尾不绕远，像说话一样收住","hint_en":"Hear the phrase land on blue notes and close plainly, like speech rather than a run"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《硬波普》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:seventh-chord]]展开；音色参照可对照[[instrument:trumpet]]、[[instrument:tenor-saxophone]]。条目附带的 3 条曲库参照（groove-000058、groove-000419、pdmx-001889）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:modern]]、[[instrument:trumpet]]、[[instrument:tenor-saxophone]]、[[glossary:seventh-chord]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:modern]]、[[instrument:trumpet]]、[[instrument:tenor-saxophone]]、[[glossary:seventh-chord]]
 :::
 
 ::: en
@@ -81,13 +78,4 @@ Hard bop is not louder bebop. Gospel accents, blues forms and simpler themes are
 ```audiolab
 {"type": "instrument", "gm": "Trumpet", "synth": "brass", "phrase": ["C4", "Eb4", "F4", "G4", "Bb4", "G4", "F4", "Eb4", "C4"], "label": "A hard-bop head with a blues accent", "label_en": "A hard-bop head with a blues accent", "hint": "听短句落在蓝调音上，句尾不绕远，像说话一样收住", "hint_en": "Hear the phrase land on blue notes and close plainly, like speech rather than a run"}
 ```
-
-## Verification notes
-
-For Hard Bop, its time coordinate is [[period:modern]]; further reading centres on [[glossary:seventh-chord]]; timbre references include [[instrument:trumpet]], [[instrument:tenor-saxophone]]. The 3 catalogue references (groove-000058, groove-000419, pdmx-001889) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:modern]], [[instrument:trumpet]], [[instrument:tenor-saxophone]], [[glossary:seventh-chord]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

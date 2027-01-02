@@ -24,11 +24,12 @@ instances:
 sources:
   - 库劳生平、哥本哈根宫廷职位与作品目录，参 The New Grove Dictionary of Music and Musicians, "Kuhlau, Friedrich"
   - 古典小奏鸣曲与十九世纪钢琴教学，参通行库劳研究；实例说明为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -58,13 +59,9 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","B4","G4","A4","F4","G4","C4"],"label":"库劳：小奏鸣曲的清楚骨架","label_en":"Kuhlau: the clear frame of a sonatina","hint":"借钢琴近似：听主题、答句和终止各就各位。真正的小奏鸣曲还有第二、第三乐章，速度与性格都要换。","hint_en":"A piano stands in: hear theme, answer and cadence each in place. The real sonatinas add a second and third movement with new speed and character."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《库劳》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:sonata]]展开；音色参照可对照[[instrument:piano]]。条目附带的 5 条曲库参照（giantmidi-004467、giantmidi-004468、giantmidi-004463、giantmidi-004455、giantmidi-004457）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:classical]]、[[instrument:piano]]、[[glossary:sonata]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:classical]]、[[instrument:piano]]、[[glossary:sonata]]
 :::
 
 ::: en
@@ -93,13 +90,4 @@ Kuhlau's sonatinas have taught generation after generation of beginners, while h
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "E4", "G4", "C5", "B4", "G4", "A4", "F4", "G4", "C4"], "label": "Kuhlau: the clear frame of a sonatina", "label_en": "Kuhlau: the clear frame of a sonatina", "hint": "借钢琴近似：听主题、答句和终止各就各位。真正的小奏鸣曲还有第二、第三乐章，速度与性格都要换。", "hint_en": "A piano stands in: hear theme, answer and cadence each in place. The real sonatinas add a second and third movement with new speed and character."}
 ```
-
-## Verification notes
-
-For Friedrich Kuhlau, its time coordinate is [[period:classical]]; further reading centres on [[glossary:sonata]]; timbre references include [[instrument:piano]]. The 5 catalogue references (giantmidi-004467, giantmidi-004468, giantmidi-004463, giantmidi-004455, giantmidi-004457) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:classical]], [[instrument:piano]], [[glossary:sonata]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

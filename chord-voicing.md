@@ -24,11 +24,12 @@ instances:
 sources:
   - 排列 = 和弦各音在音区上的分布方式（密集排列 / 开放排列），属和声学通则
   - 低声部排列受制于泛音列的浑浊区（低音区密集排列易糊），为配器与和声写作通行表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

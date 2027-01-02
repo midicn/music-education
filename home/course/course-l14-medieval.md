@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 这一课进入音乐史。从**古希腊**的数学音乐观到**中世纪**的格里高利圣咏——西方音乐的源头在这两千年里定型。听最早的音乐，你会听到"音乐作为数学"和"音乐作为信仰"的两种起点。
 
 ## 这节课你将学到
@@ -77,16 +77,14 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [想听懂古典音乐，从哪开始](../../start/goal-classical/)
 - [想了解音乐史，从哪开始](../../start/goal-history/)
 - [想研究音乐，从哪入手](../../start/goal-research/)
-
-
+:::
 
 ::: en
-
 This lesson enters music history. From **ancient Greece**'s mathematical view of music to the **Middle Ages**' Gregorian chant — the source of Western music took shape in these two millennia. Hearing the earliest music, you hear two starting points: "music as mathematics" and "music as faith".
 
 ## What you will learn in this lesson
@@ -145,5 +143,4 @@ The concepts in “Lesson 14 · Ancient Greece to the Middle Ages” recur in th
 - [Want to Understand Classical Music?](../../start/goal-classical/)
 - [Want to Explore Music History?](../../start/goal-history/)
 - [Want to Study Music Seriously?](../../start/goal-research/)
-
-
+:::

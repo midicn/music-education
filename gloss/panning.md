@@ -18,11 +18,12 @@ sources:
   - "https://www.cs.cmu.edu/~music/icm-online/readings/panlaws/"
   - "https://www.steinberg.help/r/wavelab-elements/13.0/en/wavelab/topics/audio_montage/clips_envelopes_pan_laws_c.html?contentId=BjKrY6tfXuwoYNxO4ApsYw"
   - 声像定位与单声道兼容，参 Bobby Owsinski, The Mixing Engineer's Handbook 与 Huber & Runstein, Modern Recording Techniques
-updated: 2026-11-02
+updated: 2027-01-02
 reviewed_on: 2026-11-02
 next_review: 2027-05-01
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -27,11 +27,12 @@ sources:
  - **被改编时也没被换掉**：「新中国成立后，**彭修文**等作曲家将广东音乐改编为大型民族管弦乐时，**依旧保留高胡声部，没有替换为二胡**，比如 20 世纪 50 年代改编创作的民族管弦版《步步高》《彩云追月》」依央视资料
  - **《步步高》与《平湖秋月》的写法**：《步步高》「全曲以**密集三连音**构建递进式旋律框架，犹如**阶梯层层攀升**」，「**木鱼**以均匀短促的敲击勾勒出**点状节奏**，与弦乐绵延不绝的线性旋律形成精妙的『**点线对话**』」；《平湖秋月》「开篇，吕文成以**独特的滑音技法**在琴弦上游走，宛如月光倾泻湖面时泛起的粼粼波光」，「他大胆**引入钢琴作为伴奏乐器**」依中山日报资料
  - 「高胡属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -74,7 +75,7 @@ source_level: B
  </g>
  <text x="20" y="304" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">琴筒比二胡小；传统粤式高胡是「龙头圆琴筒无底座」，演奏时把琴筒夹在双腿（或双膝）之间。</text>
  <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">夹住它不是为了固定 —— 而是为了「控制音色 · 音量，并能减少狼音」：腿的松紧就是它的音量钮。</text>
- <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：琴筒比例与持琴姿势按文字描述简化绘制。</text>
+ <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：琴筒比例与持琴姿势按文字描述简化绘制。</text>
 </svg>
 ```
 
@@ -85,7 +86,7 @@ source_level: B
 别的胡琴用左手上的功夫调音色，高胡还多一条腿。姿势在这里不是习惯，是功能。
 
 ```range
-{"range":"G4–D5","common":"G4–G6","caption":"高胡的定弦与音域（定弦 G4—D5 · 比二胡高四度）","caption_en":"Gaohu tuning and range (G4–D5, a fourth above the erhu)","note":"高胡属拉弦弦鸣乐器（弓擦 · 两弦，弓毛在两弦之间）。内弦定弦 G4 · 外弦 D5 —— 比二胡（D4 · A4）高四度；常用音区约 G4—G6。⚠️ 各家记法对音域上限略有出入，本图按定弦与常用音区示意。记谱即实音。"}
+{"range":"G4–D5","common":"G4–G6","caption":"高胡的定弦与音域（定弦 G4—D5 · 比二胡高四度）","caption_en":"Gaohu tuning and range (G4–D5, a fourth above the erhu)","note":"高胡属拉弦弦鸣乐器（弓擦 · 两弦，弓毛在两弦之间）。内弦定弦 G4 · 外弦 D5 —— 比二胡（D4 · A4）高四度；常用音区约 G4—G6。注意： 各家记法对音域上限略有出入，本图按定弦与常用音区示意。记谱即实音。"}
 ```
 
 ## 音色是照着一种方言长的
@@ -98,8 +99,6 @@ source_level: B
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["G4","A4","B4","D5","B4","A4","G4"],"label":"清亮而明丽：G4–D5 定弦上的几句（借提琴音色近似）","label_en":"Bright and clear — a phrase on the G4–D5 tuning (fiddle standing in)","hint":"高胡是钢弦 + 小圆筒，音色清亮明丽，通用音色表里没有它 —— 这里借同属「西洋弓弦」思路的「Fiddle」近似（两者确实同源：它的钢弦就来自小提琴）；真实的夹筒与狼音抑制，这条音色里听不出来","hint_en":"Steel strings and a small round box give the gaohu its bright, clear tone; General MIDI has no gaohu, so the fiddle stands in — apt, since the gaohu's steel strings came from the violin."}
 ```
 
-
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 弦鸣（Chordophone）· 拉弦（弓擦）· 有固定音高 |
@@ -110,6 +109,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:pitch]]、[[concept:timbre]]、[[instrument:erhu]]、[[instrument:banhu]]、[[instrument:yangqin]]、[[instrument:muyu]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 高胡 |
+| 英文名 | Gaohu |
+| 站内分类 | I9 |
+| 一句话 | 它把整支乐队从"硬"弹成了"软" |
 :::
 
 ::: en
@@ -152,7 +160,7 @@ The strings became violin steel, brighter and more penetrating. The box left the
  </g>
  <text x="20" y="304" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The box is smaller than the erhu's; the traditional Cantonese form has a dragon-head round box with no base.</text>
  <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Gripping is not for steadiness — it controls tone and volume and reduces the wolf tone.</text>
- <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: proportions and posture simplified from the text.</text>
+ <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: proportions and posture simplified from the text.</text>
 </svg>
 ```
 
@@ -163,7 +171,7 @@ Seated, the player grips the skin and sound window with the thighs, which contro
 Other huqins shape tone with the left hand. This one also has a leg. The posture is not a habit; it is a function.
 
 ```range
-{"range":"G4–D5","common":"G4–G6","caption":"高胡的定弦与音域（定弦 G4—D5 · 比二胡高四度）","caption_en":"Gaohu tuning and range (G4–D5, a fourth above the erhu)","note":"高胡属拉弦弦鸣乐器（弓擦 · 两弦，弓毛在两弦之间）。内弦定弦 G4 · 外弦 D5 —— 比二胡（D4 · A4）高四度；常用音区约 G4—G6。⚠️ 各家记法对音域上限略有出入，本图按定弦与常用音区示意。记谱即实音。"}
+{"range":"G4–D5","common":"G4–G6","caption":"高胡的定弦与音域（定弦 G4—D5 · 比二胡高四度）","caption_en":"Gaohu tuning and range (G4–D5, a fourth above the erhu)","note":"高胡属拉弦弦鸣乐器（弓擦 · 两弦，弓毛在两弦之间）。内弦定弦 G4 · 外弦 D5 —— 比二胡（D4 · A4）高四度；常用音区约 G4—G6。注意： 各家记法对音域上限略有出入，本图按定弦与常用音区示意。记谱即实音。"}
 ```
 
 ## A timbre grown from a dialect
@@ -176,8 +184,6 @@ The repertoire follows. Lü's Step by Step stacks dense triplets while the woodb
 {"type":"instrument","gm":"Fiddle","synth":"bowed","phrase":["G4","A4","B4","D5","B4","A4","G4"],"label":"清亮而明丽：G4–D5 定弦上的几句（借提琴音色近似）","label_en":"Bright and clear — a phrase on the G4–D5 tuning (fiddle standing in)","hint":"高胡是钢弦 + 小圆筒，音色清亮明丽，通用音色表里没有它 —— 这里借同属「西洋弓弦」思路的「Fiddle」近似（两者确实同源：它的钢弦就来自小提琴）；真实的夹筒与狼音抑制，这条音色里听不出来","hint_en":"Steel strings and a small round box give the gaohu its bright, clear tone; General MIDI has no gaohu, so the fiddle stands in — apt, since the gaohu's steel strings came from the violin."}
 ```
 
-
-
 | Classification | Value |
 |---|---|
 | HS class | chordophone · bowed · definite pitch |
@@ -188,4 +194,13 @@ The repertoire follows. Lü's Step by Step stacks dense triplets while the woodb
 ## Related entries
 
 See also: [[concept:pitch]], [[concept:timbre]], [[instrument:erhu]], [[instrument:banhu]], [[instrument:yangqin]], [[instrument:muyu]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 高胡 |
+| English name | Gaohu |
+| Site category | I9 |
+| In one line | It turned a whole ensemble from hard to soft |
 :::

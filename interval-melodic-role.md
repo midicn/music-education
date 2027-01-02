@@ -24,11 +24,12 @@ instances:
 sources:
   - 级进与跳进的划分、跳进后反向级进填充的写作惯例，属旋律写作通行表述
   - 各实例的旋律走向依通行乐谱（均为公有领域作品的结构性描述）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

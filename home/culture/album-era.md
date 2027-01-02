@@ -21,11 +21,12 @@ instances:
 sources:
   - 1948 年 LP 问世与 2000 年代下载/流媒体兴起为产业史通行分期
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

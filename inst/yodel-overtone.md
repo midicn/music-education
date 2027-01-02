@@ -27,15 +27,15 @@ sources:
  - 泛音唱法（呼麦/overtone singing）—— 一个喉咙同时发出两个音：基频（drone）+ 被放大的泛音；机制上「嘴形作为可变滤波器，从声带产生的丰富泛音里选择一个放大」（对照 vocal-production 条的声道=滤波器——呼麦是把滤波器的旋钮拧到极致）；与约德尔构成对偶——**约德尔在时间上分（真假声快速切换，一段旋律里两个声部轮流值班）· 呼麦在空间上分（基音与泛音同时响，一个瞬间里两个声部叠在一起）**；分布：图瓦/蒙古（khoomei）· 以及其他传统
  - 世界分布与古老起源 —— 除阿尔卑斯外见于所罗门群岛 · 夏威夷 · 马达加斯加 · 美国 · 罗马尼亚 · 保加利亚 · 非洲；「ethnomusicologists believe that the origins of yodeling can be traced back tens of thousands of years to ancient African nomadic hunter-gatherer societies」—— 呼应 voice 条「先有歌唱后有语言」：真假声切换可能是人类最古老的声乐技术之一；「Recent scientific research concerning yodeling and non-Western cultures suggests that music and speech may have evolved from a common prosodic precursor」
  - 中国平行线 —— 叫牛歌（外海 · 罗坑天湖：与 Ranz des Vaches 同构的 recall 旋律）· 山歌喊唱 · 蒙古呼麦；周杰伦《魔术先生》开头用约德尔唱法；《音乐之声》「The Lonely Goatherd」的风格源自约德尔（Julie Andrews）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 牧人站在山这一侧喊一声，立刻换成假声再喊一声。两个音差着一个八度，中间没有过渡。对面的牛听见了，人也能听见。
 
 | 项 | 内容 |
@@ -122,10 +122,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:voice]]、[[instrument:voice-types]]、[[instrument:vocal-production]]、[[instrument:a-cappella]]、[[concept:timbre]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 约德尔与泛音唱法 |
+| 英文名 | Yodeling and overtone singing |
+| 站内分类 | I13 |
+| 一句话 | 把换声点的断裂变成卖点 —— 一个喉咙里住着两个声部 |
 :::
 
 ::: en
-
 A herder calls across the valley, then flips straight into falsetto and calls again. The two notes sit an octave apart with nothing in between. The cattle hear it; so does anyone else.
 
 | Item | Value |
@@ -211,4 +219,13 @@ To try it, skip melody: slide from chest voice to falsetto and back twenty times
 ## Related entries
 
 See also: [[instrument:voice]], [[instrument:voice-types]], [[instrument:vocal-production]], [[instrument:a-cappella]], [[concept:timbre]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 约德尔与泛音唱法 |
+| English name | Yodeling and overtone singing |
+| Site category | I13 |
+| In one line | Turning the register break into the product — two voices living in one throat |
 :::

@@ -22,15 +22,15 @@ instances:
 sources:
   - https://www.oxfordmusiconline.com/grovemusic · 杖鼓的沙漏形胴、两面异皮、绳与皮套调音、左手掌与右鼓槌的奏法，参 Wikipedia "Janggu" 与 Grove "Changgo"；《乐学轨范》所记两面用生马皮与后世左厚右薄的差异并录
   - https://www.oxfordmusiconline.com/grovemusic · 农乐、盘索里、宫廷正乐与散调中的长短用法，参 Grove "Changgo" 与国立国乐院教材；曲库无杖鼓录音，实例取 C1 韩国旋律作参照
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 杖鼓是朝鲜半岛的沙漏形双面鼓：腰细、两头大，左边用手掌，右边用竹槌。名字已经把奏法写了一半——「杖」就是鼓槌。一只鼓装两套声音，长短（**jangdan**）把两套声音组织成循环。
 
 ## 主线：一只鼓，两套声音
@@ -107,7 +107,6 @@ source_level: B
 :::
 
 ::: en
-
 The janggu is Korea's hourglass-shaped double-headed drum: a narrow waist, two wide ends, a palm on the left and a bamboo stick on the right. The name already gives away half the technique — **jang** is the stick. One drum holds two sets of sounds, and the **jangdan** cycle organises them into a loop.
 
 ## The main line: one drum, two voices

@@ -19,11 +19,12 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,27 +52,9 @@ source_level: B
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G4","A4","B4","D5","E5","D5","B4","A4","G4"],"label":"高胡的明亮与滑音（小提琴近似）","label_en":"Gaohu brightness and slides, violin approximation","hint":"高胡定弦比二胡高四度，夹在腿间控制音量；听粤乐里大二度、小三度的滑音与加花","hint_en":"Tuned a fourth above the erhu and held between the knees, the gaohu shapes volume with the legs. Hear the major-second and minor-third slides"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《高胡传统》音色参照可对照[[instrument:gaohu]]。条目附带的 3 条曲库参照（essen-000059、essen-000666、chinafolk-000724）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[instrument:gaohu]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
-
-## 听辨对照与版本说明
-
-理解《高胡传统》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
-
-先用一句话定位本页：高胡由吕文成在上海改定弦而成，成了粤乐与粤剧的头架。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-乐器层面先看[[instrument:gaohu|高胡]]：它把整支乐队从"硬"弹成了"软"。放回《高胡传统》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-读《高胡传统》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[instrument:gaohu]]
 :::
 
 ::: en
@@ -98,27 +81,4 @@ The gaohu is often assumed to be ancient and Cantonese. It is a 1920s Shanghai i
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G4","A4","B4","D5","E5","D5","B4","A4","G4"],"label":"Gaohu brightness and slides, violin approximation","label_en":"Gaohu brightness and slides, violin approximation","hint":"Tuned a fourth above the erhu and held between the knees, the gaohu shapes volume with the legs. Hear the major-second and minor-third slides","hint_en":"Tuned a fourth above the erhu and held between the knees, the gaohu shapes volume with the legs. Hear the major-second and minor-third slides"}
 ```
-
-## Verification notes
-
-For The Gaohu Tradition, timbre references include [[instrument:gaohu]]. The 3 catalogue references (essen-000059, essen-000666, chinafolk-000724) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[instrument:gaohu]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
-
-## Listening cross-references and version notes
-
-The Gaohu Tradition can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: Retuned by Lü Wencheng in 1920s Shanghai, the gaohu became the lead fiddle of Cantonese music and opera. Every reference below serves that sentence rather than opening a different topic.
-
-[[instrument:gaohu|Gaohu]] supplies a checkable point of timbre: It turned a whole ensemble from hard to soft. Take that description into The Gaohu Tradition and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-When reading The Gaohu Tradition, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

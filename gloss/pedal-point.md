@@ -17,11 +17,12 @@ links:
   - "[[concept:counterpoint]]"
 sources:
   - 持续音的定义、类型与和声功能，参 The New Grove Dictionary of Music and Musicians, "Pedal point"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -35,6 +36,7 @@ source_level: C
 
 进一步对照：[[concept:pedal-point]]、[[glossary:texture]]、[[concept:counterpoint]]。
 :::
+
 ::: en
 **A pedal point** is a note held or repeated for a long stretch, usually in the bass, like a foot holding one organ pedal down. It does not move with the harmony above, so it forms consonances or clashes with the chords that pass over it: over a dominant pedal the upper parts may wander through remote harmonies and still resolve through the dominant into the tonic; over a tonic pedal they may stray briefly and return home. **A pedal point is the art of staying put while everything else moves**: the bass stands still and the harmony travels above it.
 

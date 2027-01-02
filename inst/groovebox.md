@@ -32,11 +32,12 @@ sources:
  - **MPC 是隔壁（不是 groovebox，却服务同一市场）** —— 「**Akai MPC 系列本身不能归入 groovebox 类，但服务相似市场——装备大量采样功能，特别流行于 hip-hop**」； **对照 samplers 条的 SP-1200（hip-hop 的 12-bit 砂砾）**：**MPC60（1988）· MPC4000/5000 旗舰——**「**采样+音序+打击垫」的 hip-hop 母语机**（**与 groovebox 的边界：垫与旋钮的优先级不同**）
  - https://www.yamaha.com/en/musical_instrument_guide/ · **谱系（词前与词后）** —— 「**EMS Synthi AKS（1972 · 触控板键盘+数字音序——最早的一台）· Firstman SQ-01（1980）· MC-202（1983）· Linn 9000（1984）· Studio 440（1986）· SP-12（1986）· MPC60（1988）· MC-303（1996）**」；「**Korg Electribe 家族 · Yamaha RM1x/RS7000 · Roland MC-505/808/909 · Elektron Machinedrum/Monomachine**」；「**今天 groovebox 常是成熟的制作中心**」依专题类资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Groovebox 属**电鸣**（Electrophone · 音源+音序+控制面一体机 · 现场向）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -96,7 +97,7 @@ source_level: B
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="344" fill="#E8C547"> 谱系：Synthi AKS（1972）→ Linn 9000 / SP-12 / MPC60 → MC-303 → Electribe / Machinedrum</text>
- <text x="20" y="364" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="364" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -121,8 +122,6 @@ MC-303 刚出来时，圈内有人嘲笑这类乐器，也嘲笑这个圈子的�
 {"type":"instrument","gm":"Synth Bass 1","synth":"bowed","phrase":["C2","C2","G2","C2","F2","C2","G2","C2"],"label":"loop 中的低音：pattern 在转，手在改（借合成贝斯近似）","label_en":"Bass in the loop — the pattern turns, the hand edits (a synth bass stands in)","hint":"Groovebox 的核心是「pattern 在转的同时手在改」——这条八步低音循环取其 loop 的骨架。真实 groovebox 的三样特征这里听不出来：一是 mute 音轨与换 pattern 的现场编排（结构即乐器）；二是「不中断」原则——歌堂弹指歌，弹指之间改一切而歌不停；三是它作为「一台机器撑满一整场 set」的角色。","hint_en":"The groovebox's core is 「the pattern turns while the hand edits」 — this eight-step bass loop takes the loop's skeleton. Three things are absent: the live arrangement of muting tracks and switching patterns（the structure is the instrument）, the principle of no interruption — change everything in a flick while the song runs — and its role as one machine filling an entire set."}
 ```
 
-
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 电鸣（Electrophone · 音源+音序+控制面一体机 · 现场向）· loop 为本 · pattern-based |
@@ -133,6 +132,15 @@ MC-303 刚出来时，圈内有人嘲笑这类乐器，也嘲笑这个圈子的�
 ## 相关条目
 
 进一步对照：[[instrument:music-workstation]]、[[instrument:sequencer]]、[[instrument:tb-303]]、[[instrument:hammond-organ]]、[[concept:articulation]]、[[concept:pitch]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | Groovebox |
+| 英文名 | The groovebox |
+| 站内分类 | I11 |
+| 一句话 | 不中断演奏的箱子 —— 音源、音序、控制面，为一首歌的现场而生 |
 :::
 
 ::: en
@@ -192,7 +200,7 @@ It is a sibling of the workstation. Workstations usually carry a full keyboard a
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="344" fill="#E8C547"> 谱系：Synthi AKS（1972）→ Linn 9000 / SP-12 / MPC60 → MC-303 → Electribe / Machinedrum</text>
- <text x="20" y="364" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="364" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -217,8 +225,6 @@ Next door sits Akai's MPC: not a groovebox by classification, but serving a simi
 {"type":"instrument","gm":"Synth Bass 1","synth":"bowed","phrase":["C2","C2","G2","C2","F2","C2","G2","C2"],"label":"loop 中的低音：pattern 在转，手在改（借合成贝斯近似）","label_en":"Bass in the loop — the pattern turns, the hand edits (a synth bass stands in)","hint":"Groovebox 的核心是「pattern 在转的同时手在改」——这条八步低音循环取其 loop 的骨架。真实 groovebox 的三样特征这里听不出来：一是 mute 音轨与换 pattern 的现场编排（结构即乐器）；二是「不中断」原则——歌堂弹指歌，弹指之间改一切而歌不停；三是它作为「一台机器撑满一整场 set」的角色。","hint_en":"The groovebox's core is 「the pattern turns while the hand edits」 — this eight-step bass loop takes the loop's skeleton. Three things are absent: the live arrangement of muting tracks and switching patterns（the structure is the instrument）, the principle of no interruption — change everything in a flick while the song runs — and its role as one machine filling an entire set."}
 ```
 
-
-
 | Class | Assignment |
 |---|---|
 | HS class | Electrophone（sound source + sequencer + control surface, integrated · live-oriented）· loop-based · pattern-based |
@@ -229,4 +235,13 @@ Next door sits Akai's MPC: not a groovebox by classification, but serving a simi
 ## Related entries
 
 See also: [[instrument:music-workstation]], [[instrument:sequencer]], [[instrument:tb-303]], [[instrument:hammond-organ]], [[concept:articulation]], [[concept:pitch]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | Groovebox |
+| English name | The groovebox |
+| Site category | I11 |
+| In one line | A box built for the uninterrupted set — sound source, sequencer, control surface, made for the live take |
 :::

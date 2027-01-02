@@ -24,11 +24,12 @@ instances:
 sources:
   - 舞台条件（声学、乐器、注意力状态）与练习室存在差异，须通过实际演出适应，为通行演奏教学表述
   - 舞台经验提升的是与紧张共处与处理意外的能力，而非降低紧张强度，为通行表演心理学结论
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

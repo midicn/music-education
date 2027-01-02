@@ -30,12 +30,13 @@ sources:
   - 「上低音萨克斯为降 E 调移调乐器，记谱比实音高大十三度（一个八度 + 大六度）」依通行配器资料
   - 「音域记谱 B♭3–F♯6（实音 D♭2–A♭4）」依通行配器资料
   - 「是萨克斯族里音最低的常规成员（低音萨克斯 Bass Saxophone 罕见）」依通行配器惯例
-  - ⚠️ 库内没有标题可确认为上低音萨克斯的曲目 —— 本条给出的是**同族其他支**的曲目作音区对照，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内没有标题可确认为上低音萨克斯的曲目 —— 本条给出的是**同族其他支**的曲目作音区对照，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,7 +53,7 @@ source_level: B
 | **所属族** | 西洋 · 木管（萨克斯族 · 上低音支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，上低音萨克斯不在其中 |
 
-> ⚠️ 一个概念上的要点：到这里可以把萨克斯族的调性规律一次讲清 ——
+> 注意： 一个概念上的要点：到这里可以把萨克斯族的调性规律一次讲清 ——
 > B♭ 调（高音、次中音）与 E♭ 调（中音、上低音）交替，形成
 > "高音 B♭ → 中音 E♭ → 次中音 B♭ → 上低音 E♭" 的阶梯。
 > 而它们的谱面全都是 B♭3–F♯6，一模一样。
@@ -148,7 +149,7 @@ source_level: B
 ## 音域
 
 ```range
-{"range":"D♭2–A♭4","written":"B♭3–F♯6","caption":"上低音萨克斯的记谱音域与实音音域","caption_en":"The baritone saxophone: notated range above, sounding range below","note":"⚠️ 上低音萨克斯是降 E 调移调乐器 —— 记谱比实音高大十三度（一个八度 + 大六度）。谱面写 B♭3–F♯6，实际出声 D♭2–A♭4。低音可加键下探至 A2。"}
+{"range":"D♭2–A♭4","written":"B♭3–F♯6","caption":"上低音萨克斯的记谱音域与实音音域","caption_en":"The baritone saxophone: notated range above, sounding range below","note":"注意： 上低音萨克斯是降 E 调移调乐器 —— 记谱比实音高大十三度（一个八度 + 大六度）。谱面写 B♭3–F♯6，实际出声 D♭2–A♭4。低音可加键下探至 A2。"}
 ```
 
 - 实音 D♭2–A♭4，与[[instrument:bass-clarinet|低音单簧管]]的音区大体相当
@@ -237,7 +238,6 @@ source_level: B
 木管这条线还剩最后一组：哨嘴驱动的三件 ——
 [[instrument:recorder|竖笛]] · [[instrument:ocarina|陶笛]] · [[instrument:pan-flute|排箫]]。
 它们都不用簧片，也都没有键系（或极少），是木管里最古老的一片。
-
 :::
 
 ::: en
@@ -255,7 +255,7 @@ riff.
 | **Family** | Western · Woodwinds (saxophone family, baritone branch) |
 | **Bayin** | Not applicable — a Chinese system; the baritone saxophone is outside it |
 
-> ⚠️ One conceptual point: here the family's key pattern can be stated once for all —
+> 注意： One conceptual point: here the family's key pattern can be stated once for all —
 > B♭ (soprano, tenor) alternates with E♭ (alto, baritone), giving the ladder
 > "soprano B♭ → alto E♭ → tenor B♭ → baritone E♭".
 > Yet every page is B♭3–F♯6, identical. So each step down changes the sound, not the page: a major
@@ -353,7 +353,7 @@ This diagram completes the family's mechanism:
 ## Range
 
 ```range
-{"range":"D♭2–A♭4","written":"B♭3–F♯6","caption":"上低音萨克斯的记谱音域与实音音域","caption_en":"The baritone saxophone: notated range above, sounding range below","note":"⚠️ 上低音萨克斯是降 E 调移调乐器 —— 记谱比实音高大十三度（一个八度 + 大六度）。谱面写 B♭3–F♯6，实际出声 D♭2–A♭4。低音可加键下探至 A2。"}
+{"range":"D♭2–A♭4","written":"B♭3–F♯6","caption":"上低音萨克斯的记谱音域与实音音域","caption_en":"The baritone saxophone: notated range above, sounding range below","note":"注意： 上低音萨克斯是降 E 调移调乐器 —— 记谱比实音高大十三度（一个八度 + 大六度）。谱面写 B♭3–F♯6，实际出声 D♭2–A♭4。低音可加键下探至 A2。"}
 ```
 
 - Sounding D♭2–A♭4, roughly the [[instrument:bass-clarinet|bass clarinet]]'s territory (but a

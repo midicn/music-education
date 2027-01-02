@@ -24,11 +24,12 @@ instances:
 sources:
   - 时值以符尾数量递减（每加一条符尾时值减半）、附点延长自身一半，属记谱法通则
   - 连桁（beaming）按拍分组、符干方向按符头位置决定，为通行记谱规范
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

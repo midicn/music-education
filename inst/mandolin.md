@@ -31,11 +31,12 @@ sources:
   - https://www.oxfordmusiconline.com/grovemusic · 「四组复弦、定弦 G–D–A–E 与小提琴完全相同」属通行乐器学常识
   - 曼陀林出自 17–18 世纪的意大利 mandolino 一族、维瓦尔第与贝多芬都为其写过作品、20 世纪在美国蓝草音乐中成为核心乐器，依通行乐器史叙述
   - 音域数据依通行乐谱与乐器词典
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -162,7 +163,7 @@ source_level: B
    这是它与[[instrument:ukulele|尤克里里]]（单弦、四根）最容易分辨的地方。
 
 ```audiolab
-{"type":"instrument","gm":"Banjo","synth":"plucked","phrase":["G3","D4","A4","E5"],"label":"四组空弦：与小提琴同一套定弦","label_en":"Four open courses — the violin's tuning","hint":"⚠️ GM 音色表里没有曼陀林，这里借最接近的拨弦采样（Banjo）示范音头。请与小提琴页的同一组空弦对比：音高一样，但曼陀林的音头更脆、余音更短","hint_en":"The GM palette has no mandolin, so this borrows the nearest sampled pluck (Banjo). Compare with the violin's open strings — same pitches, but a crisper attack and a shorter decay."}
+{"type":"instrument","gm":"Banjo","synth":"plucked","phrase":["G3","D4","A4","E5"],"label":"四组空弦：与小提琴同一套定弦","label_en":"Four open courses — the violin's tuning","hint":"注意： GM 音色表里没有曼陀林，这里借最接近的拨弦采样（Banjo）示范音头。请与小提琴页的同一组空弦对比：音高一样，但曼陀林的音头更脆、余音更短","hint_en":"The GM palette has no mandolin, so this borrows the nearest sampled pluck (Banjo). Compare with the violin's open strings — same pitches, but a crisper attack and a shorter decay."}
 ```
 
 > 「在库中听例子」里的曲子是乐谱与演奏的骨架（转写或雕版 MIDI），
@@ -294,7 +295,6 @@ mandolino（意大利的小型复弦拨弦乐器）也是。它们当时的定�
 [[instrument:ukulele|尤克里里]] 是"四组弦但用单弦"的对照（一个四组单弦、一个四组复弦）。
 想理解复弦为什么能加倍音量，[[concept:harmonic-series|泛音列]]与
 [[concept:interval|音程]]两节能给出机制。
-
 :::
 
 ::: en
@@ -420,7 +420,7 @@ Three cues:
    note — the easiest way to tell a mandolin from a [[instrument:ukulele|ukulele]] (four single strings).
 
 ```audiolab
-{"type":"instrument","gm":"Banjo","synth":"plucked","phrase":["G3","D4","A4","E5"],"label":"四组空弦：与小提琴同一套定弦","label_en":"Four open courses — the violin's tuning","hint":"⚠️ GM 音色表里没有曼陀林，这里借最接近的拨弦采样（Banjo）示范音头。请与小提琴页的同一组空弦对比：音高一样，但曼陀林的音头更脆、余音更短","hint_en":"The GM palette has no mandolin, so this borrows the nearest sampled pluck (Banjo). Compare with the violin's open strings — same pitches, but a crisper attack and a shorter decay."}
+{"type":"instrument","gm":"Banjo","synth":"plucked","phrase":["G3","D4","A4","E5"],"label":"四组空弦：与小提琴同一套定弦","label_en":"Four open courses — the violin's tuning","hint":"注意： GM 音色表里没有曼陀林，这里借最接近的拨弦采样（Banjo）示范音头。请与小提琴页的同一组空弦对比：音高一样，但曼陀林的音头更脆、余音更短","hint_en":"The GM palette has no mandolin, so this borrows the nearest sampled pluck (Banjo). Compare with the violin's open strings — same pitches, but a crisper attack and a shorter decay."}
 ```
 
 > The tracks under “Listen in the library” are the skeleton of the music — transcription or

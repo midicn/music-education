@@ -17,11 +17,12 @@ links:
   - "[[glossary:leggiero]]"
 sources:
   - misterioso 的表情含义与词源，参 The New Grove Dictionary of Music and Musicians, "Misterioso"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -30,6 +31,8 @@ source_level: C
 音色、动态与织体均可参与表现这种气氛，但不应把它直接等同于轮廓模糊或踏板延长。保留旋律、低音和内声部之间的区别，才能听出作品怎样制造悬念。
 
 深入阅读 → [[glossary:dolce]]
+
+在歌剧中常与暗色配器、低音持续音和弱力度结合；器乐作品中则可通过音区、和声悬置与远距离音色制造悬念，但谱面节奏仍须清楚。
 :::
 
 ::: en

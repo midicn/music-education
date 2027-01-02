@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 三十一课学完，这一课是**毕业项目**：做一首能交付的 demo，把学的全部用上。这是"从新手到专业"的验收——不是"学会知识"，是"做出东西"。
 
 ## 这节课你将学到
@@ -72,7 +72,7 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [用 AI 出 Demo](../../scene-ai-demo/)
 - [乐队排练与分轨](../../scene-band-rehearsal/)
@@ -92,11 +92,9 @@ source_level: B
 - [免费与付费的差别](../../start/free-vs-paid/)
 - [想写歌、做编曲，从哪入手](../../start/goal-make-music/)
 - [「我有没有天赋」：一个问错的问题](../../start/talent-myth/)
-
-
+:::
 
 ::: en
-
 Thirty-one lessons done, this lesson is the **capstone project**: make a deliverable demo, using everything you learned. This is the "from beginner to professional" check — not "know the knowledge" but "make the thing".
 
 ## What you will learn in this lesson
@@ -165,5 +163,4 @@ The concepts in “Lesson 32 · Capstone Project” recur in the scenarios and s
 - [Free vs Paid — What You Are Really Buying](../../start/free-vs-paid/)
 - [Want to Write and Arrange Music? Start Here](../../start/goal-make-music/)
 - [Do I Have Talent?" — The Wrong Question](../../start/talent-myth/)
-
-
+:::

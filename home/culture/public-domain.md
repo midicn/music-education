@@ -20,11 +20,12 @@ instances:
 sources:
   - 公版判定的通行规则清单，中国期限条款与各国差异以现行法律为准，不构成法律意见
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

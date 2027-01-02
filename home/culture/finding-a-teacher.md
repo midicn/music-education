@@ -21,11 +21,12 @@ instances:
 sources:
   - 择师与师生关系的通识性讨论；不针对具体教师或机构作评价
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -175,4 +176,3 @@ Below, the fifth note is the only semitone in the passage. **If it sounds the sa
 - What the student side should practise: [[concept:ear-training|Ear training]].
 - Where a teacher's professionalism rests: [[concept:posture-relaxation|Posture and relaxation]].
 :::
-

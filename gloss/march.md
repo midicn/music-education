@@ -16,11 +16,12 @@ links:
   - "[[glossary:opera]]"
 sources:
   - 进行曲的步伐节拍、曲式与在艺术音乐中的用法，参 The New Grove Dictionary of Music and Musicians, "March"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

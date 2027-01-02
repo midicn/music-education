@@ -17,11 +17,12 @@ links:
   - "[[concept:pitch]]"
 sources:
   - 采样率、奈奎斯特频率与常用工程采样率，参 The New Grove Dictionary of Music and Musicians, "Sound recording" 与 Modern Recording Techniques（Huber & Runstein）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

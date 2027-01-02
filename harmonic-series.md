@@ -27,11 +27,12 @@ sources:
   - "https://phys.unsw.edu.au/jw/harmonics.html"
   - 泛音列的整数倍频率关系、前几个分音的音高、及 4:5:6 与大三和弦的对应，属音乐声学与和声学通则
   - 第七分音与十二平均律无完全对应，为已知事实
-updated: 2026-11-02
+updated: 2027-01-02
 reviewed_on: 2026-11-02
 next_review: 2027-05-01
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

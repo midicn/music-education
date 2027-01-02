@@ -30,11 +30,12 @@ sources:
   - 「管弦乐用大鼓与爵士鼓组的底鼓是同一原理的两种形态 —— 前者竖立、单槌击；后者横放、脚踏」依乐器制作与演奏通识
   - 「管弦乐里的大鼓鼓面直径常达 80 厘米以上」依通行制琴规格
   - 「**鼓面越大 → 基频越低**（张力不变时，膜的振动频率与直径成反比），余音也越难控制」依膜振动原理
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -121,9 +122,22 @@ source_level: B
 {"type":"instrument","drum":35,"synth":"perc","phrase":[35,35,35,35,35,35],"label":"大鼓的击奏：低频的一击","label_en":"Bass drum — the low thud","hint":"注意听感更接近「震动」而不是「音高」—— 低频是它唯一的语言","hint_en":"It reads as vibration rather than pitch — low frequency is its only language."}
 ```
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 大鼓 |
+| 英文名 | Bass Drum |
+| 站内分类 | I4 |
+| 一句话 | 两面大膜的膜鸣鼓，无固定音高，管弦乐与爵士鼓组的低频来源 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
+
 ## One name, two instruments
 
 A bass drum stroke in an orchestra lowers the whole band by an inch. It does one job: it supplies weight at low frequency. Same class as the snare, a membranophone with no definite pitch, but all its energy sits at the bottom. The trouble is the name, which points at two different objects — the drum hung vertically in a hall, and the horizontal kick of a kit worked by a pedal.
@@ -206,4 +220,17 @@ Unpitched, so no range. What varies is stroke and force: a light single stroke i
 ```audiolab
 {"type":"instrument","drum":35,"synth":"perc","phrase":[35,35,35,35,35,35],"label":"大鼓的击奏：低频的一击","label_en":"Bass drum — the low thud","hint":"注意听感更接近「震动」而不是「音高」—— 低频是它唯一的语言","hint_en":"It reads as vibration rather than pitch — low frequency is its only language."}
 ```
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 大鼓 |
+| English name | Bass Drum |
+| Site category | I4 |
+| In one line | The two-headed membranophone with the deepest low end — in orchestra and drum kit alike |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

@@ -24,11 +24,12 @@ instances:
 sources:
   - 练习方法的核心原则（针对性、降速、重复正确、从任意位置开始）为通行乐器教学表述
   - "练习是把正确动作重复到自动化"及"避免重复错误"的机制，为通行学习心理学与演奏教学结论
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

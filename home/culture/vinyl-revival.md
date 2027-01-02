@@ -21,11 +21,12 @@ instances:
 sources:
   - 黑胶作为媒介的通识性讨论；不涉及具体厂牌、销量统计或设备品牌
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -177,4 +178,3 @@ Below is deliberately shaped with a beginning, a build and a definite ending. **
 - How to judge a file and what licence tier it falls under: [open music data and licensing](../open-music-data-license/).
 - The medium beyond vinyl: [loudness normalisation](../loudness-normalization/).
 :::
-

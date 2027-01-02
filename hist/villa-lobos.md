@@ -23,11 +23,12 @@ instances:
 sources:
   - 维拉-洛博斯生平、巴黎时期与作品编号，参 The New Grove Dictionary of Music and Musicians, "Villa-Lobos, Heitor"
   - 巴西现代主义与肖罗体裁的背景，参通行维拉-洛博斯研究；实例 why 为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,13 +58,9 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E4","G#4","B4","C#5","B4","G#4","E4","B3"],"label":"维拉-洛博斯的吉他：空弦与巴西节奏","label_en":"Villa-Lobos's guitar: open strings and Brazilian rhythm","hint":"借尼龙弦吉他近似：听低音与和弦交替，像街头乐队的脚步。真正的作品还会把旋律切成短句，与另一组节奏错开。","hint_en":"A nylon-string guitar stands in: hear bass and chord alternate like footsteps in a street band. The real pieces also cut the melody into short phrases that shift against a second rhythm."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《维拉-洛博斯》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:character-piece]]、[[glossary:suite]]展开；音色参照可对照[[instrument:classical-guitar]]。条目附带的 4 条曲库参照（pdmx-000296、giantmidi-005408、giantmidi-005401、giantmidi-005418）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:modern]]、[[instrument:classical-guitar]]、[[glossary:character-piece]]、[[glossary:suite]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:modern]]、[[instrument:classical-guitar]]、[[glossary:character-piece]]、[[glossary:suite]]
 :::
 
 ::: en
@@ -92,13 +89,4 @@ Villa-Lobos gave Brazilian music its own voice within modernism and left core re
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E4","G#4","B4","C#5","B4","G#4","E4","B3"],"label":"Villa-Lobos's guitar: open strings and Brazilian rhythm","label_en":"Villa-Lobos's guitar: open strings and Brazilian rhythm","hint":"A nylon-string guitar stands in: hear bass and chord alternate like footsteps in a street band. The real pieces also cut the melody into short phrases that shift against a second rhythm.","hint_en":"A nylon-string guitar stands in: hear bass and chord alternate like footsteps in a street band. The real pieces also cut the melody into short phrases that shift against a second rhythm."}
 ```
-
-## Verification notes
-
-For Heitor Villa-Lobos, its time coordinate is [[period:modern]]; further reading centres on [[glossary:character-piece]], [[glossary:suite]]; timbre references include [[instrument:classical-guitar]]. The 4 catalogue references (pdmx-000296, giantmidi-005408, giantmidi-005401, giantmidi-005418) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:modern]], [[instrument:classical-guitar]], [[glossary:character-piece]], [[glossary:suite]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

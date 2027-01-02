@@ -29,11 +29,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「肖姆管属**气鸣**乐器，双簧驱动，圆锥管」依 Hornbostel–Sachs 分类 —— 与双簧管同族
   - 「音域约 C4–D6，视形制而定」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「管径较粗、哨片较大，故音量远大于现代双簧管，是户外与仪典场合的常用乐器」依乐器史与声学通识
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -43,7 +44,7 @@ source_level: B
 
 它存在的理由很实际：在没有扩音设备的时代，户外与仪典场合需要一件能盖过人群的乐器。
 
-> ⚠️ 一个概念上的要点："音量大"在早期乐器里不是缺点，而是功能定位。
+> 注意： 一个概念上的要点："音量大"在早期乐器里不是缺点，而是功能定位。
 > - 现代音乐厅有建筑声学与扩音系统，所以乐器可以追求"细腻的音色"。
 > - 而文艺复兴的户外场景（游行 · 市场 · 塔楼 · 婚礼）没有这些条件 ——
 >   乐器必须靠自己把声音送到几十米外。
@@ -222,7 +223,6 @@ source_level: B
 [[instrument:crumhorn|克鲁姆管]]（把簧封在帽里 → 音量骤减、音色变"嗡"）
 与 [[instrument:racket|拉凯特管]]（把管折成柱状 → 短小却能发低音）。
 三件放在一起，"管身形状 = 音色与音区的旋钮"这条规律就很清楚了。
-
 :::
 
 ::: en
@@ -233,7 +233,7 @@ the only great difference being that **it makes everything bigger, thicker and l
 Its reason to exist is practical: **before amplification, outdoor and ceremonial music needed an instrument
 that could carry over a crowd.**
 
-> ⚠️ One conceptual point: in early instruments, loudness is not a defect but a function.
+> 注意： One conceptual point: in early instruments, loudness is not a defect but a function.
 > - A modern concert hall has architecture and amplification, so instruments can pursue subtle colour.
 > - Renaissance outdoor settings (processions, markets, towers, weddings) had none of that —
 >   an instrument had to project its own sound tens of metres.

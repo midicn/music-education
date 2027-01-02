@@ -17,11 +17,12 @@ links:
   - "[[glossary:eq]]"
 sources:
   - 增益结构与标称电平，参 Huber & Runstein, Modern Recording Techniques 与 Bob Katz, Mastering Audio 的通行论述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

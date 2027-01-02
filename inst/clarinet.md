@@ -32,11 +32,12 @@ sources:
   - 「音域记谱 E3–C7（实音 D3–B♭6）」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「圆柱管只产生奇次泛音、超吹得十二度，因此单簧管拥有三个性格差异明显的音区」依管乐器声学
   - 「现代单簧管键系分成法式 Böhm 体系与德式 Oehler 体系两支」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -141,7 +142,7 @@ source_level: B
 ## 音域
 
 ```range
-{"range":"D3–B♭6","written":"E3–C7","caption":"单簧管的记谱音域与实音音域","caption_en":"The clarinet: notated range above, sounding range below","note":"⚠️ 降 B 调单簧管是移调乐器 —— 记谱比实音高大二度。谱面写 E3–C7，实际出声 D3–B♭6。高音区（altissimo）的实际上限视演奏者指法而定。"}
+{"range":"D3–B♭6","written":"E3–C7","caption":"单簧管的记谱音域与实音音域","caption_en":"The clarinet: notated range above, sounding range below","note":"注意： 降 B 调单簧管是移调乐器 —— 记谱比实音高大二度。谱面写 E3–C7，实际出声 D3–B♭6。高音区（altissimo）的实际上限视演奏者指法而定。"}
 ```
 
 - 实音 D3–B♭6，超过三个半八度 —— 是木管组里音域最宽的一类（与巴松相当）。
@@ -213,7 +214,6 @@ source_level: B
 4. **常见误区**：① 用牙咬吹嘴控制音高——音高靠口型松紧与气息，咬嘴只会伤唇且音不准；② 一上来就练跨音区——break 是最大坎，要先练稳低中音区；③ 忽视哨片——哨片太硬或太软都会让口型事倍功半，初选中硬哨片起步。
 5. **自测标准**：中音区长音口型稳定、音不抖；低中音区音阶能吹匀；含嘴位置稳定不靠牙。达到这三条，就可以练跨音区音阶与简单单簧管曲了。
 
-
 ## 下一步
 
 单簧管族往下看有两支：更高的 [[instrument:e-flat-clarinet|高音单簧管]]，
@@ -223,7 +223,6 @@ source_level: B
 想去看"圆柱 / 圆锥"这条判据的另一端，就去 [[instrument:bassoon|巴松]]：
 同样是圆锥管 + 双簧，管长到必须折成 U 形；再看 [[instrument:alto-saxophone|萨克斯]]，
 它是单簧的驱动 + 圆锥的管形 —— 两个维度的交叉点。
-
 :::
 
 ::: en
@@ -330,7 +329,7 @@ The flute is approximately an open cylindrical pipe, while the oboe has a conica
 ## Range
 
 ```range
-{"range":"D3–B♭6","written":"E3–C7","caption":"单簧管的记谱音域与实音音域","caption_en":"The clarinet: notated range above, sounding range below","note":"⚠️ 降 B 调单簧管是移调乐器 —— 记谱比实音高大二度。谱面写 E3–C7，实际出声 D3–B♭6。高音区（altissimo）的实际上限视演奏者指法而定。"}
+{"range":"D3–B♭6","written":"E3–C7","caption":"单簧管的记谱音域与实音音域","caption_en":"The clarinet: notated range above, sounding range below","note":"注意： 降 B 调单簧管是移调乐器 —— 记谱比实音高大二度。谱面写 E3–C7，实际出声 D3–B♭6。高音区（altissimo）的实际上限视演奏者指法而定。"}
 ```
 
 - Sounding D3–B♭6, over three and a half octaves — among the widest in the woodwind group (with the
@@ -417,7 +416,6 @@ signature.
 5. **Self-check**: stable embouchure on middle-register long tones with no wobble; even scales in the low and
    middle registers; a steady mouthpiece position that does not rely on the teeth. Meet these three and you can
    drill break-crossing scales and simple clarinet pieces.
-
 
 ## Next
 

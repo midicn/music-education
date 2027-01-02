@@ -17,11 +17,12 @@ links:
   - "[[glossary:tempo]]"
 sources:
   - drammatico 的表情含义，参 The New Grove Dictionary of Music and Musicians, "Expression"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -30,6 +31,8 @@ source_level: C
 需要结合乐段的对比、重音、停顿与结构位置理解。它不要求从头到尾都强奏；安静段落也可能因和声或节奏安排具有戏剧张力。
 
 深入阅读 → [[glossary:espressivo]]
+
+在歌剧、交响诗与戏剧配乐中，它常提示段落之间的冲突、停顿和强烈对照；即使力度不强，也应有清楚的重音方向与句法重心。
 :::
 
 ::: en

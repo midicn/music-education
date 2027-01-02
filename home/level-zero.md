@@ -14,11 +14,12 @@ order: 1
 sources:
   - 本页为路径导航，链接目标为已发布条目（2026-12-01 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -65,7 +66,6 @@ source_level: B
 对初学者来说，能坚持两周的短练习表比宏大的年度计划更有用：把听、奏、读谱各安排一小段，并在一周结束时用同一段材料回测，确认自己确实能独立完成。
 
 按周回看这份记录，就能看见自己真正卡住的位置。
-
 :::
 
 ::: en
@@ -106,5 +106,4 @@ About 3–4 weeks at 2–3 hours a week. Start with lessons 1–6 in the [course
 ## Common misconceptions
 
 First, buying gear before finding a direction rarely works; validate interest with what you already have or can borrow. Second, memorising a glossary from the first page disconnects words from sound: listen first, look it up, then restate it in one sentence. Third, other learners' pace is not your yardstick; record weekly actions you can complete. A short practice sheet you can sustain for two weeks beats an ambitious annual plan — test it at week's end on the same material.
-
 :::

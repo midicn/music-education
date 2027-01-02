@@ -24,11 +24,12 @@ instances:
 sources:
   - 等音（同音异名）与重升重降记号的用法，属乐理通则
   - 十二平均律下等音键位重合、而弦乐管乐对等音仍有音高差别，为音乐声学通行表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

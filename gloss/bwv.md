@@ -18,11 +18,12 @@ links:
 sources:
   - 巴赫作品编号与 BWV 各类的划分，参 The New Grove Dictionary of Music and Musicians, "Bach, Johann Sebastian" 与 "Schmieder, Wolfgang"；目录本体参 Schmieder, Bach-Werke-Verzeichnis（1950，后续有修订）
   - https://www.bacharchivleipzig.de/de/bach-archiv/das-neue-bach-werke-verzeichnis-bwv-ist-da
-updated: 2026-11-03
+updated: 2027-01-02
 reviewed_on: 2026-11-03
 next_review: 2027-05-02
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

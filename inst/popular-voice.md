@@ -29,15 +29,15 @@ sources:
  - **气声：从故障到风格（缺陷成签名的第三形态）** —— 「Techniques like 『breathy singing』 (allowing un-vibrated air to pass through the glottis) **became an aesthetic choice rather than a sign of poor technique**」； **对照其他条目缺陷成签名谱系：TB-303 是硬件缺陷被收编 · Auto-Tune 是软件过度被收编 · 气声是生理「漏气」被收编——三种形态，同一个机制**；Vaudeville→麦克风的 phrase 转变：「Vaudeville phrasing was rhythmic and staccato……phrasing became 『Legato』 and speech-like」；「Billie Holiday could treat her voice like a saxophone, lagging behind or pushing ahead of the beat」
  - **crooner 传统与 intimacy at scale** —— 「Rudy Vallee appears to have been the first major star to use a microphone for live singing in a ballroom, around 1930. Bing Crosby made his first recording that same year」；「his relaxed, conversational delivery would have been completely inaudible without it」；「The technology literally created the style. Without the electric microphone, there is no crooning — period」； **「对一个人说话的规模经济」：耳语被电台与唱片复制成百万份亲密——悄悄话成为第一种「大规模私密」**
  - **中国第三极** —— 与「民族」「美声」并称的「通俗唱法」是 1980 年代后才进入中国大陆声乐话语的第三极（港台流行 → 1986 百名歌星《让世界充满爱》→ 崔健开启的摇滚唱法）； **三唱并举是制度分类（chinese-vocal-style 条），而通俗唱法的天性就是不服分类：声部体系把人分进抽屉（voice-types 条），通俗唱法崇尚「辨识度」——每个人都自成一声部**
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 主线：话筒取消了穿透的任务
 
 > 「**It rewarded subtlety, breath, texture, and emotional nuance.
@@ -186,7 +186,6 @@ microphone, there is no crooning — period**」。
 :::
 
 ::: en
-
 ## The main line: the microphone retired projection
 
 > 「**It rewarded subtlety, breath, texture, and emotional nuance.

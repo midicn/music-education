@@ -21,11 +21,12 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -53,31 +54,9 @@ source_level: B
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["E5","F#5","A5","B5","A5","F#5","E5","D5"],"label":"京胡的竹筒蛇皮（小提琴高音近似）","label_en":"Jinghu bamboo and skin, high violin approximation","hint":"京胡的音区比二胡高，竹筒蛇皮使声音更尖更干；听托腔时与唱腔同呼吸的短弓","hint_en":"The jinghu sits above the erhu, and bamboo with snakeskin makes it sharper and drier. Hear the short bows breathing with the voice"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《京胡传统》延伸对照围绕[[glossary:xipi]]、[[glossary:erhuang]]展开；音色参照可对照[[instrument:jinghu]]。条目附带的 3 条曲库参照（essen-000215、chinafolk-000201、chinafolk-000076）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[instrument:jinghu]]、[[glossary:xipi]]、[[glossary:erhuang]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
-
-## 听辨对照与版本说明
-
-《京胡传统》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
-
-先用一句话定位本页：京胡竹筒蛇皮，音区最高，是京剧文场托腔保调的主弦。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-[[instrument:jinghu|京胡]]提供了一条可核对的音色坐标——琴筒最小的胡琴 —— 音域只有十度上下，因为它只需要跟住人的嗓子。拿这条描述去听《京胡传统》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
-
-容易混淆的地方在[[glossary:xipi|西皮]]：京剧两大腔调之一，明亮、跳荡，常用来推进情绪。读《京胡传统》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-容易混淆的地方在[[glossary:erhuang|二黄]]：京剧两大腔调之一，沉稳、深沉，常用来叙事与抒情。读《京胡传统》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-条目列出的 3 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-读《京胡传统》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[instrument:jinghu]]、[[glossary:xipi]]、[[glossary:erhuang]]
 :::
 
 ::: en
@@ -104,31 +83,4 @@ The jinghu is often described as a shrunk erhu. It has a bamboo tube and snakesk
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["E5","F#5","A5","B5","A5","F#5","E5","D5"],"label":"Jinghu bamboo and skin, high violin approximation","label_en":"Jinghu bamboo and skin, high violin approximation","hint":"The jinghu sits an octave or so above the erhu; bamboo and snakeskin make it sharper and drier. Hear the short bows breathing with the voice","hint_en":"The jinghu sits an octave or so above the erhu; bamboo and snakeskin make it sharper and drier. Hear the short bows breathing with the voice"}
 ```
-
-## Verification notes
-
-For The Jinghu Tradition, further reading centres on [[glossary:xipi]], [[glossary:erhuang]]; timbre references include [[instrument:jinghu]]. The 3 catalogue references (essen-000215, chinafolk-000201, chinafolk-000076) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[instrument:jinghu]], [[glossary:xipi]], [[glossary:erhuang]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
-
-## Listening cross-references and version notes
-
-The Jinghu Tradition can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: A bamboo tube faced with snakeskin, the jinghu is the highest fiddle of the Peking opera band, supporting every turn of the voice. Every reference below serves that sentence rather than opening a different topic.
-
-[[instrument:jinghu|Jinghu]] supplies a checkable point of timbre: The smallest-bodied huqin — with a range of barely a tenth, because all it has to do is follow a human voice. Take that description into The Jinghu Tradition and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-At the level of terms, keep [[glossary:xipi|Xipi]] distinct: One of Peking opera's two main tune families — bright and springy, pushing the emotion forward. Find one concrete occurrence in The Jinghu Tradition, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-[[glossary:erhuang|Erhuang]] gives a listening cue: One of Peking opera's two main tune families — steady and deep, for narrative and lament. Use it as a ruler on The Jinghu Tradition: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-The 3 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-When reading The Jinghu Tradition, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

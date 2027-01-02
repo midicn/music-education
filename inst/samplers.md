@@ -33,15 +33,15 @@ sources:
  - **Fairlight 的衰落（1986 破产）** —— 「**1985 年，市面上的其它采样器在价格点上打压 CMI**」；「**CMI 的处理架构对采样这件事其实不够高效，E-mu Emulator 与 Ensoniq Mirage 等键盘以零头价格做基本采样**」；「**原 Fairlight 公司 1986 年破产**」； **Vogel 转做影视设备（Fairlight ESP 至今仍在）——2009 年又spin off 新 Fairlight Instruments 尝试新版 CMI**依专题类资料
  - **谱系速览** —— **Synclavier（1978 · New England Digital · ABLE 16-bit 电脑 + 加法/FM）**：**与 Fairlight 并列的采样先驱**；**Emulator II（1984）**：「设计为填补 Fairlight CMI 与 Synclavier 和 Ensoniq Mirage 之间的空隙——8 音复音 · 8-bit · 512kB RAM · 8 轨音序器 · **模拟滤波**」；**Emulator III（1987）**：16-bit 立体声 · 16 音 · **40 MB 硬盘**；**Emax（1985–95）**：「瞄准市场低端」依专题类资料
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「采样器属**电鸣**（Electrophone · 数字采样回放）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 1979 年，悉尼。一台机器标价两万五千美元，键盘旁边挂着一支光笔，屏幕上是一条绿色波形——你可以用笔直接改它。
 
 它本来不是采样器。Fairlight 的 Peter Vogel 和 Kim Ryrie 想做一台数字合成器，加法合成的程序写不下去，才改试把别的声音录进机器再回放。这一试成了。第一代 CMI 只有 8-bit、采样率最高 24 kHz，声音粗，可它能把任何东西装进键盘。
@@ -90,7 +90,7 @@ source_level: B
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="324" fill="#E8C547"> Fairlight 1986 破产：Emulator/Mirage 以零头价格做基本采样 —— 先驱看着发明被平价化</text>
  <text x="20" y="344" font-size="10" fill="#A9A49B"> 谱系：Synclavier（1978）· Fairlight（1979）· Emulator（1981）· Emulator II（1984）· SP-1200（1987）</text>
- <text x="20" y="364" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="364" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -127,7 +127,7 @@ E-mu 的 Emulator 1981 年出来，价格低得多。它也是一次救亡——
 
 今天你在键盘上按下的钢琴音，多半不是钢琴，是一段录好的波形。这套语法的头一句话，是那台两万五千美元的机器写下的。
 
-### HS 分类
+## HS 分类
 
 HS 分类：电鸣（Electrophone）· 数字采样回放 · 光笔与显示屏 · 八音：不适用，采样器在八音之外。
 
@@ -137,7 +137,6 @@ HS 分类：电鸣（Electrophone）· 数字采样回放 · 光笔与显示屏 
 :::
 
 ::: en
-
 Sydney, 1979. A machine priced at twenty-five thousand dollars, a light pen hanging beside the keyboard, a green waveform on the screen that you could redraw by hand.
 
 It was not meant to be a sampler. Peter Vogel and Kim Ryrie set out to build a digital synthesiser; the additive-synthesis software would not come together, so the team tried recording other instruments and playing them back. That worked.
@@ -186,7 +185,7 @@ It was not meant to be a sampler. Peter Vogel and Kim Ryrie set out to build a d
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="324" fill="#E8C547"> Fairlight 1986 破产：Emulator/Mirage 以零头价格做基本采样 —— 先驱看着发明被平价化</text>
  <text x="20" y="344" font-size="10" fill="#A9A49B"> 谱系：Synclavier（1978）· Fairlight（1979）· Emulator（1981）· Emulator II（1984）· SP-1200（1987）</text>
- <text x="20" y="364" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="364" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -221,7 +220,7 @@ What it left behind outlived the company. Trevor Horn first used his sampling te
 
 Press a piano note on a keyboard today: it is probably not a piano, but a recording. The first sentence of that grammar was written by a twenty-five-thousand-dollar machine.
 
-### HS class
+## HS class
 
 HS class: Electrophone · digital sample playback · light pen and display · Bayin: not applicable, the sampler falls outside the eight categories.
 

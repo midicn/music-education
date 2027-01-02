@@ -23,11 +23,12 @@ instances:
 sources:
   - 方法性建议，综合通用音乐创作教学实践整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -88,8 +89,7 @@ source_level: B
 - [第 29 课 · DAW 入门](../../course/course-l29-daw/)
 - [第 30 课 · 混音概念](../../course/course-l30-mixing/)
 - [第 32 课 · 毕业项目](../../course/course-l32-capstone/)
-
-
+:::
 
 ::: en
 People who want to make music fall into the same three pits: collecting gear, learning software, waiting for inspiration. The right first step is plainer —
@@ -149,5 +149,4 @@ For the starting question “Want to Write and Arrange Music? Start Here”, the
 - [Lesson 29 · DAW Introduction](../../course/course-l29-daw/)
 - [Lesson 30 · Mixing Concepts](../../course/course-l30-mixing/)
 - [Lesson 32 · Capstone Project](../../course/course-l32-capstone/)
-
-
+:::

@@ -27,11 +27,12 @@ sources:
  - **低音部至今没补上（对照）**：「20 世纪 50 年代以来，研制改革出的低音拉弦乐器有：**大胡 · 低胡系列；革胡 · 低音革胡系列；大马头琴 · 低音马头琴系列；拉阮 · 低音拉阮系列**等等。**由于改革出的民族低音拉弦乐器在性能上还存在一定的缺陷**，所以，**现今绝大多数民族管弦乐队采用西洋大提琴 · 低音提琴**作为低音拉弦乐器」依高校资料
  - **近亲对照（京二胡）**：「京二胡是为了**在融合京胡在京剧乐队中的音色**而制成的一种**比京胡大，比二胡小**的拉弦乐器。音色也介于京胡和二胡之间，木制，蒙蛇皮。一般也用于京剧伴奏，**很少独奏**」依高校资料
  - 「中胡属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -47,10 +48,10 @@ source_level: B
 
 | 音区 | 谁来负责 | 状态 |
 |---|---|---|
-| 高音 | [[instrument:gaohu\|高胡]] | ✅ 已补（广东音乐开来，进了编制） |
+| 高音 | [[instrument:gaohu\|高胡]] |  已补（广东音乐开来，进了编制） |
 | 中高 | [[instrument:erhu\|二胡]] | 原本就有（但它是"中高"，不是"中"） |
-| **中音** | **中胡** | ✅ **这一条：补上了**（「不可缺少的乐器」） |
-| 低音 | 大胡 · 低胡 · 革胡 · 拉阮…… | ❌ 至今没补上 —— 来源说这些改革乐器「性能上还存在一定的缺陷」，所以「现今绝大多数民族管弦乐队采用西洋大提琴 · 低音提琴」 |
+| **中音** | **中胡** |  **这一条：补上了**（「不可缺少的乐器」） |
+| 低音 | 大胡 · 低胡 · 革胡 · 拉阮…… |  至今没补上 —— 来源说这些改革乐器「性能上还存在一定的缺陷」，所以「现今绝大多数民族管弦乐队采用西洋大提琴 · 低音提琴」 |
 
 同一场"补缺工程"里，中音部成功了，低音部还在借外援。 这一条把这两件事摆在一起看。
 
@@ -95,7 +96,7 @@ source_level: B
  <text x="132" y="338" fill="#E8C547">↑ 中胡的任务：「连接高音与低音声部 …… 承上启下」</text>
  <text x="420" y="338">↑ 低音改革乐器「性能上还存在一定的缺陷」</text>
  </g>
- <text x="20" y="368" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：音区按定弦示意，不代表绝对音高刻度；中西乐器混编是民族管弦乐队的现状，非缺陷。</text>
+ <text x="20" y="368" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：音区按定弦示意，不代表绝对音高刻度；中西乐器混编是民族管弦乐队的现状，非缺陷。</text>
 </svg>
 ```
 
@@ -148,7 +149,7 @@ source_level: B
  </g>
  <text x="20" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64"> 扩音筒中胡把琴筒放长、后口做成喇叭形 —— 这才「使中胡成为一件能够独奏的乐器」。</text>
  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">在此之前，它的身份只有一个：合奏与伴奏。</text>
- <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：两琴按文字描述的相对尺寸简化绘制，非实物比例。</text>
+ <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：两琴按文字描述的相对尺寸简化绘制，非实物比例。</text>
 </svg>
 ```
 
@@ -182,7 +183,7 @@ source_level: B
 - 所以听它的代表曲目就明白了：独奏《草原上》（刘明源曲 · 1956）· 协奏曲《苏武》——
  一个辽阔，一个苍劲，都是"慢而大"的题目。
 
-⚠️ 也记一条现实：「专业院校普遍未设立中胡专业，中胡独奏作品数量有限」——
+注意： 也记一条现实：「专业院校普遍未设立中胡专业，中胡独奏作品数量有限」——
 它的岗位在乐队里，不在独奏台上。
 （对照它的近亲京二胡：「为融合京胡在京剧乐队中的音色而制成」的、「比京胡大，比二胡小」的乐器，
 「一般也用于京剧伴奏，很少独奏」——为"补音色"而生，也同样不是主角。）
@@ -195,15 +196,15 @@ source_level: B
 
 ## 常见误解
 
-- "中胡就是二胡。" ⚠️ 结构与技法确实相同（「所有二胡上的演奏技巧都适宜中胡演奏」），
+- "中胡就是二胡。" 注意： 结构与技法确实相同（「所有二胡上的演奏技巧都适宜中胡演奏」），
  但尺寸全都大一号：琴筒长 15 · 前口直径 10.5 厘米 · 琴杆 86 厘米 · 弦更粗，定弦低四或五度。
-- "中胡是伴奏乐器，不重要。" ⚠️ 它是中音声部本身：来源说它「起到连接高音与低音声部 ·
+- "中胡是伴奏乐器，不重要。" 注意： 它是中音声部本身：来源说它「起到连接高音与低音声部 ·
  使乐队声音丰满的承上启下作用」，是「民族管弦乐队不可缺少的乐器」。
-- "它什么都能演。" ⚠️ 来源明说它「灵敏性较弱」，较少演奏快速的华彩性旋律 ——
+- "它什么都能演。" 注意： 来源明说它「灵敏性较弱」，较少演奏快速的华彩性旋律 ——
  它的长处是"抒展 · 辽阔"，不是"快"。
-- "低音也有对应的民族乐器。" ⚠️ 试过很多（大胡 · 低胡 · 革胡 · 拉阮……），
+- "低音也有对应的民族乐器。" 注意： 试过很多（大胡 · 低胡 · 革胡 · 拉阮……），
  但来源的结论是「性能上还存在一定的缺陷」→ 多数乐队至今用西洋大提琴 · 低音提琴。
-- "它自古就有。" ⚠️ 它是20 世纪的产物（创制年代有 20 年代 / 30 年代 / 50 年代诸说并列），
+- "它自古就有。" 注意： 它是20 世纪的产物（创制年代有 20 年代 / 30 年代 / 50 年代诸说并列），
  为加强乐队中音部而造。
 
 ## 音色与听辨
@@ -247,7 +248,6 @@ source_level: B
 中国人试出来的那件乐器：
 
 [[instrument:gehu|革胡]]。
-
 :::
 
 ::: en
@@ -264,10 +264,10 @@ source_level: B
 
 | Register | Who covers it | Status |
 |---|---|---|
-| high | [[instrument:gaohu\|Gaohu]] | ✅ filled (from Guangdong music) |
+| high | [[instrument:gaohu\|Gaohu]] |  filled (from Guangdong music) |
 | upper-middle | [[instrument:erhu\|Erhu]] | always there (but it is upper-middle, not middle) |
-| **middle** | **Zhonghu** | ✅ **this page: filled** ("indispensable") |
-| bass | dahu, dihu, gehu, laruan… | ❌ still not filled — the sources say these reforms "still have deficiencies", so "most orchestras use the Western cello and double bass" |
+| **middle** | **Zhonghu** |  **this page: filled** ("indispensable") |
+| bass | dahu, dihu, gehu, laruan… |  still not filled — the sources say these reforms "still have deficiencies", so "most orchestras use the Western cello and double bass" |
 
 **In the same gap-filling project, the middle succeeded and the bass still borrows from abroad.** This page
 puts the two side by side.
@@ -313,7 +313,7 @@ puts the two side by side.
  <text x="132" y="338" fill="#E8C547">↑ the zhonghu's job: linking high and low registers</text>
  <text x="420" y="338">↑ the bass reforms "still have deficiencies"</text>
  </g>
- <text x="20" y="368" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: registers by tuning, not an absolute pitch scale.</text>
+ <text x="20" y="368" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: registers by tuning, not an absolute pitch scale.</text>
 </svg>
 ```
 
@@ -365,7 +365,7 @@ puts the two side by side.
  </g>
  <text x="20" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64"> The amplified model flared the box's rear into a horn — that made it a solo instrument.</text>
  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Before that, it had exactly one identity: ensemble and accompaniment.</text>
- <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: relative sizes simplified from the text, not to scale.</text>
+ <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: relative sizes simplified from the text, not to scale.</text>
 </svg>
 ```
 
@@ -399,7 +399,7 @@ In instrument history, most things are the ones that did not survive.
 - Hence its signature pieces: the solo On the Grassland (Liu Mingyuan, 1956) and the concerto
  Su Wu — one expansive, one weathered: both slow and large subjects.
 
-⚠️ Also a real note: "most conservatories do not offer a zhonghu major, and solo repertoire is limited" —
+注意： Also a real note: "most conservatories do not offer a zhonghu major, and solo repertoire is limited" —
 its post is in the orchestra, not on the recital stage.
 (Compare its cousin the jing erhu: made "to blend the jinghu's timbre in the Peking-opera band," "**bigger
 than a jinghu, smaller than an erhu," and likewise "rarely used for solos" — born to patch a colour,
@@ -413,16 +413,16 @@ also never the lead.**)
 
 ## Common misconceptions
 
-- "The zhonghu is just an erhu." ⚠️ The build and technique are the same ("all erhu techniques suit the
+- "The zhonghu is just an erhu." 注意： The build and technique are the same ("all erhu techniques suit the
  zhonghu"), but every dimension is one size up: box 15 cm long, 10.5 cm across, neck 86 cm, thicker strings,
  and a fourth or fifth lower.
-- "An accompanist, therefore unimportant." ⚠️ It is the middle part: it "**connects the high and low
+- "An accompanist, therefore unimportant." 注意： It is the middle part: it "**connects the high and low
  registers" and is "indispensable**" to the orchestra.
-- "It can play anything." ⚠️ The sources say plainly it is "of comparatively low agility" and "**less
+- "It can play anything." 注意： The sources say plainly it is "of comparatively low agility" and "**less
  suited to fast bravura**" — its strength is the expansive, not the quick.
-- "There is a matching Chinese bass." ⚠️ Many were tried (dahu, dihu, gehu, laruan…) but "**they still
+- "There is a matching Chinese bass." 注意： Many were tried (dahu, dihu, gehu, laruan…) but "**they still
  have deficiencies" — most orchestras still use the Western cello and double bass**.
-- "It is ancient." ⚠️ It is a 20th-century product (accounts dated to the 1920s / 1930s / 1950s,
+- "It is ancient." 注意： It is a 20th-century product (accounts dated to the 1920s / 1930s / 1950s,
  all noted), built to fill out an ensemble's middle register.
 
 ## Timbre, and how to hear it

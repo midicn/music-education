@@ -29,12 +29,13 @@ sources:
   - 「音域约 C3–C5」依通行乐器资料
   - 「16 世纪末起源于法国，用于教堂音乐的低音声部」依乐器史
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「蛇形号是唇鸣驱动 + 指孔取音的混合体 —— 驱动方式属铜管，取音方式属木管」依 Hornbostel–Sachs 分类
-  - ⚠️ 库内标题可确认为蛇形号的曲目极少 —— 本条另给两条作时代与编制对照，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内标题可确认为蛇形号的曲目极少 —— 本条另给两条作时代与编制对照，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,7 +52,7 @@ source_level: B
 | **所属族** | 西洋 · 铜管（早期支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，蛇形号不在其中 |
 
-> ⚠️ **一个概念上的要点**：**"铜管"是一类驱动方式，不是一个材料类别。**
+> 注意： **一个概念上的要点**：**"铜管"是一类驱动方式，不是一个材料类别。**
 > 蛇形号是木头的、蒙皮的，但它靠嘴唇振动发声 → 属铜管；
 > 而[[instrument:recorder|竖笛]]是木头的、靠气流切边 → 属木管。
 > 反过来，金属的长笛属木管。材料、外形、名称都不判类 —— 只有"什么在振动"判类。
@@ -156,7 +157,7 @@ source_level: B
 {"type":"instrument","gm":"Tuba","synth":"brass","phrase":["C3","G3","C4","E4","G4"],"label":"蛇形号的常用区：C3 到 G4","label_en":"The serpent's working register — C3 up to G4","hint":"注意音色的朦胧与粗糙 —— 通用音色表里没有蛇形号，这里借大号音色近似","hint_en":"Hear the veiled, coarse tone. General MIDI has no serpent, so a tuba sample stands in."}
 ```
 
-> ⚠️ 关于试听：通用音色表（General MIDI）里没有蛇形号。
+> 注意： 关于试听：通用音色表（General MIDI）里没有蛇形号。
 > 上面播放的是大号音色 —— 音区对了，但皮革与木胎带来的模糊完全听不到。
 
 ## 演奏技法
@@ -206,7 +207,6 @@ source_level: B
 那一条会讲清"为什么键系也没能救低音铜管"。
 
 想直接看结论，就去 [[instrument:tuba|大号]]：活塞最终胜出的原因很朴素 —— 更容易演奏。
-
 :::
 
 ::: en
@@ -224,7 +224,7 @@ attempt, the [[instrument:ophicleide|ophicleide]] its improved version, and the 
 | **Family** | Western · Brass (early branch) |
 | **Bayin** | Not applicable — a Chinese system; the serpent is outside it |
 
-> ⚠️ **One conceptual point**: **"brass" names a drive, not a material.** The serpent is **wooden and
+> 注意： **One conceptual point**: **"brass" names a drive, not a material.** The serpent is **wooden and
 > leather-covered**, but it sounds by vibrating lips → it is **brass**; a [[instrument:recorder|recorder]] is
 > wooden and driven by a cut jet → a woodwind. Conversely the metal flute is a woodwind.
 > Material, shape and name decide nothing — only what vibrates does.
@@ -331,7 +331,7 @@ Four cues:
 {"type":"instrument","gm":"Tuba","synth":"brass","phrase":["C3","G3","C4","E4","G4"],"label":"蛇形号的常用区：C3 到 G4","label_en":"The serpent's working register — C3 up to G4","hint":"注意音色的朦胧与粗糙 —— 通用音色表里没有蛇形号，这里借大号音色近似","hint_en":"Hear the veiled, coarse tone. General MIDI has no serpent, so a tuba sample stands in."}
 ```
 
-> ⚠️ On the audio: the General MIDI set has no serpent. A tuba sample plays above — the register
+> 注意： On the audio: the General MIDI set has no serpent. A tuba sample plays above — the register
 > is right, but the leather-and-wood blur is entirely absent.
 
 ## Playing techniques

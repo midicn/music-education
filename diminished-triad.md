@@ -29,11 +29,12 @@ sources:
   - "https://hybrid-pedagogy.github.io/openmusictheory/triads.html"
   - 减三和弦 = 小三度 + 小三度，根音到五音为减五度，属和声学通则
   - 大调音阶上仅第 7 级为减三和弦、小调第 2 级与第 7 级常为减三和弦，为通行和声学表述
-updated: 2026-12-16
+updated: 2027-01-02
 reviewed_on: 2026-12-16
 next_review: 2027-06-14
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -111,7 +112,6 @@ source_level: B
 ## 相关条目与对照
 
 [[concept:triad|三和弦]]；[[concept:interval|音程]]；[[concept:augmented-diminished|增音程与减音程]]。
-
 :::
 
 ::: en
@@ -191,5 +191,4 @@ Hear the block first (unstable, pushing), then press Arpeggio to hear where the 
 ## Related entries and comparisons
 
 [[concept:triad|三和弦]]；[[concept:interval|音程]]；[[concept:augmented-diminished|增音程与减音程]]。
-
 :::

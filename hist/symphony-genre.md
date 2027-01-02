@@ -23,11 +23,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Symphony".
   - Richard Taruskin, The Oxford History of Western Music, vol. 2.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,29 +58,9 @@ source_level: B
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["G4","G4","G4","E4","B4","B4","B4","F4","G4","G4","G4","E4","A4","F4","D4","G4"],"label":"四音动机的生长","label_en":"A four-note motif growing","hint":"短动机先出现，再被拉长、转调，最后回到主音","hint_en":"A short motif appears, stretches and modulates, then comes home"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《交响曲》时间坐标落在[[period:classical]]；延伸对照围绕[[glossary:symphony]]、[[glossary:sonata-form]]展开；音色参照可对照[[instrument:timpani]]。条目附带的 4 条曲库参照（pdmx-000007、pdmx-000180、pdmx-001010、pdmx-002616）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-《交响曲》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
-
-先用一句话定位本页：四乐章管弦乐，让主题在奏鸣曲式里长大。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-把《交响曲》放回[[period:classical|古典主义音乐]]：清晰的句法、奏鸣曲式与公共音乐会，如何把音乐变成市民的艺术。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
-
-术语层面要分清[[glossary:symphony|交响曲]]：为管弦乐队写的多乐章作品，不是「放大的奏鸣曲」。回到《交响曲》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-术语层面要分清[[glossary:sonata-form|奏鸣曲式]]：呈示、展开、再现——古典时期最常用的大型结构。回到《交响曲》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-乐器层面先看[[instrument:timpani|定音鼓]]：可调音高的膜鸣鼓，管弦乐打击乐的核心。放回《交响曲》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Symphony"”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-读《交响曲》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[period:classical]]、[[glossary:symphony]]、[[glossary:sonata-form]]、[[instrument:timpani]]
 :::
 
 ::: en
@@ -108,28 +89,4 @@ A symphony need not have four movements, and it is not simply a long sonata. It 
 ```audiolab
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["G4", "G4", "G4", "E4", "B4", "B4", "B4", "F4", "G4", "G4", "G4", "E4", "A4", "F4", "D4", "G4"], "label": "A four-note motif growing", "label_en": "A four-note motif growing", "hint": "短动机先出现，再被拉长、转调，最后回到主音", "hint_en": "A short motif appears, stretches and modulates, then comes home"}
 ```
-
-## Verification notes
-
-For Symphony, its time coordinate is [[period:classical]]; further reading centres on [[glossary:symphony]], [[glossary:sonata-form]]; timbre references include [[instrument:timpani]]. The 4 catalogue references (pdmx-000007, pdmx-000180, pdmx-001010, pdmx-002616) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-Symphony can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: A four-movement orchestral genre that lets themes grow inside sonata form. Every reference below serves that sentence rather than opening a different topic.
-
-Put Symphony back into [[period:classical|Classical Music]]: Clear phrasing, sonata form and public concerts turned music into an art for the concert-going public. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
-
-At the level of terms, keep [[glossary:symphony|Symphony]] distinct: A large multi-movement work for orchestra — not an oversized sonata. Find one concrete occurrence in Symphony, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-The easy confusion lies in [[glossary:sonata-form|Sonata Form]]: Exposition, development, recapitulation — the Classical era's large-scale frame. While reading Symphony, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
-
-[[instrument:timpani|Timpani]] supplies a checkable point of timbre: The tunable membranophone drum — the core of orchestral percussion. Take that description into Symphony and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-When reading Symphony, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

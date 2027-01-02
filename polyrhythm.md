@@ -24,11 +24,12 @@ instances:
 sources:
   - 复节奏指两种不同等分同时进行（如 3:2）；hemiola 指重音层面的 3 对 2 重组，属乐理通则
   - 最小公倍数决定两种等分的可对齐点（3:2 在 6 个细分点中的第 1、4 点对齐），为通行表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -33,13 +33,14 @@ sources:
  - **簧片归类**：「簧管类……按不同的簧片分为：①单簧（单簧管 · 萨克斯管等）；②双簧（双簧管 · 唢呐等）；③**自由簧（笙 · 巴乌** · 喃哆喝等）」；「**巴乌的簧片虽为硬质铜簧，由于做得很薄和舌端渐窄，振动受空气柱影响，兼具软簧性质。笙的铜簧也很薄，须与空气柱耦合振动。这两种乐器均为世所鲜见的特例**」；「**自体簧**的簧舌是从座板或管体本身割出，如**巴乌 · 中国笙**」（与口琴的「异体簧」相对）依乐器分类资料
  - **与巴乌的区别（下一件的主角）**：「巴乌的簧片是裸露的，葫芦丝的簧片在葫芦里面，音域通常是一样的。但是**葫芦丝有多个管，发的是复音，而巴乌是单音**」；「（巴乌）一管一簧发九个音，**簧舌是锐三角形的，并且舌尖翘起**」依乐器资料
  - **音域**：「音域常在 **9 度以内，最多不超过 11 度**」；「（傣族式主管）可吹出由 **g~g1 一个八度**」依通行乐器资料
- - ⚠️ **术语口径**：部分资料将葫芦丝写作「**单簧**气鸣乐器」—— 此处「单簧」指**每管一枚簧片**，与单簧管式的"拍击簧"不是一回事；按乐器分类的簧管三分法（单簧 / 双簧 / 自由簧），它与笙同列**自由簧**依分类资料
+ - 注意： **术语口径**：部分资料将葫芦丝写作「**单簧**气鸣乐器」—— 此处「单簧」指**每管一枚簧片**，与单簧管式的"拍击簧"不是一回事；按乐器分类的簧管三分法（单簧 / 双簧 / 自由簧），它与笙同列**自由簧**依分类资料
  - 「葫芦丝属于八音中的**匏** —— 以葫芦做气室」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -89,7 +90,7 @@ source_level: B
  </g>
  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">葫芦丝长约 30 厘米，分高 · 中 · 低音三种类型；阿昌族形制：吹管 6 · 主管 50 · 副管 33 与 17 厘米。</text>
  <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">副管两端与主管不同：它「只设簧片 · 不开音孔」—— 它的全部使命就是响那一个音。</text>
- <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 管序与孔数为示意；背面第 7 孔未画出。</text>
+ <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 管序与孔数为示意；背面第 7 孔未画出。</text>
 </svg>
 ```
 
@@ -124,7 +125,7 @@ source_level: B
  </g>
  <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">西盟佤族的做法写得最清楚：副管发「纯五度音程的持续音」，「如不需要持续音……还可将副管堵住」。</text>
  <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">别的乐器把和声交给别人（伴奏 · 乐队）；葫芦丝把它留给了自己 —— 还配了一个开关。</text>
- <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：折线与平线只表示"在动"与"恒定"，非具体音高。</text>
+ <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：折线与平线只表示"在动"与"恒定"，非具体音高。</text>
 </svg>
 ```
 
@@ -148,8 +149,6 @@ source_level: B
 {"type":"instrument","gm":"Oboe","synth":"reed","phrase":["C4","D4","E4","G4","A4","G4","E4"],"label":"柔美的簧音：C4 上下（借双簧管近似）","label_en":"A soft reed song — around C4 (oboe standing in)","hint":"葫芦丝是自由簧 · 簧管耦合，音色柔美绵长 —— 通用音色表里没有它，这里借音量与气质可以相提并论的「Oboe」近似；真实的葫芦丝更薄、更甜、更「近」","hint_en":"A free reed married to a bamboo pipe — soft, sweet, sustained. General MIDI has no hulusi, so the oboe stands in; a real one is thinner, sweeter and closer still."}
 ```
 
-
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 气鸣（Aerophone）· 自由簧 · 簧管耦合 · 有固定音高 |
@@ -160,6 +159,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:pitch]]、[[instrument:sheng]]、[[instrument:yu]]、[[instrument:paixiao]]、[[instrument:dizi]]、[[instrument:xiangjiagu]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 葫芦丝 |
+| 英文名 | Hulusi |
+| 站内分类 | I7 |
+| 一句话 | 一个葫芦、三根竹管：主管唱歌，副管伴唱 |
 :::
 
 ::: en
@@ -209,7 +217,7 @@ The gourd is the air chamber, which is why the instrument belongs to the gourd c
  </g>
  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">About 30 cm long, in high, middle and low types; the Achang form: 6 / 50 / 33 and 17 cm pipes.</text>
  <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The drones carry reeds but no holes — their whole life is one sound.</text>
- <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic; the seventh, rear hole not drawn.</text>
+ <text x="20" y="388" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic; the seventh, rear hole not drawn.</text>
 </svg>
 ```
 
@@ -244,7 +252,7 @@ The drones also settle a second point. The hulusi sounds more than one note at a
  </g>
  <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The Ximeng Wa pipes drone "a perfect fifth apart"; "when not wanted… the drones may be plugged."</text>
  <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Other instruments leave harmony to others; the hulusi keeps it at home — with a switch.</text>
- <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: lines indicate moving vs constant, not actual pitches.</text>
+ <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: lines indicate moving vs constant, not actual pitches.</text>
 </svg>
 ```
 
@@ -268,8 +276,6 @@ In Dai villages a young man walked to the girl's window at night and played word
 {"type":"instrument","gm":"Oboe","synth":"reed","phrase":["C4","D4","E4","G4","A4","G4","E4"],"label":"柔美的簧音：C4 上下（借双簧管近似）","label_en":"A soft reed song — around C4 (oboe standing in)","hint":"葫芦丝是自由簧 · 簧管耦合，音色柔美绵长 —— 通用音色表里没有它，这里借音量与气质可以相提并论的「Oboe」近似；真实的葫芦丝更薄、更甜、更「近」","hint_en":"A free reed married to a bamboo pipe — soft, sweet, sustained. General MIDI has no hulusi, so the oboe stands in; a real one is thinner, sweeter and closer still."}
 ```
 
-
-
 | Classification | Value |
 |---|---|
 | HS class | aerophone · free reed · reed-pipe coupling · definite pitch |
@@ -280,4 +286,13 @@ In Dai villages a young man walked to the girl's window at night and played word
 ## Related entries
 
 See also: [[concept:pitch]], [[instrument:sheng]], [[instrument:yu]], [[instrument:paixiao]], [[instrument:dizi]], [[instrument:xiangjiagu]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 葫芦丝 |
+| English name | Hulusi |
+| Site category | I7 |
+| In one line | One gourd, three bamboo pipes — the melody pipe sings, the drones hum along |
 :::

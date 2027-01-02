@@ -24,11 +24,12 @@ instances:
 sources:
   - 动机为最短且具有辨识力的音高-节奏单元；主题为能构成完整乐思的旋律，属曲式与旋律分析通则
   - 动机与主题的区别在于完整度而非长度，为通行表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

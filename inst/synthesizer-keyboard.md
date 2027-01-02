@@ -33,11 +33,12 @@ sources:
   - 结构依通行电子乐器资料：键盘/控制器发出音高与力度信息，音源中的振荡器、滤波器、包络与调制器决定音色
   - https://www.britannica.com/ · 「合成器是用电子方法产生并修改声音的乐器，波形可在强度、时值、频率与音色上被改变」依 Britannica 乐器条目
   - 「合成器多带钢琴式键盘，但操控方式也包含触后、弯音轮与调制轮」依通行演奏资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -27,11 +27,12 @@ sources:
   - "https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/"
   - 混合利底亚调式 = 大调音阶降第 7 级；亦等于大调音阶自第 5 级起的排列，属乐理通则
   - 混合利底亚在民间音乐、摇滚与蓝调中广泛使用，为通行表述
-updated: 2026-12-16
+updated: 2027-01-02
 reviewed_on: 2026-12-16
 next_review: 2027-06-14
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

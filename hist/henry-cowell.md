@@ -22,11 +22,12 @@ instances:
 sources:
   - 考威尔生平、加州童年与哥伦比亚任教，参 The New Grove Dictionary of Music and Musicians 的 Cowell 条目
   - 音簇技法与《新音乐资源》的理论背景，参通行美国实验音乐研究；实例说明由本站撰写
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -56,13 +57,9 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C3","D3","E3","F#3","G3","A3","B3","C4"],"label":"考威尔：一条前臂压出的音簇","label_en":"Cowell: a cluster pressed out by one forearm","hint":"借钢琴近似音簇，听相邻音同时发声变成一片厚墙，而不是一个和弦。真正的《动态运动》会用整条前臂压下去，声音更密。","hint_en":"A piano stands in for a tone cluster: adjacent notes sound together as one thick wall rather than a chord. The real Dynamic Motion presses a whole forearm down, denser still."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《考威尔》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:harmonic-dissonance]]展开；音色参照可对照[[instrument:piano]]。条目附带的 3 条曲库参照（giantmidi-005515、giantmidi-005516、giantmidi-005514）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:modern]]、[[instrument:piano]]、[[glossary:harmonic-dissonance]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:modern]]、[[instrument:piano]]、[[glossary:harmonic-dissonance]]
 :::
 
 ::: en
@@ -91,13 +88,4 @@ Cowell directly shaped John Cage and Lou Harrison and made extended technique a 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C3","D3","E3","F#3","G3","A3","B3","C4"],"label":"Cowell: a cluster pressed out by one forearm","label_en":"Cowell: a cluster pressed out by one forearm","hint":"A piano stands in for a tone cluster: adjacent notes sound together as one thick wall rather than a chord. The real Dynamic Motion presses a whole forearm down, denser still.","hint_en":"A piano stands in for a tone cluster: adjacent notes sound together as one thick wall rather than a chord. The real Dynamic Motion presses a whole forearm down, denser still."}
 ```
-
-## Verification notes
-
-For Henry Cowell, its time coordinate is [[period:modern]]; further reading centres on [[glossary:harmonic-dissonance]]; timbre references include [[instrument:piano]]. The 3 catalogue references (giantmidi-005515, giantmidi-005516, giantmidi-005514) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:modern]], [[instrument:piano]], [[glossary:harmonic-dissonance]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

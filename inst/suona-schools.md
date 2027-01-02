@@ -41,15 +41,15 @@ sources:
  - **《百鸟朝凤》与模仿的上限**：「唢呐演奏者不仅要能胜任独奏和伴奏场面，还能**用唢呐模仿出人和动物的声音**。在民间传统原版的《**百鸟朝凤**》中，除了能听到**布谷鸟、燕子、画眉**等常见鸟叫声外，还有可能听到**马、羊、鸡**等家畜和**婴儿的哭声**」→ **模仿人声与活物，是各流派共同的能力标尺**（河南吹戏 · 河北拟箫拟三弦 · 东北咬唇 · 百鸟朝凤拟百鸟）
  - **2006 年非遗与当代**：「2006 年 5 月 20 日，唢呐艺术经国务院批准列入**第一批国家级非物质文化遗产名录**」； 「**2024 年**，唢呐改变了其传统印象，受到年轻人及国际社会的广泛关注」；「中国首位唢呐博士、上海音乐学院副教授**刘雯雯**出身唢呐世家」；「**2026 年除夕夜**，刘雯雯登上总台春晚舞台」； 「**专业教育体系日趋完善**。上海音乐学院、中央音乐学院等高校已设立唢呐专业的**本科、硕士乃至博士学位点**」依专题类资料
  - 「唢呐属八音中的**木**（杆多花梨木 · 檀木）」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 同一个师傅教出来的两个徒弟，一个去了东北，一个留在山东。几年后再听，两个人的唢呐已经不是一种声音。差别常常从一片芦苇开始。
 
 | 项 | 内容 |
@@ -61,7 +61,6 @@ source_level: B
 ## 一片芦苇定一个流派
 
 哨片是唢呐上唯一没法标准化的零件，全靠手削，一双手忙一天，成的不到十分之一。东北的哨片呈扇面，音色亮；山东的呈布袋形，声音柔；河南的哨口宽，发音高亢，也难控制。哪个地方的匠人削出哪种哨片，哪个地方就长出哪种流派。五大派大致是：东北粗犷，山东清脆，河北热情，陕北厚重，潮州柔润。流派内部还按大师再分，安徽就分出了三个。
-
 
 ```svg
 <svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Five suona schools compared: the Northeast with a fan-shaped reed sounds bright, Shandong with a bag-shaped reed sounds soft, Henan with a wide reed opening sounds loud and ringing, Hebei's signature is imitating the xiao and the sanxian, Chaozhou plays delicately and inwardly; below, one reed is the soul part whose hand failure rate is over ninety percent">
@@ -111,7 +110,7 @@ source_level: B
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="316" fill="#E8C547"> 王磐《朝天子》：「曲儿小，腔儿大」—— 其他条目对音量最传神的概括</text>
  <text x="20" y="338"> 河北悖论：音量最大的乐器，绝技是吹得像箫</text>
- <text x="20" y="360" fill="#6E6A64">⚠️ 示意图：哨片形状按文字描述绘制，非实物。</text>
+ <text x="20" y="360" fill="#6E6A64">注意： 示意图：哨片形状按文字描述绘制，非实物。</text>
  </g>
 </svg>
 ```
@@ -128,7 +127,6 @@ source_level: B
 
 闽西两支一起吹，公吹长而粗，嫲吹短而细，一个雄壮，一个空灵。川东大竹的唢呐用燕麦秆做哨，罗汉竹做杆，黄竹篾编喇叭，整件乐器没有一处金属。材料全换过一遍，乐器仍然成立，说明它的本体是锥形管、双簧和喇叭口，不是那套材料。1993 年郭雅志做出活芯，压进去能吹半音，卡住就是移调乐器，指法不变。
 
-
 ```range
 {"range":"A3–B5","common":"A3–D5","caption":"唢呐的音域（D 调高音唢呐 · 传统八孔 · 两个八度加大二度）","caption_en":"Suona range (a D high suona · traditional eight holes · two octaves plus a major second)","note":"唢呐属气鸣乐器（双簧驱动，锥形管 + 喇叭口）。传统唢呐八孔（前七后一），常用音域两个八度加大二度（D 调高音唢呐 a1–b3）；按筒音音高分高音、中音、低音三种。加键唢呐（20 世纪 60 年代研制）按十二平均律开列音孔，健全半音，转调方便，分高音、中音、次中音、低音四种；1993 年郭雅志发明「活芯」装置，令传统唢呐奏出半音阶、十二音体系（压进奏半音、卡定成高半音移调，指法不变）。低音区厚实略带沙沙声；中音区刚健明朗；高音区响亮紧张。记谱即实音。"}
 ```
@@ -139,6 +137,18 @@ source_level: B
 
 明代王磐写“曲儿小，腔儿大”，六个字说尽了它的音量。今天它在春晚的舞台上，也还在村口的婚丧上。
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 唢呐的地方流派 |
+| 英文名 | The suona's regional schools |
+| 站内分类 | I7 |
+| 一句话 | 一个哨片的形状，决定一个流派的声音 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -154,7 +164,6 @@ Two pupils of one teacher, one bound for the northeast, one staying in Shandong.
 ## One reed decides one school
 
 The reed is the only part that cannot be standardised: every one is shaved by hand, and a good day yields under one in ten. The northeast cuts a fan and gets a bright tone; Shandong a bag, soft; Henan leaves the opening wide, loud and hard to control. Whichever shape a region's makers produce, that region grows a school. The five run northeast, rugged; Shandong, clear; Hebei, warm; northern Shaanxi, heavy; Chaozhou, soft.
-
 
 ```svg
 <svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Five suona schools compared: the Northeast with a fan-shaped reed sounds bright, Shandong with a bag-shaped reed sounds soft, Henan with a wide reed opening sounds loud and ringing, Hebei's signature is imitating the xiao and the sanxian, Chaozhou plays delicately and inwardly; below, the hand-made reed has a success rate under ten percent">
@@ -204,7 +213,7 @@ The reed is the only part that cannot be standardised: every one is shaved by ha
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="316" fill="#E8C547"> Wang Pan: 「曲儿小，腔儿大」— the site's most vivid summary of loudness</text>
  <text x="20" y="338"> the Hebei paradox: the loudest instrument, and its art is to sound like a xiao</text>
- <text x="20" y="360" fill="#6E6A64">⚠️ Schematic: reed shapes drawn from the text, not to scale.</text>
+ <text x="20" y="360" fill="#6E6A64">注意： Schematic: reed shapes drawn from the text, not to scale.</text>
  </g>
 </svg>
 ```
@@ -221,7 +230,6 @@ Henan is steeped in Yuju, Yuediao and Erjiaxian opera, and playing it is how a p
 
 In western Fujian two suonas play as a pair: the gong long and thick, the mo short and slender. In Dazhu, east Sichuan, the reed is oat straw, the body luohan bamboo, the bell woven from bamboo — not one piece of metal. Swap every material and it still works: its identity is the conical bore, the double reed, the bell. In 1993 Guo Yazhi added a sliding core: press for semitones, lock to transpose, fingering unchanged.
 
-
 ```range
 {"range":"A3–B5","common":"A3–D5","caption":"唢呐的音域（D 调高音唢呐 · 传统八孔 · 两个八度加大二度）","caption_en":"Suona range (a D high suona · traditional eight holes · two octaves plus a major second)","note":"唢呐属气鸣乐器（双簧驱动，锥形管 + 喇叭口）。传统唢呐八孔（前七后一），常用音域两个八度加大二度（D 调高音唢呐 a1–b3）；按筒音音高分高音、中音、低音三种。加键唢呐（20 世纪 60 年代研制）按十二平均律开列音孔，健全半音，转调方便，分高音、中音、次中音、低音四种；1993 年郭雅志发明「活芯」装置，令传统唢呐奏出半音阶、十二音体系（压进奏半音、卡定成高半音移调，指法不变）。低音区厚实略带沙沙声；中音区刚健明朗；高音区响亮紧张。记谱即实音。"}
 ```
@@ -231,4 +239,17 @@ In western Fujian two suonas play as a pair: the gong long and thick, the mo sho
 ```
 
 Wang Pan wrote in the Ming that the tune is small and the cavity large, six characters that say everything about its volume. It is on the Spring Festival gala now, and still at village weddings and funerals.
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 唢呐的地方流派 |
+| English name | The suona's regional schools |
+| Site category | I7 |
+| In one line | The shape of one reed decides the voice of a whole school |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

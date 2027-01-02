@@ -23,11 +23,12 @@ instances:
 sources:
   - Pierre Schaeffer, À la recherche d'une musique concrète (Seuil, 1952)，用于核对1948年噪声练习曲与具体音乐概念
   - Grove Music Online 的 Musique concrète 条目，用于交叉核对录音室技术与音乐研究小组的沿革
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -54,30 +55,6 @@ source_level: B
 ## 接着读
 
 这条转折属于 [[period:contemporary]]，乐器见 [[instrument:tape-music]]，方法见 [[glossary:sound-design]]，材料见 [[glossary:timbre]]。
-
-## 延伸核对
-
-《具体音乐1948》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:sound-design]]、[[glossary:timbre]]展开；音色参照可对照[[instrument:tape-music]]。条目附带的 3 条曲库参照（giantmidi-004831、giantmidi-005515、giantmidi-007411）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《具体音乐1948》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：舍费尔把火车与锅碗变成素材，声音第一次成为作曲材料。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-历史背景不是装饰。[[period:contemporary|当代]]的坐标是：1945 至今：序列、电子、极简与频谱并行的时代。读《具体音乐1948》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
-
-乐器层面先看[[instrument:tape-music|磁带音乐设备]]：磁带把存储介质变成乐器 —— 作曲第一次始于声音本身，而非谱面。放回《具体音乐1948》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-[[glossary:sound-design|声音设计]]给出了一条听辨线索——用合成、采样与处理为影像和音乐创造声音。把它当作尺子量《具体音乐1948》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-术语层面要分清[[glossary:timbre|音色]]：同一个音高、同样的响度，听起来还是两件不同的乐器。回到《具体音乐1948》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-读《具体音乐1948》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -104,28 +81,4 @@ The library holds no Schaeffer studies, so listen to the prehistory. Antheil's A
 ## Read next
 
 This turn belongs to [[period:contemporary]]; see [[instrument:tape-music]], [[glossary:sound-design]] and [[glossary:timbre]].
-
-## Verification notes
-
-For Musique Concrète, 1948, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:sound-design]], [[glossary:timbre]]; timbre references include [[instrument:tape-music]]. The 3 catalogue references (giantmidi-004831, giantmidi-005515, giantmidi-007411) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-After reading the overview of Musique Concrète, 1948, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
-
-One sentence fixes the subject: Schaeffer turned trains and pans into material, making sound itself the stuff of composition. Every reference below serves that sentence rather than opening a different topic.
-
-Historical context is not decoration. The coordinate for [[period:contemporary|Contemporary]] is: 1945 to today: serialism, electronics, minimalism and spectral music run in parallel. Read it beside the dates and places in Musique Concrète, 1948; the timeline separates conditions already present at the time from influences that formed only later.
-
-[[instrument:tape-music|Tape music machines]] supplies a checkable point of timbre: Tape turned a storage medium into an instrument — composition began with sound itself, not the score. Take that description into Musique Concrète, 1948 and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-The easy confusion lies in [[glossary:sound-design|Sound Design]]: Creating sound for picture and music through synthesis, sampling and processing. While reading Musique Concrète, 1948, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
-
-At the level of terms, keep [[glossary:timbre|Timbre]] distinct: Same pitch, same loudness, and still unmistakably two different instruments. Find one concrete occurrence in Musique Concrète, 1948, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-When reading Musique Concrète, 1948, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

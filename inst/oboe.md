@@ -34,11 +34,12 @@ sources:
   - 「音域 B♭3–A6」依通行配器资料（高音可延伸至 C7，属特殊技法）
   - https://www.acs.psu.edu/drussell/Demos.html · 「圆柱管只产生奇次泛音、圆锥管产生全部泛音，因此单簧管超吹得十二度而双簧管超吹得八度」依管乐器声学
   - 「管弦乐团以双簧管的 A 作为全团定音标准」依通行乐团惯例
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -231,7 +232,6 @@ source_level: B
 2. 低纯五度 —— [[instrument:english-horn|英国管]]：名字与英国无关，却是双簧族里最有名的一支。
 
 再比较 [[instrument:bassoon|巴松]]：它把较长的圆锥管折成 U 形，与双簧管共享双簧激励，却有不同的音域、指法和音区色彩。
-
 :::
 
 ::: en

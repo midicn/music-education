@@ -14,11 +14,12 @@ order: 3
 sources:
   - 本页为路径导航，链接目标为已发布条目（2026-12-01 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -63,7 +64,6 @@ source_level: B
 写作者最值得积累的资产不是零散片段，而是可复用的提示词、结构模板、合作者名单和作品档案。
 
 若条件允许，把每周的草稿用固定格式归档：一句核心动机、一段歌词或主题、一个参考录音与下一步修改；几周后回看，就能分辨哪些方法真正提高了完成度。
-
 :::
 
 ::: en
@@ -104,5 +104,4 @@ About 8–10 weeks at 4–6 hours a week. Take lessons 7–13 in the [course cat
 ## Common misconceptions
 
 First, waiting for inspiration is not a delivery process: reliable writing depends on regular capture, drafting and revision, with inspiration arriving faster inside that routine. Second, writing without testing fails: sing or play the melody to check vocal range, lyric stress and space for arrangement. Third, revision is not failure: specific feedback locates problems, and when none arrives you still need checkable acceptance criteria. Archive each week's draft with one core motif, one lyric or theme, one reference and the next edit.
-
 :::

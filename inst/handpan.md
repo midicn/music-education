@@ -29,15 +29,15 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「手碟属**体鸣**的有音高乐器 —— 钢壳本身整体振动」依 Hornbostel–Sachs 分类
   - 「常见音域约 D3–D5（依具体调式而定，通常 8–10 个音）」依通行乐器资料
   - 「2000 年前后由瑞士 PANArt 制成（原名 Hang），2000 年代后各地制作者大量仿制并统称 handpan」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 两个半球，一圈凹陷
 
 2000 年前后，瑞士的 PANArt 把两片钢半球压在一起，在上表面锤出一圈凹陷，手碟就这样出现。每个凹陷是一个音，中心那个最大的叫 ding，通常是主音，也是最低音。
@@ -138,6 +138,18 @@ source_level: B
 {"type":"instrument","gm":"Steel Drums","synth":"metal","phrase":["D3","F3","A3","D4","F4"],"label":"手碟的音区：D3 到 F4（以小调排列为例）","label_en":"A handpan layout — D3 up to F4 (minor scale)","hint":"注意音色的柔和与余音 —— 通用音色表里没有手碟，这里借钢鼓音色近似","hint_en":"Hear the softness and the long tail. General MIDI has no handpan, so a steel-drum sample stands in."}
 ```
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 手碟 |
+| 英文名 | Handpan |
+| 站内分类 | I4 |
+| 一句话 | 两个钢半球压合而成的新体鸣乐器，表面凹陷区各是一个音 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -242,4 +254,16 @@ The volume is small, which suits rooms, streets and small gatherings. What sprea
 {"type":"instrument","gm":"Steel Drums","synth":"metal","phrase":["D3","F3","A3","D4","F4"],"label":"手碟的音区：D3 到 F4（以小调排列为例）","label_en":"A handpan layout — D3 up to F4 (minor scale)","hint":"注意音色的柔和与余音 —— 通用音色表里没有手碟，这里借钢鼓音色近似","hint_en":"Hear the softness and the long tail. General MIDI has no handpan, so a steel-drum sample stands in."}
 ```
 
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 手碟 |
+| English name | Handpan |
+| Site category | I4 |
+| In one line | Two steel hemispheres pressed together — each dent in the surface is a note |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

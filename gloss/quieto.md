@@ -17,11 +17,12 @@ links:
   - "[[glossary:tempo]]"
 sources:
   - quieto 的表情含义，参 The New Grove Dictionary of Music and Musicians, "Expression"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -30,6 +31,8 @@ source_level: C
 应在谱面既定速度中处理平稳的起音、乐句衔接与动态。它与 calmo、tranquillo 的用法有重叠，没有统一的强弱等级。
 
 深入阅读 → [[glossary:calmo]]
+
+在室内乐与声乐段落中，它常提示平稳的呼吸和克制的动态，使音乐保持安静而不失去方向；具体快慢仍以速度标记为准。
 :::
 
 ::: en

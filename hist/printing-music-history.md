@@ -23,11 +23,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Printing and publishing of music".
   - Tim Carter, Music in Late Renaissance and Early Baroque Italy (Amadeus Press).
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -54,30 +55,6 @@ source_level: B
 ## 相关
 
 这条线属于[[period:renaissance]]，向下接[[period:baroque]]，体裁见[[glossary:chanson]]，乐器落到[[instrument:lute]]。
-
-## 延伸核对
-
-《印刷术与音乐传播》时间坐标落在[[period:renaissance]]、[[period:baroque]]；延伸对照围绕[[glossary:chanson]]展开；音色参照可对照[[instrument:lute]]。条目附带的 4 条曲库参照（pdmx-000483、pdmx-000377、pdmx-001622、pdmx-000678）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《印刷术与音乐传播》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：印刷让乐谱成为商品，也让音乐风格跨越国界。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-把《印刷术与音乐传播》放回[[period:renaissance|文艺复兴音乐]]：声部平等、模仿与印刷术，如何让音乐从教堂走向宫廷与市镇。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
-
-把《印刷术与音乐传播》放回[[period:baroque|巴洛克音乐]]：通奏低音、大小调与戏剧性表达，如何催生歌剧、协奏曲与赋格。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
-
-容易混淆的地方在[[glossary:chanson|尚松]]：法语歌曲，从中世纪单声到文艺复兴复调。读《印刷术与音乐传播》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-乐器层面先看[[instrument:lute|鲁特琴]]：梨形琴体、折角背板、多组复弦，文艺复兴与巴洛克的独奏主力。放回《印刷术与音乐传播》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-回看《印刷术与音乐传播》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -104,28 +81,4 @@ Begin with a chanson from Petrucci's circle, its four voices set on one page and
 ## Related
 
 This line belongs to [[period:renaissance]] and leads into [[period:baroque]], with the genre in [[glossary:chanson]] and the instrument in [[instrument:lute]].
-
-## Verification notes
-
-For Printing and the Spread of Music, its time coordinate is [[period:renaissance]], [[period:baroque]]; further reading centres on [[glossary:chanson]]; timbre references include [[instrument:lute]]. The 4 catalogue references (pdmx-000483, pdmx-000377, pdmx-001622, pdmx-000678) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-After reading the overview of Printing and the Spread of Music, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
-
-One sentence fixes the subject: Printing turned scores into goods and let musical styles cross borders. Every reference below serves that sentence rather than opening a different topic.
-
-Put Printing and the Spread of Music back into [[period:renaissance|Renaissance Music]]: Equal voices, imitation and music printing carried music from church to court and town. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
-
-Put Printing and the Spread of Music back into [[period:baroque|Baroque Music]]: Basso continuo, major-minor tonality and dramatic expression gave birth to opera, the concerto and the fugue. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
-
-The easy confusion lies in [[glossary:chanson|Chanson]]: French song, from medieval monody to Renaissance polyphony. While reading Printing and the Spread of Music, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
-
-To hear the instrumental colour of Printing and the Spread of Music concretely, compare [[instrument:lute|Lute]]: Pear-shaped with a ribbed back and several doubled courses — the solo instrument of the Renaissance and Baroque. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
-
-The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-When reading Printing and the Spread of Music, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

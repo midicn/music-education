@@ -24,11 +24,12 @@ instances:
 sources:
   - 节拍器（尤指梅尔策尔节拍器）于 19 世纪初推广，BPM 指每分钟拍数，为音乐史与乐理通行记载
   - rubato 为有意的速度弹性处理，与节拍器等速练习相对，为通行演奏实践表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -119,7 +120,7 @@ source_level: B
       正确用法：练习时跟节拍器（校准），演奏时听自己（表达）
     </text>
     <text x="0" y="148" font-family="system-ui,sans-serif" font-size="11" fill="#C0504A">
-      ⚠️ 人耳对"渐快"极不敏感 —— 节拍器是唯一能客观照出这件事的工具
+      注意： 人耳对"渐快"极不敏感 —— 节拍器是唯一能客观照出这件事的工具
     </text>
   </g>
 </svg>

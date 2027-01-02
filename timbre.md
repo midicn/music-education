@@ -23,11 +23,12 @@ instances:
 sources:
   - 音色的三个物理构成（分音构成、起音包络、共鸣体特性）属音乐声学通行表述
   - 波形（正弦 / 方波 / 锯齿波）与分音构成的关系属信号与声学常识
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

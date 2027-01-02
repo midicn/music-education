@@ -23,11 +23,12 @@ instances:
 sources:
   - https://www.oxfordmusiconline.com/grovemusic · 结构、高地九音与低音 A 470–480 Hz 定音，uilleann 风箱与 regulators、gaida 与 mizwad 分布，参 Wikipedia "Bagpipes" 与 Grove "Bagpipe
   - 曲库无风笛录音，实例取 C1 相关旋律并说明
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -111,7 +112,6 @@ uilleann 用风箱，旋律管可膝上停音，三根 regulators 还能配和�
 1. 气袋是机关：把断续的呼吸变成连续的气压。
 2. 旋律管加持续管：旋律与低音同时出自同一袋气。
 3. 连续有代价：没有换气缝，也几乎没有力度变化；uilleann 用风箱与停音换回了另一种可能。
-
 :::
 
 ::: en

@@ -16,11 +16,12 @@ links:
   - "[[glossary:xipi]]"
 sources:
   - 垛板以垛句堆叠、字多腔少、节奏紧凑的形态与戏剧用途，参《中国音乐词典》与 The New Grove Dictionary of Music and Musicians, "China" 相关条目
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

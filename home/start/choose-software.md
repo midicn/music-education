@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用音乐软件生态观察整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -78,8 +79,7 @@ source_level: B
 - [第 2 课 · 五线谱与谱号](../../course/course-l02-staff/)
 - [第 29 课 · DAW 入门](../../course/course-l29-daw/)
 - [第 31 课 · 用 AI 辅助](../../course/course-l31-ai/)
-
-
+:::
 
 ::: en
 Music software hides one counter-intuitive truth: **most people's problem is not "can't find a good one" but "runs five at once".** When the purpose is unclear, switching apps becomes the only action — and every switch restarts you from zero.
@@ -130,5 +130,4 @@ For the starting question “Choosing Music Software”, the lessons below build
 - [Lesson 2 · The Staff and the Clef](../../course/course-l02-staff/)
 - [Lesson 29 · DAW Introduction](../../course/course-l29-daw/)
 - [Lesson 31 · Working with AI](../../course/course-l31-ai/)
-
-
+:::

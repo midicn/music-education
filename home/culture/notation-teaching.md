@@ -21,11 +21,12 @@ instances:
 sources:
   - 记谱教学顺序争论的通识性整理；不为任何一方背书，具体顺序应按乐器与目标调整
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -149,4 +150,3 @@ Below has a clear contour. **Try this: listen once without looking or playing, t
 - The solfège system (stage one): [[concept:melody-ear-training|Hearing melody]].
 - The written tradition: [[concept:historical-performance|Historical performance practice]].
 :::
-

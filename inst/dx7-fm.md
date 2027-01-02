@@ -34,11 +34,12 @@ sources:
   - **Brian Eno 与 Enya** —— 「**英国制作人 Brian Eno 熟练编程自己的音色，它对他的氛围音乐作品至关重要**」（「甚至他在 U2 的 Where the Streets Have No Name 上演奏」）；「**Tubular Bells 预设 essentially 是新一代音乐人的首选武器，最著名用于 Enya 的首张专辑**」——** FM 的两个极端用户：一个编程（Eno），一个用预设（Enya）**
   - https://www.yamaha.com/en/musical_instrument_guide/ · **衰落与复刻** —— 「**后期 DX7 的声音被视为过时或老套，使用下降**」；「**Dexed——一款 GPL v3 免费插件——紧密建模 DX7 并能加载原版卡匣**」；「**Yamaha 仍造 FM 硬件：reface DX 以四算子 FM 引擎**」——**「Chowning 的数学现在免费可试」**
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「DX7 属**电鸣**（Electrophone · FM 数字合成）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -111,7 +112,7 @@ Hammond 和 Wurlitzer 没要，Yamaha 要了。同一门技术，一边听不懂
     <text x="20" y="312" fill="#E8C547">「十分钟他就懂了……Yamaha 已在数字领域工作」—— 懂的人不是更聪明，是已经在那个世界里</text>
     <text x="20" y="334" font-size="10" fill="#A9A49B">YM2612 进 Sega Genesis —— FM「玻璃质」成了一代游戏机的声带</text>
     <text x="20" y="356" font-size="10" fill="#A9A49B">两极用户：Eno 编程（氛围）· Enya 用预设（Tubular Bells）</text>
-    <text x="20" y="374" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+    <text x="20" y="374" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
   </g>
 </svg>
 ```
@@ -141,6 +142,15 @@ DX7 的不可编程性后来成了它退场的理由，也成了模拟合成器�
 ## 相关条目
 
 进一步对照：[[instrument:prophet-5]]、[[instrument:voltage-control]]、[[instrument:polysynth]]、[[instrument:electric-guitar]]、[[concept:timbre]]、[[concept:harmonic-series]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | DX7 与 FM 合成 |
+| 英文名 | The DX7 and FM synthesis |
+| 站内分类 | I11 |
+| 一句话 | 没有乐器如此完全地拥有一个十年 —— 数字获胜，预设为王 |
 :::
 
 ::: en
@@ -213,7 +223,7 @@ By the time the DX7 appeared in 1983 the same synthesis needed two. At $1,995, w
     <text x="20" y="312" fill="#E8C547">「十分钟他就懂了……Yamaha 已在数字领域工作」—— 懂的人不是更聪明，是已经在那个世界里</text>
     <text x="20" y="334" font-size="10" fill="#A9A49B">YM2612 进 Sega Genesis —— FM「玻璃质」成了一代游戏机的声带</text>
     <text x="20" y="356" font-size="10" fill="#A9A49B">两极用户：Eno 编程（氛围）· Enya 用预设（Tubular Bells）</text>
-    <text x="20" y="374" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+    <text x="20" y="374" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
   </g>
 </svg>
 ```
@@ -243,4 +253,13 @@ The DX7's unprogrammability later became the reason it dated, and the reason ana
 ## Related entries
 
 See also: [[instrument:prophet-5]], [[instrument:voltage-control]], [[instrument:polysynth]], [[instrument:electric-guitar]], [[concept:timbre]], [[concept:harmonic-series]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | DX7 与 FM 合成 |
+| English name | The DX7 and FM synthesis |
+| Site category | I11 |
+| In one line | No instrument owned a decade so completely — digital won, presets ruled |
 :::

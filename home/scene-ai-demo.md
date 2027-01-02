@@ -14,11 +14,12 @@ order: 6
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-11-30 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,8 +58,7 @@ Demo 的用途是让别人听懂你的歌大概长什么样。**它不需要发�
 - [第 31 课 · 用 AI 辅助](../course/course-l31-ai/)
 - [第 29 课 · DAW 入门](../course/course-l29-daw/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
-
-
+:::
 
 ::: en
 A demo exists so someone can hear what the song is. **It does not need release quality, but it must have a complete structure and a hummable melody.**
@@ -96,5 +96,4 @@ To build the foundations behind “A Demo Made with AI”, work through the matc
 - [Lesson 31 · Working with AI](../course/course-l31-ai/)
 - [Lesson 29 · DAW Introduction](../course/course-l29-daw/)
 - [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
-
-
+:::

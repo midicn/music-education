@@ -22,11 +22,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Partita, 用于核对变奏与组曲两义
   - Richard Taruskin, The Oxford History of Western Music, Vol. 2, 用于核对德国键盘组曲的乐章排列
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -51,27 +52,9 @@ source_level: B
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["B3","D4","F#4","B4","A4","F#4","D4","B3"],"label":"萨拉班德的重音","label_en":"The accent of a sarabande","hint":"听第二拍被加重，句尾用装饰音重复一次，舞曲骨架仍在","hint_en":"Hear the weight on the second beat, the phrase repeated with ornaments while the dance frame holds"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《帕蒂塔》时间坐标落在[[period:baroque]]；延伸对照围绕[[glossary:suite]]展开；音色参照可对照[[instrument:harpsichord]]。条目附带的 4 条曲库参照（atepp-002530、atepp-002534、atepp-002539、atepp-002668）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《帕蒂塔》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：既指变奏套曲，也指巴赫的六首键盘舞曲组曲。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-历史背景不是装饰。[[period:baroque|巴洛克音乐]]的坐标是：通奏低音、大小调与戏剧性表达，如何催生歌剧、协奏曲与赋格。读《帕蒂塔》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
-
-容易混淆的地方在[[glossary:suite|组曲]]：一组可独立成章的乐章，常以舞曲为骨架。读《帕蒂塔》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-要把《帕蒂塔》里的器乐色彩听具体，可以对照[[instrument:harpsichord|大键琴]]：键盘拨弦的弦鸣乐器，音量不随触键变化，靠音栓与多排弦改变音色。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
-
-条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-回看《帕蒂塔》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
+[[period:baroque]]、[[glossary:suite]]、[[instrument:harpsichord]]
 :::
 
 ::: en
@@ -95,26 +78,4 @@ Not every partita is a dance suite, since seventeenth-century partitas were ofte
 ```audiolab
 {"type": "instrument", "gm": "Harpsichord", "synth": "plucked", "phrase": ["B3", "D4", "F#4", "B4", "A4", "F#4", "D4", "B3"], "label": "The accent of a sarabande", "label_en": "The accent of a sarabande", "hint": "听第二拍被加重，句尾用装饰音重复一次，舞曲骨架仍在", "hint_en": "Hear the weight on the second beat, the phrase repeated with ornaments while the dance frame holds"}
 ```
-
-## Verification notes
-
-For Partita, its time coordinate is [[period:baroque]]; further reading centres on [[glossary:suite]]; timbre references include [[instrument:harpsichord]]. The 4 catalogue references (atepp-002530, atepp-002534, atepp-002539, atepp-002668) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-The article on Partita already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
-
-One sentence fixes the subject: A set of variations in Italy, a set of keyboard dances in Bach's Germany. Every reference below serves that sentence rather than opening a different topic.
-
-Set the time coordinate first: [[period:baroque|Baroque Music]] — Basso continuo, major-minor tonality and dramatic expression gave birth to opera, the concerto and the fugue. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
-
-At the level of terms, keep [[glossary:suite|Suite]] distinct: A set of self-contained movements, often built on dances. Find one concrete occurrence in Partita, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-[[instrument:harpsichord|Harpsichord]] supplies a checkable point of timbre: The keyboard-plucked chordophone — plucking fixes the volume, so colour comes from stops and string sets. Take that description into Partita and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-When reading Partita, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

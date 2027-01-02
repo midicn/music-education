@@ -14,11 +14,12 @@ order: 9
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -58,11 +59,12 @@ source_level: B
 - [第 25 课 · 打击乐](../course/course-l25-percussion/)
 - [第 26 课 · 民族乐器](../course/course-l26-folk/)
 
-## 交付前自检
+### 交付前自检
 
 - 是否先确认预算、使用场所和维修成本，再决定买新琴还是借琴试学？
 - 是否在店里或向琴主试奏，检查音准、手感与各音区是否均匀？
 - 是否把配件、教材与调音工具计入预算，并保留购买凭证？
+:::
 
 ::: en
 The biggest waste in choosing a child's instrument is not overspending — it is **buying something the child will not touch**. No deliverable here, just one decision.
@@ -100,5 +102,4 @@ To build the foundations behind “A Child's First Instrument”, work through t
 - [Lesson 24 · Winds and Brass](../course/course-l24-winds/)
 - [Lesson 25 · Percussion](../course/course-l25-percussion/)
 - [Lesson 26 · Folk Instruments](../course/course-l26-folk/)
-
-
+:::

@@ -29,15 +29,15 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「砂槌属**体鸣**的无音高乐器 —— 外壳与内部颗粒的共同振动发声」依 Hornbostel–Sachs 分类
   - 「成对使用（一手一支），称 a-xe（左右）或 máraco（右手）与 máraca（左手）」依拉丁音乐传统
   - 「在拉丁节奏组里承担持续的"沙"层，与[[instrument:claves|敲击棒]]的"点"层互补」依通行编配认知
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 两个球，一手一个
 
 砂槌是两个空心球，里面装干籽，下面一根柄。摇的时候籽在壳里来回撞，声音是壳与籽共同的结果。壳用葫芦、木或塑料，籽的大小决定粗细：颗粒大声音粗而疏，颗粒小则细而密。
@@ -109,6 +109,18 @@ source_level: B
 {"type":"instrument","drum":70,"synth":"perc","phrase":[70,70,70,70,70,70],"label":"砂槌的持续摇奏","label_en":"Maracas — a continuous shake","hint":"注意声音是「流」而不是「点」—— 这正是它与敲击棒的分工","hint_en":"Hear a stream rather than points — exactly how it divides the work with claves."}
 ```
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 砂槌 |
+| 英文名 | Maracas |
+| 站内分类 | I4 |
+| 一句话 | 内装干籽的摇奏球，拉丁节奏组的底色 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -184,4 +196,16 @@ To hear what it does, find a Latin groove and put your attention on the high shi
 {"type":"instrument","drum":70,"synth":"perc","phrase":[70,70,70,70,70,70],"label":"砂槌的持续摇奏","label_en":"Maracas — a continuous shake","hint":"注意声音是「流」而不是「点」—— 这正是它与敲击棒的分工","hint_en":"Hear a stream rather than points — exactly how it divides the work with claves."}
 ```
 
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 砂槌 |
+| English name | Maracas |
+| Site category | I4 |
+| In one line | Hollow gourds filled with seeds — the underlay of the Latin rhythm section |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

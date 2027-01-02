@@ -21,11 +21,12 @@ instances:
 sources:
   - Simon Reynolds, Energy Flash（Faber, 1998 及 2013 修订版），用于核对伦敦 jungle 场景与 1990 年代厂牌
   - The Cambridge Companion to Electronic Music, edited by Nick Collins and Julio d'Escrivan（Cambridge University Press, 2007），用于核对碎拍采样与低音写法
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -50,27 +51,9 @@ drum and bass 与 jungle 常被当成同义词，1990 年代两者有场景与�
 {"type":"rhythm","sig":"4/4","pattern":"e s e s e s e s","bpm":172,"cycles":4,"label":"切碎的快拍鼓组","hint":"数军鼓落在哪里，底鼓留白，低音在下面拖长"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《鼓与贝斯》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:sampler]]、[[glossary:syncopation]]展开。条目附带的 3 条曲库参照（groove-000089、groove-000090、oga-000057）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《鼓与贝斯》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：伦敦与布里斯托的快拍舞曲，切碎鼓组与深潜低音撑起 170 BPM 的半速听感。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-把《鼓与贝斯》放回[[period:contemporary|当代]]：1945 至今：序列、电子、极简与频谱并行的时代。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
-
-术语层面要分清[[glossary:sampler|采样器]]：把录音采样映射到键盘演奏的乐器。回到《鼓与贝斯》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-术语层面要分清[[glossary:syncopation|切分]]：把重音放在弱拍或拍与拍之间。回到《鼓与贝斯》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-条目附带的 3 条曲库实例先要读清身份：它们是节奏型或片段，不是某个乐队的历史录音，也不是整首作品的替代。用它们核对速度、重音位置与留白，再把同一套耳朵带回本流派自己的唱片；示例只说明律动骨架，不替风格划定全部边界。
-
-资料边界也要交代：本条目已声明的依据以“Simon Reynolds, Energy Flash（Faber, 1998 及 2013 修订版），用于核对伦敦 jungle 场景与 1990 年代厂牌”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-回看《鼓与贝斯》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
+[[period:contemporary]]、[[glossary:sampler]]、[[glossary:syncopation]]
 :::
 
 ::: en
@@ -94,26 +77,4 @@ Drum and bass and jungle are often used as synonyms; in the 1990s the scenes and
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e s e s e s e s","bpm":172,"cycles":4,"label":"切碎的快拍鼓组","hint":"数军鼓落在哪里，底鼓留白，低音在下面拖长"}
 ```
-
-## Verification notes
-
-For Drum and Bass, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:sampler]], [[glossary:syncopation]]. The 3 catalogue references (groove-000089, groove-000090, oga-000057) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-The article on Drum and Bass already sets out its dates, listening traits and representative figures in a few sections. To hear it as a connected story rather than a list of names, the instruments, concepts and time coordinates mentioned in the text need to be put back in place. What follows does not restate the verdict; it explains what each reference settles, and what the attached catalogue examples can and cannot establish.
-
-One sentence fixes the subject: London and Bristol's fast dance music, where chopped breaks and deep bass create a half-time feel at 170 BPM. Every reference below serves that sentence rather than opening a different topic.
-
-Historical context is not decoration. The coordinate for [[period:contemporary|Contemporary]] is: 1945 to today: serialism, electronics, minimalism and spectral music run in parallel. Read it beside the dates and places in Drum and Bass; the timeline separates conditions already present at the time from influences that formed only later.
-
-[[glossary:sampler|Sampler]] gives a listening cue: An instrument that maps recorded samples across the keyboard. Use it as a ruler on Drum and Bass: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-At the level of terms, keep [[glossary:syncopation|Syncopation]] distinct: Putting the accent on a weak beat, or between beats. Find one concrete occurrence in Drum and Bass, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-The 3 catalogue examples attached to this entry need one caveat first: they are rhythmic patterns or fragments, not historical recordings by a band and not replacements for whole works. Use them to check tempo, accent placement and spacing, then take the same ears back to the genre's own records; an example shows a rhythmic frame, not the whole boundary of a style.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-When reading Drum and Bass, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

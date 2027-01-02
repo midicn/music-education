@@ -29,11 +29,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「大键琴属**弦鸣**乐器（键盘拨弦）」依 Hornbostel–Sachs 分类
   - 「常见音域约 F1–F6，视乐器形制而定」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「拨弦的力度由机械固定，按键快慢不影响音量 —— 因此大键琴不能靠触键控制力度」依乐器声学
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -49,7 +50,7 @@ source_level: B
 | **所属族** | 西洋 · 键盘（拨弦支系）· 同时是**早期乐器** |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，大键琴不在其中 |
 
-> ⚠️ **一个概念上的要点**："不能控制力度"不是缺陷，而是一种音乐语言的起点。
+> 注意： **一个概念上的要点**："不能控制力度"不是缺陷，而是一种音乐语言的起点。
 > 钢琴的强弱来自击弦速度；大键琴的拨子由机械弹起，力度是固定的。
 > 于是巴洛克作曲家不去写"渐强"，而是写：
 > - 音型与装饰（用密度而不是音量做层次）
@@ -230,7 +231,6 @@ source_level: B
 键盘组的下一站是[[instrument:clavichord|击弦古钢琴]] ——
 它能控制力度（甚至能做颤音），但音量小到只能在室内使用。
 再往后是[[instrument:organ|管风琴]]：键盘下的气鸣乐器。
-
 :::
 
 ::: en
@@ -246,7 +246,7 @@ And that single fact of plucking determines its entire musical language.
 | **Family** | Western · Keyboard (plucked branch) · also an **early instrument** |
 | **Bayin** | Not applicable — a Chinese system; the harpsichord is outside it |
 
-> ⚠️ **One conceptual point**: **"no dynamic control" is not a defect; it is the starting point of a musical
+> 注意： **One conceptual point**: **"no dynamic control" is not a defect; it is the starting point of a musical
 > language.**
 > A piano's loudness comes from hammer speed; a harpsichord's plectrum is flipped by a mechanism, so **its
 > dynamics are fixed.** Baroque composers therefore did not write crescendos. They wrote:

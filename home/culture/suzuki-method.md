@@ -21,11 +21,12 @@ instances:
 sources:
   - 铃木教学法流程的通识性介绍；各乐器分支的具体差异与争议不在这里展开
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -165,4 +166,3 @@ Below is simple. Try this: with no prompts, listen two or three times, then hum 
 - The order Suzuki insists on: [[concept:ear-training|Ear training]].
 - What a graded book looks like: [[concept:practice-method|Practice method]].
 :::
-

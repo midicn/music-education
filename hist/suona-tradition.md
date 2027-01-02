@@ -21,11 +21,12 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -53,29 +54,9 @@ source_level: B
 {"type":"instrument","gm":"Shanai","synth":"reed","phrase":["A4","B4","D5","E5","G5","E5","D5","B4","A4"],"label":"唢呐的双簧与吐音（唢呐类音色近似）","label_en":"Suona reed and tonguing, shanai approximation","hint":"借印度唢呐的音色，听双簧的鼻音与连续吐音，再想铜碗怎样把声音送过整条街","hint_en":"A shehnai stands in: hear the nasal double reed and the tonguing, then imagine the brass bell carrying the sound across the street"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《唢呐传统》延伸对照围绕[[glossary:qupai]]展开；音色参照可对照[[instrument:suona]]。条目附带的 4 条曲库参照（essen-001197、essen-000169、essen-000087、chinafolk-007956）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[instrument:suona]]、[[glossary:qupai]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
-
-## 听辨对照与版本说明
-
-理解《唢呐传统》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
-
-先用一句话定位本页：唢呐以双簧哨子和铜碗压过锣鼓，是吹打乐与人生仪礼的领奏。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-要把《唢呐传统》里的器乐色彩听具体，可以对照[[instrument:suona|唢呐]]：木管、铜碗、苇哨的"外来户"—— 音量洪大，而八音只好把它塞进最近的一个旧类别。先确认这件乐器在录音里负责哪一层，再比较它与相邻段落的音区、起音和停顿，避免把“用了某件乐器”直接等同于某种风格。
-
-容易混淆的地方在[[glossary:qupai|曲牌]]：有名字的曲调模板，同一曲牌可以填不同词、变出不同性格。读《唢呐传统》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-条目列出的 4 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-回看《唢呐传统》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
+[[instrument:suona]]、[[glossary:qupai]]
 :::
 
 ::: en
@@ -102,29 +83,4 @@ A common mistake is to hear the suona as mere noise for weddings and funerals. I
 ```audiolab
 {"type":"instrument","gm":"Shanai","synth":"reed","phrase":["A4","B4","D5","E5","G5","E5","D5","B4","A4"],"label":"Suona reed and tonguing, shanai approximation","label_en":"Suona reed and tonguing, shanai approximation","hint":"A shehnai stands in: hear the nasal double reed and the tonguing, then imagine the brass bell carrying the sound across the street","hint_en":"A shehnai stands in: hear the nasal double reed and the tonguing, then imagine the brass bell carrying the sound across the street"}
 ```
-
-## Verification notes
-
-For The Suona Tradition, further reading centres on [[glossary:qupai]]; timbre references include [[instrument:suona]]. The 4 catalogue references (essen-001197, essen-000169, essen-000087, chinafolk-007956) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[instrument:suona]], [[glossary:qupai]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
-
-## Listening cross-references and version notes
-
-The Suona Tradition can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: A double reed in a wooden cone with a brass bell, the suona leads wind-and-percussion bands at weddings, funerals and temple fairs. Every reference below serves that sentence rather than opening a different topic.
-
-To hear the instrumental colour of The Suona Tradition concretely, compare [[instrument:suona|Suona]]: A wooden pipe with a bronze bell and a reed — an import so loud that the bayin could only file it under the nearest old category. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
-
-[[glossary:qupai|Qupai]] gives a listening cue: A named tune template — one qupai, many texts and many moods. Use it as a ruler on The Suona Tradition: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-The 4 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-When reading The Suona Tradition, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

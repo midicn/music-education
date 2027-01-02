@@ -14,11 +14,12 @@ order: 8
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -58,8 +59,7 @@ source_level: B
 - [第 10 课 · 曲式](../course/course-l10-form/)
 - [第 12 课 · 中国音乐元素](../course/course-l12-chinese/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
-
-
+:::
 
 ::: en
 School projects usually lose marks for **wrong format, incomplete structure or missing the brief**, not for lack of invention.
@@ -98,5 +98,4 @@ To build the foundations behind “A School Music Project”, work through the m
 - [Lesson 10 · Musical Form](../course/course-l10-form/)
 - [Lesson 12 · Chinese Musical Elements](../course/course-l12-chinese/)
 - [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
-
-
+:::

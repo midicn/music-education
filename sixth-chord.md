@@ -24,11 +24,12 @@ instances:
 sources:
   - 六和弦 = 三和弦 + 六度（根音到六度为大六度或小六度），属和声学通则
   - 六和弦与七和弦的第一转位在音高上重合但功能不同，为通行和声学表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

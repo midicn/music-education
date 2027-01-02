@@ -23,11 +23,12 @@ instances:
 sources:
   - 施米特生平、罗马大奖与巴黎时期，参 The New Grove Dictionary of Music and Musicians 的 Schmitt 条目
   - 施米特钢琴作品的体裁与出版情况，参通行法国二十世纪钢琴音乐研究；实例说明由本站撰写
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,13 +58,9 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["D3","A3","C#4","F4","E4","C#4","A3","D3"],"label":"施米特：把和弦堆成重量","label_en":"Schmitt: stacking chords into weight","hint":"借钢琴近似他的织体，听低音与中声部同时压住，旋律只剩一条窄缝。真正的《阴影》层数更多，音量也更满。","hint_en":"A piano stands in for his texture: hear bass and middle voices pressing together while the melody keeps only a narrow gap. The real Ombres has more layers and a fuller dynamic."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《施米特》时间坐标落在[[period:modern]]；延伸对照围绕[[glossary:harmony]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-003810、giantmidi-003812、giantmidi-003823、giantmidi-003820）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[period:modern]]、[[instrument:piano]]、[[glossary:harmony]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[period:modern]]、[[instrument:piano]]、[[glossary:harmony]]
 :::
 
 ::: en
@@ -92,13 +89,4 @@ Schmitt founded no school, but his sense of sonority reached later French compos
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["D3","A3","C#4","F4","E4","C#4","A3","D3"],"label":"Schmitt: stacking chords into weight","label_en":"Schmitt: stacking chords into weight","hint":"A piano stands in for his texture: hear bass and middle voices pressing together while the melody keeps only a narrow gap. The real Ombres has more layers and a fuller dynamic.","hint_en":"A piano stands in for his texture: hear bass and middle voices pressing together while the melody keeps only a narrow gap. The real Ombres has more layers and a fuller dynamic."}
 ```
-
-## Verification notes
-
-For Florent Schmitt, its time coordinate is [[period:modern]]; further reading centres on [[glossary:harmony]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-003810, giantmidi-003812, giantmidi-003823, giantmidi-003820) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[period:modern]], [[instrument:piano]], [[glossary:harmony]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

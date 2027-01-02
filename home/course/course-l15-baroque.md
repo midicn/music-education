@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 上一课你听了单声部的源头。这一课音乐"变复杂"了——**文艺复兴**让复调成熟，**巴洛克**把复调推到高峰（巴赫），还诞生了歌剧。听这一时期，你听到的是"多条旋律交织的精美机器"。
 
 ## 这节课你将学到
@@ -77,14 +77,12 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [想听懂古典音乐，从哪开始](../../start/goal-classical/)
-
-
+:::
 
 ::: en
-
 In lesson fourteen you heard the monophonic source. This lesson music "gets complex" — the **Renaissance** matured polyphony, the **Baroque** pushed it to its peak (Bach), and opera was born. Hearing this period, you hear "a fine machine of interwoven lines".
 
 ## What you will learn in this lesson
@@ -141,5 +139,4 @@ Lesson 16, "Classical period": Haydn and Mozart — clarity, balance, homophonic
 The concepts in “Lesson 15 · Renaissance and Baroque” recur in the scenarios and starting questions below; test them against each practice task and self-check as you go — focus: Polyphony at its peak, opera born, Bach and Handel — music moves from one line to interwoven lines.
 
 - [Want to Understand Classical Music?](../../start/goal-classical/)
-
-
+:::

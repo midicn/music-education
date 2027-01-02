@@ -17,11 +17,12 @@ links:
   - "[[glossary:march]]"
 sources:
   - 波尔卡的来源与节奏特征，参 The New Grove Dictionary of Music and Musicians, "Polka"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

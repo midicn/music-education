@@ -18,11 +18,12 @@ links:
 sources:
   - "https://www.chambermusicsociety.org/about-the-music/appreciation/the-string-quartet"
   - 弦乐四重奏的编制、海顿的奠基与四声部写作传统，参 The New Grove Dictionary of Music and Musicians, "String quartet"
-updated: 2026-11-02
+updated: 2027-01-02
 reviewed_on: 2026-11-02
 next_review: 2027-05-01
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

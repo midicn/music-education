@@ -29,11 +29,12 @@ sources:
   - 「音域约 B♭1–B♭4」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「阀门的作用是扩展低音区（把位 7 无法到达的音靠阀门补齐）」依管乐器声学
   - 「低音长号与次中音长号是两支独立的乐器，管径与喇叭口都不同」依乐器制作与配器通识
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -50,7 +51,7 @@ source_level: B
 | **所属族** | 西洋 · 铜管（长号族 · 低音支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，低音长号不在其中 |
 
-> ⚠️ 一个概念上的要点：阀门在长号上的作用与在[[instrument:trumpet|小号]]上不同。
+> 注意： 一个概念上的要点：阀门在长号上的作用与在[[instrument:trumpet|小号]]上不同。
 > 小号用阀门代替滑管（全部音靠阀门组合）；长号用阀门补充滑管（只在滑管够不到的地方用）。
 > 所以低音长号是两种技术并存的一件乐器：
 > 主要靠把位，阀门只负责把低音区"补到底"。
@@ -148,7 +149,7 @@ source_level: B
 {"type":"instrument","gm":"Trombone","synth":"brass","phrase":["B♭1","B♭2","F2","B♭2","F3"],"label":"低音长号的低音区：B♭1 到 F3","label_en":"The bass trombone's low register — B♭1 up to F3","hint":"注意比次中音长号更厚更沉的音色 —— 通用音色表里没有低音长号，这里借长号音色近似","hint_en":"Hear the extra weight and depth. General MIDI has no bass trombone, so a tenor sample stands in."}
 ```
 
-> ⚠️ 关于试听：通用音色表（General MIDI）里没有低音长号。
+> 注意： 关于试听：通用音色表（General MIDI）里没有低音长号。
 > 上面播放的是次中音长号音色 —— 音区接近，但管径带来的厚度听不到。
 
 ## 演奏技法
@@ -198,7 +199,6 @@ source_level: B
 
 前两件是"音区介于长号与大号之间"与"为行进而改造的大号"，
 最后一件则是号嘴与管身可以分别选配的实证 —— 值得单独看。
-
 :::
 
 ::: en
@@ -215,7 +215,7 @@ low enough**, and the slide cannot reach further — so a valve supplies the las
 | **Family** | Western · Brass (trombone family, bass branch) |
 | **Bayin** | Not applicable — a Chinese system; the bass trombone is outside it |
 
-> ⚠️ **One conceptual point**: **a valve does a different job on a trombone than on a
+> 注意： **One conceptual point**: **a valve does a different job on a trombone than on a
 > [[instrument:trumpet|trumpet]].** A trumpet's valves **replace** the slide (all notes come from valve
 > combinations); a trombone's valve supplements it (used only where the slide cannot reach).
 > So the bass trombone is an instrument where two technologies coexist:
@@ -317,7 +317,7 @@ Four cues:
 {"type":"instrument","gm":"Trombone","synth":"brass","phrase":["B♭1","B♭2","F2","B♭2","F3"],"label":"低音长号的低音区：B♭1 到 F3","label_en":"The bass trombone's low register — B♭1 up to F3","hint":"注意比次中音长号更厚更沉的音色 —— 通用音色表里没有低音长号，这里借长号音色近似","hint_en":"Hear the extra weight and depth. General MIDI has no bass trombone, so a tenor sample stands in."}
 ```
 
-> ⚠️ On the audio: the General MIDI set has no bass trombone. A tenor trombone sample plays
+> 注意： On the audio: the General MIDI set has no bass trombone. A tenor trombone sample plays
 > above — the register is close, but the extra weight of the wider bore is absent.
 
 ## Playing techniques

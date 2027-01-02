@@ -21,11 +21,12 @@ instances:
 sources:
   - 对照线——**drum-kit（西洋爵士鼓组）**：一个徒手三音一个鼓槌全套 · 一个请柬一个表演；**808**：两件改变世界的鼓——一件靠废件晶体管，一件靠一句谚语；**talking-drum（沙漏形腋夹调音的对话鼓）**：沙漏形腋夹调音的真正信号鼓——金贝鼓「会说话」是修辞，对话鼓「会说话」是字面（两种「鼓语」的分界：djembe 讲故事，talking drum 传讯息）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -113,6 +114,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:drum-kit]]、[[concept:timbre]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 金贝鼓 |
+| 英文名 | The djembe |
+| 站内分类 | I12 |
+| 一句话 | 名字是一句谚语，乐器是一个集会 —— 一件谁都能打的鼓 |
 :::
 
 ::: en
@@ -200,4 +210,13 @@ Traditionally men play the djembe and dunun, while women usually play the sheker
 ## Related entries
 
 See also: [[instrument:drum-kit]], [[concept:timbre]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 金贝鼓 |
+| English name | The djembe |
+| Site category | I12 |
+| In one line | The name is a proverb, the instrument is a gathering — a drum anyone may play |
 :::

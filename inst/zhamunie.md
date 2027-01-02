@@ -25,11 +25,12 @@ sources:
  - **名称（一句评价）**：「藏语中『**扎木**』意为**声音**，『**聂**』意为**悦耳好听**，因此『扎木聂』的意思是**声音悦耳的琴**」；「藏语：སྒྲ་སྙན་，威利转写 sgra snyan……藏语中意为『**悦耳的琴音**』」；「藏语『扎』是声音，『聂』为悦耳好听之意，『扎木聂』意为**悦耳的琴声**」；「『扎』意为音，『年』（或『念』）意为悦耳，合起来意为『**悦耳动听之声**』」；别名：「曾译称扎年 · 木聂 · 占木聂 · 扎木年」，「不同地区或文献中，还有『**拜翁**』『**拜帛**』『**归布**』等别名」；汉语俗称「**六弦琴**」依藏学与非遗资料
  - **起源三说与传说**：「其起源众说不一，约略有 3 种说法：① **古代由印度传入西藏的一种多弦乐器演变而成**；② 部分学者认为**唐代从内地传入**西藏的乐器；③ **多数西藏学者认为源于西藏本土，是藏族自己创造的乐器**」；「据藏文史书《**红史**》载，扎木聂于唐代从内地传入」；「也有**神话传说将其与『妙音天女』相联系**」；「早在 1300 多年的松赞干布时期以前，就有了较完整的歌舞……从古代壁画上，可见到既有用手拔弹的札木聂，**也有用弓拉奏的札木聂**」依藏学与非遗资料
  - 「札木聂属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -93,7 +94,7 @@ source_level: B
  </g>
  <text x="20" y="330" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">音箱上部较小、呈棱形，下部较大、呈椭圆形 —— 整体像「切开的葫芦」；藏族俗称这一部件叫「池塘」。</text>
  <text x="20" y="352" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">面皮通常蒙蟒皮或羊皮（另有山羊皮 · 獐子皮 · 鱼皮等）；琴杆比一般乐器长，而且「无品」。</text>
- <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：蒙皮与弦组按文字描述绘制，非实物比例。</text>
+ <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：蒙皮与弦组按文字描述绘制，非实物比例。</text>
 </svg>
 ```
 
@@ -116,7 +117,7 @@ source_level: B
 > 阿里风格 · 定日风格 · 拉孜风格 · 拉萨风格 · 贡布风格和安多风格等主要风格流派。」
 
 同一件琴、同一个名字，在高原上按地区分成了六种弹法。
-（⚠️ 藏区各地（西藏 · 青海 · 四川 · 云南 · 甘肃）风格不同，这也是它"流派"多的原因；
+（注意： 藏区各地（西藏 · 青海 · 四川 · 云南 · 甘肃）风格不同，这也是它"流派"多的原因；
 这里只列来源给出的六个风格名，不作地图式断言。）
 
 ## 弦子与弹唱
@@ -140,25 +141,25 @@ source_level: B
 - 2014 年：「扎年琴制作技艺」入选第四批国家级非遗 —— 手艺本身也被保护了；
 - 2026 年 7 月 26 日：青海省海南藏族自治州共和县组织 626 名演奏者的
  「最大规模藏族扎木念弹唱」，并获得世界纪录认证；
-- ⚠️ 也记下它的一条古老线索：「从古代壁画上，可见到既有用手拔弹的札木聂，也有用弓拉奏的札木聂」——
+- 注意： 也记下它的一条古老线索：「从古代壁画上，可见到既有用手拔弹的札木聂，也有用弓拉奏的札木聂」——
  同一件乐器，历史上曾有两种奏法。
 
 ## 音域
 
 ```range
-{"range":"E3–G5","caption":"札木聂的音域（以常见六弦 · 四度定弦示意）","caption_en":"Zhamunie range — the common six-string fourths tuning","note":"札木聂属弹拨弦鸣乐器。张六弦，相邻两弦各为一组、分三组；按四度（或四 · 五度）关系定弦，常见定弦一记 E3 · A3 · D4 · G4，另记六弦分三组按 a · d¹ · g 等。⚠️ 未见公开的实测音域记载，本图按四度定弦取约两个八度余示意，不代表实测值。记谱即实音。"}
+{"range":"E3–G5","caption":"札木聂的音域（以常见六弦 · 四度定弦示意）","caption_en":"Zhamunie range — the common six-string fourths tuning","note":"札木聂属弹拨弦鸣乐器。张六弦，相邻两弦各为一组、分三组；按四度（或四 · 五度）关系定弦，常见定弦一记 E3 · A3 · D4 · G4，另记六弦分三组按 a · d¹ · g 等。注意： 未见公开的实测音域记载，本图按四度定弦取约两个八度余示意，不代表实测值。记谱即实音。"}
 ```
 
 ## 常见误解
 
-- "它是从内地传去的。" ⚠️ 三种起源说并存：印度传来演变说 · 唐代自内地传入说（《红史》有此记）·
+- "它是从内地传去的。" 注意： 三种起源说并存：印度传来演变说 · 唐代自内地传入说（《红史》有此记）·
  多数西藏学者认为源于西藏本土；另有与"妙音天女"相联系的神话传说。并列备查。
-- "六弦琴就是有六组弦。" ⚠️ 是六根弦 · 两弦一组 · 共三组；而且形制不止六弦
+- "六弦琴就是有六组弦。" 注意： 是六根弦 · 两弦一组 · 共三组；而且形制不止六弦
  （另记有三弦 · 四弦 · 八弦等）。
-- "长颈弹拨都有品。" ⚠️ 它「无品」—— 在这一点上，它和都塔尔 · 弹布尔 · 冬不拉都不一样。
-- "它只是伴奏。" ⚠️ 也可独奏，独奏曲目多为歌舞伴奏曲（《阿妈勒火》《达娃雄奴》《耶几长木》）；
+- "长颈弹拨都有品。" 注意： 它「无品」—— 在这一点上，它和都塔尔 · 弹布尔 · 冬不拉都不一样。
+- "它只是伴奏。" 注意： 也可独奏，独奏曲目多为歌舞伴奏曲（《阿妈勒火》《达娃雄奴》《耶几长木》）；
  且弹唱形式本身已是国家级非遗。
-- "名字是音译的空壳。" ⚠️ 恰恰相反：它的名字是有意思的 ——
+- "名字是音译的空壳。" 注意： 恰恰相反：它的名字是有意思的 ——
  「声音悦耳的琴」；这组唯一一个"评价式"的名字。
 
 ## 音色与听辨
@@ -193,7 +194,6 @@ source_level: B
 而它在这片土地上，常常和木卡姆一起被想起。
 
 [[instrument:kalong|卡龙]]。
-
 :::
 
 ::: en
@@ -258,7 +258,7 @@ opinion.**
  </g>
  <text x="20" y="330" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">A rhomboid top and oval bottom make it "a cut-open gourd"; Tibetans call the box a "pond."</text>
  <text x="20" y="352" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Face usually python or sheep skin (also goat, deer, fish); the neck is longer than most and "has no frets."</text>
- <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic: skin and string pairs after the text, not to scale.</text>
+ <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic: skin and string pairs after the text, not to scale.</text>
 </svg>
 ```
 
@@ -282,7 +282,7 @@ The zhamunie gives a tidier proof — six style schools:
 > Amdo** style schools."
 
 One instrument, one name, six ways of playing on one plateau.
-(⚠️ Tibetan areas differ across Tibet, Qinghai, Sichuan, Yunnan and Gansu, which is part of why the styles
+(注意： Tibetan areas differ across Tibet, Qinghai, Sichuan, Yunnan and Gansu, which is part of why the styles
 multiply; only the six names the source gives are listed here, with no map drawn.)
 
 ## Song and dance
@@ -305,26 +305,26 @@ its music is not for listening to but for moving together.
  protected**;
 - 26 July 2026: Gonghe County, Qinghai, gathered 626 players for the "largest Tibetan zhamunie
  singing" event, certified as a world record;
-- ⚠️ And an old clue: "on ancient murals one sees zhamunies both plucked by hand and bowed" —
+- 注意： And an old clue: "on ancient murals one sees zhamunies both plucked by hand and bowed" —
  one instrument, two historical techniques.
 
 ## Range
 
 ```range
-{"range":"E3–G5","caption":"札木聂的音域（以常见六弦 · 四度定弦示意）","caption_en":"Zhamunie range — the common six-string fourths tuning","note":"札木聂属弹拨弦鸣乐器。张六弦，相邻两弦各为一组、分三组；按四度（或四 · 五度）关系定弦，常见定弦一记 E3 · A3 · D4 · G4，另记六弦分三组按 a · d¹ · g 等。⚠️ 未见公开的实测音域记载，本图按四度定弦取约两个八度余示意，不代表实测值。记谱即实音。"}
+{"range":"E3–G5","caption":"札木聂的音域（以常见六弦 · 四度定弦示意）","caption_en":"Zhamunie range — the common six-string fourths tuning","note":"札木聂属弹拨弦鸣乐器。张六弦，相邻两弦各为一组、分三组；按四度（或四 · 五度）关系定弦，常见定弦一记 E3 · A3 · D4 · G4，另记六弦分三组按 a · d¹ · g 等。注意： 未见公开的实测音域记载，本图按四度定弦取约两个八度余示意，不代表实测值。记谱即实音。"}
 ```
 
 ## Common misconceptions
 
-- "It came from the Central Plains." ⚠️ Three origins coexist: an Indian multi-string ancestor, **a
+- "It came from the Central Plains." 注意： Three origins coexist: an Indian multi-string ancestor, **a
  Tang-dynasty arrival from the interior (recorded in the Red Annals), and most Tibetan scholars'
  view that it is native; plus a myth linking it to the goddess of music. Set side by side.**
-- "Six-string means six courses." ⚠️ Six strings, two to a pair, three pairs; and other versions
+- "Six-string means six courses." 注意： Six strings, two to a pair, three pairs; and other versions
  exist (three-, four-, eight-string).
-- "Long-necked lutes all have frets." ⚠️ This one is fretless — unlike the dutar, tanbur and dombra.
-- "It only accompanies." ⚠️ It also solos (mostly dance tunes: Ama Lehua, Dawa Shungnu, *Yiji
+- "Long-necked lutes all have frets." 注意： This one is fretless — unlike the dutar, tanbur and dombra.
+- "It only accompanies." 注意： It also solos (mostly dance tunes: Ama Lehua, Dawa Shungnu, *Yiji
  Changmu*) — and its song form is itself national heritage.
-- "The name is an empty transliteration." ⚠️ The opposite: it means "**the instrument with a pleasing
+- "The name is an empty transliteration." 注意： The opposite: it means "**the instrument with a pleasing
  sound" — the only "review-style" name in this batch.**
 
 ## Timbre, and how to hear it

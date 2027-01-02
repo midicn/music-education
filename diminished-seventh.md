@@ -25,11 +25,12 @@ instances:
 sources:
   - 减七和弦 = 三个减三度叠置（共四个音、根音到七音为减七度），属和声学通则
   - 因结构等距对称而只有三种不同形态、且含两个三全音，为通行和声学表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

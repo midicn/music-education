@@ -23,11 +23,12 @@ instances:
 sources:
   - 阿尔坎生平、巴黎音乐学院经历与作品编号，参 The New Grove Dictionary of Music and Musicians, "Alkan, Charles-Valentin"
   - 钢琴独奏交响化的写法与 Op.39 的结构，参通行阿尔坎研究；实例 why 为本站听辨提示
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -66,9 +67,9 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C2","G2","C3","E3","G3","C4","G3","E3","C3","G2"],"label":"阿尔坎的低音——一架钢琴撑起乐队","label_en":"Alkan's bass: one piano carrying an orchestra","hint":"借钢琴低音区近似，听和弦底部的重量与上方的层次。真正的 Op.39 还要求左手独立成线，这条短句只示范音区。","hint_en":"A piano's low register stands in: hear the weight at the bottom of the chord and the layers above. The real Op.39 asks the left hand to be an independent line; this short phrase only shows the register."}
 ```
 
-## 延伸核对
+### 关联条目
 
-《阿尔坎》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:etude]]展开；音色参照可对照[[instrument:piano]]。条目附带的 4 条曲库参照（giantmidi-001994、giantmidi-002012、giantmidi-002009、giantmidi-002035）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
+[[period:romantic]]、[[instrument:piano]]、[[glossary:etude]]
 :::
 
 ::: en
@@ -106,10 +107,4 @@ Alkan's reputation was modest in his lifetime, and Busoni and later pianists bro
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C2","G2","C3","E3","G3","C4","G3","E3","C3","G2"],"label":"Alkan's bass: one piano carrying an orchestra","label_en":"Alkan's bass: one piano carrying an orchestra","hint":"A piano's low register stands in: hear the weight at the bottom of the chord and the layers above. The real Op.39 asks the left hand to be an independent line; this short phrase only shows the register.","hint_en":"A piano's low register stands in: hear the weight at the bottom of the chord and the layers above. The real Op.39 asks the left hand to be an independent line; this short phrase only shows the register."}
 ```
-
-## Verification notes
-
-For Charles-Valentin Alkan, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:etude]]; timbre references include [[instrument:piano]]. The 4 catalogue references (giantmidi-001994, giantmidi-002012, giantmidi-002009, giantmidi-002035) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
 :::

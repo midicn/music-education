@@ -23,11 +23,12 @@ instances:
 sources:
   - 方法性建议，综合通用器乐教学经验整理，不涉及外部数据引用
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -88,8 +89,7 @@ source_level: B
 - [第 24 课 · 木管铜管](../../course/course-l24-winds/)
 - [第 25 课 · 打击乐](../../course/course-l25-percussion/)
 - [第 26 课 · 民族乐器](../../course/course-l26-folk/)
-
-
+:::
 
 ::: en
 Choosing an instrument is like trying on shoes: spec sheets — price, difficulty, volume — narrow the field, but the decision needs you walking two steps in them.
@@ -149,5 +149,4 @@ For the starting question “Want to Learn an Instrument? Your First Move”, th
 - [Lesson 24 · Winds and Brass](../../course/course-l24-winds/)
 - [Lesson 25 · Percussion](../../course/course-l25-percussion/)
 - [Lesson 26 · Folk Instruments](../../course/course-l26-folk/)
-
-
+:::

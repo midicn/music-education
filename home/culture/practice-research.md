@@ -21,11 +21,12 @@ instances:
 sources:
   - 练习研究常见结论的通识性转述；不引用具体研究编号与统计数字，读者若需结论出处请查原始文献
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -187,4 +188,3 @@ Below, the third and fourth notes involve a small leap. **Played slowly you hear
 - Separating the hands: [[concept:hands-separate|Practising hands separately]].
 - Where feedback comes from: [[concept:recording-self-assessment|Recording and self-assessment]].
 :::
-

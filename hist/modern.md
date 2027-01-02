@@ -27,11 +27,12 @@ sources:
   - Taruskin, Music in the Early Twentieth Century（Oxford, 2010），用于核对 1900–1945 的流派与作品年代
   - Grove Music Online 的 Atonality、Twelve-note music、Neoclassicism 条目，用于交叉核对
   - midi-lib v1.23 catalog 的时期与许可字段，用于实例核验
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

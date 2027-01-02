@@ -26,11 +26,12 @@ sources:
   - The Garland Encyclopedia of World Music, Volume 6：The Middle East, Routledge.
   - The Metropolitan Museum of Art, "Ancient Near Eastern Art" collection, essays on music and instruments.
   - The British Museum, "Ancient Mesopotamia" collection, object records for the Ur lyres.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

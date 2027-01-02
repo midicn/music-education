@@ -24,11 +24,12 @@ instances:
 sources:
   - 高潮的常见塑造手段（音高顶点、密度、力度、和声张力、织体厚度）为曲式与旋律分析通行表述
   - "黄金分割点出现高潮"属统计倾向而非规则，为通行学术讨论中的谨慎表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

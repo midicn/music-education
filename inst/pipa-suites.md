@@ -25,16 +25,17 @@ sources:
  - **文曲与武曲的定义**：文曲「**风格雅致，速度徐缓力度轻柔，被视为阴柔特质**；名曲《**夕阳箫鼓**》为典型文曲——以多段落描绘春江月夜胜景。其他流行文曲含《**月儿高**》《**塞上曲**》《**普庵咒**》」；「特点在于**概括性 · 抒情性**。演奏技法上**侧重左手的旋律性**」；武曲「**气势雄浑，被视为阳刚特质，演奏速度迅疾力度强劲**。最负盛名者为《**十面埋伏**》，描绘历史上公元前 202 年……刘邦运用多重伏击战术在该战役中击溃项羽。曲中运用特殊琵琶技法**模拟战马狂乱奔嘶 · 士兵嘶喊与兵戈撞击之声**，共同构建古战场声景画卷」；「其他著名武曲含《**海青拿天鹅**》《**霸王卸甲**》《**将军令**》」；「特点在于**写实性 · 叙事性**。演奏技法上**侧重右手**的相关技法使用」依新格罗夫与中国音乐学院资料
  - **技法分野与口诀**：文曲「多用**推 · 拉 · 吟 · 揉 · 带 · 打 · 长轮 · 泛音**等技巧」；武曲「多用**扫 · 拂 · 煞音 · 绞弦 · 推拼双弦 · 拍 · 提 · 满轮**等技巧」；两曲之别**也称「文套 · 武套」**；李芳园 1895 年《**南北派十三套大曲琵琶新谱**》原话：「**文曲宜静 · 宜有余音；武曲宜威 · 宜雄壮。按板传声，宽紧相间，缓急得宜**」——「就是明清以来琵琶演奏艺术『文』『武』之别的**历史经验总结**」依国学院与辞书资料
  - **分类的由来（这把尺子很老）**：「这些版本（清代刊行的琵琶谱集）已开始根据**音乐结构特征**，将众多的传统曲目分为『**大曲**』和『**小曲**』；根据**音乐风格和演奏手法**划分为『**武曲**』和『**文曲**』」； 华秋苹《琵琶谱》里就叫「**文板**」（即文曲）与「**武板**」（即武曲）——卷上北派王君锡传谱分「文板」5 曲（《正板》《素串》等）·「武板」7 曲（《葡萄轮》《下去罗》等）；卷中浙派陈牧夫传谱分「文板」18 曲（《思春》《昭君怨》等）·「武板」12 曲（《艳阳天》《范阳州》等）依国学院资料
- - **第一部刊印琵琶谱**：「**1818 年清代华秋苹编订的《南北二派秘本琵琶谱》为中国首部正式刊行琵琶曲集**」（又称《华秋苹琵琶谱》· 简称《华氏谱》· 共 3 卷；辑录《十面埋伏》《月儿高》等 68 首南北派乐曲）；「先后出版三次」； 华秋苹「**参照琴的减字谱法**，拟订了比较完整的琵琶指法谱字（**左手指法 16 · 右手指法 8**），对琵琶的**定弦 · 把位 · 指法**等加以规范化」；「《十面埋伏》（又称《淮平楚》，在《华氏谱》中名为《十面》）的完整乐谱最早就见于此」依辞书资料（⚠️ 刊行年各处作 1818 或 1819，**并列**）
+ - **第一部刊印琵琶谱**：「**1818 年清代华秋苹编订的《南北二派秘本琵琶谱》为中国首部正式刊行琵琶曲集**」（又称《华秋苹琵琶谱》· 简称《华氏谱》· 共 3 卷；辑录《十面埋伏》《月儿高》等 68 首南北派乐曲）；「先后出版三次」； 华秋苹「**参照琴的减字谱法**，拟订了比较完整的琵琶指法谱字（**左手指法 16 · 右手指法 8**），对琵琶的**定弦 · 把位 · 指法**等加以规范化」；「《十面埋伏》（又称《淮平楚》，在《华氏谱》中名为《十面》）的完整乐谱最早就见于此」依辞书资料（注意： 刊行年各处作 1818 或 1819，**并列**）
  - **第三类（综合）**：「琵琶**大曲**综合运用琵琶**文曲 · 武曲的表现手法和演奏风格**，表演上较为自由。代表曲目：《**阳春古曲**》《**普庵咒**》《**水龙吟**》等」；「《十面埋伏》……为**叙事性多段体结构**」，「在刘德海的演奏版本中，全曲由**八段**组成：【**列营】【擂鼓】【走队】【排阵】【埋伏】【小战】【呐喊】【追击**】」，其中「【**埋伏**】一段中，递升递降的旋律，加以速度和力度的渐增，表现了楚军被围得水泄不通，伏兵重重的场景」依中国音乐学院资料
  - **流派与传承群体**：「据华秋萍 1819 年《琵琶谱》载，当时存**南 · 北两派**。至 19 世纪末 20 世纪初，江南（长江下游）地区形成四派：**无锡派 · 平湖派 · 崇明派 · 浦东派**，均以发源地命名」；「1920—30 年代，上海**汪昱庭**（1872—1951）代表的新流派成型」；「同期，**王露**（1877—1921）代表的早期**北派**主要存续于**山东省**」；「诸派差异体现于不同曲目 · 演奏技法及对同曲的相异诠释，然**整体皆属文人传统范畴**，共享诸多基本特征与曲目」依新格罗夫与辞书资料
  - **尺子量不到的地方**：「**低社会地位乐人**是传承琵琶独奏的另一群体。他们于**街头茶馆**奏琵琶谋生，音乐依赖**口传**，曲目多采自**民歌或地方戏曲**。《**龙船**》为其典型曲目——描绘民间节庆龙舟竞渡的市井喧腾场景，由若干『**锣鼓段**』（模仿打击乐音响）与民歌曲调段落交替构成。盲人乐师**阿炳**（1893—1950）是该群体杰出代表」；「约 1920 年代起，现代知识分子群体开始影响琵琶独奏传统……按**十二平均律**重置品位，采用**简谱或五线谱**记谱……**刘天华**1927 年作《改进操》与《歌舞引》为此类创作典范。具影响力的现代教育家包括**卫仲乐 · 林石城**」依新格罗夫音乐与音乐家辞典
  - **明清流派源流**：「明清时期形成**浙江 · 直隶 · 无锡**等流派，其中无锡派华秋苹融合南北技法编撰《华氏谱》」；「清朝乾嘉时期……中国琵琶大体分为南北两系，**南以浙江陈牧夫为代表，北则以直隶王君锡为翘首**」依辞书资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -84,7 +85,7 @@ source_level: B
  <text x="386" y="270">《十面埋伏》《霸王卸甲》</text>
  <text x="386" y="288">《海青拿天鹅》《将军令》</text>
  </g>
- <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 曲目位置按来源给出的分类示意（同一曲在各派谱本中或有出入）；两轴本身出自来源原话。</text>
+ <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 曲目位置按来源给出的分类示意（同一曲在各派谱本中或有出入）；两轴本身出自来源原话。</text>
 </svg>
 ```
 
@@ -128,7 +129,7 @@ source_level: B
  </g>
  <text x="20" y="306" font-family="system-ui,sans-serif" font-size="11" fill="#E8C547">口令（李芳园 1895《南北派十三套大曲琵琶新谱》）：文曲宜静 · 宜有余音；武曲宜威 · 宜雄壮。</text>
  <text x="20" y="330" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">后两句更值得记：「按板传声，宽紧相间，缓急得宜」—— 来源说这是明清以来"文""武"之别的历史经验总结。</text>
- <text x="20" y="354" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 划分按来源口径（各家谱本与流派对个别曲目的归属略有出入）。</text>
+ <text x="20" y="354" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 划分按来源口径（各家谱本与流派对个别曲目的归属略有出入）。</text>
 </svg>
 ```
 
@@ -159,6 +160,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:pipa]]、[[instrument:guqin-notation]]、[[concept:timbre]]、[[concept:pitch]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 琵琶的文曲与武曲 |
+| 英文名 | The pipa's civil and martial pieces |
+| 站内分类 | I8 |
+| 一句话 | 一把尺子，两副面孔 |
 :::
 
 ::: en
@@ -209,7 +219,7 @@ A grand suite is not automatically martial; a piece needs both coordinates. Ambu
  <text x="386" y="270">"Ambush from Ten Sides"</text>
  <text x="386" y="288">"The Hegemon Removes His Armour", "The Falcon"</text>
  </g>
- <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Placements follow the sources; schools differ on individual pieces.</text>
+ <text x="20" y="374" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Placements follow the sources; schools differ on individual pieces.</text>
 </svg>
 ```
 
@@ -253,7 +263,7 @@ This is no ranking of difficulty. Each hand has its own hardness; the work diffe
  </g>
  <text x="20" y="306" font-family="system-ui,sans-serif" font-size="11" fill="#E8C547">The rule: the civil piece wants stillness and after-ring; the martial wants might.</text>
  <text x="20" y="330" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">The next line matters too: "tight and loose in turn, fast and slow as fits."</text>
- <text x="20" y="354" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Divisions follow the sources; schools differ on individual pieces.</text>
+ <text x="20" y="354" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Divisions follow the sources; schools differ on individual pieces.</text>
 </svg>
 ```
 
@@ -284,4 +294,13 @@ A classification is made by someone for something. It explains much, not everyth
 ## Related entries
 
 See also: [[instrument:pipa]], [[instrument:guqin-notation]], [[concept:timbre]], [[concept:pitch]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 琵琶的文曲与武曲 |
+| English name | The pipa's civil and martial pieces |
+| Site category | I8 |
+| In one line | One ruler, two faces |
 :::

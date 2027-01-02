@@ -21,11 +21,12 @@ instances:
 sources:
   - 「大调／小调与情绪」的对应是多因素、偏文化性的，学界对「先天/习得」的配比仍有讨论；如实呈现几种解释而非定论
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -29,15 +29,15 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「雨棍属**体鸣**的无音高乐器」依 Hornbostel–Sachs 分类
   - https://www.acs.psu.edu/drussell/Demos.html · 「声音由颗粒沿螺旋逐级落下产生 —— 因此倾斜速度决定声音的密度与延续时间」依乐器声学
   - 「传统形制见于南美（智利、秘鲁一带），与求雨仪式有关；20 世纪后期成为世界性的氛围乐器」依乐器史
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 把雨棍竖起来，然后慢慢翻过去。先落下几粒，随后连成一片，最后又稀下去——一分钟里你听到的是一段雨，不是一个音。
 
 这段雨没有固定的音高，也没有可以敲的点。手上唯一的变量，是翻转它的速度。
@@ -108,14 +108,21 @@ source_level: B
 
 里面装的是干颗粒，不是水——水在螺旋里流不成可控的逐级下落。明白这一层，再听那段雨，你听到的其实是重力被一段螺旋拖慢的样子。
 
-### HS 分类
+## HS 分类
 
 HS 分类：体鸣（Idiophone）· 摇奏 · 无固定音高 · 八音：不适用，周代八音是中国乐器的体系，雨棍不在其中。
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 雨棍 |
+| 英文名 | Rainstick |
+| 站内分类 | I4 |
+| 一句话 | 内部螺旋加细粒的摇奏体鸣乐器，声音形态由倾斜速度决定 |
 :::
 
 ::: en
-
 Stand a rainstick upright, then tip it over slowly. A few grains fall, then a stream, then a few again — what you hear over the next minute is weather, not a note.
 
 There is no pitch to speak of and nowhere to strike. The only variable in your hands is how fast you turn it.
@@ -184,8 +191,16 @@ Dried-cactus rainsticks were already part of rain-making ritual in South America
 
 What moves inside is grain, not water — water cannot be made to descend a spiral in controlled steps. Knowing that, the rain you hear is gravity, slowed by a piece of geometry.
 
-### HS class
+## HS class
 
 HS class: Idiophone · shaken · unpitched · Bayin: not applicable, the eight categories are a Chinese system the rainstick falls outside.
 
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 雨棍 |
+| English name | Rainstick |
+| Site category | I4 |
+| In one line | A shaken idiophone of internal spirals and grains — its shape of sound set by how fast you tilt it |
 :::

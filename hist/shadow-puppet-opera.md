@@ -20,11 +20,12 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 皮影戏条目核对，未引用
   - 《中国戏曲音乐集成》编辑委员会编，中国戏曲音乐集成（中国 ISBN 中心）— 唱腔与伴奏核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,13 +53,9 @@ source_level: B
 
 常见误解是把皮影戏当作儿童玩意，或以为它是电影的前身。皮影是有唱腔、有剧本、有班社的戏曲形式；它用灯与影，但不具备摄影与放映技术，和电影是两条线。影人用皮刻成，不是纸剪，关节与上色都有讲究；听影戏时注意锣鼓与动作的对齐，错一拍影人就显得飘。
 
-## 延伸核对
+### 关联条目
 
-《皮影戏》音色参照可对照[[instrument:banhu]]、[[instrument:daluo]]。条目附带的 3 条曲库参照（chinafolk-008918、chinafolk-008919、chinafolk-008920）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 交叉核对与延伸阅读
-
-核对本条目时，可把以下相关条目放在同一条时间线或风格脉络中对照阅读：[[instrument:banhu]]、[[instrument:daluo]]。阅读时先确认各条目讨论的时代、地域与体裁是否一致，再把本条目中的事件、人物或作品放回相应语境，避免把不同传统中的同名概念混为一谈。若不同来源的年份或译名有差异，应回到条目列出的参考资料逐项核对，并在笔记中保留出处。
+[[instrument:banhu]]、[[instrument:daluo]]
 :::
 
 ::: en
@@ -85,13 +82,4 @@ Begin with the Shanghai Piyeng diao, three tunes of one name with different phra
 ## Common misunderstandings
 
 Shadow puppetry is often treated as children's entertainment, or as an ancestor of cinema. It is an opera form with singing, scripts and companies; it uses light and shadow but has no photography or projection, and runs on a separate track from film.
-
-## Verification notes
-
-For Shadow Puppet Opera, timbre references include [[instrument:banhu]], [[instrument:daluo]]. The 3 catalogue references (chinafolk-008918, chinafolk-008919, chinafolk-008920) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-
-## Cross-check and further reading
-
-When checking this entry, read these related entries along the same timeline or stylistic thread: [[instrument:banhu]], [[instrument:daluo]]. First confirm whether they discuss the same period, region and genre, then place the events, people or works in context; do not merge identical names from different traditions. Where dates or translated names differ, check the cited references and record the source.
 :::

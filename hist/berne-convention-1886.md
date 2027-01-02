@@ -21,11 +21,12 @@ instances:
 sources:
   - World Intellectual Property Organization, Berne Convention for the Protection of Literary and Artistic Works（1886 年文本及历次修订），用于核对原则与保护期
   - Grove Music Online, entry "Copyright"（Oxford University Press），用于核对音乐作品纳入保护的过程
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,28 +53,6 @@ source_level: B
 ## 接着读
 
 这条线属于 [[period:romantic]]，制度见 [[glossary:music-copyright]] 与 [[glossary:royalty]]。
-
-## 延伸核对
-
-《伯尔尼公约》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:music-copyright]]、[[glossary:royalty]]展开。条目附带的 3 条曲库参照（mutopia-001630、mutopia-001809、pdmx-002450）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-理解《伯尔尼公约》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
-
-先用一句话定位本页：1886 年，版权越过国界，外国作品在签约国同样受保护。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-把《伯尔尼公约》放回[[period:romantic|浪漫主义]]：1820–1900：个性、钢琴与艺术歌曲把音乐推向表达。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
-
-术语层面要分清[[glossary:music-copyright|版权]]：作品与录音各有一层权利，别把两者混为一谈。回到《伯尔尼公约》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-[[glossary:royalty|版税]]给出了一条听辨线索——按使用或销售付的钱，不是固定工资。把它当作尺子量《伯尔尼公约》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-读《伯尔尼公约》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
 :::
 
 ::: en
@@ -100,26 +79,4 @@ The Blue Danube, a waltz from 1867, circulated through Europe and the Americas s
 ## Read next
 
 The thread belongs to [[period:romantic]]; see [[glossary:music-copyright]] and [[glossary:royalty]].
-
-## Verification notes
-
-For The Berne Convention, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:music-copyright]], [[glossary:royalty]]. The 3 catalogue references (mutopia-001630, mutopia-001809, pdmx-002450) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-The Berne Convention can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: In 1886 copyright crossed borders, protecting foreign works in every signatory state. Every reference below serves that sentence rather than opening a different topic.
-
-Set the time coordinate first: [[period:romantic|Romantic]] — 1820–1900: individuality, piano literature and the art song pushed music toward personal expression. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
-
-[[glossary:music-copyright|Copyright]] gives a listening cue: A composition and a recording carry separate rights — do not merge them. Use it as a ruler on The Berne Convention: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-The easy confusion lies in [[glossary:royalty|Royalty]]: Payment per use or sale — not a salary. While reading The Berne Convention, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
-
-The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-Returning to The Berne Convention, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用音乐教育与练习研究常识整理，不涉及外部数据引用
   - 涉及的旋律均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -84,8 +85,7 @@ source_level: B
 - [第 1 课 · 声音是什么](../../course/course-l01-sound/)
 - [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
 - [第 32 课 · 毕业项目](../../course/course-l32-capstone/)
-
-
+:::
 
 ::: en
 "Do I have talent?" Almost everyone asks it on day one. It looks like honest self-assessment; in fact it is a double trap.
@@ -142,5 +142,4 @@ For the starting question “Do I Have Talent?" — The Wrong Question”, the l
 - [Lesson 1 · What Sound Is](../../course/course-l01-sound/)
 - [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
 - [Lesson 32 · Capstone Project](../../course/course-l32-capstone/)
-
-
+:::

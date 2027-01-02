@@ -29,11 +29,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「钢琴属**弦鸣**乐器 —— 振源是弦；键盘只是操作界面」依 Hornbostel–Sachs 分类
   - 「标准音域 A0–C8（88 键）」依通行制琴规格
   - https://www.acs.psu.edu/drussell/Demos.html · 「击弦机使音量与音色随触键力度变化 —— 这是它与大键琴最根本的区别」依乐器史与乐器声学
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -149,6 +150,15 @@ A0 到 C8，八十八个键，七个多八度。常用区到 C7 为止，最上�
 ## 相关条目
 
 进一步对照：[[concept:interval]]、[[concept:register]]、[[concept:timbre]]、[[concept:articulation]]、[[instrument:harpsichord]]、[[instrument:clavichord]]、[[instrument:celesta]]、[[instrument:organ]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 钢琴 |
+| 英文名 | Piano |
+| 站内分类 | I5 |
+| 一句话 | 键盘击弦的弦鸣乐器，能靠触键控制力度，全音域乐器之一 |
 :::
 
 ::: en
@@ -262,4 +272,13 @@ It also cannot do one thing: a struck note only decays. It will not hold like an
 ## Related entries
 
 See also: [[concept:interval]], [[concept:register]], [[concept:timbre]], [[concept:articulation]], [[instrument:harpsichord]], [[instrument:clavichord]], [[instrument:celesta]], [[instrument:organ]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 钢琴 |
+| English name | Piano |
+| Site category | I5 |
+| In one line | A keyboard-struck chordophone with touch-sensitive dynamics — one of the few full-range instruments |
 :::

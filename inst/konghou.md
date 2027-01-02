@@ -31,13 +31,14 @@ sources:
  - **图像与实物遗存**：「箜篌盛行于汉 · 唐时代，在**石窟壁画 · 浮雕**中时常可以看到」；新疆 4 至 10 世纪石窟（克孜尔 · 库木吐拉 · 森木塞姆 · 苏巴什 · 柏孜克里克）保存大量箜篌图像；「日本奈良县**正仓院保存有唐代漆竖箜篌残件**，有槽 · 颈 · 脚柱 · 响板 · 梁等部分」；河南博物院藏隋代**张盛墓彩绘乐伎俑**中有弹竖箜篌者，与琵琶 · 五弦 · 排箫 · 横笛 · 钹 · 筚篥同列依文物资料
  - **诗与失传**：《孔雀东南飞》「十五弹箜篌」；李贺《李凭箜篌引》「**吴丝蜀桐张高秋，空山凝云颓不流。江娥啼竹素女愁，李凭中国弹箜篌**」；顾况「国府乐手弹箜篌，赤黄绦索金鎝头」；王昌龄「微雨沾衣令人愁，有一迁客登高楼，不言不寐弹箜篌」；「到宋代时，仍有箜篌 · 小箜篌 · 凤首箜篌等多种形制存在。**明代以后箜篌逐渐较少使用，以至于失传**」；「唐代达到鼎盛，**自 14 世纪后不再流行**，以致慢慢失传」；「明代燕乐制度中箜篌**直长 4 尺 8 寸**，并柄上雕龙头，**20 弦**」依古籍与报刊资料
  - **复原**：「1930 年代有箜篌复制工作，1959 年，北京乐器研究所研制明代的箜篌。**1980 年中国研发了新型改良箜篌——现代箜篌**」，结合竖琴 · 古筝 · 琵琶 · 古琴等，「主要特征为**双排琴弦**，琴弦间为形似琵琶的**梨形共鸣箱**，带有……**琴码**」；「**雁柱箜篌**：琴体高 **175 厘米 · 宽 85 厘米**，有两排琴弦，**每排 44 弦**。两排对应的弦同音，**共 44 个音**，按 C 大调七声音阶排列」；中国首位箜篌演奏家**崔君芝**：「认识箜篌的人确实很少，**一般都会误认为是竖琴**」；2015 年鲁璐团队带现代箜篌回且末，2016 年建新疆首个箜篌公益教学基地（「**种子教师**」「**箜篌娃娃**」项目）依报刊与地方资料
- - ⚠️ **音域**：古箜篌（卧 · 竖 · 凤首）**均无实测音域记载**；现代雁柱箜篌「共 44 个音（C 大调七声音阶排列」依资料）。
+ - 注意： **音域**：古箜篌（卧 · 竖 · 凤首）**均无实测音域记载**；现代雁柱箜篌「共 44 个音（C 大调七声音阶排列」依资料）。
  - 「箜篌属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -90,7 +91,7 @@ source_level: B
  </g>
  <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">「唐代以后，箜篌专指竖箜篌」—— 三件乐器，最后只剩一个用这个名字。</text>
  <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">隋唐俗乐的「丝弦」：箜篌与琵琶 · 五弦 · 筝合称。</text>
- <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 示意图：三形制按文献描述绘制，弦数与比例未按实物。</text>
+ <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 示意图：三形制按文献描述绘制，弦数与比例未按实物。</text>
 </svg>
 ```
 
@@ -125,7 +126,7 @@ source_level: B
  <text x="20" y="300" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">出土时仅存音箱 · 琴颈 · 琴首和弦杆；琴弦与蒙皮已朽，但形制特征明确指向箜篌。</text>
  <text x="20" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">同墓一次出土 3 件（2 件约 2500 年前）· 上海大世界基尼斯纪录「世界上最早的弹拨乐器」· 且末由此称「箜篌故里」。</text>
  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">此后新疆又陆续出土：吉尔赞喀勒 · 洋海 · 艾斯克霞尔南（11 件）—— 全省已达 24 件。</text>
- <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ 图为按出土描述绘制的示意；材料与结构依报告文字。</text>
+ <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： 图为按出土描述绘制的示意；材料与结构依报告文字。</text>
 </svg>
 ```
 
@@ -149,8 +150,6 @@ source_level: B
 {"type":"instrument","gm":"Orchestral Harp","synth":"plucked","phrase":["C4","E4","G4","A4","G4","E4","C4"],"label":"丝弦的清越（借竖琴近似）","label_en":"Clear silk strings — a few notes (orchestral harp standing in)","hint":"箜篌与竖琴同属竖抱弹拨的弦鸣乐器，音色接近 —— 通用音色表里没有箜篌，这里借「Orchestral Harp」近似；区别在于真实的箜篌是双排弦、有琴码，能做出揉压滑颤的中国式韵味","hint_en":"A vertical plucked chordophone like the harp — General MIDI has no konghou, so the orchestral harp stands in; the real one has double strings and bridges, and a Chinese way of bending notes."}
 ```
 
-
-
 | 分类 | 归属 |
 |---|---|
 | HS 分类 | 弦鸣（Chordophone）· 弹拨 · 有固定音高 |
@@ -161,6 +160,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:pitch]]、[[instrument:pipa]]、[[instrument:zheng]]、[[instrument:guqin]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 箜篌 |
+| 英文名 | Konghou |
+| 站内分类 | I8 |
+| 一句话 | 一个名字，三件乐器 —— 与它"不带实物"的传播 |
 :::
 
 ::: en
@@ -213,7 +221,7 @@ After the Tang the word meant the upright one alone: three instruments had stood
  </g>
  <text x="20" y="326" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">"After the Tang, konghou meant the upright one" — three instruments, one name left.</text>
  <text x="20" y="348" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Sui–Tang "silk strings": konghou alongside pipa, five-string and zheng.</text>
- <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Schematic after textual descriptions; strings and proportions not to scale.</text>
+ <text x="20" y="370" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Schematic after textual descriptions; strings and proportions not to scale.</text>
 </svg>
 ```
 
@@ -247,7 +255,7 @@ The conclusion that matters is not the date but the method: the konghou did not 
  <text x="20" y="300" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Only the soundbox, neck, head and string-rod survived; strings and skin had rotted, but the form is unmistakable.</text>
  <text x="20" y="322" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">Three came from one cemetery; two are about 2,500 years old — the earliest plucked instrument known.</text>
  <text x="20" y="344" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">More followed: Jirzankal, Yanghai, Aiskexia'er South (11 pieces) — 24 in Xinjiang so far.</text>
- <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">⚠️ Drawn to the excavation description; materials as reported.</text>
+ <text x="20" y="366" font-family="system-ui,sans-serif" font-size="11" fill="#6E6A64">注意： Drawn to the excavation description; materials as reported.</text>
 </svg>
 ```
 
@@ -271,7 +279,6 @@ In 2015 the player Lu Lu brought a modern konghou back to Qiemo; in 2016 the cou
 {"type":"instrument","gm":"Orchestral Harp","synth":"plucked","phrase":["C4","E4","G4","A4","G4","E4","C4"],"label":"丝弦的清越（借竖琴近似）","label_en":"Clear silk strings — a few notes (orchestral harp standing in)","hint":"箜篌与竖琴同属竖抱弹拨的弦鸣乐器，音色接近 —— 通用音色表里没有箜篌，这里借「Orchestral Harp」近似；区别在于真实的箜篌是双排弦、有琴码，能做出揉压滑颤的中国式韵味","hint_en":"A vertical plucked chordophone like the harp — General MIDI has no konghou, so the orchestral harp stands in; the real one has double strings and bridges, and a Chinese way of bending notes."}
 ```
 
-
 | Classification | Value |
 |---|---|
 | HS class | chordophone · plucked · definite pitch |
@@ -282,4 +289,13 @@ In 2015 the player Lu Lu brought a modern konghou back to Qiemo; in 2016 the cou
 ## Related entries
 
 See also: [[concept:pitch]], [[instrument:pipa]], [[instrument:zheng]], [[instrument:guqin]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 箜篌 |
+| English name | Konghou |
+| Site category | I8 |
+| In one line | One name, three instruments — and a craft that travelled without objects |
 :::

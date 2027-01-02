@@ -23,15 +23,16 @@ instances:
  - chinafolk-009578 | 《慢慢打来慢慢唱》 —— 「慢」：潮乐传统里椰胡伴奏「**只可以一弓奏一音，连音是被禁止的**」—— 一件被规矩按住速度的乐器（**C3 · 仅限学习研究**）
  - chinafolk-000121 | 《花鼓》 —— 「鼓」：椰胡的**琴筒是半个椰壳**，**背开五孔**、**贝壳作琴马** —— 一件把自然材料原样留在身上、不加雕饰的乐器（**C3 · 仅限学习研究**）
 sources:
- - **文献原话（这条最有分量）**：「**潮提，乌木柄，椰壳为槽，蛤螭壳为柱，与二胡等。发音甚静而平和，亦粤乐器。**」（《**清朝续文献通考**》）—— **四个字定了它的性格：「甚静而平和」**；⚠️ 注意「蛤螭壳为柱」说的是**琴马用蛤螭（一种螺）的壳**，不是"柱子"
+ - **文献原话（这条最有分量）**：「**潮提，乌木柄，椰壳为槽，蛤螭壳为柱，与二胡等。发音甚静而平和，亦粤乐器。**」（《**清朝续文献通考**》）—— **四个字定了它的性格：「甚静而平和」**；注意： 注意「蛤螭壳为柱」说的是**琴马用蛤螭（一种螺）的壳**，不是"柱子"
  - **在乐队里的位置（本页主线）**：在「**广东音乐五架头**」的**软弓组合**中，「椰胡常为**配角**，起到**辅助 · 衬托高胡**的作用，**二者关系犹如红花与绿叶**」； 而在**潮州音乐**里它是**高音乐器**、主音乐器 —— **同一件乐器，在两支乐队里地位完全不同**
- - **一段可考的移动史**：**18 世纪初**已出现于潮州音乐 → 「**1924 年由吕文成等旅居上海的粤乐家来广州演出时带来广州**」→ 「**20 世纪 20 年代末为粤剧吸收采用**」→ 30 年代被广东小曲演奏吸收；⚠️ **吕文成与 gaohu 页是同一人**（高胡创制者之一）—— 同一个乐手把两件乐器都带进了广州
+ - **一段可考的移动史**：**18 世纪初**已出现于潮州音乐 → 「**1924 年由吕文成等旅居上海的粤乐家来广州演出时带来广州**」→ 「**20 世纪 20 年代末为粤剧吸收采用**」→ 30 年代被广东小曲演奏吸收；注意： **吕文成与 gaohu 页是同一人**（高胡创制者之一）—— 同一个乐手把两件乐器都带进了广州
  - 「椰胡属八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -69,7 +70,7 @@ source_level: B
 
 三十几个字，四个零件，一句性格，一个归属。
 「槽」是琴筒，**三百年前就是椰壳**。
-「蛤螭壳为柱」是说琴马用蛤螭（一种螺）的壳，⚠️ 不是"柱子"：古书里的"柱"指琴码。
+「蛤螭壳为柱」是说琴马用蛤螭（一种螺）的壳，注意： 不是"柱子"：古书里的"柱"指琴码。
 「与二胡等」把它归入胡琴，「亦粤乐器」说它属于粤地。
 
 "甚静而平和"和今天说的"柔和淳厚""深沉柔弱、幽雅和谐"完全对得上。
@@ -119,7 +120,7 @@ source_level: B
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="330"> 同一件乐器，身份由「所在乐队」决定 —— 不是由它的材料或名字决定。</text>
  <text x="20" y="352" fill="#E8C547">它在潮州是主角，到广东音乐里甘当配角；两者都对。</text>
- <text x="20" y="374">⚠️ 示意图：圆圈大小表示地位高低，不表示音量。</text>
+ <text x="20" y="374">注意： 示意图：圆圈大小表示地位高低，不表示音量。</text>
  </g>
 </svg>
 ```
@@ -203,7 +204,7 @@ source_level: B
  <text x="396" y="250" fill="#E8C547">琴马＝蛤螭（螺）壳</text>
  <text x="396" y="272" fill="#6E6A64">弦：丝弦 → 钢丝弦</text>
  <text x="396" y="294" fill="#6E6A64">（丝弦较钝 → 钢丝更敏感）</text>
- <text x="20" y="350">⚠️ 示意图：椰壳轮廓与孔位按文字描述绘制，非实物比例。</text>
+ <text x="20" y="350">注意： 示意图：椰壳轮廓与孔位按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -212,7 +213,7 @@ source_level: B
 
 - 五度定弦，常见 **g · d¹**、**c¹ · g¹**，另有 **a · e¹** 一说。
 - 音域约两个八度。
-- ⚠️ 一次关键改动：从传统的 **c · g** 改为 **g · d**，与高胡相差八度。
+- 注意： 一次关键改动：从传统的 **c · g** 改为 **g · d**，与高胡相差八度。
 
 低八度不是缺陷，是为当配角的选择。
 
@@ -231,7 +232,7 @@ source_level: B
 
 竖置的琴筒放在腿上，与二胡、板胡同源。
 
-⚠️ 传统潮乐独奏、潮州弦诗或潮州筝曲伴奏中，「只可以一弓奏一音，连音是被禁止的」。
+注意： 传统潮乐独奏、潮州弦诗或潮州筝曲伴奏中，「只可以一弓奏一音，连音是被禁止的」。
 
 一句连音都不许有。
 不是做不到：椰胡两个八度，拉连音毫无困难。
@@ -281,7 +282,6 @@ source_level: B
 上一页看[[instrument:zhuihu|坠胡]]怎么为了贴住一个嗓子，从弹拨改成拉奏。
 这一页看同一支乐队里，[[instrument:gaohu|高胡]]当红花，椰胡当绿叶。
 主动降八度去衬托别人，比造一件新乐器更难，因为那意味着放弃主角。
-
 :::
 
 ::: en
@@ -340,7 +340,7 @@ positions.**
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="330"> Position is given by the ensemble, not by the material or the name.</text>
  <text x="20" y="352" fill="#E8C547">It leads in Chaozhou and supports in Guangdong music; both are correct.</text>
- <text x="20" y="374">⚠️ Circle size shows standing, not volume.</text>
+ <text x="20" y="374">注意： Circle size shows standing, not volume.</text>
  </g>
 </svg>
 ```
@@ -368,7 +368,7 @@ valuable sentence on the page:
 |---|---|
 | 「乌木柄」 | ebony neck |
 | 「**椰壳为槽**」 | the sound box is a **coconut shell** — it already was one, 300 years ago |
-| 「蛤螭壳为柱」 | the bridge is made of a **whelk shell** — ⚠️ not a "post"; 柱 here means the bridge |
+| 「蛤螭壳为柱」 | the bridge is made of a **whelk shell** — 注意： not a "post"; 柱 here means the bridge |
 | 「与二胡等」 | classed with the huqin |
 | 「**发音甚静而平和**」 | four characters that fix its character: **quiet, even** |
 | 「亦粤乐器」 | a Guangdong instrument |
@@ -412,7 +412,7 @@ a base rest for stability — when a natural material is too unstable, you give 
 
 - Tuning: strung at a fifth — commonly g · d¹ or c¹ · g¹
  (some sources also give a · e¹); about two octaves of range.
-- ⚠️ One decisive change: 「the tuning moved from the traditional c · g to g · d,
+- 注意： One decisive change: 「the tuning moved from the traditional c · g to g · d,
  an octave below the gaohu, giving a darker, fuller tone.」
 
  That sentence is the signpost of this page: it welds the yehu to the gaohu — the lower
@@ -521,7 +521,7 @@ Building a new instrument is one achievement; giving up the lead is another.
  <path d="M292,236 C330,214 368,236 368,282" fill="none" stroke="#E8C547" stroke-width="1.5"/>
  <text x="298" y="226" font-size="9.5" fill="#E8C547">horsehair bow · 60 cm</text>
  <text x="396" y="250" font-size="9.5" fill="#E8C547">strings: silk then steel</text>
- <text x="20" y="322" font-family="system-ui,sans-serif" font-size="10.5" fill="#6E6A64">⚠️ Schematic: shell outline and hole positions follow the text, not to scale.</text>
+ <text x="20" y="322" font-family="system-ui,sans-serif" font-size="10.5" fill="#6E6A64">注意： Schematic: shell outline and hole positions follow the text, not to scale.</text>
 </svg>
 ```
 ```range

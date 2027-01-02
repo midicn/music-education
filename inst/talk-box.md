@@ -28,15 +28,15 @@ sources:
  - **funk 支线：Zapp 与 Roger Troutman** —— 「Roger Troutman，funk 乐队 Zapp 的主唱，以使用 talk box 闻名——《More Bounce to the Ounce》」； **西海岸 G-funk 的 talk box 血统（T-Pain · Snoop Dogg）——funk 的「机器嗓子」与 Kraftwerk 的「机器嗓子」走的是两条路：一个用嘴，一个用电**
  - **用户谱系（乐器名人堂）** —— Joe Walsh《Rocky Mountain Way》（1973）· Jeff Beck《Blow By Blow》· Pink Floyd《Pigs》（1979）· Bon Jovi《Livin' on a Prayer》· Daft Punk（「机器人」形象常由 talk box 演出——眼见耳听都未必为实，对照 vocoder 条）· Foo Fighters（Dave Grohl）
  - **DIY 传统** —— 「Ghetto Talkbox：一种 homemade 版本，通常很粗糙」—— **效果器的民间传统：塑料管 + 喇叭 driver，谁都能攒一台（对照 eurorack 的模块民主）**
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 1973 年圣诞，Bob Heil 把一台手工做的玻璃纤维盒子送给 Peter Frampton。两年后他站在台上，嘴里含着一根透明管子，吉他弹一个音，那个音从他的嘴里出来，像人在说 Oh。
 
 | 项 | 内容 |
@@ -145,10 +145,18 @@ Kraftwerk 的机器嗓子用电，走的是声码器的滤波器组；Zapp 的 R
 ## 相关条目
 
 进一步对照：[[instrument:vocoder]]、[[instrument:electric-guitar]]、[[instrument:theremin]]、[[concept:timbre]]、[[concept:pitch]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 说话盒 |
+| 英文名 | The talk box |
+| 站内分类 | I11 |
+| 一句话 | 吉他借你的嘴当滤波器 —— 电子时代最身体的效果器 |
 :::
 
 ::: en
-
 Christmas 1973: Bob Heil gave Peter Frampton a hand-built fibreglass box. Two years later Frampton stood on stage with a clear tube in his mouth, played a note, and the note came out of his mouth sounding like a voice saying Oh.
 
 | Item | Value |
@@ -251,4 +259,13 @@ When a voice that is not quite a voice comes out of a speaker, the first questio
 ## Related entries
 
 See also: [[instrument:vocoder]], [[instrument:electric-guitar]], [[instrument:theremin]], [[concept:timbre]], [[concept:pitch]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 说话盒 |
+| English name | The talk box |
+| Site category | I11 |
+| In one line | The guitar borrows your mouth as its filter — the most bodily effect of the electronic age |
 :::

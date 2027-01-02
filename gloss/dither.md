@@ -18,11 +18,12 @@ links:
 sources:
   - 抖动与噪声整形，参 Bob Katz, Mastering Audio 与通行母带教材
   - https://www.fabfilter.com/help/pro-l/using/dithering
-updated: 2026-11-03
+updated: 2027-01-02
 reviewed_on: 2026-11-03
 next_review: 2027-05-02
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

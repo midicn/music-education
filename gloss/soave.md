@@ -17,11 +17,12 @@ links:
   - "[[glossary:tempo]]"
 sources:
   - soave 的表情含义，参 The New Grove Dictionary of Music and Musicians, "Dolce"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -30,6 +31,8 @@ source_level: C
 可通过较柔和的起音与连贯的乐句体现，但不对应一套固定触键、弓位或踏板方法。它与 dolce 的用法相近，具体差别要看作品中的搭配。
 
 深入阅读 → [[glossary:dolce]]
+
+在古典与浪漫派声乐、管乐及弦乐作品中，它常要求圆润起音和均匀线条；应结合乐器音区与力度，不宜把它理解为一成不变的轻声。
 :::
 
 ::: en

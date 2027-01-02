@@ -33,11 +33,12 @@ sources:
  - https://www.yamaha.com/en/musical_instrument_guide/ · **公司史（起落一次全）** —— 「Sequential Circuits **1987 年破产**（80 年代竞争与技术更迭的牺牲品）」；「Smith 去过 Yamaha，**2002 年创立 Dave Smith Instruments，2015 年回购 Sequential 品牌名**」；「**2020 年 Prophet-5 Rev4 忠实复刻**（现代更新保留原始音色特征）」；「**Dave Smith 于 2022 年去世——可编程复音合成器与 MIDI，是他留给地球上每位音乐家的永久礼物**」依专题类资料
  - **「记住」的技术细节（四十个槽怎么来的）** —— 「Smith 的洞见是用**微处理器（Zilog Z80）扫描并存储 patch 的每一个参数**」；「Rev1 能存 **64 个 patch**（八组每组八程序），后期扩到约 128」； **对照 ARP 2600（无存储）与 Minimoog（无存储）——** **面板旋钮的位置第一次可以被「写下」再「读回」**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「Prophet-5 属**电鸣**（Electrophone · 模拟减法 + 数字控制存储——**混合架构**）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -97,7 +98,7 @@ source_level: B
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="330" fill="#E8C547"> 用户谱系：Thriller · Like a Virgin · In the Air Tonight · Kid A ·「old warhorse」（Gabriel）</text>
  <text x="20" y="352" font-size="10" fill="#A9A49B"> 「Every analog polysynth released since 1978 exists in its shadow」</text>
- <text x="20" y="370" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="370" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -135,6 +136,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:voltage-control]]、[[instrument:minimoog]]、[[instrument:arp-2600]]、[[instrument:moog-modular]]、[[concept:timbre]]、[[concept:pitch]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | Prophet-5 |
+| 英文名 | Prophet-5 |
+| 站内分类 | I11 |
+| 一句话 | 合成器第一次学会「记住」—— 40 个音色槽与一颗 Z80 微处理器 |
 :::
 
 ::: en
@@ -194,7 +204,7 @@ A score remembers notes; a patch remembers timbre. For the first time an instrum
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="330" fill="#E8C547"> 用户谱系：Thriller · Like a Virgin · In the Air Tonight · Kid A ·「old warhorse」（Gabriel）</text>
  <text x="20" y="352" font-size="10" fill="#A9A49B"> 「Every analog polysynth released since 1978 exists in its shadow」</text>
- <text x="20" y="370" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="370" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -232,4 +242,13 @@ Eighteen years, two musical worlds, one instrument. To hear it at its most itsel
 ## Related entries
 
 See also: [[instrument:voltage-control]], [[instrument:minimoog]], [[instrument:arp-2600]], [[instrument:moog-modular]], [[concept:timbre]], [[concept:pitch]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | Prophet-5 |
+| English name | Prophet-5 |
+| Site category | I11 |
+| In one line | The synthesizer learned to remember — forty patch slots and a Z80 microprocessor |
 :::

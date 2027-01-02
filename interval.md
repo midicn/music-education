@@ -28,11 +28,12 @@ instances:
 sources:
   - 音程的度数与音数定义属乐理通则，各版教科书表述一致
   - 《欢乐颂》《致爱丽丝》主题音高走向依通行乐谱（公有领域）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

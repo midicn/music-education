@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 前几课你学了听辨（听出和弦、调、结构）。这一课升级为**听赏分析**：不只"听出"，还要"说出为什么"——主题、和声、织体、曲式四个维度，写一段分析。这是"懂音乐"的表达。
 
 ## 这节课你将学到
@@ -83,7 +83,7 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [开始教音乐](../../scene-teaching-music/)
 - [婚礼视频配乐](../../scene-wedding-video/)
@@ -92,11 +92,9 @@ source_level: B
 - [想研究音乐，从哪入手](../../start/goal-research/)
 - [背谱与记忆：给音乐建多条索引](../../start/memorization/)
 - [在线资源怎么挑](../../start/online-resources/)
-
-
+:::
 
 ::: en
-
 In previous lessons you learned ear training (hearing chords, keys, structure). This lesson upgrades to **listening analysis**: not just "hearing" but "saying why" — four dimensions: theme, harmony, texture, form, writing an analysis. This is "understanding music" expressed.
 
 ## What you will learn in this lesson
@@ -165,5 +163,4 @@ The concepts in “Lesson 20 · Listening Methods” recur in the scenarios and 
 - [Want to Study Music Seriously?](../../start/goal-research/)
 - [Memorising Music — Build More Than One Index](../../start/memorization/)
 - [Choosing Online Music Resources](../../start/online-resources/)
-
-
+:::

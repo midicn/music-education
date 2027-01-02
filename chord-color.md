@@ -24,11 +24,12 @@ instances:
 sources:
   - 和弦色彩受音区、排列、重复音与乐器音色共同影响，属和声学与配器学通则
   - 低音区密集排列造成浑浊、高音区密集排列造成明亮，为配器通行表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

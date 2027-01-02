@@ -21,11 +21,12 @@ alias:
 order: 855
 sources:
   - "midicn 周更短视频脚本库第一季（2027-01-01），知识卡原创，依 CC BY 4.0 许可。"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh
@@ -41,13 +42,6 @@ source_level: "B"
 - 制造“被推着走”的感觉
 - 流行、放克、拉丁都很常见
 
-## 使用建议
-
-- **图文首发**：把卡片作为图文首图，正文围绕卡片上的三点各写一段解释，读者滑动时更容易看完。
-- **视频封面**：作为 45 秒竖屏视频的封面卡，标题区已留出安全边距；不要把方图直接拉伸成 9:16，需要竖版时按上下结构重排。
-- **统一视觉**：底色、字体与暖橙强调色与其他周次保持一致，发布时固定放在同一栏目，观众更容易认出系列。
-- **配文署名**：保留底部 midicn 标识，并在正文注明“midicn 知识卡 · CC BY 4.0”。
-
 ## 返回与关联
 
 - [第 5 周短视频导航（主站）](https://midicn.com/short-video/week-05/)：查看本周 3 条脚本的分站入口。
@@ -58,17 +52,8 @@ source_level: "B"
 
 ## 许可与署名
 
-本卡片由 midicn 原创绘制，文字与图表依 CC BY 4.0 许可，可注明来源后转载；卡片中引用的模型名称、许可与产品名称仅作说明，相关商标归各自权利人所有。若卡片内容涉及 AI 生成音乐，发布时请按平台规则保留 AI 生成披露。
-
-## 常见问题
-
-### 这张知识卡可以转载吗？
-
-可以，依 CC BY 4.0 注明“midicn · CC BY 4.0”并保留底部标识即可；请不要把卡片改造成暗示 midicn 为你的产品或服务背书的样子。
-
-### 可以把方图改成 9:16 竖版吗？
-
-可以重排为竖版：把标题、核心三点和署名从上到下重排并留出安全边距；不要直接拉伸方图，否则文字会变形。
+许可见页脚；AI 素材须披露。
+:::
 
 ::: en
 Week 5 knowledge card “Syncopation: Moving the Accent”, published on theo.midicn.com (Music Theory). It is an original 1080×1080 square for image posts, carousel covers or a 45-second vertical video cover; this page also lists the key points, usage tips and attribution.
@@ -98,16 +83,7 @@ Week 5 knowledge card “Syncopation: Moving the Accent”, published on theo.mi
 - [On this station: 30-day theory plan on this station](../../hubs/hub-theory-30-days/): continue with full articles on the same topic.
 - [Topic hub on this station](https://theo.midicn.com/hubs/hub-theory-30-days/): browse the station home and columns.
 
-## Licence and credit
+### Licence and credit
 
 The card is original midicn artwork, released under CC BY 4.0 with attribution. Model, licence and product names are mentioned for explanation only and remain the property of their owners. Where AI-generated music is involved, keep the platform's AI disclosure.
-
-## FAQ
-
-### May I repost this knowledge card?
-
-Yes, under CC BY 4.0 with “midicn · CC BY 4.0” and the bottom mark retained. Do not present it as an endorsement of your product or service.
-
-### Can I convert the square into a 9:16 vertical card?
-
-Re-lay the title, three points and credit from top to bottom with safe margins; do not stretch the square, or the text will distort.
+:::

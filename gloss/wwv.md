@@ -16,11 +16,12 @@ links:
   - "[[glossary:opus]]"
 sources:
   - 瓦格纳 WWV 的编排与《指环》分号，参 The New Grove Dictionary of Music and Musicians, "Wagner, Richard"；目录本体参 John Deathridge, Martin Geck and Egon Voss, Wagner Werk-Verzeichnis（1986）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

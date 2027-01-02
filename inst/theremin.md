@@ -33,15 +33,15 @@ sources:
  - **原型结构**：「**第一台原型**是一只木箱装电子电路 + 一根垂直天线控音高 + **一个踏板控音量**；捷尔明很快把踏板**换成了水平环形天线**——即今天通行的形制」；「1920 年代电路全用**真空管**；现代设计用运放、模拟乘法器与 CMOS 振荡器 IC——**原理完全相同，元件只是更小更稳**」依专题类资料
  - **定位（电子段的起点）**：「它是**最早的电子乐器之一**」与「**合成器的先声**（a forerunner of the synthesizer）」—— **电子段从它写起，因为后面所有合成器的「以电发声、以电压控形」都从这一步开始**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「特雷门琴属**电鸣**（Electrophone · 电子振荡发声）」依 Hornbostel–Sachs 分类（1940 年后增补的第五类）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 手一移开，音就掉下去
 
 1920 年，彼得格勒的一间实验室里，列夫·捷尔明把手靠近振荡电路的极板，听见音高跟着手走。他本来在造一台报警器：人一走近就响。手再移开，声音又低回去。这件乐器从出生起就没有琴键。
@@ -91,7 +91,7 @@ source_level: B
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="342" fill="#E8C547"> 无品无键无档 —— 每个音都靠肌肉记忆（Clara Rockmore）· 「最难演奏准的乐器」</text>
- <text x="20" y="362" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="362" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -119,10 +119,18 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:piano]]、[[instrument:violin]]、[[concept:timbre]]、[[concept:pitch]]、[[instrument:niutuiqin]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 特雷门琴 |
+| 英文名 | Theremin |
+| 站内分类 | I11 |
+| 一句话 | 不碰它才有声音 —— 你的手是电容器的一块极板 |
 :::
 
 ::: en
-
 ## Move your hand away and the note falls
 
 In 1920, in a Petrograd laboratory, Léon Theremin moved his hand toward a plate in an oscillator circuit and heard the pitch follow it. He had been building an alarm that sounded when someone approached. The closer his hand came, the higher the note climbed. The instrument was born without keys.
@@ -172,7 +180,7 @@ In 1920, in a Petrograd laboratory, Léon Theremin moved his hand toward a plate
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="342" fill="#E8C547"> 无品无键无档 —— 每个音都靠肌肉记忆（Clara Rockmore）· 「最难演奏准的乐器」</text>
- <text x="20" y="362" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="362" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -200,4 +208,13 @@ Hollywood took to the instrument before the concert hall did. Spellbound used it
 ## Related entries
 
 See also: [[instrument:piano]], [[instrument:violin]], [[concept:timbre]], [[concept:pitch]], [[instrument:niutuiqin]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 特雷门琴 |
+| English name | Theremin |
+| Site category | I11 |
+| In one line | It only sounds while you don't touch it — your hand is one plate of a capacitor |
 :::

@@ -21,11 +21,12 @@ instances:
 sources:
   - 《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "China".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -53,25 +54,9 @@ source_level: B
 {"type":"instrument","gm":"Taiko Drum","synth":"perc","phrase":["C2","C2","G2","C2","D2","C2","G2","C2"],"label":"潮州大锣鼓的鼓点（太鼓近似）","label_en":"Chaozhou drum pattern, taiko approximation","hint":"太鼓只有一种皮声，潮州大鼓上还叠着斗锣、深波与唢呐；听司鼓怎样用重音换段","hint_en":"A taiko gives one skin sound, while Chaozhou adds douluo, shenbo and suona above the drum; hear the drummer change sections by accent"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《潮州大锣鼓》音色参照可对照[[instrument:daluo]]、[[instrument:suona]]。条目附带的 4 条曲库参照（essen-000688、chinafolk-001244、chinafolk-001284、essen-000491）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《潮州大锣鼓》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：潮州大锣鼓以大鼓指挥，唢呐与深波叠出游行与赛会的声势。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-[[instrument:daluo|大锣]]提供了一条可核对的音色坐标——一块有脐的铜盘 —— 它放弃了音高，换来的是八百米。拿这条描述去听《潮州大锣鼓》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
-
-[[instrument:suona|唢呐]]提供了一条可核对的音色坐标——木管、铜碗、苇哨的"外来户"—— 音量洪大，而八音只好把它塞进最近的一个旧类别。拿这条描述去听《潮州大锣鼓》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
-
-条目列出的 4 条曲库实例属于民歌或旋律参照，适合核对句式、节拍与装饰，不能自动代表本页讨论的全部地域或流派。听的时候先跟旋律的句尾与重音，再区分哪些是共有的旋律习惯，哪些只是某个演唱版本的做法；音频与许可档位以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“《中国音乐词典》编辑部编，中国音乐词典（人民音乐出版社）— 条目与年代核对，未引用”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-读《潮州大锣鼓》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[instrument:daluo]]、[[instrument:suona]]
 :::
 
 ::: en
@@ -98,24 +83,4 @@ The da luogu is often taken for improvised noise. It has suites, named drum patt
 ```audiolab
 {"type":"instrument","gm":"Taiko Drum","synth":"perc","phrase":["C2","C2","G2","C2","D2","C2","G2","C2"],"label":"Chaozhou drum pattern, taiko approximation","label_en":"Chaozhou drum pattern, taiko approximation","hint":"A taiko gives one skin sound, while Chaozhou adds douluo, shenbo and suona above the drum; hear the drummer change sections by accent","hint_en":"A taiko gives one skin sound, while Chaozhou adds douluo, shenbo and suona above the drum; hear the drummer change sections by accent"}
 ```
-
-## Verification notes
-
-For Chaozhou Da Luogu, timbre references include [[instrument:daluo]], [[instrument:suona]]. The 4 catalogue references (essen-000688, chinafolk-001244, chinafolk-001284, essen-000491) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-After reading the overview of Chaozhou Da Luogu, it is easy to remember labels without hearing how the sounds relate. This section adds a checking route: establish the time coordinate, then the specific instruments and terms, and finally the status and limits of the catalogue examples. Every paragraph relies only on links and materials declared by the entry, with no unverifiable historical claim added.
-
-One sentence fixes the subject: Led by a single big drum, Chaozhou da luogu stacks suona and deep gongs into the sound of processions and festivals. Every reference below serves that sentence rather than opening a different topic.
-
-[[instrument:daluo|Daluo (great gong)]] supplies a checkable point of timbre: A bossed bronze disc that gives up pitch and buys distance instead. Take that description into Chaozhou Da Luogu and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-[[instrument:suona|Suona]] supplies a checkable point of timbre: A wooden pipe with a bronze bell and a reed — an import so loud that the bayin could only file it under the nearest old category. Take that description into Chaozhou Da Luogu and decide whether the part sustains the floor, enters in points, or carries a foreground solo; the instrument's name is no substitute for that judgement about its role.
-
-The 4 catalogue examples listed are folk-song or melody references, useful for checking phrase shape, pulse and ornament; they cannot stand for every region or genre discussed here. Follow phrase endings and accents first, then separate shared melodic habits from choices of a single performance version; check each card for audio and licence status.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-Returning to Chaozhou Da Luogu, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

@@ -14,11 +14,12 @@ order: 11
 sources:
   - 本页为场景导航，链接目标为已发布条目（2026-10-31 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -56,13 +57,14 @@ source_level: B
 - [第 30 课 · 混音概念](../course/course-l30-mixing/)
 - [第 32 课 · 毕业项目](../course/course-l32-capstone/)
 
-## 交付前自检
+### 交付前自检
 
 - 是否查明原采样来源、权利人及许可条件，确认可否商用或 remix？
 - 是否保存原始采样、工程文件与处理链，便于核对来源和后续授权？
 - 是否在发布时按许可要求署名，并检查平台自动识别与分成规则？
 
 若采样来自他人录音，发布前应再次核对授权范围与署名要求。
+:::
 
 ::: en
 Whether a sample-based track can be released depends less on how hard you flipped it than on how many rights you cleared. **A file you can download is not a file you can use.**
@@ -98,5 +100,4 @@ To build the foundations behind “Sample Flip”, work through the matching les
 - [Lesson 29 · DAW Introduction](../course/course-l29-daw/)
 - [Lesson 30 · Mixing Concepts](../course/course-l30-mixing/)
 - [Lesson 32 · Capstone Project](../course/course-l32-capstone/)
-
-
+:::

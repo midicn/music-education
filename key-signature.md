@@ -24,11 +24,12 @@ instances:
 sources:
  - 调号写在谱号之后并全局生效；升号顺序 F-C-G-D-A-E-B、降号顺序为其倒序，属记谱法通则
  - 同一调号可对应大调及其关系小调（含各种调式），为通行乐理表述
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

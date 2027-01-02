@@ -32,11 +32,12 @@ sources:
   - 「音域 B♭1–E5」依通行配器资料（约三个半八度）
   - 「低音区用低音谱号、高音区改用次中音谱号」依通行记谱惯例
   - 「S 管（bocal）的几何形状会明显影响音准与音色」依乐器制作与演奏通识
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,7 +53,7 @@ source_level: B
 | **所属族** | 西洋 · 木管（双簧管族 · 低音支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，巴松不在其中 |
 
-> ⚠️ 一个概念上的要点：木管组里"低音"的两件乐器，用的是两种不同的管形：
+> 注意： 一个概念上的要点：木管组里"低音"的两件乐器，用的是两种不同的管形：
 > 巴松是圆锥管（双簧、U 形对折），[[instrument:bass-clarinet|低音单簧管]]是圆柱管（单簧、折返一次）。
 > 结果它们的低音质感完全不同 —— 巴松有木质颗粒、有"芯"，
 > 低音单簧管绵密柔顺。在管弦乐里，这正是两者并存而不是互相替代的原因。
@@ -226,7 +227,6 @@ source_level: B
 
 再往上，就是我们这条线走过的地方：[[instrument:english-horn|英国管]] →
 [[instrument:oboe|双簧管]] —— 一族四个高度，靠管长分档。
-
 :::
 
 ::: en
@@ -243,7 +243,7 @@ playing the clown when called upon.
 | **Family** | Western · Woodwinds (oboe family, bass branch) |
 | **Bayin** | Not applicable — a Chinese system; the bassoon is outside it |
 
-> ⚠️ One conceptual point: the woodwind group's two bass instruments use two different bores.
+> 注意： One conceptual point: the woodwind group's two bass instruments use two different bores.
 > The bassoon is conical (double reed, folded in a U); the [[instrument:bass-clarinet|bass clarinet]]
 > is cylindrical (single reed, folded once). Their low registers therefore feel entirely different —
 > the bassoon woody and grainy with a clear core, the bass clarinet supple and close-grained. That is

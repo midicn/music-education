@@ -30,11 +30,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「克鲁姆管属**气鸣**乐器，双簧驱动，圆锥管，带风帽」依 Hornbostel–Sachs 分类 —— 与肖姆管同族
   - 「不能超吹，单件音域约一个九度；实际成套制作（高音 · 中音 · 次中音 · 低音）」依通行乐器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「簧被封在帽内，唇不接触簧片，因此音量小、力度不可控、音色带「嗡」的鼻音」依乐器史与声学通识
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -43,7 +44,7 @@ source_level: B
 差别只有一处，但这一处把整件乐器改了个样 ——
 **它把簧片封进了一只木帽子里，演奏者的嘴唇再也不碰到簧。**
 
-> ⚠️ **风帽（wind cap）是什么**
+> 注意： **风帽（wind cap）是什么**
 > 帽顶只开一道很窄的缝。演奏者把嘴贴在缝上往帽腔里吹气，
 > 气流在帽内推动簧片振动，声音再沿管子出去。
 >
@@ -236,7 +237,6 @@ source_level: B
 [[instrument:racket|拉凯特管]]把一根很长的圆锥管反复折成一个"柱子"，
 用一本词典的体积发出低音声部的音。
 这两件放在一起，"外形尺寸 ≠ 音区"就会被完全打破。
-
 :::
 
 ::: en
@@ -245,7 +245,7 @@ reed and a conical bore**, both are keyless with holes under the fingers. They d
 that one thing remakes the instrument: **the reed is sealed inside a wooden cap, so the player's lips never
 touch it.**
 
-> ⚠️ **What a wind cap is**
+> 注意： **What a wind cap is**
 > A narrow slot is cut in the top of the cap. The player presses their mouth to that slot and **blows into the
 > cavity**; the air inside sets the reed vibrating and the sound travels down the bore.
 >

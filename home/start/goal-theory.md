@@ -23,11 +23,12 @@ instances:
 sources:
   - 方法性建议，综合通用乐理教学顺序整理，不涉及外部数据引用
   - 涉及的旋律均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -68,13 +69,14 @@ source_level: B
 - [第 8 课 · 调与调号](../../course/course-l08-key/)
 - [第 9 课 · 和声进行](../../course/course-l09-harmony/)
 
-## 一页执行清单
+### 一页执行清单
 
 - 每学一个概念，都找一段真实音乐指出它出现的位置，并写一句自己的解释。
 - 用键盘或在线键盘把音程、三和弦与常见进行弹出来听，避免只做纸面题。
 - 每周用一页笔记整理“已能解释、仍会混淆、需要查证”三类问题。
 
 乐理的价值在于帮助听辨与迁移：能在陌生谱例里认出来、在乐器上做出来，才算真正掌握。
+:::
 
 ::: en
 Study theory alongside music you listen to, play or write. Choose a short passage, then decide whether the immediate question concerns pitch, rhythm, chords or form. Every learner need not finish the same sequence first.
@@ -113,5 +115,4 @@ For the starting question “Want to Learn Music Theory? Start Here”, the less
 - [Lesson 7 · Intervals Deeper: Chords](../../course/course-l07-chords/)
 - [Lesson 8 · Keys and Key Signatures](../../course/course-l08-key/)
 - [Lesson 9 · Harmonic Progression](../../course/course-l09-harmony/)
-
-
+:::

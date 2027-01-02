@@ -33,11 +33,12 @@ sources:
   - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「早期钢琴属弦鸣乐器 —— 振源是弦，键盘只是界面」依 Hornbostel–Sachs 分类，见 https://britannica.com/art/Hornbostel-and-Sachs-system
   - 大都会艺术博物馆藏 1720 年 Cristofori 三角钢琴（藏品 89.4.1219）：现存最古老的钢琴，54 键、无现代踏板
   - 「约 1700 年 Cristofori 以击弦取代拨弦；现代钢琴击弦机由其原型演化」依博物馆藏品说明
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

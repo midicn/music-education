@@ -17,11 +17,12 @@ links:
 sources:
   - 相位与多麦克风叠加，参 Huber & Runstein, Modern Recording Techniques 与 Bobby Owsinski, The Mixing Engineer's Handbook
   - https://www.shure.com/en-US/docs/education/Microphone-Techniques-for-Recording
-updated: 2026-11-03
+updated: 2027-01-02
 reviewed_on: 2026-11-03
 next_review: 2027-05-02
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

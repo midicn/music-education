@@ -17,11 +17,12 @@ links:
   - "[[glossary:ballade]]"
 sources:
   - 玛祖卡的节奏特征与肖邦的用法，参 The New Grove Dictionary of Music and Musicians, "Mazurka"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

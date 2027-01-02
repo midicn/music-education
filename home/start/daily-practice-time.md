@@ -22,11 +22,12 @@ instances:
 sources:
   - 方法性建议，综合通用器乐教学经验整理，不涉及外部数据引用
   - 涉及的练习曲均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -69,13 +70,14 @@ source_level: B
 - [第 6 课 · 读谱练习](../../course/course-l06-sightread/)
 - [第 20 课 · 听赏方法](../../course/course-l20-listening/)
 
-## 一页执行清单
+### 一页执行清单
 
 - 每次练习只设一个主目标，并把最难的片段放在精神最好的前十分钟。
 - 用慢速、分段、录音三件事替代无目的重复；每段至少留一次自我检查。
 - 结束前用一分钟记下今天卡住的位置与明天第一步，第二天无需重新回忆。
 
 如果某天时间被压缩，保留热身与最难片段即可；稳定的短练习比偶尔的长练习更容易形成可复现的进步。
+:::
 
 ::: en
 Practice duration depends on goals, experience, concentration and the playing task. Begin with a manageable time slot and record what was achieved rather than adopting a universal number of minutes.
@@ -114,5 +116,4 @@ For the starting question “How Long Should You Practise Each Day?”, the less
 - [Lesson 3 · Rhythm and Metre](../../course/course-l03-rhythm/)
 - [Lesson 6 · Sight-reading Practice](../../course/course-l06-sightread/)
 - [Lesson 20 · Listening Methods](../../course/course-l20-listening/)
-
-
+:::

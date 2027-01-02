@@ -17,11 +17,12 @@ links:
   - "[[concept:tempo]]"
 sources:
   - sostenuto 的速度/表情含义与钢琴中踏板，参 The New Grove Dictionary of Music and Musicians, "Sostenuto"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

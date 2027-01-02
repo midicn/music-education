@@ -25,11 +25,12 @@ sources:
   - 模进指同一音型（旋律型或和声型）在不同音高上的重复，属乐理与曲式通则
   - 模进与单纯重复的区别在于是否移位，为通行表述
   - Kostka, Tonal Harmony — 声部进行与和声功能相关章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

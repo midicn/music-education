@@ -23,11 +23,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Heavy Metal（Oxford University Press），用于核对风格与年代
   - Robert Walser, Running with the Devil（Wesleyan University Press, 1993），用于核对金属的吉他、音色与亚文化
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,29 +53,9 @@ source_level: B
 {"type":"instrument","gm":"Distortion Guitar","synth":"plucked","phrase":["E3","E3","G3","E3","A3","E3","A#3","A3"],"label":"三全音与半音的 riff","label_en":"A riff built on tritones and semitones","hint":"借失真吉他音色，听三全音怎样把句子悬起来","hint_en":"A distorted guitar stands in; hear the tritone leave the phrase hanging"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《重金属》时间坐标落在[[period:contemporary]]；延伸对照围绕[[glossary:timbre]]展开；音色参照可对照[[instrument:electric-guitar]]、[[instrument:drum-kit]]。条目附带的 4 条曲库参照（groove-000211、groove-000672、groove-000811、groove-000507）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-读完《重金属》的概述，容易记住名称却记不住声音之间的关系。这里补一条核对路径：先看时间坐标，再看具体乐器与术语，最后检查曲库实例的身份与边界。每一段都只使用条目已经声明的链接与材料，不新增无法在本站核对的史实。
-
-先用一句话定位本页：把失真、强力和弦与重鼓推到极限，靠 riff 与音量说话。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-历史背景不是装饰。[[period:contemporary|当代]]的坐标是：1945 至今：序列、电子、极简与频谱并行的时代。读《重金属》时把它与文中的年代、地点合看，就能分清哪些是当时已有的条件，哪些是后来才形成的影响。
-
-容易混淆的地方在[[glossary:timbre|音色]]：同一个音高、同样的响度，听起来还是两件不同的乐器。读《重金属》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-乐器层面先看[[instrument:electric-guitar|电吉他的发声原理]]：弦扰动磁场，线圈里长出电流 —— 共鸣箱退休，拾音器上岗。放回《重金属》的编制里，它不是孤立的展品，而是一条具体的音色线；听的时候留意它何时进入、何时让位，以及它和节奏组或其他声部的衔接。
-
-[[instrument:drum-kit|爵士鼓组]]提供了一条可核对的音色坐标——底鼓军鼓嗵鼓镲片组合成一套，由一个人用四肢同时演奏。拿这条描述去听《重金属》，分辨它是在持续铺底、点状进入，还是承担一段突出的独奏；乐器名称本身不能代替这种分工判断。
-
-条目附带的 4 条曲库实例先要读清身份：它们是节奏型或片段，不是某个乐队的历史录音，也不是整首作品的替代。用它们核对速度、重音位置与留白，再把同一套耳朵带回本流派自己的唱片；示例只说明律动骨架，不替风格划定全部边界。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-回看《重金属》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
+[[period:contemporary]]、[[glossary:timbre]]、[[instrument:electric-guitar]]、[[instrument:drum-kit]]
 :::
 
 ::: en
@@ -98,28 +79,4 @@ Metal is not one fixed tempo, since doom can crawl and thrash can sprint. Nor on
 ```audiolab
 {"type":"instrument","gm":"Distortion Guitar","synth":"plucked","phrase":["E3","E3","G3","E3","A3","E3","A#3","A3"],"label":"A riff built on tritones and semitones","hint":"A distorted guitar stands in; hear the tritone leave the phrase hanging"}
 ```
-
-## Verification notes
-
-For Heavy Metal, its time coordinate is [[period:contemporary]]; further reading centres on [[glossary:timbre]]; timbre references include [[instrument:electric-guitar]], [[instrument:drum-kit]]. The 4 catalogue references (groove-000211, groove-000672, groove-000811, groove-000507) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-Heavy Metal can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: Distortion, power chords and heavy drums pushed to the limit; the riff and volume do the talking. Every reference below serves that sentence rather than opening a different topic.
-
-Historical context is not decoration. The coordinate for [[period:contemporary|Contemporary]] is: 1945 to today: serialism, electronics, minimalism and spectral music run in parallel. Read it beside the dates and places in Heavy Metal; the timeline separates conditions already present at the time from influences that formed only later.
-
-[[glossary:timbre|Timbre]] gives a listening cue: Same pitch, same loudness, and still unmistakably two different instruments. Use it as a ruler on Heavy Metal: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-At the level of instruments, start with [[instrument:electric-guitar|How the electric guitar makes sound]]: The string disturbs a magnetic field and a current grows in the coil — the soundbox retires, the pickup clocks in. Placed inside the forces of Heavy Metal, it is not an isolated exhibit but one specific strand of timbre; notice when it enters, when it steps back, and how it joins the rhythm section or other parts.
-
-To hear the instrumental colour of Heavy Metal concretely, compare [[instrument:drum-kit|Drum Kit]]: Kick, snare, toms and cymbals assembled into one set — played by a single person with four limbs. First establish which layer the instrument occupies in the recording, then compare register, attack and rests with neighbouring passages rather than treating the mere presence of an instrument as the definition of a style.
-
-The 4 catalogue examples attached to this entry need one caveat first: they are rhythmic patterns or fragments, not historical recordings by a band and not replacements for whole works. Use them to check tempo, accent placement and spacing, then take the same ears back to the genre's own records; an example shows a rhythmic frame, not the whole boundary of a style.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-When reading Heavy Metal, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

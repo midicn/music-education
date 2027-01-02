@@ -29,11 +29,12 @@ sources:
   - 「音域约 C3–C6，视形制而不同；多数只有两到三个八度」依通行乐器资料
   - 「一只手必须持续打气，另一只手按键 → 供气量有限且随手动起伏」，以及「无法同时演奏多条独立声部」，依乐器结构与演奏通识
   - 「中世纪与文艺复兴时期用于游行 · 舞曲 · 独唱伴奏，常被画在天使或乐师手中」依乐器史与图像资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -44,7 +45,7 @@ source_level: B
 游行要走、舞会要转、给独唱伴奏时要站在歌手旁边 ——
 而管风琴是当时**少数能无限延长一个音**的乐器。
 
-> ⚠️ 管风琴的三样东西，全都建立在"管子"上
+> 注意： 管风琴的三样东西，全都建立在"管子"上
 > 音域靠管子长度，音量靠管子数量与风压，音色靠管子的设计。
 > 而管子是有体积、有重量的。
 >
@@ -267,7 +268,6 @@ source_level: B
 摇柄一转，声音就持续不断地流出来。
 它用完全不同的物理（擦弦而不是吹管）拿到了同一个结果：
 一个人、两只手，做出持续的音。
-
 :::
 
 ::: en
@@ -278,7 +278,7 @@ Its reason to exist is plain: **the Middle Ages and Renaissance needed sustained
 Processions walk, dances turn, and singers need accompaniment standing up — and the organ was one of the few
 instruments of the time that could **hold a note indefinitely**.
 
-> ⚠️ An organ's three qualities all rest on its pipes
+> 注意： An organ's three qualities all rest on its pipes
 > Range comes from pipe length, volume from pipe count and wind pressure, timbre from pipe design. And
 > pipes have volume and weight.
 >

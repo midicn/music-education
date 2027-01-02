@@ -22,11 +22,12 @@ instances:
 sources:
   - Grove Music Online, entry "Carmen".
   - Susan McClary, Georges Bizet, Carmen (Cambridge University Press).
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -53,30 +54,6 @@ source_level: B
 ## 接着读
 
 这条转折属于 [[period:romantic]]；体裁见 [[glossary:opera]] 与 [[glossary:habanera]]，风格见 [[glossary:verismo]]。
-
-## 延伸核对
-
-《《卡门》首演》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:opera]]、[[glossary:habanera]]、[[glossary:verismo]]展开。条目附带的 3 条曲库参照（pdmx-000368、pdmx-000780、openscore-000378）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-理解《《卡门》首演》可以分两层：一层是正文交代的脉络与判断，另一层是这些判断所依赖的声音参照。下面的对照把乐器、概念和时间背景放回原位，并明确曲库示例只提供哪一种证据，方便读者在离开本页后继续按图索骥。
-
-先用一句话定位本页：1875年巴黎，一部喜歌剧院作品把街头、工厂与谋杀搬上舞台。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-把《《卡门》首演》放回[[period:romantic|浪漫主义]]：1820–1900：个性、钢琴与艺术歌曲把音乐推向表达。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
-
-术语层面要分清[[glossary:opera|歌剧]]：用歌唱演完的戏剧，乐队在乐池里推着剧情走。回到《《卡门》首演》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-[[glossary:habanera|哈巴涅拉]]给出了一条听辨线索——古巴—西班牙的二拍子舞曲，带切分的摇曳。把它当作尺子量《《卡门》首演》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-[[glossary:verismo|真实主义]]给出了一条听辨线索——十九世纪末意大利歌剧潮流，把底层生活的暴力与欲望搬上台。把它当作尺子量《《卡门》首演》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-条目附带的 3 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本条目已声明的依据以“Grove Music Online, entry "Carmen"”等材料为主，下面这些站内对照只把正文与链接的关系讲清楚，不添加新的史实断言。若综述性来源与具体研究有出入，应回到原始条目与具体版本核对。
-
-回看《《卡门》首演》，不妨按“时间坐标—音色分工—概念边界—实例用途”四步复查。任何一步对不上，都先回到正文与来源，而不是用附带的示例替风格下定义；这样的读法更慢，却能留下可复核的判断。
 :::
 
 ::: en
@@ -103,28 +80,4 @@ Begin with a Carmen excerpt, where prelude and Habanera turn Spain into a postur
 ## Read next
 
 This turn belongs to [[period:romantic]]; see [[glossary:opera]] and [[glossary:habanera]], and [[glossary:verismo]].
-
-## Verification notes
-
-For Carmen Premieres in Paris, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:opera]], [[glossary:habanera]], [[glossary:verismo]]. The 3 catalogue references (pdmx-000368, pdmx-000780, openscore-000378) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-Carmen Premieres in Paris can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: Paris, 1875, where an opéra-comique put the street, the factory and murder on stage. Every reference below serves that sentence rather than opening a different topic.
-
-Put Carmen Premieres in Paris back into [[period:romantic|Romantic]]: 1820–1900: individuality, piano literature and the art song pushed music toward personal expression. A timeline is not for memorising years but for testing causation—why a sound appears here and recedes in the next phase only makes sense against that coordinate.
-
-[[glossary:opera|Opera]] gives a listening cue: Drama carried entirely by singing, with an orchestra pushing the plot from the pit. Use it as a ruler on Carmen Premieres in Paris: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-[[glossary:habanera|Habanera]] gives a listening cue: A Cuban-Spanish duple dance with a syncopated sway. Use it as a ruler on Carmen Premieres in Paris: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-The easy confusion lies in [[glossary:verismo|Verismo]]: Italian operatic current of the 1890s, putting working-class violence and desire on stage. While reading Carmen Premieres in Paris, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
-
-The 3 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the entry's own declared basis begins with the sources listed in its front matter, while the internal cross-references above only make the relation between text and links explicit and add no new historical assertion. Where a survey source differs from specialised research, return to the original entry and the specific version.
-
-Returning to Carmen Premieres in Paris, check it in four steps: time coordinate, division of timbre, boundary of concepts, and the evidential use of examples. If any step fails to line up, go back to the prose and sources instead of letting an attached example define the style; the route is slower but leaves a judgement that can be checked.
 :::

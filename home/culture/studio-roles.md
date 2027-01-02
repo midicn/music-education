@@ -21,11 +21,12 @@ instances:
 sources:
   - 录音棚角色分工的通识性介绍；具体工作流程与版权归属因地区与机构而异，不作法律说明
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -195,4 +196,3 @@ Below shares material with the previous pages. But imagine two mixes: one placin
 - The last stage: [[concept:dynamics|Dynamics]].
 - Studio versus live: [live versus studio](../live-vs-studio/).
 :::
-

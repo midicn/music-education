@@ -29,11 +29,12 @@ sources:
   - **技术的本质在「腔」** —— 「字正腔圆」的「腔」不是装饰是结构——山歌好唱、吊腔难，难在拖腔里的韵味（音高微起伏 · 滑音 · 倚音 · 气口）；对照 bel-canto 条的 messa di voce（单音渐强渐弱是 19 世纪文献的「主要表达源」）——**两个传统都把「拖住一个音」当作歌唱的核心技术：一个唱出韵味，一个唱出表情——同一手法，两种美学**
   - **少数民族的另一条通道** —— 民族班的设立逻辑（「保持他们民族风格的基础上提高和发展他们的演唱能力」）与汉族学院派主脉不同——才旦卓玛（藏族）· 何纪光——**「民族唱法」这个词内部还有一条民族界线——学院的「民族声乐」主要指汉族戏曲-曲艺-民歌脉，而少数民族唱法走的是「保持风格 + 提高能力」的另一条通道**（对照本站后来的世界乐器条目——声音的地理分布，从来不服专业目录）
   - **金铁霖体系与代表人物谱系** —— 「金铁霖民族声乐体系影响最为深远」（中国音乐学院院长）；王昆 · 郭兰英（承前启后）· 郭颂 · 王玉珍 · 黄虹 · 胡松华 · 才旦卓玛 · 彭丽媛 · 宋祖英——**一条从「梆子台」到「音乐厅」的路线，走了四十年**
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -138,7 +139,16 @@ source_level: B
 {"type":"instrument","gm":"Choir Aahs","phrase":["C3","E3","G3","C4","E4","G4","C5"],"label":"民族唱法的拖腔：人声长音（借合唱人声近似吊腔意象）","label_en":"The national style's held tone — a voice (choir aahs stand in for the held tone)","hint":"民族唱法的本质是「一个 20 世纪的发明」——这条合唱人声取其「人声质感」，但它最标志的三个特征在这里听不出来：一是「腔」——字正腔圆的拖腔韵味（音高微起伏 · 滑音 · 倚音 · 气口），山歌好唱、吊腔难，技术全在拖住一个音的方式里；二是它的出身——三个口传传统（戏曲/曲艺/民歌）被 1956 年以来的学院建制重装成一个「唱法」，「民族唱法」这个词同时指三个古老传统和一个现代专业；三是土洋之争未解的追问——「是西洋的被改造了呢还是西洋的改造了民族」（李焕之 1962）——一场「结合」里谁改造了谁，至今没有标准答案。","hint_en":"The Chinese national vocal style's essence is 「a 20th-century invention」 — this choir-aahs sample takes the vocal texture, but its three signatures are absent: the 「tone」 — the held-tone flavour of zhengqiang-qiangyuan (micro-pitch undulation · portamento · grace notes · breath placement); folk songs are easy to sing, but holding the tone is hard, all the technique lying in how one note is sustained; its origin — three oral traditions (opera/storytelling/folk song) repackaged into one 「method」 by conservatory institutionalisation since 1956, one word naming both three ancient traditions and one modern major; and the earth-versus-ocean debate's unresolved question — 「was the Western transformed, or did the Western transform the national?」 (Li Huanzhi, 1962) — in a 「fusion」, who transformed whom, with no standard answer to this day."}
 ```
 
-## 近亲与听例对照
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 民族唱法 |
+| 英文名 | The Chinese national vocal style |
+| 站内分类 | I13 |
+| 一句话 | 山歌好唱难吊腔 —— 一个 20 世纪的发明把三个老传统重装成一个唱法 |
+
+## 近亲条目对照
 
 《民族唱法》的主体部分已经把形制、发声与听赏展开；这一段只把文中涉及的近亲条目和曲库试听放回可核对的位置。它们不是额外的风格结论，而是帮助读者分清：哪些特征来自这件乐器本身的结构，哪些来自演奏场合或录音选择。
 
@@ -147,6 +157,8 @@ source_level: B
 把[[instrument:voice|人声]]与本条并看：肺提供气流，声带产生有声音源，声道塑造元音与音色。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
 
 把[[instrument:vocal-production|发声原理]]与本条并看：肺部气流支持声带振动，声道共鸣进一步改变音色。比较时先问两件乐器或两个概念在哪一层相近——材料、激励方式、音域，还是使用场合——再听差异，才不会把外形相似误当成同一种声音。
+
+## 听例与核对说明
 
 条目卡片的曲库编号为 chinafolk-000947、chinafolk-007974、chinafolk-002620；这些是用于试听与核对的样本编号，不是对作品归属或完整演奏传统的判断。听时先核对音色与音区，再回到正文的形制说明，避免让一段样本替整件乐器下定义。
 
@@ -250,7 +262,16 @@ The Jin Tielin system has been the most far-reaching; the lineage runs from the 
 {"type":"instrument","gm":"Choir Aahs","phrase":["C3","E3","G3","C4","E4","G4","C5"],"label":"民族唱法的拖腔：人声长音（借合唱人声近似吊腔意象）","label_en":"The national style's held tone — a voice (choir aahs stand in for the held tone)","hint":"民族唱法的本质是「一个 20 世纪的发明」——这条合唱人声取其「人声质感」，但它最标志的三个特征在这里听不出来：一是「腔」——字正腔圆的拖腔韵味（音高微起伏 · 滑音 · 倚音 · 气口），山歌好唱、吊腔难，技术全在拖住一个音的方式里；二是它的出身——三个口传传统（戏曲/曲艺/民歌）被 1956 年以来的学院建制重装成一个「唱法」，「民族唱法」这个词同时指三个古老传统和一个现代专业；三是土洋之争未解的追问——「是西洋的被改造了呢还是西洋的改造了民族」（李焕之 1962）——一场「结合」里谁改造了谁，至今没有标准答案。","hint_en":"The Chinese national vocal style's essence is 「a 20th-century invention」 — this choir-aahs sample takes the vocal texture, but its three signatures are absent: the 「tone」 — the held-tone flavour of zhengqiang-qiangyuan (micro-pitch undulation · portamento · grace notes · breath placement); folk songs are easy to sing, but holding the tone is hard, all the technique lying in how one note is sustained; its origin — three oral traditions (opera/storytelling/folk song) repackaged into one 「method」 by conservatory institutionalisation since 1956, one word naming both three ancient traditions and one modern major; and the earth-versus-ocean debate's unresolved question — 「was the Western transformed, or did the Western transform the national?」 (Li Huanzhi, 1962) — in a 「fusion」, who transformed whom, with no standard answer to this day."}
 ```
 
-## Relatives and listening examples
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 民族唱法 |
+| English name | The Chinese national vocal style |
+| Site category | I13 |
+| In one line | Folk songs are easy to sing, hard to hold the tone — a 20th-century invention repackaged three old traditions |
+
+## Relative entries
 
 The main sections on The Chinese national vocal style already cover construction, sound production and listening. This short note only puts the related entries and catalogue examples into checkable positions. They are not extra verdicts about style; they help separate features that follow from the instrument's own construction from choices made by performers or recording practice.
 
@@ -259,6 +280,8 @@ Set [[instrument:bel-canto|Bel canto]] beside this entry: An Italian vocal tradi
 Set [[instrument:voice|The human voice]] beside this entry: Airflow powers vocal-fold vibration, while the vocal tract shapes vowels and timbre. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
 
 Set [[instrument:vocal-production|How the voice works]] beside this entry: Air from the lungs supports vocal-fold vibration, with vocal-tract resonance further shaping the sound. When comparing, ask on which level they meet—material, excitation, range or context of use—before listening for difference, so that a similarity of shape is not mistaken for a similarity of sound.
+
+## Listening samples and verification
 
 The catalogue IDs on the entry card are sample references for listening and checking, not a judgement about attribution or a complete performance tradition. Check timbre and register first, then return to the construction notes in the text rather than letting one clip define the whole instrument.
 

@@ -30,12 +30,13 @@ sources:
   - 「低音单簧管为降 B 调移调乐器，记谱比实音高大九度（一个八度 + 大二度）」依通行配器资料
   - 「音域记谱 E♭3–G6（实音 D♭2–F5）」依通行配器资料
   - https://www.acs.psu.edu/drussell/Demos.html · 「低音单簧管保留单簧管族的三个音区结构，只是整体下移」依管乐器声学
-  - ⚠️ 库内标题可确认为低音单簧管的曲目很少 —— 本条另给两条**同族/同编制**曲目作音区与分工对照，音色由试听件负责
-updated: 2026-12-18
+  - 注意： 库内标题可确认为低音单簧管的曲目很少 —— 本条另给两条**同族/同编制**曲目作音区与分工对照，音色由试听件负责
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -50,7 +51,7 @@ source_level: B
 | **所属族** | 西洋 · 木管（单簧管族 · 低音支系） |
 | **八音** | 不适用 —— 周代八音是中国乐器的体系，低音单簧管不在其中 |
 
-> ⚠️ **一个概念上的要点**：同是**降 B 调**乐器，[[instrument:clarinet|单簧管]]记谱比实音高大二度，
+> 注意： **一个概念上的要点**：同是**降 B 调**乐器，[[instrument:clarinet|单簧管]]记谱比实音高大二度，
 > 低音单簧管记谱比实音高大九度（= 一个八度 + 大二度）。
 > 也就是说，低音单簧管的记谱 = 单簧管的记谱再往上一整个八度。
 > 这个"再多一个八度"是刻意的：让演奏者读到的谱面永远落在单簧管的常用谱区，
@@ -141,7 +142,7 @@ source_level: B
 ## 音域
 
 ```range
-{"range":"D♭2–F5","written":"E♭3–G6","common":"D♭2–B♭4","caption":"低音单簧管的记谱音域与实音音域","caption_en":"The bass clarinet: notated range above, sounding range below","note":"⚠️ 低音单簧管是降 B 调移调乐器 —— 记谱比实音高大九度（一个八度 + 大二度）。谱面写 E♭3–G6，实际出声 D♭2–F5。低音可加键下探至 C2。"}
+{"range":"D♭2–F5","written":"E♭3–G6","common":"D♭2–B♭4","caption":"低音单簧管的记谱音域与实音音域","caption_en":"The bass clarinet: notated range above, sounding range below","note":"注意： 低音单簧管是降 B 调移调乐器 —— 记谱比实音高大九度（一个八度 + 大二度）。谱面写 E♭3–G6，实际出声 D♭2–F5。低音可加键下探至 C2。"}
 ```
 
 - 低音下限随型号而变：谱面低 E♭ 的型号到实音 D♭2，谱面低 C 的型号到实音 B♭1。
@@ -163,7 +164,7 @@ source_level: B
 {"type":"instrument","gm":"Clarinet","synth":"reed","phrase":["D♭2","A♭2","D♭3","A♭3","D♭4"],"label":"低音单簧管的低音区：实音 D♭2 到 D♭4","label_en":"The bass clarinet's low register — sounding D♭2 up to D♭4","hint":"注意低音区的厚度与「沙」—— 通用音色表里没有低音单簧管，这里借单簧管音色下探近似","hint_en":"Hear the thickness and grain of the bottom. General MIDI has no bass clarinet, so a clarinet sample is taken down as a stand-in."}
 ```
 
-> ⚠️ 关于试听：通用音色表（General MIDI）里没有低音单簧管。
+> 注意： 关于试听：通用音色表（General MIDI）里没有低音单簧管。
 > 上面播放的是单簧管音色，移到它的低音区 —— 只能提示音区，不能替代真实音色。
 
 ## 演奏技法
@@ -229,7 +230,6 @@ source_level: B
 
 想看另一端的极端，就回到 [[instrument:e-flat-clarinet|高音单簧管]]：
 同族、同指法，音高与体量却完全相反。
-
 :::
 
 ::: en
@@ -245,7 +245,7 @@ plus a major second.
 | **Family** | Western · Woodwinds (clarinet family, bass branch) |
 | **Bayin** | Not applicable — a Chinese system; the bass clarinet is outside it |
 
-> ⚠️ **One conceptual point**: both are **in B♭**, yet the [[instrument:clarinet|clarinet]] is written a
+> 注意： **One conceptual point**: both are **in B♭**, yet the [[instrument:clarinet|clarinet]] is written a
 > major second above sounding while the bass clarinet is written a major ninth above (= an octave
 > plus a major second). In other words, the bass clarinet's notation is **the clarinet's notation raised a
 > whole octave. That extra octave is deliberate: it keeps the page inside the register a clarinettist
@@ -337,7 +337,7 @@ applies to the [[instrument:piccolo|piccolo]] (written an octave low) and the
 ## Range
 
 ```range
-{"range":"D♭2–F5","written":"E♭3–G6","common":"D♭2–B♭4","caption":"低音单簧管的记谱音域与实音音域","caption_en":"The bass clarinet: notated range above, sounding range below","note":"⚠️ 低音单簧管是降 B 调移调乐器 —— 记谱比实音高大九度（一个八度 + 大二度）。谱面写 E♭3–G6，实际出声 D♭2–F5。低音可加键下探至 C2。"}
+{"range":"D♭2–F5","written":"E♭3–G6","common":"D♭2–B♭4","caption":"低音单簧管的记谱音域与实音音域","caption_en":"The bass clarinet: notated range above, sounding range below","note":"注意： 低音单簧管是降 B 调移调乐器 —— 记谱比实音高大九度（一个八度 + 大二度）。谱面写 E♭3–G6，实际出声 D♭2–F5。低音可加键下探至 C2。"}
 ```
 
 - The bottom depends on the model: written low E♭ sounds D♭2, while a low-C model reaches sounding B♭1.
@@ -360,7 +360,7 @@ Four cues:
 {"type":"instrument","gm":"Clarinet","synth":"reed","phrase":["D♭2","A♭2","D♭3","A♭3","D♭4"],"label":"低音单簧管的低音区：实音 D♭2 到 D♭4","label_en":"The bass clarinet's low register — sounding D♭2 up to D♭4","hint":"注意低音区的厚度与「沙」—— 通用音色表里没有低音单簧管，这里借单簧管音色下探近似","hint_en":"Hear the thickness and grain of the bottom. General MIDI has no bass clarinet, so a clarinet sample is taken down as a stand-in."}
 ```
 
-> ⚠️ On the audio: the General MIDI set has no bass clarinet. The sound above is an **ordinary
+> 注意： On the audio: the General MIDI set has no bass clarinet. The sound above is an **ordinary
 > clarinet** sample moved down — a hint of register, not the real colour.
 
 ## Playing techniques

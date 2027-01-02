@@ -21,11 +21,12 @@ instances:
 sources:
   - 三种教学法取向的通识性介绍；各体系的完整教学大纲与流派内部差异不在这里展开
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -179,4 +180,3 @@ Below is stepwise — good for feeling in the body (Dalcroze), for clapping (Orf
 - The part done every day: [[concept:practice-method|Practice method]].
 - Instrument basics: [[instrument:pipa|Pipa]] in the instrument guide.
 :::
-

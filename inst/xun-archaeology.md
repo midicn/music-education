@@ -24,15 +24,15 @@ instances:
 sources:
  - 对照线（xun 条写埙本体）——本条讲两件事：① 音孔增长史 = 中国音史的化石年表（测音考古学）；② 断代与复原运动（从吴浔源到陈重）。 对照 guqin-notation 的减字谱与 bianzhong-tuning 的一钟双音——**其他条目三条「从古代乐器读出古代音乐」的路径：埙靠测音 · 琴靠谱 · 钟靠律**
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 1979 年，陈重把一枚八孔陶埙交到演奏者手上。上一位会吹埙的人，已经离开几百年了。
 
 | 项 | 内容 |
@@ -96,7 +96,7 @@ source_level: B
 ## 音域：两端各有一件
 
 ```range
-{"range":"C1–C6","common":"C2–C5","caption":"埙的「音域」（五孔七声 → 现代八至十一孔的拓宽）","caption_en":"Xun 「range」 (five holes giving seven notes; modern eight to eleven widen it)","note":"埙的音域史就是它的孔数史：半坡一音孔吹小三度（羽·宫）→ 荆村/义井二孔三音 → 火烧沟三孔四声 → 晚商五孔「能奏出完整的七声音阶」→ 汉六至七孔 → 1979 年陈重复原埙增至八孔 → 现代八至十一孔「极大地拓宽了其音域与表现力」。本条取合幅 C1–C6（常见演奏区 C2–C5）：雅埙（大 · 浑厚低沉）与颂埙（小如鸡蛋 · 音响稍高）分据音区两端。⚠️ 音阶考古的要点是「绝对音高各不相同，但音程关系稳定」——先民没有绝对音高观念，手里有的是相对关系；测音考古学读的是音程不是音高。机制上埙无哨口（HS 421.221.42 器皿笛）——「演奏者必须自主调整吹气角度以激发气流，亦可转动埙体来微调音调」，一孔可因角度与转速给出不同音高。","note_en":"The xun's range history is its hole-count history: the Banpo one-hole specimen sounded a minor third (yu-gong) → the Jingcun/Yijing two-hole specimens three notes → the Huoshaogou three-hole four notes → the late-Shang five-hole 「able to play the complete seven-note scale」 → Han six to seven holes → Chen Zhong's 1979 revival raised it to eight → modern eight to eleven holes 「greatly widen its range and expressiveness」. This entry takes the combined span C1–C6 (common playing area C2–C5): the ya xun (large, deep and low) and song xun (small as an egg, slightly higher) occupy the two ends of the register. ⚠️ The key point of pitch archaeology is that 「absolute pitches differ from specimen to specimen, but interval relationships stay stable」 — the ancients had no absolute pitch, only relative relations; pitch archaeology reads intervals, not pitches. Mechanically the xun has no whistle (HS 421.221.42 vessel flute) — 「the player must adjust the blowing angle to excite the airflow, and may rotate the body to fine-tune the pitch」 — one hole can yield different pitches through angle and rotation."}
+{"range":"C1–C6","common":"C2–C5","caption":"埙的「音域」（五孔七声 → 现代八至十一孔的拓宽）","caption_en":"Xun 「range」 (five holes giving seven notes; modern eight to eleven widen it)","note":"埙的音域史就是它的孔数史：半坡一音孔吹小三度（羽·宫）→ 荆村/义井二孔三音 → 火烧沟三孔四声 → 晚商五孔「能奏出完整的七声音阶」→ 汉六至七孔 → 1979 年陈重复原埙增至八孔 → 现代八至十一孔「极大地拓宽了其音域与表现力」。本条取合幅 C1–C6（常见演奏区 C2–C5）：雅埙（大 · 浑厚低沉）与颂埙（小如鸡蛋 · 音响稍高）分据音区两端。注意： 音阶考古的要点是「绝对音高各不相同，但音程关系稳定」——先民没有绝对音高观念，手里有的是相对关系；测音考古学读的是音程不是音高。机制上埙无哨口（HS 421.221.42 器皿笛）——「演奏者必须自主调整吹气角度以激发气流，亦可转动埙体来微调音调」，一孔可因角度与转速给出不同音高。","note_en":"The xun's range history is its hole-count history: the Banpo one-hole specimen sounded a minor third (yu-gong) → the Jingcun/Yijing two-hole specimens three notes → the Huoshaogou three-hole four notes → the late-Shang five-hole 「able to play the complete seven-note scale」 → Han six to seven holes → Chen Zhong's 1979 revival raised it to eight → modern eight to eleven holes 「greatly widen its range and expressiveness」. This entry takes the combined span C1–C6 (common playing area C2–C5): the ya xun (large, deep and low) and song xun (small as an egg, slightly higher) occupy the two ends of the register. 注意： The key point of pitch archaeology is that 「absolute pitches differ from specimen to specimen, but interval relationships stay stable」 — the ancients had no absolute pitch, only relative relations; pitch archaeology reads intervals, not pitches. Mechanically the xun has no whistle (HS 421.221.42 vessel flute) — 「the player must adjust the blowing angle to excite the airflow, and may rotate the body to fine-tune the pitch」 — one hole can yield different pitches through angle and rotation."}
 ```
 
 宫廷里埙分两种：雅埙大，声音浑厚低沉；颂埙小如鸡蛋，声音偏高。两者分据音域两端，中间那一段，古人是靠换乐器而不是靠换指法填上的。
@@ -115,6 +115,18 @@ source_level: B
 
 想听它现在的样子，从张维良 1997 年的《问天》开始；想听它最早的样子，去博物馆看一只不会换音的陶卵。
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 埙的考古与复原 |
+| 英文名 | The archaeology and revival of the xun |
+| 站内分类 | I7 |
+| 一句话 | 音孔增长史就是中国音史的化石年表 —— 一件把自己吹了七千年的乐器 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -178,7 +190,7 @@ Pitch measurement finds no common standard. Every xun sits at its own absolute h
 ## Two ends of a range
 
 ```range
-{"range":"C1–C6","common":"C2–C5","caption":"埙的「音域」（五孔七声 → 现代八至十一孔的拓宽）","caption_en":"Xun 「range」 (five holes giving seven notes; modern eight to eleven widen it)","note":"埙的音域史就是它的孔数史：半坡一音孔吹小三度（羽·宫）→ 荆村/义井二孔三音 → 火烧沟三孔四声 → 晚商五孔「能奏出完整的七声音阶」→ 汉六至七孔 → 1979 年陈重复原埙增至八孔 → 现代八至十一孔「极大地拓宽了其音域与表现力」。本条取合幅 C1–C6（常见演奏区 C2–C5）：雅埙（大 · 浑厚低沉）与颂埙（小如鸡蛋 · 音响稍高）分据音区两端。⚠️ 音阶考古的要点是「绝对音高各不相同，但音程关系稳定」——先民没有绝对音高观念，手里有的是相对关系；测音考古学读的是音程不是音高。机制上埙无哨口（HS 421.221.42 器皿笛）——「演奏者必须自主调整吹气角度以激发气流，亦可转动埙体来微调音调」，一孔可因角度与转速给出不同音高。","note_en":"The xun's range history is its hole-count history: the Banpo one-hole specimen sounded a minor third (yu-gong) → the Jingcun/Yijing two-hole specimens three notes → the Huoshaogou three-hole four notes → the late-Shang five-hole 「able to play the complete seven-note scale」 → Han six to seven holes → Chen Zhong's 1979 revival raised it to eight → modern eight to eleven holes 「greatly widen its range and expressiveness」. This entry takes the combined span C1–C6 (common playing area C2–C5): the ya xun (large, deep and low) and song xun (small as an egg, slightly higher) occupy the two ends of the register. ⚠️ The key point of pitch archaeology is that 「absolute pitches differ from specimen to specimen, but interval relationships stay stable」 — the ancients had no absolute pitch, only relative relations; pitch archaeology reads intervals, not pitches. Mechanically the xun has no whistle (HS 421.221.42 vessel flute) — 「the player must adjust the blowing angle to excite the airflow, and may rotate the body to fine-tune the pitch」 — one hole can yield different pitches through angle and rotation."}
+{"range":"C1–C6","common":"C2–C5","caption":"埙的「音域」（五孔七声 → 现代八至十一孔的拓宽）","caption_en":"Xun 「range」 (five holes giving seven notes; modern eight to eleven widen it)","note":"埙的音域史就是它的孔数史：半坡一音孔吹小三度（羽·宫）→ 荆村/义井二孔三音 → 火烧沟三孔四声 → 晚商五孔「能奏出完整的七声音阶」→ 汉六至七孔 → 1979 年陈重复原埙增至八孔 → 现代八至十一孔「极大地拓宽了其音域与表现力」。本条取合幅 C1–C6（常见演奏区 C2–C5）：雅埙（大 · 浑厚低沉）与颂埙（小如鸡蛋 · 音响稍高）分据音区两端。注意： 音阶考古的要点是「绝对音高各不相同，但音程关系稳定」——先民没有绝对音高观念，手里有的是相对关系；测音考古学读的是音程不是音高。机制上埙无哨口（HS 421.221.42 器皿笛）——「演奏者必须自主调整吹气角度以激发气流，亦可转动埙体来微调音调」，一孔可因角度与转速给出不同音高。","note_en":"The xun's range history is its hole-count history: the Banpo one-hole specimen sounded a minor third (yu-gong) → the Jingcun/Yijing two-hole specimens three notes → the Huoshaogou three-hole four notes → the late-Shang five-hole 「able to play the complete seven-note scale」 → Han six to seven holes → Chen Zhong's 1979 revival raised it to eight → modern eight to eleven holes 「greatly widen its range and expressiveness」. This entry takes the combined span C1–C6 (common playing area C2–C5): the ya xun (large, deep and low) and song xun (small as an egg, slightly higher) occupy the two ends of the register. 注意： The key point of pitch archaeology is that 「absolute pitches differ from specimen to specimen, but interval relationships stay stable」 — the ancients had no absolute pitch, only relative relations; pitch archaeology reads intervals, not pitches. Mechanically the xun has no whistle (HS 421.221.42 vessel flute) — 「the player must adjust the blowing angle to excite the airflow, and may rotate the body to fine-tune the pitch」 — one hole can yield different pitches through angle and rotation."}
 ```
 
 The court kept two sizes. The ya xun was large, deep and low; the song xun was small as an egg and sat higher. They occupy the ends, and the middle was filled by changing instruments, not fingerings. Excavation gives not a continuous scale but a series of unrelated pitches. Only the modern eleven-hole xun joins those dots into a line.
@@ -192,4 +204,17 @@ The court kept two sizes. The ya xun was large, deep and low; the song xun was s
 The Book of Rites calls the xun the sound of early autumn, flat-based, six holes, the number of water. A clay timbre was written into a book and bound to a season.
 
 By the Qing the line had snapped. Wu Xunyuan copied a Shang five-hole pear-shaped xun and left the Tanghu Xunpu. In the late 1970s Lü Ji, Huang Xiangpeng, Cao Zheng and Chen Zhong measured excavated pieces and relearned the craft. Chen's playable eight-hole xun came in 1979; by the late 1980s Zhang Ronghua was moulding resin-sand-clay instruments sold in sets. To hear it now, start with Zhang Weiliang's 1997 Wentin. To hear what it first was, look at a clay egg in a case that cannot change its note.
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 埙的考古与复原 |
+| English name | The archaeology and revival of the xun |
+| Site category | I7 |
+| In one line | The history of its finger holes is a fossil record of Chinese music — an instrument that blew itself for seven millennia |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

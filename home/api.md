@@ -27,11 +27,12 @@ alias:
 order: 698
 sources:
   - "midicn 开放数据只读 API v1（2027-01-01），各端点由站内已发布内容与 Studio 许可台账在构建时汇总生成。"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh

@@ -17,11 +17,12 @@ links:
   - "[[glossary:non-chord-tone]]"
 sources:
   - 挂留音的准备—挂留—解决三阶段，参 The New Grove Dictionary of Music and Musicians, "Suspension"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

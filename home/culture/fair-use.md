@@ -20,11 +20,12 @@ instances:
 sources:
   - 这里介绍中、美两条合理使用立法路径的差异，为通行制度表述，不构成法律意见；具体场景请咨询专业人士
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

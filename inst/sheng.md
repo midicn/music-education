@@ -35,11 +35,12 @@ sources:
   - 「殷商甲骨文中已有其雏形『龢』（小笙）的记载；1978 年湖北随县曾侯乙墓（约公元前 433 年）出土五件匏笙，是中国发现最早的笙」依考古资料
   - 「约 8 世纪东传日本，发展为日本笙（Shō）；**18 世纪西传欧洲，其自由簧结构对风琴 · 口琴 · 手风琴等乐器的发明产生了重要影响**」依通行资料
   - 「笙属于八音中的**匏**（以葫芦/匏为笙斗）」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -49,7 +50,7 @@ source_level: B
 
 而它自己解决了一个看起来不可能的问题：
 
-> ⚠️ **一件管乐器，为什么能同时发出好几个音？**
+> 注意： **一件管乐器，为什么能同时发出好几个音？**
 > | | 发声体 | 音高由谁定 | 一根管能发几个音 |
 > |---|---|---|---|
 > | [[instrument:dizi\|笛子]] | 空气柱 | 空气柱长度 | 一个 |
@@ -276,7 +277,6 @@ source_level: B
 它与[[instrument:bianzhong|编钟]]是一对："金声玉振"讲的就是这两件，
 而它把问题推到一个更硬的地方：
 被敲响的不是金属、不是膜、不是木，而是一块石头 —— 那么"音高"到底能被刻得多准？
-
 :::
 
 ::: en
@@ -286,7 +286,7 @@ instrument**, and today's harmonica, reed organ and accordion — even the reed 
 
 And it solves a problem that looks impossible:
 
-> ⚠️ **Why can a wind instrument sound several notes at once?**
+> 注意： **Why can a wind instrument sound several notes at once?**
 > | | What sounds | Pitch set by | Notes from one pipe |
 > |---|---|---|---|
 > | [[instrument:dizi\|Dizi]] | **an air column** | column length | one |

@@ -32,15 +32,15 @@ sources:
   - https://www.acs.psu.edu/drussell/Demos.html · 「鼓面越大，音越低；敲击鼓心与鼓边音色不同」依声学通识
   - 「戏曲乐队中由鼓师（司鼓）用鼓点指挥全场；锣鼓乐中鼓是最主要的节奏组织者」依戏曲与民间器乐通行资料
   - 「堂鼓属于八音中的**革**（兽皮）」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 戏台口挂着一块红布，鼓师坐在下场门边，手里两根木槌。他没等演员开口，先敲了一记闷的，全场安静下来。
 
 | 项 | 内容 |
@@ -142,9 +142,20 @@ source_level: B
 
 听一段锣鼓，先别追旋律，只看鼓槌落在哪里。整出戏的呼吸都在那两根木头上。
 
-
 八音：革。堂鼓蒙兽皮，属八音中的革。
 
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 堂鼓 |
+| 英文名 | Tanggu |
+| 站内分类 | I10 |
+| 一句话 | 双面蒙皮的横放大鼓 —— 本站第一件膜鸣乐器，也是第一件音高不在"长度"上的乐器 |
+
+## 听辨练习
+
+先听示例，再对照相关条目核对音区、起音与衰减。
 :::
 
 ::: en
@@ -249,4 +260,17 @@ Clay drums exist from the Neolithic; the Shang and Zhou used drums for sacrifice
 ```
 
 Next time a percussion passage goes by, stop following the melody and watch where the beater lands. The breathing of the whole drama is in those two sticks.
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 堂鼓 |
+| English name | Tanggu |
+| Site category | I10 |
+| In one line | The double-headed Chinese barrel drum — the first membranophone here, and the first instrument whose pitch does not come from any length |
+
+## Listening practice
+
+Listen first to the instrument example, then compare register, attack and decay with the related entries; write the differences as checkable descriptions rather than conclusions.
 :::

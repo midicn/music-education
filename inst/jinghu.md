@@ -38,11 +38,12 @@ sources:
   - 「早期琴杆短 · 琴筒小，蒙蟒皮或蛇皮，张丝弦，**用软弓拉奏**（称软弓胡琴）；19 世纪后出现硬弓；20 世纪上半叶形成今日形制；20 世纪 50 年代开始使用钢丝弦」依通行资料
   - 「20 世纪五六十年代以前，京剧界一直沿用『胡琴』的称呼，此后**为区别于其他剧种**才正式称『京胡』」依通行资料
   - 「京胡属于八音中的**丝**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -129,7 +130,7 @@ source_level: B
 定弦跟着唱腔走：二黄 sol·re，西皮 la·mi，反二黄 do·sol，反西皮 re·la。换一出戏，换一种定弦。
 
 ```range
-{"range":"G4–G6","caption":"京胡的音域（约两个八度 · 伴奏常用区仅十度左右）","caption_en":"Jinghu range — about two octaves, with only a tenth in normal operatic use","note":"京胡属弦鸣乐器（擦弦，无品无指板）。五度定弦，依唱腔与曲牌不同：二黄 sol·re 弦、西皮 la·mi 弦、反二黄 do·sol 弦、反西皮 re·la 弦；常用 D 调 · E 调二黄京胡与 E 调 · G 调西皮京胡。全部音域约两个八度，此处以二黄常用区取 G4–G6 示意；⚠️ 但「传统伴奏京胡的有效音域一般只有十度左右」—— 音域窄是它的用途决定的。现代独奏京胡经改进后音域有所增大。各调与各形制不同，本图不代表所有京胡。记谱即实音。"}
+{"range":"G4–G6","caption":"京胡的音域（约两个八度 · 伴奏常用区仅十度左右）","caption_en":"Jinghu range — about two octaves, with only a tenth in normal operatic use","note":"京胡属弦鸣乐器（擦弦，无品无指板）。五度定弦，依唱腔与曲牌不同：二黄 sol·re 弦、西皮 la·mi 弦、反二黄 do·sol 弦、反西皮 re·la 弦；常用 D 调 · E 调二黄京胡与 E 调 · G 调西皮京胡。全部音域约两个八度，此处以二黄常用区取 G4–G6 示意；注意： 但「传统伴奏京胡的有效音域一般只有十度左右」—— 音域窄是它的用途决定的。现代独奏京胡经改进后音域有所增大。各调与各形制不同，本图不代表所有京胡。记谱即实音。"}
 ```
 
 ## 从软弓到钢丝弦
@@ -142,8 +143,6 @@ source_level: B
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G4","A4","D5","E5","D5","G4"],"label":"二黄京胡的定弦与常用区：G4 到 E5","label_en":"A erhu-tuned jinghu's open strings and working notes — G4 up to E5","hint":"注意它比二胡 · 板胡都薄而窄 —— 通用音色表里没有京胡，这里仍借小提琴近似；真实的京胡音域只有十度上下，却极亮","hint_en":"Notice how much thinner and narrower it is than an erhu or banhu. General MIDI has no jinghu, so a violin stands in; a real jinghu spans barely a tenth, yet cuts through everything."}
 ```
 
-
-
 | 分类 | 归属 |
 |---|---|
 | **HS 分类** | **弦鸣**（Chordophone）· **擦弦** · 无品无指板 |
@@ -154,6 +153,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[concept:timbre]]、[[concept:register]]、[[concept:articulation]]、[[instrument:erhu]]、[[instrument:banhu]]、[[instrument:sanxian]]、[[instrument:ruan]]、[[instrument:guqin]]、[[instrument:pipa]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 京胡 |
+| 英文名 | Jinghu |
+| 站内分类 | I9 |
+| 一句话 | 琴筒最小的胡琴 —— 音域只有十度上下，因为它只需要跟住人的嗓子 |
 :::
 
 ::: en
@@ -240,7 +248,7 @@ The full range is about two octaves, of which traditional accompaniment uses bar
 Tuning follows the aria: erhuang sol·re, xipi la·mi, fan-erhuang do·sol, fan-xipi re·la. Change the play and you change the tuning.
 
 ```range
-{"range":"G4–G6","caption":"京胡的音域（约两个八度 · 伴奏常用区仅十度左右）","caption_en":"Jinghu range — about two octaves, with only a tenth in normal operatic use","note":"京胡属弦鸣乐器（擦弦，无品无指板）。五度定弦，依唱腔与曲牌不同：二黄 sol·re 弦、西皮 la·mi 弦、反二黄 do·sol 弦、反西皮 re·la 弦；常用 D 调 · E 调二黄京胡与 E 调 · G 调西皮京胡。全部音域约两个八度，此处以二黄常用区取 G4–G6 示意；⚠️ 但「传统伴奏京胡的有效音域一般只有十度左右」—— 音域窄是它的用途决定的。现代独奏京胡经改进后音域有所增大。各调与各形制不同，本图不代表所有京胡。记谱即实音。"}
+{"range":"G4–G6","caption":"京胡的音域（约两个八度 · 伴奏常用区仅十度左右）","caption_en":"Jinghu range — about two octaves, with only a tenth in normal operatic use","note":"京胡属弦鸣乐器（擦弦，无品无指板）。五度定弦，依唱腔与曲牌不同：二黄 sol·re 弦、西皮 la·mi 弦、反二黄 do·sol 弦、反西皮 re·la 弦；常用 D 调 · E 调二黄京胡与 E 调 · G 调西皮京胡。全部音域约两个八度，此处以二黄常用区取 G4–G6 示意；注意： 但「传统伴奏京胡的有效音域一般只有十度左右」—— 音域窄是它的用途决定的。现代独奏京胡经改进后音域有所增大。各调与各形制不同，本图不代表所有京胡。记谱即实音。"}
 ```
 
 ## From soft bow to steel strings
@@ -253,8 +261,6 @@ Its accompanying craft shows best in **playing high under a low phrase and low u
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G4","A4","D5","E5","D5","G4"],"label":"二黄京胡的定弦与常用区：G4 到 E5","label_en":"A erhu-tuned jinghu's open strings and working notes — G4 up to E5","hint":"注意它比二胡 · 板胡都薄而窄 —— 通用音色表里没有京胡，这里仍借小提琴近似；真实的京胡音域只有十度上下，却极亮","hint_en":"Notice how much thinner and narrower it is than an erhu or banhu. General MIDI has no jinghu, so a violin stands in; a real jinghu spans barely a tenth, yet cuts through everything."}
 ```
 
-
-
 | Classification | Value |
 |---|---|
 | **HS class** | **Chordophone** · **rubbed** · fretless, no fingerboard |
@@ -265,4 +271,13 @@ Its accompanying craft shows best in **playing high under a low phrase and low u
 ## Related entries
 
 See also: [[concept:timbre]], [[concept:register]], [[concept:articulation]], [[instrument:erhu]], [[instrument:banhu]], [[instrument:sanxian]], [[instrument:ruan]], [[instrument:guqin]], [[instrument:pipa]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 京胡 |
+| English name | Jinghu |
+| Site category | I9 |
+| In one line | The smallest-bodied huqin — with a range of barely a tenth, because all it has to do is follow a human voice |
 :::

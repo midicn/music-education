@@ -20,11 +20,12 @@ instances:
 sources:
   - 中国「作者终生加死后 50 年」、欧美「死后 70 年」（美国 1998 年延长法案）为通行制度表述，不构成法律意见
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

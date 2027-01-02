@@ -16,11 +16,12 @@ links:
   - "[[glossary:rondeau]]"
 sources:
   - 法语维勒莱的叠句与诗节结构、马肖的写作及舞蹈歌别名，参 The New Grove Dictionary of Music and Musicians, "Virelai"
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

@@ -23,11 +23,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Incidental Music, 用于核对体裁范围与代表作品
   - Richard Taruskin, The Oxford History of Western Music, Vol. 3, 用于核对十九世纪剧场音乐的功能
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -52,29 +53,9 @@ source_level: B
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["E5","G5","B5","A5","G5","E5","D5","B4"],"label":"谐谑曲式的轻巧跳音","label_en":"The light staccato of a scherzo","hint":"听短促的断奏与快速的音区跳跃，这是为舞台换景写的动作音乐","hint_en":"Hear the clipped staccato and quick register jumps, action music written for a scene change"}
 ```
 
-## 延伸核对
+### 关联条目
 
-《戏剧配乐》时间坐标落在[[period:romantic]]；延伸对照围绕[[glossary:incidental-music]]、[[glossary:suite]]、[[glossary:program-music]]展开。条目附带的 4 条曲库参照（pdmx-000092、atepp-000398、mutopia-000511、pdmx-001843）用于核对旋律、织体与速度，不等于历史原声；许可与用途以条目卡片为准。事实依据以页首所列来源为准；若综述与研究有出入，回到原始条目与具体版本核对。
-
-## 听辨对照与版本说明
-
-《戏剧配乐》的正文已经把年代、听感与代表人物压缩在几节里；要把它听成一条有前因后果的线索，还需要把文中提到的乐器、概念与时间坐标重新接回去。下面不重复结论，只说明这些参照各自解决什么疑问，以及附带的曲库实例能证明什么、不能证明什么。
-
-先用一句话定位本页：为话剧写的器乐段落，序曲与场景曲共用主题。接下来的参照都围绕这句话展开，而不是另起一个题目。
-
-把《戏剧配乐》放回[[period:romantic|浪漫主义]]：1820–1900：个性、钢琴与艺术歌曲把音乐推向表达。时间线的作用不是背年份，而是检验因果——某个声音为什么在这里出现、又为什么在下一阶段退到边缘，都要先有这个坐标才说得通。
-
-术语层面要分清[[glossary:incidental-music|戏剧配乐]]：为话剧演出写的音乐，在幕间与台词缝隙里工作。回到《戏剧配乐》的正文找一次具体出现，确认它落在哪条声部、哪一拍或哪一处句尾；能指出声音证据，再使用这个术语，才不会把相邻概念混成一团。
-
-容易混淆的地方在[[glossary:suite|组曲]]：一组可独立成章的乐章，常以舞曲为骨架。读《戏剧配乐》时不要只记定义，而要找出这一做法在段落中造成的变化，并与其他术语的分工对上号；概念清楚，听感才不会变成标签。
-
-[[glossary:program-music|标题音乐]]给出了一条听辨线索——用音乐讲音乐之外的故事，标题只是入口。把它当作尺子量《戏剧配乐》：先听它改变了重音、句法还是音色，再决定这个词是否准确；若对不上，宁可换一个具体描述。
-
-条目附带的 4 条曲库实例是乐谱或演奏数据参照，适合核对旋律、织体与速度，不等于历史原声。把它们与正文互证：先听结构与声部关系，再看谱面或数据是否支持文中判断；示例的许可与用途以条目卡片为准。
-
-资料边界也要交代：本篇的对照只使用条目已声明的链接与材料，不引入新的史实断言；若正文的限定与概括性说法出现出入，以条目列出的来源和具体版本为准。
-
-读《戏剧配乐》时，稳妥的次序是：先看正文怎样交代年代与脉络，再用乐器与概念条目校准耳朵，最后才借助曲库实例做对照。示例与链接是入口，不是额外结论；需要引用时，以正文的限定和所列来源为准。
+[[period:romantic]]、[[glossary:incidental-music]]、[[glossary:suite]]、[[glossary:program-music]]
 :::
 
 ::: en
@@ -98,28 +79,4 @@ Incidental music is not simply background, since it often carries structural wei
 ```audiolab
 {"type": "instrument", "gm": "Flute", "synth": "blown", "phrase": ["E5", "G5", "B5", "A5", "G5", "E5", "D5", "B4"], "label": "The light staccato of a scherzo", "label_en": "The light staccato of a scherzo", "hint": "听短促的断奏与快速的音区跳跃，这是为舞台换景写的动作音乐", "hint_en": "Hear the clipped staccato and quick register jumps, action music written for a scene change"}
 ```
-
-## Verification notes
-
-For Incidental Music, its time coordinate is [[period:romantic]]; further reading centres on [[glossary:incidental-music]], [[glossary:suite]], [[glossary:program-music]]. The 4 catalogue references (pdmx-000092, atepp-000398, mutopia-000511, pdmx-001843) are for checking melody, texture and tempo, not historical recordings; see each card for licence and use. The factual basis is the front-matter sources; where a survey and specialised research differ, return to the original entry and edition.
-
-## Listening cross-references and version notes
-
-Incidental Music can be read on two levels: the lineage and judgement given in the prose, and the audible references on which that judgement rests. The cross-references below restore the instruments, concepts and historical setting to their places, and state which kind of evidence each catalogue example supplies so that a reader can keep following the trail after leaving the page.
-
-One sentence fixes the subject: Instrumental numbers written for a spoken play, overture and scene music sharing themes. Every reference below serves that sentence rather than opening a different topic.
-
-Set the time coordinate first: [[period:romantic|Romantic]] — 1820–1900: individuality, piano literature and the art song pushed music toward personal expression. The people, works and stylistic changes discussed here sit inside that timeline; knowing what comes before and after keeps later sounds from being projected backwards onto an earlier moment.
-
-At the level of terms, keep [[glossary:incidental-music|Incidental Music]] distinct: Music written for spoken theatre, working in entr'actes and the gaps between lines. Find one concrete occurrence in Incidental Music, in a particular part, beat or cadence; identify the audible evidence before using the word, so neighbouring concepts do not collapse into one another.
-
-[[glossary:suite|Suite]] gives a listening cue: A set of self-contained movements, often built on dances. Use it as a ruler on Incidental Music: first hear whether it changes accent, phrasing or colour, then decide whether the term fits; if it does not, choose a more concrete description.
-
-The easy confusion lies in [[glossary:program-music|Program Music]]: Instrumental music that follows a story or image outside music — the title is only the door. While reading Incidental Music, do not stop at the definition; locate what the device changes inside a passage and how it differs from neighbouring terms. Clear concepts keep listening from turning into labels.
-
-The 4 catalogue examples attached to the entry are score or performance-data references, useful for checking melody, texture and tempo rather than period sound. Read them against the text: hear the structure and part relationships first, then see whether the score or data supports the claim in the prose; each card states its licence and permitted use.
-
-The source boundary matters as well: the cross-references above use only links and materials declared by the entry and add no new historical assertion; where a qualification in the text conflicts with a summary, follow the sources and versions listed by the entry.
-
-When reading Incidental Music, the reliable order is: see how the text sets out the period and lineage, then use the instrument and concept entries to calibrate the ear, and only then bring in the catalogue examples for comparison. The examples and links are entry points, not extra conclusions; when quoting, follow the qualifications and sources in the text.
 :::

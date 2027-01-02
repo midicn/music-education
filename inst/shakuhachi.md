@@ -22,15 +22,15 @@ instances:
 sources:
   - https://www.oxfordmusiconline.com/grovemusic · 尺八形制、meri / kari 与普化宗制度史，参 Wikipedia 与 Grove 的 "Shakuhachi" 条目及 De Ferranti, The Japanese Shakuhachi
   - 曲库无尺八录音
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 尺八把**吹气本身**当成乐器。没有吹嘴与按键，只有五个孔；气流越过竹管顶端的锐边，音准由吹气角度、嘴唇与头部高低当场谈成。
 
 ## 主线：一个音要吹到成立
@@ -55,7 +55,7 @@ source_level: B
 2. meri / kari：音高是动作，不是按键。
 3. 一音成佛：把一个音吹完整，比吹满一串音更难。
 
-### HS 分类
+## HS 分类
 
 | 项 | 内容 |
 |---|---|
@@ -79,7 +79,7 @@ source_level: B
   <path d="M320,210 V150 M320,150 l-4,8 M320,150 l4,8" fill="none" stroke="#A8452C" stroke-width="1.4"/>
   <text x="328" y="196" font-size="9" fill="#A8452C">kari 升</text>
   <text x="300" y="286" font-size="9" fill="#5A554E">竹根</text>
-  
+
 </svg>
 ```
 
@@ -97,7 +97,6 @@ source_level: B
 :::
 
 ::: en
-
 The shakuhachi makes the **breath** the instrument: no mouthpiece, no keys, five holes; the air jet splits on a sharp bamboo edge, and pitch is settled by breath angle, lip and head height.
 
 ## The main line: a note has to be made to stand
@@ -122,7 +121,7 @@ The ney is also an end-blown edge flute without a duct, but a reed tube with six
 2. Meri and kari: pitch is a movement, not a key.
 3. One sound, Buddhahood: one complete note is harder than a full phrase.
 
-### HS classification
+## HS classification
 
 | Item | Content |
 |---|---|
@@ -146,7 +145,7 @@ The ney is also an end-blown edge flute without a duct, but a reed tube with six
   <path d="M320,210 V150 M320,150 l-4,8 M320,150 l4,8" fill="none" stroke="#A8452C" stroke-width="1.4"/>
   <text x="328" y="196" font-size="9" fill="#A8452C">kari: raise</text>
   <text x="300" y="286" font-size="9" fill="#5A554E">root</text>
-  
+
 </svg>
 ```
 

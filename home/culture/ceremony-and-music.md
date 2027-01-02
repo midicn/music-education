@@ -22,11 +22,12 @@ instances:
 sources:
   - 仪式音乐功能的通识性介绍；各传统的仪式程序差异很大，不作具体教派或礼制描述
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -156,4 +157,3 @@ Below, two lines share one skeleton, but the second adds a turn — like an impr
 - An instrument divided by office: [[instrument:organ|Organ]].
 - The opposite direction: [[concept:improvisation|Improvisation]].
 :::
-

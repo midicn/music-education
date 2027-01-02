@@ -34,15 +34,15 @@ sources:
  - **教学 institutionalized（少见的待遇）**：「**巴黎音乐学院为它开设了正式班级，运行数十年**」；「演奏专家极少（全球音乐会级演奏者屈指可数），**Jeanne Loriod** 在 20 世纪为之奔走，**Jean Laurendeau**（加拿大）等制作者维持新旧乐器」依专题类资料
  - **与特雷门的分工（电子段内部对照）**：「两者的音色常被比作**人声与弦乐之间**；马特诺琴「**比特雷门更平滑温暖，更适合抒情与管弦用途**」→ **特雷门管「诡异与外星」，马特诺管「抒情与歌唱」——同一原理，两种性格**
  - https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs · 「马特诺琴属**电鸣**（Electrophone · 外差振荡器发声）」依 Hornbostel–Sachs 分类
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ## 给空气装上键盘和一根丝带
 
 1928 年 4 月 20 日，巴黎，Maurice Martenot 演示了他的新乐器。它和特雷门用同一套外差振荡器发声，但多了三样东西：键盘、丝带、左手那枚强度键。
@@ -71,7 +71,7 @@ source_level: B
 
 电影里也少不了：Maurice Jarre 在《阿拉伯的劳伦斯》用了三台，Elmer Bernstein 把它当独奏乐器。后来 Jonny Greenwood 带着它巡演，Daft Punk 也用过。从 1928 年的巴黎到今天的电子二重奏，它没有退场。
 
-### HS 分类
+## HS 分类
 
 | 项 | 内容 |
 |---|---|
@@ -115,7 +115,7 @@ source_level: B
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="346" fill="#E8C547"> 金句：「这件乐器首先是我们自己」（Maurice Martenot · 大提琴家 + 一战无线电报务员）</text>
- <text x="20" y="364" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="364" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -128,8 +128,21 @@ source_level: B
 {"type":"instrument","gm":"Choir Aahs","synth":"blown","phrase":["C4","D4","E4","F4","G4","A4","G4"],"label":"人声与弦乐之间（借合唱「啊」音近似）","label_en":"Between a voice and strings (a choir aah stands in)","hint":"通用音色表里没有马特诺琴，这里借合唱「啊」近似——它的音色正被描述为「介于人声与弦乐之间」。真实马特诺琴的两样特征这条固定音高、固定力度的试听件里听不出来：一是丝带的连续滑音（音与音之间没有台阶，像云飘过岭头）；二是左手强度键捏出来的起音与收尾——每个音的「怎么说」都是此刻手劲给的。","hint_en":"General MIDI has no ondes Martenot, so a choir aah stands in — its tone sits 「between a human voice and a string instrument」. Two things are absent in this fixed-pitch, fixed-dynamics sample: the ribbon's continuous glide (no steps between notes, a cloud crossing a ridge), and the attack and release squeezed live by the left hand's intensity key — how each note is said is the grip of this moment."}
 ```
 
-::: en
+## 条目速览
 
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 马特诺琴 |
+| 英文名 | Ondes Martenot |
+| 站内分类 | I11 |
+| 一句话 | 给特雷门装上键盘与丝带 —— 「这件乐器首先是我们自己」 |
+
+## 相关条目
+
+进一步对照：[[instrument:theremin|特雷门琴]]、[[concept:timbre|音色]]、[[concept:articulation|发音法]]。
+:::
+
+::: en
 ## A keyboard and a ribbon bolted onto the air
 
 On 20 April 1928, in Paris, Maurice Martenot demonstrated his new instrument. It uses the same heterodyne oscillators as the theremin, but adds a keyboard, a ribbon, and an intensity key under the left hand. The theremin's problem was intonation: no frets, no keys, no feedback. The ondes bolted references onto it.
@@ -150,7 +163,7 @@ The loudspeaker is part of the instrument. The palme speaker sounds through reso
 
 In 1948 Messiaen gave it Turangalîla-Symphonie; Jolivet wrote it a concerto; Honegger thought it might replace the contrabassoon. The Paris Conservatoire ran a class for decades, with Jeanne Loriod carrying the flag. Film took it up: Maurice Jarre used three on Lawrence of Arabia, and later Jonny Greenwood toured with one.
 
-### HS class
+## HS class
 
 | Item | Content |
 |---|---|
@@ -194,7 +207,7 @@ In 1948 Messiaen gave it Turangalîla-Symphonie; Jolivet wrote it a concerto; Ho
 
  <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
  <text x="20" y="346" fill="#E8C547"> 金句：「这件乐器首先是我们自己」（Maurice Martenot · 大提琴家 + 一战无线电报务员）</text>
- <text x="20" y="364" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非实物比例。</text>
+ <text x="20" y="364" fill="#6E6A64">注意： 示意图：按文字描述绘制，非实物比例。</text>
  </g>
 </svg>
 ```
@@ -206,4 +219,17 @@ In 1948 Messiaen gave it Turangalîla-Symphonie; Jolivet wrote it a concerto; Ho
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"blown","phrase":["C4","D4","E4","F4","G4","A4","G4"],"label":"人声与弦乐之间（借合唱「啊」音近似）","label_en":"Between a voice and strings (a choir aah stands in)","hint":"通用音色表里没有马特诺琴，这里借合唱「啊」近似——它的音色正被描述为「介于人声与弦乐之间」。真实马特诺琴的两样特征这条固定音高、固定力度的试听件里听不出来：一是丝带的连续滑音（音与音之间没有台阶，像云飘过岭头）；二是左手强度键捏出来的起音与收尾——每个音的「怎么说」都是此刻手劲给的。","hint_en":"General MIDI has no ondes Martenot, so a choir aah stands in — its tone sits 「between a human voice and a string instrument」. Two things are absent in this fixed-pitch, fixed-dynamics sample: the ribbon's continuous glide (no steps between notes, a cloud crossing a ridge), and the attack and release squeezed live by the left hand's intensity key — how each note is said is the grip of this moment."}
 ```
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 马特诺琴 |
+| English name | Ondes Martenot |
+| Site category | I11 |
+| In one line | A keyboard and a ribbon bolted onto the theremin's idea — 「the instrument is first and foremost ourselves」 |
+
+## Related entries
+
+进一步对照：[[instrument:theremin|特雷门琴]]、[[concept:timbre|音色]]、[[concept:articulation|发音法]]。
 :::

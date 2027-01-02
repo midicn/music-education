@@ -15,15 +15,15 @@ links: []
 sources:
   - 本页为课程入门，链接目标为已发布条目（2026-12-15 核对）
   - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 上一课你听了巴洛克的复调机器。这一课音乐"变清晰"了——**古典主义**（1750-1820）确立主调音乐：一条清晰旋律 + 伴奏，乐句对称（4+4 小节），奏鸣曲式成熟。海顿、莫扎特是代表。
 
 ## 这节课你将学到
@@ -79,14 +79,12 @@ source_level: B
 
 ## 相关场景与起步问题
 
-本课的概念会在下面的实际场景与起步问题中用到，可对照练习与验收标准检验理解。
+本课概念对应下面的场景与起步问题。
 
 - [想听懂古典音乐，从哪开始](../../start/goal-classical/)
-
-
+:::
 
 ::: en
-
 In lesson fifteen you heard Baroque polyphony. This lesson music "gets clear" — the **Classical period** (1750-1820) established homophonic music: one clear melody + accompaniment, balanced phrases (4+4 bars), sonata form matured. Haydn and Mozart are the representatives.
 
 ## What you will learn in this lesson
@@ -145,5 +143,4 @@ Lesson 17, "Romantic period": Beethoven's turn, Chopin and Schubert — emotion,
 The concepts in “Lesson 16 · Classical Period” recur in the scenarios and starting questions below; test them against each practice task and self-check as you go — focus: Haydn and Mozart — clarity, balance, homophonic music established; the beauty of balance.
 
 - [Want to Understand Classical Music?](../../start/goal-classical/)
-
-
+:::

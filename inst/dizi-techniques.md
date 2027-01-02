@@ -36,11 +36,12 @@ sources:
   - **气息与口腔（两派共用的一条总纲）**：「吹奏笛子时候的呼吸方法…要**讲究科学自然，符合生理规律**，其次讲求**均匀、持久和稳定有张力**」；**「口腔宜打开，采用唱美声时候的口腔状态，可以保证足够气流和气速」**；**「风门恰当地收缩，可以节省吹奏气息，这是熟练运用循环换气技巧的方法之一」**；**气震音**「即气流均匀波动，形成声音高低起伏的艺术效果，可以是先平后震，或先震后平」
   - **一口诀（赵松庭《笛艺春秋》）**：「**风门正，笛身平，头要直，胸要挺**。拇指小指相扶持，莫使笛子柳摇金。**虎口之间可容蛋，关节舒畅手才灵**。**六指按孔要严密，指指放松成弧形**。**高低起落有规格，多余动作丢干净**。口劲松紧随我意，口风粗细由我心。**双臂张开四十五**，青龙白虎全都行。演奏姿态忌做作，严肃认真见真情」—— 二十句里**每一句都对应一个可检查的动作**，这是本页最可直接照做的一段依专题类资料
   - 「竹笛属八音中的**竹**」依通行资料
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -103,7 +104,7 @@ source_level: B
 
   <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
     <text x="20" y="350">1953 年冯子存《喜相逢》开创竹笛独奏 · 70 年代后曲祥俞逊发推动南北融合</text>
-    <text x="20" y="370" fill="#6E6A64">⚠️ 示意图：按文字描述绘制，非严格比例。</text>
+    <text x="20" y="370" fill="#6E6A64">注意： 示意图：按文字描述绘制，非严格比例。</text>
   </g>
 </svg>
 ```
@@ -131,6 +132,15 @@ source_level: B
 ## 相关条目
 
 进一步对照：[[instrument:dizi]]、[[instrument:sheng]]、[[instrument:suona]]、[[instrument:xiao]]、[[concept:register]]、[[concept:timbre]]。
+
+## 条目速览
+
+| 项目 | 内容 |
+|---|---|
+| 中文名 | 竹笛的南北派与演奏技法 |
+| 英文名 | The dizi's two schools and its playing techniques |
+| 站内分类 | I7 |
+| 一句话 | 南派颤叠赠打，北派吐滑垛花飞 —— 同一根笛子，两套完全不同的语气 |
 :::
 
 ::: en
@@ -189,7 +199,7 @@ The qudi is named for accompanying kunqu and, made in Suzhou, is called the Su f
 
   <g font-family="system-ui,sans-serif" font-size="10.5" fill="#A9A49B">
     <text x="20" y="350">1953: Feng Zicun's《喜相逢》opened dizi solo · the 1970s: Qu Xiang and Yu Xunfa fused the two schools</text>
-    <text x="20" y="370" fill="#6E6A64">⚠️ Schematic: drawn from the text, not to scale.</text>
+    <text x="20" y="370" fill="#6E6A64">注意： Schematic: drawn from the text, not to scale.</text>
   </g>
 </svg>
 ```
@@ -213,4 +223,13 @@ Tap the tip forward for a tu: that is tong. Double tonguing makes tu-ku in long 
 ## Related entries
 
 See also: [[instrument:dizi]], [[instrument:sheng]], [[instrument:suona]], [[instrument:xiao]], [[concept:register]], [[concept:timbre]].
+
+## Quick reference
+
+| Item | Content |
+|---|---|
+| Chinese name | 竹笛的南北派与演奏技法 |
+| English name | The dizi's two schools and its playing techniques |
+| Site category | I7 |
+| In one line | South school trill-dou赠-hit, north school tong-slide-chuo-flower-fly — one flute, two wholly different voices |
 :::

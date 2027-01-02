@@ -24,11 +24,12 @@ instances:
 sources:
   - 主题发展的常见手段（移位、变形、片段化、节奏改造、和声重配）及其与变奏曲式的区别，属曲式分析通则
   - 发展中"主题仍可辨识"为通行判断标准
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -67,9 +68,9 @@ source_level: B
 
 | 情况 | 判断 |
 |---|---|
-| 认得出，但已是新形态 | ✅ 成功的发展 |
-| 完全认不出 | ❌ 那不是发展，是**换了个新主题**（结构上等于另起一段） |
-| 一眼就认出、没变化 | ❌ 那是重复或变奏，不是发展 |
+| 认得出，但已是新形态 |  成功的发展 |
+| 完全认不出 |  那不是发展，是**换了个新主题**（结构上等于另起一段） |
+| 一眼就认出、没变化 |  那是重复或变奏，不是发展 |
 
 "认得出"与"变样了"必须同时成立 —— 这就是发展的分寸。
 
@@ -193,9 +194,9 @@ One question: can the listener still recognise the subject?
 
 | Case | Verdict |
 |---|---|
-| recognisable, but a new form | ✅ successful development |
-| not recognisable at all | ❌ that is not development but **a new subject** (structurally, a new section) |
-| instantly recognisable, unchanged | ❌ that is repetition or variation, not development |
+| recognisable, but a new form |  successful development |
+| not recognisable at all |  that is not development but **a new subject** (structurally, a new section) |
+| instantly recognisable, unchanged |  that is repetition or variation, not development |
 
 "Recognisable" and "changed" must both hold — that is the calibration of development.
 

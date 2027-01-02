@@ -21,11 +21,12 @@ instances:
 sources:
   - 麦克风工作原理的通识性介绍；具体型号参数、测量方法与选购建议不在这里展开
   - 涉及的曲目均标注来源与许可档位，可在线试听
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -153,4 +154,3 @@ Below is the same set of notes used in the other audiolabs. **Imagine two takes:
 - The recorder's job: [roles in the studio](../studio-roles/).
 - Mixing: [[concept:dynamics|Dynamics]].
 :::
-
